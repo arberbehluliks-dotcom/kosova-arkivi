@@ -18,8 +18,10 @@
   },
   {
    "tregues": "Inflacioni tetor 2026 (7.1%)",
-   "statusi": "PA VERIFIKUAR",
-   "shenim": "Nuk u gjet publikimi i ASK për tetor 2026; mos e përdor deri në verifikim"
+   "statusi": "VERIFIKUAR (arkivi ynë)",
+   "shenim": "Kjo korrigjon shënimin e mëparshëm \"pa verifikuar\": publikimi i tetorit nuk u gjet me kërkim, por motori e ka marrë nga ASK.",
+   "vlera": "7.1% vjetor, tetor 2026",
+   "burimi": "ASK, Indeksi i Harmonizuar i Çmimeve të Konsumit (PxWeb), të marrë automatikisht nga motori te data/observations.json (cpi-vjetor, 2026-10)"
   },
   {
    "tregues": "Papunësia gjysma e parë 2026 (10.6%)",
