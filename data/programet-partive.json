@@ -3,23 +3,23 @@
  "azhurnuar": "2026-11-27",
  "burimet": {
   "AAK": {
-   "titulli": "Programi zgjedhor i AAK (PDF në heyzine); viti i dokumentit NUK është verifikuar",
+   "titulli": "Programi Zgjedhor 2026-2029 (PDF, 129 faqe; titulli konfirmuar nga dokumenti)",
    "url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf",
    "referenca": "faqe",
    "statusi": "lexuar i plotë",
-   "paralajmerim": "Faqet e indeksuara janë nga ky dokument. Një dokument tjetër i AAK, \"Programi Zgjedhor 2025-2029\" (zgjedhjet e shkurtit 2025), ka faqosje të ndryshme (p.sh. energjia f. 57, jo f. 41). Duhet konfirmuar cili është programi aktual para publikimit.",
    "dokument_tjeter": {
     "titulli": "Programi Zgjedhor 2025-2029 (Aleanca për Ardhmërinë e Kosovës)",
     "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
-    "statusi": "lexuar 28.11.2026, 100,000 nga 128,915 karaktere"
+    "statusi": "lexuar 28.11.2026, 100,000 nga 128,915 karaktere",
+    "shenim": "Programi i vjetër (zgjedhjet e shkurtit 2025); faqosje e ndryshme. Nuk përdoret për faqet e indeksuara."
    }
   },
   "PDK": {
-   "titulli": "Programi Elektoral 2026 «Stop Krizës» (PDF)",
+   "titulli": "Programi Elektoral 2025 (zgjedhjet e parakohshme 28 dhjetor 2025)",
    "url": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf",
-   "faqja_partise": "https://pdk.info/library-content/pdk-programi-2026",
-   "referenca": "seksion (§), teksti nuk ka numra faqesh",
-   "statusi": "lexuar"
+   "referenca": "seksion (§), pa numra faqesh",
+   "statusi": "lexuar; është programi i 2025, jo ai i ri \"Stop Krizës\" 2026",
+   "paralajmerim": "Faqja e PDK-së ka edhe https://pdk.info/library-content/pdk-programi-2026 (programi 2026), që nuk u hap nga ky mjedis. Pozicionet e PDK mund të ndryshojnë në programin 2026."
   },
   "LDK": {
    "titulli": "113 zotimet e LDK (broshurë PDF)",
