@@ -53,8 +53,8 @@
    "titulli": "Programi Politik, botimi i tretë",
    "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
    "viti": "2024",
-   "statusi_leximit": "gjetur, nuk është lexuar",
-   "perdorur_ne": "opsional"
+   "statusi_leximit": "lexuar 300,000 nga 462,307 karaktere (faqe të përafërta)",
+   "perdorur_ne": "data/propozimet-partive.json (kolona LDK)"
   },
   {
    "id": "dokument_ke_2026",

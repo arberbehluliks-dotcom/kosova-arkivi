@@ -1,11 +1,12 @@
 {
- "pershkrim": "Propozime konkrete të partive, krah për krah. 'null' do të thotë se shifra/angazhimi nuk u gjet në pjesën e lexuar të dokumentit, JO se partia nuk e ka. LDK dhe VV nuk janë përfshirë: programi i LDK është PDF me imazh, VV nuk e ka publikuar programin.",
+ "pershkrim": "Propozime konkrete të partive, krah për krah. 'null' do të thotë se shifra/angazhimi nuk u gjet në pjesën e lexuar të dokumentit, JO se partia nuk e ka. VV nuk është përfshirë sepse nuk e ka publikuar programin.",
  "azhurnuar": "2026-11-28",
  "burimet": {
   "AAK": "dokument_aak_2026",
-  "PDK": "dokument_pdk_2025"
+  "PDK": "dokument_pdk_2025",
+  "LDK": "dokument_ldk_2024"
  },
- "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026-2029 (zgjedhjet e 7 qershorit 2026), PDK 2025 (zgjedhjet e 28 dhjetorit 2025). Programi 2026 i PDK nuk u hap.",
+ "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026-2029 (zgjedhjet e 7 qershorit 2026), PDK 2025 (28 dhjetor 2025), LDK Programi Politik, botimi i tretë (dhjetor 2024; nuk është programi i 113 zotimeve 2026, që është PDF me imazh). Faqet e LDK janë të përafërta. VV nuk e ka publikuar programin.",
  "rreshta": [
   {
    "sektori": "Ekonomia",
@@ -14,7 +15,11 @@
     "vlera": "të paktën 7% në vit",
     "vendi": "f. 5, 32"
    },
-   "PDK": null
+   "PDK": null,
+   "LDK": {
+    "vlera": "5% në vit; PBB 13–14 mld € në fund të mandatit",
+    "vendi": "f. 43"
+   }
   },
   {
    "sektori": "Ekonomia",
@@ -44,6 +49,10 @@
    "PDK": {
     "vlera": "+50%",
     "vendi": "§2.1"
+   },
+   "LDK": {
+    "vlera": "koeficienti nga 110 € në 150 € që në javën e parë",
+    "vendi": "f. 43"
    }
   },
   {
@@ -75,6 +84,10 @@
    "PDK": {
     "vlera": "minimumi 250 €; rritje 50%",
     "vendi": "§2.2"
+   },
+   "LDK": {
+    "vlera": "asnjë pension nën 150 €",
+    "vendi": "f. 43"
    }
   },
   {
@@ -123,6 +136,10 @@
    "PDK": {
     "vlera": "0% për shportën bazë",
     "vendi": "§1.2"
+   },
+   "LDK": {
+    "vlera": "heqje e TVSH-së në shportën bazë të konsumit",
+    "vendi": "f. 45"
    }
   },
   {
@@ -135,6 +152,20 @@
    "PDK": {
     "vlera": "0% (heqje)",
     "vendi": "§3.1"
+   },
+   "LDK": {
+    "vlera": "heqje e TVSH-së në faturat e energjisë elektrike",
+    "vendi": "f. 45, ~56"
+   }
+  },
+  {
+   "sektori": "Taksat",
+   "parametri": "Kthim i TVSH-së me kod QR",
+   "AAK": null,
+   "PDK": null,
+   "LDK": {
+    "vlera": "2% kthim për blerësit",
+    "vendi": "f. 45"
    }
   },
   {
@@ -147,6 +178,20 @@
    "PDK": {
     "vlera": "zbatim i plotë i sistemit (pa shifra)",
     "vendi": "§6.1"
+   },
+   "LDK": {
+    "vlera": "premium 3.5% punëdhënësi + 3.5% punëmarrësi (~140 mln €/vit)",
+    "vendi": "~f. 98"
+   }
+  },
+  {
+   "sektori": "Shëndetësia",
+   "parametri": "Shpenzimet publike për shëndetësi",
+   "AAK": null,
+   "PDK": null,
+   "LDK": {
+    "vlera": "synim 5% e PBB-së (aktualisht 3.3%); 1 mjek familjeje për 1,500 banorë",
+    "vendi": "~f. 88–92"
    }
   },
   {
@@ -156,6 +201,10 @@
    "PDK": {
     "vlera": "Spitali Rajonal i Prishtinës; barna falas për sëmundje kronike",
     "vendi": "§6.2, 6.3"
+   },
+   "LDK": {
+    "vlera": "7 spitale të përgjithshme (~100 mln €); qendër e re spitalore QKUK 500 mln € në 6 vjet; barna gjenerike falas për sëmundje kronike",
+    "vendi": "~f. 92, 94, 97"
    }
   },
   {
@@ -186,6 +235,20 @@
    "PDK": {
     "vlera": "ndërtim i të rejave, sidomos në zona pa shërbime (pa numër)",
     "vendi": "§7.1"
+   },
+   "LDK": {
+    "vlera": "80 çerdhe të reja në 4 vjet (~60 mln €); synim 95% përfshirje 3–6 vjeç",
+    "vendi": "~f. 107"
+   }
+  },
+  {
+   "sektori": "Arsimi",
+   "parametri": "Nxënës për klasë",
+   "AAK": null,
+   "PDK": null,
+   "LDK": {
+    "vlera": "maksimumi 20 nxënës (~30 mln € për hapësira)",
+    "vendi": "~f. 107"
    }
   },
   {
@@ -198,6 +261,10 @@
    "PDK": {
     "vlera": "rreth 500 MW (Kosova e Re)",
     "vendi": "§3.3"
+   },
+   "LDK": {
+    "vlera": "central me gaz 500 MW (~500 mln €), ndërtim 4–5 vjet",
+    "vendi": "f. 53, ~54"
    }
   },
   {
@@ -210,6 +277,10 @@
    "PDK": {
     "vlera": "Kosova B rinovohet për të paktën 25 vjet; Kosova A nuk përmendet",
     "vendi": "§3.5"
+   },
+   "LDK": {
+    "vlera": "mbyllje e Kosovës A; Kosova B rehabilitohet nga 520 në 560 MW (~50 mln €)",
+    "vendi": "f. 55, ~54"
    }
   },
   {
@@ -222,6 +293,10 @@
    "PDK": {
     "vlera": "subvencione për panele diellore 30–50%",
     "vendi": "pas §3.8"
+   },
+   "LDK": {
+    "vlera": "parqe solare 500 MW + erë 500 MW; 32% e konsumit final nga burime të ripërtëritshme",
+    "vendi": "~f. 54, 55"
    }
   },
   {
@@ -234,6 +309,10 @@
    "PDK": {
     "vlera": "anëtarësim në Partneritetin për Paqe",
     "vendi": "§10.3"
+   },
+   "LDK": {
+    "vlera": "anëtarësim sa më i shpejtë (pa afat)",
+    "vendi": "f. 15, 25"
    }
   },
   {
@@ -246,6 +325,10 @@
    "PDK": {
     "vlera": "statusi i vendit kandidat (pa datë)",
     "vendi": "§10.7"
+   },
+   "LDK": {
+    "vlera": "marrja e statusit të vendit kandidat (pa afat)",
+    "vendi": "f. 15, 25"
    }
   },
   {
@@ -258,6 +341,10 @@
    "PDK": {
     "vlera": "dialog i koordinuar me SHBA-në dhe BE-në",
     "vendi": "§10.5"
+   },
+   "LDK": {
+    "vlera": "njohje reciproke; pa pretendime territoriale",
+    "vendi": "f. 16"
    }
   },
   {
@@ -267,7 +354,11 @@
     "vlera": "4% e PBB-së (~500 mln € në 2026)",
     "vendi": "f. 11"
    },
-   "PDK": null
+   "PDK": null,
+   "LDK": {
+    "vlera": "2% e PBB-së",
+    "vendi": "f. 117"
+   }
   },
   {
    "sektori": "Diaspora",
@@ -277,6 +368,16 @@
     "vendi": "f. 70"
    },
    "PDK": null
+  },
+  {
+   "sektori": "Politika e jashtme",
+   "parametri": "Njohjet nga shtetet e BE-së",
+   "AAK": null,
+   "PDK": null,
+   "LDK": {
+    "vlera": "njohje nga 5 shtetet e BE-së që ende nuk e njohin Kosovën",
+    "vendi": "f. 17, 25"
+   }
   }
  ]
 }

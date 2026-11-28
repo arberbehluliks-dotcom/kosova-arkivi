@@ -1100,7 +1100,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <p class="br-n" style="margin:0 0 8px" id="pzwarn"></p>
       <div id="pzchips" class="kgrid" style="margin-bottom:8px"></div>
       <div id="pzres"></div>
-      <p class="br-n" style="margin:8px 0 0">LDK dhe VV nuk janë përfshirë: programi i LDK është PDF me imazh dhe VV nuk e ka publikuar programin. «Nuk u gjet» do të thotë që shifra nuk është në pjesën e lexuar të dokumentit, jo që partia nuk e ka.</p>
+      <p class="br-n" style="margin:8px 0 0">VV nuk është përfshirë, sepse nuk e ka publikuar programin. Programi i LDK është ai politik i dhjetorit 2024, jo 113 zotimet e 2026. «Nuk u gjet» do të thotë që shifra nuk është në pjesën e lexuar të dokumentit, jo që partia nuk e ka.</p>
     </div>
     <div class="pr-card" id="kmq"></div>
     <div id="kmres" hidden></div>
@@ -3124,7 +3124,7 @@ function pzDraw() {
     return '<div style="flex:1 1 140px;min-width:0"><b style="font-size:12px;color:var(--muted)">' + n + "</b><div>" + (c ? "<b>" + esc(c.vlera) + '</b> <span style="font-size:12px;color:var(--muted)">(' + esc(c.vendi) + ")</span>" : '<span style="color:var(--muted)">Nuk u gjet në pjesën e lexuar</span>') + "</div></div>";
   };
   $("pzres").innerHTML = PZ.rreshta.filter(function (r) { return !PZSEK || r.sektori === PZSEK; }).map(function (r) {
-    return '<div style="border-top:1px solid var(--line,#e3e8f2);padding:10px 0"><div style="font-size:12px;color:var(--muted)">' + esc(r.sektori) + "</div><b>" + esc(r.parametri) + '</b><div style="display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:4px">' + cell("AAK 2026-2029", r.AAK) + cell("PDK 2025", r.PDK) + "</div>" + (r.shenim ? '<div style="font-size:12px;color:var(--muted);margin-top:4px">ⓘ ' + esc(r.shenim) + "</div>" : "") + "</div>";
+    return '<div style="border-top:1px solid var(--line,#e3e8f2);padding:10px 0"><div style="font-size:12px;color:var(--muted)">' + esc(r.sektori) + "</div><b>" + esc(r.parametri) + '</b><div style="display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:4px">' + cell("AAK 2026-2029", r.AAK) + cell("PDK 2025", r.PDK) + cell("LDK 2024", r.LDK) + "</div>" + (r.shenim ? '<div style="font-size:12px;color:var(--muted);margin-top:4px">ⓘ ' + esc(r.shenim) + "</div>" : "") + "</div>";
   }).join("");
 }
 (function () {
