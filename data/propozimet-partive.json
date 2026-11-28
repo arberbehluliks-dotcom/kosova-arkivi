@@ -50,10 +50,11 @@
    "sektori": "Pagat",
    "parametri": "Mësuesit, mjekët, infermierët",
    "AAK": {
-    "vlera": "+40% (pozita e pagave)",
-    "vendi": "f. 37"
+    "vlera": "+40% (pozita e pagave); në kapitullin e arsimit shkruan +50% për punëtorët e arsimit",
+    "vendi": "f. 37; f. 63"
    },
-   "PDK": null
+   "PDK": null,
+   "shenim": "Dokumenti i AAK ka dy shifra të ndryshme (40% dhe 50%) në vende të ndryshme."
   },
   {
    "sektori": "Pagat",
@@ -159,6 +160,15 @@
   },
   {
    "sektori": "Arsimi",
+   "parametri": "Buxheti për arsimin",
+   "AAK": {
+    "vlera": "6% e PBB-së",
+    "vendi": "f. 63"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Arsimi",
    "parametri": "Bursat për studentë",
    "AAK": null,
    "PDK": {
@@ -169,7 +179,10 @@
   {
    "sektori": "Arsimi",
    "parametri": "Çerdhet dhe kopshtet",
-   "AAK": null,
+   "AAK": {
+    "vlera": "edukim i fëmijërisë së hershme për moshat 3–5 vjeç (pa numër institucionesh); bashkim i shkollave fillore nën 50 nxënës",
+    "vendi": "f. 63"
+   },
    "PDK": {
     "vlera": "ndërtim i të rejave, sidomos në zona pa shërbime (pa numër)",
     "vendi": "§7.1"
@@ -253,6 +266,15 @@
    "AAK": {
     "vlera": "4% e PBB-së (~500 mln € në 2026)",
     "vendi": "f. 11"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Diaspora",
+   "parametri": "Investitorët nga mërgata",
+   "AAK": {
+    "vlera": "lirim nga tatimi në fitim për 5 vjet",
+    "vendi": "f. 70"
    },
    "PDK": null
   }
