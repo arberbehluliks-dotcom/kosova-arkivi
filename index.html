@@ -662,7 +662,7 @@ body:not(.narr-on) #sechead .lead { display: none; }
 .pp-b .nm{grid-column:2/3;font-size:12px;color:var(--muted);margin-bottom:-4px}.pp-b b{font-size:13px;white-space:nowrap}
 .pp-stack{display:flex;height:20px;border-radius:10px;overflow:hidden;background:var(--track)}.pp-stack i{display:block}
 .pp-leg{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
-.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.kchip{position:relative;display:flex;justify-content:space-between;gap:6px;padding:7px 9px;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;font-size:13px}.kchip i{position:absolute;left:0;bottom:0;height:4px;border-radius:0 2px 2px 0}.kchip span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kchip b{white-space:nowrap}
+.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.kchip.on{background:#1f4e9c;color:#fff;border-color:#1f4e9c}.kchip{position:relative;display:flex;justify-content:space-between;gap:6px;padding:7px 9px;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;font-size:13px}.kchip i{position:absolute;left:0;bottom:0;height:4px;border-radius:0 2px 2px 0}.kchip span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kchip b{white-space:nowrap}
 .pp-dots{display:flex;gap:3px;flex-wrap:wrap}.pp-dots i{width:9px;height:9px;border-radius:50%;background:var(--brand)}
 .pp-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:10px}
 .pp-tease{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px}
@@ -1094,6 +1094,13 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <input id="tmin" type="search" placeholder="Shkruaj një çështje…" autocomplete="off" style="width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line,#d9e0ee);border-radius:10px;font:inherit;background:var(--card,#fff);color:inherit">
       <div id="tmchips" class="kgrid" style="margin-top:8px"></div>
       <div id="tmres"></div>
+    </div>
+    <div class="pr-card" id="pzcard">
+      <h3 style="margin:0 0 6px">Propozimet konkrete, krah për krah</h3>
+      <p class="br-n" style="margin:0 0 8px" id="pzwarn"></p>
+      <div id="pzchips" class="kgrid" style="margin-bottom:8px"></div>
+      <div id="pzres"></div>
+      <p class="br-n" style="margin:8px 0 0">LDK dhe VV nuk janë përfshirë: programi i LDK është PDF me imazh dhe VV nuk e ka publikuar programin. «Nuk u gjet» do të thotë që shifra nuk është në pjesën e lexuar të dokumentit, jo që partia nuk e ka.</p>
     </div>
     <div class="pr-card" id="kmq"></div>
     <div id="kmres" hidden></div>
@@ -3108,6 +3115,25 @@ document.getElementById("krahwrap").addEventListener("click", function (e) {
 function nrm(t) { return String(t || "").toLowerCase().replace(/ë/g, "e").replace(/ç/g, "c"); }
 var KMK = { pagat: "paga rroga rrogat page punonjes", pensione: "pension pensionist te moshuar", tatim: "tatim taksa tvsh te ardhura", "tvsh-en": "rrym energji drita elektrike fature", gaz: "gaz termocentral linjit energji", kosovaa: "kosova a termocentral ndotje ajri", shendet: "shendetesi spital mjek sigurim shendetesor", femije: "femij kujdes nena lehona", serbi: "serbi dialog beograd marreveshje", asoc: "asociacion serb komuna serbe", mbrojtje: "mbrojtje ushtri fsk nato siguri", bujqesi: "bujq fermer subvencion bujk", diaspora: "diaspor emigrant jashte", bursa: "burs student universitet arsim", klasa: "shkoll klas nxenes arsim mesues", vetting: "gjykat prokur drejtesi vetting korrupsion", banesa: "banes strehim apartament shtepi", rinia: "te rinj pune punekerkues punesim trajnim" };
 var KMX = [], KMTX = [["🆕", "Më shumë çështje", []]], KMALL = KM.slice();
+var PZ = null, PZSEK = "";
+function pzDraw() {
+  if (!PZ) return;
+  var secs = []; PZ.rreshta.forEach(function (r) { if (secs.indexOf(r.sektori) < 0) secs.push(r.sektori); });
+  $("pzchips").innerHTML = ['<button type="button" class="kchip' + (PZSEK ? "" : " on") + '" data-s="">Të gjitha</button>'].concat(secs.map(function (x) { return '<button type="button" class="kchip' + (PZSEK === x ? " on" : "") + '" data-s="' + esc(x) + '">' + esc(x) + "</button>"; })).join("");
+  var cell = function (n, c) {
+    return '<div style="flex:1 1 140px;min-width:0"><b style="font-size:12px;color:var(--muted)">' + n + "</b><div>" + (c ? "<b>" + esc(c.vlera) + '</b> <span style="font-size:12px;color:var(--muted)">(' + esc(c.vendi) + ")</span>" : '<span style="color:var(--muted)">Nuk u gjet në pjesën e lexuar</span>') + "</div></div>";
+  };
+  $("pzres").innerHTML = PZ.rreshta.filter(function (r) { return !PZSEK || r.sektori === PZSEK; }).map(function (r) {
+    return '<div style="border-top:1px solid var(--line,#e3e8f2);padding:10px 0"><div style="font-size:12px;color:var(--muted)">' + esc(r.sektori) + "</div><b>" + esc(r.parametri) + '</b><div style="display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:4px">' + cell("AAK 2026-2029", r.AAK) + cell("PDK 2025", r.PDK) + "</div></div>";
+  }).join("");
+}
+(function () {
+  function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  get("../data/propozimet-partive.json").catch(function () { return get("data/propozimet-partive.json"); }).then(function (d) {
+    PZ = d; $("pzwarn").textContent = "⚠ " + d.paralajmerim; pzDraw();
+    $("pzchips").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; PZSEK = b.dataset.s; pzDraw(); });
+  }).catch(function () { $("pzcard").hidden = true; });
+})();
 function tmLoad() {
   function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   return get("../data/programet-partive.json").catch(function () { return get("data/programet-partive.json"); }).then(function (d) {

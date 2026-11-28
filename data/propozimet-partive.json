@@ -1,0 +1,260 @@
+{
+ "pershkrim": "Propozime konkrete të partive, krah për krah. 'null' do të thotë se shifra/angazhimi nuk u gjet në pjesën e lexuar të dokumentit, JO se partia nuk e ka. LDK dhe VV nuk janë përfshirë: programi i LDK është PDF me imazh, VV nuk e ka publikuar programin.",
+ "azhurnuar": "2026-11-28",
+ "burimet": {
+  "AAK": "dokument_aak_2026",
+  "PDK": "dokument_pdk_2025"
+ },
+ "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026-2029 (zgjedhjet e 7 qershorit 2026), PDK 2025 (zgjedhjet e 28 dhjetorit 2025). Programi 2026 i PDK nuk u hap.",
+ "rreshta": [
+  {
+   "sektori": "Ekonomia",
+   "parametri": "Rritja ekonomike vjetore",
+   "AAK": {
+    "vlera": "të paktën 7% në vit",
+    "vendi": "f. 5, 32"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Ekonomia",
+   "parametri": "Investimet publike kapitale",
+   "AAK": {
+    "vlera": "1.1 mld € (2026), deri 1.5 mld €/vit",
+    "vendi": "f. 5, 32"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Pagat",
+   "parametri": "Paga minimale",
+   "AAK": {
+    "vlera": "500 €",
+    "vendi": "f. 5, 33, 37"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Pagat",
+   "parametri": "Pagat në sektorin publik",
+   "AAK": {
+    "vlera": "+31% në vitin e parë; paga mesatare publike 1,100 €",
+    "vendi": "f. 28, 30, 33"
+   },
+   "PDK": {
+    "vlera": "+50%",
+    "vendi": "§2.1"
+   }
+  },
+  {
+   "sektori": "Pagat",
+   "parametri": "Mësuesit, mjekët, infermierët",
+   "AAK": {
+    "vlera": "+40% (pozita e pagave)",
+    "vendi": "f. 37"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Pagat",
+   "parametri": "Policia dhe FSK",
+   "AAK": {
+    "vlera": "+45%",
+    "vendi": "f. 37"
+   },
+   "PDK": null
+  },
+  {
+   "sektori": "Pensionet",
+   "parametri": "Pensioni i pleqërisë",
+   "AAK": {
+    "vlera": "nga 120 € në 250 €; të gjitha pensionet +50% në 2026",
+    "vendi": "f. 29, 30"
+   },
+   "PDK": {
+    "vlera": "minimumi 250 €; rritje 50%",
+    "vendi": "§2.2"
+   }
+  },
+  {
+   "sektori": "Pensionet",
+   "parametri": "Shtesa për fëmijë / familje",
+   "AAK": {
+    "vlera": "300 €/muaj për familje pa të punësuar",
+    "vendi": "f. 33"
+   },
+   "PDK": {
+    "vlera": "50 €/muaj për çdo fëmijë deri 16 vjeç",
+    "vendi": "§2.3"
+   }
+  },
+  {
+   "sektori": "Taksat",
+   "parametri": "Tatimi mbi të ardhurat personale",
+   "AAK": {
+    "vlera": "0% deri në pagën minimale; 8% për 500–1,000 €; 10% mbi 1,000 €",
+    "vendi": "f. 34"
+   },
+   "PDK": {
+    "vlera": "0% deri 400 €; 8% për 400–800 €; 10% mbi 800 €",
+    "vendi": "§1.1"
+   }
+  },
+  {
+   "sektori": "Taksat",
+   "parametri": "Tatimi mbi fitimin",
+   "AAK": {
+    "vlera": "lirim 3–5 vjet për investitorë strategjikë e prodhues",
+    "vendi": "f. 34, 37"
+   },
+   "PDK": {
+    "vlera": "biznese me qarkullim deri 10,000 € të liruara",
+    "vendi": "§1.3"
+   }
+  },
+  {
+   "sektori": "Taksat",
+   "parametri": "TVSH për ushqimet bazë",
+   "AAK": {
+    "vlera": "lirim nga TVSH (pa normë të specifikuar)",
+    "vendi": "f. 35"
+   },
+   "PDK": {
+    "vlera": "0% për shportën bazë",
+    "vendi": "§1.2"
+   }
+  },
+  {
+   "sektori": "Taksat",
+   "parametri": "TVSH për energjinë elektrike",
+   "AAK": {
+    "vlera": "6% për familjet",
+    "vendi": "f. 41"
+   },
+   "PDK": {
+    "vlera": "0% (heqje)",
+    "vendi": "§3.1"
+   }
+  },
+  {
+   "sektori": "Shëndetësia",
+   "parametri": "Sigurimi shëndetësor",
+   "AAK": {
+    "vlera": "kontribut 1.5%–2.5%; miratim urgjent i ligjit",
+    "vendi": "f. 37, 6"
+   },
+   "PDK": {
+    "vlera": "zbatim i plotë i sistemit (pa shifra)",
+    "vendi": "§6.1"
+   }
+  },
+  {
+   "sektori": "Shëndetësia",
+   "parametri": "Spitalet dhe barnat",
+   "AAK": null,
+   "PDK": {
+    "vlera": "Spitali Rajonal i Prishtinës; barna falas për sëmundje kronike",
+    "vendi": "§6.2, 6.3"
+   }
+  },
+  {
+   "sektori": "Arsimi",
+   "parametri": "Bursat për studentë",
+   "AAK": null,
+   "PDK": {
+    "vlera": "fond 30 mln €/vit",
+    "vendi": "§7.9"
+   }
+  },
+  {
+   "sektori": "Arsimi",
+   "parametri": "Çerdhet dhe kopshtet",
+   "AAK": null,
+   "PDK": {
+    "vlera": "ndërtim i të rejave, sidomos në zona pa shërbime (pa numër)",
+    "vendi": "§7.1"
+   }
+  },
+  {
+   "sektori": "Energjia",
+   "parametri": "Termocentrali i ri",
+   "AAK": {
+    "vlera": "deri 500 MW",
+    "vendi": "f. 41"
+   },
+   "PDK": {
+    "vlera": "rreth 500 MW (Kosova e Re)",
+    "vendi": "§3.3"
+   }
+  },
+  {
+   "sektori": "Energjia",
+   "parametri": "Kosova A dhe Kosova B",
+   "AAK": {
+    "vlera": "dekompozim i Kosovës A",
+    "vendi": "f. 50"
+   },
+   "PDK": {
+    "vlera": "Kosova B rinovohet për të paktën 25 vjet; Kosova A nuk përmendet",
+    "vendi": "§3.5"
+   }
+  },
+  {
+   "sektori": "Energjia",
+   "parametri": "Energjia e ripërtëritshme",
+   "AAK": {
+    "vlera": "7 qendra ngrohjeje me biomasë",
+    "vendi": "f. 41"
+   },
+   "PDK": {
+    "vlera": "subvencione për panele diellore 30–50%",
+    "vendi": "pas §3.8"
+   }
+  },
+  {
+   "sektori": "Politika e jashtme",
+   "parametri": "Anëtarësimi në NATO",
+   "AAK": {
+    "vlera": "anëtarësim i shpejtë e direkt",
+    "vendi": "f. 4, 5"
+   },
+   "PDK": {
+    "vlera": "anëtarësim në Partneritetin për Paqe",
+    "vendi": "§10.3"
+   }
+  },
+  {
+   "sektori": "Politika e jashtme",
+   "parametri": "Rruga drejt BE-së",
+   "AAK": {
+    "vlera": "heqja e sanksioneve brenda disa muajve; aplikimi i njohur brenda një viti",
+    "vendi": "f. 16"
+   },
+   "PDK": {
+    "vlera": "statusi i vendit kandidat (pa datë)",
+    "vendi": "§10.7"
+   }
+  },
+  {
+   "sektori": "Politika e jashtme",
+   "parametri": "Dialogu me Serbinë",
+   "AAK": {
+    "vlera": "njohje reciproke",
+    "vendi": "f. 6"
+   },
+   "PDK": {
+    "vlera": "dialog i koordinuar me SHBA-në dhe BE-në",
+    "vendi": "§10.5"
+   }
+  },
+  {
+   "sektori": "Politika e jashtme",
+   "parametri": "Buxheti i mbrojtjes",
+   "AAK": {
+    "vlera": "4% e PBB-së (~500 mln € në 2026)",
+    "vendi": "f. 11"
+   },
+   "PDK": null
+  }
+ ]
+}

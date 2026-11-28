@@ -1,0 +1,123 @@
+{
+ "pershkrim": "Regjistri i të gjitha dokumenteve burimore të gjetura. Mjedisi nuk lejon shkarkim të skedarëve; ruhet adresa, statusi i leximit dhe ku është përdorur secili. Teksti i nxjerrë është në skedarët e të dhënave.",
+ "azhurnuar": "2026-11-28",
+ "dokumentet": [
+  {
+   "id": "dokument_aak_2026",
+   "burimi": "AAK",
+   "titulli": "Programi Zgjedhor 2026-2029 (129 faqe)",
+   "url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf",
+   "viti": "2026",
+   "statusi_leximit": "lexuar 100,000 nga 120,285 karaktere; pjesa e fundit pa lexuar",
+   "perdorur_ne": "data/programet-partive.json, data/propozimet-partive.json"
+  },
+  {
+   "id": "dokument_aak_2025",
+   "burimi": "AAK",
+   "titulli": "Programi Zgjedhor 2025-2029 (i vjetër)",
+   "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
+   "viti": "2025",
+   "statusi_leximit": "lexuar 100,000 nga 128,915 karaktere",
+   "perdorur_ne": "vetëm krahasim; nuk përdoret"
+  },
+  {
+   "id": "dokument_pdk_2025",
+   "burimi": "PDK",
+   "titulli": "Programi Elektoral 2025 (zgjedhjet 28.12.2025)",
+   "url": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf",
+   "viti": "2025",
+   "statusi_leximit": "lexuar; pa numra faqesh",
+   "perdorur_ne": "data/programet-partive.json, data/propozimet-partive.json"
+  },
+  {
+   "id": "dokument_pdk_2026",
+   "burimi": "PDK",
+   "titulli": "Programi 2026 'Stop Krizës' (faqe në pdk.info)",
+   "url": "https://pdk.info/library-content/pdk-programi-2026",
+   "viti": "2026",
+   "statusi_leximit": "NUK u hap nga mjedisi",
+   "perdorur_ne": "duhet lexuar"
+  },
+  {
+   "id": "dokument_ldk_2026",
+   "burimi": "LDK",
+   "titulli": "113 zotimet e LDK (broshurë)",
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "viti": "2026",
+   "statusi_leximit": "PDF vetëm imazh, pa tekst",
+   "perdorur_ne": "duhet OCR"
+  },
+  {
+   "id": "dokument_ldk_2024",
+   "burimi": "LDK",
+   "titulli": "Programi Politik, botimi i tretë",
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "viti": "2024",
+   "statusi_leximit": "gjetur, nuk është lexuar",
+   "perdorur_ne": "opsional"
+  },
+  {
+   "id": "dokument_ke_2026",
+   "burimi": "KE",
+   "titulli": "Raporti për Kosovën 2026 (SWD(2026) 692)",
+   "url": "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf",
+   "viti": "2026",
+   "statusi_leximit": "lexuar në 4 pjesë",
+   "perdorur_ne": "data/auditimi-2026-11.json; RZ në index.html (11 aktivitete)"
+  },
+  {
+   "id": "dokument_oecd_pisa_2025",
+   "burimi": "OECD",
+   "titulli": "PISA 2025 Results Vol. I",
+   "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+   "viti": "2026",
+   "statusi_leximit": "lexuar pjesërisht",
+   "perdorur_ne": "data/verifikime-pasqyra-qytetare.json"
+  },
+  {
+   "id": "dokument_gap_2025",
+   "burimi": "GAP",
+   "titulli": "Indeksi i transparencës buxhetore komunale 2025",
+   "url": "https://www.institutigap.org/documents/65143_indeksi_transparences_2025(eng).pdf",
+   "viti": "2026",
+   "statusi_leximit": "lexuar",
+   "perdorur_ne": "data/verifikime-pasqyra-qytetare.json"
+  },
+  {
+   "id": "dokument_bb_rer29",
+   "burimi": "Banka Botërore",
+   "titulli": "RER nr. 29 Kosovë (pranverë 2026)",
+   "url": "https://thedocs.worldbank.org/en/doc/f0903e54371124d00b51069d6dae5f94-0080012026/original/WB29-FC-EN-02-KOS.pdf",
+   "viti": "2026",
+   "statusi_leximit": "lexuar",
+   "perdorur_ne": "data/verifikime-pasqyra-qytetare.json"
+  },
+  {
+   "id": "dokument_zka_orthopedia",
+   "burimi": "ZKA",
+   "titulli": "Efikasiteti i QKUK në ndërtimin e Klinikës së Ortopedisë",
+   "url": "https://zka-rks.org/cms/ReportFiles/2025_45724005-32b3-4b5d-b35d-232ce7464517.pdf",
+   "viti": "2025",
+   "statusi_leximit": "lexuar; ende pa lidhur me aktivitet",
+   "perdorur_ne": "kandidat për RZ"
+  },
+  {
+   "id": "dokument_zka_mpg",
+   "burimi": "ZKA",
+   "titulli": "Funksionimi i Grantit për Performancë Komunale 2021",
+   "url": "https://zka-rks.org/cms/ReportFiles/2023_507ea4f9-4a24-40c1-a59e-ae8d1a22749f.pdf",
+   "viti": "2023",
+   "statusi_leximit": "lexuar",
+   "perdorur_ne": "kandidat për RZ (MAPL)"
+  },
+  {
+   "id": "dokument_oecd_pisa_note",
+   "burimi": "OECD",
+   "titulli": "PISA 2025 shënim për Kosovën",
+   "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/kosovo_7d284f95-en.html",
+   "viti": "2026",
+   "statusi_leximit": "nuk u hap",
+   "perdorur_ne": "duhet PDF"
+  }
+ ]
+}
