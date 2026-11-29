@@ -1,15 +1,15 @@
 # Afatet e lansimit (azhurnuar 29.11.2026)
 
-Ngrirja e veçorive: **1 dhjetor**. Lansimi publik: **15 dhjetor**.
+Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pronarit 29.11). Lansimi publik: **15 dhjetor**.
 
-## Deri më 1 dhjetor
+## Deri më 8 dhjetor
 - [x] Realizimi: 50 aktivitete të verifikuara (objektivi 40+ u arrit 29.11). Rregull: për secilin kontrollohet edhe faqja e ministrisë dhe e Qeverisë; mkrs-ks.org dhe masht/mash.rks-gov.net nuk hapen nga ky mjedis
 - [x] Statistika anonime e pyetësorëve: Supabase aktiv (projekti "monitori"), faqja admin.html; mbetet testi i vërtetë nga telefoni (ti)
 - [ ] Testi me 2 persona: dërgimi dhe mbledhja e feedback-ut (ti)
 - [ ] LDK: indeksimi i programit (duhet PDF me tekst ose OCR)
 - [ ] Kalimi i të dhënave të ngulitura (RZ, PKZH, KM) në data/*.json (programet e partive janë bërë)
 
-## 2–14 dhjetor (vetëm rregullime, pa veçori të reja)
+## 9–14 dhjetor (vetëm rregullime, pa veçori të reja)
 - [ ] Faqet e metodologjisë dhe "Si e vlerësojmë realizimin"
 - [ ] Emaili për korrigjime (vendos ti)
 - [ ] Emri i platformës dhe autori/ABOUT_BY (vendos ti)
