@@ -30,12 +30,17 @@
   },
   {
    "tregues": "MAPL performanca komunale 2025 (43.46%)",
-   "statusi": "PA VERIFIKUAR",
-   "shenim": "Faqja e MAPL nuk u hap; faqja Wix ka vetë kontradikta (41.8% vs 65.5% për 2024)"
+   "statusi": "VERIFIKUAR (me mospërputhje në raport)",
+   "shenim": "Faqja Wix kishte kontradikta (41.8% vs 65.5% për 2024); shifra zyrtare për 2025 është 43.46%. Përdore me shënimin e mospërputhjes.",
+   "vlera": "Mesatarja 2025 = 43.46% (16 fusha, 89 tregues, 38 komuna); 2024 = 65.5% (Tabela 1, f. 8). Raporti thotë një herë rënie prej 22.13 (f. 10) dhe një herë 13.6% (përmbledhja, f. 6); 22.13 përputhet vetëm si pikë përqindjeje.",
+   "burimi": "MAPL, Raporti i performancës së komunave janar-dhjetor 2025: https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
   },
   {
    "tregues": "ZKA opinione të modifikuara 2024 (31/38, 35/38)",
-   "statusi": "PA VERIFIKUAR"
+   "statusi": "ZËVENDËSUAR ME SHIFRA ZYRTARE",
+   "vlera": "Sezoni 2025/26 (ZKA, 26 qershor 2026): ministri 9 me opinion të modifikuar nga 14; komuna 33 të modifikuara nga 37 (4 pa modifikim); institucione të pavarura 8 nga 32; ndërmarrje publike 5 të modifikuara dhe 4 kundërta. Gjithsej nga 94 raporte: 55 të modifikuara, 4 kundërta, 35 pa modifikim.",
+   "burimi": "ZKA, njoftimi për rezultatet e sezonit 2025/2026: https://zka-rks.org/News/NewsArticle/7121",
+   "shenim": "Shifrat 31/38 dhe 35/38 nga Wix nuk përputhen me burimin zyrtar dhe nuk përdoren. ZKA ka vetë mospërputhje të vogla (konkluzionet e përputhshmërisë shumojnë 92, jo 94)."
   }
  ]
 }
