@@ -3006,6 +3006,48 @@ var MPDB = {
   }
 };
 document.addEventListener("click", function (e) { var b = e.target.closest("[data-db]"); if (!b) return; if (b.dataset.db === "save") MPDB.save(); else { MPDB.clear(); b.closest(".br-n").querySelector("b").textContent = "0"; } });
+/* Statistika anonime (opsionale): aktivizohet vetëm kur MPCLOUD ka url+key (shih docs/supabase-setup.sql). Dërgohen vetëm numëratorë. */
+var MPCLOUD = { url: "", key: "" };
+var MPCL = {
+  on: function () { return !!(MPCLOUD.url && MPCLOUD.key); },
+  rpc: function (fn, body) {
+    return fetch(MPCLOUD.url.replace(/\/$/, "") + "/rest/v1/rpc/" + fn, { method: "POST", headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify(body || {}) }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { return t ? JSON.parse(t) : null; });
+  },
+  sent: function (t) { try { return localStorage.getItem("mp-sent-" + t) === "1"; } catch (e) { return false; } },
+  card: function (t) {
+    if (!this.on()) return "";
+    return '<div class="pr-card" id="cl-' + t + '" style="margin-top:12px"><h3 style="margin:0 0 6px">Si u përgjigjën të tjerët</h3><div id="cl-ch-' + t + '"><span class="br-n">Duke ngarkuar…</span></div>' +
+      (this.sent(t) ? '<p class="br-n" style="margin:8px 0 0">Faleminderit, përgjigjet e tua u numëruan.</p>' :
+      '<p class="br-n" style="margin:10px 0 6px">Dërgo përgjigjet anonimisht: shtohen vetëm numra (p.sh. +1 te «Shëndetësia: shumë e rëndësishme»), pa emër, pa IP, pa lidhje mes përgjigjeve.</p><label style="font-size:14px"><input type="checkbox" id="cl-ok-' + t + '"> Pranoj dërgimin anonim</label> <button type="button" class="shr-btn" data-cl="' + t + '" id="cl-go-' + t + '" disabled>Dërgo</button>') + '</div>';
+  },
+  chart: function (t) {
+    var el = $("cl-ch-" + t); if (!el) return;
+    this.rpc(t === "prio" ? "get_prio" : "get_km").then(function (rows) {
+      rows = rows || [];
+      var by = {}, N = 0;
+      rows.forEach(function (r) { var k = r.fusha || r.ceshtja, a = r.w !== undefined ? r.w : r.pergjigjja; (by[k] = by[k] || {})[a] = r.n; });
+      var tot = function (o) { return Object.keys(o).reduce(function (s, k) { return s + o[k]; }, 0); };
+      Object.keys(by).forEach(function (k) { N = Math.max(N, tot(by[k])); });
+      if (N < 30) { el.innerHTML = '<span class="br-n">Ende pak përgjigje (' + N + '). Rezultati shfaqet kur të ketë të paktën 30.</span>'; return; }
+      var list = Object.keys(by).map(function (k) {
+        var hi = t === "prio" ? (by[k][2] || 0) : (by[k]["Pajtohem"] || 0);
+        return { k: k, p: Math.round(hi / tot(by[k]) * 100) };
+      }).sort(function (a, b) { return b.p - a.p; });
+      var nm = function (k) { if (t === "prio") return MINK[k] ? MINK[k][2] : k; var q = KM.filter(function (x) { return x[0] === k; })[0]; return q ? q[1] + " " + q[2] : k; };
+      el.innerHTML = '<p class="br-n" style="margin:0 0 8px">' + (t === "prio" ? "Pjesa që e quajti fushën «shumë të rëndësishme»" : "Pjesa që u pajtua me pohimin") + ' · ' + N + ' përgjigje. Shembull i vetë-zgjedhur, jo përfaqësues i popullsisë.</p>' +
+        list.map(function (x) { return '<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:13px"><span>' + esc(nm(x.k)) + '</span><b>' + x.p + '%</b></div><div style="height:10px;border-radius:99px;background:var(--track,#e3e8f2);overflow:hidden"><i style="display:block;height:100%;width:' + x.p + '%;background:var(--brand,#1f4e9c)"></i></div></div>'; }).join("");
+    }).catch(function () { el.innerHTML = '<span class="br-n">Rezultatet s’u ngarkuan tani.</span>'; });
+  },
+  send: function (t) {
+    var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KM.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
+    return this.rpc(t === "prio" ? "inc_prio" : "inc_km", { p: body }).then(function () { try { localStorage.setItem("mp-sent-" + t, "1"); } catch (e) {} });
+  }
+};
+document.addEventListener("change", function (e) { var c = e.target.closest("[id^=cl-ok-]"); if (c) $("cl-go-" + c.id.slice(6)).disabled = !c.checked; });
+document.addEventListener("click", function (e) {
+  var b = e.target.closest("[data-cl]"); if (!b) return; var t = b.dataset.cl; b.disabled = true;
+  MPCL.send(t).then(function () { var c = $("cl-" + t); c.outerHTML = MPCL.card(t); MPCL.chart(t); }).catch(function () { b.disabled = false; b.textContent = "S’u dërgua, provo përsëri"; });
+});
 var PRSAVED = false, KMSAVED = false;
 function drawPrio() {
   if (PRI >= PRIO.length) { drawPrioRes(); return; }
@@ -3026,7 +3068,8 @@ function drawPrioRes() {
   r.innerHTML = (avg !== null ? '<div class="pr-sum"><span class="pr-step">Në fushat tua më të rëndësishme, plani u realizua mesatarisht</span><b>' + avg + '%</b><span class="pr-step">' + esc(verdict(avg)[1]) + ' · plani 2021-2025</span></div>' : '') + '<h3 class="pr-hd">Fushat e tua, sipas rëndësisë</h3><div class="pr-list">' + rows.map(function (x) {
     var v = x.p === null ? ["todo", "Pa përqindje"] : verdict(x.p);
     return '<button type="button" class="pr-row" data-k="' + x.q[2] + '"><span class="e" aria-hidden="true">' + x.q[0] + '</span><span><b>' + esc(m[x.q[2]] ? m[x.q[2]][2] : x.q[2]) + '</b><small>' + (x.w === 2 ? "Shumë e rëndësishme" : "Pak e rëndësishme") + ' · ' + esc(v[1]) + '</small></span><span class="pr-pct" style="color:var(--' + v[0] + '-fill)">' + (x.p === null ? "–" : x.v) + '</span></button>';
-  }).join("") + '</div><div class="ab-go" style="margin-top:12px"><button type="button" class="shr-btn" id="prre">Provo përsëri</button></div><p class="br-n" style="margin-top:8px">Prek një fushë për të parë detajet e ministrisë. Rezultati është vetëm për të orientuar; nuk është këshillë për votim.</p>' + MPDB.bar();
+  }).join("") + '</div><div class="ab-go" style="margin-top:12px"><button type="button" class="shr-btn" id="prre">Provo përsëri</button></div><p class="br-n" style="margin-top:8px">Prek një fushë për të parë detajet e ministrisë. Rezultati është vetëm për të orientuar; nuk është këshillë për votim.</p>' + MPCL.card('prio') + MPDB.bar();
+  MPCL.chart('prio');
 }
 document.getElementById("priowrap").addEventListener("click", function (e) {
   var a = e.target.closest("[data-a]"), k = e.target.closest("[data-k]"), re = e.target.closest("#prre");
@@ -3110,7 +3153,8 @@ function drawKmRes() {
       else if (d[0] === "po" && a === "Nuk pajtohem") mt = '<em class="km-m km-m2">Ndryshon nga përgjigjja jote</em>';
       return '<div class="km-p km-' + bd[1] + '"><b>' + pt[0] + '<small>' + esc(pt[3]) + '</small><em class="km-b">' + bd[0] + '</em></b>' + mt + '<span>' + esc(d[1]) + '</span><i>' + (d[2] ? esc(d[2]) + ' · ' : '') + '<a href="' + esc(src[1]) + '" target="_blank" rel="noopener">Burimi</a></i></div>';
     }).join("") + '</div>';
-  }).join("") + '<div class="ab-go"><button type="button" class="shr-btn" id="kmcp">Kopjo orientimin tim</button> <button type="button" class="shr-btn" id="kmre">Fillo përsëri</button></div>' + MPDB.bar();
+  }).join("") + '<div class="ab-go"><button type="button" class="shr-btn" id="kmcp">Kopjo orientimin tim</button> <button type="button" class="shr-btn" id="kmre">Fillo përsëri</button></div>' + MPCL.card('km') + MPDB.bar();
+  MPCL.chart('km');
 }
 function kmText() {
   var d = document.createElement("div"); d.innerHTML = kmOrient();
