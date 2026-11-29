@@ -1010,8 +1010,8 @@
 {
 "rruga": "Prices/Producer Price Index/PPI01new.px",
 "id": "PPI01new.px",
-"titulli": "Ndryshimet e indeksit t çmimeve të prodhimit (2021=100), 2021TM1 - 2026TM2",
-"perditesuar": "2026-08-24T14:01:42"
+"titulli": "Ndryshimet e indeksit t çmimeve të prodhimit (2021=100), 2021TM1 - 2026TM3",
+"perditesuar": "2026-11-26T14:44:20"
 },
 {
 "rruga": "Prices/Producer Price Index/PPI02.px",
@@ -1022,8 +1022,8 @@
 {
 "rruga": "Prices/Producer Price Index/PPI02new.px",
 "id": "PPI02new.px",
-"titulli": "Peshat, indeksi i çmimeve të prodhimit (2021=100) ndryshimet, 2020TM4 - 2026TM2",
-"perditesuar": "2026-08-24T14:09:11"
+"titulli": "Peshat, indeksi i çmimeve të prodhimit (2021=100) ndryshimet, 2020TM4 - 2026TM3",
+"perditesuar": "2026-11-26T14:49:44"
 },
 {
 "rruga": "Prices/Indeksi i Çmimeve të Pronës Banesore/IPBN01.px",

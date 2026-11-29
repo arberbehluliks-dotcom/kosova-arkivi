@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 27 Nov 2026 08:58:47 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sun, 29 Nov 2026 21:20:40 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -353,9 +353,9 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 27 
  
   .rll-youtube-player, [data-lazy-src]{display:none !important;}      
  
- #menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-53bea6d7-29ea-47c0-9dbc-dcaed3304095: url('https://kryeministri.rks-gov.net/wp-content/plugins/wpml-cms-nav/res/img/cms-nav-dark-s.gif');} 
+ #menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-3eb7732b-fdd1-4db7-93ae-2ba33261514f: url('https://kryeministri.rks-gov.net/wp-content/plugins/wpml-cms-nav/res/img/cms-nav-dark-s.gif');} 
  
- const rocket_pairs = [{"selector":"#menu-wrap a.trigger","style":"#menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-53bea6d7-29ea-47c0-9dbc-dcaed3304095: url('https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif');}","hash":"53bea6d7-29ea-47c0-9dbc-dcaed3304095","url":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif"}]; const rocket_excluded_pairs = [];   
+ const rocket_pairs = [{"selector":"#menu-wrap a.trigger","style":"#menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-3eb7732b-fdd1-4db7-93ae-2ba33261514f: url('https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif');}","hash":"3eb7732b-fdd1-4db7-93ae-2ba33261514f","url":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif"}]; const rocket_excluded_pairs = [];   
  
 
  
@@ -1100,6 +1100,34 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 27 
             				 
 			           
          
+            Rregullore (ZKM) Nr.18/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Agjencinë e Kosovës për Forenzikë         
+         
+            27/11/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Vendimet e mbledhjes së 14-të të Qeverisë         
+         
+            25/11/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
             TË ARRITURAT KRYESORE TË QEVERISË KURTI 2 2021 2026 &#8211; Bilanci i mandatit qeverisës dhe konsolidimi i shtetit demokratik         
          
             25/11/2026         
@@ -1227,34 +1255,6 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 27 
 			           
          
             Koncept Dokument për identifikimin elektronik, shërbimet e besuara dhe kuletën e identitetit digjital         
-         
-            17/11/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Raporti i Vlerësimit Ex-post për Ligjin nr. 04/L-064 për Agjencinë e Kosovës për Forenzikë         
-         
-            17/11/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Projektligji për Ndryshimin dhe Plotësimin e Ligjit nr. 03/L-216 mbi Themelimin e Sistemit për Sigurimin e Depozitave për Institucionet Financiare në Kosovë, Ndryshuar dhe Plotësuar me Ligjin nr. 04/L-133         
          
             17/11/2026         
      
@@ -1866,7 +1866,7 @@ jQuery.uiBackCompat = true;
  
   
  
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.3.5","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"e6d96702a3","atomicFormsSendForm":"d2053c6bf1"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_laptop"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":104014,"title":"Dokumente%20-%20Kryeministri","excerpt":"","featuredImage":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads\/2015\/08\/default-image-1-1024x492.png"}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.3.5","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"152c51fbd0","atomicFormsSendForm":"350e60979a"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_laptop"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":104014,"title":"Dokumente%20-%20Kryeministri","excerpt":"","featuredImage":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads\/2015\/08\/default-image-1-1024x492.png"}};
 //# sourceURL=elementor-frontend-js-before
  
   
@@ -1882,7 +1882,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
  
  
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","nonce":"76af225791","urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/kryeministri.rks-gov.net\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"sq","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","nonce":"a50592f0ac","urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/kryeministri.rks-gov.net\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"sq","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
 //# sourceURL=elementor-pro-frontend-js-before
  
   
@@ -1952,6 +1952,12 @@ Lajme => https://kryeministri.rks-gov.net/lajme/
 Dokumente => https://kryeministri.rks-gov.net/dokumente/
 Konkurset => https://kryeministri.rks-gov.net/konkurset/
 Kontakti => https://kryeministri.rks-gov.net/kontakti-2/
+Rregullore (ZKM) Nr.18/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Agjencinë e Kosovës për Forenzikë         
+         
+            27/11/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR-18-2026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-NE-AGJENCINE-E-KOSOVES-PER-FORENZIKE.pdf
+Vendimet e mbledhjes së 14-të të Qeverisë         
+         
+            25/11/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-14-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
 TË ARRITURAT KRYESORE TË QEVERISË KURTI 2 2021 2026 &#8211; Bilanci i mandatit qeverisës dhe konsolidimi i shtetit demokratik         
          
             25/11/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Te-arriturat-kryesore-te-Qeverise-Kurti-2-.pdf
@@ -1982,12 +1988,6 @@ Rregullore (ZKM) Nr. 17/2026 për Organizimin e Brendshëm dhe Sistematizimin e 
 Koncept Dokument për identifikimin elektronik, shërbimet e besuara dhe kuletën e identitetit digjital         
          
             17/11/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimi_dhe_Koncept-dokumenti_shqip-.pdf
-Raporti i Vlerësimit Ex-post për Ligjin nr. 04/L-064 për Agjencinë e Kosovës për Forenzikë         
-         
-            17/11/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RAPORTI-I-VLERESIMIT-EX-POST-PER-LIGJIN-NR.-04L-064-PER-AGJENCINE-E-KOSOVES-PER-FORENZIKE.pdf
-Projektligji për Ndryshimin dhe Plotësimin e Ligjit nr. 03/L-216 mbi Themelimin e Sistemit për Sigurimin e Depozitave për Institucionet Financiare në Kosovë, Ndryshuar dhe Plotësuar me Ligjin nr. 04/L-133         
-         
-            17/11/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Projektligjit-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-nr.-03L-216-mbi-Themelimin-e-Sistemit-per-Sigurimin-e-Depozitave.pdf
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
 345 => https://kryeministri.rks-gov.net/dokumente/page/345/
 346 => https://kryeministri.rks-gov.net/dokumente/page/346/

@@ -2464,5 +2464,23 @@
   "kind": "korrigjim",
   "target": "punesimi-3 / 2025",
   "summary": "Vlera 10.9% e papunësisë për 2025 u shënua e kontestuar: BQK e jep 2025 si n/a; vlera e fundit e verifikuar është 10.8% për 2024."
+ },
+ {
+  "ts": "2026-11-29",
+  "kind": "periudhë e re",
+  "target": "ppi-0",
+  "summary": "T3 2026: None -> 126.8"
+ },
+ {
+  "ts": "2026-11-29",
+  "kind": "periudhë e re",
+  "target": "ppi-1",
+  "summary": "T3 2026: None -> 1.2"
+ },
+ {
+  "ts": "2026-11-29",
+  "kind": "periudhë e re",
+  "target": "ppi-2",
+  "summary": "T3 2026: None -> 5.9"
  }
 ]

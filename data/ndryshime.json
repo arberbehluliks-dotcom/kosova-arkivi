@@ -1,6 +1,52 @@
 {
- "data": "2026-11-26",
- "ndryshime": [],
+ "data": "2026-11-29",
+ "ndryshime": [
+  {
+   "lloji": "periudhë e re",
+   "seri": "ppi-0",
+   "periudha": "T3 2026",
+   "e_vjetra": null,
+   "e_reja": 126.8,
+   "data": "2026-11-29",
+   "seq": 1,
+   "shqyrtim": false,
+   "burimi_emri": "ASK, Indeksi i Çmimeve të Prodhimit (PxWeb)",
+   "metodologjia": "ASK, indeks me bazë 2021=100; ndryshimet tremujore dhe vjetore siç i publikon ASK",
+   "publikuar": null,
+   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Producer%20Price%20Index/PPI01new.px",
+   "hash": "px-2026-11-29"
+  },
+  {
+   "lloji": "periudhë e re",
+   "seri": "ppi-1",
+   "periudha": "T3 2026",
+   "e_vjetra": null,
+   "e_reja": 1.2,
+   "data": "2026-11-29",
+   "seq": 1,
+   "shqyrtim": false,
+   "burimi_emri": "ASK, Indeksi i Çmimeve të Prodhimit (PxWeb)",
+   "metodologjia": "ASK, indeks me bazë 2021=100; ndryshimet tremujore dhe vjetore siç i publikon ASK",
+   "publikuar": null,
+   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Producer%20Price%20Index/PPI01new.px",
+   "hash": "px-2026-11-29"
+  },
+  {
+   "lloji": "periudhë e re",
+   "seri": "ppi-2",
+   "periudha": "T3 2026",
+   "e_vjetra": null,
+   "e_reja": 5.9,
+   "data": "2026-11-29",
+   "seq": 1,
+   "shqyrtim": false,
+   "burimi_emri": "ASK, Indeksi i Çmimeve të Prodhimit (PxWeb)",
+   "metodologjia": "ASK, indeks me bazë 2021=100; ndryshimet tremujore dhe vjetore siç i publikon ASK",
+   "publikuar": null,
+   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Producer%20Price%20Index/PPI01new.px",
+   "hash": "px-2026-11-29"
+  }
+ ],
  "prova": [],
  "perputhen": [
   {
