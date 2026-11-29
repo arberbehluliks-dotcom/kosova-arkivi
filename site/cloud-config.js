@@ -1,3 +1,1 @@
-// Konfigurimi i statistikës anonime (Supabase). Çelësi "anon" është publik nga natyra; nuk jep akses te tabelat.
-// Plotësohet pasi të krijohet projekti (shih docs/supabase-setup.sql).
-window.MPCLOUD = { url: "", key: "" };
+window.MPCLOUD = { url: "https://chhmoyqhhcvqudaewnjw.supabase.co", key: "sb_publishable_3sLFrhjiSZ0kj62FwlHs2Q_JzlRSnyu" };
