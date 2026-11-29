@@ -2990,6 +2990,23 @@ document.getElementById("abpro").addEventListener("click", function (e) {
 function drawAboutSrc() { $("absrc").innerHTML = Object.keys(PS).map(function (k) { return "<li>" + psrc(k) + "</li>"; }).join(""); }
 var PRIO = [["🏥", "Mesnatë. Dikush në familje ka nevojë urgjente për mjek. A je i sigurt se sistemi do të ndihmojë?", "msh", ["Jo, kjo më frikëson", "Mezi, por shpresoj", "Po, jam i qetë"]], ["🎓", "Një fëmijë që e do nis shkollën nesër. A beson se do të mësojë sa duhet?", "mashti", ["Më shqetëson shumë", "Disi dyshoj", "Jam i sigurt"]], ["💼", "Ditën 25 të muajit. A të mjafton paga ose pensioni deri në fund?", "mfpt", ["Rrallë, jam në vështirësi", "Për pak", "Pothuajse gjithmonë"]], ["⚡", "Dimër. Fiket drita për tre orë. Sa të prek kjo?", "me", ["Shumë, më ndodh shpesh", "Më prish punë", "Pak ose aspak"]], ["🛣️", "Rruga për në punë ose në shkollë: sa kohë ose nerva humb çdo ditë?", "mmphi", ["Shumë, është e lodhshme", "Ca", "Aspak"]], ["🛡️", "Kthehesh vonë natën, vetëm. Si ndihesh?", "mpb", ["I pasigurt", "Varet nga vendi", "I sigurt"]], ["⚖️", "Të bëhet një padrejtësi. A beson se do ta gjesh drejtësinë shpejt?", "md", ["Jo, as nuk do të provoja", "Me vështirësi", "Po"]], ["🌾", "Në treg: a të godet çmimi i ushqimit dhe a dëshiron më shumë prodhim vendas?", "mbpzhr", ["Po, shumë", "Pak", "Jo"]], ["🏘️", "Problem në lagje (ujë, mbeturina, rrugë). A zgjidhet nga komuna?", "mapl", ["Rrallë, kjo më shqetëson", "Ndonjëherë", "Zakonisht po"]], ["🎭", "Ku shkojnë të rinjtë të krijojnë, sportojnë ose argëtohen në vendin tënd?", "mkrs", ["Pothuajse nuk ka ku", "Ca vende", "Ka mjaft"]]];
 var PRA = [], PRI = 0;
+/* Dosja ime: përgjigjet ruhen vetëm në pajisjen e përdoruesit (localStorage); nuk dërgohen askund. */
+var MPDB = {
+  K: "mp-db",
+  all: function () { try { var d = JSON.parse(localStorage.getItem(this.K) || "null"); if (d && d.v === 1 && d.sesionet) return d; } catch (e) {} return { v: 1, sesionet: [] }; },
+  add: function (tipi, pergjigjet) { var d = this.all(); d.sesionet.push({ koha: new Date().toISOString(), tipi: tipi, pergjigjet: pergjigjet }); try { localStorage.setItem(this.K, JSON.stringify(d)); } catch (e) {} return d.sesionet.length; },
+  clear: function () { try { localStorage.removeItem(this.K); } catch (e) {} },
+  save: function () {
+    var d = this.all(), b = new Blob([JSON.stringify({ burimi: "Monitori i Planit", pershkrim: "Përgjigjet e mia në pyetësorë. Ruhen vetëm në këtë pajisje.", sesionet: d.sesionet }, null, 1)], { type: "application/json" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "pergjigjet-e-mia.json"; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  },
+  bar: function () {
+    var n = this.all().sesionet.length;
+    return '<div class="br-n" style="margin-top:10px">Përgjigjet e tua ruhen vetëm në këtë pajisje (nuk dërgohen askund). Sesione të ruajtura: <b>' + n + '</b>. <button type="button" class="linkbtn" data-db="save">Shkarko si skedar</button> · <button type="button" class="linkbtn" data-db="clear">Fshi</button></div>';
+  }
+};
+document.addEventListener("click", function (e) { var b = e.target.closest("[data-db]"); if (!b) return; if (b.dataset.db === "save") MPDB.save(); else { MPDB.clear(); b.closest(".br-n").querySelector("b").textContent = "0"; } });
+var PRSAVED = false, KMSAVED = false;
 function drawPrio() {
   if (PRI >= PRIO.length) { drawPrioRes(); return; }
   $("prres").hidden = true; $("prq").hidden = false;
@@ -3000,6 +3017,7 @@ function drawPrio() {
 }
 function drawPrioRes() {
   $("prq").hidden = true; var r = $("prres"); r.hidden = false;
+  if (!PRSAVED) { PRSAVED = true; MPDB.add("prioritetet", PRIO.map(function (q, i) { var w = PRA[i] || 0; return { fusha: q[2], situata: q[1], pergjigjja: w === 0 ? "kalo" : q[3][2 - w] || null, rendesia: w === 0 ? "pa rëndësi" : w === 2 ? "shumë e rëndësishme" : "pak e rëndësishme" }; })); }
   var rows = PRIO.map(function (q, i) { var i2 = sectorInfo(q[2]); return { q: q, w: PRA[i] || 0, p: i2 && i2.p !== null ? i2.p : null, v: i2 ? i2.v : "" }; }).filter(function (x) { return x.w > 0; }).sort(function (a, b) { return b.w - a.w; });
   if (!rows.length) { r.innerHTML = '<div class="pr-card"><p class="pr-st">Nuk zgjodhe asnjë fushë të rëndësishme.</p><button type="button" class="br-go" id="prre">Provo përsëri</button></div>'; return; }
   var top = rows.filter(function (x) { return x.w === 2 && x.p !== null; }); if (!top.length) top = rows.filter(function (x) { return x.p !== null; });
@@ -3008,11 +3026,11 @@ function drawPrioRes() {
   r.innerHTML = (avg !== null ? '<div class="pr-sum"><span class="pr-step">Në fushat tua më të rëndësishme, plani u realizua mesatarisht</span><b>' + avg + '%</b><span class="pr-step">' + esc(verdict(avg)[1]) + ' · plani 2021-2025</span></div>' : '') + '<h3 class="pr-hd">Fushat e tua, sipas rëndësisë</h3><div class="pr-list">' + rows.map(function (x) {
     var v = x.p === null ? ["todo", "Pa përqindje"] : verdict(x.p);
     return '<button type="button" class="pr-row" data-k="' + x.q[2] + '"><span class="e" aria-hidden="true">' + x.q[0] + '</span><span><b>' + esc(m[x.q[2]] ? m[x.q[2]][2] : x.q[2]) + '</b><small>' + (x.w === 2 ? "Shumë e rëndësishme" : "Pak e rëndësishme") + ' · ' + esc(v[1]) + '</small></span><span class="pr-pct" style="color:var(--' + v[0] + '-fill)">' + (x.p === null ? "–" : x.v) + '</span></button>';
-  }).join("") + '</div><div class="ab-go" style="margin-top:12px"><button type="button" class="shr-btn" id="prre">Provo përsëri</button></div><p class="br-n" style="margin-top:8px">Prek një fushë për të parë detajet e ministrisë. Rezultati është vetëm për të orientuar; nuk është këshillë për votim.</p>';
+  }).join("") + '</div><div class="ab-go" style="margin-top:12px"><button type="button" class="shr-btn" id="prre">Provo përsëri</button></div><p class="br-n" style="margin-top:8px">Prek një fushë për të parë detajet e ministrisë. Rezultati është vetëm për të orientuar; nuk është këshillë për votim.</p>' + MPDB.bar();
 }
 document.getElementById("priowrap").addEventListener("click", function (e) {
   var a = e.target.closest("[data-a]"), k = e.target.closest("[data-k]"), re = e.target.closest("#prre");
-  if (re) { PRA = []; PRI = 0; drawPrio(); return; }
+  if (re) { PRA = []; PRI = 0; PRSAVED = false; drawPrio(); return; }
   if (a) { PRA[PRI] = a.dataset.a === "skip" ? 0 : +a.dataset.a; PRI++; drawPrio(); return; }
   if (k) { SEC = "all"; goMode("min"); setSector(k.dataset.k); }
 });
@@ -3080,6 +3098,7 @@ function kmMatrix() {
 }
 function drawKmRes() {
   $("kmq").hidden = true; var r = $("kmres"); r.hidden = false;
+  if (!KMSAVED) { KMSAVED = true; MPDB.add("krahasimi-partive", KM.map(function (q) { return { ceshtja: q[0], pohimi: q[2], pergjigjja: KMA[q[0]] || null }; })); }
   r.innerHTML = kmOrient() + kmMatrix() + KM.map(function (q) {
     var a = KMA[q[0]];
     var ex = KMP.filter(function (pt) { var d = q[3][pt[0]]; return d && d[0] !== "hesht"; }).length;
@@ -3091,7 +3110,7 @@ function drawKmRes() {
       else if (d[0] === "po" && a === "Nuk pajtohem") mt = '<em class="km-m km-m2">Ndryshon nga përgjigjja jote</em>';
       return '<div class="km-p km-' + bd[1] + '"><b>' + pt[0] + '<small>' + esc(pt[3]) + '</small><em class="km-b">' + bd[0] + '</em></b>' + mt + '<span>' + esc(d[1]) + '</span><i>' + (d[2] ? esc(d[2]) + ' · ' : '') + '<a href="' + esc(src[1]) + '" target="_blank" rel="noopener">Burimi</a></i></div>';
     }).join("") + '</div>';
-  }).join("") + '<div class="ab-go"><button type="button" class="shr-btn" id="kmcp">Kopjo orientimin tim</button> <button type="button" class="shr-btn" id="kmre">Fillo përsëri</button></div>';
+  }).join("") + '<div class="ab-go"><button type="button" class="shr-btn" id="kmcp">Kopjo orientimin tim</button> <button type="button" class="shr-btn" id="kmre">Fillo përsëri</button></div>' + MPDB.bar();
 }
 function kmText() {
   var d = document.createElement("div"); d.innerHTML = kmOrient();
@@ -3105,7 +3124,7 @@ document.getElementById("krahwrap").addEventListener("click", function (e) {
     try { navigator.clipboard.writeText(t).then(function () { b.textContent = "U kopjua"; }, function () { b.textContent = "Nuk u kopjua"; }); } catch (x) { b.textContent = "Nuk u kopjua"; }
     return;
   }
-  if (e.target.closest("#kmre")) { KMA = {}; KMI = 0; drawKm(); return; }
+  if (e.target.closest("#kmre")) { KMA = {}; KMI = 0; KMSAVED = false; drawKm(); return; }
   if (e.target.closest("[data-all]")) { KMI = KM.length; drawKm(); return; }
   var a = e.target.closest("[data-a]"); if (!a) return;
   if (a.dataset.a) KMA[KM[KMO[KMI]][0]] = a.dataset.a;
