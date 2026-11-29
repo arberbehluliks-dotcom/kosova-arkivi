@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pasqyra për administratorin</title>
+<script src="cloud-config.js"></script>
+<style>
+:root{--bg:#f3f6fc;--card:#fff;--fg:#14233f;--mut:#5b6b88;--line:#d9e0ee;--brand:#1f4e9c;--ok:#2e8b57;--mid:#e0a800;--no:#c8553d;--track:#e8edf6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1830;--card:#17233f;--fg:#e8eefb;--mut:#9fb0d0;--line:#2a3a5e;--brand:#6c9bff;--track:#233253;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif;padding:16px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+main{max-width:760px;margin:0 auto;display:grid;gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 8px}p{margin:4px 0;color:var(--mut)}
+input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);min-height:44px}
+button{background:var(--brand);color:#fff;border:0;font-weight:600;cursor:pointer}
+.r{margin:10px 0}.rh{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--track);margin-top:4px}.bar i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut)}.leg b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+</style></head><body><main>
+<div><h1>Pasqyra për administratorin</h1><p>Çfarë po zgjedhin qytetarët që e kanë ndarë përgjigjen anonimisht. Vetëm numëratorë, asnjë të dhënë individuale. Faqja nuk shfaqet te qytetarët.</p></div>
+<div class="c" id="login"><h2>Çelësi i administratorit</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="k" type="password" autocomplete="off" placeholder="Fjalëkalimi" style="flex:1 1 200px"><button id="go" type="button">Hap</button></div><p id="msg"></p></div>
+<div id="out" hidden>
+ <div class="c"><h2>Prioritetet e qytetarëve</h2><div class="leg"><span><b style="background:var(--ok)"></b>Shumë e rëndësishme</span><span><b style="background:var(--mid)"></b>Pak e rëndësishme</span><span><b style="background:var(--no)"></b>Pa rëndësi</span></div><p id="np"></p><div id="prio"></div></div>
+ <div class="c"><h2>Pohimet e partive: pajtimi i qytetarëve</h2><div class="leg"><span><b style="background:var(--ok)"></b>Pajtohem</span><span><b style="background:var(--mid)"></b>Neutral</span><span><b style="background:var(--no)"></b>Nuk pajtohem</span></div><p id="nk"></p><div id="km"></div></div>
+ <p>Shënim: kampion i vetë-zgjedhur, jo përfaqësues i popullsisë. Përdore si orientim, jo si sondazh.</p>
+</div>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},U=window.MPCLOUD||{},esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+var NAMES={mapl:"Pushteti lokal (MAPL)",mashti:"Arsimi",mbpzhr:"Bujqësia",md:"Mbrojtja",me:"Energjia dhe ekonomia",mfpt:"Financat, puna, transferet",mkrs:"Kultura, rinia, sporti",mmphi:"Mjedisi, infrastruktura",mpb:"Brendshme dhe administrata",msh:"Shëndetësia"};
+var KMN={};fetch("../data/pyetesori.json").then(function(r){return r.json()}).then(function(d){d.krahasimi_partive.forEach(function(q){KMN[q.id]=q.emoji+" "+q.pohimi})}).catch(function(){});
+function rpc(fn,k){return fetch(U.url.replace(/\/$/,"")+"/rest/v1/rpc/"+fn,{method:"POST",headers:{apikey:U.key,Authorization:"Bearer "+U.key,"Content-Type":"application/json"},body:JSON.stringify({kk:k})}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function group(rows,a,b){var g={};rows.forEach(function(r){(g[r[a]]=g[r[a]]||{})[r[b]]=r.n});return g}
+function bars(g,order,colors,name,sortKey){
+  var list=Object.keys(g).map(function(k){var t=order.reduce(function(s,o){return s+(g[k][o]||0)},0);return {k:k,t:t,v:g[k]}}).sort(function(a,b){return (b.v[sortKey]||0)/(b.t||1)-(a.v[sortKey]||0)/(a.t||1)});
+  return list.map(function(x){var pc=function(o){return Math.round((x.v[o]||0)/(x.t||1)*100)};
+    return '<div class="r"><div class="rh"><span>'+esc(name(x.k))+'</span><b>'+pc(sortKey)+'%</b></div><div class="bar" title="'+x.t+' përgjigje">'+order.map(function(o,i){return '<i style="width:'+pc(o)+'%;background:'+colors[i]+'"></i>'}).join("")+'</div></div>'}).join("")||"<p>Ende pa përgjigje.</p>";
+}
+$("go").onclick=function(){
+  if(!U.url||!U.key){$("msg").textContent="Konfigurimi (cloud-config.js) është ende bosh.";return}
+  var k=$("k").value;$("msg").textContent="Duke ngarkuar…";
+  Promise.all([rpc("get_prio",k),rpc("get_km",k)]).then(function(r){
+    var gp=group(r[0],"fusha","w"),gk=group(r[1],"ceshtja","pergjigjja"),mx=function(g){return Object.keys(g).reduce(function(m,k){return Math.max(m,Object.keys(g[k]).reduce(function(s,o){return s+g[k][o]},0))},0)};
+    $("np").textContent=mx(gp)+" përgjigje gjithsej";$("nk").textContent=mx(gk)+" përgjigje gjithsej";
+    $("prio").innerHTML=bars(gp,[2,1,0],["var(--ok)","var(--mid)","var(--no)"],function(k){return NAMES[k]||k},2);
+    $("km").innerHTML=bars(gk,["Pajtohem","Neutral","Nuk pajtohem"],["var(--ok)","var(--mid)","var(--no)"],function(k){return KMN[k]||k},"Pajtohem");
+    $("login").hidden=true;$("out").hidden=false;
+  }).catch(function(){$("msg").textContent="Çelësi i gabuar ose lidhja dështoi."});
+};
+</script></body></html>

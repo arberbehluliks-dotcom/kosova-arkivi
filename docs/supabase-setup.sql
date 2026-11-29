@@ -35,10 +35,22 @@ begin
   end loop;
 end $$;
 
-create or replace function get_prio() returns table(fusha text, w smallint, n bigint) language sql security definer set search_path = public as $$
-  select fusha, w, n from pr_counts $$;
-create or replace function get_km() returns table(ceshtja text, pergjigjja text, n bigint) language sql security definer set search_path = public as $$
-  select ceshtja, pergjigjja, n from km_counts $$;
+-- Leximi i numëratorëve është vetëm për administratorin (çelës i fshehtë).
+create table if not exists admin_cfg (k text primary key, v text not null);
+alter table admin_cfg enable row level security;
+-- NDRYSHO "ZGJIDH-NJE-FJALEKALIM-TE-GJATE" para ekzekutimit, dhe mbaje fshehtë:
+insert into admin_cfg(k, v) values ('admin', 'ZGJIDH-NJE-FJALEKALIM-TE-GJATE') on conflict (k) do nothing;
 
-revoke all on function inc_prio(jsonb), inc_km(jsonb), get_prio(), get_km() from public;
-grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(), get_km() to anon;
+create or replace function get_prio(kk text) returns table(fusha text, w smallint, n bigint) language plpgsql security definer set search_path = public as $$
+begin
+  if not exists (select 1 from admin_cfg where k = 'admin' and v = kk) then raise exception 'denied'; end if;
+  return query select c.fusha, c.w, c.n from pr_counts c;
+end $$;
+create or replace function get_km(kk text) returns table(ceshtja text, pergjigjja text, n bigint) language plpgsql security definer set search_path = public as $$
+begin
+  if not exists (select 1 from admin_cfg where k = 'admin' and v = kk) then raise exception 'denied'; end if;
+  return query select c.ceshtja, c.pergjigjja, c.n from km_counts c;
+end $$;
+
+revoke all on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km(text) from public;
+grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km(text) to anon;
