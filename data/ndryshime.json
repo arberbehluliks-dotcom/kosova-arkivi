@@ -1,52 +1,6 @@
 {
- "data": "2026-11-29",
- "ndryshime": [
-  {
-   "lloji": "periudhë e re",
-   "seri": "ppi-0",
-   "periudha": "T3 2026",
-   "e_vjetra": null,
-   "e_reja": 126.8,
-   "data": "2026-11-29",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Indeksi i Çmimeve të Prodhimit (PxWeb)",
-   "metodologjia": "ASK, indeks me bazë 2021=100; ndryshimet tremujore dhe vjetore siç i publikon ASK",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Producer%20Price%20Index/PPI01new.px",
-   "hash": "px-2026-11-29"
-  },
-  {
-   "lloji": "periudhë e re",
-   "seri": "ppi-1",
-   "periudha": "T3 2026",
-   "e_vjetra": null,
-   "e_reja": 1.2,
-   "data": "2026-11-29",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Indeksi i Çmimeve të Prodhimit (PxWeb)",
-   "metodologjia": "ASK, indeks me bazë 2021=100; ndryshimet tremujore dhe vjetore siç i publikon ASK",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Producer%20Price%20Index/PPI01new.px",
-   "hash": "px-2026-11-29"
-  },
-  {
-   "lloji": "periudhë e re",
-   "seri": "ppi-2",
-   "periudha": "T3 2026",
-   "e_vjetra": null,
-   "e_reja": 5.9,
-   "data": "2026-11-29",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Indeksi i Çmimeve të Prodhimit (PxWeb)",
-   "metodologjia": "ASK, indeks me bazë 2021=100; ndryshimet tremujore dhe vjetore siç i publikon ASK",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Producer%20Price%20Index/PPI01new.px",
-   "hash": "px-2026-11-29"
-  }
- ],
+ "data": "2026-11-30",
+ "ndryshime": [],
  "prova": [],
  "perputhen": [
   {
@@ -416,6 +370,11 @@
   },
   {
    "seri": "ppi-0",
+   "periudha": "T3 2026",
+   "vlera": 126.8
+  },
+  {
+   "seri": "ppi-0",
    "periudha": "T2 2026",
    "vlera": 125.3
   },
@@ -526,6 +485,11 @@
   },
   {
    "seri": "ppi-1",
+   "periudha": "T3 2026",
+   "vlera": 1.2
+  },
+  {
+   "seri": "ppi-1",
    "periudha": "T2 2026",
    "vlera": 0.9
   },
@@ -633,6 +597,11 @@
    "seri": "ppi-1",
    "periudha": "T1 2021",
    "vlera": 1.2
+  },
+  {
+   "seri": "ppi-2",
+   "periudha": "T3 2026",
+   "vlera": 5.9
   },
   {
    "seri": "ppi-2",
