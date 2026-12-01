@@ -13,7 +13,7 @@ Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pro
 - [x] Faqet e metodologjisë dhe "Si e vlerësojmë realizimin" (ekzistojnë; shtuar rregulli i faqes së ministrisë/Qeverisë)
 - [ ] Emaili për korrigjime (vendos ti)
 - [ ] Emri i platformës dhe autori/ABOUT_BY (vendos ti)
-- [x] Verifikuar: PISA 2025, inflacioni tetor 2026, MAPL 2025, ZKA 2025/26. Mbeten të pasigurta: papunësia 2026, Henley, subvencionet 2021–2025
+- [x] Verifikuar: PISA 2025, inflacioni tetor 2026, MAPL 2025, ZKA 2025/26. Henley janar 2026 konfirmuar (01.12). Mbeten të pasigurta: papunësia 2026, subvencionet 2021–2025 (vetëm 2023 gjetur)
 - [x] Admin: letra për institucionet (plan pune, raport, verifikim) me regjistër
 - [x] Komunat: plan i matshëm 2026 (Hani i Elezit, Lipjan, Obiliq, Prizren)
 - [ ] Test në telefon (400px), shpejtësia, PWA
