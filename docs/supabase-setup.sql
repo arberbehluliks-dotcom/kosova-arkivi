@@ -15,13 +15,16 @@ create table if not exists km_counts (
 alter table pr_counts enable row level security;   -- pa politika: askush nuk i lexon/shkruan drejtpërdrejt
 alter table km_counts enable row level security;
 
+-- Çelësat e lejuar plotësohen paraprakisht; funksionet VETËM rrisin rreshta ekzistues (askush nuk shton çelësa të rremë).
+insert into pr_counts(fusha,w,n) select f,w,0 from unnest(array['mapl','mashti','mbpzhr','md','me','mfpt','mkrs','mmphi','mpb','msh']) f, unnest(array[0,1,2]::smallint[]) w on conflict do nothing;
+insert into km_counts(ceshtja,pergjigjja,n) select c,a,0 from unnest(array['pagat','pensione','tatim','tvsh-en','gaz','kosovaa','shendet','femije','serbi','asoc','mbrojtje','bujqesi','diaspora','bursa','klasa','vetting','banesa','rinia']) c, unnest(array['Pajtohem','Neutral','Nuk pajtohem']) a on conflict do nothing;
+
 create or replace function inc_prio(p jsonb) returns void language plpgsql security definer set search_path = public as $$
 declare x jsonb;
 begin
   if jsonb_typeof(p) <> 'array' or jsonb_array_length(p) > 12 then raise exception 'invalid'; end if;
   for x in select * from jsonb_array_elements(p) loop
-    insert into pr_counts(fusha, w, n) values (left(x->>'f', 12), (x->>'w')::smallint, 1)
-    on conflict (fusha, w) do update set n = pr_counts.n + 1;
+    update pr_counts set n = n + 1 where fusha = left(x->>'f', 12) and w = (x->>'w')::smallint;
   end loop;
 end $$;
 
@@ -30,8 +33,7 @@ declare x jsonb;
 begin
   if jsonb_typeof(p) <> 'array' or jsonb_array_length(p) > 30 then raise exception 'invalid'; end if;
   for x in select * from jsonb_array_elements(p) loop
-    insert into km_counts(ceshtja, pergjigjja, n) values (left(x->>'c', 24), x->>'a', 1)
-    on conflict (ceshtja, pergjigjja) do update set n = km_counts.n + 1;
+    update km_counts set n = n + 1 where ceshtja = left(x->>'c', 24) and pergjigjja = x->>'a';
   end loop;
 end $$;
 
