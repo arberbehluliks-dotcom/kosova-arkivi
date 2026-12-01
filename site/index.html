@@ -211,6 +211,8 @@ mark { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 1px
 .kb-sp { width: 100%; height: auto; display: block; }
 .kb-sp .sp-v { font: 700 12px var(--font-body); fill: var(--fg); }
 .kb-sp .sp-t { font: 500 11px var(--font-body); fill: var(--muted); }
+.fmt{font-style:normal;font-size:11px;font-weight:700;background:var(--soft,#e8eefb);color:var(--fg);border-radius:99px;padding:1px 7px;margin-left:4px}.fmt.dl{background:var(--prog-soft);color:var(--prog)}
+.mp{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;min-width:0}.mp h4{margin:0 0 2px;font-size:16px}.mp-s{font-size:13px;margin-bottom:8px}.mp-r{padding:8px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px;min-width:0}.mp-r b{font-size:14px}.mp-r span{font-size:13px;color:var(--muted,inherit)}.mp-r small{font-size:12px}
 .lf-bar { display: block; width: 100%; justify-self: stretch; height: 8px; border-radius: 99px; background: var(--track, var(--line)); overflow: hidden; margin-top: 6px; } .lf-bar i { display: block; height: 100%; border-radius: 99px; }
 #hub .tiles > .tile[data-m="krah"]:last-child { grid-column: 1 / -1; }
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -1011,7 +1013,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <div class="blk" id="gaptb"></div>
     <div class="notebox" id="komanalysis"></div>
     <div class="notebox"><b>Ku është plani i secilës komunë?</b> Çdo komunë ka dokumentet e veta (plan zhvillimor, plan veprimi, buxhet), por nuk gjetëm asnjë burim publik që mat përqindjen e realizimit të këtyre planeve për të gjitha komunat. Prandaj tregojmë dy matje që ekzistojnë për të gjitha, dhe për planet shih faqen zyrtare të komunës (lidhja është në kartë; për 12 komuna nuk e verifikuam adresën e faqes). Sipas MAPL, 12 komuna kanë Plan të Programit për Bujqësi dhe Zhvillim Rural, 18 kanë Plan të Efiçiencës së Energjisë dhe 17 kanë Plan të Banimit Social.</div>
-    <details class="acc" id="komplans" style="margin-bottom:14px"><summary>Planet e punës 2026 që komunat i kanë publikuar <span class="cnt" id="komplcnt"></span></summary><div class="body"><p class="lead">Kontrolluam faqet zyrtare të komunave për plane pune të vitit 2026. Lista tregon vetëm çfarë kemi gjetur: nëse një komunë nuk është këtu, kjo nuk do të thotë se nuk e ka publikuar, por se nuk e kemi gjetur ende.</p><div id="komplbody"></div></div></details>
+    <details class="acc" id="komplans" style="margin-bottom:14px"><summary>Planet e punës 2026 dhe sa u realizuan <span class="cnt" id="komplcnt"></span></summary><div class="body"><p class="lead">Kontrolluam faqet zyrtare të komunave për plane pune të vitit 2026. Lista tregon vetëm çfarë kemi gjetur: nëse një komunë nuk është këtu, kjo nuk do të thotë se nuk e ka publikuar, por se nuk e kemi gjetur ende.</p><div id="kommeas"></div><h3 class="p30sec" style="margin:16px 0 4px">Të gjitha dokumentet e gjetura</h3><p class="lead">Kujdes: skedarët Word (.docx) shkarkohen automatikisht kur i hap; PDF-të hapen në faqe.</p><div id="komplbody"></div></div></details>
     <details class="acc" id="komprog" style="margin-bottom:14px"><summary>A kanë publikuar komunat program qeverisës 2025-2029? <span class="cnt">0 nga 38 të gjetur</span></summary><div class="body">
       <p class="lead" id="komprogsum" style="color:var(--fg)"></p>
       <p class="lead">Dokumentet më të afërta që gjetëm dhe lexuam në faqet zyrtare:</p>
@@ -3789,12 +3791,48 @@ function drawKomPl() {
   $("komplcnt").textContent = names.length + " nga 38 komuna";
   $("komplbody").innerHTML = '<ul class="kfun">' + names.map(function (n) {
     return '<li><b>' + esc(n) + '</b><ul>' + by[n].map(function (r) {
-      return '<li><a href="' + esc(r[3]) + '" target="_blank" rel="noopener">' + esc(r[2]) + '</a> <small>' + (r[1] === "v" ? "(faqja u hap dhe u kontrollua)" : "(skedari u gjet në faqen zyrtare, nuk u lexua)") + '</small></li>';
+      var fm = /\.docx?$|\.xlsx?$/i.test(r[3]) ? ' <em class="fmt dl">⬇ Word, shkarkohet</em>' : /\.pdf$/i.test(r[3]) ? ' <em class="fmt">PDF</em>' : ' <em class="fmt">faqe</em>';
+      return '<li><a href="' + esc(r[3]) + '" target="_blank" rel="noopener">' + esc(r[2]) + '</a>' + fm + ' <small>' + (r[1] === "v" ? "(faqja u hap dhe u kontrollua)" : "(skedari u gjet në faqen zyrtare, nuk u lexua)") + '</small></li>';
     }).join("") + '</ul></li>';
   }).join("") + '</ul><div class="es">Burimi: faqet zyrtare të komunave. Mbulimi i 38 komunave nuk është i plotë; plani i prokurimit publikohet edhe në <a href="https://e-prokurimi.rks-gov.net" target="_blank" rel="noopener">e-Prokurimi</a>.</div>';
   KOMPL.forEach(function (r) { IDX.push({ t: "kom", title: r[0] + ": " + r[2], ctx: "Plan pune 2026 i publikuar nga komuna", kw: "plan pune 2026 komuna planifikim aktivitete " + r[0] }); });
 }
 drawKomPl();
+var KOMMEAS = [
+  { n: "Hani i Elezit", t: "Plani i punës së kryetarit 2026", u: "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf", note: "Plani ka afate dhe buxhet për secilin projekt. Nuk gjetëm raport të 2026-ës që i krahason me planin.", it: [
+    ["Asfaltimi Gorancë–Krivenik, faza II", "maj–shtator 2026", "€694,000", null],
+    ["Tregu ditor në Han të Elezit", "janar–qershor 2026", "€32,000", null],
+    ["Rehabilitimi i hapësirave turistike", "janar–qershor 2026", "€120,000", null],
+    ["Rehabilitimi i infrastrukturës në 5 institucione arsimore", "janar–shtator 2026", "€55,000", null],
+    ["Ndihmë për çdo të porsalindur", "gjatë 2026", "€100 për fëmijë", null],
+    ["Harta zonale e komunës", "deri në fund të verës 2026", "pa buxhet të shënuar", null]
+  ] },
+  { n: "Lipjan", t: "Raporti 6-mujor janar–qershor 2026", u: "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf", note: "Raporti krahason shumicën e rreshtave me buxhetin, jo me planin e punës. Shifrat e buxhetit total ndryshojnë brenda raportit.", it: [
+    ["Ekzekutimi i buxhetit total", "gjysma e vitit", "€14.74 nga €27.88 mln", 52.9],
+    ["Investimet kapitale", "gjysma e vitit", "€2.91 nga €7.36 mln", 39.5],
+    ["Të hyrat vetanake", "gjysma e vitit", "€1.71 nga €3.37 mln", 50.9],
+    ["Asfaltimi Llugaxhi dhe Dobrajë e Madhe, faza I", "gjysma e vitit", "€61,674 nga €317,426", 19.4],
+    ["Asfaltimi Hallaq i Madh, Mirenë, Kraishtë", "gjysma e vitit", "€0 nga €160,000", 0],
+    ["Auditimet e planifikuara të Njësisë së Auditimit", "plani vjetor 2026", "5 nga 10", 50]
+  ] },
+  { n: "Obiliq", t: "Raporti janar–qershor 2026", u: "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf", note: "Raporti nuk i krahason rezultatet me planin e punës 2026; jep kryesisht numra të punës së bërë.", it: [
+    ["Ekzekutimi i buxhetit total", "gjysma e vitit", "60.34%", 60.3],
+    ["Investimet kapitale", "gjysma e vitit", "67.73%", 67.7],
+    ["Të hyrat vetanake", "gjysma e vitit", "13.98%", 14],
+    ["Qendra e re e mjekësisë familjare", "faza e parë, €384,450", "gurthemeli u vendos, punimet filluan", null],
+    ["Bursa për studentë", "2026", "189 studentë, €74,500", null]
+  ] }
+];
+function drawKomMeas() {
+  var el = $("kommeas"); if (!el) return;
+  el.innerHTML = '<p class="lead">Çfarë mund të matet: projekte me afat dhe buxhet, dhe sa u realizua deri në qershor 2026 aty ku komuna ka botuar raport. Vetëm 3 nga 38 komunat kanë të dhëna të tilla të gjetura nga ne.</p>' + KOMMEAS.map(function (k) {
+    return '<div class="mp"><h4>' + esc(k.n) + '</h4><div class="mp-s"><a href="' + esc(k.u) + '" target="_blank" rel="noopener">' + esc(k.t) + '</a> <em class="fmt">PDF</em></div>' + k.it.map(function (r) {
+      var p = r[3];
+      return '<div class="mp-r"><b>' + esc(r[0]) + '</b><span>' + esc(r[1]) + ' · ' + esc(r[2]) + '</span>' + (p === null ? '' : '<span class="lf-bar" role="img" aria-label="' + p + '% e realizuar"><i style="width:' + Math.max(p, 1) + '%;background:var(--' + (p >= 60 ? 'ok' : p >= 30 ? 'prog' : 'bad') + '-fill)"></i></span><small>' + p + '% deri në qershor 2026</small>') + '</div>';
+    }).join('') + '<p class="br-n">' + esc(k.note) + '</p></div>';
+  }).join('') + '<p class="unofnote">Pjesa tjetër e komunave nuk kanë plan ose raport që mund të krahasohet. Kjo nuk provon se nuk ekziston, por se nuk e gjetëm.</p>';
+}
+drawKomMeas();
 var KOMPROG = [
   ["Kaçanik", "Strategjia për Zhvillim Ekonomik Lokal 2026-2030 (draft, mars 2026)", "Vizion dhe 5 qëllime strategjike: rritje, infrastrukturë, bujqësi dhe mjedis, shëndetësi dhe përfshirje sociale, qeverisje lokale. Është plan zhvillimor, jo program i kryetarit.", "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf"],
   ["Hani i Elezit", "Plani i punës së kryetarit 2026", "Ka seksion “Programi qeverisës 2026”, vetëm për një vit. Pesë prioritete: shërbime transparente, shëndetësi dhe mirëqenie sociale, infrastrukturë, arsim dhe siguri, zhvillim ekonomik.", "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf"],
