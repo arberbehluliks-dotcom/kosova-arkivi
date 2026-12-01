@@ -56,3 +56,6 @@ end $$;
 
 revoke all on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km(text) from public;
 grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km(text) to anon;
+
+-- MBROJTJA (shtuar 01.12.2026): kufizim kërkesash dhe provash të gabuara. Shih migrimet kufizim_kerkesash, kufizim_provash_admin, admin_provat_kthe_bosh.
+-- rl_kontrollo(): maksimumi 120 numërime në minutë për të gjithë faqen. admin_kontrollo(kk): pas 10 provash të gabuara në minutë, get_prio/get_km kthejnë bosh.

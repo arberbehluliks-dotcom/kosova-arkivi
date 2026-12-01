@@ -92,11 +92,12 @@ $("go").onclick=function(){
   if(!U.url||!U.key){$("msg").textContent="Konfigurimi (cloud-config.js) është ende bosh.";return}
   var k=$("k").value;$("msg").textContent="Duke ngarkuar…";
   Promise.all([rpc("get_prio",k),rpc("get_km",k)]).then(function(r){
+    if(!r[0].length&&!r[1].length)throw 0; /* përgjigje boshe = çelës i gabuar ose shumë përpjekje */
     var gp=group(r[0],"fusha","w"),gk=group(r[1],"ceshtja","pergjigjja"),mx=function(g){return Object.keys(g).reduce(function(m,k){return Math.max(m,Object.keys(g[k]).reduce(function(s,o){return s+g[k][o]},0))},0)};
     $("np").textContent=mx(gp)+" përgjigje gjithsej";$("nk").textContent=mx(gk)+" përgjigje gjithsej";
     $("prio").innerHTML=bars(gp,[2,1,0],["var(--ok)","var(--mid)","var(--no)"],function(k){return NAMES[k]||k},2);
     $("km").innerHTML=bars(gk,["Pajtohem","Neutral","Nuk pajtohem"],["var(--ok)","var(--mid)","var(--no)"],function(k){return KMN[k]||k},"Pajtohem");
     $("login").hidden=true;$("out").hidden=false;
-  }).catch(function(){$("msg").textContent="Çelësi i gabuar ose lidhja dështoi."});
+  }).catch(function(){$("msg").textContent="Çelësi i gabuar, shumë përpjekje (prit 1 minutë) ose lidhja dështoi."});
 };
 </script></body></html>
