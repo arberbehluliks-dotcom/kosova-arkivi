@@ -3821,16 +3821,23 @@ var KOMMEAS = [
     ["Të hyrat vetanake", "gjysma e vitit", "13.98%", 14],
     ["Qendra e re e mjekësisë familjare", "faza e parë, €384,450", "gurthemeli u vendos, punimet filluan", null],
     ["Bursa për studentë", "2026", "189 studentë, €74,500", null]
+  ] },
+  { n: "Prizren", t: "Raporti i takimit të parë publik të kryetarit (6-mujori 2026)", u: "https://prizren.rks-gov.net/wp-content/uploads/2026/07/Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf", note: "Raporti është listë kërkesash të qytetarëve dhe përgjigjesh. Nuk ka përqindje të ekzekutimit, shuma në euro ose krahasim me planin e punës; vetëm një nga 12 pikat e para thotë se diçka u bë. Pjesëmarrja në përmbledhje nuk përputhet (23 gjithsej, por 0 gra dhe 12 burra).", it: [
+    ["Pastrimi i lumit Korishë–Shpenadi", "deri në qershor 2026", "u pastrua; duhet pastrim i mëtejshëm", null],
+    ["Riparimi i çatisë së shkollës në Atmaxhë", "i buxhetuar", "opsionet financiare po shqyrtohen", null],
+    ["Fusha e sportit në Lybeqevë", "projeksionet buxhetore", "vetëm e planifikuar, pa shumë", null],
+    ["Shenjëzimi dhe pastrimi i rrugës Gjonaj–Gorozhup", "sa më shpejt", "kontratë ekziston, pa datë përfundimi", null],
+    ["Drejtoria e Pronës", "gjatë periudhës raportuese", "u themelua", null]
   ] }
 ];
 function drawKomMeas() {
   var el = $("kommeas"); if (!el) return;
-  el.innerHTML = '<p class="lead">Çfarë mund të matet: projekte me afat dhe buxhet, dhe sa u realizua deri në qershor 2026 aty ku komuna ka botuar raport. Vetëm 3 nga 38 komunat kanë të dhëna të tilla të gjetura nga ne.</p>' + KOMMEAS.map(function (k) {
+  el.innerHTML = '<p class="lead">Çfarë mund të matet: projekte me afat dhe buxhet, dhe sa u realizua deri në qershor 2026 aty ku komuna ka botuar raport. Vetëm 4 nga 38 komunat kanë të dhëna të tilla të gjetura dhe të lexuara nga ne.</p>' + KOMMEAS.map(function (k) {
     return '<div class="mp"><h4>' + esc(k.n) + '</h4><div class="mp-s"><a href="' + esc(k.u) + '" target="_blank" rel="noopener">' + esc(k.t) + '</a> <em class="fmt">PDF</em></div>' + k.it.map(function (r) {
       var p = r[3];
       return '<div class="mp-r"><b>' + esc(r[0]) + '</b><span>' + esc(r[1]) + ' · ' + esc(r[2]) + '</span>' + (p === null ? '' : '<span class="lf-bar" role="img" aria-label="' + p + '% e realizuar"><i style="width:' + Math.max(p, 1) + '%;background:var(--' + (p >= 60 ? 'ok' : p >= 30 ? 'prog' : 'bad') + '-fill)"></i></span><small>' + p + '% deri në qershor 2026</small>') + '</div>';
     }).join('') + '<p class="br-n">' + esc(k.note) + '</p></div>';
-  }).join('') + '<p class="unofnote">Pjesa tjetër e komunave nuk kanë plan ose raport që mund të krahasohet. Kjo nuk provon se nuk ekziston, por se nuk e gjetëm.</p>';
+  }).join('') + '<p class="lead" style="margin-top:12px"><b>Gjetur, por pa lexuar:</b> Gjilani publikon raporte financiare tremujore 2026 (janar–mars, janar–qershor, janar–shtator) në format Word, që shkarkohen. Podujeva ka vetëm planin e punës 2026 të Drejtorisë së Bujqësisë, dhe Suhareka ka planin e punës 2026; këta skedarë nuk u hapën nga ne për analizë.</p><p class="unofnote">Pjesa tjetër e komunave nuk kanë plan ose raport që mund të krahasohet. Kjo nuk provon se nuk ekziston, por se nuk e gjetëm.</p>';
 }
 drawKomMeas();
 var KOMPROG = [

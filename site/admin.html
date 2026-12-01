@@ -14,9 +14,28 @@ input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid 
 button{background:var(--brand);color:#fff;border:0;font-weight:600;cursor:pointer}
 .r{margin:10px 0}.rh{display:flex;justify-content:space-between;gap:8px;font-size:14px}
 .bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--track);margin-top:4px}.bar i{display:block;height:100%}
+[hidden]{display:none!important}label{display:grid;gap:4px;font-size:13px;color:var(--mut)}select,textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);min-height:44px;width:100%;box-sizing:border-box}
+textarea{min-height:260px;line-height:1.45;resize:vertical}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.sec{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.lg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.lg small{color:var(--mut)}.lg button{min-height:36px;padding:4px 10px;font-size:13px}
 .leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut)}.leg b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
 </style></head><body><main>
 <div><h1>Pasqyra për administratorin</h1><p>Çfarë po zgjedhin qytetarët që e kanë ndarë përgjigjen anonimisht. Vetëm numëratorë, asnjë të dhënë individuale. Faqja nuk shfaqet te qytetarët.</p></div>
+<div class="c" id="letra"><h2>Letra për institucionet</h2><p>Zgjidh institucionin dhe llojin e kërkesës. Teksti mbushet vetë dhe mund ta ndryshosh para se ta dërgosh.</p>
+ <div class="g2" style="margin-top:8px">
+  <label>Lloji i marrësit<select id="lt"><option value="k">Komunë</option><option value="m">Ministri ose Kryeministria</option><option value="x">Tjetër institucion</option></select></label>
+  <label>Institucioni<select id="li"></select><input id="lx" placeholder="Emri i institucionit" hidden></label>
+  <label>Lloji i kërkesës<select id="lk"><option value="plan">Kërkesë për planin e punës 2026</option><option value="raport">Kërkesë për raportin e realizimit</option><option value="verifiko">Verifikim i një aktiviteti</option><option value="korrigjim">Ftesë për korrigjim të statusit tonë</option></select></label>
+  <label>Periudha e raportit<input id="lp" value="janar–qershor 2026"></label>
+  <label id="lbact" hidden>Aktiviteti ose statusi (një rresht)<input id="la" placeholder="p.sh. Ndërtimi i tregut ditor, status: në zbatim"></label>
+  <label>Emri yt (nënshkrimi)<input id="ln" placeholder="Emri dhe mbiemri"></label>
+  <label>Email i institucionit<input id="le" type="email" inputmode="email" placeholder="adresa nga faqja zyrtare e tyre"></label>
+ </div>
+ <p style="font-size:12px">Adresën e emailit e merr nga faqja zyrtare e institucionit; faqja nuk shpik adresa. Ruhet vetëm në këtë shfletues.</p>
+ <label style="margin-top:8px">Subjekti<input id="ls"></label>
+ <label style="margin-top:8px">Teksti<textarea id="lb"></textarea></label>
+ <div class="row"><button type="button" id="lcopy">Kopjo tekstin</button><button type="button" id="lsub" class="sec">Kopjo subjektin</button><a id="lmail" href="#" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--brand);color:var(--brand);font-weight:600;text-decoration:none">Hap në email</a><button type="button" id="lsent" class="sec">Shëno si dërguar</button></div>
+ <p id="lmsg" role="status"></p>
+ <h2 style="margin-top:14px">Regjistri i letrave të dërguara</h2><div id="llog"><p>Ende asnjë.</p></div></div>
 <div class="c" id="login"><h2>Çelësi i administratorit</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="k" type="password" autocomplete="off" placeholder="Fjalëkalimi" style="flex:1 1 200px"><button id="go" type="button">Hap</button></div><p id="msg"></p></div>
 <div id="out" hidden>
  <div class="c"><h2>Prioritetet e qytetarëve</h2><div class="leg"><span><b style="background:var(--ok)"></b>Shumë e rëndësishme</span><span><b style="background:var(--mid)"></b>Pak e rëndësishme</span><span><b style="background:var(--no)"></b>Pa rëndësi</span></div><p id="np"></p><div id="prio"></div></div>
@@ -35,6 +54,40 @@ function bars(g,order,colors,name,sortKey){
   return list.map(function(x){var pc=function(o){return Math.round((x.v[o]||0)/(x.t||1)*100)};
     return '<div class="r"><div class="rh"><span>'+esc(name(x.k))+'</span><b>'+pc(sortKey)+'%</b></div><div class="bar" title="'+x.t+' përgjigje">'+order.map(function(o,i){return '<i style="width:'+pc(o)+'%;background:'+colors[i]+'"></i>'}).join("")+'</div></div>'}).join("")||"<p>Ende pa përgjigje.</p>";
 }
+
+var KOMN=["Deçan","Dragash","Ferizaj","Fushë Kosovë","Gjakovë","Gjilan","Gllogoc","Graçanicë","Hani i Elezit","Istog","Junik","Kaçanik","Kamenicë","Klinë","Kllokot","Leposaviq","Lipjan","Malishevë","Mamushë","Mitrovicë e Jugut","Mitrovicë e Veriut","Novobërdë","Obiliq","Partesh","Pejë","Podujevë","Prishtinë","Prizren","Rahovec","Ranillug","Shtime","Shtërpcë","Skënderaj","Suharekë","Viti","Vushtrri","Zubin Potok","Zveçan"];
+var MINN=["Zyra e Kryeministrit","Ministria e Punëve të Jashtme dhe Diasporës","Ministria e Drejtësisë","Ministria e Financave, Punës dhe Transfereve","Ministria e Ekonomisë","Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë","Ministria e Bujqësisë, Pyjeve dhe Zhvillimit Rural","Ministria e Mjedisit, Planifikimit Hapësinor dhe Infrastrukturës","Ministria e Arsimit, Shkencës, Teknologjisë dhe Inovacionit","Ministria e Shëndetësisë","Ministria e Punëve të Brendshme","Ministria e Mbrojtjes","Ministria e Kulturës, Rinisë dhe Sporteve","Ministria e Administrimit të Pushtetit Lokal","Ministria e Zhvillimit Rajonal","Ministria për Komunitete dhe Kthim"];
+var ST=function(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"null");localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+function inst(){var t=$("lt").value;if(t==="x")return $("lx").value.trim()||"[institucioni]";var v=$("li").value;return t==="k"?"Komuna "+v:v}
+function fillInst(){var t=$("lt").value,l=t==="k"?KOMN:MINN;$("li").hidden=t==="x";$("lx").hidden=t!=="x";$("li").innerHTML=l.map(function(n){return "<option>"+esc(n)+"</option>"}).join("");loadEmail();build()}
+function loadEmail(){var m=ST("mp-emails")||{};$("le").value=m[inst()]||""}
+function build(){
+  var I=inst(),k=$("lk").value,P=$("lp").value.trim()||"janar–qershor 2026",A=$("la").value.trim()||"[aktiviteti]",N=$("ln").value.trim()||"[Emri yt]";
+  $("lbact").hidden=!(k==="verifiko"||k==="korrigjim");
+  var head="I nderuar/E nderuar,\n\nPo ju drejtohem nga projekti civil «Monitori i Planit», që ndjek publikisht realizimin e planeve të institucioneve të Kosovës vetëm me burime të hapura.\n\n";
+  var law="Bazuar në Ligjin Nr. 06/L-081 për Qasje në Dokumente Publike, ";
+  var tail="\n\nKërkesa është për qëllim publik. Nëse dokumenti është i publikuar, mjafton të më dërgoni lidhjen ku gjendet.\n\nFaleminderit për bashkëpunimin.\n\n"+N+"\nMonitori i Planit";
+  var sub,body;
+  if(k==="plan"){sub="Kërkesë për planin e punës 2026 – "+I;body=head+law+"ju lutem të më dërgoni:\n1. Planin e punës të "+I+" për vitin 2026, me afate, drejtoritë përgjegjëse dhe buxhetin për secilin projekt.\n2. Çdo program ose strategji qeverisëse në fuqi për vitin 2026."+tail}
+  else if(k==="raport"){sub="Kërkesë për raportin e realizimit ("+P+") – "+I;body=head+law+"ju lutem të më dërgoni raportin e realizimit të planit të punës për periudhën "+P+", ku për secilin aktivitet të shihet:\n1. çfarë ishte planifikuar (afati dhe buxheti),\n2. çfarë është realizuar deri më tani (në numra ose përqindje),\n3. nëse ka vonesa, arsyeja dhe afati i ri."+tail}
+  else if(k==="verifiko"){sub="Verifikim i statusit të aktivitetit – "+I;body=head+"Po verifikojmë statusin e këtij aktiviteti: "+A+".\n\nJu lutem të konfirmoni statusin aktual dhe të më dërgoni dëshminë (vendim, kontratë, raport ose lidhje publike). Pa dëshmi të pavarur, faqja e shënon aktivitetin si «Pa të dhëna» dhe jo si «Realizuar»."+tail}
+  else{sub="Ftesë për korrigjim të statusit – "+I;body=head+"Në faqen tonë, statusi i këtij aktiviteti është: "+A+".\n\nNëse mendoni se është i pasaktë ose i vjetruar, ju lutem më dërgoni dokumentin që e dëshmon (vendim, kontratë, raport ose lidhje publike) dhe e korrigjojmë shpejt, duke e shënuar burimin."+tail}
+  $("ls").value=sub;$("lb").value=body;mail()}
+function mail(){$("lmail").href="mailto:"+$("le").value.trim().replace(/[^\w@.+\-,;]/g,"")+"?subject="+encodeURIComponent($("ls").value)+"&body="+encodeURIComponent($("lb").value)}
+function note(t){$("lmsg").textContent=t}
+function cp(t,ok){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){note(ok)}).catch(function(){var e=$("lb");e.focus();e.select();note("Kopjimi automatik nuk u lejua; teksti u përzgjodh, shtyp Kopjo nga shfletuesi.")})}
+function log(){var L=ST("mp-letra")||[];$("llog").innerHTML=L.length?L.map(function(x,i){var d=Math.floor((Date.now()-x.t)/864e5);return '<div class="lg"><span><b>'+esc(x.i)+'</b><br><small>'+esc(x.k)+' · '+(function(d){return ("0"+d.getDate()).slice(-2)+"."+("0"+(d.getMonth()+1)).slice(-2)+"."+d.getFullYear()})(new Date(x.t))+' · '+d+' ditë</small></span><span><button type="button" data-i="'+i+'" data-s="1" class="sec">'+esc(x.s)+'</button> <button type="button" data-i="'+i+'" data-s="x" class="sec" aria-label="Fshi">✕</button></span></div>'}).join(""):"<p>Ende asnjë.</p>"}
+["lt"].forEach(function(i){$(i).onchange=fillInst});
+$("li").onchange=function(){loadEmail();build()};
+["lk","lp","la","ln","lx"].forEach(function(i){$(i).oninput=function(){if(i==="lx")loadEmail();build();if(i==="ln")ST("mp-emri",$("ln").value)}});
+$("lk").onchange=build;
+$("le").oninput=function(){var m=ST("mp-emails")||{};m[inst()]=$("le").value.trim();ST("mp-emails",m);mail()};
+$("ls").oninput=mail;$("lb").oninput=mail;
+$("lcopy").onclick=function(){cp($("lb").value,"Teksti u kopjua.")};
+$("lsub").onclick=function(){cp($("ls").value,"Subjekti u kopjua.")};
+$("lsent").onclick=function(){var L=ST("mp-letra")||[];L.unshift({t:Date.now(),i:inst(),k:$("lk").selectedOptions[0].text,s:"Pritet përgjigje"});ST("mp-letra",L.slice(0,200));log();note("U shënua në regjistër. Dërgimi bëhet nga programi yt i emailit.")};
+$("llog").onclick=function(e){var b=e.target.closest("button");if(!b)return;var L=ST("mp-letra")||[],i=+b.dataset.i;if(b.dataset.s==="x")L.splice(i,1);else L[i].s={"Pritet përgjigje":"Përgjigjur","Përgjigjur":"Pa përgjigje","Pa përgjigje":"Pritet përgjigje"}[L[i].s]||"Pritet përgjigje";ST("mp-letra",L);log()};
+$("ln").value=ST("mp-emri")||"";fillInst();log();
 $("go").onclick=function(){
   if(!U.url||!U.key){$("msg").textContent="Konfigurimi (cloud-config.js) është ende bosh.";return}
   var k=$("k").value;$("msg").textContent="Duke ngarkuar…";
