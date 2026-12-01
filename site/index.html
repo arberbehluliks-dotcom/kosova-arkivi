@@ -1091,6 +1091,9 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
 
   <section id="krahwrap" hidden>
     <div class="pagehead"><h2>Krahaso pozicionet e partive</h2><p class="lead">Çështjet janë ato që e preokupojnë qytetarin: pagat, pensionet, tatimet, rryma, shëndetësia, arsimi, drejtësia, banesat, siguria, Serbia, diaspora. Çdo pohim është një propozim konkret nga programet. Për secilin shihe çfarë thotë programi i secilës parti në Kuvend, me faqen dhe burimin. Nuk ka pikë, nuk ka përqindje dhe nuk ka radhitje partish. Krahasimin e bën ti.</p></div>
+    <div class="pr-card" id="kmq"></div>
+    <div id="kmres" hidden></div>
+    <p class="br-n" style="margin-top:10px" id="kmnote"></p>
     <div class="pr-card" id="tmcard">
       <h3 style="margin:0 0 6px">Çfarë të intereson ty?</h3>
       <p class="br-n" style="margin:0 0 8px">Zgjidh një çështje ose shkruaj një fjalë (p.sh. rrymë, shkollë, pensione). Shikon cilat parti e kanë në program dhe në cilën faqe.</p>
@@ -1105,9 +1108,6 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <div id="pzres"></div>
       <p class="br-n" style="margin:8px 0 0">VV nuk është përfshirë, sepse nuk e ka publikuar programin. Programi i LDK është ai politik i dhjetorit 2024, jo 113 zotimet e 2026. «Nuk u gjet» do të thotë që shifra nuk është në pjesën e lexuar të dokumentit, jo që partia nuk e ka.</p>
     </div>
-    <div class="pr-card" id="kmq"></div>
-    <div id="kmres" hidden></div>
-    <p class="br-n" style="margin-top:10px" id="kmnote"></p>
   </section>
 
   <section id="aboutwrap" hidden>
@@ -3015,18 +3015,15 @@ var PRA = [], PRI = 0;
 var MPDB = {
   K: "mp-db",
   all: function () { try { var d = JSON.parse(localStorage.getItem(this.K) || "null"); if (d && d.v === 1 && d.sesionet) return d; } catch (e) {} return { v: 1, sesionet: [] }; },
-  add: function (tipi, pergjigjet) { var d = this.all(); d.sesionet.push({ koha: new Date().toISOString(), tipi: tipi, pergjigjet: pergjigjet }); try { localStorage.setItem(this.K, JSON.stringify(d)); } catch (e) {} return d.sesionet.length; },
+  add: function () { return 0; }, /* nuk ruajmë më asgjë në pajisjen e qytetarit */
   clear: function () { try { localStorage.removeItem(this.K); } catch (e) {} },
   save: function () {
     var d = this.all(), b = new Blob([JSON.stringify({ burimi: "Monitori i Planit", pershkrim: "Përgjigjet e mia në pyetësorë. Ruhen vetëm në këtë pajisje.", sesionet: d.sesionet }, null, 1)], { type: "application/json" });
     var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "pergjigjet-e-mia.json"; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   },
-  bar: function () {
-    var n = this.all().sesionet.length;
-    return '<div class="br-n" style="margin-top:10px">Përgjigjet e tua ruhen vetëm në këtë pajisje (nuk dërgohen askund). Sesione të ruajtura: <b>' + n + '</b>. <button type="button" class="linkbtn" data-db="save">Shkarko si skedar</button> · <button type="button" class="linkbtn" data-db="clear">Fshi</button></div>';
-  }
+  bar: function () { return ""; }
 };
-document.addEventListener("click", function (e) { var b = e.target.closest("[data-db]"); if (!b) return; if (b.dataset.db === "save") MPDB.save(); else { MPDB.clear(); b.closest(".br-n").querySelector("b").textContent = "0"; } });
+MPDB.clear(); /* fshin çdo përgjigje të vjetër të ruajtur lokalisht */
 /* Statistika anonime (opsionale): aktivizohet vetëm kur MPCLOUD ka url+key (shih docs/supabase-setup.sql). Dërgohen vetëm numëratorë. */
 var MPCLOUD = window.MPCLOUD || { url: "", key: "" };
 var MPCL = {
@@ -3035,22 +3032,19 @@ var MPCL = {
     return fetch(MPCLOUD.url.replace(/\/$/, "") + "/rest/v1/rpc/" + fn, { method: "POST", headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify(body || {}) }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { return t ? JSON.parse(t) : null; });
   },
   sent: function (t) { try { return localStorage.getItem("mp-sent-" + t) === "1"; } catch (e) { return false; } },
-  card: function (t) {
-    if (!this.on()) return "";
-    return '<div class="pr-card" id="cl-' + t + '" style="margin-top:12px"><h3 style="margin:0 0 6px">Ndihmo platformën</h3>' +
-      (this.sent(t) ? '<p class="br-n" style="margin:8px 0 0">Faleminderit, përgjigjet e tua u numëruan.</p>' :
-      '<p class="br-n" style="margin:10px 0 6px">Dërgo përgjigjet anonimisht, që ne të kuptojmë çfarë u intereson qytetarëve. Shtohen vetëm numra (p.sh. +1 te «Shëndetësia: shumë e rëndësishme»), pa emër, pa IP, pa lidhje mes përgjigjeve.</p><label style="font-size:14px"><input type="checkbox" id="cl-ok-' + t + '"> Pranoj dërgimin anonim</label> <button type="button" class="shr-btn" data-cl="' + t + '" id="cl-go-' + t + '" disabled>Dërgo</button>') + '</div>';
+  card: function () {
+    return this.on() ? '<p class="br-n" style="margin-top:10px">🔒 Përgjigjet numërohen anonimisht (pa emër, pa IP, pa lidhje mes përgjigjeve), që të kuptojmë çfarë u intereson qytetarëve.</p>' : "";
+  },
+  auto: function (t) {
+    if (!this.on() || this.sent(t)) return;
+    var n = t === "prio" ? PRIO.length : KM.filter(function (q) { return KMA[q[0]]; }).length; if (!n) return;
+    this.send(t).catch(function () {});
   },
   send: function (t) {
     var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KM.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
     return this.rpc(t === "prio" ? "inc_prio" : "inc_km", { p: body }).then(function () { try { localStorage.setItem("mp-sent-" + t, "1"); } catch (e) {} });
   }
 };
-document.addEventListener("change", function (e) { var c = e.target.closest("[id^=cl-ok-]"); if (c) $("cl-go-" + c.id.slice(6)).disabled = !c.checked; });
-document.addEventListener("click", function (e) {
-  var b = e.target.closest("[data-cl]"); if (!b) return; var t = b.dataset.cl; b.disabled = true;
-  MPCL.send(t).then(function () { var c = $("cl-" + t); c.outerHTML = MPCL.card(t); }).catch(function () { b.disabled = false; b.textContent = "S’u dërgua, provo përsëri"; });
-});
 var PRSAVED = false, KMSAVED = false;
 function drawPrio() {
   if (PRI >= PRIO.length) { drawPrioRes(); return; }
@@ -3062,7 +3056,7 @@ function drawPrio() {
 }
 function drawPrioRes() {
   $("prq").hidden = true; var r = $("prres"); r.hidden = false;
-  if (!PRSAVED) { PRSAVED = true; MPDB.add("prioritetet", PRIO.map(function (q, i) { var w = PRA[i] || 0; return { fusha: q[2], situata: q[1], pergjigjja: w === 0 ? "kalo" : q[3][2 - w] || null, rendesia: w === 0 ? "pa rëndësi" : w === 2 ? "shumë e rëndësishme" : "pak e rëndësishme" }; })); }
+  if (!PRSAVED) { PRSAVED = true; MPCL.auto("prio"); MPDB.add("prioritetet", PRIO.map(function (q, i) { var w = PRA[i] || 0; return { fusha: q[2], situata: q[1], pergjigjja: w === 0 ? "kalo" : q[3][2 - w] || null, rendesia: w === 0 ? "pa rëndësi" : w === 2 ? "shumë e rëndësishme" : "pak e rëndësishme" }; })); }
   var rows = PRIO.map(function (q, i) { var i2 = sectorInfo(q[2]); return { q: q, w: PRA[i] || 0, p: i2 && i2.p !== null ? i2.p : null, v: i2 ? i2.v : "" }; }).filter(function (x) { return x.w > 0; }).sort(function (a, b) { return b.w - a.w; });
   if (!rows.length) { r.innerHTML = '<div class="pr-card"><p class="pr-st">Nuk zgjodhe asnjë fushë të rëndësishme.</p><button type="button" class="br-go" id="prre">Provo përsëri</button></div>'; return; }
   var top = rows.filter(function (x) { return x.w === 2 && x.p !== null; }); if (!top.length) top = rows.filter(function (x) { return x.p !== null; });
@@ -3145,7 +3139,7 @@ function kmMatrix() {
 }
 function drawKmRes() {
   $("kmq").hidden = true; var r = $("kmres"); r.hidden = false;
-  if (!KMSAVED) { KMSAVED = true; MPDB.add("krahasimi-partive", KM.map(function (q) { return { ceshtja: q[0], pohimi: q[2], pergjigjja: KMA[q[0]] || null }; })); }
+  if (!KMSAVED) { KMSAVED = true; MPCL.auto("km"); MPDB.add("krahasimi-partive", KM.map(function (q) { return { ceshtja: q[0], pohimi: q[2], pergjigjja: KMA[q[0]] || null }; })); }
   r.innerHTML = kmOrient() + kmMatrix() + KM.map(function (q) {
     var a = KMA[q[0]];
     var ex = KMP.filter(function (pt) { var d = q[3][pt[0]]; return d && d[0] !== "hesht"; }).length;
