@@ -1379,6 +1379,16 @@ var ST = {
   prog: { l: "Në proces", c: "var(--prog)" },
   fail: { l: "E dështuar", c: "var(--bad)" }
 };
+/* Vlerësimi i qëllimeve të planit sipas ministrisë: [statusi, shënimi]. Pa prova = "Pa të dhëna". */
+var MGOAL = {
+  mpjd: [
+    ["nd", "MPJD thotë 117 shtete e njohin Kosovën, por faqja nuk jep datë dhe nuk tregon ndryshim gjatë planit."],
+    ["nd", ""],
+    ["prog", "Pa viza në Shengen nga 1 janari 2024 (KE). Aplikimi për Këshillin e Evropës është nga maji 2022; PACE e mbështeti në 2024, por më 19 shkurt 2026 PACE shkruan se nuk ka përparim procedural. Në NATO dhe OKB nuk jemi anëtarë."],
+    ["nd", ""],
+    ["nd", ""]
+  ]
+};
 var SECTORS = [
   { n: "Drejtësia", objs: [
     ["Miratimi i Strategjisë për Sundimin e Ligjit", "done"], ["Kodi i Procedurës Penale", "done"], ["Gjykata Komerciale", "done"], ["Instituti për Krimet", "done"],
@@ -1391,7 +1401,7 @@ var SECTORS = [
     ["Strategjia 2022-2026", "done"], ["Ligji i ri për financat publike", "fail"], ["Ligji për prokurimin", "fail"] ] },
   { n: "Ekonomia dhe rimëkëmbja", objs: [
     ["Fondi Sovran", "fail"], ["Banka Zhvillimore", "fail"], ["Shuarja e AKP-së", "fail"] ] },
-  { n: "Politika e jashtme", objs: [
+  { n: "Politika e jashtme", note: "Këto janë objektiva që Lëvizja FOL i vlerësoi veç e veç. Nuk janë pesë qëllimet e planit që shfaqen më lart.", objs: [
     ["Këshilli i Evropës", "fail"], ["Shqipëria", "fail"], ["Mërgata", "fail"] ] },
   { n: "Arsimi", note: "Vlerësuar si një bllok i vetëm me gjashtë fusha.", objs: [
     ["Blloku i arsimit (gjashtë fusha)", "fail"] ] }
@@ -1924,7 +1934,14 @@ function drawSecHead() {
   $("sh-sum").innerHTML = parts.map(function (t) { return '<span class="chipx">' + esc(t) + '</span>'; }).join("");
   var sd = sdgBadges(SEC);
   $("sh-sdg").innerHTML = sd ? 'Lidhet me SDG: ' + sd : "";
-  $("secplan").innerHTML = '<h3>Çfarë premtoi plani 2021-2025</h3><ul class="goals">' + m[3].map(function (g) { return '<li>' + esc(g) + '</li>'; }).join("") + '</ul>';
+  $("secplan").innerHTML = '<h3>Çfarë premtoi plani 2021-2025</h3><ul class="goals">' + m[3].map(function (g, i) {
+    var ev = MGOAL[m[0]] && MGOAL[m[0]][i], pl = "";
+    if (ev) {
+      var st = ev[0] === "nd" ? { l: "Pa të dhëna", c: "var(--muted)" } : ST[ev[0]];
+      pl = ' <span class="pill" style="color:' + st.c + '"><i class="dot"></i>' + st.l + '</span>' + (ev[1] ? '<small class="nt">' + esc(ev[1]) + '</small>' : '');
+    }
+    return '<li>' + esc(g) + pl + '</li>';
+  }).join("") + '</ul>' + (MGOAL[m[0]] ? '<p class="nt">Statusi vjen nga prova të pavarura. Ku nuk ka prova të mjaftueshme, shkruajmë «Pa të dhëna», jo «Realizuar».</p>' : '');
   $("sh-sel").value = SEC;
 }
 /* ---------- Seksionet e detajeve (filtrohen sipas sektorit) ---------- */
