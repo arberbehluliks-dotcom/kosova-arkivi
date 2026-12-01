@@ -1,0 +1,3745 @@
+[
+ [
+  "MASHTI 1.1.1",
+  "Ndërtimi i çerdheve të reja dhe adaptimi i hapësirave ekzistuese për edukimin në fëmijërinë e hershme",
+  "MASHTI · €80.04 mln",
+  "arsim çerdhe kopsht fëmijë shkolla"
+ ],
+ [
+  "MASHTI 1.2.2",
+  "Sigurimi i asistentëve për nxënësit me aftësi të kufizuara",
+  "MASHTI · €3.9 mln",
+  "arsim shkolla inkluzion"
+ ],
+ [
+  "MASHTI 1.2.3",
+  "Sigurimi i shujtave falas për të gjithë fëmijët e klasave 1-5",
+  "MASHTI · €38 mln",
+  "arsim shkolla ushqim nxënës"
+ ],
+ [
+  "MASHTI 1.3.4",
+  "Përmirësimi i infrastrukturës në institucionet e edukimit dhe arsimit (ndërtim shkollash)",
+  "MASHTI · €120 mln",
+  "arsim shkolla ndërtim infrastrukturë"
+ ],
+ [
+  "MASHTI 1.6.4",
+  "Ngritja e sistemit efektiv për licencimin dhe gradimin e mësimdhënësve",
+  "MASHTI · €10.8 mln",
+  "arsim mësues mësimdhënës licencim"
+ ],
+ [
+  "MASHTI 1.11.1",
+  "Digjitalizimi i të dhënave, proceseve dhe shërbimeve në funksion të cilësisë së arsimit",
+  "MASHTI · €5.1 mln",
+  "arsim digjitalizim"
+ ],
+ [
+  "MASHTI 1.11.2",
+  "Shfrytëzimi efektiv i teknologjisë së informacionit dhe komunikimit në arsim",
+  "MASHTI · €26.2 mln",
+  "arsim tik teknologji kompjuter"
+ ],
+ [
+  "MASHTI 2.2.2",
+  "Pajisja e shkollave me punëtori dhe mjete për punë praktike (shkolla profesionale)",
+  "MASHTI · €17.5 mln",
+  "arsim shkolla profesionale punësim"
+ ],
+ [
+  "MASHTI 4.1.4",
+  "Përmirësimi i infrastrukturës akademike",
+  "MASHTI · €15.3 mln",
+  "arsim universitet fakultet studentë"
+ ],
+ [
+  "MASHTI 4.3.3",
+  "Dhënia e bursave për studentë brenda dhe jashtë vendit",
+  "MASHTI · €4 mln",
+  "arsim universitet bursa studentë"
+ ],
+ [
+  "MASHTI 5.1.3",
+  "Themelimi i Fondit për Shkencë",
+  "MASHTI · €16.5 mln",
+  "arsim shkencë kërkim hulumtim universitet"
+ ],
+ [
+  "MSH 1.1.1",
+  "Sigurimi i vaksinave kundër COVID-19",
+  "MSH · €39 mln",
+  "shëndetësi vaksina covid"
+ ],
+ [
+  "MSH 2.7.1",
+  "Zbatimi i rekomandimeve nga studimet e fizibilitetit (WBIF, JICA)",
+  "MSH · €53 mln",
+  "shëndetësi spital QKUK investime"
+ ],
+ [
+  "MSH 2.1.4",
+  "Ndërtimi i institucioneve specifike për kujdes paliativ (Hospice)",
+  "MSH · €4 mln",
+  "shëndetësi spital kujdes"
+ ],
+ [
+  "MSH 2.8.2",
+  "Hartimi i Strategjisë Sektoriale të Shëndetësisë 2022-2032",
+  "MSH · €0.5 mln",
+  "shëndetësi strategji"
+ ],
+ [
+  "MSH 3.2.1",
+  "Rritja e shkallës së vaksinimit të fëmijëve sipas kalendarit të rregullt",
+  "MSH · €1.5 mln",
+  "shëndetësi vaksina fëmijë"
+ ],
+ [
+  "MSH 3.3.6",
+  "Sigurimi dhe mirëmbajtja e infrastrukturës në institucionet e kujdesit primar shëndetësor",
+  "MSH · €12.85 mln",
+  "shëndetësi qendra familjare infrastrukturë"
+ ],
+ [
+  "MSH 3.3.7",
+  "Sigurimi i barnave dhe produkteve medicinale",
+  "MSH · €41.6 mln",
+  "shëndetësi barna ilaçe"
+ ],
+ [
+  "MSH 2.4.6",
+  "Zhvillimi i sistemit për imazheri radiologjike (PACS)",
+  "MSH · €1.5 mln",
+  "shëndetësi digjitalizim radiologji"
+ ],
+ [
+  "MFPT 2.1.1",
+  "Skema për rikthimin në punë të personave që humbën vendin e punës gjatë pandemisë",
+  "MFPT · €5 mln",
+  "punësim papunësia punë"
+ ],
+ [
+  "MFPT 2.1.2",
+  "Mbështetje për të punësuarit e rinj për periudhën e rimëkëmbjes ekonomike",
+  "MFPT · €9 mln",
+  "punësim të rinj punë"
+ ],
+ [
+  "MFPT 2.1.3",
+  "Skema për punësimin e garantuar për të rinjtë",
+  "MFPT · €238 mln",
+  "punësim të rinj papunësia punë"
+ ],
+ [
+  "MFPT 2.4.1",
+  "Masa aktive për punësimin e grave",
+  "MFPT · €6 mln",
+  "punësim gra gjinia"
+ ],
+ [
+  "MFPT 5.2.2",
+  "Rritja e numrit të inspektorëve të punës",
+  "MFPT · €5 mln",
+  "punë inspektorat punëtorë"
+ ],
+ [
+  "MFPT 5.2.5",
+  "Rritja e pagës minimale",
+  "MFPT · €22 mln",
+  "paga rroga minimale punëtorë"
+ ],
+ [
+  "MFPT 4.1.1",
+  "Skema për punësim të garantuar sezonal për familjet në ndihmë sociale",
+  "MFPT · €44 mln",
+  "social ndihmë punësim"
+ ],
+ [
+  "MFPT 4.1.2",
+  "Skema për shtesat e fëmijëve",
+  "MFPT · €178.75 mln",
+  "shtesa fëmijë social familje"
+ ],
+ [
+  "MFPT 4.1.3",
+  "Skema për mbështetje për lehonat",
+  "MFPT · €99 mln",
+  "lehona nëna social familje lindje"
+ ],
+ [
+  "MFPT 4.2.3",
+  "Rishikimi i sistemit pensional në Kosovë",
+  "MFPT · €15 mln",
+  "pensione pensioni moshë"
+ ],
+ [
+  "MFPT 4.3.3",
+  "Hartimi i Projektligjit për Ndihmat Sociale",
+  "MFPT · €30 mln",
+  "social ndihmë varfëri"
+ ],
+ [
+  "PKZH 1.2.2",
+  "Inicimi dhe operacionalizimi i procesit të vetingut",
+  "Drejtësia · €0",
+  "drejtësi gjyqësor vetting gjyqtarë prokurorë"
+ ],
+ [
+  "DL 2.1.2",
+  "Projekt Kodi i Procedurës Penale",
+  "Departamenti Ligjor · €500",
+  "drejtësi kod penal ligj"
+ ],
+ [
+  "DL 2.10.1",
+  "Projekt Kodi Civil",
+  "Departamenti Ligjor · €500",
+  "drejtësi kod civil ligj"
+ ],
+ [
+  "DL 2.3.2",
+  "Projektligji për Deklarimin, Prejardhjen dhe Kontrollin e Pasurisë së Zyrtarëve të Lartë Publik",
+  "DL, AKK · €1,000",
+  "korrupsion pasuria drejtësi zyrtarë"
+ ],
+ [
+  "ShKK 2.7.4",
+  "Ngritja e kapaciteteve për stafin e shërbimit korrektues",
+  "ShKK, AKSP",
+  "drejtësi burgje korrektues"
+ ],
+ [
+  "PKZH 5.1.1",
+  "Finalizimi i Strategjisë dhe Planit të Veprimit për Mbrojtje nga Dhuna në Familje",
+  "Koordinatori kundër Dhunës në Familje · €2,500",
+  "dhuna familje gra"
+ ],
+ [
+  "MMPHI 3.1.1",
+  "Ndërtimi i segmentit të autostradës Besi-Merdare (28.6 km)",
+  "MMPHI · €115.9 mln",
+  "autostrada rrugë ndërtim infrastrukturë"
+ ],
+ [
+  "MMPHI 3.1.12",
+  "Ndërtimi i Unazës së Jashtme të Prishtinës",
+  "MMPHI · €127 mln",
+  "rrugë unaza prishtinë infrastrukturë"
+ ],
+ [
+  "MMPHI 3.2.2",
+  "Rehabilitimi dhe modernizimi i fazës së parë për linjën e 10-të hekurudhore (Fushë Kosovë - Hani i Elezit)",
+  "MMPHI · €38.9 mln",
+  "hekurudha hekurudhat tren linja 10 hani elezit"
+ ],
+ [
+  "MMPHI 3.3.3",
+  "Normalizimi i kontrollit të hapësirës ajrore të Republikës së Kosovës",
+  "MMPHI, AAC · €13 mln",
+  "aviacion aeroport ajror"
+ ],
+ [
+  "MMPHI 3.4.19",
+  "Mirëmbajtja e rrugëve nacionale, rajonale dhe autoudhëve të Kosovës",
+  "MMPHI · €85.8 mln",
+  "rrugë mirëmbajtje autostrada infrastrukturë"
+ ],
+ [
+  "MMPHI 3.4.20",
+  "Mirëmbajtja dhe sinjalizimi i rrugëve nacionale dhe rajonale",
+  "MMPHI · €14.5 mln",
+  "rrugë sinjalizim mirëmbajtje"
+ ],
+ [
+  "MMPHI 2.4.13",
+  "Sigurimi i banimit të përballueshëm për 4000 familje, përmes programit 120x120 dhe 150x150",
+  "MMPHI · €66 mln",
+  "banim strehim shtëpi familje"
+ ],
+ [
+  "PKZH 4.6.2",
+  "Lidhja e MM për hekurudha me Anglinë dhe Gjermaninë",
+  "Buxheti €0",
+  "hekurudha hekurudhat tren"
+ ],
+ [
+  "PKZH 4.6.1",
+  "Lidhja e MM për aviacion me Maqedoninë, Malin e Zi, SHBA, Izraelin",
+  "Buxheti €50,000",
+  "aviacion aeroport fluturime"
+ ],
+ [
+  "MPB 4.3.6",
+  "Themelimi i njësisë së zjarrfikjes dhe shpëtimit për autostrada",
+  "AME/MPB · €6.13 mln",
+  "autostrada rrugë zjarrfikës emergjenca"
+ ],
+ [
+  "MBPZHR 1.1.2",
+  "Hartimi dhe zbatimi vjetor i Programit për Zhvillim Rural",
+  "MBPZHR · €70.3 mln",
+  "bujqësi fermerë ruralë fshat"
+ ],
+ [
+  "MBPZHR 1.1.3",
+  "Hartimi dhe zbatimi vjetor i Programit për Pagesat Direkte/Subvencione",
+  "MBPZHR · €126.75 mln",
+  "bujqësi fermerë subvencione"
+ ],
+ [
+  "MBPZHR 1.3.1",
+  "Organizimi i tregut të përbashkët për produktet bujqësore (çmime minimale)",
+  "MBPZHR · €4 mln",
+  "bujqësi fermerë çmime treg"
+ ],
+ [
+  "MBPZHR 1.3.3",
+  "Funksionalizimi i Fondit për sigurime bujqësore",
+  "MBPZHR · €12 mln",
+  "bujqësi fermerë sigurime"
+ ],
+ [
+  "MBPZHR 2.3.1",
+  "Studimi i fizibilitetit të projekteve të ujitjes sipas Master Planit për Ujitjen e Tokave Bujqësore",
+  "MBPZHR · €10 mln",
+  "ujitje uji bujqësi diga"
+ ],
+ [
+  "MBPZHR 2.3.2",
+  "Rehabilitimi dhe zgjerimi i sistemeve të ujitjes",
+  "MBPZHR · €14.58 mln",
+  "ujitje uji bujqësi"
+ ],
+ [
+  "PKZH 1.3.10",
+  "Studim fizibiliteti për vendet e mundshme të akumulimit të ujërave",
+  "ARPL · €2.0 mln",
+  "diga akumulim uji ujë ujëra"
+ ],
+ [
+  "PKZH 1.3.11",
+  "Studim fizibiliteti për hidrosistemin Kikë-Kremenatë-Gjyrishec (projekti FLOWS)",
+  "ARPL · €24 mln · Banka Botërore",
+  "diga uji ujë ujitje"
+ ],
+ [
+  "PKZH 1.3.12",
+  "Rehabilitimi dhe ndërtimi i infrastrukturës mbrojtëse përgjatë lumenjve në zonat urbane",
+  "ARPL · €5.38 mln",
+  "lumenj përmbytje uji ujë"
+ ],
+ [
+  "PKZH 1.3.13",
+  "Asistencë teknike, VNMS dhe dizajn paraprak për fazën e parë të projektit Lepenc (diga e Firajës)",
+  "ARPL · €1.8 mln · WBIF",
+  "diga uji ujë lepenc firaje ibër"
+ ],
+ [
+  "PKZH 1.3.14",
+  "Studim i sigurisë së digave ekzistuese",
+  "ARPL · €270,400",
+  "diga siguri uji ujë"
+ ],
+ [
+  "PKZH 1.3.20",
+  "Hartimi i hartave të rrezikut nga përmbytjet",
+  "ARPL · €2.5 mln",
+  "përmbytje lumenj uji ujë"
+ ],
+ [
+  "ME 1.2.2",
+  "Revitalizimi i TC Kosova B (B1 dhe B2): investim në uljen e ndotjes",
+  "KEK · €76.4 mln",
+  "energji elektrike termocentral kek ndotje"
+ ],
+ [
+  "ME 1.2.4",
+  "Master Plani për shpërndarjen e gazit natyror në Kosovë",
+  "ME · €1.5 mln",
+  "energji gaz natyror"
+ ],
+ [
+  "ME 1.2.6",
+  "Funksionalizimi i ngrohtores së qytetit në Gjakovë",
+  "ME · €0.9 mln",
+  "energji ngrohje gjakovë"
+ ],
+ [
+  "ME 1.3.1",
+  "Masat e efiçiencës së energjisë në institucionet publike qendrore",
+  "AKEE · €6.5 mln",
+  "energji efiçiencë ndërtesa"
+ ],
+ [
+  "ME 1.3.3",
+  "Programi për zbatimin e masave të efiçiencës së energjisë me komunat",
+  "ME, AKEE · €6 mln",
+  "energji efiçiencë komuna"
+ ],
+ [
+  "ME 1.3.11",
+  "Përkrahja financiare e masave të efiçiencës përmes Fondit të Kosovës për EE",
+  "FKEE · €5 mln",
+  "energji efiçiencë amvisëri"
+ ],
+ [
+  "MAPL 1.1.14",
+  "Portali nacional për cilësinë e ajrit në Kosovë",
+  "AMMK · €1.29 mln",
+  "mjedis ajri ndotja ajër"
+ ],
+ [
+  "MAPL 1.2.12",
+  "Zgjerimi i deponisë në Dragash dhe Gjilan",
+  "MAPL · €6.2 mln",
+  "mjedis mbeturina deponi"
+ ],
+ [
+  "MAPL 1.3.8",
+  "Plani i menaxhimit për Pellgun e Lumit Drini i Bardhë",
+  "ARPL · €2 mln",
+  "mjedis lumë uji ujë"
+ ],
+ [
+  "MAPL 2.3.3",
+  "Planet komunale emergjente për rimëkëmbje ekonomike",
+  "MAPL · €6.3 mln",
+  "komuna komunat zhvillim lokal"
+ ],
+ [
+  "MAPL 3.1.1",
+  "Mbi 50 projekte të financuara në nivelin komunal",
+  "MAPL · €7.75 mln",
+  "komuna komunat projekte lokal"
+ ],
+ [
+  "MAPL 4.2.1",
+  "Zhvillimi i platformës shtetërore EKOMUNAT",
+  "MAPL, MPB · €0.26 mln",
+  "komuna komunat digjitalizim"
+ ],
+ [
+  "MINT 2.4.1",
+  "Përkrahja e infrastrukturës drejt zonave ekonomike në bashkëpunim me komunat",
+  "DZHR · €0.9 mln",
+  "zona ekonomike biznese komuna investime"
+ ],
+ [
+  "DZHR 2.5.7",
+  "Lansimi dhe zbatimi i programit për zhvillim rajonal të balancuar (përkrahja e bizneseve)",
+  "DZHR · €7.35 mln",
+  "zhvillim rajonal biznese komuna grante"
+ ],
+ [
+  "MINT 2.2.1",
+  "Mbështetja e bizneseve fillestare (start-up) përfshirë projektet inovative",
+  "MINT · €12.15 mln",
+  "biznese start up inovacion ndërmarrësi"
+ ],
+ [
+  "MPB 3.15.1",
+  "Lansimi i platformës eKosova",
+  "ASHI/MPB · €2.2 mln",
+  "digjitalizim e-kosova shërbime elektronike"
+ ],
+ [
+  "MPB 3.9.1",
+  "Ndërtimi dhe funksionalizimi i qendrës së dytë të të dhënave shtetërore",
+  "ASHI/MPB · €3.5 mln",
+  "digjitalizim të dhëna kibernetik"
+ ],
+ [
+  "DPTTIK 2.1.1",
+  "Shtrirja e infrastrukturës brezgjerë (internet) në zona të pambuluara",
+  "DPTTIK · €8.06 mln",
+  "internet brezgjerë digjitalizim fshat tik"
+ ],
+ [
+  "DPTTIK 2.1.5",
+  "Pilotimi i 5G në Kosovë",
+  "DPTTIK · €0.8 mln",
+  "5g internet telekomunikacion tik"
+ ],
+ [
+  "DPTTIK 2.2.6",
+  "Hartimi i Strategjisë së re Digjitale të Kosovës 2021-2030",
+  "DPTTIK · €0",
+  "digjitalizim strategji tik"
+ ],
+ [
+  "MKRS 1.4.4",
+  "Restaurimi i plotë dhe revitalizimi i aseteve të trashëgimisë kulturore",
+  "MKRS · €55.5 mln",
+  "kulturë trashëgimi monumente restaurim"
+ ],
+ [
+  "MKRS 1.7.3",
+  "Zhvillimi i projekteve muzeale kombëtare dhe komunale",
+  "MKRS · €13.4 mln",
+  "kulturë muze"
+ ],
+ [
+  "MKRS 4.8.1",
+  "Vlerësimi dhe përmirësimi i infrastrukturës ekzistuese sportive",
+  "MKRS, MMPHI · €49.4 mln",
+  "sport stadium palestra infrastrukturë"
+ ],
+ [
+  "MKRS 4.8.2",
+  "Projekte të reja infrastrukturore sportive",
+  "MKRS, MMPHI · €41 mln",
+  "sport stadium palestra ndërtim"
+ ],
+ [
+  "MKRS 4.7.2",
+  "Bursat për sportistë",
+  "MKRS · €2.6 mln",
+  "sport sportistë bursa"
+ ],
+ [
+  "MKRS 3.1.1",
+  "Themelimi i Fondit për Ndërmarrësit e Rinj",
+  "MKRS · €0.4 mln",
+  "rini të rinj biznes ndërmarrësi"
+ ],
+ [
+  "MKRS 3.1.2",
+  "Subvencionimi i pagave për të rinjtë në praktika pune",
+  "MKRS · €0.6 mln",
+  "rini të rinj praktikë punësim paga"
+ ],
+ [
+  "MKRS 5.1.2",
+  "Hartimi i master planeve multi-sektoriale për zonat me interes të veçantë (turizëm)",
+  "MKRS, MINT · €1 mln",
+  "turizëm zona turistike"
+ ],
+ [
+  "MINT 1.6.2",
+  "Përkrahja e turizmit rural përfshirë ndërtimin e bujtinave",
+  "Departamenti i Turizmit · €0.45 mln",
+  "turizëm bujtina fshat"
+ ],
+ [
+  "DRAKD 4.4.2",
+  "Organizimi i manifestimit „Ditët e Diasporës në Kosovë“",
+  "Diaspora · €370,000",
+  "diaspora mërgata kulturë"
+ ],
+ [
+  "DRAKD 4.3.1",
+  "Blerja e lektyrave dhe librave bazë për mësimin plotësues në diasporë",
+  "Diaspora · €75,000",
+  "diaspora mërgata arsim shkollë shqipe"
+ ],
+ [
+  "MMK 3.3.1",
+  "Përkrahja për kthim në rindërtimin dhe rinovimin e shtëpive",
+  "MMK · €8.69 mln",
+  "komunitete kthim banim"
+ ],
+ [
+  "MMK 3.3.4",
+  "Projekte infrastrukturore në bashkëpunim ndërmjet nivelit qendror dhe lokal",
+  "DMMP · €3.1 mln",
+  "komunitete komuna infrastrukturë"
+ ],
+ [
+  "AKK 2.3.14",
+  "Projekti për patundshmëri dhe infrastrukturë gjeohapësinore",
+  "Agjencia Kadastrale · €14.6 mln",
+  "kadastër toka pronë patundshmëri"
+ ],
+ [
+  "AKK 2.3.12",
+  "Kompletimi i projektit të sistemit të adresave",
+  "Agjencia Kadastrale · €0.2 mln",
+  "kadastër adresa"
+ ],
+ [
+  "ZKM 1.1.1",
+  "Vendosja e tipeve dhe hierarkisë së dokumenteve strategjike",
+  "ZKM · €0.01 mln",
+  "planifikim strategjik dokumente hierarki",
+  "a"
+ ],
+ [
+  "ZKM 1.1.2",
+  "Hartimi dhe miratimi i Strategjisë Kombëtare për Zhvillim",
+  "ZKM · €0.1 mln",
+  "strategji zhvillim kombëtare planifikim",
+  "a"
+ ],
+ [
+  "ZKM 1.1.3",
+  "Definimi i sektorëve të politikave për procesin e buxhetimit",
+  "ZKM · €0.04 mln",
+  "sektorë politika buxhetim planifikim",
+  "a"
+ ],
+ [
+  "ZKM 1.1.5",
+  "Hartimi dhe miratimi i kalendarit të integruar të planifikimit",
+  "ZKM · €0.01 mln",
+  "kalendar planifikim integruar qeverisje",
+  "a"
+ ],
+ [
+  "ZKM 1.1.7",
+  "Rishikimi i moduleve të trajnimit për planifikim strategjik",
+  "ZKM · €0.01 mln",
+  "trajnim module planifikim strategjik",
+  "a"
+ ],
+ [
+  "ZKM 1.1.8",
+  "Organizimi i trajnimeve për planifikim strategjik",
+  "ZKM · €0.04 mln",
+  "trajnime planifikim strategjik administratë",
+  "a"
+ ],
+ [
+  "ZKM 1.2.5",
+  "Rishikimi i manualit për planifikimin e dokumenteve strategjike",
+  "ZKM · €0.01 mln",
+  "manual planifikim dokumente strategjike",
+  "a"
+ ],
+ [
+  "ZKM 1.3.1",
+  "Hartimi dhe miratimi i Programit Kombëtar për MSA 2021-2025",
+  "ZKM · €0.15 mln",
+  "msa integrim evropian program kombëtar",
+  "a"
+ ],
+ [
+  "ZKM 1.3.2",
+  "Rishikimi i Programit Kombëtar për Zbatimin e MSA-së",
+  "ZKM · €0.03 mln",
+  "msa zbatim integrim evropian",
+  "a"
+ ],
+ [
+  "ZKM 1.3.3",
+  "Hartimi dhe miratimi i Planit të Veprimit ERA II",
+  "ZKM · €0.03 mln",
+  "era integrim evropian plan veprimi",
+  "a"
+ ],
+ [
+  "ZKM 2.3.6",
+  "Përmirësimi i qasjes në Regjistrin Qendror për Leje dhe Licenca",
+  "ZKM · €0.01 mln",
+  "leje licenca regjistër biznes",
+  "a"
+ ],
+ [
+  "ZKM 2.3.7",
+  "Kryerja e gijotinës së akteve nënligjore",
+  "ZKM · €0.2 mln",
+  "gijotinë akte nënligjore rregullim biznes",
+  "a"
+ ],
+ [
+  "ZKM 2.3.10",
+  "Avancimi i faqes web të Gazetës Zyrtare",
+  "ZKM · €0.08 mln",
+  "gazeta zyrtare faqe web digjitalizim",
+  "a"
+ ],
+ [
+  "ZKM 2.5.1",
+  "Përmirësimi i platformës online për konsultimet publike",
+  "ZKM · €0.01 mln",
+  "konsultime publike platformë transparencë",
+  "a"
+ ],
+ [
+  "ZKM 3.2.1",
+  "Ngritja e kapaciteteve për vlerësimin e ndikimit gjinor",
+  "ZKM · €0.01 mln",
+  "barazi gjinore kapacitete vlerësim ndikimi",
+  "a"
+ ],
+ [
+  "ZKM 3.2.2",
+  "Hartimi i koncept dokumentit për buxhetimin gjinor",
+  "ZKM · €0.03 mln",
+  "buxhetim gjinor barazi koncept",
+  "a"
+ ],
+ [
+  "ZKM 3.3.1",
+  "Ngritja e kapaciteteve për trajtimin e dhunës në familje",
+  "ZKM · €0.04 mln",
+  "dhunë familje kapacitete mbrojtje",
+  "a"
+ ],
+ [
+  "ZKM 3.3.2",
+  "Ngritja e kapaciteteve të mekanizmave për barazi gjinore",
+  "ZKM · €0.05 mln",
+  "barazi gjinore mekanizma kapacitete",
+  "a"
+ ],
+ [
+  "ZKM 3.3.3",
+  "Model i kostos ekonomike për strehimoret e dhunës në familje",
+  "ZKM · €0.02 mln",
+  "strehimore dhunë familje kosto",
+  "a"
+ ],
+ [
+  "ZKM 3.4.1",
+  "Subvencionimi i OJQ-ve dhe iniciativave për fuqizimin e gruas",
+  "ZKM · €0.38 mln",
+  "gra fuqizim ojq subvencione",
+  "a"
+ ],
+ [
+  "ZKM 3.4.2",
+  "Masa afirmative për regjistrimin e pronës së përbashkët",
+  "ZKM · €0 mln",
+  "pronë gra regjistrim masa afirmative",
+  "a"
+ ],
+ [
+  "ZKM 3.4.3",
+  "Realizimi i fushatave vetëdijësuese për barazinë gjinore",
+  "ZKM · €0.08 mln",
+  "fushata vetëdijesim barazi gjinore",
+  "a"
+ ],
+ [
+  "ZKM 3.4.4",
+  "Hulumtime specifike në fushën e barazisë gjinore",
+  "ZKM · €0.14 mln",
+  "hulumtime barazi gjinore gra",
+  "a"
+ ],
+ [
+  "ZKM 3.5.1",
+  "Programi dhe plani i veprimit për të drejtat e njeriut",
+  "ZKM · €0.01 mln",
+  "të drejtat e njeriut program plan veprimi",
+  "a"
+ ],
+ [
+  "ZKM 3.5.5",
+  "Funksionalizimi i grupit koordinues ndërministror për të drejtat e njeriut",
+  "ZKM · €0.01 mln",
+  "të drejtat e njeriut koordinim ndërministror",
+  "a"
+ ],
+ [
+  "ZKM 3.5.6",
+  "Ngritja e kapaciteteve për të drejtat e njeriut për zyrtarët",
+  "ZKM · €0.01 mln",
+  "të drejtat e njeriut kapacitete zyrtarë",
+  "a"
+ ],
+ [
+  "ZKM 3.5.7",
+  "Zhvillimi i kornizës me indikatorë për ligjin anti-diskriminim",
+  "ZKM · €0 mln",
+  "anti-diskriminim indikatorë ligj",
+  "a"
+ ],
+ [
+  "ZKM 3.6.2",
+  "Trajnime për mekanizmat institucionalë kundër diskriminimit",
+  "ZKM · €0 mln",
+  "diskriminim trajnime mekanizma institucionalë",
+  "a"
+ ],
+ [
+  "ZKM 3.6.3",
+  "Fushata dhe hulumtime në fushën e mbrojtjes nga diskriminimi",
+  "ZKM · €0 mln",
+  "diskriminim fushata hulumtime mbrojtje",
+  "a"
+ ],
+ [
+  "ZKM 3.6.4",
+  "Hartimi i strategjisë për komunitetet rom, ashkali dhe egjiptian",
+  "ZKM · €0 mln",
+  "rom ashkali egjiptianë strategji komunitete",
+  "a"
+ ],
+ [
+  "ZKM 3.8.1",
+  "Ofrimi i shërbimeve në gjuhën e shenjave përmes interpretëve",
+  "ZKM · €0.2 mln",
+  "gjuha e shenjave aftësi të kufizuara interpretë",
+  "a"
+ ],
+ [
+  "ZKM 3.8.2",
+  "Funksionalizimi i Këshillit për personat me aftësi të kufizuara",
+  "ZKM · €0.01 mln",
+  "aftësi të kufizuara këshill përfshirje",
+  "a"
+ ],
+ [
+  "ZKM 3.8.3",
+  "Plani i veprimit për të drejtat e PAK 2021-2023",
+  "ZKM · €0.01 mln",
+  "aftësi të kufizuara plan veprimi të drejta",
+  "a"
+ ],
+ [
+  "ZKM 3.9.1",
+  "Akte nënligjore që dalin nga ligji për mbrojtjen e fëmijëve",
+  "ZKM · €0 mln",
+  "fëmijë mbrojtje akte nënligjore",
+  "a"
+ ],
+ [
+  "ZKM 4.1.1",
+  "Miratimi i Strategjisë së Sigurisë së Kosovës",
+  "ZKM · €0 mln",
+  "siguri strategji kombëtare qeveri",
+  "a"
+ ],
+ [
+  "ZKM 4.1.2",
+  "Përgatitja e fjalorit të terminologjisë së sigurisë",
+  "ZKM · €0.01 mln",
+  "siguri terminologji fjalor këshill",
+  "a"
+ ],
+ [
+  "ZKM 4.4.1",
+  "Ngritja e kapaciteteve të hetuesve të KHAIAS-it",
+  "ZKM · €0.16 mln",
+  "inteligjencë hetues kapacitete siguri",
+  "a"
+ ],
+ [
+  "ZKM 4.4.2",
+  "Plotësimi i standardeve dhe lobimi për anëtarësim",
+  "ZKM · €0.15 mln",
+  "inteligjencë standarde anëtarësim lobim",
+  "a"
+ ],
+ [
+  "ZKM 4.4.3",
+  "Sigurimi i ekspertizave profesionale të sigurisë",
+  "ZKM · €0.15 mln",
+  "inteligjencë ekspertizë siguri profesionale",
+  "a"
+ ],
+ [
+  "ZKM 4.5.1",
+  "Blerja e pajisjeve profesionale dhe uniformave",
+  "ZKM · €0.05 mln",
+  "pajisje uniforma siguri blerje",
+  "a"
+ ],
+ [
+  "ZKM 4.6.1",
+  "Lidhja e memorandumeve për aviacion me vende të ndryshme",
+  "ZKM · €0.05 mln",
+  "aviacion memorandume marrëveshje ndërkombëtare",
+  "a"
+ ],
+ [
+  "ZKM 5.1.1",
+  "Hartimi dhe aprovimi i programit të komunikimit",
+  "ZKM · €0.01 mln",
+  "komunikim program qeveri publik",
+  "a"
+ ],
+ [
+  "ZKM 5.2.1",
+  "Publikimi i OP-eds dhe artikujve tematik ndërkombëtarë",
+  "ZKM · €0.02 mln",
+  "komunikim artikuj ndërkombëtarë publikim",
+  "a"
+ ],
+ [
+  "ZKM 5.2.4",
+  "Sesione informuese me redaktorë dhe gazetarë",
+  "ZKM · €0.01 mln",
+  "gazetarë media sesione informuese",
+  "a"
+ ],
+ [
+  "ZKM 5.2.5",
+  "Fushata informuese tematike për vetëdijen e publikut",
+  "ZKM · €0.42 mln",
+  "fushata informim vetëdijesim publik",
+  "a"
+ ],
+ [
+  "ZKM 5.3.1",
+  "Trajnimi i trajnerëve për komunikim me publikun",
+  "ZKM · €0.02 mln",
+  "komunikim trajnim trajnerë publik",
+  "a"
+ ],
+ [
+  "ZKM 5.3.2",
+  "Trajnime për zyrtarët e komunikimit për praktika efektive",
+  "ZKM · €0.04 mln",
+  "komunikim trajnime zyrtarë praktika",
+  "a"
+ ],
+ [
+  "ZKM 5.3.3",
+  "Ngritja e kapaciteteve për diplomacinë digjitale",
+  "ZKM · €0 mln",
+  "diplomaci digjitale kapacitete komunikim",
+  "a"
+ ],
+ [
+  "ZKM 5.4.1",
+  "Organizimi i debateve për projektligje dhe dokumente strategjike",
+  "ZKM · €0 mln",
+  "debate projektligje dokumente strategjike",
+  "a"
+ ],
+ [
+  "MPJD 1.2.1",
+  "Formimi i grupit punues për draftimin e projektligjit",
+  "MPJD · €0 mln",
+  "ligj grup punues hartim jashtme",
+  "a"
+ ],
+ [
+  "MPJD 1.2.4",
+  "Procesi i hartimit të akteve nënligjore",
+  "MPJD · €0 mln",
+  "akte nënligjore hartim punë të jashtme",
+  "a"
+ ],
+ [
+  "MPJD 1.3.1",
+  "Formimi i grupit punues për hartimin e PLPSH",
+  "MPJD · €0 mln",
+  "plpsh grup punues hartim",
+  "a"
+ ],
+ [
+  "MPJD 1.3.4",
+  "Grupi punues për vlerësimin ex-post të PLPSH",
+  "MPJD · €0 mln",
+  "plpsh vlerësim ex-post grup",
+  "a"
+ ],
+ [
+  "MPJD 1.7.1",
+  "Harmonizimi i rregullores së funksionimit të AD-së",
+  "MPJD · €0.01 mln",
+  "akademi diplomatike rregullore harmonizim",
+  "a"
+ ],
+ [
+  "MPJD 1.7.2",
+  "Plani i punës së Akademisë Diplomatike",
+  "MPJD · €0.01 mln",
+  "akademi diplomatike plan pune",
+  "a"
+ ],
+ [
+  "MPJD 1.7.3",
+  "Vlerësimi i aftësive profesionale të shërbimit të jashtëm",
+  "MPJD · €0.25 mln",
+  "shërbim i jashtëm aftësi vlerësim diplomatë",
+  "a"
+ ],
+ [
+  "MPJD 1.7.4",
+  "Ristrukturimi i Bordit të Akademisë",
+  "MPJD · €0.08 mln",
+  "akademi diplomatike bord ristrukturim",
+  "a"
+ ],
+ [
+  "MPJD 1.7.5",
+  "Publikime në politikën e jashtme dhe diplomaci",
+  "MPJD · €0.25 mln",
+  "publikime politikë e jashtme diplomaci",
+  "a"
+ ],
+ [
+  "MPJD 1.8.1",
+  "Auditimi i rekrutimeve",
+  "MPJD · €0.05 mln",
+  "auditim rekrutim burime njerëzore",
+  "a"
+ ],
+ [
+  "MPJD 1.8.2",
+  "Verifikimi i pozitave dhe gradave",
+  "MPJD · €0.05 mln",
+  "pozita gradat verifikim burime njerëzore",
+  "a"
+ ],
+ [
+  "MPJD 1.9.1",
+  "Rifunksionalizimi dhe instalimi i SIVK-ut në MDK",
+  "MPJD · €0.3 mln",
+  "sivk sistem informativ instalim",
+  "a"
+ ],
+ [
+  "MPJD 1.9.2",
+  "Përditësimi i SIVK-ut dhe pajisjeve teknike",
+  "MPJD · €0.05 mln",
+  "sivk përditësim pajisje teknike",
+  "a"
+ ],
+ [
+  "MPJD 2.1.1",
+  "Krijimi i komisioneve të përbashkëta për marrëveshje",
+  "MPJD · €0.05 mln",
+  "komisione të përbashkëta marrëveshje bilaterale",
+  "a"
+ ],
+ [
+  "MPJD 2.1.2",
+  "Forume ekonomike në Kosovë dhe diasporë",
+  "MPJD · €0.02 mln",
+  "forume ekonomike diasporë bashkëpunim",
+  "a"
+ ],
+ [
+  "MPJD 2.2.1",
+  "Komunikime për formalizimin e partneriteteve",
+  "MPJD · €0.25 mln",
+  "partneritete formalizim komunikim diplomaci",
+  "a"
+ ],
+ [
+  "MPJD 2.3.1",
+  "Komunikime për formalizimin e partneriteteve strategjike",
+  "MPJD · €0.1 mln",
+  "partneritete strategjike diplomaci",
+  "a"
+ ],
+ [
+  "MPJD 2.3.2",
+  "Konsulta politike, ekonomike dhe kulturore me rajonin",
+  "MPJD · €0.1 mln",
+  "konsulta rajon politike kulturë",
+  "a"
+ ],
+ [
+  "MPJD 2.4.1",
+  "Marrëveshje për marrëdhënie diplomatike me shtete të tjera",
+  "MPJD · €0.39 mln",
+  "marrëdhënie diplomatike shtete njohje",
+  "a"
+ ],
+ [
+  "MPJD 2.4.2",
+  "Marrëveshje në fusha me interes të përbashkët",
+  "MPJD · €0.75 mln",
+  "marrëveshje bilaterale interes të përbashkët",
+  "a"
+ ],
+ [
+  "MPJD 2.5.1",
+  "Strategji lobimi për njohje nga shtete jo-njohëse",
+  "MPJD · €0.31 mln",
+  "lobim njohje shtete pavarësi",
+  "a"
+ ],
+ [
+  "MPJD 3.1.1",
+  "Konsultime të rregullta me vendet me interes strategjik",
+  "MPJD · €0.15 mln",
+  "konsultime vende strategjike diplomaci",
+  "a"
+ ],
+ [
+  "MPJD 3.2.1",
+  "Bashkëpunimi me NATO dhe Partneriteti për Paqe",
+  "MPJD · €0.16 mln",
+  "nato partneritet paqe siguri",
+  "a"
+ ],
+ [
+  "MPJD 3.2.2",
+  "Pjesëmarrja e FSK-së në misione dhe marrëveshjet SOFA",
+  "MPJD · €0.14 mln",
+  "fsk misione sofa siguri",
+  "a"
+ ],
+ [
+  "MPJD 3.2.3",
+  "Përfaqësimi në selinë e NATO-s dhe atashe ushtarakë",
+  "MPJD · €0.09 mln",
+  "nato përfaqësim atashe ushtarakë",
+  "a"
+ ],
+ [
+  "MPJD 3.3.1",
+  "Thellimi i bashkëpunimit me organizata ndërkombëtare",
+  "MPJD · €0.17 mln",
+  "organizata ndërkombëtare bashkëpunim anëtarësim",
+  "a"
+ ],
+ [
+  "MPJD 3.3.3",
+  "Përditësimi i listës së organizatave dhe dosjeve",
+  "MPJD · €0.15 mln",
+  "organizata ndërkombëtare lista dosje",
+  "a"
+ ],
+ [
+  "MPJD 3.4.2",
+  "Takime të grupit punues për Kapitullin 31 të MSA-së",
+  "MPJD · €0.03 mln",
+  "msa kapitulli 31 bashkim evropian",
+  "a"
+ ],
+ [
+  "MPJD 3.4.4",
+  "Konsulta politike me shtetet anëtare të BE-së",
+  "MPJD · €0.07 mln",
+  "be konsulta shtete anëtare",
+  "a"
+ ],
+ [
+  "MPJD 3.4.5",
+  "Takime për përmbylljen e liberalizimit të vizave",
+  "MPJD · €0.03 mln",
+  "liberalizim vizash be takime",
+  "a"
+ ],
+ [
+  "MPJD 3.4.7",
+  "Marrëdhënie diplomatike dhe ambasada në Poloni",
+  "MPJD · €0.03 mln",
+  "poloni ambasadë marrëdhënie diplomatike",
+  "a"
+ ],
+ [
+  "MPJD 3.4.8",
+  "Takime me drejtorë të MPJ-ve të rajonit",
+  "MPJD · €0.02 mln",
+  "rajon mpj takime diplomaci",
+  "a"
+ ],
+ [
+  "MPJD 3.4.9",
+  "Takime me pesë shtetet jo-njohëse të BE-së",
+  "MPJD · €0.04 mln",
+  "be jo-njohëse njohje takime",
+  "a"
+ ],
+ [
+  "MPJD 3.5.1",
+  "Iniciimi i anëtarësimit në organizata rajonale",
+  "MPJD · €0.46 mln",
+  "organizata rajonale anëtarësim",
+  "a"
+ ],
+ [
+  "MPJD 3.5.2",
+  "Pjesëmarrje aktive në organizata dhe iniciativa rajonale",
+  "MPJD · €1 mln",
+  "organizata rajonale iniciativa pjesëmarrje",
+  "a"
+ ],
+ [
+  "MPJD 3.5.3",
+  "Përcjellja e zbatimit të marrëveshjeve",
+  "MPJD · €0.04 mln",
+  "marrëveshje zbatim monitorim rajon",
+  "a"
+ ],
+ [
+  "MPJD 4.1.1",
+  "Vizita të bizneseve të diasporës në Kosovë",
+  "MPJD · €0.04 mln",
+  "diasporë biznes vizita investime",
+  "a"
+ ],
+ [
+  "MPJD 4.1.2",
+  "Pjesëmarrje në aktivitete të rrjeteve të biznesit diasporës",
+  "MPJD · €0.07 mln",
+  "diasporë rrjete biznesi",
+  "a"
+ ],
+ [
+  "MPJD 4.1.3",
+  "Analizë e ndikimit të remitencave nga diaspora",
+  "MPJD · €0.03 mln",
+  "diasporë remitenca analizë",
+  "a"
+ ],
+ [
+  "MPJD 4.1.4",
+  "Forume ekonomike për tërheqjen e investimeve të diasporës",
+  "MPJD · €0.25 mln",
+  "diasporë forume investime",
+  "a"
+ ],
+ [
+  "MPJD 4.1.5",
+  "Panaire me prodhuesit vendorë dhe diasporën",
+  "MPJD · €0.15 mln",
+  "diasporë panaire prodhues vendorë",
+  "a"
+ ],
+ [
+  "MPJD 4.1.6",
+  "Takime B2B me bizneset e diasporës",
+  "MPJD · €0.1 mln",
+  "diasporë b2b biznese takime",
+  "a"
+ ],
+ [
+  "MPJD 4.1.7",
+  "Sesione informuese për investitorët nga diaspora",
+  "MPJD · €0.05 mln",
+  "diasporë investitorë sesione informuese",
+  "a"
+ ],
+ [
+  "MPJD 4.2.2",
+  "Takime me ekspert nga diaspora",
+  "MPJD · €0.12 mln",
+  "diasporë ekspertë takime",
+  "a"
+ ],
+ [
+  "MPJD 4.2.3",
+  "Data bazë me ekspertë nga diaspora",
+  "MPJD · €0.09 mln",
+  "diasporë ekspertë databazë",
+  "a"
+ ],
+ [
+  "MPJD 4.2.4",
+  "Themelimi i shoqatave të juristëve në diasporë",
+  "MPJD · €0.09 mln",
+  "diasporë juristë shoqata",
+  "a"
+ ],
+ [
+  "MPJD 4.3.1",
+  "Libra dhe materiale për mësimin plotësues në diasporë",
+  "MPJD · €0.07 mln",
+  "diasporë mësim plotësues libra",
+  "a"
+ ],
+ [
+  "MPJD 4.3.2",
+  "Ekskursione mësimore për nxënës nga diaspora",
+  "MPJD · €0.23 mln",
+  "diasporë nxënës ekskursione arsim",
+  "a"
+ ],
+ [
+  "MPJD 4.3.3",
+  "Shkolla verore për nxënës nga diaspora",
+  "MPJD · €0.04 mln",
+  "diasporë shkollë verore nxënës",
+  "a"
+ ],
+ [
+  "MPJD 4.3.4",
+  "Kuize të diturisë në diasporë",
+  "MPJD · €0.06 mln",
+  "diasporë kuiz njohuri nxënës",
+  "a"
+ ],
+ [
+  "MPJD 4.3.5",
+  "Pilot-projekti Ta njohim Atdheun",
+  "MPJD · €0.01 mln",
+  "diasporë atdhe pilot nxënës",
+  "a"
+ ],
+ [
+  "MPJD 4.3.6",
+  "Festivale me fëmijë nga diaspora",
+  "MPJD · €0.07 mln",
+  "diasporë festivale fëmijë kulturë",
+  "a"
+ ],
+ [
+  "MPJD 4.3.7",
+  "Seminare për mësuesit në diasporë",
+  "MPJD · €0.1 mln",
+  "diasporë mësues seminare arsim",
+  "a"
+ ],
+ [
+  "MPJD 4.3.9",
+  "Takime sensibilizuese me mësues, prindër dhe shoqata",
+  "MPJD · €0.03 mln",
+  "diasporë mësues prindër sensibilizim",
+  "a"
+ ],
+ [
+  "MPJD 4.3.10",
+  "Mbështetje për shoqatat e mësuesve në diasporë",
+  "MPJD · €0.01 mln",
+  "diasporë mësues shoqata mbështetje",
+  "a"
+ ],
+ [
+  "MPJD 4.3.11",
+  "Sensibilizimi për mësimin plotësues përmes materialeve",
+  "MPJD · €0.07 mln",
+  "diasporë mësim plotësues sensibilizim",
+  "a"
+ ],
+ [
+  "MPJD 4.4.2",
+  "Manifestimi Ditët e Diasporës në Kosovë",
+  "MPJD · €0.37 mln",
+  "diasporë manifestim ditët kulturë",
+  "a"
+ ],
+ [
+  "MPJD 4.4.3",
+  "Manifestimi Ditët e Kulturës Shqiptare në Diasporë",
+  "MPJD · €0.39 mln",
+  "diasporë kulturë shqiptare manifestim",
+  "a"
+ ],
+ [
+  "MPJD 4.4.4",
+  "Aktivitete kulturore në diasporë për Pavarësinë",
+  "MPJD · €0.14 mln",
+  "diasporë kulturë pavarësi aktivitete",
+  "a"
+ ],
+ [
+  "MPJD 4.4.5",
+  "Aktivitete sportive në diasporë dhe Kosovë",
+  "MPJD · €0.17 mln",
+  "diasporë sport aktivitete",
+  "a"
+ ],
+ [
+  "MPJD 4.4.6",
+  "Krijimi i rrjeteve të studentëve dhe të rinjve",
+  "MPJD · €0.09 mln",
+  "diasporë studentë të rinj rrjete",
+  "a"
+ ],
+ [
+  "MPJD 4.4.8",
+  "Takime të drejtpërdrejta me shoqata dhe profesionistë",
+  "MPJD · €0.1 mln",
+  "diasporë shoqata profesionistë takime",
+  "a"
+ ],
+ [
+  "MPJD 4.4.9",
+  "Themelimi dhe funksionalizimi i Këshillit të Diasporës",
+  "MPJD · €0.1 mln",
+  "diasporë këshill themelim",
+  "a"
+ ],
+ [
+  "MPJD 5.1.1",
+  "Sesione informuese për tërheqjen e investitorëve të huaj",
+  "MPJD · €0.01 mln",
+  "investitorë të huaj sesione informuese",
+  "a"
+ ],
+ [
+  "MPJD 5.1.2",
+  "Promovimi dhe nxitja e eksportit të produkteve",
+  "MPJD · €0.01 mln",
+  "eksport promovim produkte",
+  "a"
+ ],
+ [
+  "MPJD 5.1.3",
+  "Koordinim për pjesëmarrje në panaire ndërkombëtare",
+  "MPJD · €0.03 mln",
+  "panaire ndërkombëtare pjesëmarrje eksport",
+  "a"
+ ],
+ [
+  "MPJD 5.1.4",
+  "Pjesëmarrja e RKS në EXPO Dubai 2020",
+  "MPJD · €0.07 mln",
+  "expo dubai pjesëmarrje promovim",
+  "a"
+ ],
+ [
+  "MPJD 5.2.1",
+  "Marrëveshje ekonomike dhe komisione të përbashkëta",
+  "MPJD · €0.03 mln",
+  "marrëveshje ekonomike komisione",
+  "a"
+ ],
+ [
+  "MPJD 5.3.1",
+  "Komisione të përbashkëta bilaterale ekonomike",
+  "MPJD · €0.02 mln",
+  "komisione bilaterale ekonomike",
+  "a"
+ ],
+ [
+  "MPJD 5.5.1",
+  "Koncept dokument për diplomacinë publike",
+  "MPJD · €0 mln",
+  "diplomaci publike koncept dokument",
+  "a"
+ ],
+ [
+  "MPJD 5.5.2",
+  "Krijimi i Departamentit për Diplomaci Publike",
+  "MPJD · €0.2 mln",
+  "diplomaci publike departament krijim",
+  "a"
+ ],
+ [
+  "MPJD 5.5.3",
+  "Strategjia për diplomacinë publike",
+  "MPJD · €0 mln",
+  "diplomaci publike strategji",
+  "a"
+ ],
+ [
+  "MPJD 5.5.4",
+  "Konferenca me gazetarë dhe opinion-bërës ndërkombëtarë",
+  "MPJD · €0.7 mln",
+  "diplomaci publike konferenca gazetarë",
+  "a"
+ ],
+ [
+  "MM 2.5.1",
+  "Pajisje dhe armatim modern sipas standardeve NATO",
+  "MM · €118.75 mln",
+  "mbrojtje armatim nato",
+  "a"
+ ],
+ [
+  "MM 2.5.2",
+  "Ndërtim dhe mirëmbajtje objektesh sipas standardeve NATO",
+  "MM · €38.58 mln",
+  "mbrojtje objekte nato",
+  "a"
+ ],
+ [
+  "MPB 1.1.3",
+  "Monitorimi dhe vlerësimi i strategjive sektoriale",
+  "MPB · €0 mln",
+  "monitorim strategji siguri",
+  "a"
+ ],
+ [
+  "MPB 1.1.10",
+  "Përditësimi i sistemit automatik për armë (IBIS)",
+  "MPB · €0.58 mln",
+  "forenzikë armë ibis",
+  "a"
+ ],
+ [
+  "MPB 1.1.11",
+  "Përditësimi i sistemit për kode gjenetike (CODIS)",
+  "MPB · €0.45 mln",
+  "forenzikë gjenetikë codis",
+  "a"
+ ],
+ [
+  "MPB 1.1.12",
+  "Ri-akreditimi i laboratorëve sipas ISO17025",
+  "MPB · €0.06 mln",
+  "akreditim laboratorë forenzikë",
+  "a"
+ ],
+ [
+  "MPB 1.12.1",
+  "Harmonizimi i politikave me integrimin e të huajve",
+  "MPB · €0.2 mln",
+  "migrim integrim politika",
+  "a"
+ ],
+ [
+  "MPB 2.3.3",
+  "Pajisje për identifikim të dyfishtë dhe enkriptim",
+  "MPB · €0.25 mln",
+  "siguri identifikim enkriptim",
+  "a"
+ ],
+ [
+  "MPB 2.3.4",
+  "Pajisje rrjeti dhe softuer për siguri komunikimesh",
+  "MPB · €0.9 mln",
+  "siguri rrjet komunikim",
+  "a"
+ ],
+ [
+  "MPB 2.3.5",
+  "Vazhdimësia e shërbimeve digjitale në emergjenca",
+  "MPB · €0.03 mln",
+  "shërbime digjitale emergjenca",
+  "a"
+ ],
+ [
+  "MPB 2.3.7",
+  "Vlerësimi i sigurisë kibernetike të rrjetit shtetëror",
+  "MPB · €0.08 mln",
+  "siguri kibernetike rrjet",
+  "a"
+ ],
+ [
+  "MPB 2.3.8",
+  "Vlerësimi i sigurisë kibernetike të sistemeve softuerike",
+  "MPB · €0.14 mln",
+  "siguri kibernetike softuer",
+  "a"
+ ],
+ [
+  "MPB 2.4.1",
+  "Ngritja e kapaciteteve profesionale të burimeve njerëzore",
+  "MPB · €0.15 mln",
+  "kapacitete profesionale trajnim",
+  "a"
+ ],
+ [
+  "MPB 2.4.2",
+  "Arkiva elektronike me skanim dokumentesh",
+  "MPB · €0.36 mln",
+  "arkivë elektronike skanim",
+  "a"
+ ],
+ [
+  "MPB 2.4.4",
+  "Skanimi i kartotekave të ish-RSFJ",
+  "MPB · €0.36 mln",
+  "kartoteka skanim arkivë",
+  "a"
+ ],
+ [
+  "MPB 2.4.5",
+  "Sistemi për lidhjen e qytetarit me adresë",
+  "MPB · €1.5 mln",
+  "adresa qytetar regjistër",
+  "a"
+ ],
+ [
+  "MPB 2.4.6",
+  "Sistemi RFID për pajisjen e automjeteve",
+  "MPB · €2.4 mln",
+  "automjete rfid regjistrim",
+  "a"
+ ],
+ [
+  "MPB 2.4.7",
+  "Sistemi i menaxhimit të radhës në QPD dhe QRA",
+  "MPB · €1.3 mln",
+  "radhë shërbime qytetar",
+  "a"
+ ],
+ [
+  "MPB 2.4.9",
+  "Ndërtime dhe renovime të objekteve të ARC-së",
+  "MPB · €0.79 mln",
+  "ndërtim renovim objekte",
+  "a"
+ ],
+ [
+  "MPB 3.1.1",
+  "Trajnimi i nëpunësve civilë sipas planit",
+  "MPB · €0.21 mln",
+  "trajnim nëpunës civilë",
+  "a"
+ ],
+ [
+  "MPB 3.5.2",
+  "Segmentimi i pjesshëm i rrjetit kompjuterik shtetëror",
+  "MPB · €0.27 mln",
+  "rrjet kompjuterik siguri",
+  "a"
+ ],
+ [
+  "MPB 3.6.1",
+  "Module të Platformës së Interoperabilitetit",
+  "MPB · €1.2 mln",
+  "interoperabilitet platformë digjitalizim",
+  "a"
+ ],
+ [
+  "MPB 4.3.4",
+  "Kapacitete për njësitë e zjarrëfikjes dhe shpëtimit",
+  "MPB · €1.31 mln",
+  "zjarrëfikje shpëtim emergjenca",
+  "a"
+ ],
+ [
+  "MPB 4.3.5",
+  "Sistemi i radiokomunikimit për AME",
+  "MPB · €1.2 mln",
+  "radiokomunikim emergjenca ame",
+  "a"
+ ],
+ [
+  "MPB 4.5.1",
+  "Programi i trajnimit për etikën",
+  "MPB · €0.08 mln",
+  "etikë trajnim program",
+  "a"
+ ],
+ [
+  "MSH 1.1.3",
+  "Testimi dhe gjurmimi për COVID-19",
+  "MSH · €6.2 mln",
+  "covid testim gjurmim",
+  "a"
+ ],
+ [
+  "MSH 1.1.4",
+  "Pajisje personale mbrojtëse",
+  "MSH · €9.74 mln",
+  "pajisje mbrojtëse covid",
+  "a"
+ ],
+ [
+  "MSH 1.2.2",
+  "Sigurimi dhe mirëmbajtja e pajisjeve",
+  "MSH · €0.1 mln",
+  "pajisje mirëmbajtje shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 1.2.3",
+  "Trajnimi i personelit shëndetësor",
+  "MSH · €0.02 mln",
+  "trajnim personel shëndetësor",
+  "a"
+ ],
+ [
+  "MSH 1.3.1",
+  "Zbatimi i Planit të Veprimit për shëndet mendor",
+  "MSH · €0.2 mln",
+  "shëndet mendor plan",
+  "a"
+ ],
+ [
+  "MSH 1.3.2",
+  "Hartimi i Programit për shëndet mendor",
+  "MSH · €0.01 mln",
+  "shëndet mendor program",
+  "a"
+ ],
+ [
+  "MSH 2.1.1",
+  "Studimi i fizibilitetit për kujdes paliativ",
+  "MSH · €1 mln",
+  "kujdes paliativ fizibilitet",
+  "a"
+ ],
+ [
+  "MSH 2.1.2",
+  "Vizitat shtëpiake për kujdes paliativ në KPSh",
+  "MSH · €2.7 mln",
+  "kujdes paliativ vizita",
+  "a"
+ ],
+ [
+  "MSH 2.1.3",
+  "Riorganizimi i shërbimeve paliative në KDSh",
+  "MSH · €0.7 mln",
+  "kujdes paliativ riorganizim",
+  "a"
+ ],
+ [
+  "MSH 2.2.2",
+  "Ndryshimi i Ligjit për Shëndetësi",
+  "MSH · €0.01 mln",
+  "ligj shëndetësi legjislacion",
+  "a"
+ ],
+ [
+  "MSH 2.2.3",
+  "Ndryshimi i Ligjit për pajisje dhe produkte medicinale",
+  "MSH · €0.01 mln",
+  "ligj pajisje medicinale",
+  "a"
+ ],
+ [
+  "MSH 2.2.4",
+  "Ndryshimi i Ligjit për kontroll të sëmundjeve",
+  "MSH · €0.01 mln",
+  "ligj sëmundje parandalim",
+  "a"
+ ],
+ [
+  "MSH 2.2.5",
+  "Ligji për shëndet riprodhues dhe fertilizim",
+  "MSH · €0.01 mln",
+  "ligj riprodhues fertilizim",
+  "a"
+ ],
+ [
+  "MSH 2.2.6",
+  "Ligji për rregullimin e çmimit të barnave",
+  "MSH · €0.01 mln",
+  "ligj çmim barna",
+  "a"
+ ],
+ [
+  "MSH 2.2.7",
+  "Ligji për inspektime shëndetësore",
+  "MSH · €0.01 mln",
+  "ligj inspektim shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 2.2.8",
+  "Ligji për transplantim të organeve",
+  "MSH · €0.01 mln",
+  "ligj transplantim organe",
+  "a"
+ ],
+ [
+  "MSH 2.2.9",
+  "Hartimi dhe zbatimi i akteve nënligjore",
+  "MSH · €0.07 mln",
+  "akte nënligjore shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 2.2.10",
+  "Ndryshimi i Udhëzimit Administrativ për SISh",
+  "MSH · €0.01 mln",
+  "udhëzim administrativ sish",
+  "a"
+ ],
+ [
+  "MSH 2.3.1",
+  "Rekrutimi i 30 inspektorëve shëndetësorë dhe farmaceutikë",
+  "MSH · €0.29 mln",
+  "inspektorë rekrutim farmaci",
+  "a"
+ ],
+ [
+  "MSH 2.3.2",
+  "Ristrukturimi i inspektimeve në shëndetësi",
+  "MSH · €0.01 mln",
+  "inspektim ristrukturim shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 2.4.1",
+  "Analiza dhe fizibiliteti për SISh",
+  "MSH · €0.5 mln",
+  "sish analizë fizibilitet",
+  "a"
+ ],
+ [
+  "MSH 2.4.2",
+  "Zbatimi i SISh në institucionet shëndetësore",
+  "MSH · €1.08 mln",
+  "sish zbatim digjitalizim",
+  "a"
+ ],
+ [
+  "MSH 2.4.4",
+  "Protokolle për zbatim të SISh",
+  "MSH · €0.01 mln",
+  "sish protokolle",
+  "a"
+ ],
+ [
+  "MSH 2.4.5",
+  "Ngritja e kapaciteteve njerëzore për SISh",
+  "MSH · €0.18 mln",
+  "kapacitete sish trajnim",
+  "a"
+ ],
+ [
+  "MSH 2.4.7",
+  "Sistemi i laboratorëve (LIS)",
+  "MSH · €0.9 mln",
+  "lis laboratorë sistem",
+  "a"
+ ],
+ [
+  "MSH 2.6.1",
+  "Plani për Burime Njerëzore në shëndetësi",
+  "MSH · €0.01 mln",
+  "burime njerëzore plan",
+  "a"
+ ],
+ [
+  "MSH 2.8.1",
+  "Vlerësimi i zbatimit të SSSh 2017-2021",
+  "MSH · €0.02 mln",
+  "strategji vlerësim shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 3.1.1",
+  "Standarde për sigurim të cilësisë",
+  "MSH · €0.01 mln",
+  "standarde cilësi shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 3.1.2",
+  "Udhërrëfyes dhe protokolle klinike",
+  "MSH · €0.15 mln",
+  "protokolle klinike udhërrëfyes",
+  "a"
+ ],
+ [
+  "MSH 3.2.2",
+  "Fushata vetëdijësuese për vaksinim",
+  "MSH · €0.1 mln",
+  "vaksinim fushatë vetëdijësim",
+  "a"
+ ],
+ [
+  "MSH 3.3.4",
+  "Vetëdijesimi i popullatës për shërbimet në KPSh",
+  "MSH · €0.12 mln",
+  "kpsh vetëdijësim shërbime",
+  "a"
+ ],
+ [
+  "MSH 3.4.2",
+  "Plani për shkëmbimin e profesionistëve shëndetësorë",
+  "MSH · €0.01 mln",
+  "shkëmbim profesionistë shëndetësi",
+  "a"
+ ],
+ [
+  "MSH 3.5.1",
+  "Plani i Veprimit për sëmundjet ngjitëse",
+  "MSH · €0.01 mln",
+  "sëmundje ngjitëse plan",
+  "a"
+ ],
+ [
+  "MSH 3.6.1",
+  "Programe për sëmundjet kronike jo-ngjitëse",
+  "MSH · €0.02 mln",
+  "sëmundje kronike programe",
+  "a"
+ ],
+ [
+  "MSH 3.7.1",
+  "Anëtarësim në organizata rajonale shëndetësore",
+  "MSH · €0.03 mln",
+  "anëtarësim organizata rajonale",
+  "a"
+ ],
+ [
+  "MSH 4.1.1",
+  "Ndryshimi i Ligjit për Sigurim Shëndetësor",
+  "MSH · €0.01 mln",
+  "ligj sigurim shëndetësor",
+  "a"
+ ],
+ [
+  "MSH 4.1.2",
+  "Udhëzim për lirim nga premiumet dhe bashkëpagesat",
+  "MSH · €0.01 mln",
+  "premium bashkëpagesa udhëzim",
+  "a"
+ ],
+ [
+  "MSH 4.1.3",
+  "Udhëzim për skemën e barnave jashtëspitalore",
+  "MSH · €0.01 mln",
+  "barna jashtëspitalore skemë",
+  "a"
+ ],
+ [
+  "MSH 4.1.4",
+  "Udhëzim për kontraktim të barnatoreve",
+  "MSH · €0.01 mln",
+  "barnatore kontraktim udhëzim",
+  "a"
+ ],
+ [
+  "MSH 4.1.5",
+  "Udhëzim për trajtim jashtë institucioneve",
+  "MSH · €0.01 mln",
+  "trajtim jashtë udhëzim",
+  "a"
+ ],
+ [
+  "MSH 4.1.6",
+  "Rekrutimi i burimeve njerëzore",
+  "MSH · €0.25 mln",
+  "rekrutim burime njerëzore",
+  "a"
+ ],
+ [
+  "MSH 4.2.1",
+  "Rregullorja për sistematizimin e vendeve të punës",
+  "MSH · €0.01 mln",
+  "sistematizim rregullore punë",
+  "a"
+ ],
+ [
+  "MSH 4.2.2",
+  "Lista dhe çmimorja e shërbimeve shëndetësore",
+  "MSH · €0.01 mln",
+  "çmimore shërbime shëndetësore",
+  "a"
+ ],
+ [
+  "MASHTI 1.2.1",
+  "Ekipet vlerësuese për fëmijët me aftësi të kufizuara",
+  "MASHTI · €0.01 mln",
+  "aftësi kufizuara vlerësim",
+  "a"
+ ],
+ [
+  "MASHTI 1.2.5",
+  "Mbështetje financiare për fëmijët rom, ashkali, egjiptian",
+  "MASHTI · €0.3 mln",
+  "rom ashkali egjiptian",
+  "a"
+ ],
+ [
+  "MASHTI 1.2.6",
+  "Mbështetja e qendrave mësimore",
+  "MASHTI · €1.6 mln",
+  "qendra mësimore mbështetje",
+  "a"
+ ],
+ [
+  "MASHTI 1.3.1",
+  "Shërbimi psikopedagogjik në IEAA",
+  "MASHTI · €4.7 mln",
+  "psikopedagogjik shërbim arsim",
+  "a"
+ ],
+ [
+  "MASHTI 1.3.3",
+  "Kushte higjieno-sanitare në institucionet arsimore",
+  "MASHTI · €4.5 mln",
+  "higjienë sanitare shkolla",
+  "a"
+ ],
+ [
+  "MASHTI 1.5.1",
+  "Kapaciteti i Inspektoratit të Arsimit",
+  "MASHTI · €0.61 mln",
+  "inspektorat arsim kapacitet",
+  "a"
+ ],
+ [
+  "MASHTI 1.5.2",
+  "Vlerësimi i jashtëm i institucioneve arsimore",
+  "MASHTI · €1.2 mln",
+  "vlerësim jashtëm arsim",
+  "a"
+ ],
+ [
+  "MASHTI 1.6.2",
+  "Zhvillimi profesional i mësimdhënësve",
+  "MASHTI · €2.4 mln",
+  "mësimdhënës zhvillim profesional",
+  "a"
+ ],
+ [
+  "MASHTI 1.6.6",
+  "Biblioteka për mësimdhënësit në komuna",
+  "MASHTI · €0.06 mln",
+  "biblioteka mësimdhënës komuna",
+  "a"
+ ],
+ [
+  "MASHTI 1.7.1",
+  "Kapacitete për zbatimin e kurrikulës",
+  "MASHTI · €1 mln",
+  "kurrikulë kapacitete zbatim",
+  "a"
+ ],
+ [
+  "MASHTI 1.7.2",
+  "Aftësi lexim-shkrim dhe matematikë",
+  "MASHTI · €0.04 mln",
+  "lexim shkrim matematikë",
+  "a"
+ ],
+ [
+  "MASHTI 1.7.4",
+  "Standardet e edukimit në fëmijërinë e hershme",
+  "MASHTI · €0.01 mln",
+  "standarde fëmijëri hershme",
+  "a"
+ ],
+ [
+  "MASHTI 1.8.2",
+  "Organizata për garat ndërkombëtare",
+  "MASHTI · €0.7 mln",
+  "gara ndërkombëtare nxënës",
+  "a"
+ ],
+ [
+  "MASHTI 1.8.3",
+  "Gara në nivel shkolle, komune dhe vendi",
+  "MASHTI · €0.1 mln",
+  "gara shkollë komunë",
+  "a"
+ ],
+ [
+  "MASHTI 1.8.4",
+  "Shpërblimi i fituesve të garave",
+  "MASHTI · €0.04 mln",
+  "shpërblim fitues gara",
+  "a"
+ ],
+ [
+  "MASHTI 1.8.5",
+  "Projekte për nxënës me dhunti",
+  "MASHTI · €0.5 mln",
+  "nxënës dhunti projekte",
+  "a"
+ ],
+ [
+  "MASHTI 1.9.3",
+  "Analiza e rezultateve të testeve kombëtare",
+  "MASHTI · €0.03 mln",
+  "teste analizë rezultate",
+  "a"
+ ],
+ [
+  "MASHTI 1.11.3",
+  "Materiale mësimore digjitale",
+  "MASHTI · €3.27 mln",
+  "materiale digjitale mësimore",
+  "a"
+ ],
+ [
+  "MASHTI 1.11.4",
+  "Kompetenca digjitale e palëve",
+  "MASHTI · €2.21 mln",
+  "kompetenca digjitale arsim",
+  "a"
+ ],
+ [
+  "MASHTI 1.12.2",
+  "Programe formale dhe joformale për të rritur",
+  "MASHTI · €0.03 mln",
+  "arsim të rriturish programe",
+  "a"
+ ],
+ [
+  "MASHTI 2.1.2",
+  "Kurrikula bërthamë për AAP dhe trajnime",
+  "MASHTI · €0.01 mln",
+  "aap kurrikulë trajnime",
+  "a"
+ ],
+ [
+  "MASHTI 2.1.3",
+  "Rishikimi i kurrikulave të AAP",
+  "MASHTI · €0.08 mln",
+  "aap kurrikula rishikim",
+  "a"
+ ],
+ [
+  "MASHTI 2.2.1",
+  "Të mësuarit në vendin e punës (WBL)",
+  "MASHTI · €0.01 mln",
+  "wbl praktikë punë",
+  "a"
+ ],
+ [
+  "MASHTI 3.4.2",
+  "Rishikimi i rolit të agjencisë AAAPARr",
+  "MASHTI · €0.01 mln",
+  "arsimi rishikimi rolit agjencisë",
+  "a"
+ ],
+ [
+  "MASHTI 4.1.2",
+  "Përfshirja e stafit akademik nga mërgata",
+  "MASHTI · €0.24 mln",
+  "arsimi përfshirja stafit akademik",
+  "a"
+ ],
+ [
+  "MASHTI 4.1.3",
+  "Qasja në literaturë bashkëkohore për staf dhe studentë",
+  "MASHTI · €0.6 mln",
+  "arsimi qasja literaturë bashkëkohore",
+  "a"
+ ],
+ [
+  "MASHTI 4.1.5",
+  "Standardet ESG të sigurimit të cilësisë",
+  "MASHTI · €0.26 mln",
+  "arsimi standardet sigurimit cilësisë",
+  "a"
+ ],
+ [
+  "MASHTI 4.2.1",
+  "Kontroll anti-plagjiaturë në institucionet publike",
+  "MASHTI · €0.24 mln",
+  "arsimi kontroll anti plagjiaturë",
+  "a"
+ ],
+ [
+  "MASHTI 4.3.1",
+  "Mundësi praktike profesionale për 2,000 studentë/vit",
+  "MASHTI · €2.4 mln",
+  "arsimi mundësi praktike profesionale",
+  "a"
+ ],
+ [
+  "MASHTI 5.2.1",
+  "Statusi i asociuar në Horizon Europe",
+  "MASHTI · €5 mln",
+  "shkencë statusi asociuar horizon",
+  "a"
+ ],
+ [
+  "MASHTI 5.2.2",
+  "Fond për bashkëfinancim të projekteve ndërkombëtare",
+  "MASHTI · €2.2 mln",
+  "shkencë fond bashkëfinancim projekteve",
+  "a"
+ ],
+ [
+  "MKRS 1.1.1",
+  "Vlerësimi i koncept-dokumenteve ligjore",
+  "MKRS · €0.04 mln",
+  "trashëgimi vlerësimi koncept dokumenteve",
+  "a"
+ ],
+ [
+  "MKRS 1.1.2",
+  "Hartimi i projekt-ligjeve sipas BE-së",
+  "MKRS · €0.14 mln",
+  "trashëgimi hartimi projekt ligjeve",
+  "a"
+ ],
+ [
+  "MKRS 1.1.3",
+  "Kornizë ligjore sekondare për trashëgiminë",
+  "MKRS · €0.04 mln",
+  "trashëgimi kornizë ligjore sekondare",
+  "a"
+ ],
+ [
+  "MKRS 1.1.4",
+  "Anëtarësimi në organizata ndërkombëtare",
+  "MKRS · €0.3 mln",
+  "trashëgimi anëtarësimi organizata ndërkombëtare",
+  "a"
+ ],
+ [
+  "MKRS 1.2.1",
+  "Vlerësimi i Strategjisë Kombëtare 2017–2027",
+  "MKRS · €0.03 mln",
+  "trashëgimi vlerësimi strategjisë kombëtare",
+  "a"
+ ],
+ [
+  "MKRS 1.2.2",
+  "Udhëzues për menaxhimin e aseteve",
+  "MKRS · €0.08 mln",
+  "trashëgimi udhëzues menaxhimin aseteve",
+  "a"
+ ],
+ [
+  "MKRS 1.2.3",
+  "Planet e menaxhimit për asetet",
+  "MKRS · €0.65 mln",
+  "trashëgimi planet menaxhimit asetet",
+  "a"
+ ],
+ [
+  "MKRS 1.2.4",
+  "Monitorim sistematik i monumenteve",
+  "MKRS · €0.1 mln",
+  "trashëgimi monitorim sistematik monumenteve",
+  "a"
+ ],
+ [
+  "MKRS 1.3.1",
+  "Formularët për mbrojtje të përhershme",
+  "MKRS · €0.03 mln",
+  "trashëgimi formularët mbrojtje përhershme",
+  "a"
+ ],
+ [
+  "MKRS 1.3.2",
+  "Rregullimi i statusit të monumenteve të listuara",
+  "MKRS · €0.15 mln",
+  "trashëgimi rregullimi statusit monumenteve",
+  "a"
+ ],
+ [
+  "MKRS 1.3.3",
+  "Data bazë e trashëgimisë kulturore",
+  "MKRS · €0.8 mln",
+  "trashëgimi data bazë trashëgimisë",
+  "a"
+ ],
+ [
+  "MKRS 1.4.1",
+  "Program për masa emergjente/preventive",
+  "MKRS · €0.1 mln",
+  "trashëgimi program masa emergjente",
+  "a"
+ ],
+ [
+  "MKRS 1.4.2",
+  "Fondi për ndërhyrje emergjente",
+  "MKRS · €23.8 mln",
+  "trashëgimi fondi ndërhyrje emergjente",
+  "a"
+ ],
+ [
+  "MKRS 1.4.3",
+  "Lista prioritare e ndërhyrjeve kapitale",
+  "MKRS · €0.1 mln",
+  "trashëgimi lista prioritare ndërhyrjeve",
+  "a"
+ ],
+ [
+  "MKRS 1.4.5",
+  "Rikonstruimi i kishave dhe manastireve ortodokse",
+  "MKRS · €0.38 mln",
+  "trashëgimi rikonstruimi kishave manastireve",
+  "a"
+ ],
+ [
+  "MKRS 1.4.6",
+  "Udhëzues për trashëgiminë në planet rregulluese",
+  "MKRS · €0.4 mln",
+  "trashëgimi udhëzues trashëgiminë planet",
+  "a"
+ ],
+ [
+  "MKRS 1.4.7",
+  "Restaurimi i qendrave historike",
+  "MKRS · €4.75 mln",
+  "trashëgimi restaurimi qendrave historike",
+  "a"
+ ],
+ [
+  "MKRS 1.5.1",
+  "Përditësimi i dokumentit për konservim të integruar",
+  "MKRS · €0.04 mln",
+  "trashëgimi përditësimi dokumentit konservim",
+  "a"
+ ],
+ [
+  "MKRS 1.5.2",
+  "Zonat mbrojtëse të trashëgimisë në hartat zonale",
+  "MKRS · €0.3 mln",
+  "trashëgimi zonat mbrojtëse trashëgimisë",
+  "a"
+ ],
+ [
+  "MKRS 1.5.3",
+  "Njësi ndërinstitucionale për planifikim",
+  "MKRS · €0.1 mln",
+  "trashëgimi njësi ndërinstitucionale planifikim",
+  "a"
+ ],
+ [
+  "MKRS 1.5.4",
+  "Promovimi i mbrojtjes së zonave të veçanta",
+  "MKRS · €0.2 mln",
+  "trashëgimi promovimi mbrojtjes zonave",
+  "a"
+ ],
+ [
+  "MKRS 1.6.1",
+  "Data bazë shtetërore e trashëgimisë shpirtërore",
+  "MKRS · €0.25 mln",
+  "trashëgimi data bazë shtetërore",
+  "a"
+ ],
+ [
+  "MKRS 1.6.2",
+  "Njësi për dokumentimin e trashëgimisë shpirtërore",
+  "MKRS · €0.66 mln",
+  "trashëgimi njësi dokumentimin trashëgimisë",
+  "a"
+ ],
+ [
+  "MKRS 1.7.1",
+  "Data bazë e objekteve të luajtshme në muze",
+  "MKRS · €0.45 mln",
+  "trashëgimi data bazë objekteve",
+  "a"
+ ],
+ [
+  "MKRS 1.7.2",
+  "Studim fizibiliteti për muzetë ekzistues",
+  "MKRS · €0.3 mln",
+  "trashëgimi studim fizibiliteti muzetë",
+  "a"
+ ],
+ [
+  "MKRS 1.8.1",
+  "Ri-organizimi i skemës së institucioneve vartëse",
+  "MKRS · €0.42 mln",
+  "trashëgimi organizimi skemës institucioneve",
+  "a"
+ ],
+ [
+  "MKRS 1.8.2",
+  "Ngritja e kapaciteteve të stafit të administratës",
+  "MKRS · €0.09 mln",
+  "trashëgimi ngritja kapaciteteve stafit",
+  "a"
+ ],
+ [
+  "MKRS 1.8.3",
+  "Mbështetja financiare e institucioneve vartëse",
+  "MKRS · €22.79 mln",
+  "trashëgimi mbështetja financiare institucioneve",
+  "a"
+ ],
+ [
+  "MKRS 1.10.1",
+  "Kampe restaurimi për të rinj dhe mjeshtër",
+  "MKRS · €0.2 mln",
+  "trashëgimi kampe restaurimi rinj",
+  "a"
+ ],
+ [
+  "MKRS 1.10.2",
+  "Shënimi i Ditëve Ndërkombëtare të Trashëgimisë",
+  "MKRS · €0.43 mln",
+  "trashëgimi shënimi ditëve ndërkombëtare",
+  "a"
+ ],
+ [
+  "MKRS 1.10.3",
+  "Kampanja vetëdijesimi për ligjin e trashëgimisë",
+  "MKRS · €0.12 mln",
+  "trashëgimi kampanja vetëdijesimi ligjin",
+  "a"
+ ],
+ [
+  "MKRS 2.1.1",
+  "Akte ligjore për institucionet e kulturës",
+  "MKRS · €0.1 mln",
+  "kulturë akte ligjore institucionet",
+  "a"
+ ],
+ [
+  "MKRS 2.1.4",
+  "Mbështetje financiare e qëndrueshme për institucionet",
+  "MKRS · €8 mln",
+  "kulturë mbështetje financiare qëndrueshme",
+  "a"
+ ],
+ [
+  "MKRS 2.1.5",
+  "Mekanizma për të hyra vetanake",
+  "MKRS · €0.02 mln",
+  "kulturë mekanizma hyra vetanake",
+  "a"
+ ],
+ [
+  "MKRS 2.2.1",
+  "Renovim emergjent i ndërtesave kombëtare",
+  "MKRS · €0.2 mln",
+  "kulturë renovim emergjent ndërtesave",
+  "a"
+ ],
+ [
+  "MKRS 2.2.2",
+  "Renovim i ndërtesave të tjera kombëtare",
+  "MKRS · €0.2 mln",
+  "kulturë renovim ndërtesave tjera",
+  "a"
+ ],
+ [
+  "MKRS 2.2.3",
+  "Themelimi i institucioneve të reja kulturore",
+  "MKRS · €0.1 mln",
+  "kulturë themelimi institucioneve reja",
+  "a"
+ ],
+ [
+  "MKRS 2.2.4",
+  "Reformimi i legjislacionit për kulturën",
+  "MKRS · €0.1 mln",
+  "kulturë reformimi legjislacionit kulturën",
+  "a"
+ ],
+ [
+  "MKRS 2.2.5",
+  "Dixhitalizimi i shërbimeve kulturore",
+  "MKRS · €0.02 mln",
+  "kulturë dixhitalizimi shërbimeve kulturore",
+  "a"
+ ],
+ [
+  "MKRS 2.2.6",
+  "Shqyrtimi i rregullores për subvencione",
+  "MKRS · €0.01 mln",
+  "kulturë shqyrtimi rregullores subvencione",
+  "a"
+ ],
+ [
+  "MKRS 2.3.1",
+  "Programe të veçanta për bibliotekat",
+  "MKRS · €0.05 mln",
+  "kulturë programe veçanta bibliotekat",
+  "a"
+ ],
+ [
+  "MKRS 2.3.2",
+  "Mbështetje për autorët dhe botuesit",
+  "MKRS · €0.2 mln",
+  "kulturë mbështetje autorët botuesit",
+  "a"
+ ],
+ [
+  "MKRS 2.3.3",
+  "Programe për nxitjen e lexueshmërisë",
+  "MKRS · €0.1 mln",
+  "kulturë programe nxitjen lexueshmërisë",
+  "a"
+ ],
+ [
+  "MKRS 2.3.4",
+  "Nxitja e botimit përmes ndryshimit të ligjit",
+  "MKRS · €0.1 mln",
+  "kulturë nxitja botimit përmes",
+  "a"
+ ],
+ [
+  "MKRS 2.4.1",
+  "Pjesëmarrja e nxënësve në ngjarje kulturore",
+  "MKRS · €0.1 mln",
+  "kulturë pjesëmarrja nxënësve ngjarje",
+  "a"
+ ],
+ [
+  "MKRS 2.4.2",
+  "Bashkëpunimi për krijimtarinë artistike për të rinjtë",
+  "MKRS · €0.02 mln",
+  "kulturë bashkëpunimi krijimtarinë artistike",
+  "a"
+ ],
+ [
+  "MKRS 2.4.3",
+  "Kapacitete për dokumentim dhe menaxhim kulturor",
+  "MKRS · €0.1 mln",
+  "kulturë kapacitete dokumentim menaxhim",
+  "a"
+ ],
+ [
+  "MKRS 2.5.1",
+  "Themelimi i Fondit Kulturor",
+  "MKRS · €2.5 mln",
+  "kulturë themelimi fondit kulturor",
+  "a"
+ ],
+ [
+  "MKRS 2.5.2",
+  "Njohja ligjore e skenës së pavarur",
+  "MKRS · €0.04 mln",
+  "kulturë njohja ligjore skenës",
+  "a"
+ ],
+ [
+  "MKRS 2.5.3",
+  "Regjistri i institucioneve dhe profesionistëve",
+  "MKRS · €0.05 mln",
+  "kulturë regjistri institucioneve profesionistëve",
+  "a"
+ ],
+ [
+  "MKRS 2.6.1",
+  "Hapësira publike të pashfrytëzuara në hapësira kulturore",
+  "MKRS · €0.5 mln",
+  "kulturë hapësira publike pashfrytëzuara",
+  "a"
+ ],
+ [
+  "MKRS 2.6.2",
+  "Organizimi i ngjarjeve të mëdha (Manifesta)",
+  "MKRS · €0.5 mln",
+  "kulturë organizimi ngjarjeve mëdha",
+  "a"
+ ],
+ [
+  "MKRS 2.7.1",
+  "Promovimi ndërkombëtar i artit të Kosovës",
+  "MKRS · €0.5 mln",
+  "kulturë promovimi ndërkombëtar artit",
+  "a"
+ ],
+ [
+  "MKRS 2.7.2",
+  "Fuqizimi i qendrave kulturore në mërgatë",
+  "MKRS · €0.15 mln",
+  "kulturë fuqizimi qendrave kulturore",
+  "a"
+ ],
+ [
+  "MKRS 2.8.1",
+  "Zbatimi i tarifës së ritransmetimit",
+  "MKRS · €0.02 mln",
+  "kulturë zbatimi tarifës ritransmetimit",
+  "a"
+ ],
+ [
+  "MKRS 2.8.2",
+  "Anëtarësimi në WIPO",
+  "MKRS · €0.01 mln",
+  "kulturë anëtarësimi wipo",
+  "a"
+ ],
+ [
+  "MKRS 2.8.3",
+  "Kornizë ligjore për të drejtën e autorit",
+  "MKRS · €0.02 mln",
+  "kulturë kornizë ligjore drejtën",
+  "a"
+ ],
+ [
+  "MKRS 2.8.4",
+  "Fuqizimi i kapaciteteve të institucioneve",
+  "MKRS · €0.01 mln",
+  "kulturë fuqizimi kapaciteteve institucioneve",
+  "a"
+ ],
+ [
+  "MKRS 2.8.5",
+  "Edukimi dhe ngritja e vetëdijes për autorësinë",
+  "MKRS · €0.01 mln",
+  "kulturë edukimi ngritja vetëdijes",
+  "a"
+ ],
+ [
+  "MKRS 2.8.6",
+  "Ulja e piraterisë fizike dhe digjitale",
+  "MKRS · €0.01 mln",
+  "kulturë ulja piraterisë fizike",
+  "a"
+ ],
+ [
+  "MKRS 3.1.3",
+  "Laboratorë TIA për teknologji dhe inovacion",
+  "MKRS · €0.45 mln",
+  "rinia laboratorë teknologji inovacion",
+  "a"
+ ],
+ [
+  "MKRS 3.1.4",
+  "Bashkëpunimi rinor me sektorin e biznesit",
+  "MKRS · €0.25 mln",
+  "rinia bashkëpunimi rinor sektorin",
+  "a"
+ ],
+ [
+  "MKRS 3.2.1",
+  "Korpusi i Mërgatës së Kosovës",
+  "MKRS · €0.32 mln",
+  "rinia korpusi mërgatës kosovës",
+  "a"
+ ],
+ [
+  "MKRS 3.2.2",
+  "Promovimi i vullnetarizmit përmes Kovo",
+  "MKRS · €0.45 mln",
+  "rinia promovimi vullnetarizmit përmes",
+  "a"
+ ],
+ [
+  "MKRS 3.2.3",
+  "Vullnetarizmi në aktivitetet mësimore",
+  "MKRS · €0.02 mln",
+  "rinia vullnetarizmi aktivitetet mësimore",
+  "a"
+ ],
+ [
+  "MKRS 3.2.4",
+  "Qasja e të rinjve në programet e vullnetarizmit",
+  "MKRS · €0.12 mln",
+  "rinia qasja rinjve programet",
+  "a"
+ ],
+ [
+  "MKRS 3.3.1",
+  "Aktivitete të përbashkëta me rinjtë e mërgatës",
+  "MKRS · €0.43 mln",
+  "rinia aktivitete përbashkëta rinjtë",
+  "a"
+ ],
+ [
+  "MKRS 3.3.2",
+  "Mekanizma financiare për rinjtë e mërgatës",
+  "MKRS · €0.4 mln",
+  "rinia mekanizma financiare rinjtë",
+  "a"
+ ],
+ [
+  "MKRS 3.3.3",
+  "Qasja në studime dhe hulumtime jashtë vendit",
+  "MKRS · €0.44 mln",
+  "rinia qasja studime hulumtime",
+  "a"
+ ],
+ [
+  "MKRS 3.3.4",
+  "Promovimi i trashëgimisë për rinjtë e mërgatës",
+  "MKRS · €0.16 mln",
+  "rinia promovimi trashëgimisë rinjtë",
+  "a"
+ ],
+ [
+  "MKRS 3.4.1",
+  "Vetë-punësimi i grave të reja rurale",
+  "MKRS · €0.32 mln",
+  "rinia vetë punësimi grave",
+  "a"
+ ],
+ [
+  "MKRS 3.4.2",
+  "Qendra e rehabilitimit për të rinj",
+  "MKRS · €0.3 mln",
+  "rinia qendra rehabilitimit rinj",
+  "a"
+ ],
+ [
+  "MKRS 3.4.3",
+  "Vullnetarizmi për grupet e margjinalizuara",
+  "MKRS · €0.18 mln",
+  "rinia vullnetarizmi grupet margjinalizuara",
+  "a"
+ ],
+ [
+  "MKRS 3.4.4",
+  "Programe verore për grupet e margjinalizuara",
+  "MKRS · €0.32 mln",
+  "rinia programe verore grupet",
+  "a"
+ ],
+ [
+  "MKRS 3.5.1",
+  "Fuqizimi i këshillave rinore",
+  "MKRS · €0.18 mln",
+  "rinia fuqizimi këshillave rinore",
+  "a"
+ ],
+ [
+  "MKRS 3.5.2",
+  "Organizimi i National Youth Conversation",
+  "MKRS · €0.05 mln",
+  "rinia organizimi national youth",
+  "a"
+ ],
+ [
+  "MKRS 3.5.3",
+  "Financimi i aktiviteteve dhe nismave rinore",
+  "MKRS · €2.5 mln",
+  "rinia financimi aktiviteteve nismave",
+  "a"
+ ],
+ [
+  "MKRS 3.5.4",
+  "Vendimmarrja me gjithëpërfshirje në shkolla",
+  "MKRS · €0.05 mln",
+  "rinia vendimmarrja gjithëpërfshirje shkolla",
+  "a"
+ ],
+ [
+  "MKRS 3.6.2",
+  "Pasqyra e çështjeve rinore përmes hulumtimeve",
+  "MKRS · €0.04 mln",
+  "rinia pasqyra çështjeve rinore",
+  "a"
+ ],
+ [
+  "MKRS 3.6.3",
+  "Programi Youth Media",
+  "MKRS · €0.02 mln",
+  "rinia programi youth media",
+  "a"
+ ],
+ [
+  "MKRS 3.7.1",
+  "Renovimi dhe ndërtimi i qendrave rinore",
+  "MKRS · €0.45 mln",
+  "rinia renovimi ndërtimi qendrave",
+  "a"
+ ],
+ [
+  "MKRS 3.7.2",
+  "Trajnimi i udhëheqësve të organizatave rinore",
+  "MKRS · €0.24 mln",
+  "rinia trajnimi udhëheqësve organizatave",
+  "a"
+ ],
+ [
+  "MKRS 3.7.3",
+  "Përdorimi i objekteve shkollore në zona rurale",
+  "MKRS · €0.26 mln",
+  "rinia përdorimi objekteve shkollore",
+  "a"
+ ],
+ [
+  "MKRS 3.8.1",
+  "Anëtarësimi në forume dhe organizata ndërkombëtare",
+  "MKRS · €0.24 mln",
+  "rinia anëtarësimi forume organizata",
+  "a"
+ ],
+ [
+  "MKRS 3.8.2",
+  "Programet e shkëmbimit arsimor dhe kulturor",
+  "MKRS · €0.35 mln",
+  "rinia programet shkëmbimit arsimor",
+  "a"
+ ],
+ [
+  "MKRS 3.9.1",
+  "Koncept-dokumenti për sektorin e rinisë",
+  "MKRS · €0.03 mln",
+  "rinia koncept dokumenti sektorin",
+  "a"
+ ],
+ [
+  "MKRS 3.9.2",
+  "Rishikimi i Ligjit për Rininë",
+  "MKRS · €0.02 mln",
+  "rinia rishikimi ligjit rininë",
+  "a"
+ ],
+ [
+  "MKRS 3.10.1",
+  "Shqyrtimi i Strategjisë për Rininë 2019–2023",
+  "MKRS · €0.01 mln",
+  "rinia shqyrtimi strategjisë rininë",
+  "a"
+ ],
+ [
+  "MKRS 3.10.2",
+  "Hartimi dhe miratimi i strategjisë rinore",
+  "MKRS · €0.04 mln",
+  "rinia hartimi miratimi strategjisë",
+  "a"
+ ],
+ [
+  "MKRS 4.1.1",
+  "Strategjia kombëtare për zhvillimin e sportit",
+  "MKRS · €0.25 mln",
+  "sport strategjia kombëtare zhvillimin",
+  "a"
+ ],
+ [
+  "MKRS 4.1.2",
+  "Politikat e diplomacisë sportive",
+  "MKRS · €0.04 mln",
+  "sport politikat diplomacisë sportive",
+  "a"
+ ],
+ [
+  "MKRS 4.1.3",
+  "Koncept-dokumenti për sportin",
+  "MKRS · €0.02 mln",
+  "sport koncept dokumenti sportin",
+  "a"
+ ],
+ [
+  "MKRS 4.1.4",
+  "Ndryshimi i Ligjit për Sport",
+  "MKRS · €0.12 mln",
+  "sport ndryshimi ligjit sport",
+  "a"
+ ],
+ [
+  "MKRS 4.1.5",
+  "Kornizë ligjore sekondare për sportin",
+  "MKRS · €0.05 mln",
+  "sport kornizë ligjore sekondare",
+  "a"
+ ],
+ [
+  "MKRS 4.1.6",
+  "Digjitalizimi i administratës sportive",
+  "MKRS · €0.13 mln",
+  "sport digjitalizimi administratës sportive",
+  "a"
+ ],
+ [
+  "MKRS 4.2.1",
+  "Kodi i qeverisjes së mirë sportive",
+  "MKRS · €0.03 mln",
+  "sport kodi qeverisjes mirë",
+  "a"
+ ],
+ [
+  "MKRS 4.2.2",
+  "Mekanizmat për monitorimin e qeverisjes sportive",
+  "MKRS · €0.12 mln",
+  "sport mekanizmat monitorimin qeverisjes",
+  "a"
+ ],
+ [
+  "MKRS 4.2.3",
+  "Programet për parimet e qeverisjes së mirë",
+  "MKRS · €0.09 mln",
+  "sport programet parimet qeverisjes",
+  "a"
+ ],
+ [
+  "MKRS 4.2.4",
+  "Mekanizmat për mbikëqyrjen e veprimtarisë sportive",
+  "MKRS · €0.26 mln",
+  "sport mekanizmat mbikëqyrjen veprimtarisë",
+  "a"
+ ],
+ [
+  "MKRS 4.2.5",
+  "Agjencia Anti-Doping e Kosovës",
+  "MKRS · €0.6 mln",
+  "sport agjencia anti doping",
+  "a"
+ ],
+ [
+  "MKRS 4.3.1",
+  "Kurse dhe trajnime për administratorët sportivë",
+  "MKRS · €0.5 mln",
+  "sport kurse trajnime administratorët",
+  "a"
+ ],
+ [
+  "MKRS 4.3.2",
+  "Kapacitete të administratorëve në konferenca ndërkombëtare",
+  "MKRS · €0.4 mln",
+  "sport kapacitete administratorëve konferenca",
+  "a"
+ ],
+ [
+  "MKRS 4.4.1",
+  "Ngritja e kapaciteteve të mjekëve sportivë",
+  "MKRS · €0.22 mln",
+  "sport ngritja kapaciteteve mjekëve",
+  "a"
+ ],
+ [
+  "MKRS 4.4.2",
+  "Platformat për pajisje në laboratorët e mjekësisë sportive",
+  "MKRS · €1.4 mln",
+  "sport platformat pajisje laboratorët",
+  "a"
+ ],
+ [
+  "MKRS 4.5.1",
+  "Forcimi i edukimit fizik në sistemin arsimor",
+  "MKRS · €0.63 mln",
+  "sport forcimi edukimit fizik",
+  "a"
+ ],
+ [
+  "MKRS 4.5.3",
+  "Materiale udhëzuese për mësimdhënësit",
+  "MKRS · €0.04 mln",
+  "sport materiale udhëzuese mësimdhënësit",
+  "a"
+ ],
+ [
+  "MKRS 4.5.4",
+  "Kapacitete për mësimdhënësit e edukimit fizik",
+  "MKRS · €0.2 mln",
+  "sport kapacitete mësimdhënësit edukimit",
+  "a"
+ ],
+ [
+  "MKRS 4.5.5",
+  "Instituti për kërkime shkencore në sport",
+  "MKRS · €0.6 mln",
+  "sport instituti kërkime shkencore",
+  "a"
+ ],
+ [
+  "MKRS 4.6.1",
+  "Programet për aktivitetin fizik në komunitet",
+  "MKRS · €0.62 mln",
+  "sport programet aktivitetin fizik",
+  "a"
+ ],
+ [
+  "MKRS 4.6.2",
+  "Integrimi social përmes sportit për grupet e margjinalizuara",
+  "MKRS · €0.28 mln",
+  "sport integrimi social përmes",
+  "a"
+ ],
+ [
+  "MKRS 4.6.3",
+  "Masovizimi i sportit për vajzat dhe gratë",
+  "MKRS · €0.55 mln",
+  "sport masovizimi sportit vajzat",
+  "a"
+ ],
+ [
+  "MKRS 4.6.4",
+  "Aktiviteti fizik për personat me nevoja të veçanta",
+  "MKRS · €0.56 mln",
+  "sport aktiviteti fizik personat",
+  "a"
+ ],
+ [
+  "MKRS 4.6.5",
+  "Kampanjat për përfitimet e aktivitetit fizik",
+  "MKRS · €0.17 mln",
+  "sport kampanjat përfitimet aktivitetit",
+  "a"
+ ],
+ [
+  "MKRS 4.6.6",
+  "Promovimi i vullnetarizmit në sport",
+  "MKRS · €0.2 mln",
+  "sport promovimi vullnetarizmit sport",
+  "a"
+ ],
+ [
+  "MKRS 4.7.1",
+  "Identifikimi dhe zhvillimi i talentëve sportivë",
+  "MKRS · €0.1 mln",
+  "sport identifikimi zhvillimi talentëve",
+  "a"
+ ],
+ [
+  "MKRS 4.7.3",
+  "Platformat pas karrierës për sportistët",
+  "MKRS · €0.16 mln",
+  "sport platformat karrierës sportistët",
+  "a"
+ ],
+ [
+  "MKRS 4.7.4",
+  "Kriteret për prioritizimin e organizatave sportive",
+  "MKRS · €0.01 mln",
+  "sport kriteret prioritizimin organizatave",
+  "a"
+ ],
+ [
+  "MKRS 4.7.5",
+  "Përkrahja e organizatave sportive",
+  "MKRS · €23 mln",
+  "sport përkrahja organizatave sportive",
+  "a"
+ ],
+ [
+  "MKRS 4.7.6",
+  "Zhvillimi i vazhdueshëm i trajnerëve",
+  "MKRS · €2 mln",
+  "sport zhvillimi vazhdueshëm trajnerëve",
+  "a"
+ ],
+ [
+  "MKRS 4.7.7",
+  "Përkrahja e garave ndërkombëtare",
+  "MKRS · €10 mln",
+  "sport përkrahja garave ndërkombëtare",
+  "a"
+ ],
+ [
+  "MKRS 4.8.3",
+  "Monitorimi i infrastrukturës sportive",
+  "MKRS · €0.09 mln",
+  "sport monitorimi infrastrukturës sportive",
+  "a"
+ ],
+ [
+  "MKRS 4.8.4",
+  "Adaptimi i infrastrukturës për personat me nevoja",
+  "MKRS · €1 mln",
+  "sport adaptimi infrastrukturës personat",
+  "a"
+ ],
+ [
+  "MKRS 4.8.5",
+  "Trajnimi i stafit për mirëmbajtjen e infrastrukturës",
+  "MKRS · €0.4 mln",
+  "sport trajnimi stafit mirëmbajtjen",
+  "a"
+ ],
+ [
+  "MKRS 4.8.6",
+  "Sistemet dhe pajisjet teknologjike sportive",
+  "MKRS · €0.8 mln",
+  "sport sistemet pajisjet teknologjike",
+  "a"
+ ],
+ [
+  "MKRS 4.9.1",
+  "Qasja në hapësirat sportive të shkollave",
+  "MKRS · €0.07 mln",
+  "sport qasja hapësirat sportive",
+  "a"
+ ],
+ [
+  "MKRS 4.9.2",
+  "Vetëdijesimi për ruajtjen e hapësirave sportive",
+  "MKRS · €0.08 mln",
+  "sport vetëdijesimi ruajtjen hapësirave",
+  "a"
+ ],
+ [
+  "MKRS 4.10.1",
+  "Bashkëpunimi publik-privat në sport",
+  "MKRS · €0.18 mln",
+  "sport bashkëpunimi publik privat",
+  "a"
+ ],
+ [
+  "MKRS 4.10.2",
+  "Platformat e investimeve të përbashkëta publik-privat",
+  "MKRS · €1.1 mln",
+  "sport platformat investimeve përbashkëta",
+  "a"
+ ],
+ [
+  "MKRS 5.1.1",
+  "Programi zhvillimor i turizmit kulturor dhe sportiv",
+  "MKRS · €0.25 mln",
+  "turizëm programi zhvillimor turizmit",
+  "a"
+ ],
+ [
+  "MKRS 5.2.1",
+  "Revitalizimi i monumenteve të restauruara",
+  "MKRS · €1.45 mln",
+  "turizëm revitalizimi monumenteve restauruara",
+  "a"
+ ],
+ [
+  "MKRS 5.3.1",
+  "Programet për kapacitetet e komunitetit me interes",
+  "MKRS · €0.55 mln",
+  "turizëm programet kapacitetet komunitetit",
+  "a"
+ ],
+ [
+  "MAPL 1.1.1",
+  "Plotësimi i Ligjit për Vetëqeverisje Lokale",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale plotësimi ligjit vetëqeverisje",
+  "a"
+ ],
+ [
+  "MAPL 1.1.2",
+  "Plotësimi i Ligjit për Zgjedhjet Lokale",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale plotësimi ligjit zgjedhjet",
+  "a"
+ ],
+ [
+  "MAPL 1.1.3",
+  "Projektligji për menaxhimin e performancës komunale",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale projektligji menaxhimin performancës",
+  "a"
+ ],
+ [
+  "MAPL 1.1.4",
+  "Studimi i fizibilitetit për vetëqeverisjen lokale",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale studimi fizibilitetit vetëqeverisjen",
+  "a"
+ ],
+ [
+  "MAPL 1.1.5",
+  "Raporti final dhe programi afatmesëm i orientimeve",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale raporti final programi",
+  "a"
+ ],
+ [
+  "MAPL 1.2.1",
+  "Rishikimi funksional i zyrave të komuniteteve",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale rishikimi funksional zyrave",
+  "a"
+ ],
+ [
+  "MAPL 1.2.3",
+  "Fuqizimi i zyrtarëve për të drejtat e njeriut",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale fuqizimi zyrtarëve drejtat",
+  "a"
+ ],
+ [
+  "MAPL 2.2.1",
+  "Hartimi i Programit Nacional për Grante 2022–2029",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale hartimi programit nacional",
+  "a"
+ ],
+ [
+  "MAPL 2.2.3",
+  "Monitorimi periodik i PNZHL 2022–2029",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale monitorimi periodik pnzhl",
+  "a"
+ ],
+ [
+  "MAPL 2.3.1",
+  "Hartimi i termave të referencës",
+  "MAPL · €0.01 mln",
+  "vetëqeverisje lokale hartimi termave referencës",
+  "a"
+ ],
+ [
+  "MAPL 2.3.2",
+  "Realizimi i studimit të efekteve të pandemisë",
+  "MAPL · €0.1 mln",
+  "vetëqeverisje lokale realizimi studimit efekteve",
+  "a"
+ ],
+ [
+  "MAPL 2.3.4",
+  "Konferenca e donatorëve dhe investitorëve",
+  "MAPL · €0.03 mln",
+  "vetëqeverisje lokale konferenca donatorëve investitorëve",
+  "a"
+ ],
+ [
+  "MAPL 3.2.1",
+  "Granti për komunat sipas performancës",
+  "MAPL · €0.04 mln",
+  "vetëqeverisje lokale granti komunat sipas",
+  "a"
+ ],
+ [
+  "MAPL 3.2.2",
+  "Mbi 125 projekte kapitale komunale",
+  "MAPL · €16.5 mln",
+  "vetëqeverisje lokale projekte kapitale komunale",
+  "a"
+ ],
+ [
+  "MAPL 4.1.1",
+  "Plani Nacional i Veprimit për Qeverisje të Hapur",
+  "MAPL · €0.1 mln",
+  "vetëqeverisje lokale plani nacional veprimit",
+  "a"
+ ],
+ [
+  "MAPL 4.1.2",
+  "Anëtarësimi në Partneritetin për Qeverisje të Hapur",
+  "MAPL · €1.15 mln",
+  "vetëqeverisje lokale anëtarësimi partneritetin qeverisje",
+  "a"
+ ],
+ [
+  "MAPL 4.1.3",
+  "Anëtarësimi i 10 komunave çdo vit",
+  "MAPL · €1.15 mln",
+  "vetëqeverisje lokale anëtarësimi komunave",
+  "a"
+ ],
+ [
+  "MAPL 4.3.4",
+  "Departamenti për programim dhe monitorim i projekteve",
+  "MAPL · €0.72 mln",
+  "vetëqeverisje lokale departamenti programim monitorim",
+  "a"
+ ],
+ [
+  "MAPL 1.1.16",
+  "Fushata vetëdijesuese për ndryshimet klimatike",
+  "MAPL · €0.02 mln",
+  "mjedis fushata vetëdijesuese ndryshimet",
+  "a"
+ ],
+ [
+  "MAPL 1.2.11",
+  "Përmirësimi i deponisë së Pejës dhe celulat",
+  "MAPL · €11 mln",
+  "mjedis përmirësimi deponisë pejës",
+  "a"
+ ],
+ [
+  "MAPL 1.2.15",
+  "Qendrat e transferimit dhe riciklimit të mbeturinave",
+  "MAPL · €2.01 mln",
+  "mjedis qendrat transferimit riciklimit",
+  "a"
+ ],
+ [
+  "MAPL 1.2.16",
+  "Projekti për reduktimin e qeseve plastike",
+  "MAPL · €0.1 mln",
+  "mjedis projekti reduktimin qeseve",
+  "a"
+ ],
+ [
+  "MAPL 1.2.17",
+  "Konsolidimi i kompanive publike për mbeturina",
+  "MAPL · €3.35 mln",
+  "mjedis konsolidimi kompanive publike",
+  "a"
+ ],
+ [
+  "MAPL 1.2.18",
+  "Sistemi i rikthimit të depozitës",
+  "MAPL · €0.12 mln",
+  "mjedis sistemi rikthimit depozitës",
+  "a"
+ ],
+ [
+  "MAPL 1.2.19",
+  "Trajnime për kapacitetet e divizionit të mbeturinave",
+  "MAPL · €0.05 mln",
+  "mjedis trajnime kapacitetet divizionit",
+  "a"
+ ],
+ [
+  "MAPL 1.3.9",
+  "Plani për pellgjet lumore Ibri, Morava e Binçës, Lepenci",
+  "MAPL · €3.1 mln",
+  "mjedis plani pellgjet lumore",
+  "a"
+ ],
+ [
+  "MAPL 1.3.10",
+  "Studimi i fizibilitetit për kapacitetet e akumulimit",
+  "MAPL · €1 mln",
+  "mjedis studimi fizibilitetit kapacitetet",
+  "a"
+ ],
+ [
+  "MAPL 1.3.11",
+  "Studimi i fizibilitetit për hidrosistemin Kike-Kremenat",
+  "MAPL · €24 mln",
+  "mjedis studimi fizibilitetit hidrosistemin",
+  "a"
+ ],
+ [
+  "MAPL 1.3.12",
+  "Infrastruktura mbrojtëse përgjatë lumenjve urbanë",
+  "MAPL · €5.38 mln",
+  "mjedis infrastruktura mbrojtëse përgjatë",
+  "a"
+ ],
+ [
+  "MAPL 1.3.13",
+  "Asistencë teknike dhe dizajni i projektit të Lepencit",
+  "MAPL · €1.8 mln",
+  "mjedis asistencë teknike dizajni",
+  "a"
+ ],
+ [
+  "MAPL 1.3.14",
+  "Studimi i vlerësimit të sigurisë së digave",
+  "MAPL · €0.27 mln",
+  "mjedis studimi vlerësimit sigurisë",
+  "a"
+ ],
+ [
+  "MAPL 1.3.15",
+  "Rehabilitimi i puseve për monitorimin e ujërave",
+  "MAPL · €0.27 mln",
+  "mjedis rehabilitimi puseve monitorimin",
+  "a"
+ ],
+ [
+  "MAPL 1.3.18",
+  "Vlerësimi i gjendjes së ujërrjedhave",
+  "MAPL · €0.04 mln",
+  "mjedis vlerësimi gjendjes ujërrjedhave",
+  "a"
+ ],
+ [
+  "MAPL 1.3.19",
+  "Identifikimi dhe regjistrimi i pasurive ujore",
+  "MAPL · €0.12 mln",
+  "mjedis identifikimi regjistrimi pasurive",
+  "a"
+ ],
+ [
+  "MAPL 1.3.20",
+  "Hartat e rrezikut dhe rrezikshmërisë nga përmbytjet",
+  "MAPL · €2.5 mln",
+  "mjedis hartat rrezikut rrezikshmërisë",
+  "a"
+ ],
+ [
+  "MAPL 2.1.1",
+  "Strategjia për mbrojtjen e mjedisit 2021–2030",
+  "MAPL · €0.02 mln",
+  "mjedis strategjia mbrojtjen mjedisit",
+  "a"
+ ],
+ [
+  "MMPHI 2.1.8",
+  "Trajnime për stafin e Institutit për Mbrojtjen e Natyrës",
+  "MMPHI · €0.05 mln",
+  "mjedis natyrë trajnime institut",
+  "a"
+ ],
+ [
+  "MMPHI 2.1.9",
+  "Trajnime për stafin e Institutit Hidro-Meteorologjik",
+  "MMPHI · €0.05 mln",
+  "mjedis hidrometeorologji trajnime staf",
+  "a"
+ ],
+ [
+  "MMPHI 2.2.1",
+  "Bazë hapësinore e të dhënave dhe platforma SPAK",
+  "MMPHI · €0.2 mln",
+  "planifikim hapësinor të dhëna platformë",
+  "a"
+ ],
+ [
+  "MMPHI 2.3.10",
+  "Aerofotografim i territorit për administrimin e tokave",
+  "MMPHI · €1.1 mln",
+  "kadastër aerofotografim tokë territor",
+  "a"
+ ],
+ [
+  "MMPHI 2.3.11",
+  "Ridizajnim i gjeoportalit dhe azhurnim i të dhënave të pronave",
+  "MMPHI · €0.25 mln",
+  "kadastër gjeoportal pronë të dhëna",
+  "a"
+ ],
+ [
+  "MMPHI 2.3.12",
+  "Kompletimi i projektit të sistemit të adresave",
+  "MMPHI · €0.2 mln",
+  "kadastër adresa sistem projekt",
+  "a"
+ ],
+ [
+  "MMPHI 2.3.13",
+  "Aplikacion për menaxhimin e të dhënave të shpronësimit",
+  "MMPHI · €0.3 mln",
+  "shpronësim aplikacion të dhëna digjitalizim",
+  "a"
+ ],
+ [
+  "MMPHI 2.3.14",
+  "Projekti për patundshmëri dhe infrastrukturë gjeohapësinore",
+  "MMPHI · €14.6 mln",
+  "kadastër patundshmëri gjeohapësinore infrastrukturë",
+  "a"
+ ],
+ [
+  "MMPHI 2.4.9",
+  "Përkrahje administrative dhe financiare për odat",
+  "MMPHI · €0.15 mln",
+  "banim odat përkrahje administrative",
+  "a"
+ ],
+ [
+  "MMPHI 2.4.11",
+  "Vlerësimi i gjendjes ekzistuese të banimit",
+  "MMPHI · €0.06 mln",
+  "banim vlerësim gjendje politika",
+  "a"
+ ],
+ [
+  "MMPHI 2.4.14",
+  "Pesë shtëpi për të moshuarit me përkujdesje",
+  "MMPHI · €5 mln",
+  "banim të moshuar përkujdesje shtëpi",
+  "a"
+ ],
+ [
+  "MMPHI 4.1.3",
+  "Sistemi i gjurmimit të lejeve",
+  "MMPHI · €0.03 mln",
+  "leje ndërtimi gjurmim sistem digjitalizim",
+  "a"
+ ],
+ [
+  "MMPHI 4.1.4",
+  "Aplikacionet elektronike për lejet",
+  "MMPHI · €0.05 mln",
+  "leje ndërtimi aplikacione elektronike digjitalizim",
+  "a"
+ ],
+ [
+  "MMPHI 4.1.9",
+  "Dy qendra informimi në parqet kombëtare",
+  "MMPHI · €0.08 mln",
+  "mjedis parqe kombëtare informim qendra",
+  "a"
+ ],
+ [
+  "MMPHI 4.1.10",
+  "Ueb-aplikacion për sistemin informativ mjedisor",
+  "MMPHI · €0.1 mln",
+  "mjedis informim aplikacion ueb",
+  "a"
+ ],
+ [
+  "MBPZHR 1.1.1",
+  "Strategjia dhe programi për bujqësi e zhvillim rural",
+  "MBPZHR · €0.5 mln",
+  "bujqësi strategji zhvillim rural",
+  "a"
+ ],
+ [
+  "MBPZHR 1.1.32",
+  "Rrjeti i kontabilitetit në fermë (FADN)",
+  "MBPZHR · €0.27 mln",
+  "bujqësi kontabilitet fermë fadn",
+  "a"
+ ],
+ [
+  "MBPZHR 1.3.2",
+  "Shërbimet këshillimore dhe trajnimet për fermerët",
+  "MBPZHR · €0.77 mln",
+  "bujqësi këshillim trajnime fermerë",
+  "a"
+ ],
+ [
+  "MBPZHR 2.1.5",
+  "Programi për inventarizimin e tokave bujqësore",
+  "MBPZHR · €0.11 mln",
+  "bujqësi tokë inventarizim program",
+  "a"
+ ],
+ [
+  "MBPZHR 2.2.1",
+  "Strategjia për zhvillimin e sektorit të pylltarisë",
+  "MBPZHR · €0.08 mln",
+  "pylltari strategji sektor zhvillim",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.1",
+  "Zhvillimi i turizmit rural",
+  "MBPZHR · €2 mln",
+  "zhvillim rural turizëm",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.2",
+  "Grumbullimi dhe promovimi i prodhimeve jo-drusore",
+  "MBPZHR · €2 mln",
+  "zhvillim rural jo-drusore promovim",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.3",
+  "Zhvillimi i aktiviteteve artizanale",
+  "MBPZHR · €1.2 mln",
+  "zhvillim rural artizanat aktivitete",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.4",
+  "Zhvillimi i akuakulturës në zonat rurale",
+  "MBPZHR · €1.2 mln",
+  "zhvillim rural akuakulturë peshkim",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.5",
+  "Rritja e shpezëve për vezë dhe mish",
+  "MBPZHR · €2 mln",
+  "zhvillim rural shpezë vezë mish",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.6",
+  "Përpunimi i prodhimeve në ekonomi familjare",
+  "MBPZHR · €2.4 mln",
+  "zhvillim rural përpunim ekonomi familjare",
+  "a"
+ ],
+ [
+  "MBPZHR 3.1.7",
+  "Prodhimi dhe marketingu i mjaltit",
+  "MBPZHR · €2 mln",
+  "zhvillim rural mjaltë bletari marketing",
+  "a"
+ ],
+ [
+  "MBPZHR 3.2.1",
+  "Strategjitë e zhvillimit lokal dhe zgjedhja e GLV-ve",
+  "MBPZHR · €0.2 mln",
+  "zhvillim rural glv strategji lokale",
+  "a"
+ ],
+ [
+  "MBPZHR 3.2.2",
+  "Mbështetja e GLV-ve dhe projekteve të tyre",
+  "MBPZHR · €1.2 mln",
+  "zhvillim rural glv projekte mbështetje",
+  "a"
+ ],
+ [
+  "MBPZHR 4.1.1",
+  "Skemat gjeografike për vera dhe kontrolli i cilësisë",
+  "MBPZHR · €0.48 mln",
+  "verë shenja gjeografike cilësi kontroll",
+  "a"
+ ],
+ [
+  "MBPZHR 4.1.2",
+  "Zhvillimi i sistemit të kontrollit në IBK",
+  "MBPZHR · €0.2 mln",
+  "bujqësi inspektim kontroll ibk",
+  "a"
+ ],
+ [
+  "MBPZHR 4.1.3",
+  "Sistemi për menaxhimin e granteve dhe subvencioneve",
+  "MBPZHR · €0.95 mln",
+  "bujqësi granteve subvencione sistem menaxhim",
+  "a"
+ ],
+ [
+  "MINT 1.1.2",
+  "Platforma digjitale për inspektime",
+  "MINT · €1.1 mln",
+  "inspektim treg platformë digjitale",
+  "a"
+ ],
+ [
+  "MINT 1.1.3",
+  "Rishikimi i organizimit të njësive inspektuese",
+  "MINT · €1 mln",
+  "inspektim organizim njësi treg",
+  "a"
+ ],
+ [
+  "MINT 1.1.4",
+  "Rritja e numrit të inspektorëve dhe trajnimi",
+  "MINT · €0.43 mln",
+  "inspektim inspektorë trajnim rekrutim",
+  "a"
+ ],
+ [
+  "MINT 1.4.2",
+  "Forcimi i kapaciteteve të KIESA-së",
+  "MINT · €0.19 mln",
+  "kiesa kapacitete biznes investime",
+  "a"
+ ],
+ [
+  "MINT 1.4.7",
+  "Data bazë e KIESA-s e ndërlidhur me regjistra",
+  "MINT · €0.1 mln",
+  "kiesa databazë regjistra biznes",
+  "a"
+ ],
+ [
+  "MINT 1.4.8",
+  "Dritare që ndërlidh zinxhirin furnizues të bizneseve",
+  "MINT · €0.1 mln",
+  "biznes zinxhir furnizimi dritare kiesa",
+  "a"
+ ],
+ [
+  "MINT 1.5.1",
+  "Grante për certifikimin e produkteve",
+  "MINT · €0.7 mln",
+  "biznes certifikim produkte grante",
+  "a"
+ ],
+ [
+  "MINT 1.5.2",
+  "Përkrahje për bizneset prodhuese me potencial eksporti",
+  "MINT · €12.18 mln",
+  "biznes eksport prodhim përkrahje",
+  "a"
+ ],
+ [
+  "MINT 1.5.3",
+  "Përkrahje për gjetjen e tregjeve të eksportit",
+  "MINT · €0.8 mln",
+  "biznes eksport tregje përkrahje",
+  "a"
+ ],
+ [
+  "MINT 1.6.1",
+  "Zhvillimi dhe promovimi i brendit të turizmit",
+  "MINT · €0.1 mln",
+  "turizëm brend promovim zhvillim",
+  "a"
+ ],
+ [
+  "MINT 1.6.3",
+  "Rregullimi i infrastrukturës së resorteve turistike",
+  "MINT · €0.8 mln",
+  "turizëm resorte infrastrukturë rregullim",
+  "a"
+ ],
+ [
+  "MINT 1.6.4",
+  "Zhvillimi i produkteve të reja turistike",
+  "MINT · €0.51 mln",
+  "turizëm produkte reja zhvillim",
+  "a"
+ ],
+ [
+  "MINT 1.6.6",
+  "Zhvillimi i agroturizmit",
+  "MINT · €0.24 mln",
+  "turizëm agroturizëm zhvillim fermë",
+  "a"
+ ],
+ [
+  "MINT 1.6.7",
+  "Rritja e kapaciteteve njerëzore në turizëm",
+  "MINT · €0.08 mln",
+  "turizëm kapacitete njerëzore trajnim",
+  "a"
+ ],
+ [
+  "MINT 1.6.8",
+  "Digjitalizimi i destinacionit turistik",
+  "MINT · €0.05 mln",
+  "turizëm digjitalizim destinacion",
+  "a"
+ ],
+ [
+  "MINT 2.1.5",
+  "Përkrahja e praktikës së studentëve tek bizneset",
+  "MINT · €0.3 mln",
+  "studentë praktikë biznese kiesa",
+  "a"
+ ],
+ [
+  "MINT 2.1.6",
+  "Finalizimi i parkut të teknologjisë informative",
+  "MINT · €8.4 mln",
+  "park teknologjik it infrastrukturë",
+  "a"
+ ],
+ [
+  "MINT 2.2.4",
+  "Projekte inovative të turizmit",
+  "MINT · €0.9 mln",
+  "inovacion turizëm projekte",
+  "a"
+ ],
+ [
+  "MINT 2.4.2",
+  "Rekrutimi i zyrtarëve për pronësi industriale",
+  "MINT · €0.08 mln",
+  "pronësi industriale api rekrutim",
+  "a"
+ ],
+ [
+  "MINT 3.1.1",
+  "Përfundimi i infrastrukturës së katër zonave ekonomike",
+  "MINT · €1.25 mln",
+  "zona ekonomike infrastrukturë kiesa",
+  "a"
+ ],
+ [
+  "MINT 3.1.2",
+  "Ndërtimi i zonave të reja industriale",
+  "MINT · €6 mln",
+  "zona industriale ndërtim kiesa",
+  "a"
+ ],
+ [
+  "MINT 4.3.1",
+  "Krijimi i laboratorëve të rinj",
+  "MINT · €1.63 mln",
+  "metrologji laboratorë amk cilësi",
+  "a"
+ ],
+ [
+  "MINT 4.3.4",
+  "Ndërtimi i objektit të ri të metrologjisë",
+  "MINT · €7 mln",
+  "metrologji objekt ndërtim amk",
+  "a"
+ ],
+ [
+  "MINT 4.3.8",
+  "Rekrutimi i zyrtarëve në Agjencinë e Metrologjisë",
+  "MINT · €0.01 mln",
+  "metrologji rekrutim zyrtarë amk",
+  "a"
+ ],
+ [
+  "MINT 5.1.1",
+  "Studimi i zinxhirëve të vlerës për sektorët industrialë",
+  "MINT · €0.07 mln",
+  "industri zinxhir vlere studim",
+  "a"
+ ],
+ [
+  "MINT 5.2.4",
+  "Ligji për rezervat e obligueshme të naftës",
+  "MINT · €105.3 mln",
+  "rezerva shtetërore naftë ligj",
+  "a"
+ ],
+ [
+  "ME 1.2.3",
+  "Studimi i përbashkët për interkoneksionin e gazit",
+  "ME · €0.65 mln",
+  "energji gaz interkoneksion studim",
+  "a"
+ ],
+ [
+  "ME 1.2.7",
+  "Studimi i fizibilitetit për sistemet e ngrohjes qendrore",
+  "ME · €2 mln",
+  "energji ngrohje qendrore studim",
+  "a"
+ ],
+ [
+  "MMK 1.1.3",
+  "Hartimi i Ligjit për Personat e Zhvendosur",
+  "MMK · €0.01 mln",
+  "komunitete kthim ligj të zhvendosur",
+  "a"
+ ],
+ [
+  "MMK 2.2.1",
+  "Projekte për kthim, riintegrim dhe stabilizim të komuniteteve",
+  "MMK · €1.5 mln",
+  "kthim riintegrim stabilizim komunitete",
+  "a"
+ ],
+ [
+  "MMK 2.2.2",
+  "Furnizim me material ndërtimor për stabilizim dhe zhvillim",
+  "MMK · €3.2 mln",
+  "material ndërtimor stabilizim komunitete zhvillim",
+  "a"
+ ],
+ [
+  "MMK 2.2.3",
+  "Program i BE-së për të ardhura në komunitetet pakicë",
+  "MMK · €4.6 mln",
+  "komunitete pakicë të ardhura punësim",
+  "a"
+ ],
+ [
+  "MMK 2.2.4",
+  "Ndarja e pakove të harmonizuara të ndihmës",
+  "MMK · €0.5 mln",
+  "kthim ndihmë pako komunitete",
+  "a"
+ ],
+ [
+  "MMK 3.3.2",
+  "Mbyllja e qendrave kolektive në tri komuna",
+  "MMK · €2.15 mln",
+  "qendra kolektive strehim zhvendosur komuna",
+  "a"
+ ],
+ [
+  "MMK 3.3.3",
+  "Sistemi i menaxhimit të informacionit për të zhvendosurit",
+  "MMK · €0.05 mln",
+  "sistem informacioni të zhvendosur komuna",
+  "a"
+ ]
+]

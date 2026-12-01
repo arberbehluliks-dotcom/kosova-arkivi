@@ -21,3 +21,6 @@ Të dhënat dhe kodi jetojnë këtu (GitHub), jo në bisedë. Faqja është vet�
 
 ## Shënim (28.11.2026)
 `/index.html` në rrënjë është vetëm ridrejtim te `site/index.html` (që GitHub Pages ta shërbejë nga rrënja, por manifesti, ikonat, service worker dhe `../data/` të punojnë nga `site/`). Mos e kopjo më faqen në rrënjë.
+
+## Të dhënat e faqes (burimi i të vërtetës: data/)
+Realizimi (RZ), aktivitetet e planit (PKZH) dhe pohimet e partive (KM) ndryshohen te `data/realizimi.json`, `data/aktivitetet-pkzh.json` dhe `data/pohimet-partive.json`. Pas ndryshimit ekzekuto `python3 motor/ndertimi.py`, që i fut në `site/index.html` (mes shenjave `/*@@RZ-START*/ ... /*@@RZ-END*/`). `python3 motor/ndertimi.py --kontrollo` kontrollon që faqja përputhet me skedarët. Faqja mbetet një skedar i vetëm dhe punon pa rrjet.

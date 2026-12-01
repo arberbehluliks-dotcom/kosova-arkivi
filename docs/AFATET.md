@@ -7,7 +7,7 @@ Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pro
 - [x] Statistika anonime e pyetësorëve: Supabase aktiv (projekti "monitori"), faqja admin.html; mbetet testi i vërtetë nga telefoni (ti)
 - [ ] Testi me 2 persona: dërgimi dhe mbledhja e feedback-ut (ti)
 - [ ] LDK: indeksimi i programit (duhet PDF me tekst ose OCR)
-- [ ] Kalimi i të dhënave të ngulitura (RZ, PKZH, KM) në data/*.json (programet e partive janë bërë)
+- [x] Të dhënat RZ, PKZH, KM tani janë te data/*.json dhe faqja ndërtohet me motor/ndertimi.py (u provua: të dhënat identike me më parë)
 
 ## 9–14 dhjetor (vetëm rregullime, pa veçori të reja)
 - [x] Faqet e metodologjisë dhe "Si e vlerësojmë realizimin" (ekzistojnë; shtuar rregulli i faqes së ministrisë/Qeverisë)
