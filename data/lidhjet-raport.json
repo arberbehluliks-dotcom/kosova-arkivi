@@ -1,12 +1,11 @@
 {
  "data": "2026-12-02",
- "kontrolluar": 286,
+ "kontrolluar": 275,
  "te_prishura": [
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
    "ku": [
-    "data/lidhjet-raport.json",
     "site/index.html"
    ]
   },
@@ -14,7 +13,6 @@
    "url": "https://internationalbudget.org/open-budget-survey/country-results/2025/kosovo",
    "kodi": 500,
    "ku": [
-    "data/lidhjet-raport.json",
     "site/index.html"
    ]
   },
@@ -29,7 +27,6 @@
    "url": "https://kryeministri.rks-gov.net/?p=260084",
    "kodi": "URLError",
    "ku": [
-    "data/lidhjet-raport.json",
     "site/index.html"
    ]
   },
@@ -37,7 +34,6 @@
    "url": "https://european-research-area.ec.europa.eu/sites/default/files/documents/2025-06/ERA%20Country%20Report%202024%20Kosovo.pdf",
    "kodi": 404,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mashti.json",
     "site/index.html"
    ]
@@ -54,7 +50,6 @@
    "url": "https://www.eulex-kosovo.eu/eul/repository/docs/Mapping%20and%20Preliminary%20Assessment%20of%20the%20Scale%20and%20Location%20of%20Illegal%20Waste%20Dumpsites%20in%20Kosovo%20EcoZ_ENG-(06-05-2026",
    "kodi": 404,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mmphi.json",
     "site/index.html"
    ]
@@ -63,7 +58,6 @@
    "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
    "kodi": 404,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mkrs.json",
     "site/index.html"
    ]
@@ -72,7 +66,6 @@
    "url": "https://www.olympics.com/ioc/news/a-nation-for-just-14-years-already-three-olympic-golds",
    "kodi": "TimeoutError",
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mkrs.json",
     "site/index.html"
    ]
@@ -81,7 +74,6 @@
    "url": "https://unmik.unmissions.org/sites/default/files/s_2025_634-en.pdf",
    "kodi": 404,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mkk.json",
     "site/index.html"
    ]
@@ -98,17 +90,15 @@
    "url": "https://epi.yale.edu/node/51152",
    "kodi": 404,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/renditjet-rajoni.json",
     "site/index.html"
    ]
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
-    "data/lidhjet-raport.json",
     "data/sources.json",
     "site/index.html"
    ]
@@ -121,36 +111,8 @@
    ]
   },
   {
-   "url": "https://dragash.rks-gov.net",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/burime-aktivitetet.json"
-   ]
-  },
-  {
-   "url": "https://ferizaj.rks-gov.net",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/burime-aktivitetet.json"
-   ]
-  },
-  {
-   "url": "https://gjakova.rks-gov.net",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/burime-aktivitetet.json"
-   ]
-  },
-  {
    "url": "https://gracanice.rks-gov.net",
    "kodi": "URLError",
-   "ku": [
-    "data/burime-aktivitetet.json"
-   ]
-  },
-  {
-   "url": "https://junik.rks-gov.net",
-   "kodi": "TimeoutError",
    "ku": [
     "data/burime-aktivitetet.json"
    ]
@@ -181,7 +143,6 @@
    "kodi": 404,
    "ku": [
     "data/dokumentet-burimore.json",
-    "data/lidhjet-raport.json",
     "data/programet-partive.json"
    ]
   },
@@ -189,7 +150,6 @@
    "url": "https://www.uefa.com",
    "kodi": "TimeoutError",
    "ku": [
-    "data/lidhjet-raport.json",
     "data/renditjet-per-verifikim.json"
    ]
   },
@@ -197,7 +157,6 @@
    "url": "https://olympics.com",
    "kodi": "TimeoutError",
    "ku": [
-    "data/lidhjet-raport.json",
     "data/renditjet-per-verifikim.json"
    ]
   },
@@ -205,7 +164,6 @@
    "url": "https://internationalbudget.org",
    "kodi": 520,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/renditjet-per-verifikim.json"
    ]
   }
@@ -216,7 +174,6 @@
    "kodi": 403,
    "ku": [
     "data/auditimi-2026-11.json",
-    "data/lidhjet-raport.json",
     "data/qellimet/mpb.json",
     "data/renditjet-rajoni.json",
     "site/index.html"
@@ -228,7 +185,6 @@
    "ku": [
     "data/auditimi-2026-11.json",
     "data/dokumentet-burimore.json",
-    "data/lidhjet-raport.json",
     "data/qellimet/mashti.json",
     "site/index.html"
    ]
@@ -238,7 +194,6 @@
    "kodi": 403,
    "ku": [
     "data/burimet-ekonomi.json",
-    "data/lidhjet-raport.json",
     "data/observations.json",
     "data/qellimet/mfpt.json",
     "data/series.json",
@@ -250,7 +205,6 @@
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/md.json",
     "site/index.html"
    ]
@@ -259,7 +213,6 @@
    "url": "https://pjp-eu.coe.int/en/web/horizontal-facility/ensuring-justice1/-/asset_publisher/Oss4NWSHbRKv/content/modernising-kosovo-s-prosecution-system-digital-tools-for-a-stronger-justice-1",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/md.json",
     "site/index.html"
    ]
@@ -268,7 +221,6 @@
    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/me.json",
     "data/qellimet/mint.json",
     "data/qellimet/mmphi.json",
@@ -279,7 +231,6 @@
    "url": "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/me.json",
     "site/index.html"
    ]
@@ -288,7 +239,6 @@
    "url": "https://www.kas.de/en/web/kosovo/single-title/-/content/parliamentary-oversight-of-security-sector-amid-external-threats-in-kosovo",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mm.json",
     "site/index.html"
    ]
@@ -297,7 +247,6 @@
    "url": "https://pace.coe.int/en/files/35898/html",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mpjd.json",
     "site/index.html"
    ]
@@ -306,7 +255,6 @@
    "url": "https://www.undp.org/node/392901",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mkrs.json",
     "site/index.html"
    ]
@@ -315,7 +263,6 @@
    "url": "https://www.oecd.org/economics/western-balkans-competitiveness-outlook-2024-kosovo_ff74ae0e-en",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/mzhr.json",
     "site/index.html"
    ]
@@ -324,7 +271,6 @@
    "url": "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/qellimet/zkm.json",
     "site/index.html"
    ]
@@ -333,7 +279,6 @@
    "url": "https://www.coe.int/en/web/portal/-/pace-recommends-that-kosovo*-becomes-a-member-of-the-council-of-europe",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "site/index.html"
    ]
   },
@@ -341,7 +286,6 @@
    "url": "https://www.iqair.com/world-most-polluted-countries",
    "kodi": 429,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/renditjet-rajoni.json",
     "site/index.html"
    ]
@@ -350,7 +294,6 @@
    "url": "https://www.iqair.com/air-quality/kosovo",
    "kodi": 429,
    "ku": [
-    "data/lidhjet-raport.json",
     "site/index.html"
    ]
   },
@@ -359,7 +302,6 @@
    "kodi": 403,
    "ku": [
     "data/dokumentet-burimore.json",
-    "data/lidhjet-raport.json",
     "data/programet-partive.json"
    ]
   },
@@ -367,23 +309,20 @@
    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "kodi": 403,
    "ku": [
-    "data/dokumentet-burimore.json",
-    "data/lidhjet-raport.json"
+    "data/dokumentet-burimore.json"
    ]
   },
   {
    "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Annual%20Report%202024%20(1",
    "kodi": 403,
    "ku": [
-    "data/energjia-cmimet.json",
-    "data/lidhjet-raport.json"
+    "data/energjia-cmimet.json"
    ]
   },
   {
    "url": "https://www.oecd.org/pisa",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/renditjet-per-verifikim.json"
    ]
   },
@@ -391,7 +330,6 @@
    "url": "https://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=XKO&treshold=10&topic=PI",
    "kodi": 403,
    "ku": [
-    "data/lidhjet-raport.json",
     "data/verifikime-pasqyra-qytetare.json"
    ]
   }

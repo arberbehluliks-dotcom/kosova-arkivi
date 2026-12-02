@@ -55,5 +55,301 @@
   "k-vushtrri",
   "k-zubinpotok",
   "k-zvecan"
- ]
+ ],
+ "pse": {
+  "qeveria": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "mapl": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "mashti": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "mint": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "msh": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "mfpt": [
+   "/feed/: 2",
+   "/rss.xml: 2",
+   "/?feed=rss2: 2",
+   "wp-json: JSONDecodeError"
+  ],
+  "mpb": [
+   "/feed/: 404",
+   "/rss.xml: 404",
+   "/?feed=rss2: 4",
+   "wp-json: 404"
+  ],
+  "mm": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "mmphi": [
+   "/feed/: 404",
+   "/rss.xml: 404",
+   "/?feed=rss2: 7",
+   "wp-json: 404"
+  ],
+  "mzhr": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "mkk": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-decan": [
+   "/feed/: URLError",
+   "/rss.xml: URLError",
+   "/?feed=rss2: URLError",
+   "wp-json: URLError"
+  ],
+  "k-dragash": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-drenas": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-ferizaj": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-fushekosove": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-gjakove": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-gjilan": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-gracanice": [
+   "/feed/: URLError",
+   "/rss.xml: URLError",
+   "/?feed=rss2: URLError",
+   "wp-json: URLError"
+  ],
+  "k-haniielezit": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: 403"
+  ],
+  "k-istog": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-junik": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: URLError"
+  ],
+  "k-kacanik": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-kamenice": [
+   "/feed/: URLError",
+   "/rss.xml: URLError",
+   "/?feed=rss2: URLError",
+   "wp-json: URLError"
+  ],
+  "k-kline": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-kllokot": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: URLError",
+   "wp-json: TimeoutError"
+  ],
+  "k-leposaviq": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-lipjan": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: URLError",
+   "wp-json: 403"
+  ],
+  "k-malisheve": [
+   "/feed/: URLError",
+   "/rss.xml: URLError",
+   "/?feed=rss2: URLError",
+   "wp-json: URLError"
+  ],
+  "k-mamushe": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-mitroviceejugut": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-mitroviceeveriut": [
+   "/feed/: URLError",
+   "/rss.xml: 404",
+   "/?feed=rss2: URLError",
+   "wp-json: 403"
+  ],
+  "k-novoberde": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-obiliq": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: URLError"
+  ],
+  "k-partesh": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: URLError"
+  ],
+  "k-peje": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-podujeve": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-prishtine": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: URLError",
+   "wp-json: 403"
+  ],
+  "k-prizren": [
+   "/feed/: 2",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: 2",
+   "wp-json: TimeoutError"
+  ],
+  "k-ranillug": [
+   "/feed/: 2",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-rahovec": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: URLError"
+  ],
+  "k-shterpce": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-shtime": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-skenderaj": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-suhareke": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-viti": [
+   "/feed/: TimeoutError",
+   "/rss.xml: TimeoutError",
+   "/?feed=rss2: TimeoutError",
+   "wp-json: TimeoutError"
+  ],
+  "k-vushtrri": [
+   "/feed/: URLError",
+   "/rss.xml: URLError",
+   "/?feed=rss2: URLError",
+   "wp-json: URLError"
+  ],
+  "k-zubinpotok": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "wp-json: 403"
+  ],
+  "k-zvecan": [
+   "/feed/: URLError",
+   "/rss.xml: 404",
+   "/?feed=rss2: URLError",
+   "wp-json: 403"
+  ]
+ }
 }
