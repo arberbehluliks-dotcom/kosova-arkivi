@@ -47,6 +47,7 @@ textarea{min-height:260px;line-height:1.45;resize:vertical}.g2{display:grid;grid
   <h2 style="margin-top:14px">Vizitat çdo ditë</h2><div class="sp" id="evs"></div>
   <div class="g2" style="margin-top:14px"><div><h2>Pjesët më të hapura</h2><div id="evm"></div></div><div><h2>Ministritë më të hapura</h2><div id="evx"></div></div></div>
   <h2 style="margin-top:14px">Komunat më të kërkuara</h2><div id="evo"></div>
+  <div class="g2" style="margin-top:14px"><div><h2>Çka kërkojnë qytetarët</h2><div id="kro"></div></div><div><h2>Kërkime pa rezultat</h2><p style="font-size:12px">Këto tregojnë çka mungon në faqe.</p><div id="krz"></div></div></div>
  </div>
  <div class="c"><h2>Prioritetet e qytetarëve</h2><div class="leg"><span><b style="background:var(--ok)"></b>Shumë e rëndësishme</span><span><b style="background:var(--mid)"></b>Pak e rëndësishme</span><span><b style="background:var(--no)"></b>Pa rëndësi</span></div><p id="np"></p><div id="prio"></div></div>
  <div class="c"><h2>Pohimet e partive: pajtimi i qytetarëve</h2><div class="leg"><span><b style="background:var(--ok)"></b>Pajtohem</span><span><b style="background:var(--mid)"></b>Neutral</span><span><b style="background:var(--no)"></b>Nuk pajtohem</span></div><p id="nk"></p><div id="km"></div></div>
@@ -119,13 +120,15 @@ function drawEv(rows){
  var KS={};KOMN.forEach(function(n){KS[n.toLowerCase().replace(/ë/g,"e").replace(/ç/g,"c").replace(/[^a-z0-9_-]+/g,"-").replace(/^-+|-+$/g,"").slice(0,24)]=n});
  $("evo").innerHTML=evTop(rows,"komuna:",function(k){return KS[k]||k},10);
 }
-function loadEv(){return evrpc(EVK,EVD).then(drawEv)}
+function krrpc(k,d){return fetch(U.url.replace(/\/$/,"")+"/rest/v1/rpc/get_kr",{method:"POST",headers:{apikey:U.key,Authorization:"Bearer "+U.key,"Content-Type":"application/json"},body:JSON.stringify({kk:k,ditet:d})}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function drawKr(rows){var f=function(z){var l=rows.filter(function(r){return r.zero===z}).slice(0,15),mx=l.length?Number(l[0].n):1;return l.map(function(r){return '<div class="r"><div class="rh"><span>'+esc(r.termi)+'</span><b>'+r.n+'</b></div><div class="bar"><i style="width:'+Math.round(r.n/mx*100)+'%;background:'+(z?"var(--no)":"var(--brand)")+'"></i></div></div>'}).join("")||"<p>Ende pa të dhëna.</p>"};$("kro").innerHTML=f(false);$("krz").innerHTML=f(true)}
+function loadEv(){return Promise.all([evrpc(EVK,EVD).then(drawEv),krrpc(EVK,EVD).then(drawKr).catch(function(){})])}
 $("evd").onclick=function(e){var b=e.target.closest("[data-d]");if(!b)return;EVD=+b.dataset.d;[].forEach.call($("evd").children,function(x){x.className=x===b?"":"sec"});loadEv().catch(function(){})};
 $("go").onclick=function(){
   if(!U.url||!U.key){$("msg").textContent="Konfigurimi (cloud-config.js) është ende bosh.";return}
   var k=$("k").value;$("msg").textContent="Duke ngarkuar…";
   EVK=k;Promise.all([rpc("get_prio",k),rpc("get_km",k),evrpc(k,EVD)]).then(function(r){
-    if(!r[0].length&&!r[1].length&&!r[2].length)throw 0;drawEv(r[2]); /* përgjigje boshe = çelës i gabuar ose shumë përpjekje */
+    if(!r[0].length&&!r[1].length&&!r[2].length)throw 0;drawEv(r[2]);krrpc(k,EVD).then(drawKr).catch(function(){}); /* përgjigje boshe = çelës i gabuar ose shumë përpjekje */
     var gp=group(r[0],"fusha","w"),gk=group(r[1],"ceshtja","pergjigjja"),mx=function(g){return Object.keys(g).reduce(function(m,k){return Math.max(m,Object.keys(g[k]).reduce(function(s,o){return s+g[k][o]},0))},0)};
     $("np").textContent=mx(gp)+" përgjigje gjithsej";$("nk").textContent=mx(gk)+" përgjigje gjithsej";
     $("prio").innerHTML=bars(gp,[2,1,0],["var(--ok)","var(--mid)","var(--no)"],function(k){return NAMES[k]||k},2);

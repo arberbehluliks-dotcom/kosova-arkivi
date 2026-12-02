@@ -66,3 +66,7 @@ grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km
 --   kopjo-lidhjen, shkarko, mode:*, sektor:*, komuna:*); kufi 300 thirrje/minutë dhe 300 emra të ndryshëm në ditë.
 -- get_ev(kk, ditet): lexim vetëm me çelësin e administratorit (përmes admin_kontrollo). Pasqyra: site/admin.html.
 -- Vizitat e administratorit përjashtohen me butonin "Mos i numëro vizitat e mia" (localStorage mp-pa-matje = 1).
+
+-- FJALËT E KËRKIMIT (shtuar 02.12.2026, migrimi fjalet_e_kerkimit): kr_terms(dita, termi, zero, n).
+-- inc_kr(p): deri 10 fjalë; refuzon numrat me 5+ shifra dhe çdo karakter jashtë shkronjave/numrave/hapësirës/vizës (pra edhe emailat).
+-- zero = kërkimi nuk dha rezultat. Fshihen vetë pas 180 ditësh. get_kr(kk, ditet): vetëm me çelësin e administratorit.
