@@ -63,6 +63,22 @@ def gjej_feed(html_bajt, baza):
                 return urllib.parse.urljoin(baza + "/", html.unescape(h.group(1)))
     return None
 
+def lexo_lista(bajt, baza):
+    """Rezervë: faqja e lajmeve (HTML) kur nuk ka feed. Merr lidhjet /news/... me titull dhe <time datetime>; pa datë anashkalohet."""
+    t = bajt.decode("utf-8", "ignore")
+    out, parë = [], set()
+    for m in re.finditer(r"<a\b[^>]*href=[\"']([^\"']*/news/[^\"'#?]+)[\"'][^>]*>(.*?)</a>", t, re.I | re.S):
+        url = urllib.parse.urljoin(baza + "/", html.unescape(m.group(1)))
+        tit = pastro(m.group(2))
+        if url in parë or len(tit) < 8:
+            continue
+        pas = t[m.end():m.end() + 600] + t[max(0, m.start() - 600):m.start()]
+        d = re.search(r"datetime=[\"']([^\"']+)", pas)
+        dt = data_nga(d.group(1)) if d else None
+        if dt:
+            parë.add(url); out.append((tit, url, dt))
+    return out
+
 def burimi(b, merr_fn=merr):
     gabime = []
     baza = b["baza"].rstrip("/")
@@ -93,6 +109,14 @@ def burimi(b, merr_fn=merr):
         gabime.append("wp-json: bosh")
     except Exception as e:
         gabime.append("wp-json: %s" % (getattr(e, "code", "") or type(e).__name__))
+    for lp in ("/lajmet/", "/lajmet-2/", "/news/", "/"):
+        try:
+            it = lexo_lista(merr_fn(baza + lp), baza)
+            if it:
+                return b["id"], it, "html:" + lp
+            gabime.append("html %s: pa lajme me datë" % lp)
+        except Exception as e:
+            gabime.append("html %s: %s" % (lp, getattr(e, "code", "") or type(e).__name__))
     return b["id"], None, gabime
 
 def main(merr_fn=merr, hyrja=None, dalja=None):
