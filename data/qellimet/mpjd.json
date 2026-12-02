@@ -1,48 +1,107 @@
 {
  "ministria": "mpjd",
+ "hulumtuar": "2026-12-02",
  "qellimet": [
   {
    "qellimi": "Forcimi i subjektivitetit ndërkombëtar të Republikës së Kosovës",
-   "status": "nd",
-   "permbledhje": "MPJD thotë 117 shtete e njohin Kosovën, por faqja nuk jep datë dhe nuk tregon ndryshim gjatë planit.",
-   "prova": []
+   "status": "prog",
+   "permbledhje": "Pa viza në Shengen nga 2024 dhe 121 njohje sipas Qeverisë (KE 2026). Mungon anëtarësimi në organizata kyçe; pasaporta renditet 59 në botë (Henley, janar 2026).",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Aneksi I: liberalizimi i vizave hyri në fuqi më 1 janar 2024; Kosova njihet nga 121 shtete, përfshirë 22 anëtare të BE-së, sipas Qeverisë (KE nuk e verifikon numrin). Kap. 31: mungesa e njohjes universale ndikon aftësinë për t'iu bashkuar shumë organizatave; Kosova nuk është palë e Konventës së UNESCO-s 2005. Kap. 31: përafrim i plotë me politikën e jashtme të BE-së.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Henley Passport Index, botimi 9 janar 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Pasaporta e Kosovës: vendi 59, 81 destinacione pa viza (botimi i korrikut 2026 nuk u lexua nga burimi origjinal).",
+     "url": "https://thenigerialawyer.com/wp-content/uploads/2026/01/Henley-Passport-Index-2026-January-Global-Ranking.pdf"
+    },
+    {
+     "burimi": "Grupi për Studime Ligjore dhe Politike (GLPS), Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "MPJD 30/100 për 2024: 6 masat e planifikuara u zbatuan 100%, por ishin detyra rutinë me relevancë të ulët; kapitulli 30 (marrëdhëniet e jashtme) pa progres.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    }
+   ]
   },
   {
    "qellimi": "Marrëdhënie dypalëshe sipas parimit të reciprocitetit",
    "status": "nd",
-   "permbledhje": "",
-   "prova": []
+   "permbledhje": "Nuk ka prova të pavarura që tregojnë ecurinë e marrëdhënieve dypalëshe sipas reciprocitetit gjatë 2021–2025.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kontekst, jo provë e realizimit: Gjeorgjia, Moldavia dhe Ukraina nuk kanë marrëdhënie formale me Kosovën; Serbia dhe Bosnja nuk e njohin. Raporti nuk vlerëson reciprocitetin dypalësh.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
   },
   {
    "qellimi": "Anëtarësimi në organizata ndërkombëtare, struktura euroatlantike dhe avancimi i bashkëpunimit rajonal",
    "status": "prog",
-   "permbledhje": "Pa viza në Shengen nga 2024; aplikimi për Këshillin e Evropës pa përparim procedural; NATO dhe OKB nuk janë arritur.",
+   "permbledhje": "Pa viza në BE dhe përafrim i plotë me politikën e jashtme të BE-së, por kërkesa për Këshillin e Evropës (maj 2022) është ende pa përparim procedural (shkurt 2026).",
    "prova": [
     {
-     "burimi": "Komisioni Evropian / Shengen",
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
      "lloji": "nderkombetare",
-     "gjetja": "Pa viza në Shengen nga 1 janari 2024",
-     "url": ""
+     "gjetja": "Liberalizimi i vizave nga 1.1.2024; përafrim i plotë me PPJS të BE-së; Kosova kryesoi Komitetin e Përbashkët të CEFTA-s në 2025 (12 vendime) dhe ratifikoi protokollet shtesë. Mungesa e njohjes kufizon anëtarësimin në organizata ndërkombëtare.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
     },
     {
-     "burimi": "PACE, pyetja nr. 808 (19.02.2026)",
+     "burimi": "Asambleja Parlamentare e Këshillit të Evropës (PACE), pyetja me shkrim nr. 808, 19 shkurt 2026",
      "lloji": "nderkombetare",
-     "gjetja": "Aplikimi për KiE nga maji 2022; PACE e mbështeti 2024; 'nuk ka përparim procedural'",
+     "gjetja": "Aplikimi i Kosovës për anëtarësim është dorëzuar në maj 2022; PACE e mbështeti me Opinionin 302 (2024), por pyetja shkruan se «nuk është vërejtur përparim procedural i dukshëm» në Komitetin e Ministrave.",
      "url": "https://pace.coe.int/en/files/35898/html"
+    },
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "Kapitulli 30 i KE-së (marrëdhëniet e jashtme): pa progres në vlerësimin e vitit 2024.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
     }
    ]
   },
   {
    "qellimi": "Rritja e rolit të mërgatës në zhvillimin dhe promovimin e vendit",
-   "status": "nd",
-   "permbledhje": "",
-   "prova": []
+   "status": "prog",
+   "permbledhje": "Diaspora siguron rreth 13% të PBB-së në remitenca (2025), por koordinimi i shtetit me komunat është i dobët dhe nuk ka kornizë ligjore (GAP, 2026).",
+   "prova": [
+    {
+     "burimi": "IFC (Grupi i Bankës Botërore), Kosovo Private Sector Country Diagnostic, 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Remitencat: pothuajse 13% e PBB-së në 2025; investimet e diasporës në pasuri të paluajtshme janë rreth tri të katërtat e IHD-ve 2020–2025; eksportet e shërbimeve të lidhura me diasporën gati 20% e eksporteve të shërbimeve (2025).",
+     "url": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf"
+    },
+    {
+     "burimi": "Instituti GAP, Forcimi i kapaciteteve të komunave për angazhimin e diasporës, shkurt 2026",
+     "lloji": "ojq",
+     "gjetja": "Mungon korniza ligjore për mbështetjen komunale të diasporës; koordinimi MPJD-komuna «i ulët dhe josistematik»; angazhimi është sezonal dhe kryesisht administrativ; rekomandohet platforma e-Diaspora si portë qendrore.",
+     "url": "https://www.institutigap.org/news/3589"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kosova mbështetet te remitencat e diasporës, që ushqejnë kryesisht konsumin dhe ndërtimin; mungojnë industri eksportuese.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
   },
   {
    "qellimi": "Avancimi i diplomacisë ekonomike dhe diplomacisë publike",
    "status": "nd",
-   "permbledhje": "",
-   "prova": []
+   "permbledhje": "Diplomacia ekonomike dhe publike: nuk ka prova të pavarura që e lidhin rezultatin me punën e MPJD-së.",
+   "prova": [
+    {
+     "burimi": "IFC (Grupi i Bankës Botërore), Kosovo Private Sector Country Diagnostic, 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Kontekst, jo provë e realizimit: eksportet e shërbimeve të biznesit u katërfishuan 2021–2025; dokumenti nuk përshkruan program të dedikuar për promovim eksporti dhe nuk e lidhë rritjen me diplomacinë.",
+     "url": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf"
+    }
+   ]
   }
  ]
 }

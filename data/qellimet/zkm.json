@@ -1,0 +1,113 @@
+{
+ "ministria": "zkm",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Qeverisje e integruar",
+   "status": "prog",
+   "permbledhje": "KE 2026: ka përparim të kufizuar, por koordinimi me komunat është reaktiv dhe lidhja e buxhetit me planin afatmesëm mbetet e dobët; 40% e ligjeve dolën jashtë planit (SIGMA 2023).",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Emëruar negociatori kryesor/koordinatori për Planin e Rritjes dhe krijuar Komisioni Ekzekutiv për integrimin evropian; koordinimi qendror-lokal «kryesisht reaktiv»; lidhja buxhet-kornizë afatmesme mbetet e dobët.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "OECD/SIGMA, Public Administration in Kosovo 2024 (botuar 27 janar 2025)",
+     "lloji": "nderkombetare",
+     "gjetja": "Funksionet kyçe të qendrës së qeverisë janë krijuar (CoG 52/100), por koordinimi i propozimeve është i pabarabartë; në 2023 vetëm 60% e 78 ligjeve vinin nga plani vjetor.",
+     "url": "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf"
+    },
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "ZKM 48/100 për 2024; harmonizimi me agjendën e BE-së 25%.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Qeverisje efiçiente",
+   "status": "prog",
+   "permbledhje": "Ekzekutimi i planeve mbetet i dobët: 30% e aktiviteteve strategjike në 2023 (SIGMA); 56% e planit 2024 te ZKM (FOL); transparenca e vendimmarrjes 25/100 (WeBER, 2025).",
+   "prova": [
+    {
+     "burimi": "OECD/SIGMA, Public Administration in Kosovo 2024",
+     "lloji": "nderkombetare",
+     "gjetja": "«Planifikimi qeveritar mbetet tepër ambicioz»; vetëm 30% e aktiviteteve të strategjive sektoriale u zbatuan në 2023; reforma e administratës publike: 46% e 204 aktiviteteve (2023).",
+     "url": "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf"
+    },
+    {
+     "burimi": "WeBER / GLPS, Monitorimi i zhvillimit dhe koordinimit të politikave, 2026 (periudha 2023–2025)",
+     "lloji": "ojq",
+     "gjetja": "Rezultati 25.25/100; të 58 vendimet e 13 mbledhjeve u publikuan brenda javës, por raportet e zbatimit të planeve të punës nuk publikohen.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/07/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf"
+    },
+    {
+     "burimi": "Lëvizja FOL, analiza e Planit Kombëtar 2024 (shkurt 2025), sipas arkivit të verifikuar",
+     "lloji": "ojq",
+     "gjetja": "Zyra e Kryeministrit: 35 nga 62 aktivitete të realizuara (56%) në 2024.",
+     "url": "https://levizjafol.org/wp-content/uploads/2025/02/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Administrata publike: «njëfarë niveli përgatitjeje», «njëfarë progresi»; vonesa të mëdha në miratimin e organizimit të brendshëm; e-Kosova zgjerohet por ndëveprueshmëria mbetet e kufizuar.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Të drejtat e njeriut dhe barazia gjinore",
+   "status": "prog",
+   "permbledhje": "Gruaja ka 34.2% të vendeve në Kuvend, por programi i barazisë 2026–2036 pret miratim, strategjia LGBTIQ+ pret që nga 2024 dhe KE shkruan «pa progres» në gjininë në politika.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Gratë: 34.2% e vendeve në Kuvend (qershor 2026); programi i barazisë gjinore 2026–2036 u finalizua por pret miratim; plani i ri për Gratë, Paqen dhe Sigurinë nuk është miratuar; strategjia LGBTIQ+ në pritje që nga 2024; 2,509 raste të dhunës në familje (2025); pronësia e grave mbi pasuri 20.02%.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "Mungesa e zbatimit lidhet me strategjinë kundër korrupsionit dhe planin e veprimit për barazi gjinore (2024).",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Rritja e ndëveprueshmërisë për sigurinë e vendit",
+   "status": "prog",
+   "permbledhje": "KE 2026: numri i strukturave të inteligjencës policore u dyfishua, por Agjencia e Sigurisë Kibernetike nuk është plotësisht funksionale dhe nuk ka mekanizëm për kërcënimet hibride.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Strukturat e inteligjencës së policisë u dyfishuan; Agjencia e Sigurisë Kibernetike dhe Këshilli Kombëtar «nuk janë ende plotësisht funksionalë»; «nuk ka mekanizëm plotësisht të institucionalizuar» për kërcënimet hibride; plani i kontigjencës pret miratimin; mbrojtja e infrastrukturës kritike duhet përmirësuar.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Komunikim i koordinuar i politikave të qeverisë",
+   "status": "prog",
+   "permbledhje": "Vendimet e Qeverisë publikohen brenda javës, por vetëm 15% e mbledhjeve kanë komunikatë; KE kërkon qasje sistematike ndaj manipulimit të informacionit.",
+   "prova": [
+    {
+     "burimi": "WeBER / GLPS, Monitorimi i zhvillimit dhe koordinimit të politikave, 2026",
+     "lloji": "ojq",
+     "gjetja": "13 mbledhje të vëzhguara: 100% e vendimeve në Gazetën Zyrtare brenda javës; agjenda paraprake për 15%, komunikata për media për 15% (2 mbledhje), procesverbale për 69%.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/07/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kosova duhet të zhvillojë qasje institucionale sistematike ndaj manipulimit të huaj të informacionit, me koordinim më të qartë.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  }
+ ]
+}

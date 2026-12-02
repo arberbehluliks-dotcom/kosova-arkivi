@@ -1,0 +1,99 @@
+{
+ "ministria": "mkk",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Përfshirje sociale dhe stabilizim i komuniteteve në Kosovë",
+   "status": "prog",
+   "permbledhje": "KE 2026: komunitetet përfaqësohen kushtetutshëm, por serbët janë të nënpërfaqësuar në drejtësi; komitetet komunale për komunitete arrijnë mesatarisht 40% (OSCE, 2025).",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Komunitetet joshumicë përfaqësohen me garanci kushtetuese, por polarizimi i mbulon; serbët e Kosovës janë të nënpërfaqësuar në gjyqësor; komunat me shumicë serbe kanë ushtrim të kufizuar të kompetencave.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "OSCE, Misioni në Kosovë, Fletë informuese për Komitetet për Komunitete, janar–tetor 2025",
+     "lloji": "nderkombetare",
+     "gjetja": "Komitete ekzistojnë në 37 komuna; 29 mblidhen çdo muaj; pikët mesatare 40% (buxheti 25%, shqyrtimi i politikave 36%); Fushë Kosova 0%, Zubin Potoku 0%, Prizreni 98%.",
+     "url": "https://omik.osce.org/sites/default/files/documents/publications/2026/04/Info_Sheet_CCs_2025_ENG_clean.pdf"
+    },
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "MKK 42/100 për 2024: 5 takime me nivelin komunal dhe 56 persona të zhvendosur të sistemuar në Graçanicë u realizuan; kap. 23 pa progres.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Mbështetje e komuniteteve drejt zhvillimit ekonomik, kulturor dhe shoqëror",
+   "status": "prog",
+   "permbledhje": "Disa mbështetje u dhanë (140 përfitues të materialit ndërtimor, 358 banesa sociale komunale), por KE vë re diskriminim që vazhdon, sididomos te romët, ashkalinjtë dhe egjiptianët.",
+   "prova": [
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "2024: u arritën 140 përfitues të materialit ndërtimor dhe 100 të garantëve; nuk u arritën 10 projekte infrastrukturore të bashkëfinancuara me komunat.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    },
+    {
+     "burimi": "OSCE, Property Rights Monitor 2021–2025 (qershor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Strehimi social: 358 përfitues, përfshirë 17 të zhvendosur serbë në Prishtinë, «përmbushje e vazhdueshme dhe progresive»; legalizimi ka mbetur prapa (120 nga 15,467 certifikata për komunitete joshumicë).",
+     "url": "https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Romët, ashkalinjtë dhe egjiptianët: korniza ekziston por diskriminimi vazhdon; vetëm 31% e fëmijëve arrijnë arsimin e mesëm të lartë kundrejt 87% mesatarisht; imunizimi nën 40%; qendrat mësimore ranë me 10 (2022–2025).",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Kthimi i personave të zhvendosur dhe zgjidhje të qëndrueshme",
+   "status": "prog",
+   "permbledhje": "Kthimet janë shumë të pakta: 261 në gjashtë muaj të 2021, vetëm 47 në gjashtë muaj të 2026; të zhvendosur në Kosovë mbeten rreth 15,500.",
+   "prova": [
+    {
+     "burimi": "OKB, Raporti i Sekretarit të Përgjithshëm për UNMIK, S/2021/861 (8 tetor 2021)",
+     "lloji": "nderkombetare",
+     "gjetja": "Mars–shtator 2021: 261 kthime vullnetare; zgjidhje të qëndrueshme gjithsej 28,957 që nga 2000; 15,728 të zhvendosur mbeten në Kosovë.",
+     "url": "https://www.ecoi.net/en/file/local/2062555/S_2021_861_E.pdf"
+    },
+    {
+     "burimi": "OKB, Raporti i Sekretarit të Përgjithshëm për UNMIK, S/2025/634 (10 tetor 2025)",
+     "lloji": "nderkombetare",
+     "gjetja": "Mars–shtator 2025: 17 kthime vullnetare; zgjidhje të qëndrueshme 29,490; 15,533 të zhvendosur mbeten.",
+     "url": "https://unmik.unmissions.org/sites/default/files/s_2025_634-en.pdf"
+    },
+    {
+     "burimi": "OKB, Raporti i Sekretarit të Përgjithshëm për UNMIK, S/2026/779 (30 shtator 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Mars–shtator 2026: 47 kthime vullnetare; zgjidhje të qëndrueshme 29,568; 15,506 të zhvendosur mbeten.",
+     "url": "https://www.ecoi.net/en/file/local/2146194/n2624000.pdf"
+    },
+    {
+     "burimi": "OSCE, Property Rights Monitor 2021–2025 (qershor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Ndarja e tokës komunale për kthim: 0 raste, sepse komunat nuk morën asnjë kërkesë nga MKK-ja; OSCE rekomandon që ministria të vlerësojë pse kërkesa është e kufizuar.",
+     "url": "https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Të zhvendosurit me dokumente vetëm serbe vazhdojnë të hasin pengesa për statusin dhe qasjen në pronë; zgjidhje të përhershme ende mungojnë.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "2024: 80 njësi banimi social për të kthyerit nuk u realizuan.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    }
+   ]
+  }
+ ]
+}

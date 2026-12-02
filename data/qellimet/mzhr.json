@@ -1,0 +1,69 @@
+{
+ "ministria": "mzhr",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Zvogëlimi i pabarazive rajonale",
+   "status": "prog",
+   "permbledhje": "KE 2025 shënoi progres të kufizuar, por KE 2026 thotë «pa progres» në ligjin e zhvillimit rajonal; pabarazitë vazhdojnë dhe qeverisja e sektorit është e fragmentuar.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kap. 22: «nuk ka pasur progres në kornizën ligjore për zhvillimin rajonal»; arkitektura e qeverisjes është e fragmentuar me mandate të paqarta; Kosova duhet të rrisë financimin për pabarazitë rajonale që vazhdojnë.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2025",
+     "lloji": "nderkombetare",
+     "gjetja": "Kap. 22: Kosova mbetet në fazë të hershme të përgatitjes; «progres i kufizuar, veçanërisht në përmirësimin e kornizave ligjore dhe të monitorimit».",
+     "url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    },
+    {
+     "burimi": "GLPS, Barometri i Reformave Evropiane, shkurt 2025",
+     "lloji": "ojq",
+     "gjetja": "MZHR 0/100 për 2024: plani i veprimit për zhvillim rajonal 2023–2025, Ligji për Zhvillimin Rajonal dhe forcimi i kapaciteteve nuk ishin planifikuar në PKIE; kap. 22 pa progres.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Zhvillimi i zonave ekonomike për zhvillim socio-ekonomik të balancuar",
+   "status": "prog",
+   "permbledhje": "Ligji për parqet industriale hyri në fuqi (nëntor 2023) dhe qeveria vazhdon të investojë, por një bllokim ligjor vonon lidhjen e parqeve me rrjetin elektrik (2026).",
+   "prova": [
+    {
+     "burimi": "OECD, Western Balkans Competitiveness Outlook 2024: Kosovo",
+     "lloji": "nderkombetare",
+     "gjetja": "Ligji për Parqet Teknologjike dhe Industriale (miratuar 2022) hyri në fuqi në nëntor 2023.",
+     "url": "https://www.oecd.org/economics/western-balkans-competitiveness-outlook-2024-kosovo_ff74ae0e-en"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kap. 20: «qeveria vazhdon të investojë në parqet industriale».",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "IFC (Grupi i Bankës Botërore), Kosovo Private Sector Country Diagnostic, 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Një bllokim ligjor mes KIESA-s dhe KEDS-it po vonon lidhjet me rrjetin në parqet industriale.",
+     "url": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Zgjerimi i bashkëpunimit ndër-rajonal dhe transnacional",
+   "status": "prog",
+   "permbledhje": "Kosova vazhdon të marrë pjesë me sukses në tri programe ndërkufitare të BE-së (2021–2027) dhe në CEFTA; nuk ka të dhëna që tregojnë zgjerim.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kap. 22: Kosova «vazhdon të marrë pjesë me sukses» në tri programe IPA ndërkufitare me Shqipërinë, Maqedoninë e Veriut dhe Malin e Zi 2021–2027; Kap. 30: kryesoi Komitetin e Përbashkët të CEFTA-s 2025 (12 vendime).",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  }
+ ]
+}
