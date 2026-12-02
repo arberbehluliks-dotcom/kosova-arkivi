@@ -7,29 +7,29 @@
   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
  },
  "permbledhje": {
-  "plani_dok": 16,
-  "plani_faqe": 4,
-  "plani_pjes": 3,
+  "plani_dok": 19,
+  "plani_faqe": 3,
+  "plani_pjes": 4,
   "plani_fin": 0,
-  "plani_-": 15,
-  "raporti_dok": 11,
+  "plani_-": 12,
+  "raporti_dok": 14,
   "raporti_faqe": 5,
   "raporti_pjes": 8,
-  "raporti_fin": 6,
-  "raporti_-": 8
+  "raporti_fin": 4,
+  "raporti_-": 7
  },
  "komunat": [
   {
    "komuna": "Deçan",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "pjes",
+    "url": "https://decan.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-Kryetari.pdf",
+    "shenim": "Plani i kryetarit 2025 përmendet në raport, por dokumenti i planit nuk u gjet; plani 2026 nuk u gjet"
    },
    "raporti": {
     "lloji": "dok",
     "url": "https://decan.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-Kryetari.pdf",
-    "shenim": "Raporti i punës i kryetarit (ngarkuar janar 2026); titulli thotë vetëm 'Raporti i punës Kryetari', periudha nuk u kontrollua"
+    "shenim": "Raporti vjetor i punës, janar-dhjetor 2025: kryetari dhe drejtoritë (lexuar pjesërisht)"
    }
   },
   {
@@ -48,14 +48,14 @@
   {
    "komuna": "Drenas",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2024/12/Komuna-e-Drenasit-Plani-i-punes-2025-1.pdf",
+    "shenim": "Plani i punës 2025; plani 2026 nuk u gjet. Ka plane edhe për 2021-2024"
    },
    "raporti": {
-    "lloji": "faqe",
-    "url": "https://gllogoc.rks-gov.net/performanca-komunale/",
-    "shenim": "Vetëm faqja e performancës komunale"
+    "lloji": "dok",
+    "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2025/02/Raport-i-punes-2024-Final.pdf",
+    "shenim": "Raporti i punës 2024; raporti 2025 nuk u gjet (ka raporte financiare 2025)"
    }
   },
   {
@@ -334,14 +334,14 @@
   {
    "komuna": "Pejë",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://peja.rks-gov.net/plani-i-punes-se-kryetarit/",
+    "shenim": "Plani i punës 2025 (viti 2026 nuk u pa në listë); faqja ka plane nga 2019. Faqja e saktë: peja.rks-gov.net"
    },
    "raporti": {
-    "lloji": "fin",
-    "url": "https://peja.rks-gov.net/raportet-financiare/",
-    "shenim": "Vetëm raporte financiare"
+    "lloji": "dok",
+    "url": "https://peja.rks-gov.net/wp-content/uploads/2026/07/Raporti-Gjashtemujor-Janar-Qershor-2026.pdf",
+    "shenim": "Raporti gjashtëmujor 2026 + vjetori 2025; raporte që nga 2021 (faqja: peja.rks-gov.net/raportet/)"
    }
   },
   {
@@ -365,9 +365,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "fin",
-    "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
-    "shenim": "Vetëm raport financiar-buxhetor 2025"
+    "lloji": "faqe",
+    "url": "https://www.prishtinaonline.com/dokumente/raportet-e-kryetarit/2011",
+    "shenim": "Faqja 'Raportet e kryetarit' ka vite nga 2003 deri 2024; dokumentet e 2022-2024 nuk u hapën. Faqja e saktë: prishtinaonline.com"
    }
   },
   {
@@ -464,14 +464,14 @@
   {
    "komuna": "Viti",
    "plani": {
-    "lloji": "faqe",
-    "url": "https://viti.rks-gov.net/planet-dhe-strategjite-komunale/",
-    "shenim": "Faqja \"Planet dhe strategjitë komunale\""
+    "lloji": "dok",
+    "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
+    "shenim": "Plani i punës së kryetarit 2026"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025.pdf",
+    "shenim": "Informata-raport i kryetarit për vitin 2025"
    }
   },
   {
