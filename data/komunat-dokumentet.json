@@ -13,10 +13,10 @@
   "plani_fin": 0,
   "plani_-": 11,
   "raporti_dok": 15,
-  "raporti_faqe": 6,
+  "raporti_faqe": 7,
   "raporti_pjes": 10,
   "raporti_fin": 2,
-  "raporti_-": 5
+  "raporti_-": 4
  },
  "komunat": [
   {
@@ -443,9 +443,9 @@
     "shenim": "Plani i punës së ekzekutivit 2026, plus plane të drejtorive"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": "Faqja e planeve nuk ka raporte; raportet nuk u gjetën"
+    "lloji": "faqe",
+    "url": "https://skenderaj.rks-gov.net/raportet/",
+    "shenim": "Faqja 'Raportet' ka kategori 'Raporti i punës së Zyrës së Kryetarit' (24 faqe); faqja e parë ka vetëm raporte financiare 2026 dhe vjetorin financiar 2025. Dokumenti i kryetarit nuk u hap"
    }
   },
   {
