@@ -59,339 +59,531 @@
  "pse": {
   "qeveria": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mapl": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mashti": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mint": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "msh": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mfpt": [
    "/feed/: 2",
    "/rss.xml: 2",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: JSONDecodeError"
+   "wp-json: JSONDecodeError",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mpb": [
    "/feed/: 404",
    "/rss.xml: 404",
    "/?feed=rss2: 4",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 404"
+   "wp-json: 404",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: 500",
+   "html /: pa lajme me datë"
   ],
   "mm": [
-   "/feed/: 2",
+   "/feed/: URLError",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: URLError",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mmphi": [
    "/feed/: 404",
    "/rss.xml: 404",
    "/?feed=rss2: 7",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 404"
+   "wp-json: 404",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mzhr": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "mkk": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: 404",
+   "html /lajmet-2/: 404",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-decan": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-dragash": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-drenas": [
-   "/feed/: 2",
+   "/feed/: URLError",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-ferizaj": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-fushekosove": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-gjilan": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: 2",
+   "/?feed=rss2: URLError",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: URLError",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-gracanice": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-haniielezit": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-istog": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-junik": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-kacanik": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: URLError",
+   "html /: pa lajme me datë"
   ],
   "k-kamenice": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
+   "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: URLError",
+   "html /: pa lajme me datë"
   ],
   "k-kline": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-kllokot": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-leposaviq": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: URLError",
+   "html /: pa lajme me datë"
   ],
   "k-lipjan": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
+   "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-malisheve": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: URLError",
+   "html /: pa lajme me datë"
   ],
   "k-mamushe": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-mitroviceejugut": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-mitroviceeveriut": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-novoberde": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-obiliq": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-partesh": [
-   "/feed/: 2",
+   "/feed/: URLError",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: URLError",
+   "html /: pa lajme me datë"
   ],
   "k-peje": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
-   "autodiscovery: URLError",
-   "wp-json: 403"
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-podujeve": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-prishtine": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: URLError",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-prizren": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-ranillug": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: URLError",
+   "html /: pa lajme me datë"
   ],
   "k-rahovec": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-shterpce": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: URLError",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-shtime": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-skenderaj": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-suhareke": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: 404",
+   "html /: pa lajme me datë"
   ],
   "k-viti": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-vushtrri": [
    "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: URLError",
+   "/rss.xml: URLError",
+   "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-zubinpotok": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ],
   "k-zvecan": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë",
+   "html /lajmet-2/: pa lajme me datë",
+   "html /news/: pa lajme me datë",
+   "html /: pa lajme me datë"
   ]
  }
 }

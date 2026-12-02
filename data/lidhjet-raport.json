@@ -1,6 +1,6 @@
 {
  "data": "2026-12-02",
- "kontrolluar": 313,
+ "kontrolluar": 320,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -74,7 +74,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/sources.json",
@@ -138,14 +138,6 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/qellimet/msh.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
@@ -158,17 +150,6 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/qellimet/mbpzhr.json",
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
@@ -249,16 +230,6 @@
    "url": "https://www.iqair.com/air-quality/kosovo",
    "kodi": 429,
    "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/burimet.json",
-    "data/dokumentet-burimore.json",
-    "data/sources.json",
     "site/index.html"
    ]
   },
