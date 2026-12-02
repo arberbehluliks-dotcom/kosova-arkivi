@@ -1,0 +1,112 @@
+{
+ "ministria": "mbpzhr",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Rritja e konkurrencës në sektorin agroushqimor dhe efikasiteti i prodhimit në fermë",
+   "status": "prog",
+   "permbledhje": "Pjesërisht: vlera e shtuar e bujqësisë dhe eksporti agroushqimor u rritën, por prodhimi në volum ra në 2021-2023 dhe importi i ushqimit është 8 herë më i madh se eksporti.",
+   "prova": [
+    {
+     "burimi": "KE, Raporti për Kosovën 2025 (Aneksi II)",
+     "lloji": "nderkombetare",
+     "gjetja": "Indeksi i volumit të prodhimit bujqësor (2015=100): 100.0 (2020), 95.2 (2021), 93.9 (2022), 93.7 (2023); sipërfaqja e përdorur 421.6 mijë ha (2023).",
+     "url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    },
+    {
+     "burimi": "KE, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Programi kombëtar për bujqësi dhe zhvillim rural 'nuk u zbatua në 2025'; prodhimi i drithërave 544.5 mijë tonë (2024); pjesa e bujqësisë në vlerën e shtuar 9.4% (2025).",
+     "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf"
+    },
+    {
+     "burimi": "MBPZHR, Raporti i Gjelbër 2025 (të dhëna të ASK)",
+     "lloji": "ministria",
+     "gjetja": "Në 2024: eksporti agroushqimor 170.8 mln euro (+15.4%), importi 1.39 mld euro (+8.4%); vlera e shtuar bruto 716 mln euro (+9%); pagesa direkte 66.5 mln euro për 31,190 përfitues. Raport i vetë ministrisë.",
+     "url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    },
+    {
+     "burimi": "Instituti GAP, Ndikimi i subvencioneve në prodhimin bujqësor (korrik 2021)",
+     "lloji": "ojq",
+     "gjetja": "Për 2015-2019, rreth 134.7 mln euro pagesa direkte; në shumicën e kulturave prodhimi, sipërfaqja dhe rendimenti nuk ndryshuan dukshëm ndërsa pagesat u shtuan. Studim më i vjetër; nuk matë zbatimin 2021-2025.",
+     "url": "https://www.institutigap.org/documents/27099_ndikimi_subvencioneve(f).pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Menaxhim i qëndrueshëm i burimeve natyrore (toka, pyjet, uji për ujitje)",
+   "status": "nd",
+   "permbledhje": "Pa të dhëna të mjaftueshme: KE vë re se 40% e pyjeve publike shfrytëzohen pa kontroll ose në mënyrë të paligjshme, por nuk gjetëm dëshmi të dyta të pavarura për pyjet, tokën dhe ujitjen.",
+   "prova": [
+    {
+     "burimi": "KE, Raporti për Kosovën 2025",
+     "lloji": "nderkombetare",
+     "gjetja": "40% e pyjeve publike janë subjekt i shfrytëzimit të pakontrolluar ose të paligjshëm; progres 'shumë i kufizuar' në pylltari; sipërfaqja bujqësore e përdorur 421.1-421.6 mijë ha gjatë 2020-2023 (441.6 mijë ha në 2013, sipas aneksit të raportit 2026).",
+     "url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    },
+    {
+     "burimi": "KE, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Ligji për Tokën Bujqësore duhet ndryshuar për të trajtuar humbjen dhe degradimin e tokës bujqësore; Plani Kombëtar i Veprimit për Bujqësinë Organike 2023-2026 mbetet i pazbatuar; sipërfaqja bujqësore e përdorur 421.3 mijë ha (2024). Për ujitjen nuk gjetëm të dhëna të pavarura.",
+     "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Mbështetje e bizneseve në zonat rurale, më shumë punësim",
+   "status": "prog",
+   "permbledhje": "Pjesërisht: grantet rurale u dhanë çdo vit, por ZKA i vlerësoi rezultatet 'të pakënaqshme', thirrjet vonoheshin dhe në 2025 programi kombëtar nuk u zbatua.",
+   "prova": [
+    {
+     "burimi": "ZKA, Auditimi i performancës: Barazia gjinore dhe fuqizimi i grave rurale (mars 2024, periudha 2019-2023)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Rezultatet janë të pakënaqshme; thirrjet e programeve rurale dilnin në gjysmën e dytë të vitit; pjesa e grave përfituese ra nga 43% (2019) në 29-30% (2022); Komiteti i Monitorimit nuk ka funksionuar që nga 2014; vlerësime pas zbatimit nuk u bënë.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf"
+    },
+    {
+     "burimi": "KE, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Programi kombëtar për bujqësi dhe zhvillim rural nuk u zbatua në 2025; pjesa e punësimit në bujqësi, pylltari e peshkim 2.4% në 2023 kundrejt 4.8% në 2020 (aneksi i raportit 2025).",
+     "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf"
+    },
+    {
+     "burimi": "MBPZHR, Raporti i Gjelbër 2025",
+     "lloji": "ministria",
+     "gjetja": "Zhvillim rural 2024: 464 përfitues, 14.4 mln euro mbështetje publike nga 22.7 mln euro vlera e projekteve të miratuara; punësimi në bujqësi 2.8%. Raport i vetë ministrisë.",
+     "url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Reforma institucionale dhe sektoriale për shërbime efikase",
+   "status": "prog",
+   "permbledhje": "Pjesërisht: u miratua ligji për tregun e produkteve bujqësore (2024), por Agjencia Paguese dhe shërbimet e ushqimit e veterinës mbeten pa kapacitete, dhe ligji për shëndetin e bimëve nuk lëviz.",
+   "prova": [
+    {
+     "burimi": "KE, Raporti për Kosovën 2026 (kapitujt 11 dhe 12)",
+     "lloji": "nderkombetare",
+     "gjetja": "Agjencia e Ushqimit dhe Veterinës 'nuk ka burime të mjaftueshme financiare dhe njerëzore'; nuk është miratuar plani pesëvjeçar i kontrollit të sëmundjeve; 'asnjë progres' te ligji për shëndetin e bimëve; ndërmarrja për përpunimin e mbeturinave shtazore ende nuk punon; duhet sistem i integruar administrimi e kontrolli.",
+     "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf"
+    },
+    {
+     "burimi": "KE, Raporti për Kosovën 2025",
+     "lloji": "nderkombetare",
+     "gjetja": "Duhet forcuar kapaciteti administrativ e teknik i Agjencisë për Zhvillimin e Bujqësisë (si agjenci paguese) dhe i Autoritetit Menaxhues; kapitulli 11: 'disa nivel përgatitjeje', 'progres i kufizuar'.",
+     "url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    },
+    {
+     "burimi": "ZKA, Auditimi i performancës: Barazia gjinore dhe fuqizimi i grave rurale (mars 2024)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Monitorimi nuk funksionon (Komiteti i Monitorimit joaktiv që nga 2014), kontrollet kanë dobësi (një inspektor bëri dy kontrolle radhazi te i njëjti përfitues) dhe vlerësime pas zbatimit nuk janë bërë.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf"
+    },
+    {
+     "burimi": "Arkivi i Monitorit të Planit (aktiviteti MBPZHR 1.3.1, i verifikuar më parë)",
+     "lloji": "hulumtim-yni",
+     "gjetja": "Ligji nr. 08/L-218 për organizimin e tregut të produkteve bujqësore u botua më 9 janar 2024, por legjislacioni zbatues ende nuk është miratuar. Nuk u rilexua sot.",
+     "url": "https://gzk.rks-gov.net/"
+    }
+   ]
+  }
+ ]
+}

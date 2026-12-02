@@ -1,0 +1,49 @@
+{
+ "ministria": "me",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Furnizim i qëndrueshëm me energji përmes burimeve më të shumta dhe efiçiencës së energjisë",
+   "status": "prog",
+   "permbledhje": "Pjesërisht: efiçienca e energjisë përparoi dhe nisën parqet diellore, por mbi 90% e rrymës del ende nga linjiti dhe ka pasur ndërprerje të gjata të rrymës.",
+   "prova": [
+    {
+     "burimi": "KE, Raporti për Kosovën 2026 (SWD(2026) 692, 4 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Mbi 90% e rrymës prodhohet nga dy termocentrale të vjetra me linjit; kapaciteti i rinovueshëm u rrit pak, në 339 MW (2025); ankandi i erës i hapur në dhjetor 2024 nuk ka përfunduar; parku diellor Kramovik nisi në korrik 2026, mbi 2 vjet pas ankandit; nga dhjetori 2025 ka pasur ndërprerje të gjata, shpesh pa paralajmërim; 'progres i mirë' në masat e efiçiencës, por ende mungon ligji i ri për efiçiencën.",
+     "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    },
+    {
+     "burimi": "KE, Raporti për Kosovën 2025",
+     "lloji": "nderkombetare",
+     "gjetja": "Pjesa e burimeve të rinovueshme në konsumin final 19.26% kundrejt objektivit 32% për 2030; kapaciteti 333 MW; 'progres i mirë' në efiçiencën e energjisë përmes paketës së BE-së; rezerva të naftës vetëm 50% e kërkuar.",
+     "url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    },
+    {
+     "burimi": "ZKA, Auditimi i performancës: Menaxhimi i Fondit për Burimet e Ripërtërishme (gusht 2025)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Deri në 2024 ishin instaluar rreth 310 MW, nën 40% të objektivit prej 800 MW (për 2020); Ministria e Ekonomisë nuk e monitoroi mjaftueshëm progresin drejt objektivave.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03.pdf"
+    },
+    {
+     "burimi": "ZRRE, Raporti Vjetor 2025",
+     "lloji": "vendore-institucion",
+     "gjetja": "Gjenerimi 5,298 GWh (-12.63% ndaj 2024), prej të cilave 4,687 GWh termik; kërkesa 6,944 GWh (+5.04%), pjesa tjetër nga importi; në 2025 hynë në punë 6 projekte diellore me 21.48 MW. Çmimi mesatar për familjet 8.17 cent/kWh (2025) kundrejt 5.6 në 2021 (arkivi i verifikuar nga raportet vjetore të ZRRE).",
+     "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/ERO_Annual%20Report%202025%20-_0.pdf"
+    },
+    {
+     "burimi": "IMF, Konsultimi sipas Nenit IV 2026 (Raporti nr. 26/79)",
+     "lloji": "nderkombetare",
+     "gjetja": "Një termocentral me linjit është përkohësisht i mbyllur për rehabilitim dhe filtra; importet e energjisë çuan importin e mallrave lart në 2025; projekte diellore dhe të erës prej 700 MW janë në zhvillim, kryesisht private.",
+     "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf"
+    },
+    {
+     "burimi": "Sekretariati i Komunitetit të Energjisë, Raporti i Zbatimit 2024 (nëntor 2024)",
+     "lloji": "nderkombetare",
+     "gjetja": "Siguria e furnizimit: vlerësim 40%; kapaciteti i rinovueshëm 333 MW në 2023; ligji i parë për energjinë e rinovueshme u miratua në prill 2024 dhe u krye ankandi provë diellor.",
+     "url": "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf"
+    }
+   ]
+  }
+ ]
+}
