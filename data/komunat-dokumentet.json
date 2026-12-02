@@ -7,15 +7,15 @@
   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
  },
  "permbledhje": {
-  "plani_dok": 11,
-  "plani_faqe": 9,
-  "plani_pjes": 1,
+  "plani_dok": 16,
+  "plani_faqe": 4,
+  "plani_pjes": 3,
   "plani_fin": 0,
-  "plani_-": 17,
-  "raporti_dok": 7,
-  "raporti_faqe": 12,
-  "raporti_pjes": 6,
-  "raporti_fin": 5,
+  "plani_-": 15,
+  "raporti_dok": 11,
+  "raporti_faqe": 5,
+  "raporti_pjes": 8,
+  "raporti_fin": 6,
   "raporti_-": 8
  },
  "komunat": [
@@ -35,14 +35,14 @@
   {
    "komuna": "Dragash",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/06/13.-Vendim-Raporte-te-punes-2025-dhe-Planet-te-punes-2026-se-Egzekutivit.pdf",
+    "shenim": "Vendim për miratimin e raportit të ekzekutivit 2025 dhe planit të punës 2026 (vendimi, jo dokumentet vetë)"
    },
    "raporti": {
-    "lloji": "pjes",
-    "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/01/Raporti-nga-Takimi-i-Dyte-2025-PDF.pdf",
-    "shenim": "Raport nga takimi publik me kryetarin (janar 2026), jo raport pune i plotë"
+    "lloji": "dok",
+    "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/06/13.-Vendim-Raporte-te-punes-2025-dhe-Planet-te-punes-2026-se-Egzekutivit.pdf",
+    "shenim": "Vendim për miratimin e raportit të ekzekutivit 2025; edhe vendim për realizimin e buxhetit janar-qershor 2026"
    }
   },
   {
@@ -87,9 +87,9 @@
   {
    "komuna": "Gjakovë",
    "plani": {
-    "lloji": "faqe",
-    "url": "https://gjakova.rks-gov.net/planet-e-ekzekutivit/",
-    "shenim": "Faqe 'Planet e ekzekutivit'"
+    "lloji": "dok",
+    "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-ekzekutivit-2026.docx",
+    "shenim": "Plani i punës së ekzekutivit 2026 (Word)"
    },
    "raporti": {
     "lloji": "pjes",
@@ -100,9 +100,9 @@
   {
    "komuna": "Gjilan",
    "plani": {
-    "lloji": "faqe",
+    "lloji": "pjes",
     "url": "https://gjilan.rks-gov.net/raportet-planet-9/",
-    "shenim": "Faqe 'Raportet/Planet'"
+    "shenim": "Vetëm plani 2026 i DMSH; faqja \"Raportet e kryetarit\" nuk u gjet"
    },
    "raporti": {
     "lloji": "pjes",
@@ -118,9 +118,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "faqe",
-    "url": "https://gracanica.rks-gov.net/sq/raportet-periodike/",
-    "shenim": "Faqja \"Raportet periodike\" nën Kryetari"
+    "lloji": "dok",
+    "url": "https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
+    "shenim": "Vendim për miratimin e raportit të kryetares, qershor-nëntor 2025 (vendimi, jo raporti vetë)"
    }
   },
   {
@@ -144,9 +144,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "faqe",
+    "lloji": "fin",
     "url": "https://istog.rks-gov.net/raportet-mujore/",
-    "shenim": "Faqja 'Raportet mujore'"
+    "shenim": "Vetëm raporte mujore të të ardhurave dhe shpenzimeve (deri tetor 2026)"
    }
   },
   {
@@ -179,13 +179,13 @@
    "komuna": "Kamenicë",
    "plani": {
     "lloji": "dok",
-    "url": "https://kamenice.rks-gov.net/wp-content/uploads/2025/09/PZHK-2025-2033-vendimet-relevante.pdf",
-    "shenim": "Plani zhvillimor komunal 2025-2033, jo plan pune i kryetarit"
+    "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
+    "shenim": "Plani i punës së ekzekutivit 2026"
    },
    "raporti": {
-    "lloji": "faqe",
-    "url": "https://kamenice.rks-gov.net/raportet/",
-    "shenim": "Faqja 'Raportet'"
+    "lloji": "dok",
+    "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
+    "shenim": "Raporti i punës së kryetarit, gjashtëmujori i parë 2026"
    }
   },
   {
@@ -243,14 +243,14 @@
   {
    "komuna": "Malishevë",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://malisheve.rks-gov.net/wp-content/uploads/2025/04/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
+    "shenim": "Plani vjetor i kryetarit për 2025 (viti 2026 nuk u pa në faqen e parë të listës)"
    },
    "raporti": {
-    "lloji": "faqe",
-    "url": "https://malisheve.rks-gov.net/raportet/",
-    "shenim": "Faqja \"Raportet\" nën Kryetari; ka kategori \"Raportet dhe planet e drejtorive\""
+    "lloji": "dok",
+    "url": "https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf",
+    "shenim": "Raporti vjetor i punës së kryetarit, janar-dhjetor 2025; ka raporte edhe për 2022-2024"
    }
   },
   {
@@ -282,9 +282,9 @@
   {
    "komuna": "Mitrovicë e Veriut",
    "plani": {
-    "lloji": "faqe",
+    "lloji": "pjes",
     "url": "https://mitroviceeveriut.rks-gov.net/planet-e-punes/",
-    "shenim": "Faqe 'Planet e punës'"
+    "shenim": "Vetëm plani 2025 i një drejtorie (DKRS), jo i kryetarit"
    },
    "raporti": {
     "lloji": "-",
@@ -352,9 +352,9 @@
     "shenim": "Programi i punës 2026 (nuk është lexuar)"
    },
    "raporti": {
-    "lloji": "faqe",
+    "lloji": "pjes",
     "url": "https://podujeve.rks-gov.net/planet-dhe-raportet-e-punes-12/",
-    "shenim": "Faqja 'Planet dhe raportet e punës'"
+    "shenim": "Faqja ka raporte vetëm të Drejtorisë së Bujqësisë (2023-2025)"
    }
   },
   {
@@ -373,14 +373,14 @@
   {
    "komuna": "Prizren",
    "plani": {
-    "lloji": "faqe",
-    "url": "https://prizren.rks-gov.net/raportet-e-kryetarit/",
-    "shenim": "Faqja 'Raportet e kryetarit'"
+    "lloji": "dok",
+    "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/04/Plani-i-Punes-per-vitin-2026_compressed.pdf",
+    "shenim": "Plani i punës 2026 (lexuar)"
    },
    "raporti": {
     "lloji": "dok",
-    "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/07/Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf",
-    "shenim": "Raporti i punës 6-mujore 2026 (lexuar)"
+    "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-Punes-se-Kryetarit-Janar-Qershor-2026_compressed.pdf",
+    "shenim": "Raporti i punës së kryetarit janar-qershor 2026; ka edhe vjetorin 2025 (lexuar)"
    }
   },
   {
@@ -391,9 +391,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://ranillug.rks-gov.net/news/raport-vjetor-per-performancen-e-komunes/",
-    "shenim": "\"Raport vjetor për performancën e komunës\"; ka edhe faqen Raportet periodike"
+    "lloji": "pjes",
+    "url": "https://ranillug.rks-gov.net/raportet-periodike/",
+    "shenim": "Raporte financiare dhe njoftimi për raportin e performancës 2023; raport pune nuk u pa"
    }
   },
   {
@@ -404,9 +404,9 @@
     "shenim": "Plani i punës së kryetarit dhe i qeverisë komunale 2026"
    },
    "raporti": {
-    "lloji": "faqe",
+    "lloji": "pjes",
     "url": "https://rahovec.rks-gov.net/raportet-9/",
-    "shenim": "Faqe 'Raportet'"
+    "shenim": "Raporte vetëm të Njësisë për të Drejtat e Njeriut; menuja ka \"Raportet Kryetari\" që nuk u hap"
    }
   },
   {
@@ -438,14 +438,14 @@
   {
    "komuna": "Skenderaj",
    "plani": {
-    "lloji": "faqe",
-    "url": "https://skenderaj.rks-gov.net/planet-e-punes/",
-    "shenim": "Faqe 'Planet e punës'"
+    "lloji": "dok",
+    "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-se-Ekzekutivit-per-vitin-2026.pdf",
+    "shenim": "Plani i punës së ekzekutivit 2026, plus plane të drejtorive"
    },
    "raporti": {
     "lloji": "-",
     "url": "",
-    "shenim": ""
+    "shenim": "Faqja e planeve nuk ka raporte; raportet nuk u gjetën"
    }
   },
   {
@@ -482,9 +482,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "faqe",
-    "url": "https://vushtrri.rks-gov.net/raportet-e-kryetarit/",
-    "shenim": "Faqja 'Raportet e kryetarit'"
+    "lloji": "dok",
+    "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/03/Raporti-per-situaten-ekonomike-financiare-dhe-zbatimin-e-planeve-investuese-per-vitin-2025.pdf",
+    "shenim": "Raport për gjendjen ekonomike-financiare dhe zbatimin e planeve investuese 2025 (31.3.2026); ka edhe 6-mujor 2025"
    }
   },
   {
