@@ -39,8 +39,9 @@ def ngarko_qellimet(dosja):
                 rows.append(["nd", "", []]); continue
             pr = [[b["burimi"], b["lloji"], b["gjetja"], b.get("url", "")] for b in x.get("prova", [])]
             st = x["status"]
-            # rregulli: realizuar/vonesë/dështuar kërkon 2 burime nga lloje të ndryshme; ndryshe degradohet
-            llojet = {b["lloji"] for b in x.get("prova", []) if b["lloji"] not in ("ministria",)}
+            # rregulli: realizuar/vonesë/dështuar kërkon 2 burime nga lloje të ndryshme; ndryshe degradohet.
+            # "ministria" dhe "biznes" (odat, investitorët) janë prova plotësuese: nuk e vendosin vetë statusin
+            llojet = {b["lloji"] for b in x.get("prova", []) if b["lloji"] not in ("ministria", "biznes")}
             if st in ("done", "late", "fail") and len(llojet) < 2:
                 st = "prog" if pr and llojet else "nd"
             if st == "prog" and not llojet:
