@@ -12,11 +12,11 @@
   "plani_pjes": 4,
   "plani_fin": 0,
   "plani_-": 12,
-  "raporti_dok": 14,
-  "raporti_faqe": 5,
-  "raporti_pjes": 8,
-  "raporti_fin": 4,
-  "raporti_-": 7
+  "raporti_dok": 15,
+  "raporti_faqe": 6,
+  "raporti_pjes": 9,
+  "raporti_fin": 2,
+  "raporti_-": 6
  },
  "komunat": [
   {
@@ -144,9 +144,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "fin",
-    "url": "https://istog.rks-gov.net/raportet-mujore/",
-    "shenim": "Vetëm raporte mujore të të ardhurave dhe shpenzimeve (deri tetor 2026)"
+    "lloji": "dok",
+    "url": "https://istog.rks-gov.net/raportet-e-kryetarit/",
+    "shenim": "Faqja 'Raportet e Kryetarit': raporti për 2025 (1.4.2026) dhe janar-qershor 2026; raporte që nga 2019"
    }
   },
   {
@@ -196,9 +196,9 @@
     "shenim": "Plani zhvillimor komunal 2025-2033, jo plan pune i kryetarit"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "pjes",
+    "url": "https://kline.rks-gov.net/raportet/",
+    "shenim": "Raportet e ekzekutivit për 2017, 2020, 2021, 2022 në faqe; raporti 2024 shqyrtohet në Kuvend (procesverbal 28.2.2025) por dokumenti nuk u gjet. Faqja e saktë: kline.rks-gov.net"
    }
   },
   {
@@ -495,9 +495,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "fin",
-    "url": "https://zubinpotok.rks-gov.net/en/financial-reports/",
-    "shenim": "Vetëm raporte financiare"
+    "lloji": "faqe",
+    "url": "https://zubinpotok.rks-gov.net/en/reports/",
+    "shenim": "Seksioni 'Reports' ekziston te menuja e kryetarit, por lista ngarkohet dinamikisht dhe nuk u pa"
    }
   },
   {
@@ -510,7 +510,7 @@
    "raporti": {
     "lloji": "faqe",
     "url": "https://zvecan.rks-gov.net/raportet/",
-    "shenim": "Faqja \"Raportet\" nën Kryetari"
+    "shenim": "Seksioni 'Raportet' ekziston te menuja e kryetarit, por lista ngarkohet dinamikisht dhe nuk u pa"
    }
   }
  ]
