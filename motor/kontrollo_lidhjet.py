@@ -24,7 +24,7 @@ def nxirr():
     return ku
 
 def kontrollo(u):
-    h = {"User-Agent": "Mozilla/5.0 (compatible; MonitoriIPlanit-lidhjet/1.0)", "Accept": "*/*"}
+    h = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 MonitoriIPlanit/1.0", "Accept": "text/html,application/pdf,*/*;q=0.8", "Accept-Language": "sq,en;q=0.8"}
     for metoda in ("HEAD", "GET"):
         try:
             rq = urllib.request.Request(u, headers=h, method=metoda)
@@ -57,7 +57,7 @@ def main():
             continue
         rr = {"url": u, "kodi": k, "ku": sorted(ku[u])}
         (bllokuara if k in (401, 403, 405, 429) else prishura).append(rr)
-    out = {"data": date.today().isoformat(), "kontrolluar": len(ku), "te_prishura": prishura, "te_bllokuara": bllokuara}
+    out = {"data": date.today().isoformat(), "kontrolluar": len(ku), "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.", "te_prishura": prishura, "te_bllokuara": bllokuara}
     Path(a.dalja).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print("kontrolluar", len(ku), "| të prishura", len(prishura), "| të bllokuara", len(bllokuara))
     return 0
