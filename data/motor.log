@@ -5,5 +5,5 @@ OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
 burime me feed: 4 | pa feed: 48 | aktivitete: 26
-lidhje unike: 278
-kontrolluar 278 | të prishura 18 | të bllokuara 22
+lidhje unike: 313
+kontrolluar 313 | të prishura 13 | të bllokuara 23

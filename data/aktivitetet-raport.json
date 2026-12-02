@@ -59,14 +59,14 @@
  "pse": {
   "qeveria": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mapl": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
@@ -135,18 +135,18 @@
    "wp-json: 403"
   ],
   "k-decan": [
-   "/feed/: URLError",
-   "/rss.xml: URLError",
-   "/?feed=rss2: URLError",
-   "autodiscovery: URLError",
-   "wp-json: URLError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-dragash": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403"
   ],
   "k-drenas": [
    "/feed/: 2",
@@ -160,7 +160,7 @@
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403"
   ],
   "k-fushekosove": [
    "/feed/: 2",
@@ -177,46 +177,46 @@
    "wp-json: 403"
   ],
   "k-gracanice": [
-   "/feed/: URLError",
-   "/rss.xml: URLError",
-   "/?feed=rss2: URLError",
-   "autodiscovery: URLError",
-   "wp-json: URLError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-haniielezit": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: URLError"
   ],
   "k-istog": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 403"
+   "wp-json: URLError"
   ],
   "k-junik": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-kacanik": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-kamenice": [
-   "/feed/: URLError",
-   "/rss.xml: URLError",
+   "/feed/: 2",
+   "/rss.xml: 404",
    "/?feed=rss2: URLError",
-   "autodiscovery: URLError",
-   "wp-json: URLError"
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-kline": [
    "/feed/: 2",
@@ -234,7 +234,7 @@
   ],
   "k-leposaviq": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
@@ -242,15 +242,15 @@
   "k-lipjan": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: 2",
+   "/?feed=rss2: URLError",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-malisheve": [
-   "/feed/: URLError",
-   "/rss.xml: URLError",
-   "/?feed=rss2: URLError",
-   "autodiscovery: URLError",
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: URLError"
   ],
   "k-mamushe": [
@@ -272,7 +272,7 @@
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403"
   ],
   "k-novoberde": [
    "/feed/: 2",
@@ -299,22 +299,22 @@
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
+   "autodiscovery: URLError",
    "wp-json: 403"
   ],
   "k-podujeve": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-prishtine": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403"
   ],
   "k-prizren": [
    "/feed/: 2",
@@ -346,10 +346,10 @@
   ],
   "k-shtime": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError"
+   "wp-json: 403"
   ],
   "k-skenderaj": [
    "/feed/: 2",
@@ -373,10 +373,10 @@
    "wp-json: 403"
   ],
   "k-vushtrri": [
-   "/feed/: URLError",
-   "/rss.xml: URLError",
+   "/feed/: 2",
+   "/rss.xml: 404",
    "/?feed=rss2: URLError",
-   "autodiscovery: URLError",
+   "autodiscovery: pa lidhje feed",
    "wp-json: URLError"
   ],
   "k-zubinpotok": [
