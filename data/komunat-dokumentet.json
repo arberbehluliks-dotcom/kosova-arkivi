@@ -9,14 +9,14 @@
  "permbledhje": {
   "plani_dok": 19,
   "plani_faqe": 3,
-  "plani_pjes": 4,
+  "plani_pjes": 5,
   "plani_fin": 0,
-  "plani_-": 12,
+  "plani_-": 11,
   "raporti_dok": 15,
   "raporti_faqe": 6,
-  "raporti_pjes": 9,
+  "raporti_pjes": 10,
   "raporti_fin": 2,
-  "raporti_-": 6
+  "raporti_-": 5
  },
  "komunat": [
   {
@@ -74,14 +74,14 @@
   {
    "komuna": "Fushë Kosovë",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "pjes",
+    "url": "https://fushekosove.rks-gov.net/planet-vjetore-te-kpf-dhe-kuvendit-te-komunes/",
+    "shenim": "Faqet 'Planet vjetore' dhe 'Planet komunale' kanë vetëm planin e Kuvendit (2025) dhe plane sektoriale; plan pune i kryetarit nuk u pa"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "pjes",
+    "url": "https://fushekosove.rks-gov.net/raportet-e-kryetarit/",
+    "shenim": "Faqja 'Raportet e Kryetarit' ka vetëm raportin për 2018; pjesa tjetër janë fleta poseduese pronash. Raport i fundit i kryetarit nuk u gjet"
    }
   },
   {
