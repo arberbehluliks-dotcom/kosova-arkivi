@@ -1,0 +1,94 @@
+{
+ "ministria": "mapl",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Promovimi i të drejtave të njeriut në nivel lokal",
+   "status": "prog",
+   "permbledhje": "Komitetet për Komunitetet funksionojnë në 37 komuna, por performanca mesatare është vetëm 40% dhe në veri ka pengesa për kryetarët dhe prishje pa procedurë të duhur.",
+   "prova": [
+    {
+     "burimi": "OSCE, Misioni në Kosovë, fleta e të dhënave për Komitetet për Komunitetet 2025 (janar-tetor 2025)",
+     "lloji": "nderkombetare",
+     "gjetja": "Komitete ekzistojnë në 37 komuna; performanca mesatare 40%; 7 komitete me nivel të lartë, 17 të mesëm, 13 të ulët; Fushë Kosova dhe Zubin Potoku 0%; Leposaviqi nuk ka komitet që nga prilli 2023.",
+     "url": "https://omik.osce.org/sites/default/files/documents/publications/2026/04/Info_Sheet_CCs_2025_ENG_clean.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: prishje të pronave private në veri 'pa procedurë të duhur'; kryetarët serbë të zgjedhur në veri 'pengohen' në ushtrimin e kompetencave; mosmarrëveshje për respektimin e gjuhës dhe kompetencat komunale. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Zhvillimi i qëndrueshëm socio-ekonomik i komunave",
+   "status": "prog",
+   "permbledhje": "Kryetarët plotësuan 51% të premtimeve 2021-2025, 33 nga 37 komunat e audituara kanë opinion të kualifikuar.",
+   "prova": [
+    {
+     "burimi": "Instituti GAP, përmbushja e premtimeve të kryetarëve 2021-2025 (9 shtator 2025)",
+     "lloji": "ojq",
+     "gjetja": "1,815 premtime nga 27 kryetarë: 918 të përmbushura (51%), 234 pjesërisht, 281 të filluara, 382 të pafilluara; infrastruktura 37%, urbanizmi 34%.",
+     "url": "https://www.institutigap.org/news/3525"
+    },
+    {
+     "burimi": "ZKA, rezultatet e sezonit auditues 2025/2026 (konferenca për shtyp, 26 qershor 2026)",
+     "lloji": "vendore-institucion",
+     "gjetja": "33 nga 37 komunat e audituara kanë opinion të kualifikuar; vetëm 4 (Mitrovica e Jugut, Junik, Ranillug, Shtërpcë) pa rezerva.",
+     "url": "https://zka-rks.org/News/NewsArticle/7121"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: koordinimi qendror-lokal 'kryesisht reaktiv'; komunat kanë vonesa dhe probleme kapaciteti; nuk ka mekanizëm të ndarjes së tatimeve; një vendim gjykate ridrejtoi fondet kapitale drejt shpenzimeve rrjedhëse. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Përmirësimi i bashkëpunimit ndërkomunal dhe ndërkufitar",
+   "status": "prog",
+   "permbledhje": "Ka programe ndërkufitare të financuara nga BE-ja, por nuk gjetëm prova të pavarura për rezultatet e bashkëpunimit ndërkomunal brenda Kosovës.",
+   "prova": [
+    {
+     "burimi": "EEAS (Delegacioni i BE-së në Mal të Zi), konferenca finale e programit ndërkufitar Mali i Zi-Kosovë (2 prill 2024)",
+     "lloji": "nderkombetare",
+     "gjetja": "IPA II (2014-2020): 24 projekte, mbi 9 mln €; për IPA III (2021-2027) BE-ja ndau 8.4 mln €. Artikulli nuk përmend komunat apo MAPL-in.",
+     "url": "https://www.eeas.europa.eu/delegations/montenegro/cooperation-between-montenegro-and-kosovo-true-success-story-supported-through-eu_en"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: Kosova duhet të forcojë politikën rajonale duke 'fuqizuar autoritetet lokale' dhe 'forcuar bashkëpunimin ndërkomunal'. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Rritja e transparencës, llogaridhënies dhe shërbimeve",
+   "status": "prog",
+   "permbledhje": "Transparenca buxhetore e komunave u rrit pak (64.5 pikë nga 61), por 6 komuna kanë 0 pikë, portali i buxhetit nuk funksionon dhe OGP raportoi progres të kufizuar.",
+   "prova": [
+    {
+     "burimi": "Instituti GAP, Indeksi i Transparencës Buxhetore të Komunave 2025 (4 gusht 2026)",
+     "lloji": "ojq",
+     "gjetja": "Mesatarja 64.5 pikë (61 në 2024); 10 komuna me 100 pikë; 6 komuna me 0 (Kllokot, Leposaviq, Partesh, Shtërpcë, Zubin Potok, Zveçan); 119 dëgjime buxhetore për buxhetin 2026.",
+     "url": "https://www.institutigap.org/news/3653"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: portali i transparencës buxhetore në nivel komunal 'nuk funksionon'; 'Buxheti i Qytetarit' u vonua; të dhënat e buxhetit nuk janë në formate të hapura. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "OGP, Raporti i rezultateve për Kosovën 2023-2025",
+     "lloji": "nderkombetare",
+     "gjetja": "Nga 13 zotime vetëm 1 u përfundua kryesisht; portali e-Komunat dhe platformat e të dhënave të hapura u penguan nga kapacitetet e dobëta; MAPL krijoi divizion për OGP vetëm në qershor 2025.",
+     "url": "https://www.opengovpartnership.org/documents/kosovo-results-report-2023-2025/"
+    }
+   ]
+  }
+ ]
+}

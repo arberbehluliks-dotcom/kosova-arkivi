@@ -1,0 +1,69 @@
+{
+ "ministria": "mm",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Fuqizimi i mbikëqyrjes demokratike civile dhe rritja e llogaridhënies dhe transparencës",
+   "status": "prog",
+   "permbledhje": "ZKA i dha MM-së opinion të pakualifikuar, por studimet e vitit 2026 shohin mangësi në mbikëqyrjen parlamentare të sektorit të sigurisë.",
+   "prova": [
+    {
+     "burimi": "ZKA, rezultatet e sezonit auditues 2025/2026 (konferenca për shtyp, 26 qershor 2026)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Ministria e Mbrojtjes është mes 5 ministrive me opinion të pakualifikuar (pa rezerva) në sezonin 2025/2026; 9 ministri kanë opinion të kualifikuar. Faqja nuk e cakton qartë vitin financiar të audituar.",
+     "url": "https://zka-rks.org/News/NewsArticle/7121"
+    },
+    {
+     "burimi": "Konrad-Adenauer-Stiftung, 'Parliamentary Oversight of Security Sector amid External Threats in Kosovo' (Visar Morina, 10 shtator 2026) - lexuar vetëm përmbledhja",
+     "lloji": "ojq",
+     "gjetja": "Identifikon mangësi në mbikëqyrjen parlamentare: ndarje e paqartë e kompetencave, mungesë mekanizmash të zbatueshëm të llogaridhënies, kufizime në qasjen te informacioni i klasifikuar, kapacitet i komisioneve.",
+     "url": "https://www.kas.de/en/web/kosovo/single-title/-/content/parliamentary-oversight-of-security-sector-amid-external-threats-in-kosovo"
+    },
+    {
+     "burimi": "Asambleja Parlamentare e NATO-s, njoftim pas vizitës në Prishtinë (3 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Si prioritete mbeten mbikëqyrja parlamentare më e fortë dhe llogaridhënia institucionale; siguria ka përmirësuar por mbeten kërcënime hibride.",
+     "url": "https://www.nato-pa.int/news/improved-security-opens-door-political-progress-kosovo"
+    }
+   ]
+  },
+  {
+   "qellimi": "Zgjerimi i bashkëpunimit bilateral, anëtarësimi në organizata dhe pjesëmarrja në operacione ndërkombëtare",
+   "status": "prog",
+   "permbledhje": "FSK merr pjesë në stërvitje të NATO-s dhe në misione, por Kosova ende nuk është anëtare e NATO-s dhe nuk ka marrëveshje kuadër me BE-në për misione.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: FSK mori pjesë në stërvitjen e NATO-s Defender Europe 2025 me rreth 1,000 trupa; Kuvendi miratoi dërgimin e kontigjentit të FSK-së në Rripin e Gazës (Forca Ndërkombëtare e Stabilizimit e OKB-së); Kosova është anëtare asociative e Asamblesë Parlamentare të NATO-s dhe ka dhënë ndihmë ushtarake Ukrainës; ende nuk është ftuar të lidhë marrëveshje kuadër për misionet e BE-së (CSDP). (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Asambleja Parlamentare e NATO-s, njoftim pas vizitës në Prishtinë (3 nëntor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Udhëheqja e Kosovës e ripohoi anëtarësimin në NATO si synim strategjik; përpjekjet përqendrohen te trajnimi dhe ndërveprueshmëria e FSK-së me Aleatët.",
+     "url": "https://www.nato-pa.int/news/improved-security-opens-door-political-progress-kosovo"
+    },
+    {
+     "burimi": "NATO, 'Improved security situation in Kosovo allows for optimisation of KFOR mission' (12 qershor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "NATO do ta rregullojë gradualisht madhësinë e KFOR-it brenda një viti, sepse organizatat e sigurisë së Kosovës janë bërë më të afta.",
+     "url": "https://nato.int/en/news-and-events/articles/news/2026/06/12/improved-security-situation-in-kosovo-allows-for-optimisation-of-kfor-mission"
+    }
+   ]
+  },
+  {
+   "qellimi": "Mbajtja e kapaciteteve thelbësore në funksion të mbështetjes ushtarake autoriteteve civile",
+   "status": "nd",
+   "permbledhje": "Nuk gjetëm prova të pavarura të lexuara për rolin e FSK-së në mbështetje të autoriteteve civile (zjarre, përmbytje, kërkim-shpëtim).",
+   "prova": [
+    {
+     "burimi": "GFDRR/Banka Botërore, Projekt-fiçë TAFF25 Kosovë (2025)",
+     "lloji": "nderkombetare",
+     "gjetja": "Dokumenti e emërton Agjencinë e Menaxhimit të Emergjencave (nën MPB) si palën kryesore për emergjencat dhe nuk përmend FSK-në; thotë se sistemi është kryesisht reagues, me kapacitet profesional të kufizuar.",
+     "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf"
+    }
+   ]
+  }
+ ]
+}

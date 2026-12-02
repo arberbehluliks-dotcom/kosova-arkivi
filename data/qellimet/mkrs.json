@@ -1,0 +1,113 @@
+{
+ "ministria": "mkrs",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Mbrojtja dhe zhvillimi i trashëgimisë kulturore",
+   "status": "prog",
+   "permbledhje": "Ka restaurime dhe projekte, por realizimi i projekteve kapitale të trashëgimisë mbetet i ulët (rreth 40% në 2022-2024) dhe me vonesa.",
+   "prova": [
+    {
+     "burimi": "ZKA, Raporti i auditimit të MKRS-së dhe AMMKM-së, viti 2023 (qershor 2024)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar. Investimet kapitale: 12.99 mln € nga 24.26 mln € të buxhetit (54%); punimet emergjente në Hamamin e Gazi Mehmet Pashës, shtëpinë në Prizren dhe hamamin e Mitrovicës (342,899 €) u vonuan; projekti i konservimit të Muzeut Kombëtar (95,000 €) u vonua.",
+     "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf"
+    },
+    {
+     "burimi": "Arkivi i Monitorit të Planit, data/realizimi.json, hyrja MKRS 1.4.4 (burimi i cituar aty: ZKA 2026; nuk u rilexua këtu)",
+     "lloji": "hulumtim-yni",
+     "gjetja": "Projekte kapitale të trashëgimisë 2022-2024: planifikuar 27.15 mln €, realizuar 10.89 mln € (40.1%).",
+     "url": "data/realizimi.json"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: marrëdhëniet mes Kishës Ortodokse Serbe dhe institucioneve 'mbeten të vështira'; një rrugëz e paligjshme në zonë të mbrojtur u ndal, por dëmi nuk është adresuar; Prizreni zgjodhi këshill të ri të trashëgimisë më 30 korrik 2026; u hap Qendra Kulturore Hebreje e renovuar në Prizren. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "UNDP, projekti 'Trashëgimia kulturore si nxitës i dialogut ndërkomunitar' (prill 2023)",
+     "lloji": "nderkombetare",
+     "gjetja": "BE-ja thotë se ka ndihmuar restaurimin e 56 vendeve të trashëgimisë; MKRS bashkëfinancon projektin me UNDP-në.",
+     "url": "https://www.undp.org/node/392901"
+    }
+   ]
+  },
+  {
+   "qellimi": "Arti dhe kultura si kontribues në mirëqenie",
+   "status": "prog",
+   "permbledhje": "Aktiviteti kulturor u rrit (teatër, kinema), por Kosova ende nuk ka strategji për kulturën dhe nuk është palë e Konventës së UNESCO-s 2005.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: 'Kosova duhet të zhvillojë strategji për kulturën'; Strategjia për Ekonominë Kreative 2026-2035 është 'në përgatitje'; Kosova nuk është palë e Konventës së UNESCO-s të vitit 2005. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "ASK, Vjetari Statistikor 2025, kapitulli i kulturës (të dhëna deri në 2023; cilësi e përzier e serive)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Shfaqje teatrore: 284 në 2021, 577 në 2022, 500 në 2023; filma të shfaqur në kinema: 622 në 2021, 787 në 2023.",
+     "url": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Fuqizimi i të rinjve në jetën ekonomike dhe sociale",
+   "status": "prog",
+   "permbledhje": "Papunësia dhe grupi 'as në punë, as në shkollë' mbeten shumë të larta; Garanca e të Rinjve është ende pilot në dy komuna.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: NEET 33.4% në T3 2025; Garanca e të Rinjve 'ende në fazë pilot në dy komuna'. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "ETF (Fondacioni Evropian i Trajnimit), Country Fiche 2025: Kosova (mars 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Papunësia e të rinjve 15-24: 21.4% (2022), 17.3% (2023), 19.5% (2024); NEET 15-29: 36.6%, 37.6%, 31.4% (BE: 11.0%). Garanca e të Rinjve: 1,375 hyrës dhe 160 oferta të pranuara në janar-qershor 2025.",
+     "url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Sporti si mekanizëm për imazhin shtetëror dhe mirëqenien",
+   "status": "prog",
+   "permbledhje": "Sportistët kosovarë fituan medalje olimpike (3 ari në xhudo deri në 2023), por infrastruktura për Lojërat Mesdhetare 2030 është prapa orarit.",
+   "prova": [
+    {
+     "burimi": "IOK (Komiteti Olimpik Ndërkombëtar), 'A nation for just 14 years: already three Olympic golds' (4 maj 2023)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kosova ka tri ari olimpike, të gjitha në xhudo: Majlinda Kelmendi (Rio 2016), Distria Krasniqi dhe Nora Gjakova (Tokio 2020).",
+     "url": "https://www.olympics.com/ioc/news/a-nation-for-just-14-years-already-three-olympic-golds"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: Kosova ka Strategji Kombëtare të Sportit 2025-2030; plani i infrastrukturës për Lojërat Mesdhetare 2030 është në zhvillim dhe 'përgatitjet janë prapa orarit'. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Zhvillimi i qëndrueshëm përmes turizmit",
+   "status": "prog",
+   "permbledhje": "Vizitorët e huaj u rritën nga 226 mijë (2021) në 423 mijë (2024), por rritja vjen kryesisht nga diaspora dhe statistikat nuk janë të harmonizuara me BE-në.",
+   "prova": [
+    {
+     "burimi": "ASK, Vjetari Statistikor 2025, tabela e vizitorëve (të dhëna deri në 2024)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Vizitorë të huaj: 225,627 (2021), 297,588 (2022), 357,717 (2023), 423,282 (2024); vendas: 142,298 në 2021 dhe 274,787 në 2024.",
+     "url": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: shërbimet e udhëtimit ishin 75% e eksportit të shërbimeve në 2025, 'kryesisht nga turizmi i diasporës nga Evropa Perëndimore'; statistikat e turizmit nuk janë të harmonizuara me acquis të BE-së. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  }
+ ]
+}

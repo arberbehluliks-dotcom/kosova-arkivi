@@ -1,0 +1,106 @@
+{
+ "ministria": "mpb",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Parandalimi dhe luftimi i krimit",
+   "status": "prog",
+   "permbledhje": "Rezultatet e gjykatave ndaj krimit të organizuar u përmirësuan në 2025, por konfiskimet mbeten shumë të vogla (566 mijë € nga 64 mln € të sekuestruara).",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: kapacitetet për krimin e organizuar kanë 'nivel të caktuar përgatitjeje' dhe 'progres të caktuar'; vendimet përfundimtare dhe dënimet u rritën ndjeshëm. Në 2025 u sekuestruan rreth 64 mln € por u konfiskuan vetëm rreth 566 mijë €; hetimet financiare nuk zbatohen sistematikisht; Kosova nuk është anëtare e INTERPOL-it. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "RCC, SecuriMeter 2025 (anketë, maj-qershor 2025, 6007 të anketuar në Ballkanin Perëndimor)",
+     "lloji": "nderkombetare",
+     "gjetja": "81% e të anketuarve në Kosovë thonë se korrupsioni është i përhapur (2025); 64.3% ndihen të sigurt në jetën e përditshme, më e larta në rajon.",
+     "url": "https://www.rcc.int/securimeter/key_findings_2025"
+    },
+    {
+     "burimi": "Policia e Kosovës, Raporti vjetor 2025 (raportim i vetë institucionit)",
+     "lloji": "ministria",
+     "gjetja": "Vepra penale 27,038 në 2025 (-2.96% kundrejt 2024); raste të trafikimit të drogës 276 (nga 201); kokainë e konfiskuar 24.4 kg (nga 14.1 kg). Raporti nuk jep përqindje zbulimi.",
+     "url": "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Rritja dhe ruajtja e sigurisë publike",
+   "status": "prog",
+   "permbledhje": "Qytetarët ndihen relativisht të sigurt, por vdekjet në rrugë u rritën (111 në 2025) dhe besimi te policia në veri mbetet i ulët.",
+   "prova": [
+    {
+     "burimi": "RCC, SecuriMeter 2025 (anketë, maj-qershor 2025, 6007 të anketuar në Ballkanin Perëndimor)",
+     "lloji": "nderkombetare",
+     "gjetja": "64.3% e qytetarëve të Kosovës ndihen të sigurt në jetën e përditshme (më i larti në Ballkanin Perëndimor, mesatarja 53.5%), 2025.",
+     "url": "https://www.rcc.int/securimeter/key_findings_2025"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: Akademia e Policisë diplomoi 742 kadetë në 2025 (90 serbë të Kosovës); besimi te policia në veri 'mbetet i ulët'; përfaqësimi i serbëve në nivelet komanduese është i pamjaftueshëm. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Policia e Kosovës, Raporti vjetor 2025 (raportim i vetë institucionit)",
+     "lloji": "ministria",
+     "gjetja": "Të vdekur në trafik 111 në 2025 (rreth 97 në 2024, +14.4%); vrasje 19 (nga 17); aksidente fatale 100 (nga 89).",
+     "url": "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Modernizimi i administratës publike",
+   "status": "prog",
+   "permbledhje": "Ka hapa konkretë (rekrutim i centralizuar, e-Kosova), por shërbimet plotësisht dixhitale janë pak dhe organizimi i brendshëm i institucioneve vonon.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: administrata ka 'nivel të caktuar përgatitjeje' dhe 'progres të caktuar': rekrutim i centralizuar, raporti i parë vjetor për burimet njerëzore, zgjerim i e-Kosova. Mangësi: pozita të përkohshme të shumta, vonesa në organizimin e brendshëm, 22% e pozitave të larta mbahen nga gra dhe komunitete jo-shumicë; ID-ja elektronike nuk është plotësisht funksionale. (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "OGP (Partneriteti për Qeverisje të Hapur), Raporti i rezultateve për Kosovën 2023-2025",
+     "lloji": "nderkombetare",
+     "gjetja": "Nga 13 zotime, vetëm 1 u përfundua kryesisht (rekrutimi transparent i zyrtarëve të lartë, me platformë qendrore të burimeve njerëzore); platformat digjitale pësuan nga kapacitetet e dobëta.",
+     "url": "https://www.opengovpartnership.org/documents/kosovo-results-report-2023-2025/"
+    },
+    {
+     "burimi": "GLPS (WeBER), Monitori i Reformës së Administratës Publike 2024/2025, fusha Zhvillimi dhe Koordinimi i Politikave",
+     "lloji": "ojq",
+     "gjetja": "Kosova ka 25.25 nga 100 pikë (mesatarja e Ballkanit Perëndimor 30.9); raportet e zbatimit të programit të Qeverisë nuk publikohen.",
+     "url": "https://weber-new.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/31180351/PDC-Monitor-Report-Kosovo-2024-2025.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Forcimi i integritetit institucional",
+   "status": "prog",
+   "permbledhje": "Kosova ka ende vetëm progres të kufizuar në luftën kundër korrupsionit, dhe vetë MPB-ja ka gjetje auditimi të përsëritura.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
+     "lloji": "nderkombetare",
+     "gjetja": "KE: progres i kufizuar në korrupsion; ende nuk ka kornizë strategjike gjithëpërfshirëse; ndjekja e rasteve të nivelit të lartë 'u keqësua' (aktakuzat ranë në pothuajse një të tretën). 127 nga 139 institucione miratuan plane integriteti, por zbatimi është i dobët. Inspektorati i Policisë hetoi 232 zyrtarë (47 arrestime, 129 pezullime). (numrat e faqeve janë të përafërta)",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Transparency International, Indeksi i Perceptimit të Korrupsionit 2025: Kosova",
+     "lloji": "ojq",
+     "gjetja": "43 nga 100 pikë dhe vendi 76 nga 182 në 2025; ndryshim -1 kundrejt vitit të kaluar.",
+     "url": "https://www.transparency.org/country/KOS"
+    },
+    {
+     "burimi": "ZKA, Raporti i auditimit të pasqyrave financiare vjetore të MPB-së, viti 2024 (qershor 2025)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar (financiar dhe pajtueshmëri): 885,913 € shpenzime të klasifikuara gabim; 69 policë të pezulluar paguar mbi afatin 6-mujor (përsëritur); rreth 341 pozita të mbajtura me rang më të ulët se kërkohet.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf"
+    }
+   ]
+  }
+ ]
+}
