@@ -1,0 +1,119 @@
+{
+ "ministria": "mashti",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Arsim cilësor, gjithëpërfshirës dhe i digjitalizuar",
+   "status": "prog",
+   "permbledhje": "Fëmijët e përfshirë në arsimin parashkollor u shtuan, por cilësia mbetet shumë e ulët: vetëm 15% e 15-vjeçarëve kanë njohuri bazë në matematikë (PISA 2025).",
+   "prova": [
+    {
+     "burimi": "OECD, PISA 2025, shënimi për Kosovën (8 shtator 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Niveli 2 ose më lart: 15% matematikë, 16% lexim, 21% shkencë (mesatarja OECD 65%, 69%, 74%); matematika më e ulët se 2022, të tria lëndët më të ulëta se 2018.",
+     "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/kosovo_7d284f95-en.html"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 88: regjistrimi 3-5 vjeç 43.4%, 5-vjeçarët 87.1%, 0-2 vjeç 8% (2024/25); fëmijët rom, ashkali, egjiptas arrijnë arsimin e mesëm të lartë 31% kundrejt 87% mesatarisht. F. 17-18: duhet vepruar mbi gjetjet e PISA, TALIS, ICILS.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "UNICEF Kosovë, artikull i përbashkët (13 maj 2025)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kosova e dyta nga fundi në ICILS (35 sisteme) për shkathtësitë digjitale; rreth 8% e fëmijëve 2-17 vjeç kanë vështirësi funksionale pa mbështetje të mjaftueshme.",
+     "url": "https://www.unicef.org/kosovoprogramme/press-releases/education-kosovo-towards-inclusion-equity-and-digital-readiness"
+    }
+   ]
+  },
+  {
+   "qellimi": "Harmonizimi i arsimit dhe aftësimit profesional me kërkesat e tregut të punës",
+   "status": "prog",
+   "permbledhje": "Arsimi dual u zgjerua (16 profile, 1,449 të diplomuar të parë), por punëdhënësit ankohen për aftësi të pamjaftueshme dhe ligji për AAP nuk u miratua.",
+   "prova": [
+    {
+     "burimi": "ETF (Fondacioni Evropian i Trajnimit), Country Fiche 2025 Kosovë (mars 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Dual: 1,449 të diplomuar nga 49 shkolla në 2024/25; rreth 40% e punëtorëve në vende pune jashtë kualifikimit (2023); NEET 15-29 vjeç 31.4% (2024); pjesëmarrja e të rriturve në mësim 2.3% (2024).",
+     "url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 17: ligji për AAP dhe arsimin e të rriturve ende në pritje; f. 62: 16 profile të arsimit dual po zbatohen; f. 88: të rriturit në mësim 11.5%.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "GLPS, Reform Agenda Update (mars 2026)",
+     "lloji": "ojq",
+     "gjetja": "Projektligji për AAP kaloi konsultimin, por Kuvendi nuk votoi në 2025; afati i hapit mbetet deri në dhjetor 2026.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Menaxhim efektiv i sistemit të arsimit në të gjitha nivelet, i bazuar në mekanizma funksionalë",
+   "status": "prog",
+   "permbledhje": "Auditimi dhe KE tregojnë mangësi: investimet kapitale u realizuan 63%, sistemi i të dhënave (EMIS) është i vjetër dhe strategjia e re e arsimit nuk është miratuar.",
+   "prova": [
+    {
+     "burimi": "ZKA, Raporti i auditimit për MASHTI 2024 (qershor 2025)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar; investimet kapitale €16.6 mln nga €26.4 mln (63%); 22 pozita në ushtrim të detyrës mbi afatin ligjor; 4 kontrata kapitale të ndërprera; vetëm 3 nga 9 rekomandimet e 2023 u zbatuan.",
+     "url": "https://mash.rks-gov.net/wp-content/uploads/2025/11/Raporti-i-Auditimit-2024.ENGpdf.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 17-18: Strategjia Kombëtare e Arsimit 2035+ ende në pritje; duhet përfunduar sistemi i informimit për menaxhim dhe ndjekja e të diplomuarve.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "ETF, Country Fiche 2025 Kosovë (mars 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "EMIS ka qenë nga 2010 dhe po përditësohet; nuk mblidhen kombëtarisht të dhëna për braktisje dhe mbarimin e shkollës; rekrutimi i drejtorëve shpesh me ndikim politik.",
+     "url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Arsim i lartë me cilësi dhe integritet",
+   "status": "prog",
+   "permbledhje": "Agjencia e Akreditimit rifitoi anëtarësimin e plotë në ENQA (korrik 2025), por ligji i arsimit të lartë ende duhet rishikuar, përfshirë lirinë akademike.",
+   "prova": [
+    {
+     "burimi": "GLPS, Reform Agenda Update (mars 2026)",
+     "lloji": "ojq",
+     "gjetja": "Anëtarësimi i plotë në ENQA, i pezulluar në 2019, u rikthye më 14 korrik 2025; vlerësimi i KE në pritje.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 17: në pritje rishikimi i Ligjit për Arsimin e Lartë, përfshirë lirinë akademike; f. 87-88: shpenzimet publike për arsim 3.7% e PBB-së (2026) kundrejt mesatares së BE 4.7%.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Përmirësimi i mjedisit për kërkime dhe inovacion",
+   "status": "prog",
+   "permbledhje": "Buxheti për kërkime u rrit 35% në 2026, por vetëm rreth 0.1% e PBB-së shpenzohet për kërkim (ligji kërkon 0.7%) dhe KE nuk sheh përparim.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Kapitulli 25 (f. 17): hapa fillestarë, pa përparim; f. 62: R&D rreth 0.1% e PBB-së 2024 kundrejt 0.7% sipas ligjit; Horizon Europe 19 nga 275 aplikime. F. 87: buxheti për kërkime 2026 €2.40 mln (+35% nga €1.78 mln).",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Komisioni Evropian (DG R&I), ERA Country Report 2024: Kosovë (qershor 2025)",
+     "lloji": "nderkombetare",
+     "gjetja": "Shpenzimet për kërkim dhe inovacion 2024 nën 0.7% të PBB-së, rreth €15 mln; Programi Kombëtar i Shkencës 2023-2028 miratuar më 26.07.2023 me vonesë rreth një viti; agjencia e dedikuar ende në pritje.",
+     "url": "https://european-research-area.ec.europa.eu/sites/default/files/documents/2025-06/ERA%20Country%20Report%202024%20Kosovo.pdf"
+    }
+   ]
+  }
+ ]
+}

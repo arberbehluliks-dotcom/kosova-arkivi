@@ -1,0 +1,119 @@
+{
+ "ministria": "mfpt",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Sigurimi i qëndrueshmërisë së financave publike",
+   "status": "done",
+   "permbledhje": "Borxhi publik mbeti i ulët (rreth 16-18% e PBB-së) dhe deficiti brenda rregullës fiskale; rreziqet: planifikimi, investimet kapitale dhe deficiti i 2026.",
+   "prova": [
+    {
+     "burimi": "IMF, konsultimi sipas Nenit IV 2026 (1 prill 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Bilanci: -0.3% e PBB-së (2024), -0.8% (2025), -1.6% (2026 e projektuar); borxhi 17.5% e PBB-së në 2025; kuadri fiskal ka mbështetur stabilitetin, por duhet ricilësuar.",
+     "url": "https://www.imf.org/en/news/articles/2026/04/01/pr-26101-kosovo-imf-executive-board-concludes-2026-art-iv-consult"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 56-59: borxhi publik 16.5% e PBB-së në fund të 2025 (16.8% më parë); deficiti 0.6% (2025); rregullat fiskale u respektuan. Rreziqe: MTEF 2026-2028 jo i miratuar, as këshill fiskal i pavarur, investimet kapitale 77% e buxhetit, zbatimi i rekomandimeve të ZKA nga 41% në 36%.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "BQK, Raporti Vjetor 2025",
+     "lloji": "vendore-institucion",
+     "gjetja": "Borxhi publik €1.82 mld ose 16.4% e PBB-së (16.8% në fund të 2024), që në vlerë u rrit 4.5%; të hyrat e buxhetit +7.6% në €3.3 mld, shpenzimet +9.9%.",
+     "url": "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Rimëkëmbja ekonomike: krijimi i vendeve të reja të punës dhe zhvillimi ekonomik",
+   "status": "prog",
+   "permbledhje": "Punësimi u rrit (43.8% në 2025 nga 38.5%) dhe ekonomia po rritet rreth 3.6%, por papunësia mbetet 10.9%, e rinjtë dhe gratë kanë shkallë të ulët punësimi.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 61-62: shkalla e punësimit 43.8% në tre tremujorët e parë të 2025 (38.5% një vit më parë); papunësia 10.9%; NEET 15-29 vjeç 33.4%, më e larta në Ballkanin Perëndimor; punësimi i grave rreth 27%. F. 104: rritja reale 3.6% në 2025.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "IMF, konsultimi sipas Nenit IV 2026 (1 prill 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Punësimi formal u rrit 3.25% në 2025 (2% në 2024); rritja reale 3.6% (2025), 4.6% (2024); rekomandon uljen e informalitetit dhe rritjen e pjesëmarrjes së grave.",
+     "url": "https://www.imf.org/en/news/articles/2026/04/01/pr-26101-kosovo-imf-executive-board-concludes-2026-art-iv-consult"
+    }
+   ]
+  },
+  {
+   "qellimi": "Ridizajnim i politikave fiskale",
+   "status": "prog",
+   "permbledhje": "Politika fiskale ndryshoi pjesërisht (rregull fiskal, paga e 13-të), por rishikimi i politikës tatimore ka përparuar pak dhe plani afatmesëm i shpenzimeve nuk u miratua.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Kapitulli 16 (f. 16): progres i kufizuar në tatime; prioritet rishikimi i politikës tatimore dhe zgjerimi i bazës; f. 59-60: MTEF 2026-2028 jo i miratuar; f. 56: nuk ka këshill fiskal të pavarur.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "IMF, konsultimi sipas Nenit IV 2026 (1 prill 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Kuadri fiskal duhet ricilësuar pasi deficiti po rritet; kërkon rritje të të hyrave dhe kontroll të shpenzimeve korrente; shpenzimet nga 30.2% në 32.4% të PBB-së deri në 2027.",
+     "url": "https://www.imf.org/en/news/articles/2026/04/01/pr-26101-kosovo-imf-executive-board-concludes-2026-art-iv-consult"
+    },
+    {
+     "burimi": "Instituti GAP, Projektbuxheti 2026: analizë (16 shkurt 2026)",
+     "lloji": "ojq",
+     "gjetja": "Projektbuxheti pa MTEF; për herë të parë paga e 13-të në sektorin publik, që GAP e quan ndryshim ad hoc jashtë Ligjit për pagat; subvencionet e transfertat gati u dyfishuan 2019-2025, kapitalet +35%.",
+     "url": "https://www.institutigap.org/news/3602"
+    }
+   ]
+  },
+  {
+   "qellimi": "Luftimi i varfërisë dhe rritja e mirëqenies sociale",
+   "status": "prog",
+   "permbledhje": "Reforma e ndihmës sociale po pilotohet, por ligji i ri nuk ishte miratuar; shtohen pagesat (përfitimi për fëmijë, pensionet, lehonat), por nuk ka të dhëna të pavarura për ulje të varfërisë.",
+   "prova": [
+    {
+     "burimi": "Banka Botërore, ISR i Projektit të Reformës së Sistemit të Ndihmës Sociale (P171098), 24 maj 2025",
+     "lloji": "nderkombetare",
+     "gjetja": "18,042 përfitues (3,279 familje) të zgjedhur me testin e ri të varfërisë, kundrejt synimit 60,000 deri në dhjetor 2026; ligji i ri i skemës i hartuar, pritej miratimi deri në tetor 2025; objektivi i ligjit të ri nga dhjetori 2023 u kalua.",
+     "url": "https://documents1.worldbank.org/curated/en/099052425135037944/text/P171098-d50ce53f-71fc-41e6-be40-c669cf825f61.txt"
+    },
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 84-85: pilot i skemës sociale nga tetori 2024, nga 4,000 në 3,400 familje; përfitimi universal për fëmijët 391,904 fëmijë 0-16 vjeç, €30 për fëmijë (€45 për tre e më shumë fëmijë); pagesa e lehonave €500. F. 16: nevojitet financim komunal.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Instituti GAP, Projektbuxheti 2026 (16 shkurt 2026)",
+     "lloji": "ojq",
+     "gjetja": "Pensionet +€95 mln (+20%) dhe skemat e lehonave e fëmijëve +€75 mln (+52%) në €220 mln; është shumë e buxhetuar, jo e pagesës së realizuar.",
+     "url": "https://www.institutigap.org/news/3602"
+    }
+   ]
+  },
+  {
+   "qellimi": "Mbrojtja e të drejtave të punëtorëve",
+   "status": "prog",
+   "permbledhje": "Paga minimale u rrit nga €350 në €425 dhe €500 bruto në 2026 dhe inspektorët e punës u dyfishuan në 120, por vdekjet në punë u rritën (19 në 2025) dhe ligji i punës nuk u ndryshua.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 84: paga minimale bruto nga €350 në €425 (janar 2026) dhe €500 (korrik 2026); 60 inspektorë të rinj, gjithsej 120; aksidente të raportuara 621 (512 në 2024), vdekje 19 (7 në 2024); ndryshimet në ligjin e punës dhe të sigurisë në punë në pritje.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "IMF, konsultimi sipas Nenit IV 2026 (1 prill 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Rekomandon kalibrimin e politikës së pagës minimale dhe uljen e informalitetit; rritja reale e pagave formale 9.5% në 2025 (13% në 2024).",
+     "url": "https://www.imf.org/en/news/articles/2026/04/01/pr-26101-kosovo-imf-executive-board-concludes-2026-art-iv-consult"
+    }
+   ]
+  }
+ ]
+}

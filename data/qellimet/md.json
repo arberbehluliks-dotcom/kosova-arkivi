@@ -1,0 +1,95 @@
+{
+ "ministria": "md",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Themelimi dhe funksionalizimi i mekanizmave për veting",
+   "status": "prog",
+   "permbledhje": "Ligji për rekrutimin, vlerësimin dhe kontrollin e integritetit të gjyqtarëve e prokurorëve ende nuk është miratuar; vetëm kontrolli i pasurisë funksionon pjesërisht.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 7: projektligjet e sistemit të drejtësisë nuk janë miratuar; f. 30: verifikimi i pasurisë vonohet për shkak të burimeve të kufizuara të Agjencisë Kundër Korrupsionit; nuk ka progres në funksionimin e gjyqësorit.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "GLPS, Reform Agenda Update (mars 2026)",
+     "lloji": "ojq",
+     "gjetja": "Ligji për përgjegjësinë disiplinare nuk u miratua; Agjencia Kundër Korrupsionit kontrollon çdo vit të paktën një të tretën e gjyqtarëve e prokurorëve (deklarimi i pasurisë).",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf"
+    },
+    {
+     "burimi": "Komisioni i Venecias (Këshilli i Evropës), mendimi CDL-AD(2025)010",
+     "lloji": "nderkombetare",
+     "gjetja": "Mendim për projektligjin mbi rekrutimin, vlerësimin e performancës, kontrollin e integritetit dhe statusin e gjyqtarëve e prokurorëve; vizita në Kosovë 27-28 janar 2025. Dokumenti flet për projektligj, jo ligj të miratuar.",
+     "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e"
+    }
+   ]
+  },
+  {
+   "qellimi": "Reformimi i sistemit të drejtësisë penale, civile dhe administrative",
+   "status": "prog",
+   "permbledhje": "Gjykata Administrative nisi në shkurt 2026, por Kodi Civil nuk u miratua dhe KE nuk sheh përparim në funksionimin e gjyqësorit.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 7: asnjë progres në funksionimin e gjyqësorit; f. 31: Gjykata Administrative hyri në fuqi në shkurt 2026 por kërkon staf e buxhet; kohët e zgjidhjes u rritën; f. 32: grumbullim i madh rastesh në Gjykatën Tregtare; f. 34: miratimi i Kodit Civil thelbësor.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "GLPS, Reform Agenda Update (mars 2026)",
+     "lloji": "ojq",
+     "gjetja": "Hapi i dhjetorit 2025 për Kodin Civil nuk u arrit: drafti nuk mori votat e nevojshme në Kuvend dhe duhet ridorëzuar në Kuvendin e ri.",
+     "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Adresimi i krimeve kundër njerëzimit dhe vlerave të mbrojtura me të drejtën ndërkombëtare",
+   "status": "prog",
+   "permbledhje": "Kuadri ligjor është i kënaqshëm dhe aktakuzat u shtuan, por kapaciteti i prokurorisë është i kufizuar dhe strategjia për krimet e luftës ende mungon.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 32-33: kuadri ligjor i kënaqshëm, kapaciteti i ndjekjes i kufizuar; Zyra e Prokurorisë Speciale shtoi aktakuzat dhe paraburgimet; strategjia për krimet e luftës në pritje; shqetësime për vonesa gjyqësore. F. 7: ndryshimet në ligjin e Dhomave të Specializuara (6 tetor 2026) ngritën shqetësime për llogaridhënien.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Përmirësimi i shërbimeve të profesioneve të lira ligjore dhe digjitalizimi i sistemit të drejtësisë",
+   "status": "prog",
+   "permbledhje": "Sistemi i menaxhimit të lëndëve (CMIS) funksionon, por regjistrimi manual vazhdon paralelisht dhe ndihma juridike ka pengesa praktike.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 29: CMIS operacional, por regjistrimi manual paralel vazhdon në të gjitha nivelet dhe shpërndarja automatike e lëndëve është e pabarabartë; f. 30: ndihma juridike e garantuar, me pengesa për personat me aftësi të kufizuar.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Këshilli i Evropës (Horizontal Facility, KoSEJ III), shkrim për digjitalizimin e prokurorisë (25 qershor 2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Shabllonet dixhitale të vendimeve në CMIS: mbi 4,000 përdorime nga 186 prokurorë deri në maj 2026; pilotim në Prizren para shtrirjes.",
+     "url": "https://pjp-eu.coe.int/en/web/horizontal-facility/ensuring-justice1/-/asset_publisher/Oss4NWSHbRKv/content/modernising-kosovo-s-prosecution-system-digital-tools-for-a-stronger-justice-1"
+    }
+   ]
+  },
+  {
+   "qellimi": "Parandalimi dhe adresimi i dhunës në familje, dhunës ndaj grave dhe dhunës në baza gjinore",
+   "status": "prog",
+   "permbledhje": "Dënimet përfundimtare u rritën (1,032 në 2025) dhe vrasjet e grave ranë në 1, por KE vë re dobësi sistemike dhe dënime të buta.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 40-41: raportime në polici 2,509 në 2025 (2,547 në 2024); dënime përfundimtare 1,032 (942 në 2024); femicide 1 në 2025 (3 në 2024, 4 në 2023). F. 30-31: dobësi sistemike, gjykime të dobëta e dënime të buta; duhen strehimore me financim shumëvjeçar dhe koordinator kombëtar.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "ministria": "msh",
+ "hulumtuar": "2026-12-02",
+ "qellimet": [
+  {
+   "qellimi": "Menaxhimi i pandemisë",
+   "status": "prog",
+   "permbledhje": "Objektivat e projektit të Bankës Botërore për COVID-19 u arritën, por OBSH vuri në dukje mungesë stafi dhe ligj të vjetruar; nuk gjetëm auditim të pavarur të gjithë përgjigjes.",
+   "prova": [
+    {
+     "burimi": "Banka Botërore, Raporti i zbatimit (ISR) i Projektit Emergjent COVID-19 (P173819), mbyllur 31.05.2024",
+     "lloji": "nderkombetare",
+     "gjetja": "Popullata prioritare e vaksinuar 46.3% (synimi 40%); 270,733 raste të trajtuara (synimi 14,000); kënaqësia e qytetarëve me përgjigjen vetëm 52% (synimi 70%); informimi për vaksina nuk u realizua.",
+     "url": "https://documents1.worldbank.org/curated/en/099021025095528856/text/P173819-c591b097-a084-4e54-981b-85d339585a50.txt"
+    },
+    {
+     "burimi": "OBSH Evropa, Rishikimi i veprimeve të brendshme për COVID-19 në Kosovë (tetor 2021)",
+     "lloji": "nderkombetare",
+     "gjetja": "Pikat e forta: koordinim ndërinstitucional, 6 laboratorë rajonalë, ndjekje e kontakteve. Mangësi: ligji i sëmundjeve ngjitëse i vitit 2008, mungesë kronike stafi (vetëm 48 infektologë), sisteme të dobëta digjitale.",
+     "url": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Riorganizimi i sektorit të shëndetësisë",
+   "status": "prog",
+   "permbledhje": "Ligji për Sigurimin e Detyrueshëm Shëndetësor u miratua, por reformat në praktikë kanë ngecur dhe sistemi digjital shëndetësor mbetet i pakompletuar.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "Kapitulli 28 (f. 15): zbatimi i reformave në sektorin e shëndetësisë 'ka ngecur'. F. 80-81: ligji i ri për sigurimin e detyrueshëm shëndetësor është miratuar; sistemi e-shëndetësi është i fragmentuar; pagesat nga xhepi rreth 40% e shpenzimeve.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Riinvest, Financimi dhe digjitalizimi i sektorit shëndetësor në Kosovë (7 prill 2026)",
+     "lloji": "ojq",
+     "gjetja": "Fondi i Sigurimit Shëndetësor ende nuk mbledh kontribute (të dhëna 2024-2025); HIS po zhvillohet 15 vjet dhe pritet gati deri në 2030; vetëm rreth 32% e QMF-ve plotësisht funksionale; autorët nuk shohin progres strukturor pas 2024.",
+     "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf"
+    }
+   ]
+  },
+  {
+   "qellimi": "Ruajtja dhe përparimi i shëndetit",
+   "status": "prog",
+   "permbledhje": "Buxheti i shëndetësisë u rrit, por vaksinimi rutinë ra (MMR 82%), furnizimi me barna është i paplotë dhe qytetari paguan rreth 40% të shpenzimeve vetë.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian, Raporti për Kosovën 2026",
+     "lloji": "nderkombetare",
+     "gjetja": "F. 80-81: buxheti i shëndetësisë 2025 €358.8 mln (3.9% e PBB-së) por jo shpenzuar plotësisht; imunizimi rutinë rreth 89%, MMR nga 89% në 82%; te komunitetet rom, ashkali, egjiptas nën 40%.",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15404-2026-ADD-10/en/pdf"
+    },
+    {
+     "burimi": "Riinvest, Financimi dhe digjitalizimi i sektorit shëndetësor (prill 2026)",
+     "lloji": "ojq",
+     "gjetja": "MSH shpenzoi 83% të buxhetit 2024 (nga 57% në 2023), investimet kapitale vetëm 56.6%; furnizimi me barna esenciale 75% në QKUK dhe 73% në spitalet rajonale; listë pritjeje mbi një vit në kardiologji.",
+     "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf"
+    }
+   ]
+  }
+ ]
+}
