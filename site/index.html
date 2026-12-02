@@ -4646,6 +4646,8 @@ calc();
     else if (rf && rf !== location.hostname) src = map(rf) || "tjeter";
     if (src) ev("hyrje:" + src);
   } catch (e) {}
+  /* Vendi i përafërt sipas zonës kohore të pajisjes (p.sh. Europe/Berlin). Pa IP dhe pa vendndodhje. */
+  try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; tz = tz.toLowerCase().replace(/\//g, "-").replace(/[^a-z0-9_-]/g, "").slice(0, 34); if (tz) ev("vend:" + tz); } catch (e) {}
   try { if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) ev("vizita-app"); } catch (e) {}
   if (typeof goMode === "function") { var gm = goMode; goMode = function (m) { if (m && m !== "home") ev("mode:" + slug(m)); return gm.apply(this, arguments); }; }
   if (typeof setSector === "function") { var ss = setSector; setSector = function (k) { if (k && k !== "all") ev("sektor:" + slug(k)); return ss.apply(this, arguments); }; }
