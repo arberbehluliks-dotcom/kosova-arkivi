@@ -3,7 +3,8 @@
  "ok": [
   "mbpzhr",
   "md",
-  "me"
+  "me",
+  "k-gjakove"
  ],
  "pa_feed": [
   "qeveria",
@@ -22,7 +23,6 @@
   "k-drenas",
   "k-ferizaj",
   "k-fushekosove",
-  "k-gjakove",
   "k-gjilan",
   "k-gracanice",
   "k-haniielezit",
@@ -61,294 +61,336 @@
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mapl": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mashti": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mint": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "msh": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mfpt": [
    "/feed/: 2",
    "/rss.xml: 2",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: JSONDecodeError"
   ],
   "mpb": [
    "/feed/: 404",
    "/rss.xml: 404",
    "/?feed=rss2: 4",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 404"
   ],
   "mm": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mmphi": [
    "/feed/: 404",
    "/rss.xml: 404",
    "/?feed=rss2: 7",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 404"
   ],
   "mzhr": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "mkk": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-decan": [
    "/feed/: URLError",
    "/rss.xml: URLError",
    "/?feed=rss2: URLError",
+   "autodiscovery: URLError",
    "wp-json: URLError"
   ],
   "k-dragash": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: URLError"
   ],
   "k-drenas": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-ferizaj": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: URLError"
   ],
   "k-fushekosove": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
-  "k-gjakove": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
-  ],
   "k-gjilan": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-gracanice": [
    "/feed/: URLError",
    "/rss.xml: URLError",
    "/?feed=rss2: URLError",
+   "autodiscovery: URLError",
    "wp-json: URLError"
   ],
   "k-haniielezit": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-istog": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-junik": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: URLError"
+   "/feed/: 2",
+   "/rss.xml: URLError",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-kacanik": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: URLError",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-kamenice": [
    "/feed/: URLError",
    "/rss.xml: URLError",
    "/?feed=rss2: URLError",
+   "autodiscovery: URLError",
    "wp-json: URLError"
   ],
   "k-kline": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-kllokot": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: URLError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-leposaviq": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-lipjan": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-malisheve": [
    "/feed/: URLError",
    "/rss.xml: URLError",
    "/?feed=rss2: URLError",
+   "autodiscovery: URLError",
    "wp-json: URLError"
   ],
   "k-mamushe": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-mitroviceejugut": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-mitroviceeveriut": [
-   "/feed/: URLError",
+   "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
-   "wp-json: 403"
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: URLError"
   ],
   "k-novoberde": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-obiliq": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
-   "wp-json: URLError"
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-partesh": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: URLError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-peje": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-podujeve": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-prishtine": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
-   "wp-json: 403"
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: URLError"
   ],
   "k-prizren": [
    "/feed/: 2",
-   "/rss.xml: TimeoutError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
-   "wp-json: TimeoutError"
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-ranillug": [
    "/feed/: 2",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-rahovec": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: URLError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-shterpce": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-shtime": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
+   "/feed/: 2",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
-   "wp-json: 403"
+   "autodiscovery: pa lidhje feed",
+   "wp-json: URLError"
   ],
   "k-skenderaj": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-suhareke": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
+   "/feed/: 2",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-viti": [
-   "/feed/: TimeoutError",
-   "/rss.xml: TimeoutError",
-   "/?feed=rss2: TimeoutError",
-   "wp-json: TimeoutError"
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403"
   ],
   "k-vushtrri": [
    "/feed/: URLError",
    "/rss.xml: URLError",
    "/?feed=rss2: URLError",
+   "autodiscovery: URLError",
    "wp-json: URLError"
   ],
   "k-zubinpotok": [
    "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ],
   "k-zvecan": [
-   "/feed/: URLError",
+   "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
    "wp-json: 403"
   ]
  }

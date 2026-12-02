@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 03 Dec 2026 12:33:09 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 03 Dec 2026 18:32:15 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   

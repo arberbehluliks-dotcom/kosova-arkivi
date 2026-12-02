@@ -3,12 +3,147 @@
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vendim 01-011/01-56874",
+   "url": "https://gjakova.rks-gov.net/vendim-01-011-01-56874/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mirembajtja e dy automjeteve (Toyota dhe Foton)",
+   "url": "https://gjakova.rks-gov.net/mirembajtja-e-dy-automjeteve-toyota-dhe-foton-2/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mirembajtja e tereneve sportive ekzistuese",
+   "url": "https://gjakova.rks-gov.net/mirembajtja-e-tereneve-sportive-ekzistuese-10/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mirembajtja e dy automjeteve (Toyota dhe Foton)",
+   "url": "https://gjakova.rks-gov.net/mirembajtja-e-dy-automjeteve-toyota-dhe-foton/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Aneks-Ndertimi i rrugeve Sylejman Hadum Aga dhe Ismajl Qemajli",
+   "url": "https://gjakova.rks-gov.net/aneks-ndertimi-i-rrugeve-sylejman-hadum-aga-dhe-ismajl-qemajli-3/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Krijimi dhe renovimi i stacioneve dhe vendepritjeve per autobus te transportit publik te udhetareve",
+   "url": "https://gjakova.rks-gov.net/krijimi-dhe-renovimi-i-stacioneve-dhe-vendepritjeve-per-autobus-te-transportit-publik-te-udhetareve-2/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Rrenimi i objekteve pa leje -DIACON -01.12.2026",
+   "url": "https://gjakova.rks-gov.net/rrenimi-i-objekteve-pa-leje-diacon-01-12-2026/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Punime per permiresimin e hapsirave shkollore ne kuader te projektit Gjenerata e Gjelber",
+   "url": "https://gjakova.rks-gov.net/punime-per-permiresimin-e-hapsirave-shkollore-ne-kuader-te-projektit-gjenerata-e-gjelber/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Furnizimi dhe montimi i pajisjeve per modernizimin e shkollave Gjenerata e Gjelber",
+   "url": "https://gjakova.rks-gov.net/furnizimi-dhe-montimi-i-pajisjeve-per-modernizimin-e-shkollave-gjenerata-e-gjelber/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Furnizim me dru dhe pelet",
+   "url": "https://gjakova.rks-gov.net/furnizim-me-dru-dhe-pelet-9/",
+   "data": "2026-12-02"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
    "ministria": "me",
    "titulli": "Përmbyllet kryesimi i Komunitetit të Energjisë nga Republika e Kosovës",
    "url": "https://me.rks-gov.net/blog/permbyllet-kryesimi-i-komunitetit-te-energjise-nga-republika-e-kosoves/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ftese Publike",
+   "url": "https://gjakova.rks-gov.net/ftese-publike/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Sherbime konsulente Lot-I-Konsulent e per ceshtje financiare ne Zyren e Prokurimit",
+   "url": "https://gjakova.rks-gov.net/sherbime-konsulente-lot-i-konsulent-e-per-ceshtje-financiare-ne-zyren-e-prokurimit/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Rrenimi i objekteve pa leje-VIKTORY COM- 01.12.2026",
+   "url": "https://gjakova.rks-gov.net/rrenimi-i-objekteve-pa-leje-viktory-com-01-12-2026/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ndertimi-asfaltimi i rrugeve Ganimete Terbeshi- PE-VLA-KU-01.12.2026",
+   "url": "https://gjakova.rks-gov.net/ndertimi-asfaltimi-i-rrugeve-ganimete-terbeshi-pe-vla-ku-01-12-2026/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ndertimi dhe funksionalizimi i shtepise per mbrojtjen e femijeve-EUROING -01.12.2026",
+   "url": "https://gjakova.rks-gov.net/ndertimi-dhe-funksionalizimi-i-shtepise-per-mbrojtjen-e-femijeve-euroing-01-12-2026/",
    "data": "2026-12-01"
   },
   {

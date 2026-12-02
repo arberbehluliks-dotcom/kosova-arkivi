@@ -1,6 +1,7 @@
 {
  "data": "2026-12-02",
- "kontrolluar": 275,
+ "kontrolluar": 278,
+ "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
@@ -17,15 +18,8 @@
    ]
   },
   {
-   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20vjetor%20i%20gjendjes%20se%20mjedisit%202024%20al.pdf",
-   "kodi": 404,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://kryeministri.rks-gov.net/?p=260084",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "site/index.html"
    ]
@@ -35,14 +29,6 @@
    "kodi": 404,
    "ku": [
     "data/qellimet/mashti.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/ENG%20Raporti%20per%20gjendjen%20e%20mbeturinave%20ne%20Kosove%202023-2024.pdf",
-   "kodi": 404,
-   "ku": [
-    "data/qellimet/mmphi.json",
     "site/index.html"
    ]
   },
@@ -75,14 +61,6 @@
    "kodi": 404,
    "ku": [
     "data/qellimet/mkk.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
-   "kodi": 404,
-   "ku": [
-    "data/auditimi-2026-11.json",
     "site/index.html"
    ]
   },
@@ -156,13 +134,6 @@
   {
    "url": "https://olympics.com",
    "kodi": "TimeoutError",
-   "ku": [
-    "data/renditjet-per-verifikim.json"
-   ]
-  },
-  {
-   "url": "https://internationalbudget.org",
-   "kodi": 520,
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
@@ -298,8 +269,26 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
+   "ku": [
+    "data/dokumentet-burimore.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/programet-partive.json"
