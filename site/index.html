@@ -674,6 +674,15 @@ body:not(.narr-on) #sechead .lead { display: none; }
 @media(max-width:480px){.pp-hero{grid-template-columns:minmax(0,1fr);justify-items:center}.pp-st{width:100%}}
 .blk { margin-top: 30px; display: grid; gap: 12px; min-width: 0; }
 .cf { display: block; font-size: 12px; color: var(--muted); font-weight: 400; margin-top: 1px; }
+.eug { display: grid; gap: 10px; }
+.euc { display: grid; gap: 7px; background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--line); border-radius: 12px; padding: 11px 13px; justify-items: start; }
+.eun { font-weight: 700; font-size: 15px; line-height: 1.3; }
+.eub { width: 100%; display: grid; gap: 4px; }
+.eub small { color: var(--muted); font-size: 12.5px; }
+.eubar { height: 8px; background: var(--brand-soft); border-radius: 99px; overflow: hidden; }
+.eubar i { display: block; height: 100%; background: var(--brand); border-radius: 99px; }
+.eulg2 { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+.eulg2 .d { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
 .goals { margin: 0 0 12px; padding-left: 20px; display: grid; gap: 7px; font-size: 14.5px; line-height: 1.5; }
 .sdgn { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 8px; background: var(--brand); color: var(--bg); font: 700 12.5px/1 var(--font-display, inherit); }
 .sdgrow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13.5px; color: var(--muted); }
@@ -1233,9 +1242,9 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <details class="acc" id="acc-min" data-mods="sec"><summary>Ministritë dhe reformat evropiane <span class="cnt" id="c-min"></span></summary>
         <div class="body"><p class="lead">Burimi: Barometri i Reformave Evropiane (GLPS, shkurt 2025), pikë nga 100 për vitin 2024. Mat vetëm reformat që lidhen me BE-në, jo performancën e përgjithshme të ministrisë.</p><div id="mins"></div></div></details>
 
-      <details class="acc" id="acc-eu" data-mods="sec"><summary>Vlerësimi i Komisionit Evropian <span class="cnt" id="c-eu"></span></summary>
+      <details class="acc" id="acc-eu" data-mods="sec" open><summary>Vlerësimi i Komisionit Evropian <span class="cnt" id="c-eu"></span></summary>
         <div class="body"><p class="lead">Raporti 2026 për Kosovën, i botuar më 5 nëntor 2026.</p>
-          <div class="tbl"><table><thead><tr><th>Fusha</th><th>Niveli i përgatitjes</th><th>Progresi</th></tr></thead><tbody id="eu"></tbody></table></div></div></details>
+          <div id="eu" class="eug"></div><p class="eulg2"><span><b class="d" style="background:var(--bad-fill)"></b>Pa progres</span><span><b class="d" style="background:var(--prog-fill)"></b>Progres i kufizuar</span><span><b class="d" style="background:var(--ok-fill)"></b>Disi progres</span></p></div></details>
 
       <details class="acc" id="acc-gov" data-mods="min"><summary>Çfarë pohon vetë qeveria <span class="cnt" id="c-gov"></span></summary>
         <div class="body"><p class="lead">Nga fjalimi i Kryeministrit më 30 tetor 2024. Këto janë pohime të qeverisë dhe nuk janë verifikuar nga burime të pavarura.</p>
@@ -1379,16 +1388,12 @@ var ST = {
   prog: { l: "Në proces", c: "var(--prog)" },
   fail: { l: "E dështuar", c: "var(--bad)" }
 };
-/* Vlerësimi i qëllimeve të planit sipas ministrisë: [statusi, shënimi]. Pa prova = "Pa të dhëna". */
+/* Vlerësimi i qëllimeve sipas ministrisë: gjenerohet nga data/qellimet/*.json (python3 motor/ndertimi.py) */
+/*@@QL-START*/
 var MGOAL = {
-  mpjd: [
-    ["nd", "MPJD thotë 117 shtete e njohin Kosovën, por faqja nuk jep datë dhe nuk tregon ndryshim gjatë planit."],
-    ["nd", ""],
-    ["prog", "Pa viza në Shengen nga 1 janari 2024 (KE). Aplikimi për Këshillin e Evropës është nga maji 2022; PACE e mbështeti në 2024, por më 19 shkurt 2026 PACE shkruan se nuk ka përparim procedural. Në NATO dhe OKB nuk jemi anëtarë."],
-    ["nd", ""],
-    ["nd", ""]
-  ]
+  "mpjd": [["nd", "MPJD thotë 117 shtete e njohin Kosovën, por faqja nuk jep datë dhe nuk tregon ndryshim gjatë planit.", []], ["nd", "", []], ["prog", "Pa viza në Shengen nga 2024; aplikimi për Këshillin e Evropës pa përparim procedural; NATO dhe OKB nuk janë arritur.", [["Komisioni Evropian / Shengen", "nderkombetare", "Pa viza në Shengen nga 1 janari 2024", ""], ["PACE, pyetja nr. 808 (19.02.2026)", "nderkombetare", "Aplikimi për KiE nga maji 2022; PACE e mbështeti 2024; 'nuk ka përparim procedural'", "https://pace.coe.int/en/files/35898/html"]]], ["nd", "", []], ["nd", "", []]]
 };
+/*@@QL-END*/
 var SECTORS = [
   { n: "Drejtësia", objs: [
     ["Miratimi i Strategjisë për Sundimin e Ligjit", "done"], ["Kodi i Procedurës Penale", "done"], ["Gjykata Komerciale", "done"], ["Instituti për Krimet", "done"],
@@ -1938,7 +1943,9 @@ function drawSecHead() {
     var ev = MGOAL[m[0]] && MGOAL[m[0]][i], pl = "";
     if (ev) {
       var st = ev[0] === "nd" ? { l: "Pa të dhëna", c: "var(--muted)" } : ST[ev[0]];
-      pl = ' <span class="pill" style="color:' + st.c + '"><i class="dot"></i>' + st.l + '</span>' + (ev[1] ? '<small class="nt">' + esc(ev[1]) + '</small>' : '');
+      var LL = { "nderkombetare": "ndërkombëtar", "vendore-institucion": "institucion vendor", "ojq": "OJQ", "ministria": "ministria", "hulumtim-yni": "hulumtimi ynë" };
+      var ds = ev[2].length ? '<details class="nt"><summary>' + ev[2].length + ' burim' + (ev[2].length > 1 ? 'e' : '') + '</summary><ul class="plain">' + ev[2].map(function (b) { return '<li>' + (b[3] ? '<a href="' + esc(b[3]) + '" target="_blank" rel="noopener">' + esc(b[0]) + '</a>' : esc(b[0])) + ' <i>(' + (LL[b[1]] || esc(b[1])) + ')</i>: ' + esc(b[2]) + '</li>'; }).join("") + '</ul></details>' : "";
+      pl = ' <span class="pill" style="color:' + st.c + '"><i class="dot"></i>' + st.l + '</span>' + (ev[1] ? '<small class="nt">' + esc(ev[1]) + '</small>' : '') + ds;
     }
     return '<li>' + esc(g) + pl + '</li>';
   }).join("") + '</ul>' + (MGOAL[m[0]] ? '<p class="nt">Statusi vjen nga prova të pavarura. Ku nuk ka prova të mjaftueshme, shkruajmë «Pa të dhëna», jo «Realizuar».</p>' : '');
@@ -1976,8 +1983,12 @@ function drawMins() {
 }
 function drawEu() {
   var rows = EU.filter(function (r) { return SEC === "all" || r[3] === SEC; });
-  $("eu").innerHTML = !rows.length ? '<tr><td colspan="3">Raporti i KE-së nuk ka rresht për këtë sektor në këtë tabelë.</td></tr>' : rows.map(function (r) {
-    return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>';
+  var PR = { "Pa progres": ["var(--bad-fill)", "var(--bad)", "✖"], "Progres i kufizuar": ["var(--prog-fill)", "var(--prog)", "▲"], "Disi progres": ["var(--ok-fill)", "var(--ok)", "●"] };
+  $("eu").innerHTML = !rows.length ? '<p class="nt">Raporti i KE-së nuk ka rresht për këtë sektor në këtë tabelë.</p>' : rows.map(function (r) {
+    var p = PR[r[2]] || PR["Pa progres"], lv = r[1].indexOf("Mes fazës") === 0 ? 1.5 : 2;
+    return '<div class="euc" style="border-left-color:' + p[0] + '"><div class="eun">' + esc(r[0]) + '</div>' +
+      '<div class="eub"><div class="eubar" role="img" aria-label="Niveli i përgatitjes ' + lv + ' nga 5"><i style="width:' + lv / 5 * 100 + '%"></i></div><small>' + esc(r[1]) + '</small></div>' +
+      '<span class="pill" style="color:' + p[1] + '">' + p[2] + ' ' + esc(r[2]) + '</span></div>';
   }).join("");
   $("c-eu").textContent = rows.length;
 }

@@ -19,7 +19,35 @@ SPEC = [  # (shenja, skedari, forma)
     ("RZ", R / "data" / "realizimi.json", "dict", "RZ"),
     ("PKZH", R / "data" / "aktivitetet-pkzh.json", "list", "PKZH"),
     ("KM", R / "data" / "pohimet-partive.json", "line", "KM"),
+    ("QL", R / "data" / "qellimet", "qell", "MGOAL"),
 ]
+
+def ngarko_qellimet(dosja):
+    """data/qellimet/<ministria>.json -> {ministria: [[statusi, përmbledhja, [[burimi, lloji, gjetja, url], ...]], ...]}
+    sipas rendit të qëllimeve te _hyrje.json; qëllim pa vlerësim = ["nd", "", []]."""
+    hyrje = json.loads((dosja / "_hyrje.json").read_text(encoding="utf-8"))
+    out = {}
+    for k, v in hyrje.items():
+        fp = dosja / (k + ".json")
+        if not fp.exists():
+            continue
+        d = {q["qellimi"]: q for q in json.loads(fp.read_text(encoding="utf-8"))["qellimet"]}
+        rows = []
+        for q in v["qellimet"]:
+            x = d.get(q)
+            if not x:
+                rows.append(["nd", "", []]); continue
+            pr = [[b["burimi"], b["lloji"], b["gjetja"], b.get("url", "")] for b in x.get("prova", [])]
+            st = x["status"]
+            # rregulli: realizuar/vonesë/dështuar kërkon 2 burime nga lloje të ndryshme; ndryshe degradohet
+            llojet = {b["lloji"] for b in x.get("prova", []) if b["lloji"] not in ("ministria",)}
+            if st in ("done", "late", "fail") and len(llojet) < 2:
+                st = "prog" if pr and llojet else "nd"
+            if st == "prog" and not llojet:
+                st = "nd"
+            rows.append([st, x.get("permbledhje", ""), pr])
+        out[k] = rows
+    return out
 
 def ser(v, forma, name):
     j = lambda x: json.dumps(x, ensure_ascii=False)
@@ -27,6 +55,8 @@ def ser(v, forma, name):
         return "var %s = {\n%s\n};" % (name, ",\n".join("  %s: %s" % (j(k), j(x)) for k, x in v.items()))
     if forma == "list":
         return "var %s = [\n%s\n];" % (name, ",\n".join("  " + j(x) for x in v))
+    if forma == "qell":
+        return "var %s = {\n%s\n};" % (name, ",\n".join("  %s: %s" % (j(k), j(x)) for k, x in v.items()))
     return "var %s = %s;" % (name, j(v))
 
 def blloku(s, shenja):
@@ -38,7 +68,7 @@ def main():
     kontroll = "--kontrollo" in sys.argv
     gabim = 0
     for shenja, fp, forma, name in SPEC:
-        data = json.loads(fp.read_text(encoding="utf-8"))
+        data = ngarko_qellimet(fp) if forma == "qell" else json.loads(fp.read_text(encoding="utf-8"))
         m = blloku(s, shenja)
         if not m:
             print("MUNGON shenja", shenja); sys.exit(2)

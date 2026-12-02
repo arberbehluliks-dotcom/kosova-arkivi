@@ -1,0 +1,48 @@
+{
+ "ministria": "mpjd",
+ "qellimet": [
+  {
+   "qellimi": "Forcimi i subjektivitetit ndërkombëtar të Republikës së Kosovës",
+   "status": "nd",
+   "permbledhje": "MPJD thotë 117 shtete e njohin Kosovën, por faqja nuk jep datë dhe nuk tregon ndryshim gjatë planit.",
+   "prova": []
+  },
+  {
+   "qellimi": "Marrëdhënie dypalëshe sipas parimit të reciprocitetit",
+   "status": "nd",
+   "permbledhje": "",
+   "prova": []
+  },
+  {
+   "qellimi": "Anëtarësimi në organizata ndërkombëtare, struktura euroatlantike dhe avancimi i bashkëpunimit rajonal",
+   "status": "prog",
+   "permbledhje": "Pa viza në Shengen nga 2024; aplikimi për Këshillin e Evropës pa përparim procedural; NATO dhe OKB nuk janë arritur.",
+   "prova": [
+    {
+     "burimi": "Komisioni Evropian / Shengen",
+     "lloji": "nderkombetare",
+     "gjetja": "Pa viza në Shengen nga 1 janari 2024",
+     "url": ""
+    },
+    {
+     "burimi": "PACE, pyetja nr. 808 (19.02.2026)",
+     "lloji": "nderkombetare",
+     "gjetja": "Aplikimi për KiE nga maji 2022; PACE e mbështeti 2024; 'nuk ka përparim procedural'",
+     "url": "https://pace.coe.int/en/files/35898/html"
+    }
+   ]
+  },
+  {
+   "qellimi": "Rritja e rolit të mërgatës në zhvillimin dhe promovimin e vendit",
+   "status": "nd",
+   "permbledhje": "",
+   "prova": []
+  },
+  {
+   "qellimi": "Avancimi i diplomacisë ekonomike dhe diplomacisë publike",
+   "status": "nd",
+   "permbledhje": "",
+   "prova": []
+  }
+ ]
+}
