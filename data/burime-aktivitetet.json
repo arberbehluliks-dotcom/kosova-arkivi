@@ -1,0 +1,381 @@
+{
+ "shenim": "Burime zyrtare për aktivitetet e institucioneve. 'kandidat' = adresa e hamendësuar sipas modelit rks-gov.net; programi raporton cilat nuk përgjigjen dhe ato hiqen ose korrigjohen.",
+ "burimet": [
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "baza": "https://kryeministri.rks-gov.net"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "baza": "https://mapl.rks-gov.net",
+   "ministria": "mapl",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "mbpzhr",
+   "emri": "MBPZHR",
+   "lloji": "ministri",
+   "baza": "https://mbpzhr.rks-gov.net",
+   "ministria": "mbpzhr",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "mashti",
+   "emri": "MASHTI",
+   "lloji": "ministri",
+   "baza": "https://mash.rks-gov.net",
+   "ministria": "mashti",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "md",
+   "emri": "Ministria e Drejtësisë",
+   "lloji": "ministri",
+   "baza": "https://md.rks-gov.net",
+   "ministria": "md",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "baza": "https://minti.rks-gov.net",
+   "ministria": "mint",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "msh",
+   "emri": "Ministria e Shëndetësisë",
+   "lloji": "ministri",
+   "baza": "https://msh.rks-gov.net",
+   "ministria": "msh",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "mfpt",
+   "emri": "Ministria e Financave",
+   "lloji": "ministri",
+   "baza": "https://mf.rks-gov.net",
+   "ministria": "mfpt",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "mpb",
+   "emri": "Ministria e Punëve të Brendshme",
+   "lloji": "ministri",
+   "baza": "https://mpb.rks-gov.net",
+   "ministria": "mpb",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "baza": "https://mod.rks-gov.net",
+   "ministria": "mm",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "mmphi",
+   "emri": "Ministria e Mjedisit",
+   "lloji": "ministri",
+   "baza": "https://mmphi.rks-gov.net",
+   "ministria": "mmphi",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "baza": "https://mzhr.rks-gov.net",
+   "ministria": "mzhr",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "mkk",
+   "emri": "Ministria e Komuniteteve",
+   "lloji": "ministri",
+   "baza": "https://mkk.rks-gov.net",
+   "ministria": "mkk",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "me",
+   "emri": "Ministria e Ekonomisë",
+   "lloji": "ministri",
+   "baza": "https://me.rks-gov.net",
+   "ministria": "me",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "baza": "https://decani.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-dragash",
+   "emri": "Komuna e Dragash",
+   "lloji": "komune",
+   "baza": "https://dragash.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "baza": "https://gllogoc.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "baza": "https://ferizaj.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "baza": "https://fushekosove.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "baza": "https://gjakova.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "baza": "https://gjilan.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-gracanice",
+   "emri": "Komuna e Graçanicë",
+   "lloji": "komune",
+   "baza": "https://gracanice.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "baza": "https://haniielezit.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "baza": "https://istog.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-junik",
+   "emri": "Komuna e Junik",
+   "lloji": "komune",
+   "baza": "https://junik.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-kacanik",
+   "emri": "Komuna e Kaçanik",
+   "lloji": "komune",
+   "baza": "https://kacanik.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "baza": "https://kamenica.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "baza": "https://kline.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-kllokot",
+   "emri": "Komuna e Kllokot",
+   "lloji": "komune",
+   "baza": "https://kllokot.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-leposaviq",
+   "emri": "Komuna e Leposaviq",
+   "lloji": "komune",
+   "baza": "https://leposaviq.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "baza": "https://lipjan.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "baza": "https://malisheva.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "baza": "https://mamushe.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "baza": "https://mitroviceejugut.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-mitroviceeveriut",
+   "emri": "Komuna e Mitrovicë e Veriut",
+   "lloji": "komune",
+   "baza": "https://mitroviceeveriut.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-novoberde",
+   "emri": "Komuna e Novobërdë",
+   "lloji": "komune",
+   "baza": "https://novoberde.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "baza": "https://obiliq.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-partesh",
+   "emri": "Komuna e Partesh",
+   "lloji": "komune",
+   "baza": "https://partesh.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "baza": "https://peja.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "baza": "https://podujeve.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "baza": "https://prishtina.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "baza": "https://prizren.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-ranillug",
+   "emri": "Komuna e Ranillug",
+   "lloji": "komune",
+   "baza": "https://ranillug.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "baza": "https://rahovec.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-shterpce",
+   "emri": "Komuna e Shtërpcë",
+   "lloji": "komune",
+   "baza": "https://shterpce.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "baza": "https://shtime.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "baza": "https://skenderaj.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-suhareke",
+   "emri": "Komuna e Suharekë",
+   "lloji": "komune",
+   "baza": "https://suhareke.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-viti",
+   "emri": "Komuna e Viti",
+   "lloji": "komune",
+   "baza": "https://viti.rks-gov.net",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "k-vushtrri",
+   "emri": "Komuna e Vushtrri",
+   "lloji": "komune",
+   "baza": "https://vushtrria.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-zubinpotok",
+   "emri": "Komuna e Zubin Potok",
+   "lloji": "komune",
+   "baza": "https://zubinpotok.rks-gov.net",
+   "statusi": "kandidat"
+  },
+  {
+   "id": "k-zvecan",
+   "emri": "Komuna e Zveçan",
+   "lloji": "komune",
+   "baza": "https://zvecan.rks-gov.net",
+   "statusi": "kandidat"
+  }
+ ]
+}

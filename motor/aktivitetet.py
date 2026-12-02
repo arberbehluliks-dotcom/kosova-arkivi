@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Mbledh aktivitetet e punës që institucionet i publikojnë vetë (furnizim RSS/Atom i faqeve zyrtare).
+Hyrja: data/burime-aktivitetet.json. Dalja: data/aktivitetet-institucionet.json (30 ditët e fundit, maks 25 për burim)
+dhe data/aktivitetet-raport.json (cilat burime u përgjigjën). Vetëm bibliotekë standarde.
+Këto janë njoftime të institucionit, JO vlerësim i realizimit; faqja i shënon kështu."""
+import argparse, json, re, sys, urllib.request, html
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+R = Path(__file__).resolve().parent.parent
+RRUGET = ("/feed/", "/feed", "/rss", "/rss.xml", "/?feed=rss2")
+NS = {"a": "http://www.w3.org/2005/Atom"}
+
+def merr(url):
+    rq = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; MonitoriIPlanit-aktivitete/1.0)"})
+    with urllib.request.urlopen(rq, timeout=20) as r:
+        return r.read()
+
+def pastro(t):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t or ""))).strip()
+
+def data_nga(txt):
+    if not txt:
+        return None
+    try:
+        d = parsedate_to_datetime(txt)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(txt.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+def lexo_feed(bajt):
+    rr = ET.fromstring(bajt)
+    out = []
+    for it in rr.iter("item"):
+        out.append((pastro(it.findtext("title")), (it.findtext("link") or "").strip(), data_nga(it.findtext("pubDate"))))
+    for it in rr.findall("a:entry", NS):
+        l = it.find("a:link", NS)
+        out.append((pastro(it.findtext("a:title", namespaces=NS)), (l.get("href") if l is not None else "") or "", data_nga(it.findtext("a:updated", namespaces=NS) or it.findtext("a:published", namespaces=NS))))
+    return out
+
+def burimi(b, merr_fn=merr):
+    for r in RRUGET:
+        try:
+            it = lexo_feed(merr_fn(b["baza"].rstrip("/") + r))
+            if it:
+                return b["id"], it, r
+        except Exception:
+            continue
+    return b["id"], None, None
+
+def main(merr_fn=merr, hyrja=None, dalja=None):
+    hyrja = hyrja or R / "data" / "burime-aktivitetet.json"
+    dalja = dalja or R / "data"
+    bur = json.loads(Path(hyrja).read_text(encoding="utf-8"))["burimet"]
+    kufiri = datetime.now(timezone.utc) - timedelta(days=30)
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(lambda b: burimi(b, merr_fn), bur))
+    ekz = {}
+    pf = Path(dalja) / "aktivitetet-institucionet.json"
+    if pf.exists():
+        for a in json.loads(pf.read_text(encoding="utf-8")).get("aktivitetet", []):
+            ekz[a["url"]] = a
+    nga = {b["id"]: b for b in bur}
+    raport = {"data": datetime.now(timezone.utc).date().isoformat(), "ok": [], "pa_feed": []}
+    for id_, items, rruga in res:
+        if items is None:
+            raport["pa_feed"].append(id_); continue
+        raport["ok"].append(id_)
+        for t, u, d in sorted(items, key=lambda x: x[2] or kufiri, reverse=True)[:25]:
+            if not t or not u or (d and d < kufiri):
+                continue
+            ekz.setdefault(u, {"id": id_, "emri": nga[id_]["emri"], "lloji": nga[id_]["lloji"], "ministria": nga[id_].get("ministria"), "titulli": t, "url": u, "data": (d or datetime.now(timezone.utc)).date().isoformat()})
+    lista = [a for a in ekz.values() if a["data"] >= kufiri.date().isoformat()]
+    lista.sort(key=lambda a: a["data"], reverse=True)
+    pf.write_text(json.dumps({"azhurnuar": raport["data"], "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.", "aktivitetet": lista}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (Path(dalja) / "aktivitetet-raport.json").write_text(json.dumps(raport, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("burime me feed:", len(raport["ok"]), "| pa feed:", len(raport["pa_feed"]), "| aktivitete:", len(lista))
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
