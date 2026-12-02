@@ -4638,6 +4638,14 @@ calc();
     if (KQ.length) { post("inc_kr", KQ); KQ = []; sent++; }
   }
   ev("vizita");
+  /* Nga erdhi vizitori: vetëm emri i rrjetit (nga adresa e faqes paraardhëse ose ?nga=), asgjë tjetër. */
+  try {
+    var src = "", u = new URL(location.href), ng = (u.searchParams.get("nga") || "").toLowerCase(), rf = document.referrer ? new URL(document.referrer).hostname : "";
+    var map = function (h) { return /(^|\.)(facebook|fb)\.(com|me)$|^fb$|^facebook$/.test(h) ? "facebook" : /instagram/.test(h) ? "instagram" : /tiktok/.test(h) ? "tiktok" : /(^|\.)google\./.test(h) || h === "google" ? "google" : ""; };
+    if (ng) { src = map(ng) || "tjeter"; u.searchParams.delete("nga"); history.replaceState(null, "", u.pathname + u.search + u.hash); }
+    else if (rf && rf !== location.hostname) src = map(rf) || "tjeter";
+    if (src) ev("hyrje:" + src);
+  } catch (e) {}
   try { if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) ev("vizita-app"); } catch (e) {}
   if (typeof goMode === "function") { var gm = goMode; goMode = function (m) { if (m && m !== "home") ev("mode:" + slug(m)); return gm.apply(this, arguments); }; }
   if (typeof setSector === "function") { var ss = setSector; setSector = function (k) { if (k && k !== "all") ev("sektor:" + slug(k)); return ss.apply(this, arguments); }; }

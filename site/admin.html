@@ -46,6 +46,7 @@ textarea{min-height:260px;line-height:1.45;resize:vertical}.g2{display:grid;grid
   <div class="kp" id="evk"></div>
   <h2 style="margin-top:14px">Vizitat çdo ditë</h2><div class="sp" id="evs"></div>
   <div class="g2" style="margin-top:14px"><div><h2>Pjesët më të hapura</h2><div id="evm"></div></div><div><h2>Ministritë më të hapura</h2><div id="evx"></div></div></div>
+  <h2 style="margin-top:14px">Nga vijnë vizitorët</h2><p style="font-size:12px">Në profilet e rrjeteve vendos lidhjen me ?nga=tiktok, ?nga=instagram ose ?nga=facebook, që të numërohen saktë edhe nga aplikacionet.</p><div id="evh"></div>
   <h2 style="margin-top:14px">Komunat më të kërkuara</h2><div id="evo"></div>
   <div class="g2" style="margin-top:14px"><div><h2>Çka kërkojnë qytetarët</h2><div id="kro"></div></div><div><h2>Kërkime pa rezultat</h2><p style="font-size:12px">Këto tregojnë çka mungon në faqe.</p><div id="krz"></div></div></div>
  </div>
@@ -122,6 +123,7 @@ function drawEv(rows){
  $("evm").innerHTML=evTop(rows,"mode:",function(k){return MODN[k]||k});
  $("evx").innerHTML=evTop(rows,"sektor:",function(k){return NAMES[k]||k});
  var KS={};KOMN.forEach(function(n){KS[n.toLowerCase().replace(/ë/g,"e").replace(/ç/g,"c").replace(/[^a-z0-9_-]+/g,"-").replace(/^-+|-+$/g,"").slice(0,24)]=n});
+ $("evh").innerHTML=evTop(rows,"hyrje:",function(k){return {facebook:"Facebook",instagram:"Instagram",tiktok:"TikTok",google:"Google",tjeter:"Faqe të tjera"}[k]||k});
  $("evo").innerHTML=evTop(rows,"komuna:",function(k){return KS[k]||k},10);
 }
 function krrpc(k,d){return fetch(U.url.replace(/\/$/,"")+"/rest/v1/rpc/get_kr",{method:"POST",headers:{apikey:U.key,Authorization:"Bearer "+U.key,"Content-Type":"application/json"},body:JSON.stringify({kk:k,ditet:d})}).then(function(r){if(!r.ok)throw 0;return r.json()})}
