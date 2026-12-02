@@ -14,7 +14,7 @@ MOSKONTROLLO = ("localhost", "127.0.0.1", "supabase.co", "fonts.googleapis.com",
 def nxirr():
     ku = {}
     for fp in [R / "site" / "index.html", *sorted((R / "data").glob("*.json")), *sorted((R / "data" / "qellimet").glob("*.json"))]:
-        if not fp.exists() or fp.name == "motor.log":
+        if not fp.exists() or fp.name in ("motor.log", "lidhjet-raport.json", "aktivitetet-raport.json", "aktivitetet-institucionet.json", "ndryshime.json"):
             continue
         for u in URL.findall(fp.read_text(encoding="utf-8", errors="ignore")):
             u = u.rstrip(".,;:'\"")

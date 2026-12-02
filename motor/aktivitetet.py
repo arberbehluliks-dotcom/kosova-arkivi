@@ -11,12 +11,13 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
-RRUGET = ("/feed/", "/feed", "/rss", "/rss.xml", "/?feed=rss2")
+RRUGET = ("/feed/", "/rss.xml", "/?feed=rss2")
+WPAPI = "/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title"
 NS = {"a": "http://www.w3.org/2005/Atom"}
 
 def merr(url):
     rq = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; MonitoriIPlanit-aktivitete/1.0)"})
-    with urllib.request.urlopen(rq, timeout=20) as r:
+    with urllib.request.urlopen(rq, timeout=12) as r:
         return r.read()
 
 def pastro(t):
@@ -44,15 +45,32 @@ def lexo_feed(bajt):
         out.append((pastro(it.findtext("a:title", namespaces=NS)), (l.get("href") if l is not None else "") or "", data_nga(it.findtext("a:updated", namespaces=NS) or it.findtext("a:published", namespaces=NS))))
     return out
 
+def lexo_wp(bajt):
+    out = []
+    for p in json.loads(bajt):
+        t = p.get("title", {}).get("rendered", "") if isinstance(p.get("title"), dict) else p.get("title", "")
+        out.append((pastro(t), p.get("link", ""), data_nga(p.get("date"))))
+    return out
+
 def burimi(b, merr_fn=merr):
+    gabime = []
+    baza = b["baza"].rstrip("/")
     for r in RRUGET:
         try:
-            it = lexo_feed(merr_fn(b["baza"].rstrip("/") + r))
+            it = lexo_feed(merr_fn(baza + r))
             if it:
                 return b["id"], it, r
-        except Exception:
-            continue
-    return b["id"], None, None
+            gabime.append(r + ": bosh")
+        except Exception as e:
+            gabime.append("%s: %s" % (r, str(getattr(e, "code", "") or type(e).__name__)))
+    try:
+        it = lexo_wp(merr_fn(baza + WPAPI))
+        if it:
+            return b["id"], it, "wp-json"
+        gabime.append("wp-json: bosh")
+    except Exception as e:
+        gabime.append("wp-json: %s" % (getattr(e, "code", "") or type(e).__name__))
+    return b["id"], None, gabime
 
 def main(merr_fn=merr, hyrja=None, dalja=None):
     hyrja = hyrja or R / "data" / "burime-aktivitetet.json"
@@ -68,9 +86,10 @@ def main(merr_fn=merr, hyrja=None, dalja=None):
             ekz[a["url"]] = a
     nga = {b["id"]: b for b in bur}
     raport = {"data": datetime.now(timezone.utc).date().isoformat(), "ok": [], "pa_feed": []}
+    raport["pse"] = {}
     for id_, items, rruga in res:
         if items is None:
-            raport["pa_feed"].append(id_); continue
+            raport["pa_feed"].append(id_); raport["pse"][id_] = rruga; continue
         raport["ok"].append(id_)
         for t, u, d in sorted(items, key=lambda x: x[2] or kufiri, reverse=True)[:25]:
             if not t or not u or (d and d < kufiri):
