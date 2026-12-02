@@ -70,3 +70,8 @@ grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km
 -- FJALËT E KËRKIMIT (shtuar 02.12.2026, migrimi fjalet_e_kerkimit): kr_terms(dita, termi, zero, n).
 -- inc_kr(p): deri 10 fjalë; refuzon numrat me 5+ shifra dhe çdo karakter jashtë shkronjave/numrave/hapësirës/vizës (pra edhe emailat).
 -- zero = kërkimi nuk dha rezultat. Fshihen vetë pas 180 ditësh. get_kr(kk, ditet): vetëm me çelësin e administratorit.
+
+-- PAKETAT E PLOTA ME PËLQIM (shtuar 02.12.2026, migrimi paketat_anonime_me_pelqim): ans_sets(id, muaji, lloji, p).
+-- Dërgohen VETËM kur qytetari shtyp "Ndihmo platformën" në fund të pyetësorit. Pa IP, pa identifikues, pa orë: vetëm muaji.
+-- add_set(t, p): pranon vetëm çelësat/përgjigjet ekzistuese të pr_counts/km_counts; fshin paketat më të vjetra se 12 muaj.
+-- get_sets(kk): vetëm me çelësin e administratorit; site/admin.html i shkarkon si CSV.

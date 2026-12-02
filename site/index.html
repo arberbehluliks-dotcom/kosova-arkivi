@@ -3089,8 +3089,15 @@ var MPCL = {
     return fetch(MPCLOUD.url.replace(/\/$/, "") + "/rest/v1/rpc/" + fn, { method: "POST", headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify(body || {}) }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { return t ? JSON.parse(t) : null; });
   },
   sent: function (t) { try { return localStorage.getItem("mp-sent-" + t) === "1"; } catch (e) { return false; } },
-  card: function () {
-    return this.on() ? '<p class="br-n" style="margin-top:10px">🔒 Përgjigjet numërohen anonimisht (pa emër, pa IP, pa lidhje mes përgjigjeve), që të kuptojmë çfarë u intereson qytetarëve.</p>' : "";
+  card: function (t) {
+    if (!this.on()) return "";
+    var help = (t === "prio" || t === "km") ? '<div class="ab-go" style="margin-top:10px"><button type="button" class="shr-btn mp-set" data-set="' + t + '">🤝 Ndihmo platformën: dërgo përgjigjet e plota anonimisht</button></div><p class="br-n">Vetëm nëse e shtyp butonin. Ruhen pa emër, pa IP dhe pa orë, vetëm muaji. Fshihen pas 12 muajsh. Shërbejnë vetëm për përmirësimin e platformës.</p>' : "";
+    return '<p class="br-n" style="margin-top:10px">🔒 Përgjigjet numërohen anonimisht (pa emër, pa IP, pa lidhje mes përgjigjeve), që të kuptojmë çfarë u intereson qytetarëve.</p>' + help;
+  },
+  sendSet: function (t) {
+    var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KM.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
+    if (!body.length) return Promise.resolve();
+    return this.rpc("add_set", { t: t, p: body });
   },
   auto: function (t) {
     if (!this.on() || this.sent(t)) return;
@@ -3103,6 +3110,11 @@ var MPCL = {
   }
 };
 var PRSAVED = false, KMSAVED = false;
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest(".mp-set"); if (!b || b.disabled) return;
+  b.disabled = true; b.textContent = "Duke dërguar…";
+  MPCL.sendSet(b.dataset.set).then(function () { b.textContent = "✓ Faleminderit! Përgjigjet u dërguan anonimisht."; }).catch(function () { b.disabled = false; b.textContent = "Dërgimi dështoi. Provo përsëri"; });
+});
 function drawPrio() {
   if (PRI >= PRIO.length) { drawPrioRes(); return; }
   $("prres").hidden = true; $("prq").hidden = false;
