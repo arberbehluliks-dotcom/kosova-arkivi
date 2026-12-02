@@ -3696,6 +3696,8 @@ var PS = {
   kmin: ["Zyra e Kryeministrit, dokumentet", "https://kryeministri.rks-gov.net/dokumente/"],
   p2125: ["Programi i Qeverisë 2021-2025 (PDF)", "https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Programi-i-Qeverise-se-Kosoves-2021-2025.pdf"],
   nds: ["Strategjia Kombëtare për Zhvillim 2030", "https://kryeministri.rks-gov.net/strategjia-kombetare-per-zhvillim-2030/"],
+  cpi25: ["Transparency International, CPI 2025: Kosova", "https://www.transparency.org/country/KOS"],
+  sigma: ["OECD/SIGMA, Public administration in Kosovo 2024", "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf"],
   ndspdf: ["Kryeministria, Strategjia dhe Plani Kombëtar për Zhvillim 2030 (PDF, mars 2023)", "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf"],
   ewb26: ["European Western Balkans, Key findings 2026 EC report on Kosovo (5 nëntor 2026)", "https://europeanwesternbalkans.com/2026/11/05/key-findings-on-kosovo-2/"],
   mash: ["MASHTI, faqja zyrtare (lajmet e nëntorit 2026)", "https://mash.rks-gov.net/"],
@@ -3727,7 +3729,9 @@ var P30TG = [
   { t: "Pjesëmarrja në fuqinë punëtore", pr: "50% në 2026, 60% në 2030", now: "43.2% në 2024 (më e reja nga ASK)", pct: 86, st: "Mbrapa caktit", c: "prog", note: "Caku i 2026 është nga Strategjia Kombëtare e Zhvillimit 2030.", s: ["ndspdf", "ask"] },
   { t: "Paga minimale", pr: "€500", now: "€500 bruto nga korriku 2026 (janar-qershor: €425; para saj: €350)", pct: 100, st: "Arritur", c: "ok", s: ["gap"] },
   { t: "PBB për frymë", pr: "mbi €10,000", now: "€6,459 në 2024 (më e reja nga ASK)", pct: 65, st: "Larg", c: "bad", note: "Duhet rritje nominale rreth 7.5% në vit nga 2024 deri në 2030 (llogaritje jona)", s: ["ask"] },
-  { t: "Paga mesatare në sektorin publik", pr: "mbi €1,000", now: "€840 bruto në administratën publike, 2025", pct: 84, st: "Në proces", c: "prog", s: ["paga"] }
+  { t: "Paga mesatare në sektorin publik", pr: "mbi €1,000", now: "€840 bruto në administratën publike, 2025", pct: 84, st: "Në proces", c: "prog", s: ["paga"] },
+  { t: "Perceptimi i korrupsionit (CPI)", pr: "45 pikë në 2026, 50 në 2030 (baza: 39 në 2022)", now: "43 pikë në 2025 (nga 100)", pct: 67, st: "Në proces", c: "prog", note: "Ka ecur 4 pikë nga baza; për caktin e 2026 mungojnë edhe 2. Baza dhe caqet janë nga tabela e treguesve të Strategjisë 2030 (gusht 2022).", s: ["ndspdf", "cpi25"] },
+  { t: "Cilësia e administratës publike (SIGMA)", pr: "3.5 nga 5 në 2026, 4.5 në 2030 (shumica e treguesve)", now: "Nuk krahasohet: SIGMA nga 2024 vlerëson në shkallë 0-100 (p.sh. 52 nga 100 për koordinimin e politikave)", pct: null, st: "Pa të dhëna", c: "n", note: "OECD/SIGMA ndryshoi metodologjinë dhe thotë se krahasimi me vlerat e vjetra nuk vlen. Nuk e shndërrojmë shkallën vetë, që të mos nxjerrim përfundim të gabuar.", s: ["ndspdf", "sigma"] }
 ];
 function psrc(k) { var s = PS[k]; return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>'; }
 // ministritë e reja: [emri, ikona, vijon nga, projektligje[2026,2027,2028]|null, titujt e premtimeve]
