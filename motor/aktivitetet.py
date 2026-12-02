@@ -16,7 +16,7 @@ WPAPI = "/wp-json/wp/v2/posts?per_page=15&_fields=date,link,title"
 NS = {"a": "http://www.w3.org/2005/Atom"}
 
 def merr(url):
-    rq = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; MonitoriIPlanit-aktivitete/1.0)"})
+    rq = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 MonitoriIPlanit/1.0", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.8, */*;q=0.5", "Accept-Language": "sq,en;q=0.8"})
     with urllib.request.urlopen(rq, timeout=12) as r:
         return r.read()
 
@@ -52,6 +52,17 @@ def lexo_wp(bajt):
         out.append((pastro(t), p.get("link", ""), data_nga(p.get("date"))))
     return out
 
+def gjej_feed(html_bajt, baza):
+    """Faqja ktheu HTML: kërko adresën e feed-it te <link rel=alternate>."""
+    t = html_bajt.decode("utf-8", "ignore")
+    for m in re.finditer(r"<link[^>]+>", t, re.I):
+        tag = m.group(0)
+        if re.search(r"alternate", tag, re.I) and re.search(r"(rss|atom)\+xml", tag, re.I):
+            h = re.search(r"href=[\"']([^\"']+)", tag)
+            if h:
+                return urllib.parse.urljoin(baza + "/", html.unescape(h.group(1)))
+    return None
+
 def burimi(b, merr_fn=merr):
     gabime = []
     baza = b["baza"].rstrip("/")
@@ -63,6 +74,18 @@ def burimi(b, merr_fn=merr):
             gabime.append(r + ": bosh")
         except Exception as e:
             gabime.append("%s: %s" % (r, str(getattr(e, "code", "") or type(e).__name__)))
+    try:
+        bajt = merr_fn(baza + "/")
+        adr = gjej_feed(bajt, baza)
+        if adr:
+            it = lexo_feed(merr_fn(adr))
+            if it:
+                return b["id"], it, "autodiscovery"
+            gabime.append("autodiscovery: bosh")
+        else:
+            gabime.append("autodiscovery: pa lidhje feed")
+    except Exception as e:
+        gabime.append("autodiscovery: %s" % (getattr(e, "code", "") or type(e).__name__))
     try:
         it = lexo_wp(merr_fn(baza + WPAPI))
         if it:
