@@ -20,6 +20,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("PKZH", R / "data" / "aktivitetet-pkzh.json", "list", "PKZH"),
     ("KM", R / "data" / "pohimet-partive.json", "line", "KM"),
     ("QL", R / "data" / "qellimet", "qell", "MGOAL"),
+    ("KD", R / "data" / "komunat-dokumentet.json", "json", "KOMDOK"),
 ]
 
 def ngarko_qellimet(dosja):

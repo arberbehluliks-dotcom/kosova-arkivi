@@ -1,0 +1,517 @@
+{
+ "id": "komunat-dokumentet",
+ "gjetur": "2026-12-02",
+ "metoda": "Kërkim në faqet zyrtare rks-gov.net të komunave, pastaj hapje e faqeve kryesore për të gjetur seksionet e raporteve. Llojet: dok = dokument konkret; faqe = faqe e planeve ose raporteve (lista shpesh ngarkohet dinamikisht dhe nuk u pa nga ne); pjes = vetëm raport i një zyre ose i vjetër; fin = vetëm raporte financiare; '-' = nuk u gjet me kërkim (nuk provon që nuk ekziston). Vetëm disa dokumente janë lexuar; të tjerët janë vetëm gjetur.",
+ "burim_i_perbashket": {
+  "titulli": "MAPL, Raporti i performancës së komunave, janar-dhjetor 2025",
+  "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
+ },
+ "permbledhje": {
+  "plani_dok": 11,
+  "plani_faqe": 9,
+  "plani_pjes": 1,
+  "plani_fin": 0,
+  "plani_-": 17,
+  "raporti_dok": 7,
+  "raporti_faqe": 12,
+  "raporti_pjes": 6,
+  "raporti_fin": 5,
+  "raporti_-": 8
+ },
+ "komunat": [
+  {
+   "komuna": "Deçan",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "https://decan.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-Kryetari.pdf",
+    "shenim": "Raporti i punës i kryetarit (ngarkuar janar 2026); titulli thotë vetëm 'Raporti i punës Kryetari', periudha nuk u kontrollua"
+   }
+  },
+  {
+   "komuna": "Dragash",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "pjes",
+    "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/01/Raporti-nga-Takimi-i-Dyte-2025-PDF.pdf",
+    "shenim": "Raport nga takimi publik me kryetarin (janar 2026), jo raport pune i plotë"
+   }
+  },
+  {
+   "komuna": "Drenas",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://gllogoc.rks-gov.net/performanca-komunale/",
+    "shenim": "Vetëm faqja e performancës komunale"
+   }
+  },
+  {
+   "komuna": "Ferizaj",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026.docx",
+    "shenim": "Plani i punës së kryetarit 2026 (nuk është lexuar)"
+   },
+   "raporti": {
+    "lloji": "pjes",
+    "url": "https://ferizaj.rks-gov.net/raporti-i-punes-per-vitin-2025-zyra-e-informimit-dhe-komunikimit-publik-docx/",
+    "shenim": "Vetëm raporti i një zyre (Informimi), jo i kryetarit"
+   }
+  },
+  {
+   "komuna": "Fushë Kosovë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Gjakovë",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://gjakova.rks-gov.net/planet-e-ekzekutivit/",
+    "shenim": "Faqe 'Planet e ekzekutivit'"
+   },
+   "raporti": {
+    "lloji": "pjes",
+    "url": "https://gjakova.rks-gov.net/raporti-i-punes-i-qkmf-se-per-vitin-2025/",
+    "shenim": "Vetëm raporti i QKMF-së 2025, jo i kryetarit"
+   }
+  },
+  {
+   "komuna": "Gjilan",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://gjilan.rks-gov.net/raportet-planet-9/",
+    "shenim": "Faqe 'Raportet/Planet'"
+   },
+   "raporti": {
+    "lloji": "pjes",
+    "url": "https://gjilan.rks-gov.net/raportet-5/",
+    "shenim": "Raporte të drejtorive, jo të kryetarit"
+   }
+  },
+  {
+   "komuna": "Graçanicë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://gracanica.rks-gov.net/sq/raportet-periodike/",
+    "shenim": "Faqja \"Raportet periodike\" nën Kryetari"
+   }
+  },
+  {
+   "komuna": "Hani i Elezit",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
+    "shenim": "Plani i punës së kryetarit 2026 (lexuar)"
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
+    "shenim": "Raport financiar janar-qershor 2026"
+   }
+  },
+  {
+   "komuna": "Istog",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://istog.rks-gov.net/raportet-mujore/",
+    "shenim": "Faqja 'Raportet mujore'"
+   }
+  },
+  {
+   "komuna": "Junik",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026?jd_folder=1582",
+    "shenim": "Dosja \"08. Planet strategjike, strategjitë dhe performanca MAPL\" te Transparenca"
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026/",
+    "shenim": "Faqja Transparenca; ka kategori \"Plane Pune dhe Raporte Vjetore\""
+   }
+  },
+  {
+   "komuna": "Kaçanik",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
+    "shenim": "Strategjia e zhvillimit ekonomik lokal 2026-2030 (draft); jo plan pune i kryetarit"
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Kamenicë",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://kamenice.rks-gov.net/wp-content/uploads/2025/09/PZHK-2025-2033-vendimet-relevante.pdf",
+    "shenim": "Plani zhvillimor komunal 2025-2033, jo plan pune i kryetarit"
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://kamenice.rks-gov.net/raportet/",
+    "shenim": "Faqja 'Raportet'"
+   }
+  },
+  {
+   "komuna": "Klinë",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://kline.rks-gov.net/wp-content/uploads/2025/08/Plani-Zhvillimor-Komunal-Kline-2025-2033.pdf",
+    "shenim": "Plani zhvillimor komunal 2025-2033, jo plan pune i kryetarit"
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Kllokot",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://kllokot.rks-gov.net/plani-akcionar-dhe-strategjik/",
+    "shenim": "Faqe 'Plani akcionar dhe strategjik'"
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Leposaviq",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://leposaviq.rks-gov.net/raportet/",
+    "shenim": "Faqja \"Raportet\" nën Kryetari; lista ngarkohet dinamikisht dhe nuk u pa nga ne"
+   }
+  },
+  {
+   "komuna": "Lipjan",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/05/Plani-i-punes-se-kryetarit-2026.pdf",
+    "shenim": "Plani i punës së kryetarit 2026 (lexuar)"
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
+    "shenim": "Raporti 6-mujor 2026 (lexuar)"
+   }
+  },
+  {
+   "komuna": "Malishevë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://malisheve.rks-gov.net/raportet/",
+    "shenim": "Faqja \"Raportet\" nën Kryetari; ka kategori \"Raportet dhe planet e drejtorive\""
+   }
+  },
+  {
+   "komuna": "Mamushë",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://mamushe.rks-gov.net/planet/",
+    "shenim": "Faqe 'Planet'"
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://mamushe.rks-gov.net/raportet-2/",
+    "shenim": "Faqja 'Raportet'"
+   }
+  },
+  {
+   "komuna": "Mitrovicë e Jugut",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx",
+    "shenim": "Draft i planit zhvillimor (nuk është lexuar)"
+   },
+   "raporti": {
+    "lloji": "pjes",
+    "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/03/Raporti-vjetor-i-punes-DAP.pdf",
+    "shenim": "Vetëm raporti i një drejtorie (DAP)"
+   }
+  },
+  {
+   "komuna": "Mitrovicë e Veriut",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://mitroviceeveriut.rks-gov.net/planet-e-punes/",
+    "shenim": "Faqe 'Planet e punës'"
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Novobërdë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "fin",
+    "url": "https://novoberde.rks-gov.net/performanca-komunale/",
+    "shenim": "Vetëm raporte financiare dhe faqja e performancës"
+   }
+  },
+  {
+   "komuna": "Obiliq",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Plani-i-Punes-se-Kryetarit-per-vitin-2026.pdf",
+    "shenim": "Plani i punës së kryetarit 2026 (lexuar)"
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf",
+    "shenim": "Raporti janar-qershor 2026 (lexuar)"
+   }
+  },
+  {
+   "komuna": "Parteš",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "fin",
+    "url": "https://partesh.rks-gov.net/raportet-financiare/",
+    "shenim": "Vetëm raporte financiare"
+   }
+  },
+  {
+   "komuna": "Pejë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "fin",
+    "url": "https://peja.rks-gov.net/raportet-financiare/",
+    "shenim": "Vetëm raporte financiare"
+   }
+  },
+  {
+   "komuna": "Podujevë",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/07/Programi-i-Punes-2026-2.docx",
+    "shenim": "Programi i punës 2026 (nuk është lexuar)"
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://podujeve.rks-gov.net/planet-dhe-raportet-e-punes-12/",
+    "shenim": "Faqja 'Planet dhe raportet e punës'"
+   }
+  },
+  {
+   "komuna": "Prishtinë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "fin",
+    "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
+    "shenim": "Vetëm raport financiar-buxhetor 2025"
+   }
+  },
+  {
+   "komuna": "Prizren",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://prizren.rks-gov.net/raportet-e-kryetarit/",
+    "shenim": "Faqja 'Raportet e kryetarit'"
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/07/Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf",
+    "shenim": "Raporti i punës 6-mujore 2026 (lexuar)"
+   }
+  },
+  {
+   "komuna": "Ranillug",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "https://ranillug.rks-gov.net/news/raport-vjetor-per-performancen-e-komunes/",
+    "shenim": "\"Raport vjetor për performancën e komunës\"; ka edhe faqen Raportet periodike"
+   }
+  },
+  {
+   "komuna": "Rahovec",
+   "plani": {
+    "lloji": "dok",
+    "url": "https://rahovec.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-kryetarit-2026.docx",
+    "shenim": "Plani i punës së kryetarit dhe i qeverisë komunale 2026"
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://rahovec.rks-gov.net/raportet-9/",
+    "shenim": "Faqe 'Raportet'"
+   }
+  },
+  {
+   "komuna": "Shtërpcë",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Shtime",
+   "plani": {
+    "lloji": "pjes",
+    "url": "https://shtime.rks-gov.net/wp-content/uploads/2024/02/Plani-i-punes-se-kabinetit-te-kryetarit-2024-pdf.pdf",
+    "shenim": "Vetëm plani i vitit 2024; për 2026 nuk u gjet"
+   },
+   "raporti": {
+    "lloji": "pjes",
+    "url": "https://shtime.rks-gov.net/wp-content/uploads/2024/07/Raporti-6-mujor-i-Punes-se-ekzekutivit-ne-Komunen-e-Shtimes-7.pdf",
+    "shenim": "Vetëm raporti 6-mujor i 2024"
+   }
+  },
+  {
+   "komuna": "Skenderaj",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://skenderaj.rks-gov.net/planet-e-punes/",
+    "shenim": "Faqe 'Planet e punës'"
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Suharekë",
+   "plani": {
+    "lloji": "dok",
+    "url": "",
+    "shenim": "Lexuar më parë nga materialet e komunës"
+   },
+   "raporti": {
+    "lloji": "dok",
+    "url": "",
+    "shenim": "Lexuar më parë (deri në mars 2026)"
+   }
+  },
+  {
+   "komuna": "Viti",
+   "plani": {
+    "lloji": "faqe",
+    "url": "https://viti.rks-gov.net/planet-dhe-strategjite-komunale/",
+    "shenim": "Faqja \"Planet dhe strategjitë komunale\""
+   },
+   "raporti": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   }
+  },
+  {
+   "komuna": "Vushtrri",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://vushtrri.rks-gov.net/raportet-e-kryetarit/",
+    "shenim": "Faqja 'Raportet e kryetarit'"
+   }
+  },
+  {
+   "komuna": "Zubin Potok",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "fin",
+    "url": "https://zubinpotok.rks-gov.net/en/financial-reports/",
+    "shenim": "Vetëm raporte financiare"
+   }
+  },
+  {
+   "komuna": "Zveçan",
+   "plani": {
+    "lloji": "-",
+    "url": "",
+    "shenim": ""
+   },
+   "raporti": {
+    "lloji": "faqe",
+    "url": "https://zvecan.rks-gov.net/raportet/",
+    "shenim": "Faqja \"Raportet\" nën Kryetari"
+   }
+  }
+ ]
+}
