@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Kontrollon lidhjet e burimeve te site/index.html dhe data/*.json (vetëm bibliotekë standarde).
+Përdorim: python3 motor/kontrollo_lidhjet.py [--vetem-nxirr] [--dalja data/lidhjet-raport.json]
+Kodet 401/403/405/429 shënohen "e bllokuar" (faqja shpesh bllokon robotët), jo "e prishur"."""
+import argparse, json, re, sys, urllib.request, urllib.error
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from pathlib import Path
+
+R = Path(__file__).resolve().parent.parent
+URL = re.compile(r'https?://[^\s"\'<>\\)\]}]+')
+MOSKONTROLLO = ("localhost", "127.0.0.1", "supabase.co", "fonts.googleapis.com", "fonts.gstatic.com", "schemas.", "w3.org", "example.")
+
+def nxirr():
+    ku = {}
+    for fp in [R / "site" / "index.html", *sorted((R / "data").glob("*.json")), *sorted((R / "data" / "qellimet").glob("*.json"))]:
+        if not fp.exists() or fp.name == "motor.log":
+            continue
+        for u in URL.findall(fp.read_text(encoding="utf-8", errors="ignore")):
+            u = u.rstrip(".,;:'\"")
+            if any(x in u for x in MOSKONTROLLO) or len(u) < 14:
+                continue
+            ku.setdefault(u, set()).add(str(fp.relative_to(R)))
+    return ku
+
+def kontrollo(u):
+    h = {"User-Agent": "Mozilla/5.0 (compatible; MonitoriIPlanit-lidhjet/1.0)", "Accept": "*/*"}
+    for metoda in ("HEAD", "GET"):
+        try:
+            rq = urllib.request.Request(u, headers=h, method=metoda)
+            with urllib.request.urlopen(rq, timeout=20) as r:
+                return r.status
+        except urllib.error.HTTPError as e:
+            if metoda == "HEAD" and e.code in (400, 403, 404, 405, 501):
+                continue
+            return e.code
+        except Exception as e:
+            if metoda == "HEAD":
+                continue
+            return str(type(e).__name__)
+    return "pa pergjigje"
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--vetem-nxirr", action="store_true")
+    ap.add_argument("--dalja", default=str(R / "data" / "lidhjet-raport.json"))
+    a = ap.parse_args()
+    ku = nxirr()
+    print("lidhje unike:", len(ku))
+    if a.vetem_nxirr:
+        return 0
+    with ThreadPoolExecutor(8) as ex:
+        kodet = dict(zip(ku, ex.map(kontrollo, ku)))
+    prishura, bllokuara = [], []
+    for u, k in kodet.items():
+        if isinstance(k, int) and k < 400:
+            continue
+        rr = {"url": u, "kodi": k, "ku": sorted(ku[u])}
+        (bllokuara if k in (401, 403, 405, 429) else prishura).append(rr)
+    out = {"data": date.today().isoformat(), "kontrolluar": len(ku), "te_prishura": prishura, "te_bllokuara": bllokuara}
+    Path(a.dalja).write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("kontrolluar", len(ku), "| të prishura", len(prishura), "| të bllokuara", len(bllokuara))
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
