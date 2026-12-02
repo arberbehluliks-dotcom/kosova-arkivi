@@ -59,3 +59,10 @@ grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km
 
 -- MBROJTJA (shtuar 01.12.2026): kufizim kërkesash dhe provash të gabuara. Shih migrimet kufizim_kerkesash, kufizim_provash_admin, admin_provat_kthe_bosh.
 -- rl_kontrollo(): maksimumi 120 numërime në minutë për të gjithë faqen. admin_kontrollo(kk): pas 10 provash të gabuara në minutë, get_prio/get_km kthejnë bosh.
+
+-- MATJA E NDËRVEPRIMIT (shtuar 02.12.2026, migrimi matja_ndervepimit): vetëm për administratorin.
+-- ev_counts(dita, ngjarja, n): numëratorë ditorë sipas emrit të ngjarjes; pa IP, pa cookies, pa identifikues vizitori, pa tekst kërkimi.
+-- inc_ev(p jsonb): pranon deri 40 emra ngjarjesh që përputhen me listën e lejuar (vizita, vizita-app, instalim, kerkim, burim,
+--   kopjo-lidhjen, shkarko, mode:*, sektor:*, komuna:*); kufi 300 thirrje/minutë dhe 300 emra të ndryshëm në ditë.
+-- get_ev(kk, ditet): lexim vetëm me çelësin e administratorit (përmes admin_kontrollo). Pasqyra: site/admin.html.
+-- Vizitat e administratorit përjashtohen me butonin "Mos i numëro vizitat e mia" (localStorage mp-pa-matje = 1).
