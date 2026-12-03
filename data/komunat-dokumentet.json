@@ -17,11 +17,11 @@
     "raporti_pjes": 11,
     "raporti_fin": 3,
     "raporti_-": 0,
-    "pzhk_dok": 3,
-    "pzhk_faqe": 2,
-    "pzhk_pjes": 4,
+    "pzhk_dok": 4,
+    "pzhk_faqe": 3,
+    "pzhk_pjes": 5,
     "pzhk_fin": 0,
-    "pzhk_-": 29
+    "pzhk_-": 26
   },
   "komunat": [
     {
@@ -55,9 +55,9 @@
         "shenim": "Raporti i kryetarit dhe i drejtorive për 2025 (12.3.2026), faqja /raportet-e-kryetarit/. PDF e skanuar; raporte vjetore edhe për 2019–2024"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "pjes",
+        "url": "https://dragash.rks-gov.net/plani-zhvillimor-komunal/",
+        "shenim": "Plan zhvillimor në 3 pjesë, ngarkuar në dhjetor 2017; periudha nuk shënohet në faqe, mund të jetë e vjetruar"
       }
     },
     {
@@ -523,9 +523,9 @@
         "shenim": "Raporti i punës së kryetarit janar-qershor 2026; ka edhe vjetorin 2025 (lexuar)"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "faqe",
+        "url": "https://prizren.rks-gov.net/pzhk-hzk1/",
+        "shenim": "PZhK 2025–2033 në përgatitje: faqja ka vlerësimin mjedisor (VSM), hartat dhe harta zonale; teksti i plotë i planit nuk del në këtë faqe"
       }
     },
     {
@@ -559,9 +559,9 @@
         "shenim": "Raporte vetëm të Njësisë për të Drejtat e Njeriut; menuja ka \"Raportet Kryetari\" që nuk u hap"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "dok",
+        "url": "https://rahovec.rks-gov.net/wp-content/uploads/2023/01/PZHK-Rahovec-20221129-1.pdf",
+        "shenim": "PZhK 2022–2030 (nëntor 2022)"
       }
     },
     {
