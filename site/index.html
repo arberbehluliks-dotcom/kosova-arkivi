@@ -3370,6 +3370,7 @@ $("narrtoggle").addEventListener("click", function () {
   this.setAttribute("aria-pressed", String(on));
   this.textContent = on ? "ⓘ Fshih shpjegimet" : "ⓘ Trego shpjegimet";
 });
+var DEEPCARD = "";
 function hslug(t) { return norm(t).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
 function setHash() {
   var q = $("q").value.trim(), h = q ? "k-" + hslug(q) : MODE !== "home" ? "m-" + MODE : "", cur = (location.hash || "").replace(/^#/, "");
@@ -3382,7 +3383,7 @@ function setHash() {
 function readHash() {
   var h = (location.hash || "").replace(/^#/, ""), m;
   if ((m = /^k-([a-z0-9-]+)$/.exec(h))) { $("q").value = m[1].replace(/-/g, " "); return true; }
-  if ((m = /^m-(min|plan|pas|kom|eu|eco|rank|p30|chain|map|zot|qual|sdg|about|prio|krah|mat)$/.exec(h))) { MODE = m[1]; $("q").value = ""; return true; }
+  if ((m = /^m-(min|plan|pas|kom|eu|eco|rank|p30|chain|map|zot|qual|sdg|about|prio|krah|mat)(?:~([a-z0-9-]{1,70}))?$/.exec(h))) { MODE = m[1]; $("q").value = ""; DEEPCARD = m[2] || ""; return true; }
   return false;
 }
 function goMode(m) {
@@ -4187,19 +4188,22 @@ document.getElementById("hm").addEventListener("keydown", function (e) {
 });
 /* ---------- Ndarja: WhatsApp, Viber, Telegram, Facebook, X, email, kopjim ---------- */
 var SHARE_TAG = "Monitori i Planit: ku qytetari ndjek premtimet, paranë dhe rezultatet";
-function shareUrl() { return location.href.split("#")[0] + (MODE && MODE !== "home" ? "#m-" + MODE : ""); }
+function cardSlug(t) { return hslug(t).slice(0, 60).replace(/-+$/, ""); }
+function shareUrl(slug) { return location.href.split("#")[0] + (MODE && MODE !== "home" ? "#m-" + MODE + (slug ? "~" + slug : "") : ""); }
 function shClean(t) { return String(t || "").replace(/\s+/g, " ").trim(); }
 function shareInfo(el) {
-  var title = "", fig = "", sub = "";
+  var title = "", fig = "", sub = "", big = "", of = "", slug = "";
   if (el && el.classList && el.classList.contains("rkcard")) {
     var a = el.querySelector(".rkt"), b = el.querySelector(".rkbig"), c = el.querySelector(".rkp");
     title = shClean(a && a.textContent); fig = shClean(b && b.textContent); sub = shClean(c && c.textContent);
+    big = shClean(b && b.querySelector("b") && b.querySelector("b").textContent); of = shClean(b && b.querySelector("span") && b.querySelector("span").textContent);
+    slug = cardSlug(title);
   } else if (el && el.tagName === "DETAILS") {
     var sm = el.querySelector("summary"), ld = el.querySelector(".lead, p");
-    title = shClean(sm && sm.textContent); sub = shClean(ld && ld.textContent); if (sub.length > 220) sub = sub.slice(0, 217) + "…";
+    title = shClean(sm && sm.textContent); slug = cardSlug(title); sub = shClean(ld && ld.textContent); if (sub.length > 220) sub = sub.slice(0, 217) + "…";
   } else { title = shClean(document.title); }
-  var t = "📊 " + title + (fig ? ": " + fig : "") + (sub ? "\n" + sub : "") + "\n\n" + SHARE_TAG + "\n" + shareUrl();
-  return { title: title, text: t, url: shareUrl() };
+  var t = "📊 " + title + (fig ? ": " + fig : "") + (sub ? "\n" + sub : "") + "\n\n" + SHARE_TAG + "\n" + shareUrl(slug);
+  return { title: title, text: t.replace(shareUrl(slug), "").trim() + "\n" + shareUrl(slug), url: shareUrl(slug), big: big, of: of, sub: sub };
 }
 function shCopy(t, done) {
   var ok = function () { done("✓ U kopjua. Ngjite ku të duash."); };
@@ -4207,6 +4211,52 @@ function shCopy(t, done) {
     try { var ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); var r = document.execCommand("copy"); document.body.removeChild(ta); done(r ? "✓ U kopjua. Ngjite ku të duash." : "Kopjimi nuk u lejua"); } catch (e) { done("Kopjimi nuk u lejua"); }
   };
   try { navigator.clipboard.writeText(t).then(ok, old); } catch (e) { old(); }
+}
+function shWrap(ctx, t, x, y, w, lh, max) {
+  var words = t.split(" "), line = "", n = 0;
+  for (var k = 0; k < words.length; k++) {
+    var test = line ? line + " " + words[k] : words[k];
+    if (ctx.measureText(test).width > w && line) { if (++n >= max) { ctx.fillText(line + "…", x, y); return y + lh; } ctx.fillText(line, x, y); y += lh; line = words[k]; } else line = test;
+  }
+  if (line) { ctx.fillText(line, x, y); y += lh; }
+  return y;
+}
+function shImage(i, say) {
+  var W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H;
+  var x = c.getContext("2d"), F = "system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif";
+  var brand = (getComputedStyle(document.documentElement).getPropertyValue("--brand") || "").trim() || "#1c4fd7";
+  x.fillStyle = "#f3f6fc"; x.fillRect(0, 0, W, H);
+  x.fillStyle = brand; x.fillRect(0, 0, W, 150); x.fillStyle = "#ffd23f"; x.fillRect(0, 150, W, 12);
+  x.fillStyle = "#fff"; x.font = "800 52px " + F; x.textBaseline = "alphabetic"; x.fillText("Monitori i Planit", 60, 98);
+  x.fillStyle = "#fff"; x.fillRect(60, 220, W - 120, H - 400);
+  x.strokeStyle = "#dce5f2"; x.lineWidth = 3; x.strokeRect(60, 220, W - 120, H - 400);
+  x.fillStyle = "#13203d"; x.font = "800 66px " + F; var y = shWrap(x, i.title, 110, 330, W - 220, 80, 4);
+  if (i.sub) { x.fillStyle = "#586987"; x.font = "500 38px " + F; y = shWrap(x, i.sub, 110, y + 10, W - 220, 52, 3); }
+  if (i.big) {
+    var fs = 190, bw, avail = W - 220, by;
+    x.font = "800 " + fs + "px " + F;
+    while (fs > 64 && x.measureText(i.big).width > avail) { fs -= 6; x.font = "800 " + fs + "px " + F; }
+    bw = x.measureText(i.big).width; by = Math.max(y + 190, 780);
+    x.fillStyle = brand;
+    if (bw > avail) { by = shWrap(x, i.big, 110, Math.max(y + 100, 700), avail, fs + 14, 3); by -= fs + 14; bw = avail; }
+    else x.fillText(i.big, 110, by);
+    if (i.of) {
+      x.fillStyle = "#586987"; x.font = "600 48px " + F;
+      if (bw + 24 + 200 < avail) shWrap(x, i.of, 110 + bw + 24, by, avail - bw - 24, 56, 2); else shWrap(x, i.of, 110, by + 70, avail, 56, 2);
+    }
+  }
+  x.fillStyle = "#13203d"; x.font = "700 34px " + F; x.fillText("Ku qytetari ndjek premtimet, paranë dhe rezultatet", 60, H - 120);
+  x.fillStyle = "#586987"; x.font = "500 30px " + F; x.fillText(location.host ? location.host + location.pathname.replace(/index\.html$/, "") : "Monitori i Planit", 60, H - 70);
+  c.toBlob(function (blob) {
+    if (!blob) return say("Imazhi nuk u krijua");
+    var file = null; try { file = new File([blob], "monitori-i-planit.png", { type: "image/png" }); } catch (e) {}
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+      navigator.share({ files: [file], title: i.title, text: i.url }).catch(function () {});
+    } else {
+      var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "monitori-i-planit.png"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000); say("✓ Imazhi u ruajt. Dërgoje në WhatsApp, Instagram ose kudo.");
+    }
+  }, "image/png");
 }
 var shLast = null;
 function openShare(info, opener) {
@@ -4223,6 +4273,7 @@ function openShare(info, opener) {
   var h = "";
   if (navigator.share) h += '<button type="button" class="shopt" data-sa="native"><span class="shic" style="--ic:#1c4fd7">↗</span>Më shumë…</button>';
   opts.forEach(function (o) { h += '<a class="shopt" href="' + esc(o[3]) + '" target="_blank" rel="noopener"><span class="shic" style="--ic:' + o[2] + '">' + o[1] + '</span>' + o[0] + '</a>'; });
+  h += '<button type="button" class="shopt" data-sa="img"><span class="shic" style="--ic:#e8a600">🖼</span>Imazh</button>';
   h += '<button type="button" class="shopt" data-sa="copy"><span class="shic" style="--ic:#13203d">⧉</span>Kopjo tekstin</button>';
   h += '<button type="button" class="shopt" data-sa="link"><span class="shic" style="--ic:#13203d">🔗</span>Kopjo lidhjen</button>';
   $("shgrid").innerHTML = h;
@@ -4238,6 +4289,7 @@ function closeShare() { $("shsheet").hidden = true; if (shLast && shLast.focus) 
     var i = sh._info, say = function (x) { $("shmsg").textContent = x; };
     if (b.getAttribute("data-sa") === "copy") shCopy(i.text, say);
     else if (b.getAttribute("data-sa") === "link") shCopy(i.url, say);
+    else if (b.getAttribute("data-sa") === "img") shImage(i, say);
     else if (navigator.share) { navigator.share({ title: i.title, text: i.text.replace(i.url, "").trim(), url: i.url }).catch(function () {}); }
   });
   $("shx").addEventListener("click", closeShare);
@@ -4259,8 +4311,20 @@ function closeShare() { $("shsheet").hidden = true; if (shLast && shLast.focus) 
       body.insertAdjacentHTML("afterbegin", '<div class="shpg"><button type="button" class="shr-mini shr-open">↗ Ndaje</button></div>');
     });
   }
-  new MutationObserver(function () { if (!pend) { pend = true; (window.requestAnimationFrame || setTimeout)(addBtns); } }).observe(document.querySelector("main"), { childList: true, subtree: true });
-  addBtns();
+  function goDeep() {
+    if (!DEEPCARD) return;
+    var hit = null;
+    Array.prototype.forEach.call(document.querySelectorAll(".rkcard, details.acc"), function (c) {
+      if (hit) return; var t = c.classList.contains("rkcard") ? c.querySelector(".rkt") : c.querySelector("summary");
+      if (t && cardSlug(shClean(t.textContent)) === DEEPCARD) hit = c;
+    });
+    if (!hit) return; DEEPCARD = "";
+    if (hit.tagName === "DETAILS") hit.open = true; else hit.classList.add("hit");
+    setTimeout(function () { hit.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); }, 150);
+    if (hit.classList.contains("rkcard")) setTimeout(function () { hit.classList.remove("hit"); }, 4500);
+  }
+  new MutationObserver(function () { goDeep(); if (!pend) { pend = true; (window.requestAnimationFrame || setTimeout)(addBtns); } }).observe(document.querySelector("main"), { childList: true, subtree: true });
+  addBtns(); goDeep();
 })();
 /* ---------- Korrigjimet ---------- */
 var CORR_EMAIL = "";   // shto adresën e kontaktit kur të vendoset
