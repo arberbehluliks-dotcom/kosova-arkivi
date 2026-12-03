@@ -3,6 +3,15 @@
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mirënjohje për veteranet e UÇK-së dhe gazetaret e luftës në nderim të festave të Nëntorit  Në nderim të festave të Nëntorit, Kryetari i Komunës z.Sami Lushtaku ka ndarë mirënjohje në shenjë respekti d",
+   "url": "https://skenderaj.rks-gov.net/news/mirenjohje-per-veteranet-e-uck-se-dhe-gazetaret-e-luftes-ne-nderim-te-festave-te-nentorit/",
+   "data": "2026-12-27"
+  },
+  {
    "id": "k-gjakove",
    "emri": "Komuna e Gjakovë",
    "lloji": "komune",
@@ -93,6 +102,60 @@
    "data": "2026-12-02"
   },
   {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Deputy Minister Agon Batusha participated today in Skopje in the Kosovo–North Macedonia Cross-Border Cooperation Forum  The Deputy Minister of Local Government Administration, Agon Batusha, participat",
+   "url": "https://mapl.rks-gov.net/en/news/deputy-minister-agon-batusha-participated-today-in-skopje-in-the-kosovo-north-macedonia-cross-border-cooperation-forum/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Ministri Maqedonci realizon vizitë zyrtare në Ministrinë e Mbrojtjes së Republikës së Shqipërisë  Ministri i Mbrojtjes, Ejup Maqedonci, sot zhvilloi vizitë zyrtare në Ministrinë e Mbrojtjes së Republi",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-realizon-vizite-zyrtare-ne-ministrine-e-mbrojtjes-se-republikes-se-shqiperise/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënshkruhet kontratë për drejtorin e ri të QKMF-së ‘ Dr. Shpëtim Robaj’,në Malishevë  Nënshkruhet kontratë për drejtorin e ri të QKMF-së ‘ Dr. Shpëtim Robaj’,në Malishevë Sot, në Komunën e Malishevës,",
+   "url": "https://malisheve.rks-gov.net/news/nenshkruhet-kontrate-per-drejtorin-e-ri-te-qkmf-se-dr-shpetim-robajne-malisheve/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nisin provat për shfaqjen e re teatrale “Hajnat”  Teatri i Qytetit “Muharrem Qena” në Mitrovicë ka nisur përgatitjet për realizimin e shfaqjes së re teatrale “Hajnat”, me tekst...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/nisin-provat-per-shfaqjen-e-re-teatrale-hajnat/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U MBAJT MBLEDHJA E KATËRT E KOMITETIT PËR PERSONA TË MOSHËS SË TRETË  Sot u mbajt mbledhja e katërt e Komitetit për Persona të Moshës së Tretë, gjatë së cilës u diskutuan çështje...",
+   "url": "https://peja.rks-gov.net/news/u-mbajt-mbledhja-e-katert-e-komitetit-per-persona-te-moshes-se-trete/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt konsultim publik për tri projekt-dokumente në Komunën e Prizrenit  Në sallën e mbledhjeve të Kuvendit Komunal të Prizrenit (Shtëpia e Bardhë), u mbajt konsultim publik për tri projekt-dokument",
+   "url": "https://prizren.rks-gov.net/news/u-mbajt-konsultim-publik-per-tri-projekt-dokumente-ne-komunen-e-prizrenit/",
+   "data": "2026-12-02"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
@@ -147,6 +210,429 @@
    "data": "2026-12-01"
   },
   {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Inaugurisan novi most preko reke Ibar u Mitrovici, koji povezuje sela Gušavce i Žabar  Mitrovica, 1. decembar 2026. Premijer Republike Kosovo, Albin Kurti, zajedno sa ministrom infrastrukture i saobra",
+   "url": "https://kryeministri.rks-gov.net/sr/news/perurohet-ura-e-re-mbi-lumin-iber-ne-mitrovice-qe-lidh-fshatrat-gushac-dhe-zhabar/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Izjava premijera Kurtija nakon što je predsednica Široka Pulja imenovala general-potpukovnika Envera Cikaćija za novog komandanta KBS-a  Priština, 1. decembar 2026. Od danas je novi komandant Kosovski",
+   "url": "https://kryeministri.rks-gov.net/sr/news/deklarimi-i-kryeministrit-kurti-pasi-presidentja-shiroka-pula-emeroi-gjenerallejtenant-enver-cikaqin-komandant-te-ri-te-fsk-se/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Inaugurisana nova zgrada opštine Štimlje  Štimlje, 1. decembar 2026. Premijer Republike Kosovo, Albin Kurti, zajedno sa predsednikom opštine Štimlje, Qemajlom Aliuom, ministrom unutrašnjih poslova, Xh",
+   "url": "https://kryeministri.rks-gov.net/sr/news/perurohet-objekti-i-ri-i-komunes-se-shtimes/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Minister Krasniqi met with representatives of the Open Government Partnership (OGP), Sandra Pernar and Peter Varga  Minister Elbert Krasniqi met with representatives of the Open Government Partnership",
+   "url": "https://mapl.rks-gov.net/en/news/minister-krasniqi-met-with-representatives-of-the-open-government-partnership-ogp-sandra-pernar-and-peter-varga/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "New KSF Commander Appointed, Lieutenant General Enver Cikaqi  Upon the proposal of the Minister of Defence, Ejup Maqedonci, and the recommendation of the Prime Minister of the Republic...",
+   "url": "https://mod.rks-gov.net/en/news/emerohet-komandanti-i-ri-i-fsk-se-gjenerallejtenant-enver-cikaqi/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në kuadër të 16 Ditëve të Aktivizmit, Grupi i Grave viziton strehimoren “Shtëpia Ime”  Grupi i Grave i Kuvendit Komunal ka zhvilluar sot një takim me përfaqësueset e strehimores “Shtëpia Ime”, në kuad",
+   "url": "https://ferizaj.rks-gov.net/news/ne-kuader-te-16-diteve-te-aktivizmit-grupi-i-grave-viziton-strehimoren-shtepia-ime/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt prezantimi dhe diskutimi “Gratë, Puna dhe Stabiliteti Ekonomik” në Ferizaj  Sot, në Qendrën Rinore në Ferizaj, u mbajt prezantimi dhe diskutimi me temën “Gratë, Puna dhe Stabiliteti Ekonomik”,",
+   "url": "https://ferizaj.rks-gov.net/news/u-mbajt-prezantimi-dhe-diskutimi-grate-puna-dhe-stabiliteti-ekonomik-ne-ferizaj/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nisin rrënimet e tarracave ilegale në Fushë Kosovë  Pas paralajmërimeve të bëra nga Drejtoria e Inspektoratit, kanë filluar rrënimet e ndërtimeve dhe strukturave të vendosura pa leje në...",
+   "url": "https://fushekosove.rks-gov.net/news/nisin-rrenimet-e-tarracave-ilegale-ne-fushe-kosove/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nisin punimet për renovimin e Varrezave të Martirëve në Fushë Kosovë  Kanë nisur punimet për renovimin e Varrezave të Martirëve në Fushë Kosovë, projekt ky i përbashkët nga Agjencia për Memoriale,...",
+   "url": "https://fushekosove.rks-gov.net/news/nisin-punimet-per-renovimin-e-varrezave-te-martireve-ne-fushe-kosove/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vazhdon mirëmbajtja e rrugëve pas reshjeve të borës  Pas reshjeve të borës gjatë fundjavës që lamë pas, Drejtoria e Shërbimeve Publike ka ndërmarrë të gjitha masat e nevojshme...",
+   "url": "https://fushekosove.rks-gov.net/news/vazhdon-mirembajtja-e-rrugeve-pas-reshjeve-te-bores/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "📢 NJOFTIM – ORARI I KUJDESTARISË SË BARNATOREVE  Të nderuar qytetarë, Komuna e Lipjanit ju njofton se është përcaktuar orari i kujdestarisë së barnatoreve për muajin dhjetor 2026...",
+   "url": "https://lipjan.rks-gov.net/news/%f0%9f%93%a2-njoftim-orari-i-kujdestarise-se-barnatoreve/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e -VIII- (tetë) e rregullt e Kuvendit të Komunës së Malishevës për vitin 2026  Në këtë mbledhje të cilën e udhëhoqi, kryesuesi Fatmir Ademaj, pas diskutimit për çështje jashtë rendit ",
+   "url": "https://malisheve.rks-gov.net/news/u-mbajt-mbledhja-e-viii-tete-e-rregullt-e-kuvendit-te-komunes-se-malisheves-per-vitin-2026/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Shfaqja “Tomi & Xheri 3” mirëpritet në Preshevë dhe Bujanoc  Teatri i Mitrovicës “Muharrem Qena”, në bashkëpunim me Këshillin Kombëtar Shqiptar, ka realizuar shfaqjen për fëmijë “Tomi & Xheri 3”,...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/shfaqja-tomi-xheri-3-mirepritet-ne-presheve-dhe-bujanoc/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "THIRRJE PUBLIKE  Komuna e Pejës hap thirrjen publike për mbështetjen e fermerëve për kultivimin e mjedrës për vitin 2027 Drejtoria për Bujqësi,...",
+   "url": "https://peja.rks-gov.net/news/thirrje-publike-11/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM – TAKIMI PUBLIK ME QYTETARË  Ju njoftojmë se të martën, më 22 dhjetor 2026, duke filluar nga ora 12:00, në Sallën e Kuvendit Komunal të...",
+   "url": "https://peja.rks-gov.net/news/njoftim-takimi-publik-me-qytetare-4/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NË PEJË ZBULOHET SHTATORJA E SAK FAZLISË – BAJRAKTARIT TË RUGOVËS  Në kuadër të aktiviteteve për shënimin e 28 Nëntorit – Ditës së Flamurit, në Pejë u zbulua shtatorja e Sak...",
+   "url": "https://peja.rks-gov.net/news/ne-peje-zbulohet-shtatorja-e-sak-fazlise-bajraktarit-te-rugoves/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "MBAHET AKADEMIA PËRKUJTIMORE KUSHTUAR SAK FAZLISË – BAJRAKTARIT TË RUGOVËS  Nën patronatin e Kryetarit të Komunës së Pejës,z.Gazmend Muhaxheri, më 28 Nëntor 2026, në Kinoteatrin “Jusuf Gërvalla” në Pe",
+   "url": "https://peja.rks-gov.net/news/mbahet-akademia-perkujtimore-kushtuar-sak-fazlise-bajraktarit-te-rugoves/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "PEJA SHËNON 28 NËNTORIN ME CEREMONINË SOLEMNE TË NGRITJES SË FLAMURIT  Sot në Pejë u mbajt ceremonia solemne e ngritjes së Flamurit Kombëtar, me rastin e 28 Nëntorit – Ditës së...",
+   "url": "https://peja.rks-gov.net/news/peja-shenon-28-nentorin-me-ceremonine-solemne-te-ngritjes-se-flamurit/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e radhës e Kuvendit Komunal të Komunës së Skenderajt për muajin nëntor  Sot u mbajt mbledhja e radhës e Kuvendit Komunal të Skenderajt për muajin nëntor, e udhëhequr nga kryesuesja e ",
+   "url": "https://skenderaj.rks-gov.net/news/u-mbajt-mbledhja-e-radhes-e-kuvendit-komunal-te-komunes-se-skenderajt-per-muajin-nentor/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Svečano otvorena dva renovirana odeljenja prizrenske bolnice  Prizren, 30. novembar 2026. Premijer Republike Kosovo, Albin Kurti, zajedno sa ministrom Zdravlja, Arben Vitia, predsedavajućim Upravnog o",
+   "url": "https://kryeministri.rks-gov.net/sr/news/perurohen-dy-reparte-te-transformuara-te-spitalit-te-prizrenit/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila meets with Senator Marta de Cidrac in Paris; discussion on the deepening of Kosovo–France cooperation  The Minister of Industry, Entrepreneurship, Trade, and Innovation, Mimoza Ku",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-meets-with-senator-marta-de-cidrac-in-paris-discussion-on-the-deepening-of-kosovo-france-cooperation/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila presented economic reforms and opportunities for Kosovo–France cooperation to the French Senate  During the forum \"Towards European Integration: Supporting Businesses and Economic",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-presented-economic-reforms-and-opportunities-for-kosovo-france-cooperation-to-the-french-senate/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kuvendi i Komunës së Hanit të Elezit mban mbledhjen e njëmbëdhjetë të rregullt për vitin 2026.  Kuvendi i Komunës së Hanit të Elezit mban mbledhjen e njëmbëdhjetë të rregullt për vitin 2026. Kuvendi p",
+   "url": "https://haniielezit.rks-gov.net/news/kuvendi-i-komunes-se-hanit-te-elezit-mban-mbledhjen-e-njembedhjete-te-rregullt-per-vitin-2026/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në shënim të 28 Nëntorit – Ditës së Flamurit Kombëtar,  Në shënim të 28 Nëntorit - Ditës së Flamurit Kombëtar, së bashku me përfaqësuesit e OVL-UÇK-së, stafin komunal, familjarët e...",
+   "url": "https://haniielezit.rks-gov.net/news/ne-shenim-te-28-nentorit-dites-se-flamurit-kombetar/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në shënimin e 114-vjetorit të Pavarësisë së Shqipërisë dhe Ditës së Flamurit Kombëtar  Sot, në shënimin e 114-vjetorit të Pavarësisë së Shqipërisë dhe Ditës së Flamurit Kombëtar, në Hanin e Elezit org",
+   "url": "https://haniielezit.rks-gov.net/news/ne-shenimin-e-114-vjetorit-te-pavaresise-se-shqiperise-dhe-dites-se-flamurit-kombetar/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Sot, shënuam fillimin e fushatës “16 Ditët e Aktivizmit kundër Dhunës me Bazë Gjinore”  Sot, shënuam fillimin e fushatës “16 Ditët e Aktivizmit kundër Dhunës me Bazë Gjinore”, e cila nis më 25 nëntor,",
+   "url": "https://haniielezit.rks-gov.net/news/sot-shenuam-fillimin-e-fushates-16-ditet-e-aktivizmit-kunder-dhunes-me-baze-gjinore/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "MARRËVESHJE BASHKËPUNIMI ME AKADEMINË DUKAGJINI  Sot, u bë nënshkrimi i marrëveshjes mes Komunës së Hanit të Elezit, përkatësisht Drejtorisë Komunale të Arsimit dhe Akademisë Dukagjini,...",
+   "url": "https://haniielezit.rks-gov.net/news/marreveshje-bashkepunimi-me-akademine-dukagjini/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja e tetë e rregullt e Kuvendit të Komunës do të mbahet më   Mbledhja e -VIII- (tetë) e rregullt e Kuvendit të Komunës së Malishevës për vitin 2026, do të mbahet me datë:...",
+   "url": "https://malisheve.rks-gov.net/news/mbledhja-e-tete-e-rregullt-e-kuvendit-te-komunes-do-te-mbahet-me-30-11-2026/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti primio je novoizabrane članove Albanskog nacionalnog saveta u cilju formalizacije sporazuma o zajedničkom upravljanju ovom institucijom  Priština, 29. novembar 2026. Sinoć, na Dan naci",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-priti-anetaret-e-sapozgjedhur-te-keshillit-kombetar-shqiptar-per-formalizimin-e-marreveshjes-per-drejtimin-e-perbashket-te-ketij-institucioni/",
+   "data": "2026-11-29"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Ministri Maqedonci dekoron me medalje komandantin e FSK-së, Bashkim Jashari  Në kuadër të aktiviteteve për shënimin e Ditës së Forcës, ministri i Mbrojtjes, Ejup Maqedonci, i ndau Komandantit të Forcë",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-ndan-medalje-komandantit-te-forces-se-sigurise-se-kosoves-bashkim-jashari/",
+   "data": "2026-11-29"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Ministar Maqedonci dodeljuje orden komandantu KBS-a Bashkim Jashari  U okviru aktivnosti povodom obeležavanja Dana Snage, ministar odbrane Ejup Maqedonci dodelio je medalju „Za IstaknutuSslužbu” koman",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-mori-pjese-ne-konferencen-sfidat-e-sigurise-se-informacionit-ne-realitetin-e-tik-ut/",
+   "data": "2026-11-29"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Pavarësisht reshjeve të dendura të borës, rrugët e Ferizajt mbeten të kalueshme  Pavarësisht reshjeve të dendura dhe të vazhdueshme të borës, rrugët në qytetin e Ferizajt dhe në fshatrat përreth mbete",
+   "url": "https://ferizaj.rks-gov.net/news/pavaresisht-reshjeve-te-dendura-te-bores-rruget-e-ferizajt-mbeten-te-kalueshme/",
+   "data": "2026-11-29"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti posetio izložbu „Masnesër“/”Prekosutra”  Priština, 28. novembar 2026. Premijer Republike Kosovo, Albin Kurti, posetio je izložbu „Masnesër““/”Prekosutra” umetnika Taulanta Qerkinija – T",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-vizitoi-ekspoziten-masneser/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti odao počast u Memorijalnom kompleksu „Adem Jashari“ u Prekazu  Prekaz, Skënderaj, 28. novembar 2026. Premijer Republike Kosovo, Albin Kurti, nakon povratka iz Valone, gde je učestvovao ",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-beri-homazhe-ne-kompleksin-memorial-adem-jashari-ne-prekaz/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti učestvovao je na ceremoniji podizanja nacionalne zastave u Valoni, povodom 114. godišnjice nezavisnosti Albanije  Valona, 28. novembar 2026. Premijer Republike Kosovo, Albin Kurti, zaje",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-mori-pjese-ne-ceremonine-e-ngritjes-se-flamurit-kombetar-ne-vlore-me-rastin-e-114-vjetorit-te-pavaresise-se-shqiperise/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Deputy Minister Mehmeti visited diaspora businesses in Vienna  The Deputy Minister of Industry, Entrepreneurship, Trade, and Innovation, Jeton Mehmeti, visited businesses in Vienna owned by compatriot",
+   "url": "https://minti.rks-gov.net/en/news/deputy-minister-mehmeti-visited-diaspora-businesses-in-vienna/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari i Komunës së Lipjanit z. Imri Ahmeti, uron qytetarët dhe të gjithë shqiptarët kudo që ndodhen, me rastin e 28 Nëntorit, Ditës së Flamurit, duke theksuar se kjo ditë përfaqëson krenarinë, kujt",
+   "url": "https://lipjan.rks-gov.net/news/kryetari-i-komunes-se-lipjanit-z-imri-ahmeti-uron-qytetaret-dhe-te-gjithe-shqiptaret-kudo-qe-ndodhen-me-rastin-e-28-nentorit-dites-se-flamurit-duke-theksuar-se-kjo-dite-perfaqeson-krenarine-kujt/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Ahmeti vizitoi Panairin e Produkteve Tradicionale dhe Artizanale  Në kuadër të shënimit të 28 Nëntorit, Ditës së Flamurit, sot në Sheshin “Adem Jashari” në Lipjan u hap Panairi...",
+   "url": "https://lipjan.rks-gov.net/news/kryetari-ahmeti-vizitoi-panairin-e-produkteve-tradicionale-dhe-artizanale/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Ahmeti bën homazhe në nder të festës së 28 Nëntorit  Kryetari i Komunës së Lipjanit z. Imri Ahmeti, së bashku me bashkëpunëtorët, bëri homazhe dhe vendosi buqetë me lule pranë...",
+   "url": "https://lipjan.rks-gov.net/news/kryetari-ahmeti-ben-homazhe-ne-nder-te-festes-se-28-nentorit-2/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Sot u mbajt mbledhja komemorative për t’i dhënë lamtumirën doktorit nga Mitrovica, Adem Ademi  Nën patronatin e kryetarit të Komunës së Mitrovicës, Faton Peci, u mbajt mbledhje komemorative me rastin ",
+   "url": "https://mitroviceejugut.rks-gov.net/news/sot-u-mbajt-mbledhja-komemorative-per-ti-dhene-lamtumiren-doktorit-nga-mitrovica-adem-ademi/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në shënim të 28 Nëntorit, vizitohet Kulla e Isa Boletinit nga krerët e institucioneve shtetërore  Kryetari i Komunës, Faton Peci, së bashku me ministren e Drejtësisë, Donika Gërvalla, ministrin e Bujq",
+   "url": "https://mitroviceejugut.rks-gov.net/news/ne-shenim-te-28-nentorit-vizitohet-kulla-e-isa-boletinit-nga-kreret-e-institucioneve-shteterore/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "MITROVICA FESTOI 28 NËNTORIN ME NJË PROGRAM TË PASUR KULTUROR E ARTISTIK  Komuna e Mitrovicës shënoi 28 Nëntorin, Ditën e Flamurit dhe të Pavarësisë së Shqipërisë, me një program të pasur festiv,...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/mitrovica-festoi-28-nentorin-me-nje-program-te-pasur-kulturor-e-artistik/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Promovohet libri me poezi “Net Pellazgjike” i autorit Mehmet Breznica  Sot, në Teatrin e Qytetit “Avdush Hasani”, u mbajt promovimi i librit me poezi “Net Pellazgjike”, të autorit Mehmet Breznica....",
+   "url": "https://podujeve.rks-gov.net/news/promovohet-libri-me-poezi-net-pellazgjike-i-autorit-mehmet-breznica/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në shënim të 28 Nëntorit u bënë homazhe në Kompleksin Memorial të Dëshmorëve në Penuhë  Kryetari i Komunës, Shpejtim Bulliqi, bashkë me nënkryetarin Fahri Restelica dhe bashkëpunëtorë të tjerë, bënë h",
+   "url": "https://podujeve.rks-gov.net/news/ne-shenim-te-28-nentorit-u-bene-homazhe-ne-kompleksin-memorial-te-deshmoreve-ne-penuhe/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nata finale e “Rapsodisë Shqiptare” në Skenderaj  Në një atmosferë të veçantë festive, me emocione, traditë dhe krenari kombëtare, u mbajt nata finale e Festivalit Folklorik Gjithëkombëtar...",
+   "url": "https://skenderaj.rks-gov.net/news/nata-finale-e-rapsodise-shqiptare-ne-skenderaj/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Maratona e Nëntorit “Jo në emrin tim” bashkon sportin dhe atdhedashurinë në Skenderaj  Me shumë energji, vullnet dhe frymë patriotizmi, në Skenderaj u zhvillua Maratona Vrapimi i Nëntorit me moton “Jo",
+   "url": "https://skenderaj.rks-gov.net/news/maratona-e-nentorit-jo-ne-emrin-tim-bashkon-sportin-dhe-atdhedashurine-ne-skenderaj/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "28 Nëntori në Skenderaj: Homazhe në nderim të dëshmorëve dhe sakrificës për liri  Në kuadër të shënimit të 28 Nëntorit, Ditës së Flamurit, sot u bënë homazhe në Kompleksin Memorial të Dëshmorëve në...",
+   "url": "https://skenderaj.rks-gov.net/news/28-nentori-ne-skenderaj-homazhe-ne-nderim-te-deshmoreve-dhe-sakrifices-per-liri/",
+   "data": "2026-11-28"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
@@ -174,12 +660,624 @@
    "data": "2026-11-27"
   },
   {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti prisustvovao je prijemu povodom Dana Snaga, koji je organizovala Ambasada Republike Kosovo u Tirani  Tirana, 27. novembar 2026. Premijer Republike Kosovo, Albin Kurti, večeras je prisus",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-mori-pjese-ne-pritjen-per-nder-te-dites-se-forces-organizuar-nga-ambasada-e-kosoves-ne-tirane/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Govor premijera Kurtija na Samitu lidera u okviru Plana rasta u Tirani  Tirana, 27. novembar 2026. godine Poštovani premijeru Rama,Poštovana komesarko Kos,Poštovane kolege iz regiona i predstavnici re",
+   "url": "https://kryeministri.rks-gov.net/sr/news/fjala-e-plote-e-kryeministrit-kurti-ne-samitin-e-lidereve-ne-kuader-te-planit-te-rritjes-ne-tirane/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti otputovao u Tiranu, učestvuje na Samitu o Planu rasta  Priština, 27. novembar 2026. Premijer Republike Kosovo, Albin Kurti, otputovao je u glavni grad Republike Albanije, gde će učestvo",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-udhetoi-drejt-tiranes-merr-pjese-ne-samitin-e-planit-te-rritjes/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "MIETI strengthens market supervision during Black Friday – seven monitoring teams deployed across Kosovo  The Ministry of Industry, Entrepreneurship, Trade, and Innovation (MIETI) informs all consumer",
+   "url": "https://minti.rks-gov.net/en/news/mieti-strengthens-market-supervision-during-black-friday-seven-monitoring-teams-deployed-across-kosovo/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila visited the company Agroelita in Klina  The Minister of Industry, Entrepreneurship, Trade, and Innovation, Mimoza Kusari-Lila, visited the company Agroelita L.L.C. in Klina. The M",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-visited-the-company-agroelita-in-klina/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila at the opening of Kosovo Business Week 2026: Supporting domestic production is important for economic development  The Minister of Industry, Entrepreneurship, Trade, and Innovatio",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-at-the-opening-of-kosovo-business-week-2026-supporting-domestic-production-is-important-for-economic-development/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në kuadër të festave të Nëntorit nënkryetari z. Sami Cacaj së bashku me kolegë bashkëpunëtorë invalidë dhe veteranë të luftës morën pjesë në aktivitetet përkujtimore dhe homazhet e organizuara në nder",
+   "url": "https://decan.rks-gov.net/news/ne-kuader-te-festave-te-nentorit-nenkryetari-z-sami-cacaj-se-bashku-me-kolege-bashkepunetore-invalide-dhe-veterane-te-luftes-moren-pjese-ne-aktivitetet-perkujtimore-dhe-homazhet-e-organizuara-ne-nde/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U MBAJT MBLEDHJA E VIII-TË E RREGULLT E KPF-së  Është mbajtur mbledhja e VIII-të e rregullt e Komitetit për Politikë dhe Financa (KPF) në Komunën e Deçanit, e udhëhequr...",
+   "url": "https://decan.rks-gov.net/news/u-mbajt-mbledhja-e-viii-te-e-rregullt-e-kpf-se/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "N J O F T I M PËR KONSULTIM P U B L I K  Duke u bazuar ne Ligjin Nr.03/L-040 për Vetëqeverisje Lokale, Statutit të Komunës së Drenasit (Gllogocit), 01 Nr.110-6904 dhe Nenit 19...",
+   "url": "https://gllogoc.rks-gov.net/news/n-j-o-f-t-i-m-per-konsultim-p-u-b-l-i-k-6/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Drenasit shënon 28 Nëntorin me homazhe në të gjitha vendvarrezat e dëshmorëve  Në nderim të 28 Nëntorit – Ditës së Flamurit, ditëlindjes së Komandantit Legjendar Adem Jashari dhe përvjetorit ",
+   "url": "https://gllogoc.rks-gov.net/news/komuna-e-drenasit-shenon-28-nentorin-me-homazhe-ne-te-gjitha-vendvarrezat-e-deshmoreve/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Siguria dhe pastërtia në Ferizaj në fokus të takimit me Policinë dhe Drejtorinë e Shërbimeve Publike  Me ftesë të komandantit të Stacionit Policor në Ferizaj, Ismet Dervishi, dhe drejtorit të Shërbime",
+   "url": "https://ferizaj.rks-gov.net/news/siguria-dhe-pastertia-ne-ferizaj-ne-fokus-te-takimit-me-policine-dhe-drejtorine-e-sherbimeve-publike/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "28 Nëntori shënohet me aktivitete festive në Komunën e Fushë Kosovës  Në atmosferë festive në Komunën e Fushë Kosovës u shënua 28 Nëntori, ku u mbajt manifestimi qendror festiv dhe solemn...",
+   "url": "https://fushekosove.rks-gov.net/news/28-nentori-shenohet-me-aktivitete-festive-ne-komunen-e-fushe-kosoves/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Investime të reja në sport  Komuna e Fushë Kosovës po investon në krijimin e katër fushave sportive, kësaj radhe në Vragoli, Miradi e Epërme, Henc...",
+   "url": "https://fushekosove.rks-gov.net/news/investime-te-reja-ne-sport/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM  Drejtoria e Shërbimeve Publike (DSHP) njofton qytetarët se do të realizohen punime për sanimin dhe rregullimin e rrugëve dhe trotuareve...",
+   "url": "https://haniielezit.rks-gov.net/news/njoftim-75/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "PËRMBYLLJA E PROJEKTIT NDËRKUFITAR  A Smart System for Early Floods Detection and Waste Monitoring in the Lepenec River Basin” Sot shënuam përmbylljen e projektit,...",
+   "url": "https://haniielezit.rks-gov.net/news/permbyllja-e-projektit-nderkufitar/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KKSB-ja mban mbledhjen e katërt të radhës  Këshilli Komunal për Siguri në Bashkësi (KKSB) i Komunës së Kamenicës mbajti mbledhjen e katërt të radhës, ku u diskutua...",
+   "url": "https://kamenice.rks-gov.net/news/kksb-ja-mban-mbledhjen-e-katert-te-radhes/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Filmi “Era” u shfaq në Kamenicë si pjesë e agjendës së 28 Nëntorit  Në kuadër të aktiviteteve të agjendës së 28 Nëntorit, në Shtëpinë e Kulturës në Kamenicë u shfaq filmi “Era”, me...",
+   "url": "https://kamenice.rks-gov.net/news/filmi-era-u-shfaq-ne-kamenice-si-pjese-e-agjendes-se-28-nentorit/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kamenica nis hartimin e projektit për restaurimin e lumit të qytetit, përmes zgjidhjeve të bazuara në natyrë  Komuna e Kamenicës po ndërmerr një hap të rëndësishëm drejt restaurimit të lumit “Përdredh",
+   "url": "https://kamenice.rks-gov.net/news/kamenica-nis-hartimin-e-projektit-per-restaurimin-e-lumit-te-qytetit-permes-zgjidhjeve-te-bazuara-ne-natyre/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt seanca e X-të e rregullt e Kuvendit të Komunës së Klinës  Kuvendi i Komunës së Klinës ka mbajtur sot seancën e X-të të rregullt, të udhëhequr nga kryesuesi Enver Berisha. Në...",
+   "url": "https://kline.rks-gov.net/news/u-mbajt-seanca-e-x-te-e-rregullt-e-kuvendit-te-komunes-se-klines/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-kllokot",
+   "emri": "Komuna e Kllokot",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ministria e Digjitalizimit dhe Administratës Publike / Ministarstvo za digitalizaciju i javnu upravu /Ministry of Digitalization and Public Administration Të nderuar/a zyrtarë të administratës publike",
+   "url": "https://kllokot.rks-gov.net/news/ministria-e-digjitalizimit-dhe-administrates-publike-ministarstvo-za-digitalizaciju-i-javnu-upravu-ministry-of-digitalization-and-public-administration-te-nderuar-a-zyrtare-te-administrates-publike/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Palestra Sportive në Lipjan zyrtarisht mban emrin “Tre Dëshmorët e Kleçkës”  Në nderim të tre dëshmorëve të Kleçkës, Ramiz Shalës, Sadik Shalës dhe Haxhi Kleçkës, sot Kryetari i Komunës së Lipjanit...",
+   "url": "https://lipjan.rks-gov.net/news/palestra-sportive-ne-lipjan-zyrtarisht-mban-emrin-tre-deshmoret-e-kleckes/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ora letrare në shënim të 114-vjetorit të Pavarësisë së Shqipërisë  Nën patronatin e Kryetarit të Komunës së Lipjanit z. Imri Ahmeti, sot në Bibliotekën e Qytetit u mbajt orë letrare...",
+   "url": "https://lipjan.rks-gov.net/news/ora-letrare-ne-shenim-te-114-vjetorit-te-pavaresise-se-shqiperise/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Ahmeti nënshkruan kontratat me 37 përfitues të granteve në kuadër të projektit me organizatën Help  Kryetari i Komunës së Lipjanit z. Imri Ahmeti, sot ka nënshkruar kontratat me 37 përfitues ",
+   "url": "https://lipjan.rks-gov.net/news/kryetari-ahmeti-nenshkruan-kontratat-me-37-perfitues-te-granteve-ne-kuader-te-projektit-me-organizaten-help/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Sot pensionohet Jakup Shurdhaj projektues nga Drejtoria e Urbanizmit në Komunën e Malishevës  Me një ceremoni solemne dhe emocionuese, me rastin e pensionimit të Jakup Shurdhajt, u vlerësua kontributi",
+   "url": "https://malisheve.rks-gov.net/news/sot-pensionohet-jakup-shurdhaj-projektues-nga-drejtoria-e-urbanizmit-ne-komunen-e-malisheves/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Malishevës shënon 28 Nëntorin me aktivitete solemne dhe homazhe  Nën përkujdesjen e kryetarit të Komunës së Malishevës, Ekrem Kastrati, sot janë zhvilluar një sërë aktivitetesh për nder të Fe",
+   "url": "https://malisheve.rks-gov.net/news/komuna-e-malisheves-shenon-28-nentorin-me-aktivitete-solemne-dhe-homazhe/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Zyrtarizohet binjakëzimi ndërmjet Komunës së Mitrovicës dhe Bashkisë së Vlorës  “Unë jam mirë kur asht mirë Shqipnia!” Sot, Kryetari i Mitrovicës, Faton Peci, ka bërë të ditur se në kuadër...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/zyrtarizohet-binjakezimi-ndermjet-komunes-se-mitrovices-dhe-bashkise-se-vlores/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për mbledhje komemorative  Me rastin e gjetjes dhe identifikimit të trupit të kirurgut Dr. Adem Ademi pas 27 vjetësh, njëri nga të zhdukurit...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/njoftim-per-mbledhje-komemorative-3/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbahet mbledhja e pestë e Këshillit Komunal për Siguri në Bashkësi (KKSB)  Sot, në sallën e Kuvendit të Komunës së Obiliqit, u mbajt mbledhja e pestë e Këshillit Komunal për Siguri në...",
+   "url": "https://obiliq.rks-gov.net/news/mbahet-mbledhja-e-peste-e-keshillit-komunal-per-siguri-ne-bashkesi-kksb/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KUVENDI I KOMUNËS SË PEJËS MBAJTI MBLEDHJEN E XI-TË TË RREGULLT PËR VITIN 2026  Në sallën e Kuvendit të Komunës së Pejës u mbajt mbledhja e IX-të e rregullt për vitin 2026. Mbledhjen e...",
+   "url": "https://peja.rks-gov.net/news/kuvendi-i-komunes-se-pejes-mbajti-mbledhjen-e-xi-te-te-rregullt-per-vitin-2026/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KOMUNA E PEJËS DHE SYRI I VIZIONIT NËNSHKRUAJNË MARRËVESHJE PARTNERITETI PËR FUQIZIMIN E GRAVE DHE PERSONAVE ME AFTËSI TË KUFIZUARA NË BUJQËSI  Komuna e Pejës dhe organizata Syri i Vizionit kanë nënsh",
+   "url": "https://peja.rks-gov.net/news/komuna-e-pejes-dhe-syri-i-vizionit-nenshkruajne-marreveshje-partneriteti-per-fuqizimin-e-grave-dhe-personave-me-aftesi-te-kufizuara-ne-bujqesi/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KRYETARI MUHAXHERI PRITI NË TAKIM NJOFTUES DREJTORIN ALIJA DHE KOMANDANTIN SYLA  Kryetari i Komunës së Pejës, z.Gazmend Muhaxheri priti në takim njoftues Drejtorin e Drejtorisë Rajonale të Policisë në",
+   "url": "https://peja.rks-gov.net/news/kryetari-muhaxheri-priti-ne-takim-njoftues-drejtorin-alija-dhe-komandantin-syla/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në Galerinë e Arteve në Podujevë u hap ekspozita personale përkujtimore – Bajrush Behrami  Në kuadër të aktiviteteve të organizuara për nder të Festës së Flamurit, në Galerinë e Arteve në Podujevë u h",
+   "url": "https://podujeve.rks-gov.net/news/ne-galerine-e-arteve-ne-podujeve-u-hap-ekspozita-personale-perkujtimore-bajrush-behrami/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e radhës së Komitetit për Politikë dhe Financa  Komiteti për Politikë dhe Financa i Kuvendit të Komunës së Podujevës mbajti sot mbledhjen e radhës, të cilën e udhëhoqi...",
+   "url": "https://podujeve.rks-gov.net/news/u-mbajt-mbledhja-e-radhes-se-komitetit-per-politike-dhe-financa/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mes rrënjëve dhe botës” – bashkëbisedim me të rinjtë për identitetin kombëtar  Në kuadër të aktiviteteve për shënimin e 28 Nëntorit, Drejtoria për Kulturë, Rini dhe Sport organizoi sot në Teatrin e...",
+   "url": "https://podujeve.rks-gov.net/news/mes-rrenjeve-dhe-botes-bashkebisedim-me-te-rinjte-per-identitetin-kombetar/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nxënësit e shkollës “Shaban Shala” vizituan Komunën e Podujevës  Me rastin e festës së 28 Nëntorit, nënkryetari i Komunës së Podujevës, Fahri Restelica, priti sot nxënësit e Shkollës Fillore...",
+   "url": "https://podujeve.rks-gov.net/news/nxenesit-e-shkolles-shaban-shala-vizituan-komunen-e-podujeves/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM PËR HOMAZHE  Me rastin e 28 Nëntorit – Ditës së Flamurit Kombëtar, Komuna e Podujevës organizon homazhe të shtunën, më 28 nëntor,...",
+   "url": "https://podujeve.rks-gov.net/news/njoftim-per-homazhe/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vazhdon “Rapsodia Shqiptare” në Skenderaj, sonte u mbajt nata e dytë e festivalit  Sonte në Skenderaj është mbajtur nata e dytë e edicionit të 21-të të Festivalit Folklorik Gjithëkombëtar “Rapsodia Sh",
+   "url": "https://skenderaj.rks-gov.net/news/vazhdon-rapsodia-shqiptare-ne-skenderaj-sonte-u-mbajt-nata-e-dyte-e-festivalit/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Shkollat e Skenderajt shënojnë 28 Nëntorin me aktivitete kulturore dhe artistike  Në të gjitha shkollat e Komunës së Skenderajt janë organizuar aktivitete të ndryshme kulturore dhe artistike, kushtuar",
+   "url": "https://skenderaj.rks-gov.net/news/shkollat-e-skenderajt-shenojne-28-nentorin-me-aktivitete-kulturore-dhe-artistike/",
+   "data": "2026-11-27"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
    "ministria": "me",
    "titulli": "Kompania franceze AKUO Energy SAS shpallet fituese e ankandit të parë të energjisë nga era me kapacitet prej 98 MW",
    "url": "https://me.rks-gov.net/blog/kompania-franceze-akuo-energy-sas-shpallet-fituese-e-ankandit-te-pare-te-energjise-nga-era-me-kapacitet-prej-98-mw/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "14. sednica Vlade Republike Kosovo  Priština, 26. novembar 2026. Vlada Republike Kosovo održala je sinoć elektronsku sednicu na kojoj je: Usvojila odluku o izmeni i...",
+   "url": "https://kryeministri.rks-gov.net/sr/news/mbledhja-e-14-te-e-qeverise-se-republikes-se-kosoves/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila participated in Dutch Business Day in Prishtina: Focus aimed at economic cooperation and investments  The Minister of Industry, Entrepreneurship, Trade, and Innovation, Mimoza Kus",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-participated-in-dutch-business-day-in-prishtina-focus-aimed-at-economic-cooperation-and-investments/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila: The wood industry in Kosovo is a proof of the transformative power of entrepreneurship  The wood industry in Kosovo stands as a proof of the transformative power of entrepreneurs",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-the-wood-industry-in-kosovo-is-a-proof-of-the-transformative-power-of-entrepreneurship/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KFOR-i Italian realizoi një donacion për Shërbimin e Zjarrfikësve dhe Shpëtimit në mbështetje të forcimit të kapaciteteve dhe përmirësimit të kushteve të punës  Donacionin e pranoi komandanti i Zjarrf",
+   "url": "https://decan.rks-gov.net/news/kfor-i-italian-realizoi-nje-donacion-per-sherbimin-e-zjarrfikesve-dhe-shpetimit-ne-mbeshtetje-te-forcimit-te-kapaciteteve-dhe-permiresimit-te-kushteve-te-punes/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Turneu i volejbollit për femra, në nder të 28 nëntorit, bashkoi institucionet dhe shkollat e ferizajt  Për nder të festës së 28 Nëntorit – Ditës së Flamurit, sot në Ferizaj u mbajt turneu i volejbolli",
+   "url": "https://ferizaj.rks-gov.net/news/turneu-i-volejbollit-per-femra-ne-nder-te-28-nentorit-bashkoi-institucionet-dhe-shkollat-e-ferizajt/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komiteti për Komunitete e Kuvendit të Komunës së Hanit të Elezit mban mbledhjen e njëmbëdhjetë të rregullt për vitin 2026  Komiteti për rend të punës shqyrtoi; 1.Miratimi I procesverbalit nga mbledhja",
+   "url": "https://haniielezit.rks-gov.net/news/komiteti-per-komunitete-e-kuvendit-te-komunes-se-hanit-te-elezit-mban-mbledhjen-e-njembedhjete-te-rregullt-per-vitin-2026/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Largohen kontejnerët e mbeturinave nga Parku i Qytetit në Kamenicë  Drejtori i Drejtorisë për Shërbime Publike, Ambient, Inspektorat dhe Emergjenca, Zotrim Kastrati, ka njoftuar se Drejtoria ka ndërma",
+   "url": "https://kamenice.rks-gov.net/news/largohen-kontejneret-e-mbeturinave-nga-parku-i-qytetit-ne-kamenice/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "“Fëmijët për flamurin” – Shtëpia e Kulturës në Kamenicë mbushet me ngjyrat kuq e zi  Në kuadër të aktiviteteve kulturore për festat e nëntorit, në Shtëpinë e Kulturës në Kamenicë, dje është mbajtur ma",
+   "url": "https://kamenice.rks-gov.net/news/femijet-per-flamurin-shtepia-e-kultures-ne-kamenice-mbushet-me-ngjyrat-kuq-e-zi/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt edicioni i XI-të i ekspozitës tradicionale “Çmimi Art Klina”  Në kuadër të aktiviteteve për shënimin e 28 Nëntorit – Ditës së Flamurit, Komuna e Klinës, përkatësisht Drejtoria për Kulturë,...",
+   "url": "https://kline.rks-gov.net/news/u-mbajt-edicioni-i-xi-te-i-ekspozites-tradicionale-cmimi-art-klina/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Është mbajtur mbledhja e katërt e Këshillit Komunal për Siguri në Bashkësi në Klinë  Në sallën e mbledhjeve të Kuvendit të Komunës së Klinës u mbajt mbledhja e katërt e Këshillit Komunal për Siguri...",
+   "url": "https://kline.rks-gov.net/news/eshte-mbajtur-mbledhja-e-katert-e-keshillit-komunal-per-siguri-ne-bashkesi-ne-kline/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e 11-të me radhë e Kuvendit të Komunës së Lipjanit  Gjatë ditës së sotme, Kuvendi i Komunës së Lipjanit i udhëhequr nga Kryesuesi z. Daut Azemi, zhvilloi punimet e mbledhjes...",
+   "url": "https://lipjan.rks-gov.net/news/u-mbajt-mbledhja-e-11-te-me-radhe-e-kuvendit-te-komunes-se-lipjanit/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mamuşa, do të jetë njëra nga katër komunat pjesëmarrëse në Projektin për Restaurimin e Lumenjve  Komuna e Mamushës ka nënshkruar Memorandumin e Bashkëpunimit për restaurimin e lumenjve dhe zbatimin e ",
+   "url": "https://mamushe.rks-gov.net/news/mamusa-do-te-jete-njera-nga-kater-komunat-pjesemarrese-ne-projektin-per-restaurimin-e-lumenjve/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna mbështet 18 organizata joqeveritare (OJQ)  Kryetari i Komunës, Faton Peci, ka theksuar përkushtimin e Komunës për mbështetjen e shoqërisë civile në çdo projekt dhe iniciativa...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/komuna-mbeshtet-18-organizata-joqeveritare-ojq/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "DISKUTIM PUBLIK PËR PLANIN KOMUNAL TË SHËRBIMEVE SOCIALE DHE FAMILJARE 2027–2029  Sot, në Kuvendin e Komunës së Mitrovicës, u mbajt diskutimi publik për Draft-Planin Komunal për Shërbime Sociale dhe F",
+   "url": "https://mitroviceejugut.rks-gov.net/news/diskutim-publik-per-planin-komunal-te-sherbimeve-sociale-dhe-familjare-2027-2029/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ndriçohet objekti i Komunës së Mitrovicës në kuadër të fushatës “16 Ditët e Aktivizmit”  Në kuadër të fushatës ndërkombëtare “16 Ditët e Aktivizmit kundër Dhunës me Bazë Gjinore”, Grupi i Grave Asambl",
+   "url": "https://mitroviceejugut.rks-gov.net/news/ndricohet-objekti-i-komunes-se-mitrovices-ne-kuader-te-fushates-16-ditet-e-aktivizmit/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e Komitetit për Politikë dhe Financa  Sot, më 26 nëntor 2026, në sallën e Kuvendit të Komunës së Obiliqit, u mbajt mbledhja e Komitetit për Politikë...",
+   "url": "https://obiliq.rks-gov.net/news/u-mbajt-mbledhja-e-komitetit-per-politike-dhe-financa-4/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në Obiliq, nxënësit shënojnë Festën e 28 Nëntorit përmes dijes dhe njohjes së historisë kombëtare  Në kuadër të aktiviteteve të organizuara për nder të Festës së 28 Nëntorit, Drejtoria për Kulturë, Ri",
+   "url": "https://obiliq.rks-gov.net/news/ne-obiliq-nxenesit-shenojne-festen-e-28-nentorit-permes-dijes-dhe-njohjes-se-historise-kombetare/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "RËNDËSIA E TË MËSUARIT GJATË GJITHË JETËS DHE POLITIKAT LOKALE  Në Kuvendin Komunal të Pejës u mbajt një takim me temën “Benefitet e të mësuarit gjatë gjithë jetës dhe politikat...",
+   "url": "https://peja.rks-gov.net/news/rendesia-e-te-mesuarit-gjate-gjithe-jetes-dhe-politikat-lokale/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KRYETARI MUHAXHERI PRITI NË TAKIM DREJTORIN RAJONAL TË OSBE-SË NË PEJË, BARALE  Kryetari i Komunës së Pejës, z.Gazmend Muhaxheri me bashkëpunëtorë priti në takim drejtorin e Qendrës Rajonale të Mision",
+   "url": "https://peja.rks-gov.net/news/kryetari-muhaxheri-priti-ne-takim-drejtorin-rajonal-te-osbe-se-ne-peje-barale/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Përfundoi asfaltimi i rrugës Dumosh-Siboc në gjatësi prej 1.6 kilometrash  Në kuadër të investimeve për përmirësimin e infrastrukturës rrugore, Drejtoria e Planifikimit Urban dhe Mbrojtjes së Mjedisit",
+   "url": "https://podujeve.rks-gov.net/news/perfundoi-asfaltimi-i-rruges-dumosh-siboc-ne-gjatesi-prej-1-6-kilometrash/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt edicioni i pestë i Manifestimit letrar “Adem Demaçi”  Në Galerinë e Arteve në Podujevë u mbajt edicioni i pestë i Manifestimit letrar që mban emrin e veprimtarit të...",
+   "url": "https://podujeve.rks-gov.net/news/u-mbajt-edicioni-i-peste-i-manifestimit-letrar-adem-demaci/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për operatorët e transportit publik të linjave ndërurbane  Kryetari i Komunës së Podujevës, Shpejtim Bulliqi, fton të gjithë operatorët e transportit publik të linjave ndërurbane, që kanë pikë",
+   "url": "https://podujeve.rks-gov.net/news/njoftim-per-operatoret-e-transportit-publik-te-linjave-nderurbane/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Podujeva pjesë e aktivitetit “Community Safety Network – Local Solutions to Local Problems”  Nënkryetari i Komunës së Podujevës, Fahri Restelica, ka marrë pjesë në aktivitetin “Community Safety Networ",
+   "url": "https://podujeve.rks-gov.net/news/podujeva-pjese-e-aktivitetit-community-safety-network-local-solutions-to-local-problems/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM PËR SHTYRJEN E DEBATIT PUBLIK  Komuna e Podujevës njofton të gjithë qytetarët dhe palët e interesuara se, për shkak të ditës së pushimit për nder...",
+   "url": "https://podujeve.rks-gov.net/news/njoftim-per-shtyrjen-e-debatit-publik/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Lista preliminare e përfituesve për shfrytëzimin e shtëpizave të drurit për aktivitetin “Dimri Kulturor 2026”  Drejtoria e Turizmit dhe Zhvillimit Ekonomik ka publikuar listën preliminare të përfitues",
+   "url": "https://prizren.rks-gov.net/news/lista-preliminare-e-perfituesve-per-shfrytezimin-e-shtepizave-te-drurit-per-aktivitetin-dimri-kulturor-2026/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbahet mbledhja e radhës e Kuvendit të Komunës së Prizrenit  Kryesuar nga Kryesuesi i Kuvendit, Simir Krasniqi, në prani të anëtarëve të Kuvendit dhe monitoruesve e mediave, u mbajt mbledhja...",
+   "url": "https://prizren.rks-gov.net/news/mbahet-mbledhja-e-radhes-e-kuvendit-te-komunes-se-prizrenit-11/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "PËRUROHET RENOVIMI I AMF-SË NË XËRXË  Në prani të Kryetarit të Komunës, drejtorit të Drejtorisë së Shëndetësisë, Afrim Oruqi, drejtorit të QKMF-së “Dr. Fahredin Hoti”, Elbunit...",
+   "url": "https://rahovec.rks-gov.net/news/perurohet-renovimi-i-amf-se-ne-xerxe/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-shterpce",
+   "emri": "Komuna e Shtërpcë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "ËSHTË CAKTUAR MBLEDHJA E KUVENDIT TË KOMUNËS SË SHTËRPCËS  Mbledhja e Kuvendit të Komunës së Shtërpcës do të mbahet të premten, më 27 nëntor 2026, në sallën e Kuvendit...",
+   "url": "https://shterpce.rks-gov.net/news/eshte-caktuar-mbledhja-e-kuvendit-te-komunes-se-shterpces/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nis edicioni i 21-të i Festivalit Folklorik Gjithkëkombëtar “Rapsodia Shqiptare”në Skenderaj  Në një atmosferë festive dhe me pjesëmarrje të shumtë të qytetarëve, sonte në Skenderaj ka nisur edicioni ",
+   "url": "https://skenderaj.rks-gov.net/news/nis-edicioni-i-21-te-i-festivalit-folklorik-gjithkekombet-rapsodia-shqiptarene-skenderaj/",
+   "data": "2026-11-26"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nderohet kujtimi i mësuesit Halit Geci në Ditën e Shkollës në Llaushë  Në Ditën e Shkollës në Llaushë dhe në përkujtim të rënies së mësuesit Halit Geci, emrin e të cilit me...",
+   "url": "https://skenderaj.rks-gov.net/news/nderohet-kujtimi-i-mesuesit-halit-geci-ne-diten-e-shkolles-ne-llaushe/",
    "data": "2026-11-26"
   },
   {
@@ -192,6 +1290,258 @@
    "data": "2026-11-25"
   },
   {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Deputy Minister Emil Maksuti met with the Mayor of the Municipality of Obiliq, Halil Thaçi  Discussions covered projects already implemented in Obiliq as well as those awaiting to commence, as well as",
+   "url": "https://mapl.rks-gov.net/en/news/deputy-minister-emil-maksuti-met-with-the-mayor-of-the-municipality-of-obiliq-halil-thaci/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila Discusses Industrial Transformation and the Integration of Businesses into the European Market, in Tirana  The Minister of Industry, Entrepreneurship, Trade and Innovation, Mimoza",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-discusses-industrial-transformation-and-the-integration-of-businesses-into-the-european-market-in-tirana/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Zëvendësministri Kervan vizitoi Komandën e Doktrinës dhe Stërvitjes në Ferizaj  Zëvendësministri i Mbrojtjes, Enis Kervan, sot vizitoi Komandën e Doktrinës dhe Stërvitjes (KDS) në Ferizaj. Gjatë vizit",
+   "url": "https://mod.rks-gov.net/en/news/zevendesministri-kervan-vizitoi-komanden-e-doktrines-dhe-stervitjes-ne-ferizaj/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Thirret mbledhja solemne e Kuvendit të Komunës  Në bazë të nenit 8 të udhëzimit Administrativ nr.02/2015 për mbajtjen e mbledhjeve të Kuvendit të Komunës, Kryesuesi i Kuvendit...",
+   "url": "https://gllogoc.rks-gov.net/news/thirret-mbledhja-solemne-e-kuvendit-te-komunes/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komiteti për komunitete mban mbledhjen e rregullt, diskutohet procesi mësimor në shkollat e Ferizajt  Komiteti për Komunitete i Kuvendit të Komunës së Ferizajt ka mbajtur mbledhjen e rregullt, të krye",
+   "url": "https://ferizaj.rks-gov.net/news/komiteti-per-komunitete-mban-mbledhjen-e-rregullt-diskutohet-procesi-mesimor-ne-shkollat-e-ferizajt/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "QKMF Ferizaj e para në Kosovë për standardet e cilësisë së shërbimeve, me vlerësim 98.7%  Qendra Kryesore e Mjekësisë Familjare (QKMF) në Ferizaj ka arritur rezultat të jashtëzakonshëm në përmbushjen ",
+   "url": "https://ferizaj.rks-gov.net/news/qkmf-ferizaj-e-para-ne-kosove-per-standardet-e-cilesise-se-sherbimeve-me-vleresim-98-7/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Aliu priti në takim shkrimtaren ferizajase Afërdita Xheladini Aliu  Kryetari i Komunës së Ferizajt, Agim Aliu, ka pritur në zyrën e tij bashkëqytetaren ferizajase, shkrimtaren Afërdita Xhelad",
+   "url": "https://ferizaj.rks-gov.net/news/kryetari-aliu-priti-ne-takim-shkrimtaren-ferizajase-aferdita-xheladini-aliu/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "“Mozaik Shqiptar” sjell një mbrëmje të veçantë muzikore në Ferizaj  Në kuadër të Festave të Nëntorit dhe edicionit të shtatë të festivalit Ferizaj Piano Fest, sonte në Teatrin “Adriana” u...",
+   "url": "https://ferizaj.rks-gov.net/news/mozaik-shqiptar-sjell-nje-mbremje-te-vecante-muzikore-ne-ferizaj/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nis fushata kundër dhunës  Ka nisur fushata sensibilizuese kundër dhunës me bazë gjinore e organizuar nga Mekanizmi Lokal për Mbrojtjen nga Dhuna në Familje,...",
+   "url": "https://fushekosove.rks-gov.net/news/nis-fushata-kunder-dhunes/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ftesë- Manifestim solemn në nder të 28 Nëntorit  Në nder të 28 Nëntorit – Ditës së Flamurit dhe Pavarësisë së Shqipërisë, Komuna e Fushë Kosovës, përmes Drejtorisë për...",
+   "url": "https://fushekosove.rks-gov.net/news/ftese-manifestim-festiv-ne-nder-te-28-nentorit/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Rreth 24 anëtarë të Shoqatës HANDIKOS nga Hani i Elezit kanë përfituar qëndrim shtatëditor për rehabilitim në Banjën e Kllokotit  Rreth 24 anëtarë të Shoqatës HANDIKOS nga Hani i Elezit kanë përfituar",
+   "url": "https://haniielezit.rks-gov.net/news/rreth-24-anetare-te-shoqates-handikos-nga-hani-i-elezit-kane-perfituar-qendrim-shtateditor-per-rehabilitim-ne-banjen-e-kllokotit/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KOMUNA E ISTOGUT HAP FUSHATËN NDËRGJEGJËSUESE KUNDËR DHUNËS NË FAMILJE DHE DHUNËS ME BAZË GJINORE  Sektori për të Drejtat e Njeriut dhe Komunitete, në kuadër të Drejtorisë për Administratë Komunale në",
+   "url": "https://istog.rks-gov.net/news/komuna-e-istogut-hap-fushaten-ndergjegjesuese-kunder-dhunes-ne-familje-dhe-dhunes-me-baze-gjinore/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kamenica në BEYOND 2026, pjesë e diskutimeve për zhvillimin e qyteteve përmes kulturës dhe inovacionit  Kryetari i Komunës së Kamenicës, Kadri Rahimaj, së bashku me Drejtorin e Drejtorisë Komunale të ",
+   "url": "https://kamenice.rks-gov.net/news/kamenica-ne-beyond-2026-pjese-e-diskutimeve-per-zhvillimin-e-qyteteve-permes-kultures-dhe-inovacionit/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Klinës shënon fillimin e fushatës “16 Ditët e Aktivizmit kundër Dhunës me Bazë Gjinore”  Me rastin e fillimit të fushatës globale “16 Ditët e Aktivizmit kundër Dhunës me Bazë Gjinore”, Komuna",
+   "url": "https://kline.rks-gov.net/news/komuna-e-klines-shenon-fillimin-e-fushates-16-ditet-e-aktivizmit-kunder-dhunes-me-baze-gjinore/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Ahmeti hap fushatën “16 Ditët e Aktivizmit kundër Dhunës me Bazë Gjinore”  Kryetari i Komunës së Lipjanit z. Imri Ahmeti, sot ka marrë pjesë në aktivitetin e organizuar në kuadër të fushatës.",
+   "url": "https://lipjan.rks-gov.net/news/kryetari-ahmeti-merr-pjese-ne-aktivitetin-16-ditet-e-aktivizmit-kunder-dhunes-me-baze-gjinore/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KPF mban mbledhjen e 9-të me radhë  Komiteti për Politikë dhe Financa, i udhëhequr nga kryesuesi i Kuvendit z. Daut Azemi, sot ka mbajtur mbledhjen e 9-të...",
+   "url": "https://lipjan.rks-gov.net/news/kpf-mban-mbledhjen-e-9-te-me-radhe/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhje solemne e Kuvendit të Komunës së Malishevës, për nder të Festave të Nëntorit.  Mbledhja mbahet me , në sallën e mbledhjeve të Kuvendit në ndërtesën e Komunës së Malishevës, duke filluar nga o",
+   "url": "https://malisheve.rks-gov.net/news/mbledhje-solemne-e-kuvendit-te-komunes-se-malisheves-per-nder-te-festave-te-nentorit/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt punëtoria për hartimin e Strategjisë Zhvillimore të Komunës së Malishevës  Sot, në ambientet e Komunës së Malishevës, është mbajtur punëtoria në kuadër të procesit të hartimit të Strategjisë Z",
+   "url": "https://malisheve.rks-gov.net/news/u-mbajt-punetoria-per-hartimin-e-strategjise-zhvillimore-te-komunes-se-malisheves/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM PËR QYTETARËT  Njoftohen qytetarët se me , duke filluar nga ora 09:00, do të realizohen punime në rregullimin e ndriçimit publik në...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/njoftim-per-qytetaret-2/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "AGJENDA E AKTIVITETEVE PËR FESTAT E NËNTORIT  Me rastin e festave të Nëntorit, në Mitrovicë do të organizohen aktivitete të ndryshme kulturore, artistike dhe festive, sipas kësaj...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/agjenda-e-aktiviteteve-per-festat-e-nentorit/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-mitroviceeveriut",
+   "emri": "Komuna e Mitrovicë e Veriut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "НАШ ГРАД ИМА НУЛТУ ТОЛЕРАНЦИЈУ ПРЕМА НАСИЉУ – СВАКА ЖЕНА ИМА ПРАВО НА ЖИВОТ БЕЗ СТРАХА / QYTETI YNË KA ZERO TOLERANCË NDAJ DHUNËS – ÇDO GRUA KA TË DREJTË TË JETOJË PA FRIKË  Данас, 25. новембра, обеле",
+   "url": "https://mitroviceeveriut.rks-gov.net/news/%d0%bd%d0%b0%d1%88-%d0%b3%d1%80%d0%b0%d0%b4-%d0%b8%d0%bc%d0%b0-%d0%bd%d1%83%d0%bb%d1%82%d1%83-%d1%82%d0%be%d0%bb%d0%b5%d1%80%d0%b0%d0%bd%d1%86%d0%b8%d1%98%d1%83-%d0%bf%d1%80%d0%b5%d0%bc%d0%b0-%d0%bd/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "PROMOVOHET LIBRI “LETËRKËMBIMI I ISMAIL DODËS ME PROFESOR EQREM ÇABEJN” NË OBILIQ  Në Bibliotekën e Qytetit “Shqipe Suzana Rama” në Obiliq u promovua libri i autorit prof. dr. Begzad Baliu, “Letërkëmb",
+   "url": "https://obiliq.rks-gov.net/news/promovohet-libri-leterkembimi-i-ismail-dodes-me-profesor-eqrem-cabejn-ne-obiliq/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KONSULTIMI PUBLIK PËR DRAFT-RREGULLOREN E TAKSËS SË AKOMODIMIT NË KOMUNËN E PEJËS  Në Komunën e Pejës u mbajt konsultimi publik për Draft-Rregulloren për Taksën e Akomodimit, i organizuar nga Drejtori",
+   "url": "https://peja.rks-gov.net/news/konsultimi-publik-per-draft-rregulloren-e-takses-se-akomodimit-ne-komunen-e-pejes/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Prizrenit mbështet zhvillimin e basketbollit të femrave  Në Qendrën Sportive “Sezai Surroi” në Prizren u zhvillua sot aktiviteti i Federatës së Basketbollit të Kosovës, në kuadër të...",
+   "url": "https://prizren.rks-gov.net/news/komuna-e-prizrenit-mbeshtet-zhvillimin-e-basketbollit-te-femrave/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Totaj merr pjesë në Forumin për ndërtimin e kulturës së të mësuarit gjatë gjithë jetës  Kryetari Shaqir Totaj mori pjesë sot në Forumin “Nga shkolla te komuniteti: Ndërtimi i një kulture të t",
+   "url": "https://prizren.rks-gov.net/news/kryetari-totaj-merr-pjese-ne-forumin-per-ndertimin-e-kultures-se-te-mesuarit-gjate-gjithe-jetes/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KPF-ja rekomandon për Kuvend miratimin e tetë pikave të rendit të ditës  Komiteti për Politikë dhe Financa (KPF) mbajti sot mbledhjen e rregullt, të thirrur nga Kryesuesi i Kuvendit, Simir Krasniqi. P",
+   "url": "https://prizren.rks-gov.net/news/kpf-ja-rekomandon-per-kuvend-miratimin-e-tete-pikave-te-rendit-te-dites/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Drejtoria e Inspektorateve ka realizuar aksion për  Drejtoria e Inspektorateve ka realizuar aksion për lirimin e hapësirave publike nga mallrat e ekspozuara dhe pengesat e vendosura pa...",
+   "url": "https://prizren.rks-gov.net/news/drejtoria-e-inspektorateve-ka-realizuar-aksion-per/",
+   "data": "2026-11-25"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KUVENDI I KOMUNËS SË RAHOVECIT, MBAJTI MBLEDHJEN E NJËMBËDHJETË TË RREGULLT PËR VITIN 2026.  Nën udhëheqjen e Kryesuesit të Kuvendit, z. Fatmir Iska, u zhvillua mbledhja e muajit nëntor, seanca e njëm",
+   "url": "https://rahovec.rks-gov.net/news/kuvendi-i-komunes-se-rahovecit-mbajti-mbledhjen-e-njembedhjete-te-rregullt-per-vitin-2026/",
+   "data": "2026-11-25"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
@@ -199,6 +1549,519 @@
    "titulli": "Çdo veprim çon peshë!",
    "url": "https://me.rks-gov.net/blog/cdo-veprim-con-peshe-2/",
    "data": "2026-11-24"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "6.6 MILLION EUROS FOR THE DEVELOPMENT OF KOSOVO–MONTENEGRO CROSS-BORDER AREAS  A grant award ceremony was held in Podgorica as part of the first call for proposals under the Montenegro–Kosovo Cross-Bo",
+   "url": "https://mapl.rks-gov.net/en/news/6-6-million-euros-for-the-development-of-kosovo-montenegro-cross-border-areas/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "700 THOUSAND EUROS INVESTMENT FOR MITROVICA  MLGA Minister Elbert Krasniqi, together with Prime Minister Albin Kurti and the Mayor of Mitrovica, Faton Peci, marked the beginning...",
+   "url": "https://mapl.rks-gov.net/en/news/700-thousand-euros-investment-for-mitrovica/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila discussed with the diaspora in Frankfurt the orientation of investments toward production  The Minister of Industry, Entrepreneurship, Trade and Innovation, Mimoza Kusari-Lila, me",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-discussed-with-the-diaspora-in-frankfurt-the-orientation-of-investments-toward-production/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Minister Maqedonci Delivers Lecture at Universum College  Ahead of the commemoration of November 28th, the Minister of Defense, Ejup Maqedonci, delivered a lecture today at Universum International...",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-ligjeron-ne-kolegjin-universum/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Minister Maqedonci Hosted the President of the Republic of Kosovo, Justina Shiroka-Pula, for a Meeting  The Minister of Defense, Ejup Maqedonci, welcomed the President of the Republic of Kosovo, Justi",
+   "url": "https://mod.rks-gov.net/en/news/minister-maqedonci-hosted-the-president-of-the-republic-of-kosovo-justina-shiroka-pula-for-a-meeting/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Minister Maqedonci Participated in the Discussion on Strengthening Civil Defense Resilience in Kosovo  The Minister of Defense, Ejup Maqedonci, at the invitation of the Prishtina Institute for Politic",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-mori-pjese-ne-diskutimin-per-forcimin-e-rezilences-se-mbrojtjes-civile-ne-kosove/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në Qendrën Rinore, u mbajt promovimi i librit me titull “Të kujtohen për të mos u harruar” të autorit Prof. Izet Musaj  Një vepër me vlerë të veçantë historike e arsimore, që sjell në kujtesë gjenerat",
+   "url": "https://decan.rks-gov.net/news/ne-qendren-rinore-u-mbajt-promovimi-i-librit-me-titull-te-kujtohen-per-te-mos-u-harruar-te-autorit-prof-izet-musaj/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Deçani sot ishte nikoqir i një aktiviteti të veçantë kulturor ku traditat arti dhe kultura japoneze u prezantuan përmes një programi të pasur dhe interaktiv  Në këtë aktivitet mori pjesë edhe kryetari",
+   "url": "https://decan.rks-gov.net/news/decani-sot-ishte-nikoqir-i-nje-aktiviteti-te-vecante-kulturor-ku-traditat-arti-dhe-kultura-japoneze-u-prezantuan-permes-nje-programi-te-pasur-dhe-interaktiv/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Aliu pret në takim shkrimtarin ferizajas Biser Mehmeti, autorin e veprës “Drita e zezë”  Pata kënaqësinë të pres në takim shkrimtarin ferizajas Biser Mehmeti, autorin e veprës “Drita e zezë”,",
+   "url": "https://ferizaj.rks-gov.net/news/kryetari-aliu-pret-ne-takim-shkrimtarin-ferizajas-biser-mehmeti-autorin-e-vepres-drita-e-zeze/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Aliu priti themeluesin e kompanisë “Hyperion Marketing”, Argjend Salihun  Kryetari i Komunës së Ferizajt, Agim Aliu, ka pritur në zyrën e tij Argjend Salihun, themeluesin e kompanisë “Hyperio",
+   "url": "https://ferizaj.rks-gov.net/news/kryetari-aliu-priti-themeluesin-e-kompanise-hyperion-marketing-argjend-salihun/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Po vazhdojnë punimet në Rrugën “ Hajrullah Zymi ”  Në këtë segment rrugor po punohet në shtrimin e shtresës së parë të asfaltit. Projekti parasheh zgjerimin e rrugës në...",
+   "url": "https://fushekosove.rks-gov.net/news/po-vazhdojne-punimet-ne-rrugen-hajrullah-zymi/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nis realizimi i projektit për rregullimin e rrugës së Uglarit  Sot ka nisur realizimi i projektit për rregullimin e rrugës së Uglarit, një investim i rëndësishëm infrastrukturor.Projekti, me vlerë të.",
+   "url": "https://fushekosove.rks-gov.net/news/nis-realizimi-i-projektit-per-rregullimin-e-rruges-se-uglarit/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e katërt e Ekipit për të Drejtat e Fëmijës  Është mbajtur mbledhja e katërt e Ekipit Komunal për të Drejtat e Fëmijës në Komunën e Istogut, ku ndër çështjet...",
+   "url": "https://istog.rks-gov.net/news/u-mbajt-mbledhja-e-katert-e-ekipit-per-te-drejtat-e-femijes/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e Komitetit për Komunitete  Është mbajtur mbledhja e Komitetit për Komunitete të cilën e kryesoj kryesuesja e këtij komiteti Blerina Hajrizaj, ku pikë e...",
+   "url": "https://istog.rks-gov.net/news/u-mbajt-mbledhja-e-komitetit-per-komunitete-23/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Dardanapress mbajti fushatën vetëdijesuese për edukimin dhe fuqizimin e grave dhe të rinjve  Organizata Joqeveritare Dardanapress, në kuadër të projektit “Barazia Fillon me Edukimin – Fuqizimi i Grave",
+   "url": "https://kamenice.rks-gov.net/news/dardanapress-mbajti-fushaten-vetedijesuese-per-edukimin-dhe-fuqizimin-e-grave-dhe-te-rinjve/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "“Kur flet arti, nderohet kombi dhe atdheu” – 34 artistë bëhen bashkë në Kamenicë  Dje, në Shtëpinë e Kulturës në Kamenicë, u hap ekspozita kolektive mbarëkombëtare “Pëllumbat e Paqes”, e cila është or",
+   "url": "https://kamenice.rks-gov.net/news/kur-flet-arti-nderohet-kombi-dhe-atdheu-34-artiste-behen-bashke-ne-kamenice/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kamenica Folkfest” hapi javën e aktiviteteve të Agjendës së 28 Nëntorit në Kamenicë  Me festivalin mbarëkombëtar të folklorit, këngëve dhe valleve “Kamenica Folkfest” nisi java e aktiviteteve të Agjen",
+   "url": "https://kamenice.rks-gov.net/news/kamenica-folkfest-hapi-javen-e-aktiviteteve-te-agjendes-se-28-nentorit-ne-kamenice/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për aktivitetet me rastin e festave të 28 Nëntorit  Me rastin e shënimit të Festave të 28 Nëntorit, nën përkujdesjen e Kryetarit të Komunës , Ekrem Kastrati, Komuna e...",
+   "url": "https://malisheve.rks-gov.net/news/njoftim-per-aktivitetet-me-rastine-festave-te-28-nentorit/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Bashkëpunimi ndërkomunal, mundësi për shërbime më efikase dhe qeverisje më të mirë lokale  Kryetari Shaqir Totaj mori pjesë sot në prezantimin e raportit tematik të OSBE-së “Bashkëpunimi ndërkomunal n",
+   "url": "https://prizren.rks-gov.net/news/ashkepunimi-nderkomunal-mundesi-per-sherbime-me-efikase-dhe-qeverisje-me-te-mire-lokale/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për organizimin e konultimeve publike për Projekt-Planin e Punës për Ekipin Komunale për të Drejtat e Fëmijës 2027-2029; Projekt-Statutin e Qendrës për Punë Sociale në Komunën e Prizrenit; Pro",
+   "url": "https://prizren.rks-gov.net/news/njoftim-per-organizimin-e-konultimeve-publike-per-projekt-planin-e-punes-per-ekipin-komunale-per-te-drejtat-e-femijes-2027-2029-projekt-statutin-e-qendres-per-pune-sociale-ne-komunen-e-prizreni/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Bashkëpunimi ndërmjet Komunës, ITP-së dhe Makerspace sjell rezultate konkrete për bizneset  Kryetari Shaqir Totaj mori pjesë sot në prezantimin e rezultateve të bashkëpunimit ndërmjet Komunës së Prizr",
+   "url": "https://prizren.rks-gov.net/news/shaqir-totaj-prezanton-rezultatet-e-bashkepunimit-per-digjitalizimin-e-bizneseve-ne-prizren/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Prizrenit organizon aktivitete të veçanta për Festat e Nëntorit  Të nderuar qytetarë, Festat e Nëntorit janë pjesë e krenarisë, historisë dhe identitetit tonë kombëtar. Me këtë rast, Komuna e",
+   "url": "https://prizren.rks-gov.net/news/komuna-e-prizrenit-organizon-aktivitete-te-vecanta-per-festat-e-nentorit/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "AKTIVITETET E KOMUNËS SË RAHOVECIT PËR 16 DITËT E AKTIVIZMIT",
+   "url": "https://rahovec.rks-gov.net/news/aktivitetet-e-komunes-se-rahovecit-per-16-ditet-e-aktivizmit/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Agjenda e aktiviteteve zyrtare të organizuara nga Komuna e Skenderajt për shënimin e 28 Nëntorit  Komuna e Skenderajt, me rastin e shënimit të festave të 28 Nëntorit, organizon një sërë aktivitetesh k",
+   "url": "https://skenderaj.rks-gov.net/news/agjenda-e-aktiviteteve-zyrtare-te-organizuara-nga-komuna-e-skenderajt-per-shenimin-e-28-nentorit/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "k-suhareke",
+   "emri": "Komuna e Suharekë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Takim për ide dhe propozime  Grupi i Grave Asambleiste organizon takim me gratë e fshatit Maqitevë, me qëllim të dëgjimit të ideve, propozimeve dhe nevojave...",
+   "url": "https://suhareke.rks-gov.net/news/takim-per-ide-dhe-propozime/",
+   "data": "2026-11-24"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila meets with Director of Germany’s Federal Agency for Foreign Trade and Investment to discuss expanded cooperation  Following her participation in the Investment Management Exhibiti",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-meets-with-director-of-germanys-federal-agency-for-foreign-trade-and-investment-to-discuss-expanded-cooperation/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "Minister Kusari-Lila Presents Investment Opportunities and Kosovo’s Economic Potential in Frankfurt  The Minister of Industry, Entrepreneurship, Trade and Innovation, Mimoza Kusari-Lila, presented inv",
+   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-presents-investment-opportunities-and-kosovos-economic-potential-in-frankfurt/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister Demiri Holds a Working Meeting with Minister Çeku  On 23 November 2026, the Minister of Regional Development, Mr. Rasim Demiri, accompanied by his advisers, Mr. Ćerim Bajrami and...",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-demiri-holds-a-working-meeting-with-minister-ceku/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Ramosaj priti sot në takim z. Robert Keane dhe znj. Andriana Sarić, përfaqësues të Sektorit Politiko-Ekonomik të Ambasadës së Shteteve të Bashkuara të Amerikës në Kosovë  Gjatë takimit u disk",
+   "url": "https://decan.rks-gov.net/news/kryetari-ramosaj-priti-sot-ne-takim-z-robert-keane-dhe-znj-andriana-saric-perfaqesues-te-sektorit-politiko-ekonomik-te-ambasades-se-shteteve-te-bashkuara-te-amerikes-ne-kosove/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Deçani po bëhet gati për Ditën e Kulturës Japoneze 2026  Në prag të këtij aktiviteti të veçantë, së bashku me nxënësit e Gjimnazit “Vëllezërit Frashëri”, po zhvillojmë shpërndarjen e njoftimeve...",
+   "url": "https://decan.rks-gov.net/news/decani-po-behet-gati-per-diten-e-kultures-japoneze-2026/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Panairi Mbarëkombëtar i Shpezëve dhe Shtazëve të Imta  Është mbajtur Panairi Mbarëkombëtar i Shpezëve dhe Shtazëve të Imta, i mbështetur nga Drejtoria për Kulturë, Rini dhe Sport. Kryetari...",
+   "url": "https://fushekosove.rks-gov.net/news/panairi-mbarekombetar-i-shpezeve-dhe-shtazeve-te-imta/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim nga Drejtoria e Inspektoratit  Drejtoria për Inspektime ka nisur shpërndarjen e aktvendimeve për lirimin e hapësiarave publike nga terasat dhe konstruksionet pa leje. Subjektet...",
+   "url": "https://fushekosove.rks-gov.net/news/njoftim-nga-drejtoria-e-inspektoratit/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e – V (e jashtëzakonshme) e Kuvendit Komunal të Fushë Kosovës  Kuvendi Komunal i Fushë Kosovës mbajti mbledhjen e jashtëzakonshme, me një pikë të vetme të rendit të ditës: Propozimin ",
+   "url": "https://fushekosove.rks-gov.net/news/u-mbajt-mbledhja-e-v-e-jashtezakonshme-e-kuvendit-komunal-te-fushe-kosoves/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "“Kur Festa na Bashkon”,  Komuna e Hanit të Elezit ka nderin t'ju ftojë të merrni pjesë në koncertin e përbashkët festiv me rastin e...",
+   "url": "https://haniielezit.rks-gov.net/news/kur-festa-na-bashkon/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënshkruhet Marrëveshje në mes Komunës së Hanit të Elezit dhe INVES.  Qëllimi i kësaj Marrëveshjeje është vendosja e bashkëpunimit ndërmjet INVES dhe Drejtorisë Komunale për Arsim në Komunën e Hanit t",
+   "url": "https://haniielezit.rks-gov.net/news/nenshkruhet-marreveshje-ne-mes-komunes-se-hanit-te-elezit-dhe-inves/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "20 Nëntori – Dita Ndërkombëtare e të Drejtave të Fëmijëve  Në kuadër të aktiviteteve të organizuara për shënimin e Javës Ndërkombëtare për të Drejtat e Fëmijëve, janë mbajtur ligjërata informuese...",
+   "url": "https://istog.rks-gov.net/news/20-nentori-dita-nderkombetare-e-te-drejtave-te-femijeve/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Për nxënësit e për sportin  Kryetari i Komunës së Kamenicës Kadri Rahimaj së bashku me Kryesuesen e Kuvendit Komunal Arbnore Beqiraj-Fera dhe drejtorët Selami Klaiqi...",
+   "url": "https://kamenice.rks-gov.net/news/per-nxenesit-e-per-sportin/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Kamenicës shpërndan 16 pako “Baby Box”  Komuna e Kamenicës ka shpërndarë 16 pako “Baby Box” për prindërit me foshnja të porsalindura dhe ata që janë në...",
+   "url": "https://kamenice.rks-gov.net/news/komuna-e-kamenices-shperndan-16-pako-baby-box/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbahet puntoria konsultative për projektin e menaxhimit të rrezikut nga përmbytjet në Pellgun e Lumit Drin  Kryetari i Komunës së Klinës, Zenun Elezaj, së bashku me stafin e tij, Enver Berisha -Drejto",
+   "url": "https://kline.rks-gov.net/news/mbahet-puntoria-konsultative-per-projektin-e-menaxhimit-te-rrezikut-nga-permbytjet-ne-pellgun-e-lumit-drin/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komiteti për Komunitete ka zhvilluar punimet e mbledhjes së 10-të me radhë  Sot në sallën e takimeve të Komunës së Lipjanit, u mbajt mbledhja e 10-të e Komitetit për Komunitete, e udhëhequr...",
+   "url": "https://lipjan.rks-gov.net/news/komiteti-per-komunitete-ka-zhvilluar-punimet-e-mbledhjes-se-10-te-me-radhe/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-lipjan",
+   "emri": "Komuna e Lipjan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Bëhu familje strehuese  Komuna e Lipjanit në bashkëpunim me SOS Fshatrat e Fëmijëve Kosovë, u bën thirrje qytetarëve që dëshirojnë të bëhen familje...",
+   "url": "https://lipjan.rks-gov.net/news/behu-familje-strehuese/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënkryetari Krasniqi priti në takim drejtorin rajonal të OSBE-së, Cristiano Barale  Nënkryetari i Komunës së Malishevës, Vesel Krasniqi, ka pritur sot në takim pune drejtorin e Qendrës Rajonale të Mis",
+   "url": "https://malisheve.rks-gov.net/news/nenkryetari-krasniqi-priti-ne-takim-drejtorin-rajonal-te-osbe-se-cristiano-barale/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Obiliqit organizon aktivitete të shumta për nder të 28 Nëntorit – Ditës së Flamurit Kombëtar Nën patronatin e...",
+   "url": "https://obiliq.rks-gov.net/news/84329-2/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Shkarkohet nga pozita e kryesuesit Rrahman Jakupi, zgjidhet kryesuesi i ri  Shtime, 20 nëntor 2026- Kuvendi i Komunës së Shtimes ka mbajtur sot mbledhjen e IV-të të jashtëzakonshme, me dy pika...",
+   "url": "https://shtime.rks-gov.net/news/shkarkohet-nga-pozita-e-kryesuesit-rrahman-jakupi-zgjidhet-kryesuesi-i-ri/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënkryetari Ademi merr pjesë në nënshkrimin e memorandumit për forcimin e mbrojtjes së grave dhe fëmijëve  Shtime, 16 nëntor 2026- Nënkryetari i Komunës së Shtimes, Adnan Ademi, mori pjesë sot në Gjil",
+   "url": "https://shtime.rks-gov.net/news/nenkryetari-ademi-merr-pjese-ne-nenshkrimin-e-memorandumit-per-forcimin-e-mbrojtjes-se-grave-dhe-femijeve/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "TELEGRAM NGUSHËLLIMI PËR FAMILJEN DELIU  Kryetari i Komunës së Shtimes, dr. Qemajl Aliu, në emër të Komunës së Shtimes dhe institucioneve komunale, shpreh ngushëllimet më...",
+   "url": "https://shtime.rks-gov.net/news/telegram-ngushellimi-per-familjen-deliu/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënkryetari Adnan Ademi merr pjesë në tryezën e diskutimit për zbatimin e rekomandimeve të Avokatit të Popullit  Shtime, 14 nëntor 2026- Nënkryetari i Komunës së Shtimes, Adnan Ademi, ka marrë pjesë n",
+   "url": "https://shtime.rks-gov.net/news/nenkryetari-adnan-ademi-merr-pjese-ne-tryezen-e-diskutimit-per-zbatimin-e-rekomandimeve-te-avokatit-te-popullit/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "15 gra përfitojnë mbështetje për të zhvilluar veprimtarinë e tyre bujqësore  Shtime, 13 nëntor 2026- 15 gra nga Komuna e Shtimes kanë nënshkruar kontratat për përfitimin e serrave me sipërfaqe prej...",
+   "url": "https://shtime.rks-gov.net/news/15-gra-perfitojne-mbeshtetje-per-te-zhvilluar-veprimtarine-e-tyre-bujqesore/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "TELEGRAM NGUSHËLLIMI PËR FAMILJEN ABAZI  Kryetari i Komunës së Shtimes, dr. Qemajl Aliu, në emër të Komunës së Shtimes dhe institucioneve komunale, shpreh ngushëllimet më...",
+   "url": "https://shtime.rks-gov.net/news/telegram-ngushellimi-per-familjen-abazi/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Pas një karriere shumëvjeçare, pensionohet infermierja Hakije Qerimi  Shtime, 11 nëntor 2026- Pas një rrugëtimi të gjatë profesional, të karakterizuar nga përkushtimi, humanizmi dhe shërbimi ndaj qyte",
+   "url": "https://shtime.rks-gov.net/news/pas-nje-karriere-shumevjecare-pensionohet-infermierja-hakije-qerimi/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënkryetari Ademi dhe drejtoresha Salihu-Qeriqi vizituan QKMF-në, përcollën nga afër procesin e vaksinimit kundër gripit sezonal  Shtime, 10 nëntor 2026- Nënkryetari i Komunës së Shtimes, Adnan Ademi,",
+   "url": "https://shtime.rks-gov.net/news/nenkryetari-ademi-dhe-drejtoresha-salihu-qeriqi-vizituan-qkmf-ne-percollen-nga-afer-procesin-e-vaksinimit-kunder-gripit-sezonal/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NjPZSh në Shtime pajiset me pajisje moderne për zjarrfikje dhe shpëtim  Shtime, 9 nëntor 2026- Njësia Profesionale për Zjarrfikje dhe Shpëtim (NjPZSh) në Shtime është pajisur me një komplet modern të.",
+   "url": "https://shtime.rks-gov.net/news/njpzsh-ne-shtime-pajiset-me-pajisje-moderne-per-zjarrfikje-dhe-shpetim/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nënkryetari Adnan Ademi merr pjesë në darkën e organizuar nga Presidentja, znj. Justina Shiroka Pula  Shtime, 6 nëntor 2026- Presidentja e Republikës së Kosovës, Justina Shiroka Pula, ka zhvilluar sot",
+   "url": "https://shtime.rks-gov.net/news/nenkryetari-adnan-ademi-merr-pjese-ne-darken-e-organizuar-nga-presidentja-znj-justina-shiroka-pula/",
+   "data": "2026-11-23"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Totaj në Festivalin “Sofra Prizrenase 2026”, në promovim të traditës dhe identitetit kombëtar  Kryetari Shaqir Totaj mori pjesë sonte në natën e dytë të Festivalit Folklorik “Sofra Prizrenase",
+   "url": "https://prizren.rks-gov.net/news/kryetari-totaj-ne-festivalin-sofra-prizrenase-2026-ne-promovim-te-tradites-dhe-identitetit-kombetar/",
+   "data": "2026-11-22"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "The Ministry of Defense Receives the First Unmanned Ground Robot, Manufactured by STRIDAR  Today, the Ministry of Defense and the Kosovo Security Force (KSF) were donated the unmanned ground robot (UG",
+   "url": "https://mod.rks-gov.net/en/news/ministria-e-mbrojtjes-pranon-robotin-e-pare-tokesor-pa-ekuipazh-te-prodhuar-nga-kompania-stridar/",
+   "data": "2026-11-21"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "MRD Holds Workshop on the Mid-Term Evaluation of the Regional Development Strategy 2020–2030  Prizren, 21 November 2026 – The Ministry of Regional Development (MRD), in partnership with UN-Habitat Kos",
+   "url": "https://mzhr.rks-gov.net/en/news/mrd-holds-workshop-on-the-mid-term-evaluation-of-the-regional-development-strategy-2020-2030/",
+   "data": "2026-11-21"
+  },
+  {
+   "id": "k-ferizaj",
+   "emri": "Komuna e Ferizaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Në Ferizaj hapet edicioni i 12-të i Festivalit Ndërkombëtar të Karikaturës, shpallen fituesit  Në Galerinë e Arteve në Ferizaj është hapur edicioni i 12-të i Festivalit Ndërkombëtar të Karikaturës, nj",
+   "url": "https://ferizaj.rks-gov.net/news/ne-ferizaj-hapet-edicioni-i-12-te-i-festivalit-nderkombetar-te-karikatures-shpallen-fituesit/",
+   "data": "2026-11-21"
   },
   {
    "id": "me",
@@ -219,6 +2082,312 @@
    "data": "2026-11-20"
   },
   {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "The “European Defense Tech Hackathon” Competition Begins  The European Defense Tech Hackathon competition has begun at the Ministry of Defense, organized by the Ministry of Defense, Innovation...",
+   "url": "https://mod.rks-gov.net/en/news/nis-gara-european-defense-tech-hackathon/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Deputy Minister Lleshi Participated in the International Security Forum  The Deputy Minister of Defense, Gegë Lleshi, participated in the International Security Forum, organized by RIT Kosovo (A.U.K.)",
+   "url": "https://mod.rks-gov.net/en/news/zevendesministri-lleshi-mori-pjese-ne-forumin-nderkombetar-per-siguri/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister Demiri Meets with the Ambassador of Slovenia, Mr. Borut Blaj  Pristina, 20 November 2026 – The Minister of Regional Development, Mr. Rasim Demiri, today hosted a meeting with the Ambassador..",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-demiri-meets-with-the-ambassador-of-slovenia-mr-borut-blaj/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Shënohet 118-vjetori i Kongresit të Manastirit me Akademi Solemne në Drenas  Në Sallën e Kulturës në Drenas, sot është mbajtur Akademia Solemne me rastin e 118-vjetorit të Kongresit të Manastirit, ngj",
+   "url": "https://gllogoc.rks-gov.net/news/shenohet-118-vjetori-i-kongresit-te-manastirit-me-akademi-solemne-ne-drenas/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për qytetarët e komunës së Gjilanit  Komuna e Gjilanit njofton të gjithë qytetarët që kanë pësuar dëme materiale si pasojë e fatkeqësive natyrore se nga data...",
+   "url": "https://gjilan.rks-gov.net/news/njoftim-per-qytetaret-e-komunes-se-gjilanit-2/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Drejtoria për Mbrojtje dhe Shpëtim intervenon pas dëmeve të shkaktuara nga stuhia në Gjilan  Drejtoria për Mbrojtje dhe Shpëtim e Komunës së Gjilanit, në bashkëpunim me Njësinë Profesionale të Zjarrfi",
+   "url": "https://gjilan.rks-gov.net/news/drejtoria-per-mbrojtje-dhe-shpetim-intervenon-pas-demeve-te-shkaktuara-nga-stuhia-ne-gjilan/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-kamenice",
+   "emri": "Komuna e Kamenicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbahet mbledhja e dhjetë e Koitetit për Politikë dhe Financa  Komiteti për Politikë dhe Financa ka mbajtur mbledhjen e X-të të rregullt. Mbledhjen e hapi kryesuesja Arbnore Beqiraj-Fera, ndërsa në...",
+   "url": "https://kamenice.rks-gov.net/news/mbahet-mbledhja-e-dhjete-e-koitetit-per-politike-dhe-financa/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari i Komunës së Klinës, Zenun Elezaj, zhvillon takim zyrtar në Komunën e Villeneuve në Zvicër  Gjatë vizitës zyrtare në Komunën e Villeneuve në Zvicër, kryetari i Komunës së Klinës, Zenun Elezaj",
+   "url": "https://kline.rks-gov.net/news/kryetari-i-komunes-se-klines-zenun-elezaj-zhvillon-takim-zyrtar-ne-komunen-e-villeneuve-ne-zvicer/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari i Komunës së Malishevës, Ekrem Kastrati, ka pritur sot në takim komandantin e Komandës Rajonale-Perëndim të Misionit të KFOR-it në Kosovë, kolonelin Giuseppe De Blasi  Gjatë takimit, kryetari",
+   "url": "https://malisheve.rks-gov.net/news/kryetari-i-komunes-se-malisheves-ekrem-kastrati-ka-pritur-sot-ne-takim-komandantin-e-komandes-rajonale-perendim-te-misionit-te-kfor-it-ne-kosove-kolonelin-giuseppe-de-blasi/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Plani Zhvillimor Komunal i Mamushës 2026–2034 – Tre Skenarët e Propozuar të Zhvillimit  Në kuadër të hartimit të Planit Zhvillimor Komunal të Mamushës për periudhën 2026–2034, tre skenarët e propozuar",
+   "url": "https://mamushe.rks-gov.net/news/plani-zhvillimor-komunal-i-mamushes-2026-2034-tre-skenaret-e-propozuar-te-zhvillimit/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Shtime dhe Morbachu drejt një partneriteti të ri ndërkomunal  Shtime, 4 nëntor 2026- Kryetari i Komunës së Shtimes, dr. Qemajl Aliu, së bashku me ekipin e tij, po qëndron...",
+   "url": "https://shtime.rks-gov.net/news/shtime-dhe-morbachu-drejt-nje-partneriteti-te-ri-nderkomunal/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-shtime",
+   "emri": "Komuna e Shtime",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vizitohen familjarët e dëshmorëve dhe veteranëve qe po qendrojne ne Banjen “Nëna Naile” për rehabilitim  Shtime, 4 nëntor 2026- Drejtoresha për Shëndetësi dhe Mirëqenie Sociale, Mimoza Salihu-Qeriqi, ",
+   "url": "https://shtime.rks-gov.net/news/vizitohen-familjaret-e-deshmoreve-dhe-veteraneve-qe-po-qendrojne-ne-banjen-nena-naile-per-rehabilitim/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Është mbajtur mbledhja e radhës e Komitetit për Politikë dhe Financa  Sot u mbajt mbledhja e radhës e Komitetit për Politikë dhe Financa (KPF) të Komunës së Skenderajt, e udhëhequr nga...",
+   "url": "https://skenderaj.rks-gov.net/news/eshte-mbajtur-mbledhja-e-radhes-e-komitetit-per-politike-dhe-financa-3/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-suhareke",
+   "emri": "Komuna e Suharekë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për Konsultim publik për Projekt-Rregulloren për Bonuset e Zonimit",
+   "url": "https://suhareke.rks-gov.net/news/njoftim-per-konsultim-publik-per-projekt-rregulloren-per-bonuset-e-zonimit/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-suhareke",
+   "emri": "Komuna e Suharekë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM PËR VRESHTARËT  Deklarimi i vjeljes së rrushit për vitin 2026 Departamenti i Vreshtarisë dhe Verëtarisë (DVV), pranë Ministrisë së Bujqësisë, Pylltarisë dhe...",
+   "url": "https://suhareke.rks-gov.net/news/njoftim-per-vreshtaret/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "k-suhareke",
+   "emri": "Komuna e Suharekë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "THIRRJE PUBLIKE PËR APLIKIMIN E FAMILJEVE STREHUESE  Drejtoria për Shëndetësi dhe Mirëqenie Sociale, përmes Qendrës për Punë Sociale, ka shpallur thirrje publike për aplikimin e familjeve strehuese...",
+   "url": "https://suhareke.rks-gov.net/news/thirrje-publike-per-aplikimin-e-familjeve-strehuese/",
+   "data": "2026-11-20"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Political Adviser to Minister Rasim Demiri, Mr. Ćerim Bajrami, Appears on the “Ostar stav” Podcast in Sarajevo  The Political Adviser to the Minister of Regional Development, Mr. Ćerim Bajrami, was a ",
+   "url": "https://mzhr.rks-gov.net/en/news/political-adviser-to-minister-rasim-demiri-mr-cerim-bajrami-appears-on-the-ostar-stav-podcast-in-sarajevo/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister Rasim Demiri Holds Meetings with Representatives of Associations of Albanians and Women of Sandžak Origin in Bosnia and Herzegovina  Sarajevo, 17 November 2026 – As part of his official visit",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-rasim-demiri-holds-meetings-with-representatives-of-associations-of-albanians-and-women-of-sandzak-origin-in-bosnia-and-herzegovina/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Fitore e merituar për KH “Deçani”!  Klubi i Hendbollit “Deçani” ka shënuar sonte një fitore të rëndësishme, duke dëshmuar përkushtim, angazhim dhe frymë të lartë sportive....",
+   "url": "https://decan.rks-gov.net/news/fitore-e-merituar-per-kh-decani/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Thirret mbledhja e rregullt e Kuvendit të Komunës  Thirret mbledhja e rregullt e Kuvendit të Komunës Në bazë të nenit 40,43 të Ligjit nr. 03/L-40 për vetëqeverisje Lokale,...",
+   "url": "https://gllogoc.rks-gov.net/news/thirret-mbledhja-e-rregullt-e-kuvendit-te-komunes-83/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Alban Hyseni priti në takim vëllezërit Morina, të cilët përfaqësuan Kosovën në kampionatin botëror të picës në Itali.  Kryetari i Komunës së Gjilanit, Alban Hyseni, ka pritur në takim vëllezë",
+   "url": "https://gjilan.rks-gov.net/news/kryetari-alban-hyseni-priti-ne-takim-vellezerit-morina-te-cilet-perfaqesuan-kosoven-ne-kampionatin-boteror-te-pices-ne-itali/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "70 përfitues mbështeten nga Komuna e Gjilanit për zhvillimin e bizneseve dhe krijimin e vendeve të reja të punës!  Drejtoria për Zhvillim Ekonomik, e udhëhequr nga drejtori Haki Huruglica, në bashkëpu",
+   "url": "https://gjilan.rks-gov.net/news/70-perfitues-mbeshteten-nga-komuna-e-gjilanit-per-zhvillimin-e-bizneseve-dhe-krijimin-e-vendeve-te-reja-te-punes/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Gjilanit organizon aktivitete të shumta për nder të 28 Nëntorit – Festës së Flamurit  Komuna e Gjilanit ka përgatitur një program të pasur me aktivitete kulturore, artistike dhe përkujtimore ",
+   "url": "https://gjilan.rks-gov.net/news/komuna-e-gjilanit-organizon-aktivitete-te-shumta-per-nder-te-28-nentorit-festes-se-flamurit/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komiteti për Politikë dhe Financa e Kuvendit të Komunës së Hanit të Elezit mban mbledhjen e njëmbëdhjetë të rregullt për vitin 2026  Komiteti për rend të ditës shqyrtoi: 1.Miratimi i procesverbalit ng",
+   "url": "https://haniielezit.rks-gov.net/news/komiteti-per-politike-dhe-financa-e-kuvendit-te-komunes-se-hanit-te-elezit-mban-mbledhjen-e-njembedhjete-te-rregullt-per-vitin-2026/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e radhës e KPF-së  Kryesuar nga kryesuesi i kuvendit komunal Enver Rugova, është mbajtur mbledhja e Komitetit për Politikë dhe Financa, ku të pranishëm...",
+   "url": "https://istog.rks-gov.net/news/u-mbajt-mbledhja-e-radhes-e-kpf-se-13/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-kline",
+   "emri": "Komuna e Klinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Program kulturor për nder të 28 Nëntorit- Festës së Flamurit  Në kuadër të aktiviteteve organizative dhe kulturore për nder të 28 Nëntorit – Ditës së Flamurit, në Klinë do të...",
+   "url": "https://kline.rks-gov.net/news/program-kulturor-per-nder-te-28-nentorit-festes-se-flamurit/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Malisheva synon avancimin e cilësisë në arsim  Drejtoria për Arsim dhe Edukim (DAE), në bashkëpunim me Zyrën e Inspektoratit të Arsimit në regjionin e Gjakovës, ka mbajtur...",
+   "url": "https://malisheve.rks-gov.net/news/malisheva-synon-avancimin-e-cilesise-ne-arsim/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KPF-THËRRET  Mbledhjen e -VI- (gjashtë) urgjente të Komitetit për Politikë dhe Financa për vitin 2026, e cila do të mbahet ditën...",
+   "url": "https://malisheve.rks-gov.net/news/93429-2/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt diskutimi publik për Planin e Integritetit në Komunën e Obiliqit  Sot, në Komunën e Obiliqit, u mbajt diskutimi publik për Planin e Integritetit, një dokument i rëndësishëm që synon forcimin..",
+   "url": "https://obiliq.rks-gov.net/news/u-mbajt-diskutimi-publik-per-planin-e-integritetit-ne-komunen-e-obiliqit/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Halil Thaçi priti në takim Ambasadorin e Gjermanisë në Kosovë, Rainer Rudolph  Kryetari i Komunës së Obiliqit, Halil Thaçi, ka pritur sot në takim Ambasadorin e Gjermanisë në Kosovë, z. Raine",
+   "url": "https://obiliq.rks-gov.net/news/kryetari-halil-thaci-priti-ne-takim-ambasadorin-e-gjermanise-ne-kosove-rainer-rudolph/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "TAKIM ME PËRFAQËSUESIT E BALKAN GREEN FOUNDATION  Kryetari i Komunës së Obiliqit, Halil Thaçi, së bashku me pjesëtarë të ekzekutivit komunal, priti në takim drejtorin e Balkan...",
+   "url": "https://obiliq.rks-gov.net/news/takim-me-perfaqesuesit-e-balkan-green-foundation/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "“SKENA E NXËNËSVE” – PËRMBYLLET ME SUKSES PROJEKTI PËR ZHVILLIMIN E TALENTEVE  Nënkryetari i Komunës së Obiliqit, Berat Gashi, mori pjesë në koncertin përmbyllës të projektit “Skena e nxënësve”, ku nx",
+   "url": "https://obiliq.rks-gov.net/news/skena-e-nxenesve-permbyllet-me-sukses-projekti-per-zhvillimin-e-talenteve/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-zvecan",
+   "emri": "Komuna e Zveçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ambasadori i Britanisë së Madhe VIZITON KOMUNËN E ZVEÇANIT  Komuna e Zveçanit u vizitua sot nga ambasadori britanik, Jonathan Hargreaves, i shoqëruar nga bashkëpunëtorët e tij. Delegacioni u prit...",
+   "url": "https://zvecan.rks-gov.net/news/ambasadori-i-britanise-se-madhe-viziton-komunen-e-zvecanit/",
+   "data": "2026-11-19"
+  },
+  {
+   "id": "k-zvecan",
+   "emri": "Komuna e Zveçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt sesioni i 10-të i rregullt i Kuvendit Komunal të Zveçanit  Në seancën e sotme të 10-të të rregullt të Kuvendit Komunal të Zveçanit, u shqyrtuan dhe u miratuan njëzëri vendimet...",
+   "url": "https://zvecan.rks-gov.net/news/u-mbajt-sesioni-i-10-te-i-rregullt-i-kuvendit-komunal-te-zvecanit/",
+   "data": "2026-11-19"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
@@ -226,6 +2395,447 @@
    "titulli": "Ministria e Ekonomisë dhe institucionet franceze diskutojnë për projektin e impiantit të trajtimit të ujërave të zeza në Prishtinë",
    "url": "https://me.rks-gov.net/blog/ministria-e-ekonomise-dhe-institucionet-franceze-diskutojne-per-projektin-e-impiantit-te-trajtimit-te-ujerave-te-zeza-ne-prishtine/",
    "data": "2026-11-18"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Deputy Minister of MLGA, Agon Batusha, Participates in MozaikFest  Deputy Minister of Local Government Administration, Agon Batusha, participated in MozaikFest, the inclusive cultural festival that pr",
+   "url": "https://mapl.rks-gov.net/en/news/deputy-minister-of-mlga-agon-batusha-participates-in-mozaikfest/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Minister Elbert Krasniqi meets with Ms. Marian Benbow, the New Director of the IOM  Minister Elbert Krasniqi met today with Ms. Marian Benbow, the new Director of the International Organization for Mi",
+   "url": "https://mapl.rks-gov.net/en/news/minister-elbert-krasniqi-meets-with-ms-marian-benbow-the-new-director-of-the-iom/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Minister Maqedonci Participated in the 37th Meeting of the Ukraine Defense Contact Group  The Minister of Defense, Ejup Maqedonci, participated today in the 37th meeting of the Ukraine Defense Contact",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-mori-pjese-ne-takimin-e-37-te-te-grupit-te-kontaktit-per-mbrojtjen-e-ukraines/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister Demiri Visits the Government of Zenica-Doboj Canton in Bosnia and Herzegovina  The Minister of Regional Development of the Republic of Kosovo, Mr. Rasim Demiri, at the invitation of ministers",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-demiri-visits-the-government-of-zenica-doboj-canton-in-bosnia-and-herzegovina/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Dita e Kulturës Japoneze 2026 vjen në Deçan  Komuna e Deçanit në bashkëpunim me JICA Alumni Asociacioni i Kosovës (JAAK) ka kënaqësinë t'ju ftojë në \"Ditën e Kulturës...",
+   "url": "https://decan.rks-gov.net/news/dita-e-kultures-japoneze-2026-vjen-ne-decan/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njësia e Zjarrfikjes dhe Shpëtimit në Gjilan pajiset me pajisje moderne në vlerë prej 17,497 eurosh  Komuna e Gjilanit po vazhdon fuqizimin e kapaciteteve të emergjencave, me qëllim rritjen e sigurisë",
+   "url": "https://gjilan.rks-gov.net/news/njesia-e-zjarrfikjes-dhe-shpetimit-ne-gjilan-pajiset-me-pajisje-moderne-ne-vlere-prej-17497-eurosh/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KPF në Gjilan rekomandon për Kuvend Planin operativ emergjent me anekset funksionale  Gjilan, 18 nëntor 2026 – Komiteti për Politikë dhe Financa (KPF) në Gjilan, në mbledhjen e tretë të mbajtur për...",
+   "url": "https://gjilan.rks-gov.net/news/kpf-ne-gjilan-rekomandon-per-kuvend-planin-operativ-emergjent-me-anekset-funksionale/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "k-shterpce",
+   "emri": "Komuna e Shtërpcë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KOMANDANTI RAJONAL I KFOR-it PËR RAJONIN PERËNDIMOR VIZITOI KOMUNËN E SHTËRPCËS – NË FOKUS BASHKËPUNIMI DHE ZHVILLIMI LOKAL  Komandanti Rajonal i Rajonit Perëndimor, Kolonel Giuseppe De Blasi, së bash",
+   "url": "https://shterpce.rks-gov.net/news/komandanti-rajonal-i-kfor-it-per-rajonin-perendimor-vizitoi-komunen-e-shterpces-ne-fokus-bashkepunimi-dhe-zhvillimi-lokal/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "k-zvecan",
+   "emri": "Komuna e Zveçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vizitë e një përfaqësuesi nga ekipi i Përfaqësuesit Special të BE-së për Dialogun Beograd-Prishtinë në Komunën e Zveçanit  Znj. Nina Suomalainen, përfaqësuese e ekipit të Përfaqësuesit Special të Bash",
+   "url": "https://zvecan.rks-gov.net/news/vizite-e-nje-perfaqesuesi-nga-ekipi-i-perfaqesuesit-special-te-be-se-per-dialogun-beograd-prishtine-ne-komunen-e-zvecanit/",
+   "data": "2026-11-18"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "The Kosovo delegation pays on official visit to the Government of Sarajevo Canton  A delegation from the Republic of Kosovo, led by the Minister of Regional Development, Rasim Demiri, has paid an offi",
+   "url": "https://mzhr.rks-gov.net/en/news/the-kosovo-delegation-pays-on-official-visit-to-the-government-of-sarajevo-canton/",
+   "data": "2026-11-17"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Gjilanit nis shpërndarjen e 455 pakove “Baby Box” për të porsalindurit  Komuna e Gjilanit ka nisur shpërndarjen e grupit të parë të pakove “Baby Box”, përmes të cilave do të mbështeten...",
+   "url": "https://gjilan.rks-gov.net/news/komuna-e-gjilanit-nis-shperndarjen-e-455-pakove-baby-box-per-te-porsalindurit/",
+   "data": "2026-11-17"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister Rasim Demiri for N1: Kosovo aims to open an Interests Office in Bosnia and Herzegovina to advance cooperation in education, culture, and economy  16 November 2026 | Sarajevo The Minister of R",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-rasim-demiri-for-n1-kosovo-aims-to-open-an-interests-office-in-bosnia-and-herzegovina-to-advance-cooperation-in-education-culture-and-economy/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "The Minister of Regional Development, Mr. Rasim Demiri, held a meeting with the President of the Party of Democratic Action (SDA), Mr. Bakir Izetbegovic  The Minister of Regional Development of the Re",
+   "url": "https://mzhr.rks-gov.net/en/news/the-minister-of-regional-development-mr-rasim-demiri-held-a-meeting-with-the-president-of-the-party-of-democratic-action-sda-mr-bakir-izetbegovic/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e nëntë e Komitetit për Komunitete  Është mbajtur mbledhja e nëntë e Komitetit për Komunitete, e udhëhequr nga kryesuesi i Komitetit, z. Shkëlzen Berisha. Gjatë mbledhjes...",
+   "url": "https://decan.rks-gov.net/news/u-mbajt-mbledhja-e-nente-e-komitetit-per-komunitete/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për qytetarët-Kujdes i shtuar për shkak të erërave të forta  Komuna njofton qytetarët se, si pasojë e erërave të forta që po mbizotërojnë, janë shkaktuar dëme në disa objekte, duke...",
+   "url": "https://gllogoc.rks-gov.net/news/njoftim-per-qytetaret-kujdes-i-shtuar-per-shkak-te-ererave-te-forta/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Drenasit apelon për kujdes të shtuar nga erërat e forta  Drejtoria për Shërbime Publike dhe Emergjencë e Komunës së Drenasit u bën thirrje të gjithë qytetarëve që të tregojnë kujdes...",
+   "url": "https://gllogoc.rks-gov.net/news/komuna-e-drenasit-apelon-per-kujdes-te-shtuar-nga-ererat-e-forta/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komunat e Anamoravës vazhdojnë mbështetjen për Strehimoren Rajonale “Liria” në Gjilan  Komuna e Gjilanit, së bashku me komunat e Kamenicës dhe Vitisë, kanë nënshkruar vazhdimin e Memorandumit të Mirëk",
+   "url": "https://gjilan.rks-gov.net/news/komunat-e-anamoraves-vazhdojne-mbeshtetjen-per-strehimoren-rajonale-liria-ne-gjilan/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt tryeza me temën “Mbrojtja nga diskriminimi dhe standardet e barazisë”  Sektori për të Drejtat e Njeriut dhe Komunitete, në kuadër të Drejtorisë për Administratë Komunale të Komunës së Istogut,",
+   "url": "https://istog.rks-gov.net/news/u-mbajt-tryeza-me-temen-mbrojtja-nga-diskriminimi-dhe-standardet-e-barazise/",
+   "data": "2026-11-16"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Pas erërave të forta që përfshinë Deçanin gjatë natës së kaluar ekipet emergjente të Komunës kanë qenë në terren gjatë gjithë natës duke intervenuar në rastet e nevojshme  Edhe sot, ekipet e NPL “Higj",
+   "url": "https://decan.rks-gov.net/news/pas-ererave-te-forta-qe-perfshine-decanin-gjate-nates-se-kaluar-ekipet-emergjente-te-komunes-kane-qene-ne-terren-gjate-gjithe-nates-duke-intervenuar-ne-rastet-e-nevojshme/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari i Komunës, z. Ramosaj gjatë vizitës zyrtare në Norvegji zhvilloi dy takime të rëndësishme që synojnë krijimin e mundësive të reja të bashkëpunimit në fushën e arsimit profesional dhe zhvillim",
+   "url": "https://decan.rks-gov.net/news/kryetari-i-komunes-z-ramosaj-gjate-vizites-zyrtare-ne-norvegji-zhvilloi-dy-takime-te-rendesishme-qe-synojne-krijimin-e-mundesive-te-reja-te-bashkepunimit-ne-fushen-e-arsimit-profesional-dhe-zhvillim/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për mbylljen e përkohshme të rrugës “Nënë Tereza” në Gjilan  Komuna e Gjilanit njofton qytetarët se të shtunën, më 14 nëntor 2026, nga ora 08:00 deri në orën 17:00, një...",
+   "url": "https://gjilan.rks-gov.net/news/njoftim-per-mbylljen-e-perkohshme-te-rruges-nene-tereza-ne-gjilan/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Gjilanit ndërmerr hapa konkretë për parandalimin e dhunës dhe mbrojtjen e viktimave  Komuna e Gjilanit po vazhdon angazhimin për parandalimin e dhunës në familje dhe formave të tjera të dhunë",
+   "url": "https://gjilan.rks-gov.net/news/komuna-e-gjilanit-ndermerr-hapa-konkrete-per-parandalimin-e-dhunes-dhe-mbrojtjen-e-viktimave/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "FILLON PROCESI I ZGJEDHJES SË KRYETARËVE TË FSHATRAVE DHE LAGJEVE URBANE",
+   "url": "https://rahovec.rks-gov.net/news/fillon-procesi-i-zgjedhjes-se-kryetareve-te-fshatrave-dhe-lagjeve-urbane/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM PËR QYTETARËT  Të nderuar qytetarë, Duke pasur parasysh erërat e forta dhe mundësinë e shkaktimit të dëmeve materiale apo situatave që mund...",
+   "url": "https://rahovec.rks-gov.net/news/njoftim-per-qytetaret-6/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM  Të nderuar qytetarë, pas dëmeve të shkaktuara nga erërat e fuqishme në disa prona dhe objekte në territorin e komunës...",
+   "url": "https://rahovec.rks-gov.net/news/njoftim-63/",
+   "data": "2026-11-13"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Deputy Minister of MLGA, Agon Batusha, meets with the Director of the Kosovo Energy Efficiency Fund (KEEF), Ms. Njomza Hoxha  The Deputy Minister of Local Government Administration, Agon Batusha, met ",
+   "url": "https://mapl.rks-gov.net/en/news/deputy-minister-of-mlga-agon-batusha-meets-with-the-director-of-the-kosovo-energy-efficiency-fund-keef-ms-njomza-hoxha/",
+   "data": "2026-11-12"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Thirrejt mbledhja e Komitetit për Politkë dhe Financa  Në bazë të nenit 52 të Ligjit nr. 03/L-40 për Vetëqeverisje Lokale, nenit 42, neni 44 pika 44.4 dhe pika...",
+   "url": "https://gllogoc.rks-gov.net/news/thirrejt-mbledhja-e-komitetit-per-politke-dhe-financa/",
+   "data": "2026-11-12"
+  },
+  {
+   "id": "k-gjilan",
+   "emri": "Komuna e Gjilan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Drejtoria për Mbrojtje dhe Shpëtim vazhdon aktivitetet edukative me nxënësit e shkollave të Gjilanit  Drejtoria për Mbrojtje dhe Shpëtim e Komunës së Gjilanit po vazhdon organizimin e aktiviteteve vet",
+   "url": "https://gjilan.rks-gov.net/news/drejtoria-per-mbrojtje-dhe-shpetim-vazhdon-aktivitetet-edukative-me-nxenesit-e-shkollave-te-gjilanit/",
+   "data": "2026-11-12"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U MBAJT MBLEDHJA E PARË E JASHTËZAKONSHME E KUVENDIT KOMUNAL TË MAMUSHËS  Është mbajtur mbledhja e parë e jashtëzakonshme e Kuvendit Komunal të Mamushës, gjatë së cilës janë shqyrtuar dhe diskutuar çë",
+   "url": "https://mamushe.rks-gov.net/news/u-mbajt-mbledhja-e-pare-e-jashtezakonshme-e-kuvendit-komunal-te-mamushes/",
+   "data": "2026-11-12"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM – PËR HAPJEN E DISKUTIMIT PUBLIK MBI PLANIN ZHVILLIMOR KOMUNAL TË MAMUSHËS 2026–2034",
+   "url": "https://mamushe.rks-gov.net/news/njoftim-per-hapjen-e-diskutimit-publik-mbi-planin-zhvillimor-komunal-te-mamushes-2026-2034/",
+   "data": "2026-11-12"
+  },
+  {
+   "id": "k-shterpce",
+   "emri": "Komuna e Shtërpcë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "THIRRJE PUBLIKE PËR ORGANIZATAT JOQEVERITARE: MBËSHTETJE FINANCIARE PËR PROJEKTET E PROMOVIMIT DHE ZHVILLIMIT TË TURIZMIT  Komuna e Shtërpcës fton të gjitha organizatat joqeveritare (OJQ), të cilat ka",
+   "url": "https://shterpce.rks-gov.net/news/thirrje-publike-per-organizatat-joqeveritare-mbeshtetje-financiare-per-projektet-e-promovimit-dhe-zhvillimit-te-turizmit/",
+   "data": "2026-11-12"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "MLGA and ITP Prizren Organize Workshop on “Digitalization and Modernization of Local Administration – Needs and Opportunities for Cooperation”  The Ministry of Local Government Administration (MLGA), ",
+   "url": "https://mapl.rks-gov.net/en/news/mlga-and-itp-prizren-organize-workshop-on-digitalization-and-modernization-of-local-administration-needs-and-opportunities-for-cooperation/",
+   "data": "2026-11-11"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Akademi Solemne për nder të 118-vjetorit të Kongresit të Manastirit  Me rastin e shënimit të 118-vjetorit të Kongresit të Manastirit, Drejtoria për Kulturë, Rini dhe Sport, në bashkëpunim me Drejtorin",
+   "url": "https://gllogoc.rks-gov.net/news/akademi-solemne-per-nder-te-118-vjetorit-te-kongresit-te-manastirit/",
+   "data": "2026-11-11"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KOMITETI PËR POLITIKË DHE FINANCA (KPF) MBAJTI MBLEDHJEN E DHJETË PËR VITIN 2026  Nën udhëheqjen e Kryesuesit, z. Fatmir Iska, sot, më 11 nëntor 2026, u mbajt mbledhja e dhjetë e Komitetit për...",
+   "url": "https://rahovec.rks-gov.net/news/komiteti-per-politike-dhe-financa-kpf-mbajti-mbledhjen-e-dhjete-per-vitin-2026/",
+   "data": "2026-11-11"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister Demiri held meetings with senior representatives of the Government of the Republic of North Macedonia  Skopje, 10 November 2026 The Minister of Regional Development of the Republic of Kosovo,",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-demiri-held-meetings-with-senior-representatives-of-the-government-of-the-republic-of-north-macedonia/",
+   "data": "2026-11-10"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Përkujtohen dëshmorët Abedin Salih Bujupi dhe Fatmir Rexhep Isufi  Në shenjë respekti dhe mirënjohjeje të përjetshme për sakrificën e dëshmorëve të kombit, Abedin Salih Bujupi dhe Fatmir Rexhep Isufi,",
+   "url": "https://gllogoc.rks-gov.net/news/perkujtohen-deshmoret-abedin-salih-bujupi-dhe-fatmir-rexhep-isufi/",
+   "data": "2026-11-10"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "PËRFUNDON SEANCA E JASHTËZAKONSHME E KUVENDIT KOMUNAL TË RAHOVECIT  Është mbajtur sot seanca e jashtëzakonshme e Kuvendit Komunal të Rahovecit, e thirrur nga Kryetari i Komunës z. Smajl Latifi,...",
+   "url": "https://rahovec.rks-gov.net/news/perfundon-seanca-e-jashtezakonshme-e-kuvendit-komunal-te-rahovecit/",
+   "data": "2026-11-10"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Diskutohet hapja e degës së Shoqatës së Kosovës për Kërkim dhe Shpëtim në Skenderaj  Nënkryetari i Komunës së Skenderajt, Fadil Nura, së bashku me Drejtorin e Drejtorisë për Shërbime Publike (DSHP), A",
+   "url": "https://skenderaj.rks-gov.net/news/diskutohet-hapja-e-deges-se-shoqates-se-kosoves-per-kerkim-dhe-shpetim-ne-skenderaj/",
+   "data": "2026-11-10"
+  },
+  {
+   "id": "mzhr",
+   "emri": "Ministria e Zhvillimit Rajonal",
+   "lloji": "ministri",
+   "ministria": "mzhr",
+   "titulli": "Minister of Regional Development, Mr. Rasim Demiri, Meets with the Head of the IOM Mission in Kosovo: MRR and IOM Move Towards Joint Projects for the Diaspora and Regional Development  Pristina, 9 Nov",
+   "url": "https://mzhr.rks-gov.net/en/news/minister-of-regional-development-mr-rasim-demiri-meets-with-the-head-of-the-iom-mission-in-kosovo-mrr-and-iom-move-towards-joint-projects-for-the-diaspora-and-regional-development/",
+   "data": "2026-11-09"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim për banorët e fshatrave Arllat, Negroc dhe Vuçak  Njoftohen qytetarët se segmenti rrugor Arllat–Negroc–Vuçak do të mbyllet përkohësisht për qarkullim, për shkak të punimeve për asfaltimin dhe ",
+   "url": "https://gllogoc.rks-gov.net/news/njoftim-per-banoret-e-fshatrave-arllat-negroc-dhe-vucak/",
+   "data": "2026-11-09"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Halil Thaçi dhe Nënkryetari Berat Gashi morën pjesë në takimin me kryetarët e rinj të këshillave lokale  Në praninë e Kryetarit të Komunës së Obiliqit, z. Halil Thaçi, Nënkryetari i Komunës, ",
+   "url": "https://obiliq.rks-gov.net/news/kryetari-halil-thaci-dhe-nenkryetari-berat-gashi-moren-pjese-ne-takimin-me-kryetaret-e-rinj-te-keshillave-lokale/",
+   "data": "2026-11-09"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari i Komunës së Obiliqit, z. Halil Thaçi, priti në takim delegacionin e organizatës humanitare Sharjah Charity International  Kryetari i Komunës së Obiliqit, z. Halil Thaçi, priti në takim deleg",
+   "url": "https://obiliq.rks-gov.net/news/kryetari-i-komunes-se-obiliqit-z-halil-thaci-priti-ne-takim-delegacionin-e-organizates-humanitare-sharjah-charity-international/",
+   "data": "2026-11-09"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Obiliqit furnizon shkollat me dru për ngrohje  Obiliq, 7 nëntor 2026 – Shkollat e Komunës së Obiliqit janë furnizuar me dru për ngrohje, duke siguruar vazhdimësinë e...",
+   "url": "https://obiliq.rks-gov.net/news/komuna-e-obiliqit-furnizon-shkollat-me-dru-per-ngrohje/",
+   "data": "2026-11-09"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Jo Trafikimit me Njerëz – Mbrojtja e Dinjitetit dhe të Drejtave të Njeriut  Të krijojmë vetëdije kundër trafikimit me njerëz dhe të mbrojmë dinjitetin njerëzor dhe të drejtat themelore të çdo individi",
+   "url": "https://mamushe.rks-gov.net/news/jo-trafikimit-me-njerez-mbrojtja-e-dinjitetit-dhe-te-drejtave-te-njeriut/",
+   "data": "2026-11-05"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vazhdon Projekti për Rregullimin e Rrjetit Elektrik në Mamushë  Në qendrën e Mamushës sonë dhe në zonat bujqësore po vazhdojnë punimet e projektit për shpërndarjen dhe rregullimin e rrjetit...",
+   "url": "https://mamushe.rks-gov.net/news/vazhdon-projekti-per-rregullimin-e-rrjetit-elektrik-ne-mamushe/",
+   "data": "2026-11-05"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NËNSHKRUHET PROTOKOLLI I BINJAKËZIMIT NDËRMJET KOMUNËS SË MAMUSHËS DHE KOMUNËS SË HAVZËS  Komuna e Mamushës dhe Komuna e Havzës (Samsun, Turqi) nënshkruan protokollin e binjakëzimit, me qëllim të forc",
+   "url": "https://mamushe.rks-gov.net/news/nenshkruhet-protokolli-i-binjakezimit-ndermjet-komunes-se-mamushes-dhe-komunes-se-havzes/",
+   "data": "2026-11-05"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "KOSOVO, PART OF THE EUROPEAN DIALOGUE ON INCLUSION AND SOCIAL COHESION  During his visit to Germany, the Minister of MLGA, Elbert Krasniqi, is participating in the Schleswig-Holstein Dialogue Conferen",
+   "url": "https://mapl.rks-gov.net/en/news/kosovo-part-of-the-european-dialogue-on-inclusion-and-social-cohesion/",
+   "data": "2026-11-04"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbahet punëtoria njëditore për menaxhimin e emergjencave dhe reagimin ndaj vërshimeve  Në kuadër të forcimit të kapaciteteve institucionale për menaxhimin e emergjencave dhe fatkeqësive natyrore, ësht",
+   "url": "https://gllogoc.rks-gov.net/news/mbahet-punetoria-njeditore-per-menaxhimin-e-emergjencave-dhe-reagimin-ndaj-vershimeve/",
+   "data": "2026-11-04"
+  },
+  {
+   "id": "k-shterpce",
+   "emri": "Komuna e Shtërpcë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "THIRRJE PUBLIKE PËR GRUPIN DYTË TË PRAKTIKANTËVE NË KOMUNËB E SHTËRPCËS  Pas zbatimit me sukses të raundit të parë të praktikave tremujore për të rinjtë e moshës 16 deri në 24...",
+   "url": "https://shterpce.rks-gov.net/news/thirrje-publike-per-grupin-dyte-te-praktikanteve-ne-komuneb-e-shterpces/",
+   "data": "2026-11-04"
   },
   {
    "id": "mbpzhr",

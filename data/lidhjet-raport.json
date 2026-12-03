@@ -34,7 +34,7 @@
   },
   {
    "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/qellimet/mkrs.json",
     "site/index.html"

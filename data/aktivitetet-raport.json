@@ -1,28 +1,22 @@
 {
  "data": "2026-12-03",
  "ok": [
-  "mbpzhr",
-  "md",
-  "me",
-  "k-gjakove"
- ],
- "pa_feed": [
   "qeveria",
   "mapl",
-  "mashti",
+  "mbpzhr",
+  "md",
   "mint",
   "msh",
-  "mfpt",
-  "mpb",
   "mm",
-  "mmphi",
   "mzhr",
   "mkk",
+  "me",
   "k-decan",
   "k-dragash",
   "k-drenas",
   "k-ferizaj",
   "k-fushekosove",
+  "k-gjakove",
   "k-gjilan",
   "k-gracanice",
   "k-haniielezit",
@@ -53,32 +47,16 @@
   "k-suhareke",
   "k-viti",
   "k-vushtrri",
-  "k-zubinpotok",
   "k-zvecan"
  ],
+ "pa_feed": [
+  "mashti",
+  "mfpt",
+  "mpb",
+  "mmphi",
+  "k-zubinpotok"
+ ],
  "pse": {
-  "qeveria": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [167443 bajt, 14 lidhje /news/, 12 data; item-en\"> <a href=\"https://kryeministri.rks-gov.net/en/news/\" hreflang=\"en\" lang=\"en\" class=\"wpml-ls-link\" aria-label=\"Switch to EN\" title=\"Switch to EN\"> <span class=\"wpml-ls-native\">EN</span></a> </li> </ul> </li> </ul> </div> </div> </div> </div> <div class=\"elementor-elemen]",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [165596 bajt, 24 lidhje /news/, 12 data; nk rel=\"canonical\" href=\"https://kryeministri.rks-gov.net/en/news/\" /> <meta property=\"og:locale\" content=\"en_US\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - Prime Minister\" /> <meta property=\"og:url\" content=\"https://kryeministri.rks-gov.net/en/news/\" /> <meta proper]",
-   "html /: pa lajme me datë [254877 bajt, 16 lidhje /news/, 12 data; \"> <a href=\"https://kryeministri.rks-gov.net/news/kryeministri-kurti-priti-ne-takim-kryetarin-e-parlamentit-te-estonise-hussar/\"> <img decoding=\"async\" width=\"2560\" height=\"1706\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202560%201706'%3E%3C/svg%3E\" clas]"
-  ],
-  "mapl": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: URLError",
-   "html /lajmet/: pa lajme me datë [153500 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [174618 bajt, 22 lidhje /news/, 12 data; <meta property=\"og:url\" content=\"https://mapl.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://mapl.rks-gov.net/wp-content/uploads/2024/04/Frame-541.svg\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <me]",
-   "html /: pa lajme me datë [312178 bajt, 16 lidhje /news/, 12 data; ontainer\"> <a href=\"https://mapl.rks-gov.net/news/zevendesministri-i-mapl-se-agon-batusha-mori-pjese-sot-ne-shkup-ne-forumin-e-bashkepunimit-nderkufitar-kosove-maqedoni-e-veriut/\"> <img fetchpriority=\"high\" decoding=\"async\" width=\"1600\" height=\"1200\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http:/]"
-  ],
   "mashti": [
    "/feed/: 2",
    "/rss.xml: 404",
@@ -89,28 +67,6 @@
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [258736 bajt, 6 lidhje /news/, 12 data; cript> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
    "html /: pa lajme me datë [349037 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/ministri-ceku-priti-ambasadorin-e-bashkimit-evropian-ne-kosove-dirk-schuebel/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-184311\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.net/]"
-  ],
-  "mint": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: 404",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [205076 bajt, 23 lidhje /news/, 12 data; \"> <link rel=\"canonical\" href=\"https://minti.rks-gov.net/en/news/\" /> <meta property=\"og:locale\" content=\"en_US\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MINTI\" /> <meta property=\"og:url\" content=\"https://minti.rks-gov.net/en/news/\" /> <meta property=\"og:site_name]",
-   "html /: pa lajme me datë [349384 bajt, 16 lidhje /news/, 11 data; default\"> <a href=\"https://minti.rks-gov.net/news/mbeshtetje-per-97-biznese-dhe-mbi-200-vende-pune-nga-projekti-eningep-synohet-funksionalizimi-i-fondit-te-inovacionit-vitin-e-ardhshem/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-218684\"> <source typ]"
-  ],
-  "msh": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: 404",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [182816 bajt, 22 lidhje /news/, 12 data; l=\"alternate\" hreflang=\"en\" href=\"https://msh.rks-gov.net/en/news/\" /> <link rel=\"alternate\" hreflang=\"sr\" href=\"https://msh.rks-gov.net/sr/vesti/\" /> <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://msh.rks-gov.net/lajme/\" /> <link rel='dns-prefetch' href='//fonts.googleapis.com' /> <link href='https://fonts.g]",
-   "html /: pa lajme me datë [1092675 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://msh.rks-gov.net/news/perurohen-pediatria-dhe-mjekesia-interne-ne-spitalin-e-prizrenit/\"> <img fetchpriority=\"high\" decoding=\"async\" width=\"2048\" height=\"1364\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202048%201364'%3E%3C/svg]"
   ],
   "mfpt": [
    "/feed/: 2",
@@ -134,17 +90,6 @@
    "html /news/: 500",
    "html /: pa lajme me datë [370079 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
   ],
-  "mm": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [144560 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [163720 bajt, 23 lidhje /news/, 12 data; \" /> <link rel=\"canonical\" href=\"https://mod.rks-gov.net/en/news/\" /> <link rel='shortlink' href='https://mod.rks-gov.net/en/?p=150' /> <meta name=\"generator\" content=\"WPML ver:5.2.0 stt:48,1,49;\" /> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin /> <meta name=\"generator\" con]",
-   "html /: pa lajme me datë [233599 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://mod.rks-gov.net/news/ministri-maqedonci-realizon-vizite-zyrtare-ne-ministrine-e-mbrojtjes-se-republikes-se-shqiperise/\"> <picture loading=\"lazy\" decoding=\"async\" class=\"attachment-full size-full wp-image-206641\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mod]"
-  ],
   "mmphi": [
    "/feed/: 404",
    "/rss.xml: 404",
@@ -156,413 +101,6 @@
    "html /news/: pa lajme me datë [48520 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]",
    "html /: pa lajme me datë [32999 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
   ],
-  "mzhr": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: 404",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [205593 bajt, 23 lidhje /news/, 12 data; h\"> <link rel=\"canonical\" href=\"https://mzhr.rks-gov.net/en/news/\" /> <meta property=\"og:locale\" content=\"en_US\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MZHR\" /> <meta property=\"og:url\" content=\"https://mzhr.rks-gov.net/en/news/\" /> <meta property=\"og:site_name\" ]",
-   "html /: pa lajme me datë [335514 bajt, 19 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mzhr.rks-gov.net/news/azhr-jug-mbajti-punetorine-dyditore-per-ngritjen-e-kapaciteteve-te-zyrtareve-komunale/\"> <img decoding=\"async\" width=\"2048\" height=\"1740\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202048%201740'%3E%3C/svg]"
-  ],
-  "mkk": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: 404",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [160930 bajt, 11 lidhje /news/, 6 data; l=\"alternate\" hreflang=\"en\" href=\"https://mkk.rks-gov.net/en/news/\" /> <link rel=\"alternate\" hreflang=\"sr\" href=\"https://mkk.rks-gov.net/sr/vesti/\" /> <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://mkk.rks-gov.net/lajme/\" /> <link href='https://fonts.gstatic.com' crossorigin rel='preconnect' /> <link rel=\"alt]",
-   "html /: pa lajme me datë [383793 bajt, 16 lidhje /news/, 11 data; container\"> <a href=\"https://mkk.rks-gov.net/news/edhe-21-kontrata-per-subvencione-vazhdojme-te-mbeshtesim-qytetaret-tane/\"> <img fetchpriority=\"high\" decoding=\"async\" width=\"778\" height=\"630\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20778%20630'%3E%3C/]"
-  ],
-  "k-decan": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [285693 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [312575 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://decan.rks-gov.net/news/ne-kuader-te-festave-te-nentorit-nenkryetari-z-sami-cacaj-se-bashku-me-kolege-bashkepunetore-invalide-dhe-veterane-te-luftes-moren-pjese-ne-aktivitetet-perkujtimore-dhe-homazhet-e-organizuara-ne-nde/\"> <div class=\"newsItem-body\"> ]",
-   "html /news/: pa lajme me datë [241642 bajt, 4 lidhje /news/, 0 data; meta property=\"og:url\" content=\"https://decan.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://decan.rks-gov.net/wp-content/uploads/2024/10/Logo-2-3.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <me]",
-   "html /: pa lajme me datë [425564 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://decan.rks-gov.net/news/ne-kuader-te-festave-te-nentorit-nenkryetari-z-sami-cacaj-se-bashku-me-kolege-bashkepunetore-invalide-dhe-veterane-te-luftes-moren-pjese-ne-aktivitetet-perkujtimore-dhe-homazhet-e-organizuara-ne-nde/\"> <div class=\"newsItem-body\"> ]"
-  ],
-  "k-dragash": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [314246 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [342290 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://dragash.rks-gov.net/news/kuvendi-i-komunes-se-dragashit-mbajti-sot-mbledhjen-viii-e-tete-te-rregullt-per-vitin-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" srcset=\"ht]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [460916 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://dragash.rks-gov.net/news/kuvendi-i-komunes-se-dragashit-mbajti-sot-mbledhjen-viii-e-tete-te-rregullt-per-vitin-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-lazy-]"
-  ],
-  "k-drenas": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [336398 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [361708 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://gllogoc.rks-gov.net/news/n-j-o-f-t-i-m-per-konsultim-p-u-b-l-i-k-6/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1810\" height=\"2560\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/]",
-   "html /news/: pa lajme me datë [237279 bajt, 4 lidhje /news/, 0 data; ta property=\"og:url\" content=\"https://gllogoc.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://gllogoc.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <me]",
-   "html /: pa lajme me datë [481836 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://gllogoc.rks-gov.net/news/n-j-o-f-t-i-m-per-konsultim-p-u-b-l-i-k-6/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1810\" height=\"2560\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/]"
-  ],
-  "k-ferizaj": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [438808 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
-   "html /lajmet-2/: pa lajme me datë [466280 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://ferizaj.rks-gov.net/news/ne-kuader-te-16-diteve-te-aktivizmit-grupi-i-grave-viziton-strehimoren-shtepia-ime/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1536\" decoding=\"async\" src=\"data:image/svg+xm]",
-   "html /news/: pa lajme me datë [274407 bajt, 10 lidhje /news/, 0 data; lternate\" hreflang=\"en\" href=\"https://ferizaj.rks-gov.net/en/news/\"/> <meta name=\"description\" content=\"Official website of the Municipality of Ferizaj: news, municipal services, public calls, decisions, procurement and documents.\"> <meta property=\"og:site_name\" content=\"Komuna Ferizaj\"> <meta property=\"og:title\" conte]",
-   "html /: pa lajme me datë [595792 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://ferizaj.rks-gov.net/news/ne-kuader-te-16-diteve-te-aktivizmit-grupi-i-grave-viziton-strehimoren-shtepia-ime/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1536\" decoding=\"async\" src=\"data:image/svg+xm]"
-  ],
-  "k-fushekosove": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [290269 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [314405 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://fushekosove.rks-gov.net/news/nisin-rrenimet-e-tarracave-ilegale-ne-fushe-kosove/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1320\" height=\"845\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.o]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [419628 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://fushekosove.rks-gov.net/news/vazhdon-mirembajtja-e-rrugeve-pas-reshjeve-te-bores/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1320\" height=\"1614\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3]"
-  ],
-  "k-gjilan": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: URLError",
-   "html /lajmet/: pa lajme me datë [494781 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://gjilan.rks-gov.net/news/njoftim-per-qytetaret-e-komunes-se-gjilanit-2/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-lazy-srcset=\"https://gjilan.rks-gov.net/wp-content]",
-   "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [229126 bajt, 3 lidhje /news/, 0 data; eta property=\"og:url\" content=\"https://gjilan.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://gjilan.rks-gov.net/wp-content/uploads/2024/10/Logo-2.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <met]",
-   "html /: pa lajme me datë [602465 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://gjilan.rks-gov.net/news/karrigia-boshe-thirrje-per-ndergjegjesim-dhe-veprim-kunder-dhunes-ndaj-grave-dhe-vajzave/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-lazy-sr]"
-  ],
-  "k-gracanice": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [246945 bajt, 15 lidhje /news/, 12 data; ls-first-item\"> <a href=\"https://gracanica.rks-gov.net/news/\" hreflang=\"sr\" lang=\"sr\" class=\"wpml-ls-link\" aria-label=\"Switch to SR\" title=\"Switch to SR\"> <span class=\"wpml-ls-native\">SR</span></a> </li> <li class=\"wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-sq wpml-ls-last-ite]",
-   "html /lajmet-2/: pa lajme me datë [278949 bajt, 16 lidhje /news/, 12 data; ls-first-item\"> <a href=\"https://gracanica.rks-gov.net/news/\" hreflang=\"sr\" lang=\"sr\" class=\"wpml-ls-link\" aria-label=\"Switch to SR\" title=\"Switch to SR\"> <span class=\"wpml-ls-native\">SR</span></a> </li> <li class=\"wpml-ls-slot-shortcode_actions wpml-ls-item wpml-ls-item-en\"> <a href=]",
-   "html /news/: pa lajme me datë [286202 bajt, 23 lidhje /news/, 12 data; > <link rel=\"canonical\" href=\"https://gracanica.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sr_RS\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"Вести - Општина Грачаница\" /> <meta property=\"og:url\" content=\"https://gracanica.rks-gov.net/news/\" /> <meta property]",
-   "html /: pa lajme me datë [413430 bajt, 7 lidhje /news/, 4 data;  <a class=\"e-n-menu-title-container e-focus e-link\" href=\"/news/\"> <span class=\"e-n-menu-title-text\"> Вести </span> </a> </div> </li> <li class=\"e-n-menu-item\"> <div id=\"e-n-menu-title-1545\" class=\"e-n-menu-title e-click\"> <div class=\"e-n-menu-title-container\">]"
-  ],
-  "k-haniielezit": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [343932 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [369965 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://haniielezit.rks-gov.net/news/kuvendi-i-komunes-se-hanit-te-elezit-mban-mbledhjen-e-njembedhjete-te-rregullt-per-vitin-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"856\" height=\"637\" decoding=\"async\" src=\"data:ima]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [495112 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://haniielezit.rks-gov.net/news/kuvendi-i-komunes-se-hanit-te-elezit-mban-mbledhjen-e-njembedhjete-te-rregullt-per-vitin-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"856\" height=\"637\" decoding=\"async\" src=\"data:ima]"
-  ],
-  "k-istog": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [401765 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [426818 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://istog.rks-gov.net/news/komuna-e-istogut-hap-fushaten-ndergjegjesuese-kunder-dhunes-ne-familje-dhe-dhunes-me-baze-gjinore/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2560\" height=\"1707\" decoding=\"async\" src=\"da]",
-   "html /news/: pa lajme me datë [253868 bajt, 4 lidhje /news/, 0 data; meta property=\"og:url\" content=\"https://istog.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://istog.rks-gov.net/wp-content/uploads/2024/10/Logo-5.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <meta]",
-   "html /: pa lajme me datë [529986 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://istog.rks-gov.net/news/komuna-e-istogut-hap-fushaten-ndergjegjesuese-kunder-dhunes-ne-familje-dhe-dhunes-me-baze-gjinore/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2560\" height=\"1707\" decoding=\"async\" src=\"da]"
-  ],
-  "k-junik": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [330133 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: URLError",
-   "html /news/: pa lajme me datë [322764 bajt, 6 lidhje /news/, 0 data; meta property=\"og:url\" content=\"https://junik.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://junik.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <meta]",
-   "html /: pa lajme me datë [1079361 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
-  ],
-  "k-kacanik": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: URLError",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [248431 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [269383 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://kacanik.rks-gov.net/news/vizitoni-faqen-e-kfor-it-per-me-shume-informata-rreth-aktiviteteve-te-tyre/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img fetchpriority=\"high\" width=\"652\" height=\"843\" decoding=\"async\" src=\"https://kacanik.rks-gov.net/wp-content]",
-   "html /news/: pa lajme me datë [406469 bajt, 4 lidhje /news/, 0 data; ta property=\"og:url\" content=\"https://kacanik.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://kacanik.rks-gov.net/wp-content/uploads/2024/10/Logo-4.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <me]",
-   "html /: pa lajme me datë [356186 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://kacanik.rks-gov.net/news/vizitoni-faqen-e-kfor-it-per-me-shume-informata-rreth-aktiviteteve-te-tyre/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"652\" height=\"843\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/s]"
-  ],
-  "k-kamenice": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [619857 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head><meta charset=\"UTF-8\"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\\/7\\..*?rv:11/i)){var href=document.loca]",
-   "html /lajmet-2/: pa lajme me datë [638808 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://kamenice.rks-gov.net/news/kksb-ja-mban-mbledhjen-e-katert-te-radhes/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2560\" height=\"1439\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [794501 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://kamenice.rks-gov.net/news/kryetari-rahimaj-dhe-ministri-rasic-diskutojne-per-transformimin-e-tregut-dhe-projektet-e-perbashketa-ne-kamenice/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1152\" decoding]"
-  ],
-  "k-kline": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [336875 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [361988 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://kline.rks-gov.net/news/u-mbajt-seanca-e-x-te-e-rregullt-e-kuvendit-te-komunes-se-klines/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"792\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='h]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [500965 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://kline.rks-gov.net/news/u-mbajt-seanca-e-x-te-e-rregullt-e-kuvendit-te-komunes-se-klines/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"792\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='h]"
-  ],
-  "k-kllokot": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [257347 bajt, 0 lidhje /news/, 4 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [277421 bajt, 12 lidhje /news/, 16 data;  <a href=\"https://kllokot.rks-gov.net/news/ministria-e-digjitalizimit-dhe-administrates-publike-ministarstvo-za-digitalizaciju-i-javnu-upravu-ministry-of-digitalization-and-public-administration-te-nderuar-a-zyrtare-te-administrates-publike/\"> <div class=\"newsItem-body\"> <d]",
-   "html /news/: pa lajme me datë [253490 bajt, 4 lidhje /news/, 4 data; <meta property=\"og:url\" content=\"https://kllokot.rks-gov.net/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"sq_AL\"> <meta property=\"og:image\" content=\"https://kllokot.rks-gov.net/wp-content/uploads/2024/10/Logo.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <meta]",
-   "html /: pa lajme me datë [384413 bajt, 3 lidhje /news/, 9 data;  <a href=\"https://kllokot.rks-gov.net/news/ministria-e-digjitalizimit-dhe-administrates-publike-ministarstvo-za-digitalizaciju-i-javnu-upravu-ministry-of-digitalization-and-public-administration-te-nderuar-a-zyrtare-te-administrates-publike/\"> <div class=\"newsItem-body\"> <d]"
-  ],
-  "k-leposaviq": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [248271 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [272217 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://leposaviq.rks-gov.net/news/njoftim-8/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"828\" height=\"1104\" decoding=\"async\" src=\"https://leposaviq.rks-gov.net/wp-content/uploads/2025/08/l-1.jpg\" alt=\"Njoftim\"> ]",
-   "html /news/: URLError",
-   "html /: pa lajme me datë [359821 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://leposaviq.rks-gov.net/news/njoftim-8/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"828\" height=\"1104\" decoding=\"async\" src=\"https://leposaviq.rks-gov.net/wp-content/uploads/2025/08/l-1.jpg\" alt=\"Njoftim\"> ]"
-  ],
-  "k-lipjan": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [307682 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [338007 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://lipjan.rks-gov.net/news/%f0%9f%93%a2-njoftim-orari-i-kujdestarise-se-barnatoreve/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"927\" height=\"927\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www]",
-   "html /news/: pa lajme me datë [238169 bajt, 3 lidhje /news/, 0 data; eta property=\"og:url\" content=\"https://lipjan.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://lipjan.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <met]",
-   "html /: pa lajme me datë [455938 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://lipjan.rks-gov.net/news/%f0%9f%93%a2-njoftim-orari-i-kujdestarise-se-barnatoreve/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"927\" height=\"927\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www]"
-  ],
-  "k-malisheve": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [265023 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [291108 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://malisheve.rks-gov.net/news/nenshkruhet-kontrate-per-drejtorin-e-ri-te-qkmf-se-dr-shpetim-robajne-malisheve/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2560\" height=\"1702\" decoding=\"async\" src=\"data:image/svg+xml,%]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [411063 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://malisheve.rks-gov.net/news/nenshkruhet-kontrate-per-drejtorin-e-ri-te-qkmf-se-dr-shpetim-robajne-malisheve/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2560\" height=\"1702\" decoding=\"async\" src=\"data:image/svg+xml,%]"
-  ],
-  "k-mamushe": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [348093 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [375868 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://mamushe.rks-gov.net/news/mamusa-do-te-jete-njera-nga-kater-komunat-pjesemarrese-ne-projektin-per-restaurimin-e-lumenjve/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-l]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [469768 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://mamushe.rks-gov.net/news/mamusa-do-te-jete-njera-nga-kater-komunat-pjesemarrese-ne-projektin-per-restaurimin-e-lumenjve/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-l]"
-  ],
-  "k-mitroviceejugut": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [350265 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [376976 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://mitroviceejugut.rks-gov.net/news/nisin-provat-per-shfaqjen-e-re-teatrale-hajnat/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"720\" height=\"717\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/20]",
-   "html /news/: pa lajme me datë [454791 bajt, 4 lidhje /news/, 0 data; rty=\"og:url\" content=\"https://mitroviceejugut.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://mitroviceejugut.rks-gov.net/wp-content/uploads/2024/10/Logo-2-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_i]",
-   "html /: pa lajme me datë [500818 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://mitroviceejugut.rks-gov.net/news/nisin-provat-per-shfaqjen-e-re-teatrale-hajnat/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"720\" height=\"717\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/20]"
-  ],
-  "k-mitroviceeveriut": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [268580 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [301027 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://mitroviceeveriut.rks-gov.net/news/%d0%bd%d0%b0%d1%88-%d0%b3%d1%80%d0%b0%d0%b4-%d0%b8%d0%bc%d0%b0-%d0%bd%d1%83%d0%bb%d1%82%d1%83-%d1%82%d0%be%d0%bb%d0%b5%d1%80%d0%b0%d0%bd%d1%86%d0%b8%d1%98%d1%83-%d0%bf%d1%80%d0%b5%d0%bc%d0%b0-%d0%bd/\"> <div class=\"newsItem-body\"> ]",
-   "html /news/: URLError",
-   "html /: pa lajme me datë [383128 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://mitroviceeveriut.rks-gov.net/news/%d0%bd%d0%b0%d1%88-%d0%b3%d1%80%d0%b0%d0%b4-%d0%b8%d0%bc%d0%b0-%d0%bd%d1%83%d0%bb%d1%82%d1%83-%d1%82%d0%be%d0%bb%d0%b5%d1%80%d0%b0%d0%bd%d1%86%d0%b8%d1%98%d1%83-%d0%bf%d1%80%d0%b5%d0%bc%d0%b0-%d0%bd/\"> <div class=\"newsItem-body\"> ]"
-  ],
-  "k-novoberde": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [245260 bajt, 2 lidhje /news/, 2 data;  <a href=\"https://novoberde.rks-gov.net/en/news/promotional-flyer/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img fetchpriority=\"high\" width=\"93\" height=\"24\" decoding=\"async\" src=\"https://novoberde.rks-gov.net/wp-content/uploads/2024/10/976.png\"]",
-   "html /lajmet-2/: pa lajme me datë [315346 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://novoberde.rks-gov.net/news/drejtoria-e-arsimit-dhe-kultures-shpall-konkurs-per-regjistrimin-e-nxenesve-ne-klasen-e-dhjete/\"> <div class=\"newsItem-body\"> <div class=\"news-textBody\"> <div class=\"news-title\"> Drejtoria e Arsimit dh]",
-   "html /news/: pa lajme me datë [240408 bajt, 4 lidhje /news/, 0 data;  property=\"og:url\" content=\"https://novoberde.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://novoberde.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <]",
-   "html /: pa lajme me datë [409930 bajt, 3 lidhje /news/, 7 data;  <a href=\"https://novoberde.rks-gov.net/news/drejtoria-e-arsimit-dhe-kultures-shpall-konkurs-per-regjistrimin-e-nxenesve-ne-klasen-e-dhjete/\"> <div class=\"newsItem-body\"> <div class=\"news-textBody\"> <div class=\"news-title\"> Drejtoria e Arsimit dh]"
-  ],
-  "k-obiliq": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [305667 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [330743 bajt, 12 lidhje /news/, 14 data;  <a href=\"https://obiliq.rks-gov.net/news/mbahet-mbledhja-e-peste-e-keshillit-komunal-per-siguri-ne-bashkesi-kksb/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1536\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20]",
-   "html /news/: pa lajme me datë [513410 bajt, 4 lidhje /news/, 0 data; eta property=\"og:url\" content=\"https://obiliq.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://obiliq.rks-gov.net/wp-content/uploads/2024/10/Logo-1-2.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <m]",
-   "html /: pa lajme me datë [439861 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://obiliq.rks-gov.net/news/mbahet-mbledhja-e-peste-e-keshillit-komunal-per-siguri-ne-bashkesi-kksb/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1536\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20]"
-  ],
-  "k-partesh": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [225197 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [246730 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://partesh.rks-gov.net/news/poziv-trece-sednice-odbora-za-zajednice/\"> <div class=\"newsItem-body\"> <div class=\"news-textBody\"> <div class=\"news-title\"> Poziv treće sednice Odbora za Zajednice </div> <div ]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [337832 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://partesh.rks-gov.net/news/poziv-pete-sednice-skupstine-opstine-partes-pasjane/\"> <div class=\"newsItem-body\"> <div class=\"news-textBody\"> <div class=\"news-title\"> Poziv pete sednice Skupštine Opštine Parteš-Pasjane <]"
-  ],
-  "k-peje": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [466544 bajt, 1 lidhje /news/, 0 data; s-js-extra\"> var RocketPreloadLinksConfig = {\"excludeUris\":\"/news/njoftim-takimi-i-asamblese-komunale-92/|/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/(index.php/)?(.*)wp-json(/.*|$)|/refer/|/go/|/recommend/|/recommends/\",\"usesTrailingSlash\":\"1\",\"imageExt\":\"jpg|jpeg|gif|png|tiff|bmp|webp|avif|pdf|doc|docx|xls|xlsx|ph]",
-   "html /lajmet-2/: pa lajme me datë [492378 bajt, 13 lidhje /news/, 12 data; > <a href=\"https://peja.rks-gov.net/news/u-mbajt-mbledhja-e-katert-e-komitetit-per-persona-te-moshes-se-trete/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1600\" height=\"828\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmln]",
-   "html /news/: pa lajme me datë [291772 bajt, 5 lidhje /news/, 0 data; <meta property=\"og:url\" content=\"https://peja.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://peja.rks-gov.net/wp-content/uploads/2024/10/Logo-2.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <meta ]",
-   "html /: pa lajme me datë [601478 bajt, 4 lidhje /news/, 3 data; > <a href=\"https://peja.rks-gov.net/news/u-mbajt-mbledhja-e-katert-e-komitetit-per-persona-te-moshes-se-trete/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1600\" height=\"828\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmln]"
-  ],
-  "k-podujeve": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [349801 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [376252 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://podujeve.rks-gov.net/news/promovohet-libri-me-poezi-net-pellazgjike-i-autorit-mehmet-breznica/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1365\" height=\"2048\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmln]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [483658 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://podujeve.rks-gov.net/news/promovohet-libri-me-poezi-net-pellazgjike-i-autorit-mehmet-breznica/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1365\" height=\"2048\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmln]"
-  ],
-  "k-prishtine": [
-   "/feed/: 2",
-   "/rss.xml: URLError",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: URLError",
-   "html /lajmet-2/: pa lajme me datë [463266 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://prishtina.rks-gov.net/news/thirrje-publike-per-nominime-cmimi-vjetor-miku-mikesha-e-shkolles-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"703\" height=\"307\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xml]",
-   "html /news/: pa lajme me datë [304776 bajt, 3 lidhje /news/, 0 data;  property=\"og:url\" content=\"https://prishtina.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://prishtina.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <]",
-   "html /: pa lajme me datë [588635 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://prishtina.rks-gov.net/news/thirrje-publike-per-nominime-cmimi-vjetor-miku-mikesha-e-shkolles-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"703\" height=\"307\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xml]"
-  ],
-  "k-prizren": [
-   "/feed/: 2",
-   "/rss.xml: URLError",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [408525 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [439469 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://prizren.rks-gov.net/news/u-mbajt-konsultim-publik-per-tri-projekt-dokumente-ne-komunen-e-prizrenit/\"> <div class=\"newsItem-body\"> <div class=\"news-textBody\"> <div class=\"news-title\"> U mbajt konsultim publik për tri projekt-do]",
-   "html /news/: pa lajme me datë [258010 bajt, 0 lidhje /news/, 1 data; <!doctype html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta nam]",
-   "html /: pa lajme me datë [574544 bajt, 5 lidhje /news/, 3 data; elementor-size-default\"><a href=\"https://prizren.rks-gov.net/news/u-mbajt-konsultim-publik-per-tri-projekt-dokumente-ne-komunen-e-prizrenit/\">U mbajt konsultim publik për tri projekt-dokumente në Komunën e Prizrenit</a></h3> </div> </div> <div class=\"elementor-element elementor-element-54414e5 e-con-full news-]"
-  ],
-  "k-ranillug": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [240944 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [269831 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://ranillug.rks-gov.net/news/komisioni-qendror-i-zgjedhjeve-ju-njofton-se-tani-mund-te-verifikoni-dhe-nese-keni-nevoje-te-nderroni-qendren-tuaj-te-votimit-brenda-komunes-edhe-ne-periudhen-jozgjedhore/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> ]",
-   "html /news/: pa lajme me datë [222299 bajt, 4 lidhje /news/, 0 data; a property=\"og:url\" content=\"https://ranillug.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://ranillug.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <m]",
-   "html /: pa lajme me datë [353778 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://ranillug.rks-gov.net/news/komisioni-qendror-i-zgjedhjeve-ju-njofton-se-tani-mund-te-verifikoni-dhe-nese-keni-nevoje-te-nderroni-qendren-tuaj-te-votimit-brenda-komunes-edhe-ne-periudhen-jozgjedhore/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> ]"
-  ],
-  "k-rahovec": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: URLError",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [454606 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [476436 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://rahovec.rks-gov.net/news/perurohet-renovimi-i-amf-se-ne-xerxe/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1600\" height=\"1200\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%]",
-   "html /news/: pa lajme me datë [237675 bajt, 4 lidhje /news/, 0 data; ta property=\"og:url\" content=\"https://rahovec.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://rahovec.rks-gov.net/wp-content/uploads/2024/10/Logo-2.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <me]",
-   "html /: pa lajme me datë [595933 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://rahovec.rks-gov.net/news/perurohet-renovimi-i-amf-se-ne-xerxe/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"1600\" height=\"1200\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%]"
-  ],
-  "k-shterpce": [
-   "/feed/: 2",
-   "/rss.xml: URLError",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [265067 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [288557 bajt, 12 lidhje /news/, 13 data;  <a href=\"https://shterpce.rks-gov.net/news/eshte-caktuar-mbledhja-e-kuvendit-te-komunes-se-shterpces/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img fetchpriority=\"high\" width=\"254\" height=\"247\" decoding=\"async\" src=\"https://shterpce.rks-go]",
-   "html /news/: pa lajme me datë [229561 bajt, 4 lidhje /news/, 0 data; a property=\"og:url\" content=\"https://shterpce.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://shterpce.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <m]",
-   "html /: pa lajme me datë [388376 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://shterpce.rks-gov.net/news/eshte-caktuar-mbledhja-e-kuvendit-te-komunes-se-shterpces/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"254\" height=\"247\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://ww]"
-  ],
-  "k-shtime": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [353734 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [381497 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://shtime.rks-gov.net/news/shkarkohet-nga-pozita-e-kryesuesit-rrahman-jakupi-zgjidhet-kryesuesi-i-ri/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" srcset=\"https://shtime.rks-]",
-   "html /news/: pa lajme me datë [232677 bajt, 4 lidhje /news/, 0 data; eta property=\"og:url\" content=\"https://shtime.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://shtime.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <met]",
-   "html /: pa lajme me datë [492751 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://shtime.rks-gov.net/news/shkarkohet-nga-pozita-e-kryesuesit-rrahman-jakupi-zgjidhet-kryesuesi-i-ri/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-lazy-srcset=\"https://s]"
-  ],
-  "k-skenderaj": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [329718 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [357368 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://skenderaj.rks-gov.net/news/mirenjohje-per-veteranet-e-uck-se-dhe-gazetaret-e-luftes-ne-nderim-te-festave-te-nentorit/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img fetchpriority=\"high\" width=\"2048\" height=\"1061\" decoding=\"a]",
-   "html /news/: 404",
-   "html /: pa lajme me datë [459227 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://skenderaj.rks-gov.net/news/mirenjohje-per-veteranet-e-uck-se-dhe-gazetaret-e-luftes-ne-nderim-te-festave-te-nentorit/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1061\" decoding=\"async\" src=\"data:image]"
-  ],
-  "k-suhareke": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [367588 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [390304 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://suhareke.rks-gov.net/news/takim-per-ide-dhe-propozime/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"526\" height=\"474\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox=']",
-   "html /news/: 404",
-   "html /: pa lajme me datë [497161 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://suhareke.rks-gov.net/news/takim-per-ide-dhe-propozime/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"526\" height=\"474\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox=']"
-  ],
-  "k-viti": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [294067 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [323335 bajt, 12 lidhje /news/, 12 data; > <a href=\"https://viti.rks-gov.net/news/kuvendi-komunal-i-vitise-shqyrtoi-pasqyrat-financiare-te-buxhetit-komunal-per-periudhen-janar-shtator-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1365\" decoding=\"async]",
-   "html /news/: pa lajme me datë [184176 bajt, 4 lidhje /news/, 0 data; <meta property=\"og:url\" content=\"https://viti.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://viti.rks-gov.net/wp-content/uploads/2024/10/Logo-2-2.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <met]",
-   "html /: pa lajme me datë [437297 bajt, 3 lidhje /news/, 3 data; > <a href=\"https://viti.rks-gov.net/news/kuvendi-komunal-i-vitise-shqyrtoi-pasqyrat-financiare-te-buxhetit-komunal-per-periudhen-janar-shtator-2026/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1365\" decoding=\"async]"
-  ],
-  "k-vushtrri": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [350830 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [375722 bajt, 12 lidhje /news/, 12 data;  <a href=\"https://vushtrri.rks-gov.net/news/mbahet-mbledhja-e-kuvendit-te-komunes-se-vushtrrise-26/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1365\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www]",
-   "html /news/: pa lajme me datë [188562 bajt, 4 lidhje /news/, 0 data; a property=\"og:url\" content=\"https://vushtrri.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://vushtrri.rks-gov.net/wp-content/uploads/2024/10/Logo-2-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> ]",
-   "html /: pa lajme me datë [493637 bajt, 3 lidhje /news/, 3 data;  <a href=\"https://vushtrri.rks-gov.net/news/mbahet-mbledhja-e-kuvendit-te-komunes-se-vushtrrise-26/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <img width=\"2048\" height=\"1365\" decoding=\"async\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www]"
-  ],
   "k-zubinpotok": [
    "/feed/: 2",
    "/rss.xml: 404",
@@ -573,17 +111,6 @@
    "html /lajmet-2/: pa lajme me datë [254117 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
    "html /news/: pa lajme me datë [244452 bajt, 4 lidhje /news/, 0 data; property=\"og:url\" content=\"https://zubinpotok.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zubinpotok.rks-gov.net/wp-content/uploads/2026/02/Zubin-Potok-EN.png\"> <meta name=\"twitter:card\" content=\"summary_large_]",
    "html /: pa lajme me datë [368106 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
-  ],
-  "k-zvecan": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [265220 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [299908 bajt, 12 lidhje /news/, 24 data;  <a href=\"https://zvecan.rks-gov.net/news/ambasadori-i-britanise-se-madhe-viziton-komunen-e-zvecanit/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-lazy-srcset=\"https://zvecan.rks-gov.n]",
-   "html /news/: pa lajme me datë [249591 bajt, 4 lidhje /news/, 0 data; eta property=\"og:url\" content=\"https://zvecan.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zvecan.rks-gov.net/wp-content/uploads/2025/08/Frame-542-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\">]",
-   "html /: pa lajme me datë [393270 bajt, 3 lidhje /news/, 6 data;  <a href=\"https://zvecan.rks-gov.net/news/ambasadori-i-britanise-se-madhe-viziton-komunen-e-zvecanit/\"> <div class=\"newsItem-body\"> <div class=\"news-image\"> <picture decoding=\"async\"> <source type=\"image/avif\" data-lazy-srcset=\"https://zvecan.rks-gov.n]"
   ]
  }
 }
