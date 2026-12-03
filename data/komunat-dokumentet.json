@@ -7,16 +7,16 @@
   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
  },
  "permbledhje": {
-  "plani_dok": 19,
+  "plani_dok": 20,
   "plani_faqe": 3,
-  "plani_pjes": 5,
+  "plani_pjes": 4,
   "plani_fin": 0,
   "plani_-": 11,
-  "raporti_dok": 15,
+  "raporti_dok": 16,
   "raporti_faqe": 7,
   "raporti_pjes": 11,
   "raporti_fin": 2,
-  "raporti_-": 3
+  "raporti_-": 2
  },
  "komunat": [
   {
@@ -282,14 +282,14 @@
   {
    "komuna": "Mitrovicë e Veriut",
    "plani": {
-    "lloji": "pjes",
-    "url": "https://mitroviceeveriut.rks-gov.net/planet-e-punes/",
-    "shenim": "Vetëm plani 2025 i një drejtorie (DKRS), jo i kryetarit"
+    "lloji": "dok",
+    "url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf",
+    "shenim": "Plani i punës 2025 i kryetarit (menuja Kryetari > Plani i Punës); plani 2026 nuk është postuar"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf",
+    "shenim": "Raporti i punës janar-qershor 2025 dhe vjetori 2024; asgjë më e re se korriku 2025"
    }
   },
   {
