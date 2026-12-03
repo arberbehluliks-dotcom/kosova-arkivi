@@ -4,4 +4,4 @@ Të pahapshme me mjetet (refuzuar nga lista e lejeve): Gjilan /plani-zhvillimor-
 Dokumente Word/të skanuara: nuk lexohen.
 Mbeten pa kontrolluar: të gjitha komunat e tjera (shih detyrën #30).
 Hapur (3.12.2026): Gjakovë (menuja e plotë, planet e ekzekutivit f.1: plani 2026 është Word), Podujevë (menuja, planet-raportet: plani i fundit i kryetarit në faqe është 2024; raportet-planet-strategjite f.1 nga 4), Prizren (raportet e kryetarit f.1 nga 3: plan 2026 + raport 6-mujor 2026 + vjetor 2025).
-Refuzuar/gabim: Prizren, Pejë, Ferizaj, Mitrovicë (faqja kryesore), Gjakovë /raportet/ dhe /planet-hapesinore-komunale/, Podujevë /planet-hapesinore-komunale/, Ferizaj (gabim serveri), PDF-të e planit 2026 të Prizrenit.
+Refuzuar/gabim: Prizren, Pejë, Ferizaj, Mitrovicë (faqja kryesore), Gjakovë /raportet/ dhe /planet-hapesinore-komunale/, Podujevë /planet-hapesinore-komunale/, Ferizaj (gabim serveri).
