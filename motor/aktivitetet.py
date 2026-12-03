@@ -75,6 +75,14 @@ def lexo_lista(bajt, baza):
         pas = t[m.end():m.end() + 600] + t[max(0, m.start() - 600):m.start()]
         d = re.search(r"datetime=[\"']([^\"']+)", pas)
         dt = data_nga(d.group(1)) if d else None
+        if not dt:
+            # data si tekst DD/MM/YYYY (si te faqet e komunave); vetëm pas lidhjes, jo para saj
+            e = re.search(r"\b(\d{1,2})[/.](\d{1,2})[/.](20\d{2})\b", pastro(t[m.end():m.end() + 500]))
+            if e:
+                try:
+                    dt = datetime(int(e.group(3)), int(e.group(2)), int(e.group(1)), tzinfo=timezone.utc)
+                except ValueError:
+                    dt = None
         if dt:
             parë.add(url); out.append((tit, url, dt))
     return out
