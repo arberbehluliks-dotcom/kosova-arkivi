@@ -1,12 +1,23 @@
 {
  "data": "2026-12-03",
- "kontrolluar": 328,
+ "kontrolluar": 339,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
    "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.transparency.org/country/KOS",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/auditimi-2026-11.json",
+    "data/qellimet/mpb.json",
+    "data/renditjet-rajoni.json",
+    "data/verifikimi-bilancit.json",
     "site/index.html"
    ]
   },
@@ -29,16 +40,6 @@
    "kodi": 404,
    "ku": [
     "data/qellimet/mmphi.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/News/NewsArticle/7121",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/qellimet/mapl.json",
-    "data/qellimet/mm.json",
-    "data/verifikime-pasqyra-qytetare.json",
     "site/index.html"
    ]
   },
@@ -76,6 +77,66 @@
    ]
   },
   {
+   "url": "https://gjakova.rks-gov.net/raporti-i-punes-i-qkmf-se-per-vitin-2025/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026?jd_folder=1582",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kllokot.rks-gov.net/plani-akcionar-dhe-strategjik/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/raportet-9/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://wa.me/?text=",
+   "kodi": 400,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.facebook.com/sharer/sharer.php?u=",
+   "kodi": 400,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://prizren.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
    "url": "https://pdk.info/library-content/pdk-programi-2026",
    "kodi": 404,
    "ku": [
@@ -91,31 +152,21 @@
    ]
   },
   {
-   "url": "https://www.fiba.basketball/rankings",
+   "url": "https://olympics.com",
    "kodi": "TimeoutError",
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
   },
   {
-   "url": "https://olympics.com",
-   "kodi": "TimeoutError",
+   "url": "https://internationalbudget.org",
+   "kodi": 520,
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
   }
  ],
  "te_bllokuara": [
-  {
-   "url": "https://www.transparency.org/country/KOS",
-   "kodi": 403,
-   "ku": [
-    "data/auditimi-2026-11.json",
-    "data/qellimet/mpb.json",
-    "data/renditjet-rajoni.json",
-    "site/index.html"
-   ]
-  },
   {
    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/kosovo_7d284f95-en.html",
    "kodi": 403,
@@ -135,6 +186,15 @@
     "data/qellimet/mfpt.json",
     "data/series.json",
     "data/sources.json",
+    "data/verifikimi-bilancit.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/qellimet/msh.json",
     "site/index.html"
    ]
   },
@@ -151,6 +211,17 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/qellimet/mbpzhr.json",
+    "data/qellimet/me.json",
+    "data/qellimet/mfpt.json",
+    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
