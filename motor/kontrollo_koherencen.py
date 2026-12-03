@@ -32,6 +32,9 @@ for t in ver["tregues"]:
             gabime.append(f"{t['id']}: shënuar ✅ por dallimi është {a - b:+g} {t['njesia']}")
         if a != b and t["status"] not in ("dallim", "kundershtim"):
             gabime.append(f"{t['id']}: dallim {a - b:+g} pa status 'dallim'")
+    na, nb = t.get("nga_pohimi"), t.get("nga_pavarur")
+    if t["status"] == "perputhet" and na is not None and nb is not None and na != nb:
+        gabime.append(f"{t['id']}: shënuar ✅ por vlera e nisjes ndryshon ({na} vs {nb})")
 
 # 2. Përqindjet e BPV-së llogariten nga BPV-ja e verifikuar, jo merren nga dokumenti.
 bv = lexo("bilanci-verifikime.json")["vlerat"]

@@ -22,7 +22,10 @@
    "mbetet": "Vlera e vitit 2021 (€484) të kontrollohet në publikimin e ASK për 2021",
    "pohimi_v": 713,
    "pavarur_v": 713,
-   "njesia": "€"
+   "njesia": "€",
+   "nga_pohimi": 484,
+   "nga_pavarur": null,
+   "nga_shenim": "Vlera totale 2021 e ASK ende pa u gjetur në burim zyrtar"
   },
   {
    "id": "papunesia",
@@ -35,7 +38,10 @@
    "mbetet": "Pika e nisjes 25.8% të kontrollohet në AFP të ASK (2020/2021)",
    "pohimi_v": 10.8,
    "pavarur_v": 10.8,
-   "njesia": "%"
+   "njesia": "%",
+   "nga_pohimi": 25.8,
+   "nga_pavarur": null,
+   "nga_shenim": "AFP 2020/2021 e ASK ende pa u lexuar"
   },
   {
    "id": "pbb",
@@ -74,7 +80,10 @@
    "mbetet": "",
    "pohimi_v": 16,
    "pavarur_v": 16.4,
-   "njesia": "% e BPV"
+   "njesia": "% e BPV",
+   "nga_pohimi": 22.4,
+   "nga_pavarur": null,
+   "nga_shenim": "Borxhi 2020 (FMN/BQK) ende pa u lexuar"
   },
   {
    "id": "ndi",
@@ -87,7 +96,10 @@
    "mbetet": "",
    "pohimi_v": 1050,
    "pavarur_v": 1094.9,
-   "njesia": "mln €"
+   "njesia": "mln €",
+   "nga_pohimi": 420.7,
+   "nga_pavarur": null,
+   "nga_shenim": "IHD 2021 e BQK ende pa u lexuar"
   },
   {
    "id": "cpi-rank",
@@ -100,7 +112,11 @@
    "mbetet": "",
    "pohimi_v": 76,
    "pavarur_v": 76,
-   "njesia": "vendi"
+   "njesia": "vendi",
+   "nga_pohimi": 104,
+   "nga_pavarur": 104,
+   "nga_shenim": "TI, CPI 2020: vendi 104, 36 pikë",
+   "nga_url": "https://transparency.org.my/filemanager/files/shares/CPI%202020/CPI2020_Report.pdf"
   },
   {
    "id": "policia",
@@ -114,6 +130,55 @@
    "pohimi_v": 165.6,
    "pavarur_v": null,
    "njesia": "mln €"
+  },
+  {
+   "id": "rsf-rank",
+   "pohimi": "vendi 99 (2025) → 84 (2026)",
+   "pohimi_v": 84,
+   "pavarur_v": 84,
+   "njesia": "vendi",
+   "status": "perputhet",
+   "pavarur": "84 nga 180 (2026), 55.89 pikë; 99 (2025)",
+   "burimi": "RSF, Indeksi Botëror i Lirisë së Shtypit 2026",
+   "url": "https://rsf.org/en/country/kosovo",
+   "koherenca": "Të dyja vlerat përputhen saktësisht (99 → 84).",
+   "nga_pohimi": 99,
+   "nga_pavarur": 99,
+   "nga_shenim": "RSF 2025: 99/180",
+   "mbetet": ""
+  },
+  {
+   "id": "fh",
+   "pohimi": "54 → 61 pikë",
+   "pohimi_v": 61,
+   "pavarur_v": 61,
+   "njesia": "pikë",
+   "status": "perputhet",
+   "pavarur": "61/100 (2026), 'Pjesërisht e lirë'; 54/100 (botimi 2021)",
+   "burimi": "Freedom House, Freedom in the World 2026",
+   "url": "https://freedomhouse.org/country/kosovo/freedom-world/2026",
+   "koherenca": "Të dyja vlerat përputhen saktësisht. Kujdes: botimi 2021 mat vitin 2020.",
+   "nga_pohimi": 54,
+   "nga_pavarur": 54,
+   "nga_shenim": "Freedom in the World 2021: 54/100",
+   "nga_url": "https://freedomhouse.org/country/kosovo/freedom-world/2021",
+   "mbetet": ""
+  },
+  {
+   "id": "pasaporta",
+   "pohimi": "vendi 108 (2021) → 63",
+   "pohimi_v": 63,
+   "pavarur_v": 60,
+   "njesia": "vendi",
+   "status": "dallim",
+   "pavarur": "vendi 60, 83 destinacione (korrik 2026); vendi 59, 81 destinacione (janar 2026)",
+   "burimi": "Henley Passport Index, korrik 2026 (sipas Euronews)",
+   "url": "https://www.euronews.com/travel/2026/07/24/europe-once-again-dominates-passport-power-ranking-with-30-countries-in-the-top-10",
+   "koherenca": "Dokumenti nuk e emërton indeksin. Sipas Henley, Kosova është 3 vende MË LART se sa shkruan Qeveria (60, jo 63).",
+   "nga_pohimi": 108,
+   "nga_pavarur": null,
+   "nga_shenim": "Henley 2021 ende pa u lexuar",
+   "mbetet": "Të merret tabela origjinale e Henley (henleyglobal.com) për 2021 dhe 2026"
   }
  ],
  "konteksti_qeverive": [

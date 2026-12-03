@@ -44,7 +44,7 @@ function dif(v){const a=v.pohimi_v,b=v.pavarur_v;if(a==null||b==null)return'';co
  if(d===0)return v.status==='perputhet'?'Dallimi: 0':'Vlera njësoj, dallimi është në vit ose kontekst (shih shënimin)';const sg=d>0?'+':'−',ab=Math.abs(d).toLocaleString('sq',{maximumFractionDigits:3});
  if(pp)return`Dallimi: ${sg}${ab} pikë përqindjeje`;if(rk)return`Dallimi: ${sg}${ab} vende`;
  return`Dallimi: ${sg}${ab} ${esc(v.njesia)} (${sg}${Math.abs(d/b*100).toLocaleString('sq',{minimumFractionDigits:1,maximumFractionDigits:1})}%)`}
-function vf(id){const v=VB[id];if(!v)return'';return`<div class="vf ${v.status}"><b>${IK[v.status]}</b><span>Qeveria: ${fmt(v.pohimi_v)} · Burimi i pavarur: ${v.pavarur_v==null?'–':fmt(v.pavarur_v)} ${esc(v.njesia)}</span><span><b style="font-size:12px">${dif(v)}</b></span><span>${esc(v.koherenca)}</span>${v.url?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.burimi)}</a>`:''}</div>`}
+function vf(id){const v=VB[id];if(!v)return'';return`<div class="vf ${v.status}"><b>${IK[v.status]}</b><span>Qeveria: ${fmt(v.pohimi_v)} · Burimi i pavarur: ${v.pavarur_v==null?'–':fmt(v.pavarur_v)} ${esc(v.njesia)}</span><span><b style="font-size:12px">${dif(v)}</b></span><span>${esc(v.koherenca)}</span>${v.url?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.burimi)}</a>`:''}${v.nga_pohimi!=null?`<span>Nisja: ${fmt(v.nga_pohimi)} → ${v.nga_pavarur==null?'⚪ ende pa burim':v.nga_pavarur===v.nga_pohimi?'✅ '+fmt(v.nga_pavarur):'🟡 burimi '+fmt(v.nga_pavarur)}${v.nga_shenim?' · '+esc(v.nga_shenim):''}</span>`:''}</div>`}
 function row(t){
  const a=num(t.nga),b=num(t.deri),m=Math.max(a||0,b||0)||1,o=MAP[t.id]?last(MAP[t.id]):null,rk=MAPR[t.id]?R[MAPR[t.id]]:null;
  let chg='<span class="nu">pa krahasim</span>';
