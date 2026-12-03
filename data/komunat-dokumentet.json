@@ -13,10 +13,10 @@
   "plani_fin": 0,
   "plani_-": 11,
   "raporti_dok": 16,
-  "raporti_faqe": 7,
+  "raporti_faqe": 9,
   "raporti_pjes": 11,
   "raporti_fin": 2,
-  "raporti_-": 2
+  "raporti_-": 0
  },
  "komunat": [
   {
@@ -209,9 +209,9 @@
     "shenim": "Faqe 'Plani akcionar dhe strategjik'"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "faqe",
+    "url": "https://kllokot.rks-gov.net/",
+    "shenim": "Menuja ka kategoritë 'Raportet e Kryetarit të Komunës', 'Raportet 3 mujore' dhe 'Raportet vjetore'; listat nuk u hapën (lidhjet s'ishin në menu). Debati publik më i vjetër i gjetur është i 2014"
    }
   },
   {
@@ -417,9 +417,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "faqe",
+    "url": "https://shterpce.rks-gov.net/raportet/",
+    "shenim": "Faqja 'Raportet' ekziston (menuja Kryetari/Komuna) me filtër 'Raportet Financiare'; lista ngarkohet dinamikisht dhe nuk u pa"
    }
   },
   {
