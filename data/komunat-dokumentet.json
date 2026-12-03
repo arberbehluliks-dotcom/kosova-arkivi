@@ -7,11 +7,11 @@
   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
  },
  "permbledhje": {
-  "plani_dok": 20,
+  "plani_dok": 21,
   "plani_faqe": 3,
   "plani_pjes": 4,
   "plani_fin": 0,
-  "plani_-": 11,
+  "plani_-": 10,
   "raporti_dok": 16,
   "raporti_faqe": 9,
   "raporti_pjes": 11,
@@ -477,9 +477,9 @@
   {
    "komuna": "Vushtrri",
    "plani": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "dok",
+    "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-Kryetarit-Qeverise-Komunale-per-vitin-2026.pdf",
+    "shenim": "Plani i punës i kryetarit/qeverisë komunale për 2026 (31.12.2025); faqja ka plane nga 2017 e tutje"
    },
    "raporti": {
     "lloji": "dok",
