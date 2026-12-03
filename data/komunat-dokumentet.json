@@ -7,15 +7,15 @@
   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf"
  },
  "permbledhje": {
-  "plani_dok": 21,
+  "plani_dok": 18,
   "plani_faqe": 3,
-  "plani_pjes": 4,
+  "plani_pjes": 7,
   "plani_fin": 0,
   "plani_-": 10,
-  "raporti_dok": 16,
+  "raporti_dok": 15,
   "raporti_faqe": 9,
   "raporti_pjes": 11,
-  "raporti_fin": 2,
+  "raporti_fin": 3,
   "raporti_-": 0
  },
  "komunat": [
@@ -131,7 +131,7 @@
     "shenim": "Plani i punës së kryetarit 2026 (lexuar)"
    },
    "raporti": {
-    "lloji": "dok",
+    "lloji": "fin",
     "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
     "shenim": "Raport financiar janar-qershor 2026"
    }
@@ -165,7 +165,7 @@
   {
    "komuna": "Kaçanik",
    "plani": {
-    "lloji": "dok",
+    "lloji": "pjes",
     "url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
     "shenim": "Strategjia e zhvillimit ekonomik lokal 2026-2030 (draft); jo plan pune i kryetarit"
    },
@@ -191,7 +191,7 @@
   {
    "komuna": "Klinë",
    "plani": {
-    "lloji": "dok",
+    "lloji": "pjes",
     "url": "https://kline.rks-gov.net/wp-content/uploads/2025/08/Plani-Zhvillimor-Komunal-Kline-2025-2033.pdf",
     "shenim": "Plani zhvillimor komunal 2025-2033, jo plan pune i kryetarit"
    },
@@ -269,7 +269,7 @@
   {
    "komuna": "Mitrovicë e Jugut",
    "plani": {
-    "lloji": "dok",
+    "lloji": "pjes",
     "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx",
     "shenim": "Draft i planit zhvillimor (nuk është lexuar)"
    },
