@@ -33,6 +33,16 @@
    ]
   },
   {
+   "url": "https://zka-rks.org/News/NewsArticle/7121",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/qellimet/mapl.json",
+    "data/qellimet/mm.json",
+    "data/verifikime-pasqyra-qytetare.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
    "kodi": 404,
    "ku": [
@@ -81,6 +91,13 @@
    ]
   },
   {
+   "url": "https://www.fiba.basketball/rankings",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/renditjet-per-verifikim.json"
+   ]
+  },
+  {
    "url": "https://olympics.com",
    "kodi": "TimeoutError",
    "ku": [
@@ -122,14 +139,6 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/qellimet/msh.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
@@ -142,17 +151,6 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/qellimet/mbpzhr.json",
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
@@ -239,14 +237,6 @@
   {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
-   "ku": [
-    "data/dokumentet-burimore.json",
-    "data/programet-partive.json"
-   ]
-  },
-  {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-   "kodi": 429,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/programet-partive.json"
