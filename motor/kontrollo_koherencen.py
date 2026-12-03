@@ -19,10 +19,19 @@ def lexo(emri):
 # 1. Çdo shifër e konfirmuar ose pjesërisht e konfirmuar duhet të ketë burim dhe URL.
 ver = lexo("verifikimi-bilancit.json")
 for t in ver["tregues"]:
-    if t["status"] in ("konfirmuar", "pjeserisht") and not (t.get("url") and t.get("burimi")):
+    if t["status"] != "pa-verifikim" and not (t.get("url") and t.get("burimi")):
         gabime.append(f"{t['id']}: status '{t['status']}' pa burim/URL")
     if t["status"] not in ver["statuset"]:
         gabime.append(f"{t['id']}: status i panjohur '{t['status']}'")
+    # ✅ vetëm kur dallimi është saktësisht zero; çdo dallim tjetër duhet të shfaqet.
+    a, b = t.get("pohimi_v"), t.get("pavarur_v")
+    if t["status"] != "pa-verifikim" and (a is None or b is None):
+        gabime.append(f"{t['id']}: mungon vlera numerike për llogaritjen e dallimit")
+    elif a is not None and b is not None:
+        if t["status"] == "perputhet" and a != b:
+            gabime.append(f"{t['id']}: shënuar ✅ por dallimi është {a - b:+g} {t['njesia']}")
+        if a != b and t["status"] not in ("dallim", "kundershtim"):
+            gabime.append(f"{t['id']}: dallim {a - b:+g} pa status 'dallim'")
 
 # 2. Përqindjet e BPV-së llogariten nga BPV-ja e verifikuar, jo merren nga dokumenti.
 bv = lexo("bilanci-verifikime.json")["vlerat"]
