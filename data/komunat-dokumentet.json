@@ -117,9 +117,9 @@
   {
    "komuna": "Gjakovë",
    "plani": {
-    "lloji": "dok",
-    "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-ekzekutivit-2026.docx",
-    "shenim": "Plani i punës së ekzekutivit 2026 (Word)"
+    "lloji": "faqe",
+    "url": "https://gjakova.rks-gov.net/mbledhja-2-pika-4-plani-i-punes-se-ekzekutivit-per-vitin-2026/",
+    "shenim": "Plani i punës i ekzekutivit për 2026 (mbledhja 2 e Kuvendit, pika 4); 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "raporti": {
     "lloji": "pjes",
@@ -127,9 +127,9 @@
     "shenim": "Vetëm raporti i QKMF-së 2025, jo i kryetarit"
    },
    "pzhk": {
-    "lloji": "dok",
-    "url": "https://gjakova.rks-gov.net/wp-content/uploads/2025/05/Plani-Zhvillimor-Komunal-2022-2030_compressed.pdf",
-    "shenim": "PZhK 2022–2030"
+    "lloji": "faqe",
+    "url": "https://gjakova.rks-gov.net/raporti-i-shqyrtimit-publik-per-planin-zhvillimor-komunal-gjakove-2021-2029/",
+    "shenim": "PZhK Gjakovë 2021–2029: raport i shqyrtimit publik; dokumenti i planit nuk është gjetur drejtpërdrejt; 3.12.2026 (sitemap); nuk është lexuar ende"
    }
   },
   {
@@ -194,14 +194,14 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://istog.rks-gov.net/raportet-e-kryetarit/",
-    "shenim": "Faqja 'Raportet e Kryetarit': raporti për 2025 (1.4.2026) dhe janar-qershor 2026; raporte që nga 2019"
+    "lloji": "faqe",
+    "url": "https://istog.rks-gov.net/procesverbali-nga-raporti-i-punes-se-kryetarit-te-komunes-se-istogut-janar-dhjetor-2025/",
+    "shenim": "Procesverbal nga raporti i punës së kryetarit janar–dhjetor 2025 dhe janar–qershor 2025; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "pzhk": {
-    "lloji": "pjes",
-    "url": "https://istog.rks-gov.net/wp-content/uploads/2018/02/Plani-Zhvillimor-Istog-teksti.pdf",
-    "shenim": "PZhK 2018–2026: teksti dhe 24 shtojca janë në faqe, por me shënimin «draft»; periudha mbaron këtë vit"
+    "lloji": "faqe",
+    "url": "https://istog.rks-gov.net/plani-zhvillimor-komunalpzhk-2019-2027/",
+    "shenim": "PZhK 2019–2027 (tekstuale); 3.12.2026 (sitemap); nuk është lexuar ende"
    }
   },
   {
@@ -230,14 +230,14 @@
     "shenim": "Strategjia e zhvillimit ekonomik lokal 2026-2030 (draft); jo plan pune i kryetarit"
    },
    "raporti": {
-    "lloji": "pjes",
-    "url": "https://kacanik.rks-gov.net/raportet/",
-    "shenim": "Faqja 'Raportet' ka raportin gjashtëmujor të kryetarit janar-qershor 2024 dhe raportin vjetor të ekzekutivit 2022; asgjë më të re se gusht 2024"
+    "lloji": "faqe",
+    "url": "https://kacanik.rks-gov.net/raporti-i-punes-i-ekzekutivit-te-komunes-per-vitin-2025/",
+    "shenim": "Raporti i punës i ekzekutivit për 2025 gjendet; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "pzhk": {
-    "lloji": "-",
+    "lloji": "faqe",
     "url": "",
-    "shenim": ""
+    "shenim": "Kontratë shërbimesh konsulente për kompletimin e draftit të PZhK; PZhK i miratuar nuk gjendet (3.12.2026)"
    }
   },
   {
@@ -320,14 +320,14 @@
     "shenim": "Plani i punës së kryetarit 2026 (lexuar)"
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
-    "shenim": "Raporti 6-mujor 2026 (lexuar)"
+    "lloji": "faqe",
+    "url": "https://lipjan.rks-gov.net/raport-nga-mbledhja-e-pare-publike-e-thirrur-nga-kryetari-i-komunes-ne-qershor-te-vitit-2026/",
+    "shenim": "Raporte nga mbledhjet publike të kryetarit: qershor 2025, dhjetor 2025, qershor 2026; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "pzhk": {
-    "lloji": "pjes",
-    "url": "https://lipjan.rks-gov.net/wp-content/uploads/2022/01/Plani-Zhvillimor-Komunal-i-Lipjanit-2013-2023-.pdf",
-    "shenim": "PZhK 2013–2023+ në faqe; për 2023–2031 ka vetëm profil drafti"
+    "lloji": "faqe",
+    "url": "https://lipjan.rks-gov.net/plani-zhvillimor-komunal-i-lipjanit-2013-2023/",
+    "shenim": "PZhK 2013–2023 (periudha skaduar); plan i ri nuk gjendet në sitemap (3.12.2026)"
    }
   },
   {
