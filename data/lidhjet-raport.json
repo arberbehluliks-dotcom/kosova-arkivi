@@ -1,6 +1,6 @@
 {
  "data": "2026-12-03",
- "kontrolluar": 339,
+ "kontrolluar": 344,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -11,19 +11,15 @@
    ]
   },
   {
-   "url": "https://www.transparency.org/country/KOS",
-   "kodi": "TimeoutError",
+   "url": "https://internationalbudget.org/open-budget-survey/country-results/2025/kosovo",
+   "kodi": 500,
    "ku": [
-    "data/auditimi-2026-11.json",
-    "data/qellimet/mpb.json",
-    "data/renditjet-rajoni.json",
-    "data/verifikimi-bilancit.json",
     "site/index.html"
    ]
   },
   {
-   "url": "https://internationalbudget.org/open-budget-survey/country-results/2025/kosovo",
-   "kodi": 500,
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-performances-komunale-2024.pdf",
+   "kodi": "TimeoutError",
    "ku": [
     "site/index.html"
    ]
@@ -77,7 +73,65 @@
    ]
   },
   {
+   "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026.docx",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "data/komunat-pa-lexuar.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net/raporti-i-punes-per-vitin-2025-zyra-e-informimit-dhe-komunikimit-publik-docx/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-ekzekutivit-2026.docx",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://gjakova.rks-gov.net/raporti-i-punes-i-qkmf-se-per-vitin-2025/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://gjilan.rks-gov.net/raportet-planet-9/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://gjilan.rks-gov.net/raportet-5/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "data/komunat-programe.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
    "kodi": "TimeoutError",
    "ku": [
     "data/komunat-dokumentet.json",
@@ -93,6 +147,47 @@
    ]
   },
   {
+   "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "data/komunat-programe.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kacanik.rks-gov.net/raportet/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://kllokot.rks-gov.net/plani-akcionar-dhe-strategjik/",
    "kodi": "TimeoutError",
    "ku": [
@@ -101,10 +196,238 @@
    ]
   },
   {
+   "url": "https://kllokot.rks-gov.net/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://malisheve.rks-gov.net/wp-content/uploads/2025/04/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mamushe.rks-gov.net/planet/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mamushe.rks-gov.net/raportet-2/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://partesh.rks-gov.net/raportet-financiare/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://peja.rks-gov.net/plani-i-punes-se-kryetarit/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://ranillug.rks-gov.net/raportet-periodike/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-kryetarit-2026.docx",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "data/komunat-programe.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://rahovec.rks-gov.net/raportet-9/",
    "kodi": "TimeoutError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://shterpce.rks-gov.net/raportet/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://shtime.rks-gov.net/wp-content/uploads/2024/02/Plani-i-punes-se-kabinetit-te-kryetarit-2024-pdf.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://shtime.rks-gov.net/wp-content/uploads/2024/07/Raporti-6-mujor-i-Punes-se-ekzekutivit-ne-Komunen-e-Shtimes-7.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://skenderaj.rks-gov.net/raportet/",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/04/Raporti-Janar-Mars-2026-3.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-Kryetarit-Qeverise-Komunale-per-vitin-2026.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/03/Raporti-per-situaten-ekonomike-financiare-dhe-zbatimin-e-planeve-investuese-per-vitin-2025.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://zubinpotok.rks-gov.net/en/reports/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://zvecan.rks-gov.net/raportet/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-dokumentet.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://prizren.rks-gov.net/raportet-e-kryetarit/",
+   "kodi": 500,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/03/Planifikimi-Perfundimtar-i-Prokurimit-per-vitin-fiskal-2026.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-ZKIE-2026.docx",
+   "kodi": 500,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/01/Plani-i-punes-se-Zyres-per-infromim.docx",
+   "kodi": "TimeoutError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/komunat-programe.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://fushekosove.rks-gov.net/wp-content/uploads/2026/07/PLANI-LOKAL-I-VEPRIMIT-PER-KOMUNITETE-2026.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-programe.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2025/08/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/komunat-programe.json",
     "site/index.html"
    ]
   },
@@ -123,7 +446,134 @@
    ]
   },
   {
+   "url": "https://bqk-kos.org/repository/docs/time_series/data(al",
+   "kodi": 404,
+   "ku": [
+    "data/bilanci-verifikime.json",
+    "data/verifikimi-bilancit.json"
+   ]
+  },
+  {
+   "url": "https://decan.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://dragash.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://gllogoc.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://fushekosove.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
    "url": "https://gjakova.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://gjilan.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://gracanica.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://istog.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://junik.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://kacanik.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://kamenice.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://kllokot.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://malisheve.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://mamushe.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://partesh.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://peja.rks-gov.net",
    "kodi": "TimeoutError",
    "ku": [
     "data/burime-aktivitetet.json"
@@ -132,6 +582,55 @@
   {
    "url": "https://prizren.rks-gov.net",
    "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://ranillug.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://rahovec.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://shterpce.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://shtime.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://suhareke.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://viti.rks-gov.net",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
+   "url": "https://zubinpotok.rks-gov.net",
+   "kodi": "URLError",
    "ku": [
     "data/burime-aktivitetet.json"
    ]
@@ -168,6 +667,17 @@
  ],
  "te_bllokuara": [
   {
+   "url": "https://www.transparency.org/country/KOS",
+   "kodi": 403,
+   "ku": [
+    "data/auditimi-2026-11.json",
+    "data/qellimet/mpb.json",
+    "data/renditjet-rajoni.json",
+    "data/verifikimi-bilancit.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/kosovo_7d284f95-en.html",
    "kodi": 403,
    "ku": [
@@ -191,14 +701,6 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/qellimet/msh.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
@@ -211,17 +713,6 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/qellimet/mbpzhr.json",
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
@@ -306,8 +797,26 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
+   "ku": [
+    "data/dokumentet-burimore.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/programet-partive.json"

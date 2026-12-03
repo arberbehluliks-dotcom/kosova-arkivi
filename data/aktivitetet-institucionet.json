@@ -93,6 +93,24 @@
    "data": "2026-12-03"
   },
   {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Kosovo Advances the Open Government Agenda through Cooperation with OGP  Prishtina, 1–2 December 2026 – The Ministry of Local Government Administration (MLGA) organized the official visit of the Open ",
+   "url": "https://mapl.rks-gov.net/en/news/kosovo-advances-the-open-government-agenda-through-cooperation-with-ogp/",
+   "data": "2026-12-03"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Istogut shënon Ditën Ndërkombëtare të Personave me Aftësi të Kufizuara  Me rastin e 3 Dhjetorit – Ditës Ndërkombëtare të Personave me Aftësi të Kufizuara, Sektori për të Drejtat e Njeriut...",
+   "url": "https://istog.rks-gov.net/news/komuna-e-istogut-shenon-diten-nderkombetare-te-personave-me-aftesi-te-kufizuara/",
+   "data": "2026-12-03"
+  },
+  {
    "id": "k-gjakove",
    "emri": "Komuna e Gjakovë",
    "lloji": "komune",
@@ -1659,6 +1677,15 @@
    "data": "2026-11-26"
   },
   {
+   "id": "k-gracanice",
+   "emri": "Komuna e Graçanicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Одржана шеста редовна седница Скупштине општине Грачаница  Шеста редовна седница Скупштине општине Грачаница одржана је у скупштинској сали Општине Грачаница. На седници су одборници најпре усвојили з",
+   "url": "https://gracanica.rks-gov.net/news/odrzana-sesta-redovna-sednica-skupstine-opstine-gracanica/",
+   "data": "2026-11-26"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
@@ -3204,6 +3231,15 @@
    "ministria": null,
    "titulli": "Konkurs për regjistrimin e vijuesve të rritur në arsimin e mesëm të lartë të arsimit profesional klasa e dhjetë (X-të)  Konkurs për regjistrimin e vijuesve të rritur në arsimin e mesëm të lartë të ars",
    "url": "https://prishtina.rks-gov.net/news/konkurs-per-regjistrimin-e-vijuesve-te-rritur-ne-arsimin-e-mesem-te-larte-te-arsimit-profesional-klasa-e-dhjete-x-te-4/",
+   "data": "2026-11-06"
+  },
+  {
+   "id": "k-gracanice",
+   "emri": "Komuna e Graçanicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Одржана седма редовна седница Одбора за заједнице  У сали Скупштине општине Грачаница одржана је седма редовна седница Одбора за заједнице. На седници је усвојен записник са шесте...",
+   "url": "https://gracanica.rks-gov.net/news/odrzana-sedma-redovna-sednica-odbora-za-zajednice/",
    "data": "2026-11-06"
   },
   {

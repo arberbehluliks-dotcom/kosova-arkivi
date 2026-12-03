@@ -4,8 +4,8 @@ OK test_vetem_shtim
 OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 40 | pa feed: 12 | aktivitete: 363
-lidhje unike: 339
-kontrolluar 339 | të prishura 21 | të bllokuara 21
+burime me feed: 25 | pa feed: 27 | aktivitete: 367
+lidhje unike: 344
+kontrolluar 344 | të prishura 87 | të bllokuara 22
 KUJDES: Mbrojtja: 1.89% e BPV-së; pohimi 'mbi 2%' nuk mbështetet nga shifrat
 0 gabime, 1 paralajmërime
