@@ -417,7 +417,7 @@
    "pzhk": {
     "lloji": "-",
     "url": "",
-    "shenim": ""
+    "shenim": "Sitemap-i (2,451 adresa): asnjë PZhK, plan ose raport i kryetarit; vetëm raportet për planin e integritetit, raporti vjetor i Kuvendit 2025 dhe debatet për buxhetin (3.12.2026)"
    }
   },
   {
@@ -453,7 +453,7 @@
    "pzhk": {
     "lloji": "-",
     "url": "",
-    "shenim": ""
+    "shenim": "Faqja nuk ka sitemap të arritshëm; kontrolli sipas menusë mbetet (3.12.2026)"
    }
   },
   {
@@ -542,8 +542,8 @@
    },
    "pzhk": {
     "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "url": "https://ranillug.rks-gov.net/planet-hapesinore-komunale/",
+    "shenim": "Menuja ka «Planet hapësinore komunale», «Raportet» dhe «Planifikimi strategjik»; faqet nuk u hapën (3.12.2026), mbetet për kontroll"
    }
   },
   {
@@ -621,19 +621,19 @@
   {
    "komuna": "Suharekë",
    "plani": {
-    "lloji": "dok",
-    "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026.pdf",
-    "shenim": "Lexuar plotësisht (3 dhjetor 2026): DSHPE, DKRSM, DUPM; pa KPI dhe pa përgjegjës individualë"
+    "lloji": "faqe",
+    "url": "https://suhareke.rks-gov.net/plani-i-punes-2026/",
+    "shenim": "Plani i punës 2026 gjendet (duhet vërtetuar nëse është i ekzekutivit); 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/04/Raporti-Janar-Mars-2026-3.pdf",
-    "shenim": "Lexuar: tremujori I 2026; ka edhe raport vjetor 2025 dhe janar–qershor 2025"
+    "lloji": "faqe",
+    "url": "https://suhareke.rks-gov.net/raporti-vjetor-per-vitin-2025/",
+    "shenim": "Raporti i punës së kryetarit janar–qershor 2025 dhe raporti vjetor 2025 gjenden; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "pzhk": {
     "lloji": "faqe",
-    "url": "https://kk.rks-gov.net/suhareke/urbanizem/plani-zhvillimor-i-komunes-2021-2029/",
-    "shenim": "Faqja «Plani zhvillimor i Komunës 2021-2029» ekziston, por në hapje nuk shfaq dokument (shfaq «Nuk kemi gjetur»); mund të ngarkohet dinamikisht, të verifikohet në shfletues"
+    "url": "https://suhareke.rks-gov.net/propozim-pzhk-2020-2028_per-shqyrtim-publik/",
+    "shenim": "Propozim PZhK 2020–2028 për shqyrtim publik dhe raporti i shqyrtimit publik; versioni final i miratuar duhet vërtetuar; 3.12.2026 (sitemap); nuk është lexuar ende"
    }
   },
   {
@@ -644,27 +644,27 @@
     "shenim": "Plani i punës së kryetarit 2026"
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025.pdf",
-    "shenim": "Informata-raport i kryetarit për vitin 2025"
+    "lloji": "faqe",
+    "url": "https://viti.rks-gov.net/informat-raport-i-kryetarit-te-komunes-per-vitin-2025/",
+    "shenim": "Informata/raport i kryetarit të komunës për vitin 2025 gjendet; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "pzhk": {
     "lloji": "faqe",
-    "url": "https://viti.rks-gov.net/planet-dhe-strategjite-komunale/",
-    "shenim": "Faqja «Planet dhe Strategjitë Komunale» (18 faqe listimi): në tetor 2026 hartat zonale dhe rrjetet e infrastrukturës të një plani zhvillimor (të dhënat bazë, kanalizimi, ujitja, energjia); faqet 2–18 të pa kontrolluara"
+    "url": "https://viti.rks-gov.net/drafti-pzhk-viti-2022-2030/",
+    "shenim": "Draft PZhK Viti 2022–2030 dhe skenaret; plani i miratuar nuk është vërtetuar; 3.12.2026 (sitemap); nuk është lexuar ende"
    }
   },
   {
    "komuna": "Vushtrri",
    "plani": {
-    "lloji": "dok",
-    "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-Kryetarit-Qeverise-Komunale-per-vitin-2026.pdf",
-    "shenim": "Plani i punës i kryetarit/qeverisë komunale për 2026 (31.12.2025); faqja ka plane nga 2017 e tutje"
+    "lloji": "faqe",
+    "url": "https://vushtrri.rks-gov.net/plani-i-punes-i-kryetarit-qeverise-komunale-per-vitin-2026/",
+    "shenim": "Plani i punës i kryetarit dhe qeverisë komunale për 2026 gjendet; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/03/Raporti-per-situaten-ekonomike-financiare-dhe-zbatimin-e-planeve-investuese-per-vitin-2025.pdf",
-    "shenim": "Raport për gjendjen ekonomike-financiare dhe zbatimin e planeve investuese 2025 (31.3.2026); ka edhe 6-mujor 2025"
+    "lloji": "faqe",
+    "url": "https://vushtrri.rks-gov.net/raporti-nga-takimi-i-dyte-publik-me-qytetaret-i-kryetarit-te-komunes-se-vushtrrise-per-punen-nje-vjecare-janar-dhjetor-2025/",
+    "shenim": "Raporti i takimit publik me qytetarët për punën vjetore janar–dhjetor 2025 dhe raporti i H1 2025; 3.12.2026 (sitemap); nuk është lexuar ende"
    },
    "pzhk": {
     "lloji": "faqe",
