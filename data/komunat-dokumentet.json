@@ -18,10 +18,10 @@
     "raporti_fin": 3,
     "raporti_-": 0,
     "pzhk_dok": 4,
-    "pzhk_faqe": 4,
-    "pzhk_pjes": 8,
+    "pzhk_faqe": 6,
+    "pzhk_pjes": 9,
     "pzhk_fin": 0,
-    "pzhk_-": 22
+    "pzhk_-": 19
   },
   "komunat": [
     {
@@ -145,9 +145,9 @@
         "shenim": "Raporte të drejtorive, jo të kryetarit"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "faqe",
+        "url": "https://gjilan.rks-gov.net/dokumentet/",
+        "shenim": "Menuja e Urbanizmit ka faqen «Plani zhvillimor komunal»; dokumentet nuk u hapën, kontrollohet më tej"
       }
     },
     {
@@ -595,9 +595,9 @@
         "shenim": "Vetëm raporti 6-mujor i 2024"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "pjes",
+        "url": "https://shtime.rks-gov.net/wp-content/uploads/2018/05/PZHK_Shtime2c2009-2020-1.pdf",
+        "shenim": "PZhK 2009–2020 në faqen «Planet komunale»; periudha ka mbaruar, plani i ri nuk u gjet. Ka edhe plan rregullues urban dhe plan për tokat rurale 2023–2027"
       }
     },
     {
@@ -649,9 +649,9 @@
         "shenim": "Informata-raport i kryetarit për vitin 2025"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "faqe",
+        "url": "https://viti.rks-gov.net/planet-dhe-strategjite-komunale/",
+        "shenim": "Faqja «Planet dhe Strategjitë Komunale» (18 faqe listimi) ka në tetor 2026 hartat zonale dhe rrjetet e infrastrukturës të një plani zhvillimor; teksti i planit nuk u pa në faqen e parë"
       }
     },
     {
