@@ -18,10 +18,10 @@
     "raporti_fin": 3,
     "raporti_-": 0,
     "pzhk_dok": 4,
-    "pzhk_faqe": 3,
-    "pzhk_pjes": 5,
+    "pzhk_faqe": 4,
+    "pzhk_pjes": 8,
     "pzhk_fin": 0,
-    "pzhk_-": 26
+    "pzhk_-": 22
   },
   "komunat": [
     {
@@ -37,9 +37,9 @@
         "shenim": "Raporti vjetor i punës, janar-dhjetor 2025: kryetari dhe drejtoritë (lexuar pjesërisht)"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "faqe",
+        "url": "https://decan.rks-gov.net/news/me-daten-27-qershor-2024-eshte-mbajtur-shqyrtimi-publik-per-planin-zhvillimor-komunal-2024-2032-me-banoret-e-fshatrave-beleg-kodrali-pozhar-ne-ora-1300/",
+        "shenim": "PZhK 2024–2032: ka vetëm lajm për shqyrtimin publik (qershor–korrik 2024); dokumenti nuk është i lidhur"
       }
     },
     {
@@ -199,9 +199,9 @@
         "shenim": "Faqja 'Raportet e Kryetarit': raporti për 2025 (1.4.2026) dhe janar-qershor 2026; raporte që nga 2019"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "pjes",
+        "url": "https://istog.rks-gov.net/wp-content/uploads/2018/02/Plani-Zhvillimor-Istog-teksti.pdf",
+        "shenim": "PZhK 2018–2026: teksti dhe 24 shtojca janë në faqe, por me shënimin «draft»; periudha mbaron këtë vit"
       }
     },
     {
@@ -289,9 +289,9 @@
         "shenim": "Menuja ka kategoritë 'Raportet e Kryetarit të Komunës', 'Raportet 3 mujore' dhe 'Raportet vjetore'; listat nuk u hapën (lidhjet s'ishin në menu). Debati publik më i vjetër i gjetur është i 2014"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "pjes",
+        "url": "https://kllokot.rks-gov.net/news/kuvendi-i-kllokotit-miraton-planin-zhvillimor-dhe-urban/",
+        "shenim": "Vetëm lajm: Kuvendi miratoi planin zhvillimor urban më 27.12.2012; dokumenti nuk është i lidhur"
       }
     },
     {
@@ -505,9 +505,9 @@
         "shenim": "Faqja 'Raportet e kryetarit' ka vite nga 2003 deri 2024; dokumentet e 2022-2024 nuk u hapën. Faqja e saktë: prishtinaonline.com"
       },
       "pzhk": {
-        "lloji": "-",
-        "url": "",
-        "shenim": ""
+        "lloji": "pjes",
+        "url": "https://www.prishtinaonline.com/drejtorite/planifikim-strategjik/sektori-i-planifikimit-hapesinor/pzhk",
+        "shenim": "PZhK 2012–2022 në faqen e komunës; periudha ka mbaruar, plani i ri nuk u gjet"
       }
     },
     {
