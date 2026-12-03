@@ -29,17 +29,17 @@
    "plani": {
     "lloji": "faqe",
     "url": "https://decan.rks-gov.net/plani-i-punes-2026/",
-    "shenim": "Faqe «Plani i punës 2026» ekziston (sitemap); nuk është lexuar ende"
+    "shenim": "«Plani i punës 2026» është vetëm plani për komunitetet (PDF hapet); plani i ekzekutivit/kryetarit për 2026 nuk gjendet në sitemap"
    },
    "raporti": {
     "lloji": "faqe",
     "url": "https://decan.rks-gov.net/raporti-i-punes-2025/",
-    "shenim": "Faqe «Raporti i punës 2025» dhe «Raporti i punës janar–dhjetor 2025» ekzistojnë (sitemap); nuk janë lexuar ende"
+    "shenim": "«Raporti i punës 2025» është raporti i Kuvendit Komunal (PDF hapet); raport vjetor i kryetarit nuk gjendet në sitemap (3.12.2026)"
    },
    "pzhk": {
     "lloji": "faqe",
     "url": "https://decan.rks-gov.net/plani-zhvillimor-pzhk-2024-2032/",
-    "shenim": "Faqja «Plani Zhvillimor PZhK 2024-2032» ekziston, me shqyrtim publik dhe procesverbalet e takimeve (sitemap, 3.12.2026); dokumenti nuk është lexuar ende"
+    "shenim": "Faqja «PZhK 2024–2032» (14.6.2024) ekziston, por lidhja e PDF-së së planit kthen 404 (e kontrolluar 3.12.2026). Janë të hapura njoftimi i shqyrtimit publik (qershor 2024, skanim 2 faqe) dhe raporti i shqyrtimit publik (dhjetor 2024)"
    }
   },
   {
@@ -47,12 +47,12 @@
    "plani": {
     "lloji": "dok",
     "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Kryetarit-dhe-drejtorive-2026.pdf",
-    "shenim": "Plani i kryetarit dhe i organeve ekzekutive 2026 (12.3.2026), faqja /planet-e-kryetarit/. PDF e skanuar, pa tekst të lexueshëm nga mjeti ynë"
+    "shenim": "Plani i Kryetarit dhe drejtorive 2026 (54 faqe, skanim, lexuar me OCR 3.12.2026): plane të drejtorive me aktivitete dhe afate, më pak objektiva të matshëm; projektet kapitale janë të përshkruara në f.18–53"
    },
    "raporti": {
-    "lloji": "dok",
+    "lloji": "faqe",
     "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
-    "shenim": "Raporti i kryetarit dhe i drejtorive për 2025 (12.3.2026), faqja /raportet-e-kryetarit/. PDF e skanuar; raporte vjetore edhe për 2019–2024"
+    "shenim": "Raporti i Kryetarit dhe drejtorive 2025 (103 faqe, skanim, mars 2026) ekziston; leximi me OCR në vazhdim"
    },
    "pzhk": {
     "lloji": "pjes",
@@ -181,9 +181,9 @@
     "shenim": "Raport financiar janar-qershor 2026"
    },
    "pzhk": {
-    "lloji": "faqe",
+    "lloji": "-",
     "url": "",
-    "shenim": "Vetëm raporte të vlerësimit strategjik mjedisor të PZhK; dokumenti i planit nuk shfaqet në sitemap (3.12.2026)"
+    "shenim": "Në sitemap dalin vetëm raporte të vlerësimit strategjik mjedisor të PZhK; dokumenti i planit nuk gjendet (3.12.2026)"
    }
   },
   {
