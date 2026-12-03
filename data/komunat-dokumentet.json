@@ -1,6 +1,6 @@
 {
  "id": "komunat-dokumentet",
- "gjetur": "2026-12-02",
+ "gjetur": "2026-12-03",
  "metoda": "Kërkim në faqet zyrtare rks-gov.net të komunave, pastaj hapje e faqeve kryesore për të gjetur seksionet e raporteve. Llojet: dok = dokument konkret; faqe = faqe e planeve ose raporteve (lista shpesh ngarkohet dinamikisht dhe nuk u pa nga ne); pjes = vetëm raport i një zyre ose i vjetër; fin = vetëm raporte financiare; '-' = nuk u gjet me kërkim (nuk provon që nuk ekziston). Vetëm disa dokumente janë lexuar; të tjerët janë vetëm gjetur.",
  "burim_i_perbashket": {
   "titulli": "MAPL, Raporti i performancës së komunave, janar-dhjetor 2025",
