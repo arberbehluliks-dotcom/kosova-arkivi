@@ -14,9 +14,9 @@
   "plani_-": 11,
   "raporti_dok": 15,
   "raporti_faqe": 7,
-  "raporti_pjes": 10,
+  "raporti_pjes": 11,
   "raporti_fin": 2,
-  "raporti_-": 4
+  "raporti_-": 3
  },
  "komunat": [
   {
@@ -170,9 +170,9 @@
     "shenim": "Strategjia e zhvillimit ekonomik lokal 2026-2030 (draft); jo plan pune i kryetarit"
    },
    "raporti": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "pjes",
+    "url": "https://kacanik.rks-gov.net/raportet/",
+    "shenim": "Faqja 'Raportet' ka raportin gjashtëmujor të kryetarit janar-qershor 2024 dhe raportin vjetor të ekzekutivit 2022; asgjë më të re se gusht 2024"
    }
   },
   {
