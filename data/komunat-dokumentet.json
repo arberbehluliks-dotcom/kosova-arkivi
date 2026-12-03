@@ -243,37 +243,37 @@
   {
    "komuna": "Kamenicë",
    "plani": {
-    "lloji": "dok",
-    "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
-    "shenim": "Plani i punës së ekzekutivit 2026"
+    "lloji": "faqe",
+    "url": "https://kamenice.rks-gov.net/document/plani-i-punes-se-ekzekutivit-te-komunes-se-kamenices-per-vitin-2026/",
+    "shenim": "Plani i punës së ekzekutivit për 2026 gjendet në sitemap (3.12.2026); nuk është lexuar ende"
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
-    "shenim": "Raporti i punës së kryetarit, gjashtëmujori i parë 2026"
+    "lloji": "faqe",
+    "url": "https://kamenice.rks-gov.net/raporti-per-takimin-publik-lidhur-me-gjashte-mujorin-e-pare-te-punes-se-ekzekutivit-per-vitin-2026/",
+    "shenim": "Raportet gjashtëmujore të ekzekutivit: H1 2025, H2 2025 dhe H1 2026 (raport për takimin publik); nuk janë lexuar ende"
    },
    "pzhk": {
     "lloji": "faqe",
-    "url": "https://kamenice.rks-gov.net/broshura/",
-    "shenim": "Faqja «Broshura» del në kërkim për PZhK; dokumenti nuk u hap"
+    "url": "https://kamenice.rks-gov.net/pzhk-fin-pdf/",
+    "shenim": "PZhK 2013–2023 (skaduar) dhe skedar «PZhK FIN» (version i ri/final, periudha duhet vërtetuar) plus VSM; nuk është lexuar ende"
    }
   },
   {
    "komuna": "Klinë",
    "plani": {
-    "lloji": "pjes",
-    "url": "https://kline.rks-gov.net/wp-content/uploads/2025/08/Plani-Zhvillimor-Komunal-Kline-2025-2033.pdf",
-    "shenim": "Plani zhvillimor komunal 2025-2033, jo plan pune i kryetarit"
+    "lloji": "faqe",
+    "url": "https://kline.rks-gov.net/plani-i-punes-se-ekzekutivit-per-vitin-2026/",
+    "shenim": "Plani i punës së ekzekutivit për 2026 gjendet në sitemap; nuk është lexuar ende"
    },
    "raporti": {
-    "lloji": "pjes",
-    "url": "https://kline.rks-gov.net/raportet/",
-    "shenim": "Raportet e ekzekutivit për 2017, 2020, 2021, 2022 në faqe; raporti 2024 shqyrtohet në Kuvend (procesverbal 28.2.2025) por dokumenti nuk u gjet. Faqja e saktë: kline.rks-gov.net"
+    "lloji": "faqe",
+    "url": "https://kline.rks-gov.net/raporti-i-punes-i-ekzekutivit-te-komunes-se-klines-per-vitin-2025/",
+    "shenim": "Raporti i punës i ekzekutivit për 2025 gjendet në sitemap; nuk është lexuar ende"
    },
    "pzhk": {
-    "lloji": "dok",
-    "url": "https://kline.rks-gov.net/wp-content/uploads/2025/08/Plani-Zhvillimor-Komunal-Kline-2025-2033.pdf",
-    "shenim": "PZhK 2025–2033 (gusht 2025)"
+    "lloji": "faqe",
+    "url": "",
+    "shenim": "PZhK i ri në hartim: ftesa publike për diskutim (profili 2023–2031) dhe shqyrtim të skenarëve hapësinorë 2024–2032; plan i miratuar nuk gjendet (3.12.2026)"
    }
   },
   {
@@ -289,9 +289,9 @@
     "shenim": "Menuja ka kategoritë 'Raportet e Kryetarit të Komunës', 'Raportet 3 mujore' dhe 'Raportet vjetore'; listat nuk u hapën (lidhjet s'ishin në menu). Debati publik më i vjetër i gjetur është i 2014"
    },
    "pzhk": {
-    "lloji": "pjes",
-    "url": "https://kllokot.rks-gov.net/news/kuvendi-i-kllokotit-miraton-planin-zhvillimor-dhe-urban/",
-    "shenim": "Vetëm lajm: Kuvendi miratoi planin zhvillimor urban më 27.12.2012; dokumenti nuk është i lidhur"
+    "lloji": "-",
+    "url": "",
+    "shenim": "Sitemap-i i Kllokotit (1,887 adresa) nuk ka PZhK, plan ose raport të kryetarit (3.12.2026)"
    }
   },
   {
@@ -338,14 +338,14 @@
     "shenim": "Plani vjetor i kryetarit për 2025 (viti 2026 nuk u pa në faqen e parë të listës)"
    },
    "raporti": {
-    "lloji": "dok",
-    "url": "https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf",
-    "shenim": "Raporti vjetor i punës së kryetarit, janar-dhjetor 2025; ka raporte edhe për 2022-2024"
+    "lloji": "faqe",
+    "url": "https://malisheve.rks-gov.net/formular-i-raportimit-vjetor-per-vitin-2025/",
+    "shenim": "Formular raportimi vjetor 2025 dhe raporte vjetore 2025 të drejtorive; raport vjetor i kryetarit nuk gjendet; plan ekzekutivi 2026 nuk gjendet (3.12.2026)"
    },
    "pzhk": {
-    "lloji": "-",
-    "url": "",
-    "shenim": ""
+    "lloji": "faqe",
+    "url": "https://malisheve.rks-gov.net/projekt-plani-zhvillimor-i-komunes-se-malisheves-2019-2027/",
+    "shenim": "«Projekt-plani zhvillimor 2019–2027» gjendet; nëse është miratuar duhet vërtetuar; nuk është lexuar ende"
    }
   },
   {
@@ -357,13 +357,13 @@
    },
    "raporti": {
     "lloji": "faqe",
-    "url": "https://mamushe.rks-gov.net/raportet-2/",
-    "shenim": "Faqja 'Raportet'"
+    "url": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2025/",
+    "shenim": "Raporti vjetor i punës janar–dhjetor 2025 gjendet në sitemap; nuk është lexuar ende"
    },
    "pzhk": {
-    "lloji": "pjes",
-    "url": "",
-    "shenim": "PZhK 2026–2034 në hartim: njoftim për diskutim publik dhe tre skenarë (faqja e komunës)"
+    "lloji": "faqe",
+    "url": "https://mamushe.rks-gov.net/raporti-i-shqyrtim-publik-i-tre-skenareve-te-planit-zhvillimor-komunal-te-komunes-se-mamushes-2026-2034/",
+    "shenim": "PZhK 2013–2023 (skaduar); PZhK 2026–2034 në hartim: raporti i shqyrtimit publik të 3 skenarëve"
    }
   },
   {
