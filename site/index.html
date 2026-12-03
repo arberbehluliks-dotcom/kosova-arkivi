@@ -269,6 +269,7 @@ mark { background: var(--hl); color: inherit; border-radius: 3px; padding: 0 1px
 .rkhero.down { background: color-mix(in srgb, var(--bad-fill) 14%, var(--surface)); border: 1.5px solid var(--bad-fill); }
 .rkgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; align-items: start; }
 .rkcard { display: grid; gap: 7px; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--brand); border-radius: 18px; padding: 16px 16px 14px; min-width: 0; box-shadow: var(--shadow); }
+.rkcard.hit { outline: 3px solid var(--brand); outline-offset: 3px; }
 .rkcard.up { border-top-color: var(--ok-fill); }
 .rkcard.down { border-top-color: var(--bad-fill); }
 .rkt { font: 800 17px/1.25 var(--font-display, inherit); }
@@ -1783,7 +1784,7 @@ function drawGap() {
 
 var SDGE = { 1: "🧺", 2: "🌾", 3: "🩺", 4: "🎓", 5: "⚖️", 6: "💧", 7: "⚡", 8: "💼", 9: "🏗️", 10: "🤝", 11: "🏙️", 12: "♻️", 13: "🌡️", 14: "🌊", 15: "🌳", 16: "🕊️", 17: "🌐" };
 /* Lidhja SDG → modulet e kësaj faqe: bërë nga ne sipas temës, jo tabelë zyrtare */
-var SDGMOD = { 1: [["eco", "Ekonomia në numra"], ["min", "Qeveria"]], 2: [["min", "Qeveria"]], 3: [["min", "Qeveria"]], 4: [["rank", "PISA te Renditjet"], ["min", "Qeveria"]], 5: [["min", "Qeveria"]],
+var SDGMOD = { 1: [["eco", "Ekonomia në numra"], ["min", "Qeveria"]], 2: [["min", "Qeveria"]], 3: [["min", "Qeveria"]], 4: [["rank", "PISA te Renditjet", "PISA"], ["min", "Qeveria"]], 5: [["min", "Qeveria"]],
   6: [["chain", "Premtimi → Paraja → Rezultati"]], 7: [["eco", "Ekonomia në numra"], ["chain", "Premtimi → Paraja → Rezultati"]], 8: [["eco", "Ekonomia në numra"]], 9: [["chain", "Premtimi → Paraja → Rezultati"], ["map", "Harta e komunave"]],
   10: [["eco", "Ekonomia në numra"]], 11: [["rank", "Ajri te Renditjet"], ["kom", "Komunat"]], 12: [["min", "Qeveria"]], 13: [["rank", "Ajri te Renditjet"]], 15: [["min", "Qeveria"]],
   16: [["rank", "Korrupsioni te Renditjet"], ["eu", "Integrimi evropian"], ["zot", "Regjistri i zotimeve"]], 17: [["eu", "Integrimi evropian"], ["rank", "Kosova në renditje"]] };
@@ -1816,7 +1817,7 @@ function drawSdg() {
       return '<div class="sg-mc"><span class="kd">' + esc(KIND[i.k]) + '</span><span class="nm">' + esc(i.t) + '</span><span class="vl">' + esc(i.v) + '</span><details><summary>Më shumë</summary>' + esc(i.d) + '</details><span class="sr">Burimi: <a href="' + esc(i.url) + '" target="_blank" rel="noopener">' + esc(i.src) + '</a>' + alts + ' · ' + esc(i.when) + '</span></div>';
     }).join("");
     var mods = (SDGMOD[g[0]] || []);
-    if (mods.length) body += '<div class="sg-h4">Ku ta ndjekësh në këtë faqe</div><div class="sg-flow">' + mods.map(function (m) { var mm = SDGMD[m[0]] || ["📍", ""]; return '<button type="button" class="sg-lk" data-go="' + m[0] + '"><span class="ic" aria-hidden="true">' + mm[0] + '</span><span class="tx"><b>' + esc(m[1]) + '</b><small>' + esc(mm[1]) + '</small></span><span class="ar" aria-hidden="true">→</span></button>'; }).join("") + '</div>';
+    if (mods.length) body += '<div class="sg-h4">Ku ta ndjekësh në këtë faqe</div><div class="sg-flow">' + mods.map(function (m) { var mm = SDGMD[m[0]] || ["📍", ""]; return '<button type="button" class="sg-lk" data-go="' + m[0] + '"' + (m[2] ? ' data-tg="' + esc(m[2]) + '"' : '') + '><span class="ic" aria-hidden="true">' + mm[0] + '</span><span class="tx"><b>' + esc(m[1]) + '</b><small>' + esc(mm[1]) + '</small></span><span class="ar" aria-hidden="true">→</span></button>'; }).join("") + '</div>';
     body += '<div class="sg-h4">Ministritë që punojnë për të</div><div class="sg-pills">' + d.keys.map(function (k) { return '<button type="button" class="qchip mchip" data-k="' + k + '">🏛️ ' + esc(MINK[k][1]) + '</button>'; }).join("") + '</div><p class="es">Lidhja ministri-SDG dhe lidhja me modulet është bërë nga ne sipas temës, nuk është tabelë zyrtare.</p>';
   }
   det.innerHTML = hero + body;
@@ -1824,7 +1825,10 @@ function drawSdg() {
 document.getElementById("sdgpage").addEventListener("click", function (e) {
   var t = e.target.closest("[data-sg]"), go = e.target.closest("[data-go]");
   if (t) { var n = +t.getAttribute("data-sg"); SDGSEL = SDGSEL === n ? 0 : n; drawSdg(); if (SDGSEL) $("sdgdet").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); return; }
-  if (go) { var b = document.querySelector('.modebar [data-m="' + go.getAttribute("data-go") + '"]') || document.querySelector('[data-m="' + go.getAttribute("data-go") + '"]'); if (b) { b.click(); window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); } }
+  if (go) { var b = document.querySelector('.modebar [data-m="' + go.getAttribute("data-go") + '"]') || document.querySelector('[data-m="' + go.getAttribute("data-go") + '"]'); if (b) { b.click(); var tg = go.getAttribute("data-tg"), hit = null;
+    if (tg) { Array.prototype.forEach.call(document.querySelectorAll(".rkcard"), function (c) { var h = c.querySelector(".rkt"); if (!hit && h && h.textContent.indexOf(tg) > -1) hit = c; }); }
+    if (hit) { hit.classList.add("hit"); setTimeout(function () { hit.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); }, 120); setTimeout(function () { hit.classList.remove("hit"); }, 4500); }
+    else window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); } }
 });
 var REG = [
   { l: "E realizuar", n: 139, c: "var(--ok)" },
