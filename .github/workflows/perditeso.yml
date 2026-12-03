@@ -25,6 +25,8 @@ jobs:
       - name: Kontrolli i lidhjeve të burimeve
         continue-on-error: true
         run: python3 motor/kontrollo_lidhjet.py 2>&1 | tee -a data/motor.log
+      - name: Kontrolli i koherencës së shifrave (ndal publikimin nëse ka gabime)
+        run: python3 motor/kontrollo_koherencen.py 2>&1 | tee -a data/motor.log; exit ${PIPESTATUS[0]}
       - name: Ruaj rezultatin
         run: |
           git config user.name "motori"; git config user.email "motori@users.noreply.github.com"
