@@ -63,6 +63,13 @@ def gjej_feed(html_bajt, baza):
                 return urllib.parse.urljoin(baza + "/", html.unescape(h.group(1)))
     return None
 
+def diag(bajt):
+    """Diagnostikë për raport: sa lidhje /news/, sa data DD/MM/YYYY, dhe copëz HTML rreth lidhjes së parë."""
+    t = bajt.decode("utf-8", "ignore")
+    i = t.find("/news/")
+    cop = re.sub(r"\s+", " ", t[max(0, i - 60):i + 260]) if i >= 0 else re.sub(r"\s+", " ", t[:200])
+    return "[%d bajt, %d lidhje /news/, %d data; %s]" % (len(t), t.count("/news/"), len(re.findall(r"\d{1,2}/\d{1,2}/20\d{2}", t)), cop)
+
 def lexo_lista(bajt, baza):
     """Rezervë: faqja e lajmeve (HTML) kur nuk ka feed. Merr lidhjet /news/... me titull dhe <time datetime>; pa datë anashkalohet."""
     t = bajt.decode("utf-8", "ignore")
@@ -122,7 +129,7 @@ def burimi(b, merr_fn=merr):
             it = lexo_lista(merr_fn(baza + lp), baza)
             if it:
                 return b["id"], it, "html:" + lp
-            gabime.append("html %s: pa lajme me datë" % lp)
+            gabime.append("html %s: pa lajme me datë %s" % (lp, diag(merr_fn(baza + lp))))
         except Exception as e:
             gabime.append("html %s: %s" % (lp, getattr(e, "code", "") or type(e).__name__))
     return b["id"], None, gabime
