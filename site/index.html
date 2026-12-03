@@ -3919,13 +3919,32 @@ function drawKomPl() {
 }
 drawKomPl();
 var KOMMEAS = [
-  { n: "Hani i Elezit", t: "Plani i punës së kryetarit 2026", u: "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf", note: "Plani ka afate dhe buxhet për secilin projekt. Nuk gjetëm raport të 2026-ës që i krahason me planin.", it: [
+  { n: "Hani i Elezit", t: "Plani i punës së kryetarit 2026", u: "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf", note: "Plani ka afate dhe buxhet për secilin projekt. Raporti financiar janar–qershor 2026 ekziston, por nuk i emërton projektet e planit: nga ai nuk shihet sa u realizua secili.", u2: "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf", it: [
+    ["Shpenzimi kapital total (raporti financiar)", "gjysma e vitit", "€101,531 nga €1.39 mln", 7.3],
     ["Asfaltimi Gorancë–Krivenik, faza II", "maj–shtator 2026", "€694,000", null],
     ["Tregu ditor në Han të Elezit", "janar–qershor 2026", "€32,000", null],
     ["Rehabilitimi i hapësirave turistike", "janar–qershor 2026", "€120,000", null],
     ["Rehabilitimi i infrastrukturës në 5 institucione arsimore", "janar–shtator 2026", "€55,000", null],
     ["Ndihmë për çdo të porsalindur", "gjatë 2026", "€100 për fëmijë", null],
-    ["Harta zonale e komunës", "deri në fund të verës 2026", "pa buxhet të shënuar", null]
+    ["Harta zonale e komunës", "deri në fund të verës 2026", "pa buxhet të shënuar", null],
+    ["Sistemi evropian për parashikimin e përmbytjeve", "gjysma e vitit", "€82,204 të shpenzuara (99.76%)", 99.8]
+  ] },
+  { n: "Kamenicë", t: "Plani i punës së kryetarit 2026", u: "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf", note: "Plani ka buxhet, afate dhe tregues konkretë (p.sh. 3,100 objekte të rianketuara). Raporti i kryetarit i korrikut nuk u hap, prandaj nuk e dimë sa u realizua.", it: [
+    ["Subvencionimi i qumështit (€0.05 për litër)", "shkurt–mars dhe korrik–gusht", "€100,000", null],
+    ["Mekanizimi bujqësor", "shtator–tetor", "€30,000", null],
+    ["Trajtimi i qenve endacakë", "gjatë vitit", "€25,000", null],
+    ["Fara dhe plehra për fermerët", "shtator–tetor", "€15,000", null],
+    ["Të hyrat nga tatimi në pronë (synim)", "gjatë vitit", "€602,360", null],
+    ["Investime kapitale", "gjatë vitit", "€155,000", null]
+  ] },
+  { n: "Pejë", t: "Raporti buxhetor janar–qershor 2026", u: "https://peja.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-9.pdf", note: "Raporti është buxhetor, jo raport i planit të punës: tregon shpenzimin, jo përparimin fizik të projekteve.", it: [
+    ["Investimet kapitale", "gjysma e vitit", "€2.81 nga €16.38 mln", 17.2],
+    ["Teatri", "gjysma e vitit", "€0 nga €630,000", 0],
+    ["Deponitë", "gjysma e vitit", "€500,000 (50%)", 50]
+  ] },
+  { n: "Deçan", t: "Raporti 6-mujor i punës së kryetarit 2026", u: "https://decan.rks-gov.net/wp-content/uploads/2026/07/Raporti-6-mujor-i-punes-se-Kryetarit-2026.pdf", note: "Raporti jep kontratat dhe shpenzimin, jo përparimin fizik të punimeve.", it: [
+    ["Buxheti kapital", "gjysma e vitit", "€2.19 nga €3.47 mln", 63.2],
+    ["Të hyrat vetanake të planifikuara për investime", "gjysma e vitit", "€64,740 nga €550,000", 11.8]
   ] },
   { n: "Lipjan", t: "Raporti 6-mujor janar–qershor 2026", u: "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf", note: "Raporti krahason shumicën e rreshtave me buxhetin, jo me planin e punës. Shifrat e buxhetit total ndryshojnë brenda raportit.", it: [
     ["Ekzekutimi i buxhetit total", "gjysma e vitit", "€14.74 nga €27.88 mln", 52.9],
@@ -3933,6 +3952,8 @@ var KOMMEAS = [
     ["Të hyrat vetanake", "gjysma e vitit", "€1.71 nga €3.37 mln", 50.9],
     ["Asfaltimi Llugaxhi dhe Dobrajë e Madhe, faza I", "gjysma e vitit", "€61,674 nga €317,426", 19.4],
     ["Asfaltimi Hallaq i Madh, Mirenë, Kraishtë", "gjysma e vitit", "€0 nga €160,000", 0],
+    ["Asfaltimi Banullë–Gllavicë–Marevc–Qallapek", "gjysma e vitit", "€0 nga €147,200", 0],
+    ["Anekset e kanalizimit", "gjysma e vitit", "€0 nga €70,000", 0],
     ["Auditimet e planifikuara të Njësisë së Auditimit", "plani vjetor 2026", "5 nga 10", 50]
   ] },
   { n: "Obiliq", t: "Raporti janar–qershor 2026", u: "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf", note: "Raporti nuk i krahason rezultatet me planin e punës 2026; jep kryesisht numra të punës së bërë.", it: [
@@ -3959,8 +3980,8 @@ var KOMMEAS = [
 ];
 function drawKomMeas() {
   var el = $("kommeas"); if (!el) return;
-  el.innerHTML = '<p class="lead">Çfarë mund të matet: projekte me afat dhe buxhet, dhe sa u realizua deri në qershor 2026 (Suhareka: deri në mars) aty ku komuna ka botuar raport. Vetëm 5 nga 38 komunat kanë të dhëna të tilla të gjetura dhe të lexuara nga ne.</p>' + KOMMEAS.map(function (k) {
-    return '<div class="mp"><h4>' + esc(k.n) + '</h4><div class="mp-s"><a href="' + esc(k.u) + '" target="_blank" rel="noopener">' + esc(k.t) + '</a> <em class="fmt">PDF</em></div>' + k.it.map(function (r) {
+  el.innerHTML = '<p class="lead">Çfarë mund të matet: projekte me afat dhe buxhet, dhe sa u realizua deri në qershor 2026 (Suhareka: deri në mars) aty ku komuna ka botuar raport. Vetëm 8 nga 38 komunat kanë të dhëna të tilla të gjetura dhe të lexuara nga ne. Raportet janë të vetë komunave: shifrat janë pretendimet e tyre, jo verifikim i pavarur.</p>' + KOMMEAS.map(function (k) {
+    return '<div class="mp"><h4>' + esc(k.n) + '</h4><div class="mp-s"><a href="' + esc(k.u) + '" target="_blank" rel="noopener">' + esc(k.t) + '</a> <em class="fmt">PDF</em>' + (k.u2 ? ' · <a href="' + esc(k.u2) + '" target="_blank" rel="noopener">Raporti financiar</a> <em class="fmt">PDF</em>' : "") + '</div>' + k.it.map(function (r) {
       var p = r[3];
       return '<div class="mp-r"><b>' + esc(r[0]) + '</b><span>' + esc(r[1]) + ' · ' + esc(r[2]) + '</span>' + (p === null ? '' : '<span class="lf-bar" role="img" aria-label="' + p + '% e realizuar"><i style="width:' + Math.max(p, 1) + '%;background:var(--' + (p >= 60 ? 'ok' : p >= 30 ? 'prog' : 'bad') + '-fill)"></i></span><small>' + p + '% deri në qershor 2026</small>') + '</div>';
     }).join('') + '<p class="br-n">' + esc(k.note) + '</p></div>';
