@@ -16,7 +16,12 @@
     "raporti_faqe": 9,
     "raporti_pjes": 11,
     "raporti_fin": 3,
-    "raporti_-": 0
+    "raporti_-": 0,
+    "pzhk_dok": 3,
+    "pzhk_faqe": 2,
+    "pzhk_pjes": 4,
+    "pzhk_fin": 0,
+    "pzhk_-": 29
   },
   "komunat": [
     {
@@ -30,6 +35,11 @@
         "lloji": "dok",
         "url": "https://decan.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-Kryetari.pdf",
         "shenim": "Raporti vjetor i punës, janar-dhjetor 2025: kryetari dhe drejtoritë (lexuar pjesërisht)"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -43,6 +53,11 @@
         "lloji": "dok",
         "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
         "shenim": "Raporti i kryetarit dhe i drejtorive për 2025 (12.3.2026), faqja /raportet-e-kryetarit/. PDF e skanuar; raporte vjetore edhe për 2019–2024"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -56,6 +71,11 @@
         "lloji": "dok",
         "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2025/02/Raport-i-punes-2024-Final.pdf",
         "shenim": "Raporti i punës 2024; raporti 2025 nuk u gjet (ka raporte financiare 2025)"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -69,6 +89,11 @@
         "lloji": "pjes",
         "url": "https://ferizaj.rks-gov.net/raporti-i-punes-per-vitin-2025-zyra-e-informimit-dhe-komunikimit-publik-docx/",
         "shenim": "Vetëm raporti i një zyre (Informimi), jo i kryetarit"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -82,6 +107,11 @@
         "lloji": "pjes",
         "url": "https://fushekosove.rks-gov.net/raportet-e-kryetarit/",
         "shenim": "Faqja 'Raportet e Kryetarit' ka vetëm raportin për 2018; pjesa tjetër janë fleta poseduese pronash. Raport i fundit i kryetarit nuk u gjet"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -95,6 +125,11 @@
         "lloji": "pjes",
         "url": "https://gjakova.rks-gov.net/raporti-i-punes-i-qkmf-se-per-vitin-2025/",
         "shenim": "Vetëm raporti i QKMF-së 2025, jo i kryetarit"
+      },
+      "pzhk": {
+        "lloji": "dok",
+        "url": "https://gjakova.rks-gov.net/wp-content/uploads/2025/05/Plani-Zhvillimor-Komunal-2022-2030_compressed.pdf",
+        "shenim": "PZhK 2022–2030"
       }
     },
     {
@@ -108,6 +143,11 @@
         "lloji": "pjes",
         "url": "https://gjilan.rks-gov.net/raportet-5/",
         "shenim": "Raporte të drejtorive, jo të kryetarit"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -121,6 +161,11 @@
         "lloji": "dok",
         "url": "https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
         "shenim": "Vendim për miratimin e raportit të kryetares, qershor-nëntor 2025 (vendimi, jo raporti vetë)"
+      },
+      "pzhk": {
+        "lloji": "pjes",
+        "url": "https://unhabitat-kosovo.org/wp-content/uploads/2014/09/Kuvendi-Komunal-i-Gra%C3%A7anic%C3%ABs-miraton-Planin-Zhvillimor-Komunal-2014-2029.pdf",
+        "shenim": "PZhK 2014–2029; burim i UN-Habitat, jo i faqes së komunës"
       }
     },
     {
@@ -134,6 +179,11 @@
         "lloji": "fin",
         "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
         "shenim": "Raport financiar janar-qershor 2026"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -147,6 +197,11 @@
         "lloji": "dok",
         "url": "https://istog.rks-gov.net/raportet-e-kryetarit/",
         "shenim": "Faqja 'Raportet e Kryetarit': raporti për 2025 (1.4.2026) dhe janar-qershor 2026; raporte që nga 2019"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -160,6 +215,11 @@
         "lloji": "faqe",
         "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026/",
         "shenim": "Faqja Transparenca; ka kategori \"Plane Pune dhe Raporte Vjetore\""
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -173,6 +233,11 @@
         "lloji": "pjes",
         "url": "https://kacanik.rks-gov.net/raportet/",
         "shenim": "Faqja 'Raportet' ka raportin gjashtëmujor të kryetarit janar-qershor 2024 dhe raportin vjetor të ekzekutivit 2022; asgjë më të re se gusht 2024"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -186,6 +251,11 @@
         "lloji": "dok",
         "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
         "shenim": "Raporti i punës së kryetarit, gjashtëmujori i parë 2026"
+      },
+      "pzhk": {
+        "lloji": "faqe",
+        "url": "https://kamenice.rks-gov.net/broshura/",
+        "shenim": "Faqja «Broshura» del në kërkim për PZhK; dokumenti nuk u hap"
       }
     },
     {
@@ -199,6 +269,11 @@
         "lloji": "pjes",
         "url": "https://kline.rks-gov.net/raportet/",
         "shenim": "Raportet e ekzekutivit për 2017, 2020, 2021, 2022 në faqe; raporti 2024 shqyrtohet në Kuvend (procesverbal 28.2.2025) por dokumenti nuk u gjet. Faqja e saktë: kline.rks-gov.net"
+      },
+      "pzhk": {
+        "lloji": "dok",
+        "url": "https://kline.rks-gov.net/wp-content/uploads/2025/08/Plani-Zhvillimor-Komunal-Kline-2025-2033.pdf",
+        "shenim": "PZhK 2025–2033 (gusht 2025)"
       }
     },
     {
@@ -212,6 +287,11 @@
         "lloji": "faqe",
         "url": "https://kllokot.rks-gov.net/",
         "shenim": "Menuja ka kategoritë 'Raportet e Kryetarit të Komunës', 'Raportet 3 mujore' dhe 'Raportet vjetore'; listat nuk u hapën (lidhjet s'ishin në menu). Debati publik më i vjetër i gjetur është i 2014"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -225,6 +305,11 @@
         "lloji": "faqe",
         "url": "https://leposaviq.rks-gov.net/raportet/",
         "shenim": "Faqja \"Raportet\" nën Kryetari; lista ngarkohet dinamikisht dhe nuk u pa nga ne"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -238,6 +323,11 @@
         "lloji": "dok",
         "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
         "shenim": "Raporti 6-mujor 2026 (lexuar)"
+      },
+      "pzhk": {
+        "lloji": "pjes",
+        "url": "https://lipjan.rks-gov.net/wp-content/uploads/2022/01/Plani-Zhvillimor-Komunal-i-Lipjanit-2013-2023-.pdf",
+        "shenim": "PZhK 2013–2023+ në faqe; për 2023–2031 ka vetëm profil drafti"
       }
     },
     {
@@ -251,6 +341,11 @@
         "lloji": "dok",
         "url": "https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf",
         "shenim": "Raporti vjetor i punës së kryetarit, janar-dhjetor 2025; ka raporte edhe për 2022-2024"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -264,6 +359,11 @@
         "lloji": "faqe",
         "url": "https://mamushe.rks-gov.net/raportet-2/",
         "shenim": "Faqja 'Raportet'"
+      },
+      "pzhk": {
+        "lloji": "pjes",
+        "url": "",
+        "shenim": "PZhK 2026–2034 në hartim: njoftim për diskutim publik dhe tre skenarë (faqja e komunës)"
       }
     },
     {
@@ -277,6 +377,11 @@
         "lloji": "pjes",
         "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/03/Raporti-vjetor-i-punes-DAP.pdf",
         "shenim": "Vetëm raporti i një drejtorie (DAP)"
+      },
+      "pzhk": {
+        "lloji": "faqe",
+        "url": "https://kk.rks-gov.net/mitroviceejugut/qyteti/planet-komunale/",
+        "shenim": "Faqja «Planet komunale»; dokumenti nuk u hap"
       }
     },
     {
@@ -290,6 +395,11 @@
         "lloji": "dok",
         "url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf",
         "shenim": "Raporti i punës janar-qershor 2025 dhe vjetori 2024; asgjë më e re se korriku 2025"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -303,6 +413,11 @@
         "lloji": "fin",
         "url": "https://novoberde.rks-gov.net/performanca-komunale/",
         "shenim": "Vetëm raporte financiare dhe faqja e performancës"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -316,6 +431,11 @@
         "lloji": "dok",
         "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf",
         "shenim": "Raporti janar-qershor 2026 (lexuar)"
+      },
+      "pzhk": {
+        "lloji": "dok",
+        "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/02/PZHK-Obiliq-2023-2031fff.pdf",
+        "shenim": "PZhK 2023–2031 (ngarkuar në shkurt 2026)"
       }
     },
     {
@@ -329,6 +449,11 @@
         "lloji": "fin",
         "url": "https://partesh.rks-gov.net/raportet-financiare/",
         "shenim": "Vetëm raporte financiare"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -342,6 +467,11 @@
         "lloji": "dok",
         "url": "https://peja.rks-gov.net/wp-content/uploads/2026/07/Raporti-Gjashtemujor-Janar-Qershor-2026.pdf",
         "shenim": "Raporti gjashtëmujor 2026 + vjetori 2025; raporte që nga 2021 (faqja: peja.rks-gov.net/raportet/)"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -355,6 +485,11 @@
         "lloji": "pjes",
         "url": "https://podujeve.rks-gov.net/planet-dhe-raportet-e-punes-12/",
         "shenim": "Faqja ka raporte vetëm të Drejtorisë së Bujqësisë (2023-2025)"
+      },
+      "pzhk": {
+        "lloji": "pjes",
+        "url": "https://podujeve.rks-gov.net/wp-content/uploads/2025/02/PZHK-Podujeve_FINAL.pdf",
+        "shenim": "PZhK 2016–2025: periudha ka mbaruar; plani i ri nuk u gjet"
       }
     },
     {
@@ -368,6 +503,11 @@
         "lloji": "faqe",
         "url": "https://www.prishtinaonline.com/dokumente/raportet-e-kryetarit/2011",
         "shenim": "Faqja 'Raportet e kryetarit' ka vite nga 2003 deri 2024; dokumentet e 2022-2024 nuk u hapën. Faqja e saktë: prishtinaonline.com"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -381,6 +521,11 @@
         "lloji": "dok",
         "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-Punes-se-Kryetarit-Janar-Qershor-2026_compressed.pdf",
         "shenim": "Raporti i punës së kryetarit janar-qershor 2026; ka edhe vjetorin 2025 (lexuar)"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -394,6 +539,11 @@
         "lloji": "pjes",
         "url": "https://ranillug.rks-gov.net/raportet-periodike/",
         "shenim": "Raporte financiare dhe njoftimi për raportin e performancës 2023; raport pune nuk u pa"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -407,6 +557,11 @@
         "lloji": "pjes",
         "url": "https://rahovec.rks-gov.net/raportet-9/",
         "shenim": "Raporte vetëm të Njësisë për të Drejtat e Njeriut; menuja ka \"Raportet Kryetari\" që nuk u hap"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -420,6 +575,11 @@
         "lloji": "faqe",
         "url": "https://shterpce.rks-gov.net/raportet/",
         "shenim": "Faqja 'Raportet' ekziston (menuja Kryetari/Komuna) me filtër 'Raportet Financiare'; lista ngarkohet dinamikisht dhe nuk u pa"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -433,6 +593,11 @@
         "lloji": "pjes",
         "url": "https://shtime.rks-gov.net/wp-content/uploads/2024/07/Raporti-6-mujor-i-Punes-se-ekzekutivit-ne-Komunen-e-Shtimes-7.pdf",
         "shenim": "Vetëm raporti 6-mujor i 2024"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -446,6 +611,11 @@
         "lloji": "faqe",
         "url": "https://skenderaj.rks-gov.net/raportet/",
         "shenim": "Faqja 'Raportet' ka kategori 'Raporti i punës së Zyrës së Kryetarit' (24 faqe); faqja e parë ka vetëm raporte financiare 2026 dhe vjetorin financiar 2025. Dokumenti i kryetarit nuk u hap"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -459,6 +629,11 @@
         "lloji": "dok",
         "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/04/Raporti-Janar-Mars-2026-3.pdf",
         "shenim": "Lexuar: tremujori I 2026; ka edhe raport vjetor 2025 dhe janar–qershor 2025"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -472,6 +647,11 @@
         "lloji": "dok",
         "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025.pdf",
         "shenim": "Informata-raport i kryetarit për vitin 2025"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -485,6 +665,11 @@
         "lloji": "dok",
         "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/03/Raporti-per-situaten-ekonomike-financiare-dhe-zbatimin-e-planeve-investuese-per-vitin-2025.pdf",
         "shenim": "Raport për gjendjen ekonomike-financiare dhe zbatimin e planeve investuese 2025 (31.3.2026); ka edhe 6-mujor 2025"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -498,6 +683,11 @@
         "lloji": "faqe",
         "url": "https://zubinpotok.rks-gov.net/en/reports/",
         "shenim": "Seksioni 'Reports' ekziston te menuja e kryetarit, por lista ngarkohet dinamikisht dhe nuk u pa"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     },
     {
@@ -511,6 +701,11 @@
         "lloji": "faqe",
         "url": "https://zvecan.rks-gov.net/raportet/",
         "shenim": "Seksioni 'Raportet' ekziston te menuja e kryetarit, por lista ngarkohet dinamikisht dhe nuk u pa"
+      },
+      "pzhk": {
+        "lloji": "-",
+        "url": "",
+        "shenim": ""
       }
     }
   ]
