@@ -1,5 +1,5 @@
 {
- "data": "2026-12-02",
+ "data": "2026-12-03",
  "ok": [
   "mbpzhr",
   "md",
@@ -135,11 +135,11 @@
    "html /: pa lajme me datë"
   ],
   "mm": [
-   "/feed/: URLError",
+   "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: URLError",
+   "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë",
@@ -197,11 +197,11 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: 404",
+   "html /news/: URLError",
    "html /: pa lajme me datë"
   ],
   "k-drenas": [
-   "/feed/: URLError",
+   "/feed/: 2",
    "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
@@ -236,11 +236,11 @@
   "k-gjilan": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: URLError",
+   "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
-   "html /lajmet-2/: URLError",
+   "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë",
    "html /: pa lajme me datë"
   ],
@@ -263,7 +263,7 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: 404",
+   "html /news/: URLError",
    "html /: pa lajme me datë"
   ],
   "k-istog": [
@@ -279,7 +279,7 @@
   ],
   "k-junik": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
@@ -290,18 +290,18 @@
   ],
   "k-kacanik": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: URLError",
+   "html /news/: pa lajme me datë",
    "html /: pa lajme me datë"
   ],
   "k-kamenice": [
    "/feed/: 2",
-   "/rss.xml: 404",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
@@ -322,8 +322,8 @@
    "html /: pa lajme me datë"
   ],
   "k-kllokot": [
-   "/feed/: 2",
-   "/rss.xml: 404",
+   "/feed/: URLError",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
@@ -340,7 +340,7 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: URLError",
+   "html /news/: pa lajme me datë",
    "html /: pa lajme me datë"
   ],
   "k-lipjan": [
@@ -362,7 +362,7 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: URLError",
+   "html /news/: 404",
    "html /: pa lajme me datë"
   ],
   "k-mamushe": [
@@ -395,7 +395,7 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: pa lajme me datë",
+   "html /news/: URLError",
    "html /: pa lajme me datë"
   ],
   "k-novoberde": [
@@ -421,14 +421,14 @@
    "html /: pa lajme me datë"
   ],
   "k-partesh": [
-   "/feed/: URLError",
-   "/rss.xml: 404",
+   "/feed/: 2",
+   "/rss.xml: URLError",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: URLError",
+   "html /news/: 404",
    "html /: pa lajme me datë"
   ],
   "k-peje": [
@@ -467,7 +467,7 @@
   "k-prizren": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: 2",
+   "/?feed=rss2: URLError",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
@@ -483,13 +483,13 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: URLError",
+   "html /news/: pa lajme me datë",
    "html /: pa lajme me datë"
   ],
   "k-rahovec": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: 2",
+   "/?feed=rss2: URLError",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
@@ -503,9 +503,9 @@
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
-   "html /lajmet/: URLError",
+   "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: pa lajme me datë",
+   "html /news/: URLError",
    "html /: pa lajme me datë"
   ],
   "k-shtime": [
@@ -582,7 +582,7 @@
    "wp-json: 403",
    "html /lajmet/: pa lajme me datë",
    "html /lajmet-2/: pa lajme me datë",
-   "html /news/: pa lajme me datë",
+   "html /news/: URLError",
    "html /: pa lajme me datë"
   ]
  }
