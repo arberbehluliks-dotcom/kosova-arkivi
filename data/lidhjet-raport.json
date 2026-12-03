@@ -34,7 +34,7 @@
   },
   {
    "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/qellimet/mkrs.json",
     "site/index.html"
@@ -239,6 +239,14 @@
   {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
+   "ku": [
+    "data/dokumentet-burimore.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/programet-partive.json"
