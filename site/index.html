@@ -4,7 +4,7 @@
 .epr-bars{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;height:190px}.epr-c{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative;gap:2px}
 .epr-bar{width:100%;max-width:44px;background:var(--brand,#1c4fd7);border-radius:6px 6px 0 0;min-height:4px}.epr-v{font-size:13px}.epr-y{font-size:12px;font-weight:600}.epr-d{font-size:11px;color:var(--muted,#5b6577)}
 .epr-ev{list-style:none;margin:10px 0 0;padding:0;font-size:13px;display:grid;gap:4px}.epr-n{font-size:12px;color:var(--muted,#5b6577);margin:8px 0 0}
-.bk{display:inline-flex;align-items:center;gap:6px;margin:8px 0;padding:10px 16px;border:1px solid var(--line,#c9d3e3);border-radius:999px;background:#fff;color:inherit;font:600 15px/1 inherit;cursor:pointer;min-height:44px}.bk:hover{background:#eef3fb}
+.bk{display:inline-flex;align-items:center;gap:8px;margin:8px 0;padding:12px 22px;border:2px solid var(--brand);border-radius:999px;background:var(--brand);color:var(--onbrand,#fff);font-family:inherit;font-weight:800;font-size:18px;line-height:1;letter-spacing:.2px;cursor:pointer;min-height:48px;box-shadow:0 2px 10px rgba(0,0,0,.3)}.bk:hover,.bk:focus-visible{filter:brightness(1.1)}
 </style></head><body>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikona/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="ikona/ikona-192.png"><meta name="theme-color" content="#2447a6">
 <title>Monitori i Planit</title>
@@ -21,7 +21,7 @@
    Palette follows Kosovo's flag: blue as brand, gold as accent; status colors are green, amber, coral. */
 :root {
   --bg: #f3f6fc; --surface: #ffffff; --fg: #13203d; --muted: #586987; --line: #dce5f2; --track: #e4ebf6;
-  --brand: #2447a6; --brand-soft: #e5ecfb; --gold: #e0a920; --accent: #2447a6;
+  --onbrand: #ffffff; --brand: #2447a6; --brand-soft: #e5ecfb; --gold: #e0a920; --accent: #2447a6;
   --ok: #0f7a4c; --ok-soft: #dbf3e6; --ok-fill: #1fae6d;
   --late: #2f7a3a;
   --prog: #985500; --prog-soft: #fdebc6; --prog-fill: #e7a02a;
@@ -36,7 +36,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0c1630; --surface: #131f3f; --fg: #e8eefc; --muted: #a3b3d3; --line: #243659; --track: #1f2f52;
-    --brand: #7ea6ff; --brand-soft: #1b2d5a; --gold: #f2c14e; --accent: #7ea6ff;
+    --onbrand: #0b1530; --brand: #7ea6ff; --brand-soft: #1b2d5a; --gold: #f2c14e; --accent: #7ea6ff;
     --ok: #5fd49b; --ok-soft: #103a2b; --ok-fill: #2fc482; --late: #a0d27d;
     --prog: #f2b45a; --prog-soft: #3d2d0e; --prog-fill: #f0ae3d;
     --bad: #ff8f86; --bad-soft: #44201e; --bad-fill: #f06a61;
@@ -47,7 +47,7 @@
 }
 :root[data-theme="dark"] {
   --bg: #0c1630; --surface: #131f3f; --fg: #e8eefc; --muted: #a3b3d3; --line: #243659; --track: #1f2f52;
-  --brand: #7ea6ff; --brand-soft: #1b2d5a; --gold: #f2c14e; --accent: #7ea6ff;
+  --onbrand: #0b1530; --brand: #7ea6ff; --brand-soft: #1b2d5a; --gold: #f2c14e; --accent: #7ea6ff;
   --ok: #5fd49b; --ok-soft: #103a2b; --ok-fill: #2fc482; --late: #a0d27d;
   --prog: #f2b45a; --prog-soft: #3d2d0e; --prog-fill: #f0ae3d;
   --bad: #ff8f86; --bad-soft: #44201e; --bad-fill: #f06a61;
