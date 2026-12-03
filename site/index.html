@@ -4566,11 +4566,30 @@ function zCardFjp(f) {
     zRow("", "Ku u tha", esc(f.vend)) + zRow("", "Afati", esc(f.afatT)) + zRow("", "Çfarë dimë tani", esc(f.ev)) +
     '<div class="es">Burimi: <a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.burim) + '</a></div></div>';
 }
+var FCSRC = { AAK: "AAK · zgjedhjet 7.6.2026", PDK: "PDK · zgjedhjet 28.12.2025", LDK: "LDK · programi dhjetor 2024" };
+function drawFc() {
+  if (typeof PZ === "undefined" || !PZ || !PZ.rreshta) return '<p class="lead">Premtimet e fushatës po ngarkohen…</p>';
+  var bySek = {}; PZ.rreshta.forEach(function (r) { (bySek[r.sektori] = bySek[r.sektori] || []).push(r); });
+  var n = 0; PZ.rreshta.forEach(function (r) { ["AAK", "PDK", "LDK"].forEach(function (k) { if (r[k]) n++; }); });
+  var h = '<div class="zsum"><div><b>' + n + '</b>premtime me shifër nga fushatat</div><div><b>3</b>parti me program të lexuar</div><div><b>VV</b>pa program të publikuar</div></div>';
+  h += '<div class="notebox" style="margin-bottom:12px"><b>Çfarë u premtua në fushatë.</b> Këtu janë premtimet me shifër nga programet zyrtare të partive, me faqen ku gjenden. Partitë në opozitë nuk i zbatojnë vetë: llogaria e tyre është a i kanë propozuar dhe votuar si ligje. Për Vetëvendosjen, programi nuk është publikuar; premtimet e saj ndiqen te «Fjalët publike» dhe te «Qeveria 2026-2030». ' + esc(PZ.paralajmerim || "") + '</div>';
+  Object.keys(bySek).forEach(function (sek) {
+    h += '<h3 class="p30sec">' + esc(sek) + '</h3><div class="rkgrid">' + bySek[sek].map(function (r) {
+      var rows = ["AAK", "PDK", "LDK"].filter(function (k) { return r[k]; }).map(function (k) {
+        return zRow("", FCSRC[k], '«' + esc(r[k].vlera) + '» <small>(' + esc(r[k].vendi) + ')</small>');
+      }).join("");
+      var live = r.parametri === "Paga minimale" ? '<div class="es">Sot: paga minimale bruto është €500 nga korriku 2026, e vendosur nga Qeveria (shih Qeveria 2026-2030).</div>' : "";
+      return '<div class="zc"><div class="zv-top"><span class="who">Premtim i fushatës</span>' + zBadge("prog", "⏳ Mandati vazhdon") + '</div><h4>' + esc(r.parametri) + '</h4>' + rows + live + '</div>';
+    }).join("") + '</div>';
+  });
+  return h;
+}
 var ZOTM = "p26";
 var ZSTART = new Date(2026, 8, 13);
 var ZMAND = [
   { k: "p26", t: "Qeveria 2026-2030", st: "Në fuqi" },
   { k: "fp", t: "Fjalët publike", st: "Të reja" },
+  { k: "fc", t: "Premtimet e fushatës", st: "Të reja" },
   { k: "g21", t: "Qeveria 2021-2025", st: "E arkivuar" },
   { k: "kom21", t: "Kryetarët 2021-2025", st: "E arkivuar" }
 ];
@@ -4618,7 +4637,9 @@ function zCard26(z) {
 function drawZot() {
   $("zbar").innerHTML = ZMAND.map(function (m) { return '<button type="button" data-z="' + m.k + '" aria-pressed="' + (m.k === ZOTM) + '">' + esc(m.t) + ' · ' + esc(m.st) + '</button>'; }).join("");
   var h = "";
-  if (ZOTM === "fp") {
+  if (ZOTM === "fc") {
+    h += drawFc();
+  } else if (ZOTM === "fp") {
     h += '<div class="zsum"><div><b>' + FJP.length + '</b>fjalë të ndjekura</div><div><b>' + FJP.filter(function (f) { return f.st === "pritje"; }).length + '</b>me afat ende të hapur</div><div><b>' + FJP.filter(function (f) { return f.st === "pa"; }).length + '</b>pa të dhëna</div></div>';
     h += '<div class="notebox" style="margin-bottom:12px"><b>Çdo fjalë ka llogari.</b> Këtu ruajmë atë që zyrtarët thonë publikisht dhe kur e thonë, fjalë për fjalë, me lidhje te burimi zyrtar. «Realizuar» shkruhet vetëm me dëshmi të pavarur. Kur afati kalon pa dëshmi, shkruajmë «Pa të dhëna». Regjistri po plotësohet: tani ka vetëm fjalime të Kryeministrit nga faqja e Kryeministrisë; ministrat dhe deputetët shtohen vazhdimisht.</div>';
     h += '<div class="rkgrid">' + FJP.map(zCardFjp).join("") + '</div>';
