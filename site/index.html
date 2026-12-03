@@ -1784,10 +1784,10 @@ function drawGap() {
 
 var SDGE = { 1: "🧺", 2: "🌾", 3: "🩺", 4: "🎓", 5: "⚖️", 6: "💧", 7: "⚡", 8: "💼", 9: "🏗️", 10: "🤝", 11: "🏙️", 12: "♻️", 13: "🌡️", 14: "🌊", 15: "🌳", 16: "🕊️", 17: "🌐" };
 /* Lidhja SDG → modulet e kësaj faqe: bërë nga ne sipas temës, jo tabelë zyrtare */
-var SDGMOD = { 1: [["eco", "Ekonomia në numra"], ["min", "Qeveria"]], 2: [["min", "Qeveria"]], 3: [["min", "Qeveria"]], 4: [["rank", "PISA te Renditjet", "PISA"], ["min", "Qeveria"]], 5: [["min", "Qeveria"]],
-  6: [["chain", "Premtimi → Paraja → Rezultati"]], 7: [["eco", "Ekonomia në numra"], ["chain", "Premtimi → Paraja → Rezultati"]], 8: [["eco", "Ekonomia në numra"]], 9: [["chain", "Premtimi → Paraja → Rezultati"], ["map", "Harta e komunave"]],
-  10: [["eco", "Ekonomia në numra"]], 11: [["rank", "Ajri te Renditjet"], ["kom", "Komunat"]], 12: [["min", "Qeveria"]], 13: [["rank", "Ajri te Renditjet"]], 15: [["min", "Qeveria"]],
-  16: [["rank", "Korrupsioni te Renditjet"], ["eu", "Integrimi evropian"], ["zot", "Regjistri i zotimeve"]], 17: [["eu", "Integrimi evropian"], ["rank", "Kosova në renditje"]] };
+var SDGMOD = { 1: [["eco", "Ekonomia në numra"], ["rank", "Zhvillimi njerëzor te Renditjet", "Indeksi i Zhvillimit Njerëzor"], ["min", "Qeveria"]], 2: [["min", "Qeveria"]], 3: [["min", "Qeveria"]], 4: [["rank", "PISA te Renditjet", "PISA"], ["rank", "Zhvillimi njerëzor te Renditjet", "Indeksi i Zhvillimit Njerëzor"], ["min", "Qeveria"]], 5: [["min", "Qeveria"]],
+  6: [["chain", "Premtimi → Paraja → Rezultati"]], 7: [["eco", "Ekonomia në numra"], ["chain", "Premtimi → Paraja → Rezultati"]], 8: [["eco", "Ekonomia në numra"], ["rank", "Liria ekonomike te Renditjet", "Liria ekonomike"]], 9: [["chain", "Premtimi → Paraja → Rezultati"], ["map", "Harta e komunave"]],
+  10: [["eco", "Ekonomia në numra"], ["rank", "Zhvillimi njerëzor te Renditjet", "Indeksi i Zhvillimit Njerëzor"]], 11: [["rank", "Ajri te Renditjet", "Ndotja e ajrit"], ["kom", "Komunat"]], 12: [["min", "Qeveria"]], 13: [["rank", "Mjedisi te Renditjet", "Performanca mjedisore"]], 15: [["min", "Qeveria"]],
+  16: [["rank", "Korrupsioni te Renditjet", "Perceptimi i korrupsionit"], ["rank", "Shteti i së drejtës te Renditjet", "Shteti i së drejtës"], ["rank", "Liria e shtypit te Renditjet", "Liria e shtypit"], ["rank", "Paqja te Renditjet", "Indeksi Global i Paqes"], ["eu", "Integrimi evropian"], ["zot", "Regjistri i zotimeve"]], 17: [["eu", "Integrimi evropian"], ["rank", "Kosova në renditje"]] };
 var SDGD = { 1: "Askush të mos jetojë në varfëri.", 2: "Ushqim të mjaftueshëm dhe bujqësi që mban vendin.", 3: "Shëndet të mirë dhe shërbime shëndetësore për të gjithë.", 4: "Arsim cilësor dhe mundësi të barabarta për të mësuar.", 5: "Të drejta dhe mundësi të barabarta për gratë dhe burrat.", 6: "Ujë të pijshëm të pastër dhe ujëra të ndotura të trajtuara.", 7: "Energji të sigurt, të përballueshme dhe nga burime të pastra.", 8: "Vende pune të denja dhe rritje ekonomike që ndihet nga të gjithë.", 9: "Rrugë, hekurudha, internet dhe industri moderne.", 10: "Më pak pabarazi midis qytetarëve dhe rajoneve.", 11: "Qytete dhe fshatra të sigurta, me ajër të pastër dhe transport.", 12: "Më pak mbeturina dhe përdorim i kujdesshëm i burimeve.", 13: "Ulja e ndikimit në klimë dhe përgatitja për ndryshimet.", 14: "Mbrojtja e deteve dhe oqeaneve. Nuk zbatohet për Kosovën.", 15: "Mbrojtja e pyjeve, tokës dhe natyrës.", 16: "Institucione të ndershme, drejtësi dhe siguri për të gjithë.", 17: "Bashkëpunim me vendet e tjera dhe organizatat ndërkombëtare." };
 var SDGMD = { eco: ["📈", "PBB, çmimet, punësimi, pagat"], min: ["🏛️", "Çfarë realizuan ministritë"], rank: ["🌐", "Krahasimi me vendet e tjera"], chain: ["🔗", "Nga premtimi te shpenzimi dhe rezultati"], map: ["🗺️", "Gjithçka për komunën tënde"], kom: ["🏘️", "Performanca dhe transparenca"], eu: ["🇪🇺", "Raporti i Komisionit Evropian"], zot: ["📜", "Çfarë është premtuar dhe ku qëndron"] };
 var SDGSEL = 0;
@@ -1825,10 +1825,8 @@ function drawSdg() {
 document.getElementById("sdgpage").addEventListener("click", function (e) {
   var t = e.target.closest("[data-sg]"), go = e.target.closest("[data-go]");
   if (t) { var n = +t.getAttribute("data-sg"); SDGSEL = SDGSEL === n ? 0 : n; drawSdg(); if (SDGSEL) $("sdgdet").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); return; }
-  if (go) { var b = document.querySelector('.modebar [data-m="' + go.getAttribute("data-go") + '"]') || document.querySelector('[data-m="' + go.getAttribute("data-go") + '"]'); if (b) { b.click(); var tg = go.getAttribute("data-tg"), hit = null;
-    if (tg) { Array.prototype.forEach.call(document.querySelectorAll(".rkcard"), function (c) { var h = c.querySelector(".rkt"); if (!hit && h && h.textContent.indexOf(tg) > -1) hit = c; }); }
-    if (hit) { hit.classList.add("hit"); setTimeout(function () { hit.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); }, 120); setTimeout(function () { hit.classList.remove("hit"); }, 4500); }
-    else window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); } }
+  if (go) { var b = document.querySelector('.modebar [data-m="' + go.getAttribute("data-go") + '"]') || document.querySelector('[data-m="' + go.getAttribute("data-go") + '"]'); if (b) { b.click(); var tg = go.getAttribute("data-tg");
+    if (!(tg && flashRank(tg))) window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); } }
 });
 var REG = [
   { l: "E realizuar", n: 139, c: "var(--ok)" },
@@ -2956,7 +2954,7 @@ function runSearch(raw) {
   hits = hits.filter(function (r) { return r.t === "pkzh"; }).concat(hits.filter(function (r) { return r.t !== "pkzh"; }));
   var out = $("qout");
   var tops = topicMatches(toks), topHtml = tops.map(drawTopicCard).join(""), pkh = pkzhBlock(toks);
-  out.onclick = function (e) { if (e.target.id === "autotgl") { SHOWAUTO = !SHOWAUTO; drawChain(); runSearch(raw); return; } var li = e.target.closest(".res"); if (li && li.dataset.go) { goMode(li.dataset.go); } };
+  out.onclick = function (e) { if (e.target.id === "autotgl") { SHOWAUTO = !SHOWAUTO; drawChain(); runSearch(raw); return; } var li = e.target.closest(".res"); if (li && li.dataset.go) { goMode(li.dataset.go); if (li.dataset.tg) setTimeout(function () { flashRank(li.dataset.tg); }, 60); else if (li.dataset.go === "rank") window.scrollTo({ top: 0 }); } };
   if (!hits.length && tops.length) { out.innerHTML = topHtml + autoNote; return; }
   if (!hits.length) { out.innerHTML = pkh + autoNote; return; }
   if (!hits.length) {
@@ -2969,7 +2967,7 @@ function runSearch(raw) {
       if (r.t === "obj" || r.t === "plan") return objCard(r, toks);
       var pill = r.pill ? '<span class="pill" style="color:' + r.pill.c + '"><i class="dot"></i>' + esc(r.pill.l) + '</span>' : "";
       var title = r.href ? '<a href="' + esc(r.href) + '" target="_blank" rel="noopener">' + hl(r.title, toks) + '</a>' : hl(r.title, toks);
-      return '<li class="res"' + (RGO[r.t] ? ' data-go="' + RGO[r.t] + '" style="cursor:pointer"' : '') + '><div class="rt"><span class="tag">' + TYPE[r.t] + '</span>' + pill + '</div><div class="rn">' + title + '</div><div class="rc">' + hl(r.ctx, toks) + '</div></li>';
+      return '<li class="res"' + (RGO[r.t] ? ' data-go="' + RGO[r.t] + '"' + (r.t === "rank" ? ' data-tg="' + esc(String(r.title).split(": ")[0]) + '"' : '') + ' style="cursor:pointer"' : '') + '><div class="rt"><span class="tag">' + TYPE[r.t] + '</span>' + pill + '</div><div class="rn">' + title + '</div><div class="rc">' + hl(r.ctx, toks) + '</div></li>';
     }).join("") + '</ul>';
 }
 function drawChips() {
@@ -3375,6 +3373,14 @@ function goMode(m) {
   MODE = m; $("q").value = ""; SEC = "all";
   if (m === "min") setSector("all", true); else render();
   window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+}
+function flashRank(tg) {
+  var hit = null;
+  Array.prototype.forEach.call(document.querySelectorAll(".rkcard.hit"), function (c) { c.classList.remove("hit"); });
+  Array.prototype.forEach.call(document.querySelectorAll(".rkcard"), function (c) { var h = c.querySelector(".rkt"); if (!hit && h && h.textContent.indexOf(tg) > -1) hit = c; });
+  if (!hit) return false;
+  hit.classList.add("hit"); setTimeout(function () { hit.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); }, 120); setTimeout(function () { hit.classList.remove("hit"); }, 4500);
+  return true;
 }
 $("modebar").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) goMode(b.dataset.m); });
 $("hub").addEventListener("click", function (e) {
