@@ -25,7 +25,7 @@
    ]
   },
   {
-   "url": "https://european-research-area.ec.europa.eu/sites/default/files/documents/2025-06/ERA%20Country%20Report%202024%20Kosovo.pdf",
+   "url": "https://european-research-area.ec.europa.eu/country-report-kosovo",
    "kodi": 404,
    "ku": [
     "data/qellimet/mashti.json",
@@ -57,7 +57,7 @@
    ]
   },
   {
-   "url": "https://unmik.unmissions.org/sites/default/files/s_2025_634-en.pdf",
+   "url": "https://digitallibrary.un.org/record/4091226",
    "kodi": 404,
    "ku": [
     "data/qellimet/mkk.json",
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "url": "https://epi.yale.edu/node/51152",
+   "url": "https://epi.yale.edu/measure/2024/EPI",
    "kodi": 404,
    "ku": [
     "data/renditjet-rajoni.json",
