@@ -18,7 +18,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-mbledhjen-e-dyte-te-keshillit-ministror-per-integrim-evropian-ne-funksionin-e-komitetit-drejtues-per-planin-e-rritjes/",
    "st": "pritje",
    "stT": "Afati nuk ka mbaruar",
-   "ev": "Nuk ka ende dëshmi se janë miratuar të 10 projektligjet. Kontrollohet pas 31.12.2026."
+   "ev": "Nuk ka ende dëshmi se janë miratuar të 10 projektligjet. Kontrollohet pas 31.12.2026.",
+   "parti": "VV"
   },
   {
    "id": "kmie-2026-09-25-b",
@@ -34,7 +35,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-mbledhjen-e-dyte-te-keshillit-ministror-per-integrim-evropian-ne-funksionin-e-komitetit-drejtues-per-planin-e-rritjes/",
    "st": "pritje",
    "stT": "Afati nuk ka mbaruar",
-   "ev": "Dëshmia e pavarur do të jetë vlerësimi i Komisionit Evropian për Planin e Rritjes; nuk është publikuar ende."
+   "ev": "Dëshmia e pavarur do të jetë vlerësimi i Komisionit Evropian për Planin e Rritjes; nuk është publikuar ende.",
+   "parti": "VV"
   },
   {
    "id": "kmie-2026-09-25-c",
@@ -50,7 +52,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-mbledhjen-e-dyte-te-keshillit-ministror-per-integrim-evropian-ne-funksionin-e-komitetit-drejtues-per-planin-e-rritjes/",
    "st": "pa",
    "stT": "Afati ka kaluar, pa të dhëna",
-   "ev": "Nuk kemi gjetur ende dëshmi në faqet e Kuvendit se marrëveshjet u dërguan në atë javë."
+   "ev": "Nuk kemi gjetur ende dëshmi në faqet e Kuvendit se marrëveshjet u dërguan në atë javë.",
+   "parti": "VV"
   },
   {
    "id": "kmie-2026-09-25-d",
@@ -66,7 +69,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-mbledhjen-e-dyte-te-keshillit-ministror-per-integrim-evropian-ne-funksionin-e-komitetit-drejtues-per-planin-e-rritjes/",
    "st": "pa",
    "stT": "Pa të dhëna",
-   "ev": "Nuk kemi krahasuar ende listën e projektligjeve me rendin e ditës të seancës."
+   "ev": "Nuk kemi krahasuar ende listën e projektligjeve me rendin e ditës të seancës.",
+   "parti": "VV"
   },
   {
    "id": "kuv-2026-04-02-a",
@@ -82,7 +86,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-seancen-plenare-te-kuvendit-te-kosoves/",
    "st": "pa",
    "stT": "Pa afat, pa të dhëna",
-   "ev": "Zotim pa datë: s’mund të matet kur «shpejt» bëhet vonë. Kërkojmë dëshmi në Kuvend."
+   "ev": "Zotim pa datë: s’mund të matet kur «shpejt» bëhet vonë. Kërkojmë dëshmi në Kuvend.",
+   "parti": "VV"
   },
   {
    "id": "kuv-2026-04-02-b",
@@ -98,7 +103,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-seancen-plenare-te-kuvendit-te-kosoves/",
    "st": "pa",
    "stT": "Pa afat, pa të dhëna",
-   "ev": "Kërkojmë dëshmi në Kuvend se ligji u rikthye për votim."
+   "ev": "Kërkojmë dëshmi në Kuvend se ligji u rikthye për votim.",
+   "parti": "VV"
   },
   {
    "id": "kuv-2026-04-02-c",
@@ -114,7 +120,8 @@
    "url": "https://kryeministri.rks-gov.net/news/fjala-e-plote-e-kryeministrit-kurti-ne-seancen-plenare-te-kuvendit-te-kosoves/",
    "st": "pa",
    "stT": "Pa afat, pa të dhëna",
-   "ev": "Kërkojmë dëshmi në Kuvend se ligji u sjellë para deputetëve."
+   "ev": "Kërkojmë dëshmi në Kuvend se ligji u sjellë para deputetëve.",
+   "parti": "VV"
   }
  ]
 }
