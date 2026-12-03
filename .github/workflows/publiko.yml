@@ -1,0 +1,42 @@
+name: Publiko faqen (kopje e minifikuar)
+# Publikon vetëm faqen dhe të dhënat që i duhen shfletuesit, me kod të minifikuar.
+# Aktivizohet vetëm kur në Settings > Pages, "Source" është "GitHub Actions".
+# Deri atëherë ky workflow del pa bërë asgjë dhe faqja vazhdon si më parë.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "data/**", "index.html", "robots.txt", "LICENSE", ".github/scripts/publiko.mjs", ".github/workflows/publiko.yml"]
+  workflow_run:
+    workflows: ["Përditëso të dhënat"]
+    types: [completed]
+  workflow_dispatch: {}
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: {group: pages, cancel-in-progress: true}
+jobs:
+  kontrollo:
+    runs-on: ubuntu-latest
+    outputs:
+      aktiv: ${{ steps.k.outputs.aktiv }}
+    steps:
+      - id: k
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          t=$(gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>/dev/null || echo "")
+          if [ "$t" = "workflow" ]; then echo "aktiv=1" >> "$GITHUB_OUTPUT"; else echo "aktiv=0" >> "$GITHUB_OUTPUT"; echo "::notice::Pages nuk është kaluar te 'GitHub Actions' (tani: '$t'). Asgjë nuk publikohet nga ky workflow."; fi
+  publiko:
+    needs: kontrollo
+    if: needs.kontrollo.outputs.aktiv == '1'
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: npm install --no-save --no-package-lock esbuild@0.28.2
+      - run: node .github/scripts/publiko.mjs _publike
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: _publike}
+      - id: d
+        uses: actions/deploy-pages@v4
