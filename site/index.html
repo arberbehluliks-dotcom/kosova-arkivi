@@ -1860,7 +1860,7 @@ function drawGap() {
     var col = function (v) { return v >= 90 ? "var(--ok-fill)" : v >= 50 ? "var(--prog-fill)" : v >= 25 ? "var(--gold)" : "var(--bad-fill)"; };
     var n100 = TB.filter(function (x) { return x[1] === 100; }).length, n0 = TB.filter(function (x) { return x[1] === 0; }).length;
     c.innerHTML = '<h2>A i tregon komuna buxhetin? Transparenca 2025</h2><div class="pp-hero"><div class="pp-ring">' + ppRing(64.5, "var(--prog-fill)") + '<b>64.5</b></div><div class="pp-st"><div><b>' + n100 + '</b><span>komuna me 100 pikë</span></div><div><b>' + n0 + '</b><span>komuna me 0 pikë</span></div><div><b>+3.5</b><span>pikë ndaj 2024 (61)</span></div></div></div>' +
-      '<div class="kgrid">' + TB.map(function (x) { return '<div class="kchip"><i style="width:' + Math.max(x[1], 1.5) + '%;background:' + col(x[1]) + '"></i><span>' + esc(x[0]) + '</span><b>' + x[1] + '</b></div>'; }).join("") + '</div>' +
+      '<div class="kgrid">' + TB.map(function (x) { return '<button type="button" class="kchip" data-kgo="' + esc(x[0]) + '" style="cursor:pointer;color:inherit;font-family:inherit;text-align:left" aria-label="' + esc(x[0]) + ', ' + x[1] + ' pikë. Hap të gjitha për këtë komunë"><i style="width:' + Math.max(x[1], 1.5) + '%;background:' + col(x[1]) + '"></i><span>' + esc(x[0]) + '</span><b>' + x[1] + '</b></button>'; }).join("") + '</div><p class="es" style="margin:6px 0 0">Prek një komunë për të parë gjithçka që kemi për të.</p>' +
       '<div class="notebox">Burimi: <a href="https://www.institutigap.org/documents/64295_indeksi_transparences_2025(final).pdf" target="_blank" rel="noopener">Instituti GAP</a>, Indeksi i Transparencës Buxhetore 2025 (maksimumi 100 pikë). Mat sa dokumente buxhetore publikon komuna, jo sa mirë i harxhon paratë.</div>';
   }
   if (b) {
@@ -4396,10 +4396,18 @@ function drawHomeMap() {
   t.push("Transparenca: " + (k ? k[2] + "%" : "nuk kemi të dhëna") + ".");
   el.innerHTML = '<b>' + esc(HMS) + '</b>' + t.map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("") + '<button type="button" class="kb-go" data-hmgo="' + esc(HMS) + '">Shih të gjitha për ' + esc(HMS) + ' →</button>';
 }
+document.addEventListener("click", function (e) {
+  var g = e.target.closest && e.target.closest("[data-kgo]");
+  if (!g) return;
+  var n = g.getAttribute("data-kgo");
+  if (typeof MAPLL !== "undefined" && !MAPLL[n]) { var alt = Object.keys(MAPLL).filter(function (k) { return k.slice(0, 6) === n.slice(0, 6); })[0]; if (alt) n = alt; }
+  MAPSEL = n; drawMap(); goMode("map");
+  setTimeout(function () { var pn = $("mpanel"); if (pn && pn.scrollIntoView) pn.scrollIntoView({ block: "start", behavior: "smooth" }); }, 120);
+});
 document.getElementById("hm").addEventListener("click", function (e) {
   var l = e.target.closest("[data-hl]"), g = e.target.closest("[data-hk]"), go = e.target.closest("[data-hmgo]");
   if (l) { HML = l.getAttribute("data-hl"); drawHomeMap(); return; }
-  if (go) { MAPSEL = go.getAttribute("data-hmgo"); goMode("map"); return; }
+  if (go) { MAPSEL = go.getAttribute("data-hmgo"); drawMap(); goMode("map"); return; }
   if (g) { HMS = g.getAttribute("data-hk"); drawHomeMap(); }
 });
 document.getElementById("hm").addEventListener("keydown", function (e) {
