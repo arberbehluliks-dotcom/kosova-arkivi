@@ -5,6 +5,17 @@
 .epr-bar{width:100%;max-width:44px;background:var(--brand,#1c4fd7);border-radius:6px 6px 0 0;min-height:4px}.epr-v{font-size:13px}.epr-y{font-size:12px;font-weight:600}.epr-d{font-size:11px;color:var(--muted,#5b6577)}
 .epr-ev{list-style:none;margin:10px 0 0;padding:0;font-size:13px;display:grid;gap:4px}.epr-n{font-size:12px;color:var(--muted,#5b6577);margin:8px 0 0}
 .bk{display:inline-flex;align-items:center;gap:8px;margin:8px 0;padding:12px 22px;border:2px solid var(--brand);border-radius:999px;background:var(--brand);color:var(--onbrand,#fff);font-family:inherit;font-weight:800;font-size:18px;line-height:1;letter-spacing:.2px;cursor:pointer;min-height:48px;box-shadow:0 2px 10px rgba(0,0,0,.3)}.bk:hover,.bk:focus-visible{filter:brightness(1.1)}
+
+#arkwrap .ark-st{margin:8px 0;font-weight:600}
+#arkwrap .ark-f{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+#arkwrap .ark-f input,#arkwrap .ark-f select{padding:9px 10px;border:1px solid var(--bd,#cfd6e4);border-radius:8px;font:inherit;min-width:0;flex:1 1 200px;background:var(--card,#fff);color:inherit}
+#arkwrap .ark-l{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#arkwrap .ark-l li{border:1px solid var(--bd,#cfd6e4);border-radius:10px;padding:10px 12px;background:var(--card,#fff);min-width:0}
+#arkwrap .ark-l b{display:block;overflow-wrap:anywhere}
+#arkwrap .ark-m{font-size:.85em;opacity:.8;margin-top:3px;overflow-wrap:anywhere}
+#arkwrap .ark-b{display:inline-block;font-size:.75em;font-weight:700;padding:2px 7px;border-radius:99px;margin-right:6px;border:1px solid currentColor}
+#arkwrap .ark-b.ok{color:#1a7f37}#arkwrap .ark-b.no{color:#b3261e}#arkwrap .ark-b.rd{color:#0b57d0}
+#arkwrap .ark-a{margin-top:6px;display:flex;gap:12px;flex-wrap:wrap}
 </style></head><body>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikona/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="ikona/ikona-192.png"><meta name="theme-color" content="#2447a6">
 <title>Monitori i Planit</title>
@@ -933,6 +944,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" data-m="prio" aria-pressed="false">Prioritetet e mia</button>
       <button type="button" data-m="krah" aria-pressed="false">Partitë</button>
       <button type="button" data-m="mat" aria-pressed="false">Kush bën çfarë</button>
+      <button type="button" data-m="ark" aria-pressed="false">Arkivi i dokumenteve</button>
     </div>
     <button type="button" class="narrbtn" id="narrtoggle" aria-pressed="false" hidden>ⓘ Trego shpjegimet</button>
     <div id="qwrap" hidden>
@@ -1183,6 +1195,13 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     </div>
   </section>
 
+  <section id="arkwrap" hidden>
+    <div class="pagehead"><h2>Arkivi i dokumenteve</h2><p class="lead">Çdo dokument që kemi shqyrtuar ruhet këtu me një kopje timen, që të mbetet i verifikueshëm edhe nëse faqja origjinale ndryshon ose fshihet.</p></div>
+    <div id="arkst" class="ark-st" aria-live="polite">Duke ngarkuar…</div>
+    <div class="ark-f"><input type="search" id="arkq" placeholder="Kërko sipas institucionit ose titullit" aria-label="Kërko dokument"><select id="arkt" aria-label="Lloji i burimit"><option value="">Të gjitha</option><option value="komuna">Komunat</option><option value="burim">Institucionet e tjera</option><option value="lexuar">Vetëm të lexuarat</option></select></div>
+    <ul id="arklist" class="ark-l"></ul>
+    <p class="br-n">Kopja ruhet siç ishte në ditën e arkivimit. Kodi i gjatë (SHA-256) është shenja digjitale e dokumentit: nëse dokumenti ndryshon në burim, kodi ndryshon. «Lexuar» do të thotë që ekipi e ka hapur dhe e ka lexuar; pa këtë shenjë dokumenti është vetëm i regjistruar.</p>
+  </section>
   <section id="aboutwrap" hidden>
     <div class="pagehead"><h2>Rreth faqes</h2><p class="lead">Një faqe e pavarur, jozyrtare, që tregon çfarë u premtua, sa para u shpenzuan dhe çfarë u arrit.</p></div>
     <div class="ab-grid">
@@ -3055,6 +3074,8 @@ function render() {
   $("zotwrap").hidden = searching || M !== "zot";
   $("qualwrap").hidden = searching || M !== "qual";
   $("aboutwrap").hidden = searching || M !== "about";
+  $("arkwrap").hidden = searching || M !== "ark";
+  if (M === "ark") drawArk();
   $("priowrap").hidden = searching || M !== "prio";
   $("krahwrap").hidden = searching || M !== "krah";
   $("matwrap").hidden = searching || M !== "mat";
@@ -3062,7 +3083,7 @@ function render() {
   if (M === "krah") drawKm();
   if (M === "prio") drawPrio();
   if (M === "about") drawAboutSrc();
-  $("details").hidden = searching || home || M === "pas" || M === "plan" || M === "about" || M === "prio" || M === "krah" || M === "mat";
+  $("details").hidden = searching || home || M === "pas" || M === "plan" || M === "about" || M === "prio" || M === "krah" || M === "mat" || M === "ark";
   $("secwrap").hidden = !mn; $("bridge").hidden = !mn || SEC !== "all"; drawLife();
   $("modebar").hidden = home;
   $("narrtoggle").hidden = home;
@@ -3930,6 +3951,41 @@ function chainCard(c) {
     '<div class="es">Burimi: ' + c.s.map(function (x) { return '<a href="' + esc(U[x[1]]) + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>'; }).join(" · ") + '</div></div>';
 }
 
+
+/* ---------- Arkivi i dokumenteve (lexohet nga baza jonë) ---------- */
+var ARKD = null;
+function arkSize(b) { if (!b) return ""; return b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB"; }
+function drawArkList() {
+  if (!ARKD) return;
+  var q = ($("arkq").value || "").toLowerCase(), t = $("arkt").value;
+  var rows = ARKD.filter(function (r) {
+    if (t === "lexuar" && !r.lexuar) return false;
+    if (t === "komuna" && !/^komuna/.test(r.tema || "")) return false;
+    if (t === "burim" && /^komuna/.test(r.tema || "")) return false;
+    return !q || ((r.institucioni || "") + " " + (r.titulli || "")).toLowerCase().indexOf(q) >= 0;
+  });
+  var base = MPCLOUD.url.replace(/\/$/, "") + "/storage/v1/object/public/dokumente/";
+  $("arklist").innerHTML = rows.map(function (r) {
+    var ok = r.statusi === "arkivuar" && r.rruga_ruajtjes;
+    return '<li><b>' + esc(r.titulli || r.url) + '</b><div class="ark-m">' + esc(r.institucioni || "") + ' · ' + esc((r.lloji || "").toUpperCase()) + (ok ? ' · ' + arkSize(r.madhesia_bajt) : '') + '</div>' +
+      '<div class="ark-m"><span class="ark-b ' + (ok ? "ok" : "no") + '">' + (ok ? "Arkivuar" : "Nuk u ruajt kopja") + '</span>' + (r.lexuar ? '<span class="ark-b rd">Lexuar</span>' : '') + (ok ? 'SHA-256: ' + esc(String(r.sha256 || "").slice(0, 16)) + '…' : esc(r.gabimi || "")) + '</div>' +
+      '<div class="ark-a"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">Burimi origjinal</a>' + (ok ? '<a href="' + esc(base + r.rruga_ruajtjes) + '" target="_blank" rel="noopener">Kopja jonë</a>' : '') + '</div></li>';
+  }).join("") || '<li>Asnjë dokument nuk përputhet.</li>';
+}
+function drawArk() {
+  if (ARKD) { drawArkList(); return; }
+  if (!MPCL.on()) { $("arkst").textContent = "Arkivi nuk është i lidhur në këtë version të faqes."; return; }
+  fetch(MPCLOUD.url.replace(/\/$/, "") + "/rest/v1/dokumentet?select=url,institucioni,titulli,lloji,tema,lexuar,statusi,sha256,madhesia_bajt,rruga_ruajtjes,gabimi&order=institucioni.asc,titulli.asc&limit=2000", { headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + MPCLOUD.key } })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      ARKD = d;
+      var ar = d.filter(function (x) { return x.statusi === "arkivuar"; }).length, lx = d.filter(function (x) { return x.lexuar; }).length;
+      $("arkst").textContent = d.length + " dokumente të regjistruara · " + ar + " me kopje të ruajtur · " + lx + " të lexuara nga ekipi";
+      $("arkq").addEventListener("input", drawArkList); $("arkt").addEventListener("change", drawArkList);
+      drawArkList();
+    })
+    .catch(function () { $("arkst").textContent = "Arkivi nuk u ngarkua tani. Provo përsëri pas pak."; });
+}
 /* ---------- Data e përditësimit sipas modulit ---------- */
 (function () {
   var U2 = {
