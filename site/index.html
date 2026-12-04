@@ -4368,6 +4368,7 @@ function drawBoard() {
     return '<details class="kb"><summary><span class="kb-q"><span aria-hidden="true">' + b.ic + '</span>' + esc(b.q) + '</span><span class="kb-v">' + esc(b.v) + '</span>' + (b.bar === null ? '' : '<span class="kb-t" role="img" aria-label="' + esc(b.cap) + '"><i style="width:' + b.bar + '%;background:' + col + '"></i></span>') + '<span class="kb-c">' + esc(b.cap) + '</span></summary><div class="kb-b"><p>' + esc(b.sim) + '</p>' + bdSpark(b) + '<small>Burimi:<br>' + links + '</small><button type="button" class="kb-go" data-m="' + b.m + '">Shih më shumë →</button></div></details>';
   }).join("") + '</div>';
   $("board").innerHTML = h;
+  window.BOARDDATA = B;
   var vd = $("verdict"); if (vd) { vd.hidden = false; vd.innerHTML = "<b>Në 10 tregues kryesorë:</b> " + cn.ok + " realizuar, " + cn.prog + " në proces, " + cn.bad + " ngecur ose larg synimit" + (10 - cn.ok - cn.prog - cn.bad ? " (" + (10 - cn.ok - cn.prog - cn.bad) + " janë vetëm për orientim, pa synim)" : "") + ". <u>Shiko të gjithë →</u>"; }
 }
 drawBoard();
@@ -5169,6 +5170,121 @@ calc();
     if (b) { b.click(); window.scrollTo(0, 0); }
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
+})();
+</script>
+<script>
+/* ---------- Pyete Kosovën: asistent që përgjigjet vetëm nga të dhënat e platformës ---------- */
+(function () {
+  var STOP = "a e i u te ne me nga per ka kane eshte jane si sa kur ku kush pse po dhe ose qe cfare cili cila cilat cilet bere bene ndodhi mund dua duhet ishte do qeveria qeverise kosove kosova kosoves ketu keto kjo ky ate tek mbi nen pas para vit viti vitin vitet".split(" ");
+  var BKW = { "Punësimi": "punesim punesuar vende pune", "Papunësia": "papunesi papune", "Çmimet": "cmim cmimet inflacion shtrenjtim shtrenje", "Rritja ekonomike": "rritje ekonomi ekonomike pbb zhvillim", "Prodhimi për banor": "pbb banor te ardhura koke", "Paga minimale": "pag minimal", "Paga në administratë": "pag administrat publik", "Komunat": "komun performanc", "Gjyqësori": "gjyqesor drejtesi gjykat gjyq", "Rruga drejt BE-së": "evropian evropa anetaresim bashkimi" };
+  var CTX = {
+    home: ["Kreu", ["Sa është paga minimale?", "Sa është papunësia?", "Si është komuna ime?"]],
+    min: ["Premtimet e Qeverisë", ["Çfarë ka bërë Qeveria për hekurudhat?", "Sa është paga minimale?"]],
+    plan: ["Plani 2021-2025", ["Çfarë ka bërë Qeveria për hekurudhat?", "Si është komuna ime?"]],
+    kom: ["Komunat", ["Si është komuna ime?", "Si janë komunat në përgjithësi?"]],
+    map: ["Harta e komunave", ["Si është komuna ime?"]],
+    eu: ["Evropa", ["Si po ecim drejt BE-së?", "Si është gjyqësori?"]],
+    pas: ["Paga dhe çmimet", ["Sa është paga minimale?", "Sa është inflacioni?", "Sa është paga në administratë?"]],
+    eco: ["Ekonomia", ["Sa është inflacioni?", "Si është rritja ekonomike?", "Sa është papunësia?"]],
+    yrs: ["Ndër vite", ["Si ka ndryshuar çmimi i rrymës?", "Sa është inflacioni?", "Sa është papunësia?"]],
+    rank: ["Si na sheh bota", ["Si është gjyqësori?", "Si po ecim drejt BE-së?"]],
+    sdg: ["Jeta në Kosovë", ["Sa është papunësia?", "Si është rritja ekonomike?"]]
+  };
+  var DEF = ["Sa është paga minimale?", "Sa është papunësia?", "Si është komuna ime?"];
+  var open = false, started = false;
+  var btn = document.createElement("button");
+  btn.type = "button"; btn.id = "asbtn"; btn.setAttribute("aria-haspopup", "dialog"); btn.setAttribute("aria-controls", "aspanel"); btn.setAttribute("aria-expanded", "false");
+  btn.innerHTML = '<span aria-hidden="true">💬</span> Pyete Kosovën';
+  var pn = document.createElement("div");
+  pn.id = "aspanel"; pn.setAttribute("role", "dialog"); pn.setAttribute("aria-label", "Pyete Kosovën"); pn.hidden = true;
+  pn.innerHTML = '<div class="ash"><div><b>💬 Pyete Kosovën</b><div class="asp" id="aswhere"></div></div><button type="button" id="asx" aria-label="Mbyll">✕</button></div>' +
+    '<div class="asm" id="asmsgs" role="log" aria-live="polite"></div><div class="asc" id="aschips"></div>' +
+    '<form id="asform" autocomplete="off"><input id="asin" type="text" placeholder="Shkruaj pyetjen tënde" enterkeyhint="send" aria-label="Pyetja jote"><button type="submit">Pyet</button></form>';
+  var st = document.createElement("style");
+  st.textContent = "#asbtn{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:50;background:var(--brand);color:var(--onbrand);border:0;border-radius:99px;padding:12px 16px;font:700 14px/1 var(--font-display,inherit);box-shadow:0 6px 20px rgba(0,0,0,.28);cursor:pointer;display:inline-flex;gap:8px;align-items:center}" +
+    "#aspanel{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,env(safe-area-inset-bottom,0px));left:max(10px,env(safe-area-inset-left,0px));margin-left:auto;width:min(440px,calc(100vw - 20px));height:min(620px,82vh);z-index:70;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.4);display:flex;flex-direction:column;overflow:hidden}" +
+    "#aspanel[hidden]{display:none}#aspanel .ash{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--brand-soft)}#aspanel .asp{font-size:12px;color:var(--muted);margin-top:2px}#asx{border:0;background:transparent;color:var(--fg);font-size:18px;cursor:pointer;padding:4px 8px}" +
+    "#asmsgs{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px}.asb{max-width:92%;padding:10px 12px;border-radius:14px;font-size:15px;line-height:1.4;overflow-wrap:anywhere}.asb.u{align-self:flex-end;background:var(--brand);color:var(--onbrand)}.asb.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}.asb b{font-weight:700}" +
+    ".asb .asv{font:800 24px/1.1 var(--font-display,inherit);display:block;margin:2px 0 4px}.asb .assrc{font-size:12px;color:var(--muted);display:block;margin-top:6px}" +
+    ".asc{display:flex;flex-wrap:wrap;gap:6px;padding:6px 14px 4px;max-height:96px;overflow-y:auto}.asc button,.asb .asgo{border:1px solid var(--brand);background:var(--surface);color:var(--brand);border-radius:99px;padding:7px 11px;font:600 13px/1.2 var(--font-body,inherit);cursor:pointer;margin:6px 6px 0 0}.asb .asgo{background:var(--brand);color:var(--onbrand)}" +
+    "#asform{display:flex;gap:8px;padding:10px 14px max(12px,env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}#asin{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:12px;padding:11px 12px;font:16px var(--font-body,inherit)}#asform button{border:0;background:var(--brand);color:var(--onbrand);border-radius:12px;padding:0 16px;font:700 14px var(--font-display,inherit);cursor:pointer}";
+  document.head.appendChild(st); document.body.appendChild(btn); document.body.appendChild(pn);
+  var $m = document.getElementById("asmsgs"), $c = document.getElementById("aschips"), $in = document.getElementById("asin");
+
+  function add(cls, html) { var d = document.createElement("div"); d.className = "asb " + cls; d.innerHTML = html; $m.appendChild(d); $m.scrollTop = $m.scrollHeight; return d; }
+  function go(label, attrs) { return '<button type="button" class="asgo" ' + attrs + '>' + esc(label) + '</button>'; }
+  function ctx() { var c = CTX[MODE] || [null, DEF]; return { label: c[0], q: c[1] }; }
+  function chips(list) { $c.innerHTML = list.map(function (q) { return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + '</button>'; }).join(""); }
+  function refreshCtx() {
+    var c = ctx();
+    document.getElementById("aswhere").textContent = c.label ? "Je te: " + c.label : "Përgjigjet vetëm nga të dhënat e platformës";
+    chips(c.q);
+  }
+  function intro() {
+    add("a", "Përshëndetje! Pyetmë për pagat, çmimet, punësimin, komunën tënde ose çfarë ka bërë Qeveria. <span class='assrc'>Nuk shpik përgjigje: përgjigjem vetëm me të dhënat që ka kjo platformë, me burimin. Nëse nuk di diçka, e them.</span>");
+  }
+  function toks(q) {
+    return norm(q).replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(function (t) { return t && STOP.indexOf(t) < 0 && (t.length >= 3 || t === "be"); }).map(function (t) { return t === "be" ? "evropian" : t; });
+  }
+  function score(hay, tk) { var n = 0; tk.forEach(function (t) { if (tokOk(hay, t)) n++; }); return n; }
+  function komFind(qn) {
+    var names = Object.keys(typeof MAPLL !== "undefined" ? MAPLL : {}).concat(KOM.map(function (k) { return k[0]; }));
+    var best = null;
+    names.forEach(function (n) { var nn = norm(n); if (qn.indexOf(nn) >= 0 && (!best || nn.length > norm(best).length)) best = n; });
+    if (!best) names.forEach(function (n) { var nn = norm(n).slice(0, 6); if (!best && nn.length >= 5 && qn.indexOf(nn) >= 0) best = n; });
+    return best;
+  }
+  function answer(q) {
+    var qn = norm(q), tk = toks(q), out = [], i;
+    var kn = komFind(qn);
+    if (kn) {
+      var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
+      var ln = k ? (komPct(k) === null ? "nuk raportoi për vlerësimin e performancës" : "performanca 2024: " + k[1] + " nga 98 pikë") + " · transparenca buxhetore: " + k[2] + " nga 100" : "";
+      return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) është te paneli i saj.' + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
+    }
+    if (/komun/.test(qn) && !tk.some(function (t) { return t.length > 5 && !/komun/.test(t); })) {
+      var all = Object.keys(MAPLL).sort(function (a, b) { return a.localeCompare(b, "sq"); });
+      return "Cila është komuna jote? Prek emrin:" + "<br>" + all.map(function (n) { return go(n, 'data-kgo="' + esc(n) + '"'); }).join("") + "<br>" + go("Performanca e të gjitha komunave", 'data-gom="kom"');
+    }
+    var BD = window.BOARDDATA || [];
+    var sc = BD.map(function (b) { return [b, score(norm(b.q + " " + (BKW[b.q] || "")), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
+    if (tk.length && sc.length && sc[0][1] >= Math.ceil(tk.length / 2)) {
+      var top = sc.filter(function (x) { return x[1] === sc[0][1]; }).slice(0, 2);
+      return top.map(function (x) {
+        var b = x[0], srcs = (b.src || []).map(function (s) { var z = Array.isArray(s) ? s : (window.PS && PS[s]) || (window.ES && ES[s]); return z ? '<a href="' + esc(z[1]) + '" target="_blank" rel="noopener">' + esc(z[0]) + '</a>' : ""; }).filter(Boolean).slice(0, 2).join(" · ");
+        return '<span class="asv">' + esc(b.ic + " " + b.v) + '</span><b>' + esc(b.q) + '</b> · ' + esc(b.cap) + '<br>' + (b.sim ? esc(b.sim) : "") + (srcs ? '<span class="assrc">Burimi: ' + srcs + '</span>' : "") + (b.tr && b.tr.length > 2 ? go("Shih ndër vite", 'data-gom="yrs"') : "");
+      }).join("<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>");
+    }
+    if (/rrym|energji|elektrik/.test(qn)) return "Çmimi i rrymës ndër vite (nga 2008) është te faqja “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
+    var tps = typeof TOPICS !== "undefined" ? TOPICS.map(function (t) { return [t, score(norm(t.k + " " + t.t), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
+    if (tk.length && tps.length && tps[0][1] >= Math.ceil(tk.length / 2)) {
+      var t = tps[0][0];
+      return '<b>' + esc(t.ico + " " + t.t) + '</b><br>Statusi: <b>' + esc(t.st) + '</b>.' + (t.gap ? '<br>Çfarë mungon: ' + esc(t.gap) : "") + '<span class="assrc">Plani i veprimit, dokumentet dhe çfarë është ndërmarrë janë te faqja e detajeve me burime.</span>' + go("Shih detajet dhe burimet", 'data-gos="' + esc(t.t) + '"');
+    }
+    if (tk.length) {
+      var hits = IDX.map(function (r) { return [r, score(r.h, tk)]; }).filter(function (x) { return x[1] >= Math.max(1, Math.ceil(tk.length * 0.6)); }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 3);
+      if (hits.length) {
+        return "Gjeta këto në platformë:<br>" + hits.map(function (x) { var r = x[0]; return '• <b>' + esc(r.title) + '</b><span class="assrc">' + esc(TYPE[r.t] + " · " + r.ctx) + '</span>'; }).join("<br>") + go("Shiko të gjitha rezultatet", 'data-gos="' + esc(tk.join(" ")) + '"');
+      }
+    }
+    return "Nuk kam të dhëna për këtë te platforma, prandaj nuk po jap përgjigje të hamendësuar. Kjo nuk do të thotë se nuk ka punë për temën: mund të jetë quajtur me fjalë të tjera." + go("Kërko në platformë", 'data-gos="' + esc(tk.join(" ")) + '"') + "<span class='assrc'>Provo: pagat, çmimet, papunësia, hekurudhat, ose emrin e komunës.</span>";
+  }
+  function ask(q) { q = q.trim(); if (!q) return; add("u", esc(q)); var h; try { h = answer(q); } catch (e) { h = "Nuk e kuptova pyetjen. Provo me një fjalë kyçe, p.sh. “paga”, “çmimet” ose emrin e komunës."; } setTimeout(function () { add("a", h); }, 150); }
+  function close() { open = false; pn.hidden = true; btn.hidden = false; btn.setAttribute("aria-expanded", "false"); try { btn.focus(); } catch (e) {} }
+  function show() { open = true; pn.hidden = false; btn.hidden = true; btn.setAttribute("aria-expanded", "true"); if (!started) { started = true; intro(); } refreshCtx(); setTimeout(function () { $in.focus(); }, 50); }
+  btn.addEventListener("click", show);
+  document.getElementById("asx").addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) close(); });
+  document.getElementById("asform").addEventListener("submit", function (e) { e.preventDefault(); var v = $in.value; $in.value = ""; ask(v); });
+  $c.addEventListener("click", function (e) { var b = e.target.closest("button[data-q]"); if (b) ask(b.getAttribute("data-q")); });
+  $m.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    var m = b.getAttribute("data-gom"), s = b.getAttribute("data-gos");
+    if (m) { close(); goMode(m); }
+    else if (s !== null && s !== undefined) { close(); goMode("home"); var qi = document.getElementById("q"); qi.value = s; qi.dispatchEvent(new Event("input", { bubbles: true })); window.scrollTo({ top: 0 }); }
+    else if (b.hasAttribute("data-kgo")) { close(); }
+  });
+  var _r = render; render = function () { var r = _r.apply(this, arguments); if (open) refreshCtx(); return r; };
 })();
 </script>
 </body></html>
