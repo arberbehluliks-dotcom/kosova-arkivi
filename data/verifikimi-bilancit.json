@@ -1,0 +1,212 @@
+{
+ "id": "verifikimi-bilancit",
+ "titulli": "Verifikimi i bilancit të Qeverisë 2021–2026",
+ "dokumenti": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-1.pdf",
+ "kontrolluar": "2026-12-03",
+ "statuset": {
+  "perputhet": "✅ Vlera e pavarur është saktësisht e njëjtë",
+  "dallim": "🟡 Ka dallim (shfaqet gjithmonë me numër, sado i vogël)",
+  "kundershtim": "🔴 Përfundimi i dokumentit nuk del nga shifrat e pavarura",
+  "pa-verifikim": "⚪ Ende pa burim të pavarur"
+ },
+ "rregulla": "✅ jepet vetëm kur dallimi është 0. Çdo dallim tjetër, edhe më i vogli, shfaqet me vlerë absolute dhe në përqindje. Burimet: institucione zyrtare vendore dhe ndërkombëtare; jo portale lajmesh.",
+ "tregues": [
+  {
+   "id": "paga-bruto",
+   "pohimi": "€484 → €713 (2021→2025)",
+   "status": "perputhet",
+   "pavarur": "€713 (2025), €639 (2024)",
+   "burimi": "ASK, Niveli i pagave 2025",
+   "url": "https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf",
+   "koherenca": "+47.3% e llogaritur: përputhet me 'rreth 47%'",
+   "mbetet": "Vlera e vitit 2021 (€484) të kontrollohet në publikimin e ASK për 2021",
+   "pohimi_v": 713,
+   "pavarur_v": 713,
+   "njesia": "€",
+   "nga_pohimi": 484,
+   "nga_pavarur": null,
+   "nga_shenim": "Vlera totale 2021 e ASK ende pa u gjetur në burim zyrtar"
+  },
+  {
+   "id": "papunesia",
+   "pohimi": "25.8% → 10.8%",
+   "status": "dallim",
+   "pavarur": "10.8% (2024); 2025 pa të dhëna",
+   "burimi": "FMN, Neni IV 2026",
+   "url": "https://www.imf.org/en/news/articles/2026/04/01/pr-26101-kosovo-imf-executive-board-concludes-2026-art-iv-consult",
+   "koherenca": "Vlera përputhet (0), por dallimi është në vit: shifra është e 2024; dokumenti nuk e shënon vitin.",
+   "mbetet": "Pika e nisjes 25.8% të kontrollohet në AFP të ASK (2020/2021)",
+   "pohimi_v": 10.8,
+   "pavarur_v": 10.8,
+   "njesia": "%",
+   "nga_pohimi": 25.8,
+   "nga_pavarur": null,
+   "nga_shenim": "AFP 2020/2021 e ASK ende pa u lexuar"
+  },
+  {
+   "id": "pbb",
+   "pohimi": "€7 mld → €11.4 mld (2025)",
+   "status": "dallim",
+   "pavarur": "€11.03 mld (shuma e 4 tremujorëve 2025)",
+   "burimi": "BQK, seritë kohore (të dhënat e ASK)",
+   "url": "https://bqk-kos.org/repository/docs/time_series/data.pdf",
+   "koherenca": "Dokumenti €11.4 mld, BQK/ASK €11.026 mld: dallim €374 mln (+3.4%). Faqja shfaq €11.03 mld deri në vlerësimin vjetor të ASK.",
+   "mbetet": "Pritet vlerësimi vjetor i ASK për 2025",
+   "pohimi_v": 11.4,
+   "pavarur_v": 11.026,
+   "njesia": "mld €"
+  },
+  {
+   "id": "mbrojtja",
+   "pohimi": "€208 mln = 'mbi 2% e BPV-së' (2025)",
+   "status": "kundershtim",
+   "pavarur": "1.89% e BPV-së (208 / 11,026)",
+   "burimi": "Llogaritje nga BPV e BQK/ASK dhe shuma e vetë dokumentit",
+   "url": "https://bqk-kos.org/repository/docs/time_series/data.pdf",
+   "koherenca": "€208 mln / €11,026 mln = 1.89%: 0.11 pikë përqindjeje nën 2%. Edhe me BPV-në e vetë dokumentit (€11.4 mld) del 1.82%.",
+   "mbetet": "Të kontrollohet nëse 'mbi 2%' i referohet buxhetit 2026 apo përfshin shpenzime jashtë MM",
+   "pohimi_v": 2.0,
+   "pavarur_v": 1.89,
+   "njesia": "% e BPV"
+  },
+  {
+   "id": "borxhi",
+   "pohimi": "22.4% → 16% e BPV-së (2020→2025)",
+   "status": "dallim",
+   "pavarur": "16.4% (2025); 16.9% (2024)",
+   "burimi": "BQK, Raporti Vjetor 2025; FMN 2025",
+   "url": "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf",
+   "koherenca": "Dokumenti shkruan 16%, BQK 16.4%: dallim 0.4 pikë përqindjeje. Faqja shfaq 16.4%.",
+   "mbetet": "",
+   "pohimi_v": 16,
+   "pavarur_v": 16.4,
+   "njesia": "% e BPV",
+   "nga_pohimi": 22.4,
+   "nga_pavarur": null,
+   "nga_shenim": "Borxhi 2020 (FMN/BQK) ende pa u lexuar"
+  },
+  {
+   "id": "ndi",
+   "pohimi": "€420.7 mln → €1.05 mld (2021→2025)",
+   "status": "dallim",
+   "pavarur": "€1,094.9 mln (2025)",
+   "burimi": "BQK, seritë kohore T1–T4 2025",
+   "url": "https://bqk-kos.org/repository/docs/time_series/data(al).pdf",
+   "koherenca": "Bilanci jep €44.9 mln (4.1%) MË PAK se BQK. Faqja shfaq vlerën e BQK.",
+   "mbetet": "",
+   "pohimi_v": 1050,
+   "pavarur_v": 1094.9,
+   "njesia": "mln €",
+   "nga_pohimi": 420.7,
+   "nga_pavarur": null,
+   "nga_shenim": "IHD 2021 e BQK ende pa u lexuar"
+  },
+  {
+   "id": "cpi-rank",
+   "pohimi": "vendi 104 (2020) → 76 (2025)",
+   "status": "dallim",
+   "pavarur": "vendi 76 nga 182, 43 pikë (2025); vendi 73, 44 pikë (2024)",
+   "burimi": "Transparency International, CPI 2025",
+   "url": "https://www.transparency.org/country/KOS",
+   "koherenca": "Vendi 76 përputhet (0). Dallimi është në kontekst: në 2024 Kosova ishte vendi 73 me 44 pikë, pra 2025 ishte rënie me 3 vende dhe 1 pikë.",
+   "mbetet": "",
+   "pohimi_v": 76,
+   "pavarur_v": 76,
+   "njesia": "vendi",
+   "nga_pohimi": 104,
+   "nga_pavarur": 104,
+   "nga_shenim": "TI, CPI 2020: vendi 104, 36 pikë",
+   "nga_url": "https://transparency.org.my/filemanager/files/shares/CPI%202020/CPI2020_Report.pdf"
+  },
+  {
+   "id": "policia",
+   "pohimi": "€91.5 mln → €165.6 mln (+81%)",
+   "status": "pa-verifikim",
+   "pavarur": "",
+   "burimi": "",
+   "url": "",
+   "koherenca": "Aritmetika e brendshme përputhet (+81.0%). Shifra 2026 është ndarje fillestare, jo shpenzim.",
+   "mbetet": "Ligji i buxhetit 2021 dhe Ligji 10/L-001 (2026)",
+   "pohimi_v": 165.6,
+   "pavarur_v": null,
+   "njesia": "mln €"
+  },
+  {
+   "id": "rsf-rank",
+   "pohimi": "vendi 99 (2025) → 84 (2026)",
+   "pohimi_v": 84,
+   "pavarur_v": 84,
+   "njesia": "vendi",
+   "status": "perputhet",
+   "pavarur": "84 nga 180 (2026), 55.89 pikë; 99 (2025)",
+   "burimi": "RSF, Indeksi Botëror i Lirisë së Shtypit 2026",
+   "url": "https://rsf.org/en/country/kosovo",
+   "koherenca": "Të dyja vlerat përputhen saktësisht (99 → 84).",
+   "nga_pohimi": 99,
+   "nga_pavarur": 99,
+   "nga_shenim": "RSF 2025: 99/180",
+   "mbetet": ""
+  },
+  {
+   "id": "fh",
+   "pohimi": "54 → 61 pikë",
+   "pohimi_v": 61,
+   "pavarur_v": 61,
+   "njesia": "pikë",
+   "status": "perputhet",
+   "pavarur": "61/100 (2026), 'Pjesërisht e lirë'; 54/100 (botimi 2021)",
+   "burimi": "Freedom House, Freedom in the World 2026",
+   "url": "https://freedomhouse.org/country/kosovo/freedom-world/2026",
+   "koherenca": "Të dyja vlerat përputhen saktësisht. Kujdes: botimi 2021 mat vitin 2020.",
+   "nga_pohimi": 54,
+   "nga_pavarur": 54,
+   "nga_shenim": "Freedom in the World 2021: 54/100",
+   "nga_url": "https://freedomhouse.org/country/kosovo/freedom-world/2021",
+   "mbetet": ""
+  },
+  {
+   "id": "pasaporta",
+   "pohimi": "vendi 108 (2021) → 63",
+   "pohimi_v": 63,
+   "pavarur_v": 60,
+   "njesia": "vendi",
+   "status": "dallim",
+   "pavarur": "vendi 60, 83 destinacione (korrik 2026); vendi 59, 81 destinacione (janar 2026)",
+   "burimi": "Henley Passport Index, korrik 2026 (sipas Euronews)",
+   "url": "https://www.euronews.com/travel/2026/07/24/europe-once-again-dominates-passport-power-ranking-with-30-countries-in-the-top-10",
+   "koherenca": "Dokumenti nuk e emërton indeksin. Sipas Henley, Kosova është 3 vende MË LART se sa shkruan Qeveria (60, jo 63).",
+   "nga_pohimi": 108,
+   "nga_pavarur": null,
+   "nga_shenim": "Henley 2021 ende pa u lexuar",
+   "mbetet": "Të merret tabela origjinale e Henley (henleyglobal.com) për 2021 dhe 2026"
+  }
+ ],
+ "konteksti_qeverive": [
+  {
+   "data": "2026-02-11",
+   "ngjarja": "Kuvendi zgjedh Qeverinë pas zgjedhjeve të 28 dhjetorit 2025 (66 vota)",
+   "burimi": "https://www.osw.waw.pl/en/publikacje/analyses/2026-02-18/new-government-kosovo-end-political-crisis"
+  },
+  {
+   "data": "2026-02-20",
+   "ngjarja": "Mbledhja e 2-të: miratohet Programi i Projektligjeve 2026–2028 (vendimi 03/02)",
+   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Vendimet-e-mbledhjes-se-dyte-2-te-Qeverise.pdf"
+  },
+  {
+   "data": "2026-06",
+   "ngjarja": "Zgjedhje të parakohshme; Qeveria vepron 'në detyrë' (mbledhjet 24–26)",
+   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-24-te-te-Qeverise.pdf"
+  },
+  {
+   "data": "2026-09-13",
+   "ngjarja": "Kuvendi zgjedh Qeverinë e re (62 vota); numërimi i mbledhjeve rifillon",
+   "burimi": "https://www.aljazeera.com/news/2026/9/13/kosovo-approves-new-government-after-months-of-political-deadlock"
+  },
+  {
+   "data": "2026-11-25",
+   "ngjarja": "Mbledhja e 14-të: ndryshohet Programi Legjislativ 2026–2028 (vendimi 01/14); publikohet bilanci 2021–2026",
+   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-14-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
+  }
+ ],
+ "kujdes": "Numri i mbledhjes nuk mjafton si identifikues: 'mbledhja e 13-të' ekziston në tre mandate. Çdo vendim ruhet me datë + numër + mandat."
+}

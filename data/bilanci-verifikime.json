@@ -1,13 +1,13 @@
 {
- "mbledhur": "2026-11-25",
+ "mbledhur": "2026-12-03",
  "shenim": "Vlera nga burime të pavarura të lexuara direkt në dokumentin origjinal.",
  "vlerat": {
   "ndi": {
-   "v": 1100,
+   "v": 1094.9,
    "periudha": "2025",
-   "burimi": "BQK, Raporti Vjetor 2025, f. 33",
-   "url": "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf",
-   "shenim": "IHD afërsisht 1.1 mld €, +38% ndaj 2024"
+   "burimi": "BQK, seritë kohore: 199.9 + 231.5 + 304.0 + 359.5 mln € (T1–T4 2025)",
+   "url": "https://bqk-kos.org/repository/docs/time_series/data(al).pdf",
+   "shenim": "2024: 793.5 mln €; rritja +38.0%, e njëjtë me Raportin Vjetor 2025 të BQK (f. 33)"
   },
   "borxhi": {
    "v": 16.4,
@@ -17,11 +17,11 @@
    "shenim": "1.82 mld € = 16.4% e PBB-së"
   },
   "pbb": {
-   "v": 11.1,
+   "v": 11.03,
    "periudha": "2025",
-   "burimi": "BQK, Raporti Vjetor 2025, f. 31 (vlerësim i nxjerrë nga borxhi dhe raporti)",
-   "url": "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf",
-   "shenim": "Përafërsi e llogaritur, jo shifër e publikuar; rritja reale 2025: 3.6%"
+   "burimi": "BQK, seritë kohore (të dhënat e ASK): shuma e 4 tremujorëve 2025 = 2,215.5 + 2,597.7 + 3,126.7 + 3,086.3 = 11,026.2 mln €",
+   "url": "https://bqk-kos.org/repository/docs/time_series/data.pdf",
+   "shenim": "Shumë e tremujorëve nominalë; ASK nuk ka publikuar ende vlerësimin vjetor përfundimtar 2025. Zëvendëson përafrimin e mëparshëm 11.1."
   },
   "papunesia": {
    "v": 10.8,

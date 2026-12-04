@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 04 Dec 2026 08:44:09 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 04 Dec 2026 10:06:55 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -353,9 +353,9 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 04 
  
   .rll-youtube-player, [data-lazy-src]{display:none !important;}      
  
- #menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-3eb7732b-fdd1-4db7-93ae-2ba33261514f: url('https://kryeministri.rks-gov.net/wp-content/plugins/wpml-cms-nav/res/img/cms-nav-dark-s.gif');} 
+ #menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-81173b69-5790-4fc3-8b67-927b8ff7c17b: url('https://kryeministri.rks-gov.net/wp-content/plugins/wpml-cms-nav/res/img/cms-nav-dark-s.gif');} 
  
- const rocket_pairs = [{"selector":"#menu-wrap a.trigger","style":"#menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-3eb7732b-fdd1-4db7-93ae-2ba33261514f: url('https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif');}","hash":"3eb7732b-fdd1-4db7-93ae-2ba33261514f","url":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif"}]; const rocket_excluded_pairs = [];   
+ const rocket_pairs = [{"selector":"#menu-wrap a.trigger","style":"#menu-wrap a.trigger,#menu-wrap a.trigger:hover,#menu-wrap a.trigger:visited{--wpr-bg-81173b69-5790-4fc3-8b67-927b8ff7c17b: url('https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif');}","hash":"81173b69-5790-4fc3-8b67-927b8ff7c17b","url":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/wpml-cms-nav\/res\/img\/cms-nav-dark-s.gif"}]; const rocket_excluded_pairs = [];   
  
 
  
