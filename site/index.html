@@ -924,6 +924,8 @@ body.narr-on .updl{display:block}
 
 body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-on) p.hl,body:not(.narr-on) #sdgwrap .lead,body:not(.narr-on) #p30wrap .lead,body:not(.narr-on) .p30ban > p,body:not(.narr-on) .pm-f{display:none}
 
+.topbar { position: sticky; top: 0; z-index: 45; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: max(10px, env(safe-area-inset-top, 0px)) 0 10px; margin-bottom: 4px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.top { padding-top: 6px !important; }
 .menubtn { border: 1px solid var(--line, #d8dee9); background: var(--surface); color: var(--brand); font: 700 14px/1 var(--font-display, inherit); padding: 9px 12px; border-radius: 99px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
 #menupanel { position: fixed; inset: 0; z-index: 60; background: rgba(10,20,40,.55); display: flex; justify-content: flex-start; }
 #menupanel[hidden] { display: none; }
@@ -938,12 +940,14 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
 <div id="shsheet" role="dialog" aria-modal="true" aria-label="Ndaje" hidden><div class="shbox"><div class="shprev" id="shprev"></div><div class="shgrid" id="shgrid"></div><div class="shmsg" id="shmsg" role="status"></div><button type="button" class="shx" id="shx">Mbylle</button></div></div>
 <main class="wrap">
   <div class="shpg"><button type="button" class="shr-mini shr-open" data-page="1">↗ Ndaje këtë pjesë</button></div>
-  <div class="top">
+  <div class="topbar">
     <div class="brand" id="brand" style="cursor:pointer" title="Faqja kryesore">
       <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" style="fill:var(--brand)"/><rect x="7" y="15" width="3.5" height="7" rx="1.5" style="fill:#fff"/><rect x="12.3" y="11" width="3.5" height="11" rx="1.5" style="fill:#fff"/><rect x="17.6" y="6" width="3.5" height="16" rx="1.5" style="fill:var(--gold)"/></svg>
       Monitori i Planit
     </div>
     <button type="button" class="menubtn" id="menubtn" aria-haspopup="dialog" aria-controls="menupanel" aria-expanded="false"><span aria-hidden="true">☰</span> Menyja</button>
+  </div>
+  <div class="top">
     <span class="langsw" role="group" aria-label="Gjuha / Language"><button type="button" data-lang="sq" aria-pressed="true">SQ</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span>
     <button type="button" class="unof" data-goto="about" style="cursor:pointer;font-family:inherit">Faqe jozyrtare · Rreth faqes</button>
   </div>
