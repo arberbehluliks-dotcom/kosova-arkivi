@@ -659,6 +659,23 @@ body:not(.narr-on) #sechead .lead { display: none; }
 .p30h { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
 .p30pr { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; font-size: 13px; color: var(--muted); }
 .p30pr b { font: 800 22px/1.1 var(--font-display, inherit); color: var(--brand); }
+.gcard { background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; min-width: 0; overflow: hidden; }
+.gcard.open { grid-column: 1 / -1; border-color: var(--brand); }
+.gh { all: unset; box-sizing: border-box; display: grid; grid-template-columns: auto 1fr auto; gap: 4px 10px; align-items: center; width: 100%; padding: 13px; cursor: pointer; color: var(--fg); }
+.gh:focus-visible { outline: 2px solid var(--brand); outline-offset: -2px; }
+.gh .ti { font-size: 24px; line-height: 1; grid-row: 1 / 3; }
+.gh .gt { display: grid; gap: 2px; min-width: 0; grid-column: 2; grid-row: 1 / 3; }
+.gh h2 { margin: 0; font: 800 15.5px/1.2 var(--font-display, inherit); }
+.gh .gd { display: none; font-size: 13px; color: var(--muted); line-height: 1.35; }
+.gcard.open .gd { display: block; }
+.gx { color: var(--brand); font-size: 18px; transition: transform .2s; grid-column: 3; grid-row: 1 / 3; }
+.gcard.open .gx { transform: rotate(180deg); }
+.gsub { display: grid; gap: 6px; padding: 0 12px 12px; }
+.gc { all: unset; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); font: 700 14px/1.25 inherit; cursor: pointer; text-decoration: none; }
+.gc:hover, .gc:focus-visible { border-color: var(--brand); }
+.gc small { color: var(--muted); font-weight: 600; font-size: 12px; text-align: right; }
+.gc .nw2 { margin-left: 6px; font-size: 10px; font-weight: 800; padding: 2px 6px; border-radius: 99px; background: var(--brand); color: var(--bg); }
+@media (min-width: 700px) { .gh .gd { display: block; } .gsub { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .tile.wide { grid-column: 1 / -1; border-color: var(--bad-fill); }
 .tile .nw { display: inline-block; justify-self: start; font-size: 11px; font-weight: 800; letter-spacing: .05em; padding: 3px 8px; border-radius: 99px; background: var(--brand); color: var(--bg); }
 .tpc { background: var(--surface); border: 1px solid var(--line); border-top: 6px solid var(--brand); border-radius: 18px; padding: 16px; margin: 0 0 14px; box-shadow: var(--shadow); min-width: 0; }
@@ -979,21 +996,13 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
 
 
     <a class="verdict" id="verdict" href="#board" hidden></a>
-    <div class="tiles">
-      <button type="button" class="tile" data-m="min"><span class="ti" aria-hidden="true">🏛️</span><h2>Qeveria</h2><span id="t-gov" hidden></span><div class="tl">Çfarë u bë, çfarë po vazhdon dhe çfarë ka ngecur, ministri për ministri.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="kom"><span class="ti" aria-hidden="true">🏘️</span><h2>Çfarë po bën komuna ime?</h2><div class="tn">38<small> komuna</small></div><div class="tl">Performanca, transparenca dhe premtimet e kryetarit, për secilën nga 38 komunat.</div><span class="tg">Shiko komunën →</span></button>
-      <button type="button" class="tile" data-m="eu"><span class="ti" aria-hidden="true">🇪🇺</span><h2>A po i afrohemi Evropës?</h2><div class="tn"><span id="t-eu">0</span><small> nga 7 fusha për BE-në ecin mirë</small></div><div class="tl">Çfarë thotë Komisioni Evropian për Kosovën, fushë për fushë.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="eco"><span class="ti" aria-hidden="true">📈</span><h2>Si po ecën ekonomia dhe çmimet?</h2><div class="tn"><span id="t-eco">3.6</span><small>% rritja e PBB-së, 2025</small></div><div class="tl">Paga, çmimet, puna dhe buxheti, me burime zyrtare.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="rank"><span class="ti" aria-hidden="true">🌐</span><h2>Si na sheh bota?</h2><div class="tn"><span id="t-rank">0</span><small> renditje nga organizata botërore</small></div><div class="tl">Korrupsioni, liria e shtypit, drejtësia dhe arsimi.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="sdg"><span class="ti" aria-hidden="true">🌍</span><h2>A po përmirësohet jeta në Kosovë?</h2><div class="tn"><span id="t-sdg">0</span><small> tregues për jetën e përditshme</small></div><div class="tl">Shëndeti, arsimi, uji, energjia dhe më shumë, sipas burimeve të pavarura.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="prio"><span class="ti" aria-hidden="true">🧭</span><h2>Çfarë më intereson mua?</h2><div class="tl">Përgjigju 10 pohimeve dhe shih si ka punuar Qeveria në fushat që të interesojnë.</div><span class="tg">Fillo →</span></button>
-      <button type="button" class="tile" data-m="mat"><span class="ti" aria-hidden="true">🧮</span><h2>Kush bën çfarë, deri kur dhe me sa para?</h2><div class="tl">Për çdo premtim: kush e bën, afati, paraja dhe a ka dëshmi.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="yrs"><span class="ti" aria-hidden="true">📊</span><h2>Si ka ndryshuar Kosova ndër vite?</h2><div class="tl">Ekonomia, remitencat, migrimi dhe popullsia nga 2008, me burim zyrtar.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="bux"><span class="ti" aria-hidden="true">💶</span><h2>Ku shkuan paratë e buxhetit?</h2><div class="tl">Rrogat, subvencionet dhe investimet kapitale: sa shkoi për çka, 2020–2025.</div><span class="tg">Shiko →</span></button>
-      <button type="button" class="tile" data-m="krah"><span class="ti" aria-hidden="true">⚖️</span><h2>Çfarë thonë partitë?</h2><div class="tl">18 çështje konkrete, pozicionet e partive krah për krah. Pa pikë dhe pa radhitje.</div><span class="tg">Fillo →</span></button>
-      <button type="button" class="tile" data-m="pas"><span class="ti" aria-hidden="true">💶</span><h2>Sa më mbetet nga paga?</h2><div class="tn"><span id="t-pas">639</span><small> € neto nga paga mesatare</small></div><div class="tl">Shkruaj pagën bruto dhe shih sa të mbeten pas tatimit dhe pensionit.</div><span class="tg">Llogarit →</span></button>
-      <button type="button" class="tile" data-m="pas" data-go="pz-tiles"><span class="ti" aria-hidden="true">🛒</span><h2>Sa po shtrenjtohet jeta?</h2><div class="tn">7.1<small>% inflacioni vjetor, tetor 2026</small></div><div class="tl">Çmimet, punësimi dhe tregtia, të dhënat e fundit nga ASK dhe BQK.</div><span class="tg">Shiko →</span></button>
-      <a class="tile" href="bilanci.html" style="text-decoration:none;color:inherit"><span class="ti" aria-hidden="true">📈</span><h2>Bilanci i Qeverisë 2021–2026</h2><div class="tl">Çfarë tha Qeveria dhe çfarë tregojnë faktet, fushë pas fushe.</div><span class="tg">Shiko →</span></a>
+    <div class="tiles" id="hubtiles">
+      <div class="gcard" id="g-gov"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-gov"><span class="ti" aria-hidden="true">🏛️</span><span class="gt"><h2>Qeveria</h2><span class="gd">Plani, premtimet dhe paraja e shpenzuar.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-gov" hidden><button type="button" class="gc" data-m="min"><span>Sa u realizua plani 2021–2025</span><small><span id="t-gov">0</span>%</small></button><button type="button" class="gc" data-m="chain"><span>Ku shkoi paraja?</span><small><span id="t-chain">0</span> premtime</small></button><button type="button" class="gc" data-m="zot"><span>Çfarë është premtuar?</span><small></small></button><button type="button" class="gc" data-m="p30"><span>Çfarë premton Qeveria e re?<span class="nw2">E RE</span></span><small></small></button><button type="button" class="gc" data-m="mat"><span>Kush bën çfarë, deri kur?</span><small></small></button><a class="gc" href="bilanci.html"><span>Bilanci i Qeverisë 2021–2026</span><small></small></a><button type="button" class="gc" data-m="prio"><span>Çfarë më intereson mua?</span><small>10 pohime</small></button></div></div>
+      <div class="gcard" id="g-kom"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-kom"><span class="ti" aria-hidden="true">🏘️</span><span class="gt"><h2>Komuna ime</h2><span class="gd">38 komuna: performanca, transparenca, premtimet.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-kom" hidden><button type="button" class="gc" data-m="map"><span>Gjej komunën në hartë</span><small></small></button><button type="button" class="gc" data-m="kom"><span>Lista e 38 komunave</span><small></small></button></div></div>
+      <div class="gcard" id="g-eco"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-eco"><span class="ti" aria-hidden="true">📈</span><span class="gt"><h2>Ekonomia dhe çmimet</h2><span class="gd">Paga, çmimet, buxheti dhe puna.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-eco" hidden><button type="button" class="gc" data-m="eco"><span>Si po ecën ekonomia?</span><small><span id="t-eco">3.6</span>% rritja e PBB-së, 2025</small></button><button type="button" class="gc" data-m="yrs"><span>Ndër vite, nga 2008</span><small></small></button><button type="button" class="gc" data-m="bux"><span>Ku shkuan paratë e buxhetit?</span><small>2020–2025</small></button><button type="button" class="gc" data-m="pas"><span>Sa më mbetet nga paga?</span><small><span id="t-pas">639</span> € neto</small></button><button type="button" class="gc" data-m="pas" data-go="pz-tiles"><span>Sa po shtrenjtohet jeta?</span><small>7.1% inflacioni, tetor 2026</small></button></div></div>
+      <div class="gcard" id="g-bot"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-bot"><span class="ti" aria-hidden="true">🌐</span><span class="gt"><h2>Kosova dhe bota</h2><span class="gd">Evropa, renditjet ndërkombëtare dhe jeta e përditshme.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-bot" hidden><button type="button" class="gc" data-m="eu"><span>A po i afrohemi Evropës?</span><small><span id="t-eu">0</span> nga 7 fusha ecin mirë</small></button><button type="button" class="gc" data-m="rank"><span>Si na sheh bota?</span><small><span id="t-rank">0</span> renditje</small></button><button type="button" class="gc" data-m="sdg"><span>A po përmirësohet jeta?</span><small><span id="t-sdg">0</span> tregues</small></button></div></div>
+      <button type="button" class="tile" data-m="krah"><span class="ti" aria-hidden="true">⚖️</span><h2>Çfarë thonë partitë?</h2><div class="tl">18 çështje, pozicionet krah për krah. Pa pikë.</div></button>
+      <button type="button" class="tile" data-m="qual"><span class="ti" aria-hidden="true">🔍</span><h2>A mund t’u besoj të dhënave?</h2><div class="tl"><span id="t-qual">0</span> grupe të dhënash, me vitin dhe burimin.</div></button>
     </div>
     <h2 class="hm-h">Kosova sot: dhjetë gjëra që duhen parë</h2>
     <p class="hl">Prek një kartë për të kuptuar më shumë.</p>
@@ -1015,21 +1024,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       </ol>
       <button type="button" class="br-go" id="guideok">E kuptova</button>
     </div>
-    <div class="tiles">
-      <h3 class="p30sec" style="grid-column:1/-1;margin:10px 0 0">Ndiq paranë dhe premtimet</h3>
-      <button type="button" class="tile wide" data-m="map" style="border-color:var(--ok-fill)"><h2>Gjej komunën tënde në hartë</h2><div class="tn" style="font-size:19px">Prek komunën dhe shih gjithçka që dihet për të</div><div class="tl">Auditimi i ZKA, performanca, transparenca, arsimi, shëndetësia dhe gjetjet për paratë, për të 38 komunat.</div><span class="tg">Hap hartën →</span></button>
-      <button type="button" class="tile wide" data-m="chain" style="border-color:var(--prog-fill)"><h2>Ku shkoi paraja?</h2><div class="tn" style="font-size:19px"><span id="t-chain">0</span> premtime: sa para u planifikuan, sa u shpenzuan, çfarë u arrit</div><div class="tl">Për secilin premtim: sa para ishin planifikuar, sa u shpenzuan dhe çfarë u arrit. Ku hallka mungon, e themi hapur.</div><span class="tg">Hap zinxhirin →</span></button>
-      <button type="button" class="tile wide" data-m="zot" style="border-color:var(--brand)"><h2>Çfarë është premtuar?</h2><div class="tn" style="font-size:19px">Çdo premtim ruhet edhe kur ndërron qeveria</div><div class="tl">Historiku i premtimeve mbetet kur ndërron qeveria: çdo mandat arkivohet, nuk fshihet.</div><span class="tg">Hap regjistrin →</span></button>
-      <button type="button" class="tile wide" data-m="qual" style="border-color:var(--prog-fill)"><h2>A mund t'u besoj këtyre të dhënave?</h2><div class="tn" style="font-size:19px"><span id="t-qual">0</span> grupe të dhënash me vitin dhe burimin e tyre</div><div class="tl">Çfarë është e vitit 2026, çfarë është e vjetër dhe çfarë ende mungon. Pa fshehur boshllëqet.</div><span class="tg">Shiko pasaportën →</span></button>
-      <button type="button" class="tile wide" data-m="p30"><span class="nw">E RE</span><h2>Çfarë premton Qeveria e re?</h2><div class="tn" style="font-size:19px">Programi zyrtar ende nuk është publikuar</div><div class="tl">Çfarë ka premtuar Qeveria Kurti IV deri tani dhe ku qëndron secili premtim.</div><span class="tg">Hap Planin →</span></button>
-    </div>
-    <h3 class="p30sec" style="margin:14px 0 0">Nuk e di nga të nisësh?</h3>
     <div class="myk"><label for="homesel">Komuna ime:</label><select id="homesel"></select></div>
-    <div class="qs3" role="group" aria-label="Tri pyetjet kryesore">
-      <button type="button" class="tile" data-m="min"><h2>1. Sa u realizua plani?</h2><div class="tl">Programi 2021-2025 sipas ministrive.</div></button>
-      <button type="button" class="tile" data-m="chain"><h2>2. Ku shkoi paraja?</h2><div class="tl">Premtimi, buxheti dhe rezultati.</div></button>
-      <button type="button" class="tile" data-m="qual"><h2>3. Sa të reja janë të dhënat?</h2><div class="tl">Viti dhe burimi i secilës.</div></button>
-    </div>
     <div class="exq"><span>Provo të kërkosh:</span><button type="button" data-q="arsim">arsim</button><button type="button" data-q="paga minimale">paga minimale</button><button type="button" data-q="Prishtinë">Prishtinë</button><button type="button" data-q="hekurudha">hekurudha</button><button type="button" data-q="ajri">ajri</button></div>
     <p class="unofnote">Kjo faqe nuk është e Qeverisë së Kosovës. Përpunon burime publike dhe numrat janë marrë siç thuhen në burime.</p>
   </section>
@@ -5379,5 +5374,11 @@ calc();
   });
   var _r = render; render = function () { var r = _r.apply(this, arguments); if (open) refreshCtx(); return r; };
 })();
+</script>
+<script>
+(function(){var w=document.getElementById("hubtiles");if(!w)return;
+w.addEventListener("click",function(e){var h=e.target.closest(".gh");if(!h)return;var c=h.parentNode,o=!c.classList.contains("open");
+w.querySelectorAll(".gcard.open").forEach(function(x){x.classList.remove("open");x.querySelector(".gh").setAttribute("aria-expanded","false");x.querySelector(".gsub").hidden=true;});
+if(o){c.classList.add("open");h.setAttribute("aria-expanded","true");c.querySelector(".gsub").hidden=false;}});})();
 </script>
 </body></html>
