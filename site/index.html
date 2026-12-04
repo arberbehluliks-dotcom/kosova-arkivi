@@ -4222,10 +4222,15 @@ function matTermsFor(r) {
   var hit = MATTERMS.filter(function (x) { return txt.indexOf(x[0]) >= 0; });
   return hit.length ? '<div class="zrow"><span class="k">💡 Fjalë që mund të duken të vështira</span><span>' + hit.map(function (x) { return '<b>' + esc(x[0]) + '</b>: ' + esc(x[1]); }).join("<br>") + '</span></div>' : "";
 }
+function matSteps(s) {
+  var m = { dec: [0, ""], prog: [2, ""], late: [2, "late"], bad: [2, "late"], ok: [3, ""] }[s];
+  return m ? stepsHtml(m[0], m[1], true) : "";
+}
 function matCard(r) {
   var st = MATST[r.st];
   return '<div class="zc"><div class="zv-top"><span class="who">' + esc(r.m) + '</span>' + zBadge(st[0], st[1]) + '</div><h4>' + esc(r.t) + '</h4>' +
     (MATSIM[r.t] ? '<p class="zv-now" style="font-size:16px;font-weight:600">' + esc(MATSIM[r.t]) + '</p>' : "") +
+    matSteps(r.st) +
     zRow("", "👪 Çfarë do të thotë për ty", esc(r.ben)) + zRow("", "📌 Statusi", esc(r.stT)) + zRow("", "🏛️ Përgjegjësi", esc(r.inst)) + zRow("", "⏱️ Afati", esc(r.due)) +
     zRow("", "💶 Buxheti i planifikuar", esc(r.pl || MATND)) + zRow("", "🧾 Shpenzimi", esc(r.sp || "Nuk është publikuar ende")) +
     zRow("", "📄 Dëshmia", matDocLinks(r.docs)) + matTermsFor(r) + '</div>';
