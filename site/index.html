@@ -6,6 +6,10 @@
 .epr-ev{list-style:none;margin:10px 0 0;padding:0;font-size:13px;display:grid;gap:4px}.epr-n{font-size:12px;color:var(--muted,#5b6577);margin:8px 0 0}
 .bk{display:inline-flex;align-items:center;gap:8px;margin:8px 0;padding:12px 22px;border:2px solid var(--brand);border-radius:999px;background:var(--brand);color:var(--onbrand,#fff);font-family:inherit;font-weight:800;font-size:18px;line-height:1;letter-spacing:.2px;cursor:pointer;min-height:48px;box-shadow:0 2px 10px rgba(0,0,0,.3)}.bk:hover,.bk:focus-visible{filter:brightness(1.1)}
 
+#yrswrap .yc{background:var(--surface,#fff);border:1px solid var(--bd,#cfd6e4);border-radius:14px;padding:14px;margin:12px 0;min-width:0}
+#yrswrap .yc h3{margin:0 0 2px;font-size:18px}#yrswrap .yu{opacity:.75;font-size:13px;margin:0 0 6px}
+#yrswrap .yb{display:flex;gap:18px;flex-wrap:wrap;margin:4px 0 6px}#yrswrap .yb b{display:block;font-size:24px}#yrswrap .yb small{opacity:.75}
+#yrswrap svg{width:100%;height:auto;display:block}#yrswrap .yn{font-size:13px;margin:6px 0 0;border-left:3px solid #f5b700;padding-left:8px}#yrswrap .ys{font-size:12.5px;opacity:.75;margin:6px 0 0}
 #arkwrap .ark-st{margin:8px 0;font-weight:600}
 #arkwrap .ark-f{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 #arkwrap .ark-f input,#arkwrap .ark-f select{padding:9px 10px;border:1px solid var(--bd,#cfd6e4);border-radius:8px;font:inherit;min-width:0;flex:1 1 200px;background:var(--card,#fff);color:inherit}
@@ -956,6 +960,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" data-m="krah" aria-pressed="false">Partitë</button>
       <button type="button" data-m="mat" aria-pressed="false">Kush bën çfarë</button>
       <button type="button" data-m="ark" aria-pressed="false">Arkivi i dokumenteve</button>
+      <button type="button" data-m="yrs" aria-pressed="false">Ndër vite</button>
     </div>
     <button type="button" class="narrbtn" id="narrtoggle" aria-pressed="false" hidden>ⓘ Trego shpjegimet</button>
     <div id="qwrap" hidden>
@@ -982,6 +987,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" class="tile" data-m="sdg"><span class="ti" aria-hidden="true">🌍</span><h2>A po përmirësohet jeta në Kosovë?</h2><div class="tn"><span id="t-sdg">0</span><small> tregues për jetën e përditshme</small></div><div class="tl">Shëndeti, arsimi, uji, energjia dhe më shumë, sipas burimeve të pavarura.</div><span class="tg">Shiko →</span></button>
       <button type="button" class="tile" data-m="prio"><span class="ti" aria-hidden="true">🧭</span><h2>Çfarë më intereson mua?</h2><div class="tl">Përgjigju 10 pohimeve dhe shih si ka punuar Qeveria në fushat që të interesojnë.</div><span class="tg">Fillo →</span></button>
       <button type="button" class="tile" data-m="mat"><span class="ti" aria-hidden="true">🧮</span><h2>Kush bën çfarë, deri kur dhe me sa para?</h2><div class="tl">Për çdo premtim: kush e bën, afati, paraja dhe a ka dëshmi.</div><span class="tg">Shiko →</span></button>
+      <button type="button" class="tile" data-m="yrs"><span class="ti" aria-hidden="true">📊</span><h2>Si ka ndryshuar Kosova ndër vite?</h2><div class="tl">Ekonomia, remitencat, migrimi dhe popullsia nga 2008, me burim zyrtar.</div><span class="tg">Shiko →</span></button>
       <button type="button" class="tile" data-m="krah"><span class="ti" aria-hidden="true">⚖️</span><h2>Çfarë thonë partitë?</h2><div class="tl">18 çështje konkrete, pozicionet e partive krah për krah. Pa pikë dhe pa radhitje.</div><span class="tg">Fillo →</span></button>
       <button type="button" class="tile" data-m="pas"><span class="ti" aria-hidden="true">💶</span><h2>Sa më mbetet nga paga?</h2><div class="tn"><span id="t-pas">639</span><small> € neto nga paga mesatare</small></div><div class="tl">Shkruaj pagën bruto dhe shih sa të mbeten pas tatimit dhe pensionit.</div><span class="tg">Llogarit →</span></button>
       <button type="button" class="tile" data-m="pas" data-go="pz-tiles"><span class="ti" aria-hidden="true">🛒</span><h2>Sa po shtrenjtohet jeta?</h2><div class="tn">7.1<small>% inflacioni vjetor, tetor 2026</small></div><div class="tl">Çmimet, punësimi dhe tregtia, të dhënat e fundit nga ASK dhe BQK.</div><span class="tg">Shiko →</span></button>
@@ -1212,6 +1218,11 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <div class="ark-f"><input type="search" id="arkq" placeholder="Kërko sipas institucionit ose titullit" aria-label="Kërko dokument"><select id="arkt" aria-label="Lloji i burimit"><option value="">Të gjitha</option><option value="komuna">Komunat</option><option value="burim">Institucionet e tjera</option><option value="lexuar">Vetëm të lexuarat</option></select></div>
     <ul id="arklist" class="ark-l"></ul>
     <p class="br-n">Kopja ruhet siç ishte në ditën e arkivimit. Kodi i gjatë (SHA-256) është shenja digjitale e dokumentit: nëse dokumenti ndryshon në burim, kodi ndryshon. «Lexuar» do të thotë që ekipi e ka hapur dhe e ka lexuar; pa këtë shenjë dokumenti është vetëm i regjistruar.</p>
+  </section>
+  <section id="yrswrap" hidden>
+    <div class="pagehead"><h2>Si ka ndryshuar Kosova ndër vite</h2><p class="lead">2008 – 2025, vetëm me të dhëna zyrtare. Ku nuk ka të dhëna, grafiku mbetet bosh.</p></div>
+    <div id="yrslist"></div>
+    <p class="br-n">Burimi i këtyre serive: Banka Botërore, World Development Indicators. Papunësia ndër vite (ASK) dhe rryma 2015–2026 (ASK, ERO) shtohen sapo të verifikohen në dokumentin zyrtar.</p>
   </section>
   <section id="aboutwrap" hidden>
     <div class="pagehead"><h2>Rreth faqes</h2><p class="lead">Një faqe e pavarur, jozyrtare, që tregon çfarë u premtua, sa para u shpenzuan dhe çfarë u arrit.</p></div>
@@ -3088,6 +3099,8 @@ function render() {
   $("qualwrap").hidden = searching || M !== "qual";
   $("aboutwrap").hidden = searching || M !== "about";
   $("arkwrap").hidden = searching || M !== "ark";
+  $("yrswrap").hidden = searching || M !== "yrs";
+  if (M === "yrs") drawYrs();
   if (M === "ark") drawArk();
   $("priowrap").hidden = searching || M !== "prio";
   $("krahwrap").hidden = searching || M !== "krah";
@@ -3096,7 +3109,7 @@ function render() {
   if (M === "krah") drawKm();
   if (M === "prio") drawPrio();
   if (M === "about") drawAboutSrc();
-  $("details").hidden = searching || home || M === "pas" || M === "plan" || M === "about" || M === "prio" || M === "krah" || M === "mat" || M === "ark";
+  $("details").hidden = searching || home || M === "pas" || M === "plan" || M === "about" || M === "prio" || M === "krah" || M === "mat" || M === "ark" || M === "yrs";
   $("secwrap").hidden = !mn; $("bridge").hidden = !mn || SEC !== "all"; drawLife();
   $("modebar").hidden = home;
   $("narrtoggle").hidden = home;
@@ -3968,6 +3981,29 @@ function chainCard(c) {
 /* ---------- Arkivi i dokumenteve (lexohet nga baza jonë) ---------- */
 var ARKD = null;
 function arkSize(b) { if (!b) return ""; return b > 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1024)) + " KB"; }
+var KRAH = {"gjeneruar": "2026-12-04", "burimi": "Banka Botërore, World Development Indicators, shteti XKX (api.worldbank.org)", "seri": [{"id": "gdpg", "t": "Sa po rritet ekonomia?", "u": "% në vit", "d": {"2009": 5.03, "2010": 4.94, "2011": 6.32, "2012": 1.71, "2013": 5.34, "2014": 3.35, "2015": 5.92, "2016": 5.57, "2017": 4.83, "2018": 3.41, "2019": 4.76, "2020": -5.34, "2021": 10.75, "2022": 4.28, "2023": 4.07, "2024": 4.57, "2025": 3.59}, "k": "bar", "src": "Banka Botërore, WDI (NY.GDP.MKTP.KD.ZG), rritja reale e PBB-së", "nota": "2008: nuk ka të dhëna në këtë burim. 2020 = pandemia."}, {"id": "gdp", "t": "Madhësia e ekonomisë (PBB)", "u": "mld USD", "d": {"2008": 5.203, "2009": 5.036, "2010": 5.344, "2011": 6.342, "2012": 6.163, "2013": 6.735, "2014": 7.074, "2015": 6.296, "2016": 6.683, "2017": 7.181, "2018": 7.879, "2019": 7.899, "2020": 7.734, "2021": 9.412, "2022": 9.368, "2023": 10.467, "2024": 11.203, "2025": 12.456}, "k": "line", "src": "Banka Botërore, WDI (NY.GDP.MKTP.CD), në dollarë aktualë", "nota": "Në dollarë amerikanë aktualë, jo në euro; ndikohet nga kursi dhe çmimet."}, {"id": "pc", "t": "PBB për banor", "u": "USD aktuale", "d": {"2008": 2889.1, "2009": 2805.9, "2010": 2987.5, "2011": 3538.9, "2012": 3410.7, "2013": 3704.6, "2014": 3902.5, "2015": 3520.6, "2016": 3759.4, "2017": 4009.3, "2018": 4384.2, "2019": 4415.7, "2020": 4320.6, "2021": 5269.7, "2022": 5298.1, "2023": 6220.3, "2024": 7026.7, "2025": 7899.4}, "k": "line", "src": "Banka Botërore, WDI (NY.GDP.PCAP.CD)", "nota": "Vlerat pas 2022 llogariten me popullsi të ndryshuar (shih popullsinë)."}, {"id": "rem", "t": "Sa para dërgon diaspora?", "u": "mln USD", "d": {"2008": 1154.43, "2009": 1056.112, "2010": 1006.678, "2011": 993.377, "2012": 945.613, "2013": 1058.396, "2014": 1098.946, "2015": 971.416, "2016": 985.798, "2017": 1112.078, "2018": 1235.728, "2019": 1248.991, "2020": 1436.088, "2021": 1695.07, "2022": 1612.854, "2023": 1832.627, "2024": 1936.719, "2025": 2156.161}, "k": "line", "src": "Banka Botërore, WDI (BX.TRF.PWKR.CD.DT), remitencat e marra", "nota": "Në dollarë aktualë."}, {"id": "mig", "t": "Migrimi neto", "u": "persona në vit", "d": {"2008": -32053.0, "2009": -31556.0, "2010": -29433.0, "2011": -9064.0, "2012": -3403.0, "2013": -16367.0, "2014": -39586.0, "2015": -55524.0, "2016": -8937.0, "2017": -5428.0, "2018": -21386.0, "2019": -28829.0, "2020": 2815.0, "2021": -38584.0, "2022": -28588.0, "2023": -28754.0, "2024": -22178.0, "2025": -18380.0}, "k": "bar", "src": "Banka Botërore, WDI (SM.POP.NETM), vlerësim i OKB-së", "nota": "Negative = më shumë largime se ardhje. Vlerësim modelues, jo numërim; 2020 pozitive = kthim gjatë pandemisë sipas vlerësimit."}, {"id": "pop", "t": "Popullsia", "u": "milionë banorë", "d": {"2008": 1.801, "2009": 1.795, "2010": 1.789, "2011": 1.792, "2012": 1.807, "2013": 1.818, "2014": 1.813, "2015": 1.788, "2016": 1.778, "2017": 1.791, "2018": 1.797, "2019": 1.789, "2020": 1.79, "2021": 1.786, "2022": 1.768, "2023": 1.683, "2024": 1.594, "2025": 1.577}, "k": "line", "src": "Banka Botërore, WDI (SP.POP.TOTL)", "nota": "Seri me ndërprerje pas 2022: vlerat e reja nuk krahasohen drejtpërdrejt me të vjetrat."}, {"id": "el", "t": "Konsumi i rrymës për banor", "u": "kWh për banor", "d": {"2008": 2566.0, "2009": 2510.8, "2010": 2630.3, "2011": 2945.4, "2012": 2859.8, "2013": 2917.3, "2014": 2818.3}, "k": "line", "src": "Banka Botërore, WDI (EG.USE.ELEC.KH.PC)", "nota": "Burimi ndalon në 2014. Vitet 2015–2026 duhen nga ASK (bilanci energjetik) dhe ERO: në pritje."}]};
+function yFmt(v){var a=Math.abs(v),t=a>=100?Math.round(a).toLocaleString("sq"):a>=10?a.toFixed(1).replace(".",","):a.toFixed(2).replace(".",",");return (v<0?"\u2212":"")+t}
+function yChart(s){
+  var yrs=[];for(var y=2008;y<=2026;y++)yrs.push(y);
+  var have=[];yrs.forEach(function(y){if(s.d[y]!=null)have.push(s.d[y])});
+  var mn=Math.min.apply(null,have.concat(s.k==="bar"?[0]:[])),mx=Math.max.apply(null,have.concat(s.k==="bar"?[0]:[]));
+  if(s.k==="line"){var pad=(mx-mn)*0.1||1;mn=Math.max(0,mn-pad);mx=mx+pad}
+  var W=640,H=220,L=8,R=8,T=10,B=26,pw=W-L-R,ph=H-T-B,n=yrs.length;
+  function X(i){return L+pw*(i+0.5)/n}function Y(v){return T+ph*(1-(v-mn)/(mx-mn||1))}
+  var o='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(s.t)+'">',z;
+  if(s.k==="bar"){z=Y(0);o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+z+'" y2="'+z+'" stroke="currentColor" opacity=".25"/>';
+    yrs.forEach(function(y,i){var v=s.d[y];if(v==null)return;var yy=Y(v),h=Math.abs(yy-z);o+='<rect x="'+(X(i)-8)+'" y="'+Math.min(yy,z)+'" width="16" height="'+Math.max(h,1)+'" rx="3" fill="'+(v<0?"#c2410c":"#1d4ed8")+'"/>'})}
+  else{var path="",pen=false;yrs.forEach(function(y,i){var v=s.d[y];if(v==null){pen=false;return}path+=(pen?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1)+" ";pen=true});
+    o+='<path d="'+path+'" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round"/>';
+    yrs.forEach(function(y,i){var v=s.d[y];if(v!=null)o+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="3.5" fill="#1d4ed8"/>'})}
+  yrs.forEach(function(y,i){if(y%2===0||y===2025)o+='<text x="'+X(i)+'" y="'+(H-6)+'" font-size="15" text-anchor="middle" fill="currentColor" opacity=".7">'+y+'</text>'});
+  return o+'</svg>'}
+function drawYrs(){
+  var box=$("yrslist");if(box.getAttribute("data-done"))return;box.setAttribute("data-done","1");
+  var h="";KRAH.seri.forEach(function(s){
+    var ys=Object.keys(s.d).map(Number).sort(function(a,b){return a-b}),f=ys[0],l=ys[ys.length-1];
+    h+='<section class="yc"><h3>'+esc(s.t)+'</h3><p class="yu">'+esc(s.u)+'</p><div class="yb"><div><b>'+yFmt(s.d[f])+'</b><small>'+f+'</small></div><div><b>'+yFmt(s.d[l])+'</b><small>'+l+'</small></div></div>'+yChart(s)+'<p class="yn">'+esc(s.nota)+'</p><p class="ys">Burimi: '+esc(s.src)+'</p></section>'});
+  box.innerHTML=h}
 function drawArkList() {
   if (!ARKD) return;
   var q = ($("arkq").value || "").toLowerCase(), t = $("arkt").value;
@@ -5093,7 +5129,7 @@ calc();
 <div id="menupanel" role="dialog" aria-modal="true" aria-label="Menyja" hidden><div class="mbox"><button type="button" class="mclose" id="menuclose">Mbylle ✕</button><div id="menulist"></div></div></div>
 <script>
 (function () {
-  var G = [["Fillimi", ["home"]], ["Qeveria dhe premtimet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
+  var G = [["Fillimi", ["home"]], ["Qeveria dhe premtimet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
   var btn = document.getElementById("menubtn"), panel = document.getElementById("menupanel"), list = document.getElementById("menulist");
   if (!btn || !panel || !list) return;
   function build() {
