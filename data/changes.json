@@ -2482,5 +2482,17 @@
   "kind": "periudhë e re",
   "target": "ppi-2",
   "summary": "T3 2026: None -> 5.9"
+ },
+ {
+  "ts": "2026-12-04",
+  "kind": "shtim",
+  "target": "Arkivi i dokumenteve",
+  "summary": "Faqe publike me dokumentet e shqyrtuara dhe kopjen tonë të ruajtur (SHA-256)."
+ },
+ {
+  "ts": "2026-12-04",
+  "kind": "permiresim",
+  "target": "Kërkimi",
+  "summary": "Kërkimi gjen të 548 aktivitetet e PKZH me referencë te plani zyrtar, 11 zotime 2026, rrënjëzim fjalësh dhe mesazh të ndershëm pa rezultat."
  }
 ]
