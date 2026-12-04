@@ -902,6 +902,16 @@ body:not(.narr-on) .acc .body > .lead,body:not(.narr-on) #details > .lead,body:n
 body.narr-on .updl{display:block}
 
 body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-on) p.hl,body:not(.narr-on) #sdgwrap .lead,body:not(.narr-on) #p30wrap .lead,body:not(.narr-on) .p30ban > p,body:not(.narr-on) .pm-f{display:none}
+
+.menubtn { border: 1px solid var(--line, #d8dee9); background: var(--surface); color: var(--brand); font: 700 14px/1 var(--font-display, inherit); padding: 9px 12px; border-radius: 99px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+#menupanel { position: fixed; inset: 0; z-index: 60; background: rgba(10,20,40,.55); display: flex; justify-content: flex-start; }
+#menupanel[hidden] { display: none; }
+#menupanel .mbox { background: var(--surface); color: var(--text, inherit); width: min(360px, 92vw); height: 100%; overflow-y: auto; padding: max(16px, env(safe-area-inset-top, 0px)) 16px 24px; box-shadow: var(--shadow); }
+#menupanel h2 { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px; }
+#menupanel .mrow { display: block; width: 100%; text-align: left; border: 0; background: transparent; padding: 12px 10px; border-radius: 10px; font: 600 16px/1.3 var(--font-display, inherit); color: inherit; cursor: pointer; }
+#menupanel .mrow:hover, #menupanel .mrow:focus-visible { background: var(--track); }
+#menupanel .mrow.on { color: var(--brand); background: var(--track); }
+#menupanel .mclose { float: right; border: 0; background: var(--track); color: inherit; border-radius: 99px; padding: 8px 14px; font: 700 14px/1 inherit; cursor: pointer; }
 </style>
 
 <div id="shsheet" role="dialog" aria-modal="true" aria-label="Ndaje" hidden><div class="shbox"><div class="shprev" id="shprev"></div><div class="shgrid" id="shgrid"></div><div class="shmsg" id="shmsg" role="status"></div><button type="button" class="shx" id="shx">Mbylle</button></div></div>
@@ -912,6 +922,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" style="fill:var(--brand)"/><rect x="7" y="15" width="3.5" height="7" rx="1.5" style="fill:#fff"/><rect x="12.3" y="11" width="3.5" height="11" rx="1.5" style="fill:#fff"/><rect x="17.6" y="6" width="3.5" height="16" rx="1.5" style="fill:var(--gold)"/></svg>
       Monitori i Planit
     </div>
+    <button type="button" class="menubtn" id="menubtn" aria-haspopup="dialog" aria-controls="menupanel" aria-expanded="false"><span aria-hidden="true">☰</span> Menyja</button>
     <span class="langsw" role="group" aria-label="Gjuha / Language"><button type="button" data-lang="sq" aria-pressed="true">SQ</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span>
     <button type="button" class="unof" data-goto="about" style="cursor:pointer;font-family:inherit">Faqe jozyrtare · Rreth faqes</button>
   </div>
@@ -5079,4 +5090,37 @@ calc();
 })();
 </script>
 <script>if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0)navigator.serviceWorker.register("sw.js").catch(function(){});</script>
+<div id="menupanel" role="dialog" aria-modal="true" aria-label="Menyja" hidden><div class="mbox"><button type="button" class="mclose" id="menuclose">Mbylle ✕</button><div id="menulist"></div></div></div>
+<script>
+(function () {
+  var G = [["Fillimi", ["home"]], ["Qeveria dhe premtimet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
+  var btn = document.getElementById("menubtn"), panel = document.getElementById("menupanel"), list = document.getElementById("menulist");
+  if (!btn || !panel || !list) return;
+  function build() {
+    var h = "";
+    G.forEach(function (g) {
+      var rows = "";
+      g[1].forEach(function (m) {
+        var b = document.querySelector('.modebar [data-m="' + m + '"]');
+        if (b) rows += '<button type="button" class="mrow' + (b.getAttribute("aria-pressed") === "true" ? " on" : "") + '" data-mm="' + m + '">' + b.textContent + "</button>";
+      });
+      if (rows) h += "<h2>" + g[0] + "</h2>" + rows;
+    });
+    list.innerHTML = h;
+  }
+  function open() { build(); panel.hidden = false; btn.setAttribute("aria-expanded", "true"); var f = list.querySelector(".mrow"); if (f) f.focus(); }
+  function close() { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); try { btn.focus(); } catch (e) {} }
+  btn.addEventListener("click", open);
+  document.getElementById("menuclose").addEventListener("click", close);
+  panel.addEventListener("click", function (e) {
+    if (e.target === panel) return close();
+    var r = e.target.closest && e.target.closest("[data-mm]");
+    if (!r) return;
+    var b = document.querySelector('.modebar [data-m="' + r.getAttribute("data-mm") + '"]');
+    panel.hidden = true; btn.setAttribute("aria-expanded", "false");
+    if (b) { b.click(); window.scrollTo(0, 0); }
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
+})();
+</script>
 </body></html>
