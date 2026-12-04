@@ -298,7 +298,7 @@
    },
    "k": "line",
    "src": "ASK, Anketa e Fuqisë Punëtore, treguesit vjetorë 2012–2024 (tab1b.px, askdata.rks-gov.net)",
-   "nota": "Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Rënia e menjëhershme nga 2021 në 2022 është e madhe: lexoje me kujdes derisa të kontrollohet metodologjia e ASK-së."
+   "nota": "Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Nga 2021 në 2022 ka rënie të madhe: ASK vetë e raporton (12.6% në 2022, 8.1 pikë më pak se 2021) dhe në raportet e LFS 2022 e 2023 nuk shënon ndërprerje të serisë. Megjithatë, rënia është e madhe dhe duhet lexuar me kujdes."
   },
   {
    "id": "yth",
@@ -321,7 +321,7 @@
    },
    "k": "line",
    "src": "ASK, Anketa e Fuqisë Punëtore, treguesit vjetorë 2012–2024 (tab1b.px, askdata.rks-gov.net)",
-   "nota": "Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Rënia e menjëhershme nga 2021 në 2022 është e madhe: lexoje me kujdes derisa të kontrollohet metodologjia e ASK-së."
+   "nota": "Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Nga 2021 në 2022 ka rënie të madhe: ASK vetë e raporton (12.6% në 2022, 8.1 pikë më pak se 2021) dhe në raportet e LFS 2022 e 2023 nuk shënon ndërprerje të serisë. Megjithatë, rënia është e madhe dhe duhet lexuar me kujdes."
   },
   {
    "id": "emp",
