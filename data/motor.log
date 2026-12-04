@@ -4,6 +4,6 @@ OK test_vetem_shtim
 OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 47 | pa feed: 5 | aktivitete: 338
-lidhje unike: 328
-kontrolluar 328 | të prishura 13 | të bllokuara 20
+burime me feed: 47 | pa feed: 5 | aktivitete: 387
+lidhje unike: 386
+kontrolluar 386 | të prishura 16 | të bllokuara 24

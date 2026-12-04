@@ -1,8 +1,15 @@
 {
- "data": "2026-12-03",
- "kontrolluar": 328,
+ "data": "2026-12-04",
+ "kontrolluar": 386,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
+  {
+   "url": "https://crmm.atk-ks.org/sq/Public/CalculatorDetail?id=17",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
@@ -33,19 +40,10 @@
    ]
   },
   {
-   "url": "https://zka-rks.org/News/NewsArticle/7121",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/qellimet/mapl.json",
-    "data/qellimet/mm.json",
-    "data/verifikime-pasqyra-qytetare.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
    "kodi": 404,
    "ku": [
+    "data/dokumentet-seed.json",
     "data/qellimet/mkrs.json",
     "site/index.html"
    ]
@@ -76,6 +74,27 @@
    ]
   },
   {
+   "url": "https://wa.me/?text=",
+   "kodi": 400,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.facebook.com/sharer/sharer.php?u=",
+   "kodi": 400,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://shterpce.rks-gov.net",
+   "kodi": 503,
+   "ku": [
+    "data/burime-aktivitetet.json"
+   ]
+  },
+  {
    "url": "https://pdk.info/library-content/pdk-programi-2026",
    "kodi": 404,
    "ku": [
@@ -91,15 +110,15 @@
    ]
   },
   {
-   "url": "https://www.fiba.basketball/rankings",
+   "url": "https://olympics.com",
    "kodi": "TimeoutError",
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
   },
   {
-   "url": "https://olympics.com",
-   "kodi": "TimeoutError",
+   "url": "https://internationalbudget.org",
+   "kodi": 520,
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
@@ -139,6 +158,15 @@
    ]
   },
   {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/msh.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
@@ -158,6 +186,7 @@
    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf",
    "kodi": 403,
    "ku": [
+    "data/dokumentet-seed.json",
     "data/qellimet/me.json",
     "data/qellimet/mint.json",
     "data/qellimet/mmphi.json",
@@ -168,6 +197,7 @@
    "url": "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf",
    "kodi": 403,
    "ku": [
+    "data/dokumentet-seed.json",
     "data/qellimet/me.json",
     "site/index.html"
    ]
@@ -208,12 +238,20 @@
    "url": "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf",
    "kodi": 403,
    "ku": [
+    "data/dokumentet-seed.json",
     "data/qellimet/zkm.json",
     "site/index.html"
    ]
   },
   {
    "url": "https://www.coe.int/en/web/portal/-/pace-recommends-that-kosovo*-becomes-a-member-of-the-council-of-europe",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.oecd.org/en/publications/economic-convergence-scoreboard-for-the-western-balkans-2026_0d625fbe-en.html",
    "kodi": 403,
    "ku": [
     "site/index.html"
@@ -235,10 +273,31 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
    "ku": [
     "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
     "data/programet-partive.json"
    ]
   },

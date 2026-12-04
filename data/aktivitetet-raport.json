@@ -1,5 +1,5 @@
 {
- "data": "2026-12-03",
+ "data": "2026-12-04",
  "ok": [
   "qeveria",
   "mapl",
@@ -65,8 +65,8 @@
    "wp-json: 403",
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [258736 bajt, 6 lidhje /news/, 12 data; cript> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
-   "html /: pa lajme me datë [336966 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/ministri-ceku-mori-pjese-ne-diskutimin-me-teme-edukimi-per-epoken-e-inteligjences-artificiale-te-menduarit-kritik-si-aftesi-demokratike-ne-kuader-te-platformes-rajonale-de/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full si]"
+   "html /news/: pa lajme me datë [258723 bajt, 6 lidhje /news/, 12 data; cript> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
+   "html /: pa lajme me datë [347378 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/publikohet-lista-e-perfitueseve-te-bursave-ne-fushat-stem/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-183774\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.net/wp-content/uploads/]"
   ],
   "mfpt": [
    "/feed/: 2",
@@ -88,7 +88,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: 500",
-   "html /: pa lajme me datë [370079 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
+   "html /: pa lajme me datë [369727 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
   ],
   "mmphi": [
    "/feed/: 404",
@@ -99,7 +99,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [48520 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]",
-   "html /: pa lajme me datë [34079 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
+   "html /: pa lajme me datë [33515 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
   ],
   "k-zubinpotok": [
    "/feed/: 2",
