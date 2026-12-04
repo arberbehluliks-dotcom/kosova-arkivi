@@ -961,6 +961,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" data-m="mat" aria-pressed="false">Kush bën çfarë</button>
       <button type="button" data-m="ark" aria-pressed="false">Arkivi i dokumenteve</button>
       <button type="button" data-m="yrs" aria-pressed="false">Ndër vite</button>
+      <button type="button" data-m="bux" aria-pressed="false">Buxheti</button>
     </div>
     <button type="button" class="narrbtn" id="narrtoggle" aria-pressed="false" hidden>ⓘ Trego shpjegimet</button>
     <div id="qwrap" hidden>
@@ -988,6 +989,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" class="tile" data-m="prio"><span class="ti" aria-hidden="true">🧭</span><h2>Çfarë më intereson mua?</h2><div class="tl">Përgjigju 10 pohimeve dhe shih si ka punuar Qeveria në fushat që të interesojnë.</div><span class="tg">Fillo →</span></button>
       <button type="button" class="tile" data-m="mat"><span class="ti" aria-hidden="true">🧮</span><h2>Kush bën çfarë, deri kur dhe me sa para?</h2><div class="tl">Për çdo premtim: kush e bën, afati, paraja dhe a ka dëshmi.</div><span class="tg">Shiko →</span></button>
       <button type="button" class="tile" data-m="yrs"><span class="ti" aria-hidden="true">📊</span><h2>Si ka ndryshuar Kosova ndër vite?</h2><div class="tl">Ekonomia, remitencat, migrimi dhe popullsia nga 2008, me burim zyrtar.</div><span class="tg">Shiko →</span></button>
+      <button type="button" class="tile" data-m="bux"><span class="ti" aria-hidden="true">💶</span><h2>Ku shkuan paratë e buxhetit?</h2><div class="tl">Rrogat, subvencionet dhe investimet kapitale: sa shkoi për çka, 2020–2025.</div><span class="tg">Shiko →</span></button>
       <button type="button" class="tile" data-m="krah"><span class="ti" aria-hidden="true">⚖️</span><h2>Çfarë thonë partitë?</h2><div class="tl">18 çështje konkrete, pozicionet e partive krah për krah. Pa pikë dhe pa radhitje.</div><span class="tg">Fillo →</span></button>
       <button type="button" class="tile" data-m="pas"><span class="ti" aria-hidden="true">💶</span><h2>Sa më mbetet nga paga?</h2><div class="tn"><span id="t-pas">639</span><small> € neto nga paga mesatare</small></div><div class="tl">Shkruaj pagën bruto dhe shih sa të mbeten pas tatimit dhe pensionit.</div><span class="tg">Llogarit →</span></button>
       <button type="button" class="tile" data-m="pas" data-go="pz-tiles"><span class="ti" aria-hidden="true">🛒</span><h2>Sa po shtrenjtohet jeta?</h2><div class="tn">7.1<small>% inflacioni vjetor, tetor 2026</small></div><div class="tl">Çmimet, punësimi dhe tregtia, të dhënat e fundit nga ASK dhe BQK.</div><span class="tg">Shiko →</span></button>
@@ -1218,6 +1220,10 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <div class="ark-f"><input type="search" id="arkq" placeholder="Kërko sipas institucionit ose titullit" aria-label="Kërko dokument"><select id="arkt" aria-label="Lloji i burimit"><option value="">Të gjitha</option><option value="komuna">Komunat</option><option value="burim">Institucionet e tjera</option><option value="lexuar">Vetëm të lexuarat</option></select></div>
     <ul id="arklist" class="ark-l"></ul>
     <p class="br-n">Kopja ruhet siç ishte në ditën e arkivimit. Kodi i gjatë (SHA-256) është shenja digjitale e dokumentit: nëse dokumenti ndryshon në burim, kodi ndryshon. «Lexuar» do të thotë që ekipi e ka hapur dhe e ka lexuar; pa këtë shenjë dokumenti është vetëm i regjistruar.</p>
+  </section>
+  <section id="buxwrap" hidden>
+    <div class="pagehead"><h2>Ku shkuan paratë e buxhetit</h2><p class="lead">Shpenzimet e qeverisë sipas llojit, 2020–2025. Shifrat janë të realizuara, jo të planifikuara.</p></div>
+    <div id="buxbox"></div>
   </section>
   <section id="yrswrap" hidden>
     <div class="pagehead"><h2>Si ka ndryshuar Kosova ndër vite</h2><p class="lead">2008 – 2025, vetëm me të dhëna zyrtare. Ku nuk ka të dhëna, grafiku mbetet bosh. Poshtë: krahasimi sipas qeverive.</p></div>
@@ -3100,6 +3106,8 @@ function render() {
   $("qualwrap").hidden = searching || M !== "qual";
   $("aboutwrap").hidden = searching || M !== "about";
   $("arkwrap").hidden = searching || M !== "ark";
+  $("buxwrap").hidden = searching || M !== "bux";
+  if (M === "bux") drawBux();
   $("yrswrap").hidden = searching || M !== "yrs";
   if (M === "yrs") drawYrs();
   if (M === "ark") drawArk();
@@ -3110,7 +3118,7 @@ function render() {
   if (M === "krah") drawKm();
   if (M === "prio") drawPrio();
   if (M === "about") drawAboutSrc();
-  $("details").hidden = searching || home || M === "pas" || M === "plan" || M === "about" || M === "prio" || M === "krah" || M === "mat" || M === "ark" || M === "yrs";
+  $("details").hidden = searching || home || M === "pas" || M === "plan" || M === "about" || M === "prio" || M === "krah" || M === "mat" || M === "ark" || M === "yrs" || M === "bux";
   $("secwrap").hidden = !mn; $("bridge").hidden = !mn || SEC !== "all"; drawLife();
   $("modebar").hidden = home;
   $("narrtoggle").hidden = home;
@@ -3999,6 +4007,43 @@ function yChart(s){
     yrs.forEach(function(y,i){var v=s.d[y];if(v!=null)o+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="3.5" fill="#1d4ed8"/>'})}
   yrs.forEach(function(y,i){if(y%2===0||y===2025)o+='<text x="'+X(i)+'" y="'+(H-6)+'" font-size="15" text-anchor="middle" fill="currentColor" opacity=".7">'+y+'</text>'});
   return o+'</svg>'}
+
+/* ---------- Buxheti: ku shkuan paratë (IMF, Raporti i vendit 2026 dhe 2025; BQK, Raporti vjetor 2025) ---------- */
+var BUX={y:[2020,2021,2022,2023,2024,2025],tot:[2265,2311,2565,2882,3123,3437],rev:[1736,2212,2499,2860,3094,3349],
+  cats:[["Rrogat","💼","#4f7ee8",[661,668,653,767,844,910],"Pagat e punonjësve të administratës, arsimit, shëndetësisë dhe policisë."],
+  ["Mallra dhe shërbime","🧾","#e0a920",[302,332,363,427,462,503],"Rryma, ngrohja, mirëmbajtja, materiale dhe shërbime që blen shteti."],
+  ["Subvencione dhe transfere","🤝","#1fae6d",[868,843,1065,1079,1115,1231],"Kryesisht pensione, skema sociale dhe subvencione."],
+  ["Investime kapitale","🏗️","#c46bd1",[380,424,423,561,655,736],"Rrugë, shkolla, spitale, ura dhe pajisje afatgjata."]],
+  cap:[5.6,5.3,4.8,5.8,6.3,6.7]};
+function drawBux(){
+  var box=$("buxbox");if(!box||box.getAttribute("data-done"))return;box.setAttribute("data-done","1");
+  var n=BUX.y.length,i,k,fm=function(v){return v.toLocaleString("sq")};
+  var oth=BUX.tot.map(function(t,i){var u=0;BUX.cats.forEach(function(c){u+=c[3][i]});return t-u});
+  var all=BUX.cats.concat([["Të tjera","•","#8a97b0",oth,"Zëra të tjerë që nuk futen në katër grupet."]]);
+  var s5=function(a){var u=0;for(i=1;i<n;i++)u+=a[i];return u};
+  var T5=s5(BUX.tot);
+  var h='<section class="yc"><h3>Në vitet 2021–2025 qeveria shpenzoi gjithsej</h3><div style="font:800 34px/1.1 var(--font-display,inherit)">€'+(T5/1000).toFixed(1)+' miliardë</div><p class="yn">Shuma e shpenzimeve të realizuara të qeverisë në pesë vjet (2021–2025): '+BUX.tot.slice(1).map(fm).join(" + ")+' milionë euro. Për 2025 shifra është paraprake.</p></section>';
+  /* 100 euro */
+  var sq=[],cum=0,tot5=T5;
+  all.forEach(function(c){var sh=s5(c[3])/tot5*100;c.sh=sh});
+  var rem=100,cells=[];all.forEach(function(c,ci){var cnt=ci===all.length-1?rem:Math.round(c.sh);rem-=cnt;for(k=0;k<cnt;k++)cells.push(c[2])});
+  h+='<section class="yc"><h3>Nga çdo 100 euro të shpenzuara në 2021–2025</h3><div role="img" aria-label="Ndarja e 100 eurove" style="display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:300px;margin:8px 0">'+cells.map(function(c){return '<i style="display:block;aspect-ratio:1;border-radius:4px;background:'+c+'"></i>'}).join("")+'</div>';
+  all.forEach(function(c){h+='<div style="display:grid;grid-template-columns:20px 1fr auto;gap:8px;align-items:start;margin:8px 0"><i style="width:14px;height:14px;border-radius:4px;background:'+c[2]+';margin-top:3px"></i><span><b>'+esc(c[1]+" "+c[0])+'</b><small style="display:block;color:var(--muted)">'+esc(c[4])+'</small></span><b>'+c.sh.toFixed(1)+' €</b></div>'});
+  h+='</section>';
+  /* stacked bars */
+  var W=340,H=210,L=8,B=26,mx=Math.max.apply(null,BUX.tot),bw=34,gap=(W-2*L-n*bw)/(n-1),svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Shpenzimet sipas llojit dhe vitit" style="max-width:420px">';
+  for(i=0;i<n;i++){var x=L+i*(bw+gap),y=H-B;
+    all.forEach(function(c){var v=c[3][i],hh=v/mx*(H-B-26);y-=hh;svg+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw+'" height="'+Math.max(0,hh).toFixed(1)+'" fill="'+c[2]+'"/>'});
+    svg+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-5).toFixed(1)+'" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">'+fm(BUX.tot[i])+'</text><text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="currentColor">'+BUX.y[i]+'</text>'}
+  svg+='</svg>';
+  h+='<section class="yc"><h3>Sa u shpenzua çdo vit</h3><p class="yu">milionë euro, sipas llojit të shpenzimit</p>'+svg+'<p class="yn">Shpenzimet u rritën nga €'+fm(BUX.tot[1])+' mln në 2021 në €'+fm(BUX.tot[5])+' mln në 2025.</p></section>';
+  /* kapitalet */
+  var cp=BUX.cats[3][3];
+  h+='<section class="yc"><h3>Sa shkon për investime kapitale</h3><p class="yu">pjesa e shpenzimeve totale dhe e PBB-së</p>';
+  BUX.y.forEach(function(y,i){var sh=cp[i]/BUX.tot[i]*100;h+='<div style="margin:8px 0"><div style="display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center"><b style="font-size:13px">'+y+'</b><i style="display:block;height:12px;border-radius:6px;background:#c46bd1;width:'+(sh*3.2).toFixed(0)+'%"></i></div><div style="font-size:13px;margin-left:52px"><b>'+sh.toFixed(1)+'%</b> e shpenzimeve · €'+fm(cp[i])+' mln · '+BUX.cap[i].toFixed(1)+'% e PBB-së</div></div>'});
+  h+='<p class="yn">Plani ka qenë më i lartë se realizimi: Instituti GAP vlerëson se investimet kapitale mbetën rreth €1 miliard nën planin gjatë 2021–2024. Buxheti i 2026 parashikon €998.4 mln kapitale (25% e buxhetit), por mbi 81% e tyre vazhdon projekte nga vitet e kaluara. <a href="https://www.institutigap.org/documents/8457_projektbuxheti_2026.pdf" target="_blank" rel="noopener">Instituti GAP, projektbuxheti 2026</a></p></section>';
+  h+='<section class="yc"><h3>Si ta lexosh</h3><p class="yn">Shifrat janë të qeverisë së përgjithshme (qendrore dhe komunat), siç i raporton IMF-ja: <a href="https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf" target="_blank" rel="noopener">IMF, Raporti i vendit 2026</a> (2021–2025) dhe <a href="https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx" target="_blank" rel="noopener">IMF, Raporti i vendit 2025</a> (2020). Për 2025 Banka Qendrore jep shifra shumë të afërta: rroga €910.6 mln, mallra e shërbime €502.4 mln, investime kapitale €729.4 mln (<a href="https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf" target="_blank" rel="noopener">BQK, Raporti vjetor 2025</a>). Këto janë shpenzime, jo gjithë paraja e planifikuar në ligjin e buxhetit, dhe nuk përfshijnë shlyerjen e borxhit. Faqja nuk tregon se cili projekt konkret e mori paranë: për këtë shih "Premtimi, paraja, rezultati".</p></section>';
+  box.innerHTML=h}
 var GOVT=[["Thaçi",2008,2014],["Mustafa",2015,2017],["Haradinaj",2018,2019],["Hoti",2020,2020],["Kurti II",2021,2025]];
 function drawGov(){
   var box=$("yrsgov");if(!box||box.getAttribute("data-done"))return;box.setAttribute("data-done","1");
@@ -5171,7 +5216,7 @@ calc();
 <div id="menupanel" role="dialog" aria-modal="true" aria-label="Menyja" hidden><div class="mbox"><button type="button" class="mclose" id="menuclose">Mbylle ✕</button><div id="menulist"></div></div></div>
 <script>
 (function () {
-  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
+  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "bux", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
   var btn = document.getElementById("menubtn"), panel = document.getElementById("menupanel"), list = document.getElementById("menulist");
   if (!btn || !panel || !list) return;
   function build() {
@@ -5215,6 +5260,7 @@ calc();
     eu: ["Evropa", ["Si po ecim drejt BE-së?", "Si është gjyqësori?"]],
     pas: ["Paga dhe çmimet", ["Sa është paga minimale?", "Sa është inflacioni?", "Sa është paga në administratë?"]],
     eco: ["Ekonomia", ["Sa është inflacioni?", "Si është rritja ekonomike?", "Sa është papunësia?"]],
+    bux: ["Buxheti", ["Sa shpenzoi Qeveria për investime?", "Sa shkon për rroga?", "Si u ndanë paratë e buxhetit?"]],
     yrs: ["Ndër vite", ["Si ka ndryshuar çmimi i rrymës?", "Sa është inflacioni?", "Sa është papunësia?"]],
     rank: ["Si na sheh bota", ["Si është gjyqësori?", "Si po ecim drejt BE-së?"]],
     sdg: ["Jeta në Kosovë", ["Sa është papunësia?", "Si është rritja ekonomike?"]]
