@@ -21,3 +21,9 @@ Raund 3.12.2026 (02:10): sitemap Gjakovë (19,907), Istog (8,417), Kaçanik (6,8
 Raund 3.12.2026 (02:50): Ferizaj (pa sitemap; menuja + faqet e dokumenteve) — plani 2026 i kabinetit të kryetarit lexuar (pa shifra/afate), raporti 2025 lexuar (178 f.; të hyra vetanake 10.48 vs 7.97 mln € plan). Gjilan: faqja jep gabim nga laptopi. Drenas (gllogoc.rks-gov.net): «safety category» e pa-verifikuar — provohet më vonë.
 Raund 4.12.2026 (00:40): Drenas (gllogoc.rks-gov.net, 9,184 adresa): PZhK 2020–2028, plani 2026 (78 f.) dhe raporti H1 2026 (75 f.) lexuar — i vetmi rast ku plani dhe raporti janë të krahasueshëm sipas aktiviteteve.
 Raund 4.12.2026 (00:55): Gjilan (sitemap 10,251): PZhK 2020–2028 me raport përfundimtar të shqyrtimit publik; plan ekzekutivi 2026 pa emër të qartë në sitemap. Mbeten Prizren, Prishtinë.
+
+## Auditim i të dhënave Ekonomi, 4 dhj 2026
+- Papunësia 2025: CEIC/TradingEconomics japin 10.9% (dhj 2025; vlerë tremujore 10.6% në shtator), por dokumenti i ASK "Anketa e Fuqisë Punëtore 2025" NUK u gjet (WebSearch/WebFetch; Chrome i palidhur). Mbetet 2024 (10.8%) me shënim. DETYRË: gjej dokumentin në ask.rks-gov.net/Releases dhe përditëso punësimin/papunësinë/pjesëmarrjen.
+- PBB 2025: ASK nuk u gjet; mbetet 2024 (€10.35 mld) me shënim.
+- Migrimi: ASK 2021–2025 verifikuar (dokumentet origjinale përmes WebFetch); Banka Botërore konfirmon 2021 dhe shumën e 5 viteve.
+- Ndryshim përkufizimi: remitencat BQK 12.4% e PBB-së (2025) vs Banka Botërore ~18% (2023, KNOMAD).
