@@ -2170,10 +2170,10 @@ $("reglegend").innerHTML = REG.map(function (r) {
 $("c-reg").textContent = REG_TOTAL;
 
 /* ---------- Kërkimi ---------- */
-var TYPE = { aud: "Auditim ZKA 2026", qual: "Cilësia e të dhënave", zot: "Zotimet", map: "Harta e komunave", chain: "Premtimi-Paraja-Rezultati", pkzh: "PKZH, plan veprimi", p30: "Plani 2026-2030", rank: "Renditjet", eco: "Ekonomia", kom: "Komunë", plan: "Plan 2021-2025", sdg: "SDG", ind: "Tregues", sec: "Sektor", obj: "Objektiv", min: "Ministri", eu: "BE", matje: "Matje", gov: "Pohim i qeverisë", src: "Burim", reg: "Regjistër" };
+var TYPE = { mat: "Zotim 2026", aud: "Auditim ZKA 2026", qual: "Cilësia e të dhënave", zot: "Zotimet", map: "Harta e komunave", chain: "Premtimi-Paraja-Rezultati", pkzh: "PKZH, plan veprimi", p30: "Plani 2026-2030", rank: "Renditjet", eco: "Ekonomia", kom: "Komunë", plan: "Plan 2021-2025", sdg: "SDG", ind: "Tregues", sec: "Sektor", obj: "Objektiv", min: "Ministri", eu: "BE", matje: "Matje", gov: "Pohim i qeverisë", src: "Burim", reg: "Regjistër" };
 var GROUPS = [
   ["all", "Të gjitha", null], ["obj", "Objektiva", ["sec", "obj", "reg"]], ["ind", "Tregues", ["ind"]], ["min", "Ministri", ["min"]],
-  ["plan", "Plani", ["plan"]], ["kom", "Komunat", ["kom"]], ["eco", "Ekonomia", ["eco"]], ["rank", "Renditjet", ["rank"]], ["pkzh", "PKZH", ["pkzh"]], ["p30", "Plani 2026-2030", ["p30"]], ["sdg", "SDG", ["sdg"]], ["eu", "BE", ["eu"]], ["gov", "Pohime", ["gov"]], ["src", "Burime", ["src"]]
+  ["plan", "Plani", ["plan"]], ["kom", "Komunat", ["kom"]], ["eco", "Ekonomia", ["eco"]], ["rank", "Renditjet", ["rank"]], ["pkzh", "PKZH", ["pkzh"]], ["p30", "Plani 2026-2030", ["p30", "mat"]], ["sdg", "SDG", ["sdg"]], ["eu", "BE", ["eu"]], ["gov", "Pohime", ["gov"]], ["src", "Burime", ["src"]]
 ];
 var IDX = [];
 SECTORS.forEach(function (s) {
@@ -2218,7 +2218,7 @@ function hl(text, toks) {
 }
 
 var qtype = "all";
-var RGO = { qual: "qual", zot: "zot", map: "map", chain: "chain", p30: "p30", rank: "rank", eco: "eco", kom: "kom", eu: "eu", sdg: "sdg", ind: "sdg" };
+var RGO = { mat: "mat", qual: "qual", zot: "zot", map: "map", chain: "chain", p30: "p30", rank: "rank", eco: "eco", kom: "kom", eu: "eu", sdg: "sdg", ind: "sdg" };
 /* ---------- Temat: kur është planifikuar dhe çfarë është ndërmarrë ---------- */
 var U = {
   p2125: "https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Programi-i-Qeverise-se-Kosoves-2021-2025.pdf",
@@ -4269,6 +4269,13 @@ document.getElementById("matwrap").addEventListener("click", function (e) {
     try { navigator.clipboard.writeText(t).then(function () { m.textContent = "U kopjua. Ngjite në Excel ose Google Sheets."; }, function () { m.textContent = "Nuk u kopjua. Shfletuesi e bllokoi."; }); } catch (x) { m.textContent = "Nuk u kopjua. Shfletuesi e bllokoi."; }
   }
 });
+(function () {
+  MAT.forEach(function (r) {
+    var d = (r.docs || []).map(function (k) { return Array.isArray(k) ? k : PS[k]; }).filter(Boolean)[0];
+    var o = { t: "mat", title: r.t, ctx: r.m + " · " + MATST[r.st][1] + ": " + r.stT + " · Afati: " + r.due + " · Dëshmia: " + (d ? d[0] : "shih matricën"), kw: r.inst + " " + r.ben, href: d ? d[1] : "" };
+    o.h = norm(o.title + " " + o.ctx + " " + o.kw + " " + TYPE.mat); IDX.push(o);
+  });
+})();
 (function () { IDX.push({ t: "mat", title: "Matrica e realizimit: zotimet, afati, paraja, statusi, dëshmia", ctx: "Vendimet e mbledhjeve të Qeverisë dhe zotimet sipas ministrive", kw: "matrica realizimi vendime qeveria mbledhja zotime ministri buxhet afat dëshmi" }); })();
 /* ---------- TABELA E KRYEFAQES: "Kosova sot" ---------- */
 function bdSpark(b) {
