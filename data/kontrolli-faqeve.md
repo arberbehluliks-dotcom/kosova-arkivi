@@ -27,3 +27,4 @@ Raund 4.12.2026 (00:55): Gjilan (sitemap 10,251): PZhK 2020–2028 me raport pë
 - PBB 2025: ASK nuk u gjet; mbetet 2024 (€10.35 mld) me shënim.
 - Migrimi: ASK 2021–2025 verifikuar (dokumentet origjinale përmes WebFetch); Banka Botërore konfirmon 2021 dhe shumën e 5 viteve.
 - Ndryshim përkufizimi: remitencat BQK 12.4% e PBB-së (2025) vs Banka Botërore ~18% (2023, KNOMAD).
+- ASK Releases (ask.rks-gov.net/Releases, 260 njoftime, 4.12.2026) – për t'u lexuar: Details/10290 NJOFTIM Rishikimi "Benchmark 2022" i Llogarive Kombëtare 2008–2024 (PBB 2024 mund të ketë ndryshuar!); 10323 Vjetari Statistikor 2026; 9975 BPV TM4 2025 (viti 2025); 10303 BPV TM2 2026; 10412 raporti "Migrimi Kosovar 2024"; 10377 IHÇK tetor 2026. Anketa e Fuqisë Punëtore 2025: nuk u gjet në listë. Chrome u shkëput gjatë leximit të Details/10290.
