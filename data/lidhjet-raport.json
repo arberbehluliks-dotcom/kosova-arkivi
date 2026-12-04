@@ -1,15 +1,8 @@
 {
  "data": "2026-12-04",
- "kontrolluar": 386,
+ "kontrolluar": 408,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
-  {
-   "url": "https://crmm.atk-ks.org/sq/Public/CalculatorDetail?id=17",
-   "kodi": "URLError",
-   "ku": [
-    "site/index.html"
-   ]
-  },
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
@@ -26,7 +19,7 @@
   },
   {
    "url": "https://kryeministri.rks-gov.net/?p=260084",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "site/index.html"
    ]
@@ -66,10 +59,17 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
+   "kodi": 502,
+   "ku": [
     "site/index.html"
    ]
   },
@@ -85,13 +85,6 @@
    "kodi": 400,
    "ku": [
     "site/index.html"
-   ]
-  },
-  {
-   "url": "https://shterpce.rks-gov.net",
-   "kodi": 503,
-   "ku": [
-    "data/burime-aktivitetet.json"
    ]
   },
   {
@@ -179,6 +172,18 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/mbpzhr.json",
+    "data/qellimet/me.json",
+    "data/qellimet/mfpt.json",
+    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
@@ -280,6 +285,14 @@
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
     "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
