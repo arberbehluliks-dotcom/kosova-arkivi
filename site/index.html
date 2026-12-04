@@ -5030,7 +5030,7 @@ function drawQual() {
   $("qchg").innerHTML = QCHG.map(function (l) { return '<li><b>' + esc(l[0]) + '</b><br>' + esc(l[1]) + '</li>'; }).join("");
   var t = $("t-qual"); if (t) t.textContent = QUAL.length;
   IDX.push({ t: "qual", title: "Sa të reja janë të dhënat: vitet dhe burimet e çdo grupi", ctx: cnt.bad + " grupe më të vjetra se 2024, " + cnt.prog + " të 2024", kw: "cilësia përditësim vjetër 2024 2026 boshllëqe burime" });
-  QUAL.forEach(function (r) { IDX.push({ t: "qual", title: r[0] + ": të dhëna të vitit " + r[1], ctx: r[2] + " · përdoret te " + r[3], kw: "viti burimi përditësimi" }); });
+  QUAL.forEach(function (r) { IDX.push({ t: "qual", title: r[0] + ": të dhëna të vitit " + r[1], ctx: r[2] + " · përdoret në " + r[3], kw: "viti burimi përditësimi" }); });
 }
 
 /* ---------- AUDITIMET E ZKA 2026 ---------- */
@@ -5308,7 +5308,7 @@ calc();
     chips(c.q);
   }
   function intro() {
-    add("a", "Përshëndetje! Pyetmë për pagat, çmimet, punësimin, komunën tënde ose çfarë ka bërë Qeveria. <span class='assrc'>Nuk shpik përgjigje: përgjigjem vetëm me të dhënat që ka kjo platformë, me burimin. Nëse nuk di diçka, e them.</span>");
+    add("a", "Përshëndetje! Më pyet për pagat, çmimet, punësimin, komunën tënde ose çfarë ka bërë Qeveria. <span class='assrc'>Nuk shpik përgjigje: përgjigjem vetëm me të dhënat që ka kjo platformë, me burimin. Nëse nuk di diçka, e them.</span>");
   }
   function toks(q) {
     return norm(q).replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(function (t) { return t && STOP.indexOf(t) < 0 && (t.length >= 3 || t === "be"); }).map(function (t) { return t === "be" ? "evropian" : t; });
@@ -5327,7 +5327,7 @@ calc();
     if (kn) {
       var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
       var ln = k ? (komPct(k) === null ? "nuk raportoi për vlerësimin e performancës" : "performanca 2024: " + k[1] + " nga 98 pikë") + " · transparenca buxhetore: " + k[2] + " nga 100" : "";
-      return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) është te paneli i saj.' + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
+      return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) gjenden në panelin e saj.' + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
     }
     if (/komun/.test(qn) && !tk.some(function (t) { return t.length > 5 && !/komun/.test(t); })) {
       var all = Object.keys(MAPLL).sort(function (a, b) { return a.localeCompare(b, "sq"); });
@@ -5345,14 +5345,14 @@ calc();
     if (/buxhet|shpenz|kapital|investim|rrog|\bpara\b|paraja|pensione/.test(qn) && typeof BUX !== "undefined") {
       var tt = 0; for (i = 1; i < BUX.tot.length; i++) tt += BUX.tot[i];
       var cp = BUX.cats[3][3], c5 = cp[5], t5 = BUX.tot[5];
-      return "<b>Në vitet 2021–2025 qeveria shpenzoi gjithsej €" + (tt / 1000).toFixed(1) + " miliardë.</b><br>Në 2025: €" + t5.toLocaleString("sq") + " mln, nga të cilat €" + c5 + " mln (" + (c5 / t5 * 100).toFixed(1) + "%) për investime kapitale dhe €" + BUX.cats[0][3][5] + " mln për rroga.<span class='assrc'>Burimi: IMF, Raporti i vendit 2026. Shifra e 2025 është paraprake.</span>" + go("Shih ku shkuan paratë", 'data-gom="bux"');
+      return "<b>Në vitet 2021–2025 qeveria shpenzoi gjithsej €" + (tt / 1000).toFixed(1) + " miliardë.</b><br>Në 2025: €" + t5.toLocaleString("sq") + " mln, nga të cilat €" + c5 + " mln (" + (c5 / t5 * 100).toFixed(1) + "%) për investime kapitale dhe €" + BUX.cats[0][3][5] + " mln për rroga.<span class='assrc'>Burimi: IMF, Raporti i vendit 2026. Shifra për 2025 është paraprake.</span>" + go("Shih ku shkuan paratë", 'data-gom="bux"');
     }
-    if (/qeveri.*(krahas|me mire|me keq)|krahas.*qeveri|mandat/.test(qn)) return "Krahasimi i rritjes, inflacionit dhe migrimit sipas qeverive është te “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
-    if (/rrym|energji|elektrik/.test(qn)) return "Çmimi i rrymës ndër vite (nga 2008) është te faqja “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
+    if (/qeveri.*(krahas|me mire|me keq)|krahas.*qeveri|mandat/.test(qn)) return "Krahasimi i rritjes, inflacionit dhe migrimit sipas qeverive është në “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
+    if (/rrym|energji|elektrik/.test(qn)) return "Çmimi i rrymës ndër vite (nga 2008) është në faqen “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
     var tps = typeof TOPICS !== "undefined" ? TOPICS.map(function (t) { return [t, score(norm(t.k + " " + t.t), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
     if (tk.length && tps.length && tps[0][1] >= Math.ceil(tk.length / 2)) {
       var t = tps[0][0];
-      return '<b>' + esc(t.ico + " " + t.t) + '</b><br>Statusi: <b>' + esc(t.st) + '</b>.' + (t.gap ? '<br>Çfarë mungon: ' + esc(t.gap) : "") + '<span class="assrc">Plani i veprimit, dokumentet dhe çfarë është ndërmarrë janë te faqja e detajeve me burime.</span>' + go("Shih detajet dhe burimet", 'data-gos="' + esc(t.t) + '"');
+      return '<b>' + esc(t.ico + " " + t.t) + '</b><br>Statusi: <b>' + esc(t.st) + '</b>.' + (t.gap ? '<br>Çfarë mungon: ' + esc(t.gap) : "") + '<span class="assrc">Plani i veprimit, dokumentet dhe çfarë është ndërmarrë gjenden në faqen e detajeve me burime.</span>' + go("Shih detajet dhe burimet", 'data-gos="' + esc(t.t) + '"');
     }
     if (tk.length) {
       var hits = IDX.map(function (r) { return [r, score(r.h, tk)]; }).filter(function (x) { return x[1] >= Math.max(1, Math.ceil(tk.length * 0.6)); }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 3);
@@ -5360,7 +5360,7 @@ calc();
         return "Gjeta këto në platformë:<br>" + hits.map(function (x) { var r = x[0]; return '• <b>' + esc(r.title) + '</b><span class="assrc">' + esc(TYPE[r.t] + " · " + r.ctx) + '</span>'; }).join("<br>") + go("Shiko të gjitha rezultatet", 'data-gos="' + esc(tk.join(" ")) + '"');
       }
     }
-    return "Nuk kam të dhëna për këtë te platforma, prandaj nuk po jap përgjigje të hamendësuar. Kjo nuk do të thotë se nuk ka punë për temën: mund të jetë quajtur me fjalë të tjera." + go("Kërko në platformë", 'data-gos="' + esc(tk.join(" ")) + '"') + "<span class='assrc'>Provo: pagat, çmimet, papunësia, hekurudhat, ose emrin e komunës.</span>";
+    return "Nuk kam të dhëna për këtë në platformë, prandaj nuk po jap përgjigje të hamendësuar. Kjo nuk do të thotë se nuk ka punë për temën: mund të jetë quajtur me fjalë të tjera." + go("Kërko në platformë", 'data-gos="' + esc(tk.join(" ")) + '"') + "<span class='assrc'>Provo: pagat, çmimet, papunësia, hekurudhat, ose emrin e komunës.</span>";
   }
   function ask(q) { q = q.trim(); if (!q) return; add("u", esc(q)); var h; try { h = answer(q); } catch (e) { h = "Nuk e kuptova pyetjen. Provo me një fjalë kyçe, p.sh. “paga”, “çmimet” ose emrin e komunës."; } setTimeout(function () { add("a", h); }, 150); }
   function close() { open = false; pn.hidden = true; btn.hidden = false; btn.setAttribute("aria-expanded", "false"); try { btn.focus(); } catch (e) {} }
