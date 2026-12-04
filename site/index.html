@@ -1220,7 +1220,8 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <p class="br-n">Kopja ruhet siç ishte në ditën e arkivimit. Kodi i gjatë (SHA-256) është shenja digjitale e dokumentit: nëse dokumenti ndryshon në burim, kodi ndryshon. «Lexuar» do të thotë që ekipi e ka hapur dhe e ka lexuar; pa këtë shenjë dokumenti është vetëm i regjistruar.</p>
   </section>
   <section id="yrswrap" hidden>
-    <div class="pagehead"><h2>Si ka ndryshuar Kosova ndër vite</h2><p class="lead">2008 – 2025, vetëm me të dhëna zyrtare. Ku nuk ka të dhëna, grafiku mbetet bosh.</p></div>
+    <div class="pagehead"><h2>Si ka ndryshuar Kosova ndër vite</h2><p class="lead">2008 – 2025, vetëm me të dhëna zyrtare. Ku nuk ka të dhëna, grafiku mbetet bosh. Poshtë: krahasimi sipas qeverive.</p></div>
+    <div id="yrsgov"></div>
     <div id="yrslist"></div>
     <p class="br-n">Burimet: Banka Botërore (World Development Indicators), ASK dhe Eurostat (çmimi i rrymës). Papunësia para 2012 dhe seritë e tjera shtohen sapo të verifikohen në dokumentin zyrtar.</p>
   </section>
@@ -3998,7 +3999,33 @@ function yChart(s){
     yrs.forEach(function(y,i){var v=s.d[y];if(v!=null)o+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="3.5" fill="#1d4ed8"/>'})}
   yrs.forEach(function(y,i){if(y%2===0||y===2025)o+='<text x="'+X(i)+'" y="'+(H-6)+'" font-size="15" text-anchor="middle" fill="currentColor" opacity=".7">'+y+'</text>'});
   return o+'</svg>'}
+var GOVT=[["Thaçi",2008,2014],["Mustafa",2015,2017],["Haradinaj",2018,2019],["Hoti",2020,2020],["Kurti II",2021,2025]];
+function drawGov(){
+  var box=$("yrsgov");if(!box||box.getAttribute("data-done"))return;box.setAttribute("data-done","1");
+  var IND=[["gdpg","Rritja ekonomike","% në vit",1],["infl","Inflacioni","% në vit",1],["mig","Migrimi neto","persona në vit (negativ = largime)",0]];
+  var by={};KRAH.seri.forEach(function(x){by[x.id]=x});
+  var h='<section class="yc"><h3>Si qëndron çdo qeveri: treguesit gjatë mandatit</h3><p class="yu">Mesatarja e viteve me të dhëna zyrtare. Çdo vit i përket qeverisë që ishte në detyrë më 30 qershor.</p>';
+  IND.forEach(function(I){
+    var s=by[I[0]];if(!s)return;
+    var rows=GOVT.map(function(g){
+      var ys=Object.keys(s.d).map(Number).filter(function(y){return y>=g[1]&&y<=g[2]}).sort();
+      if(!ys.length)return{n:g[0],v:null};
+      var m=ys.reduce(function(a,y){return a+s.d[y]},0)/ys.length;
+      return{n:g[0],v:m,k:ys.length,a:ys[0],b:ys[ys.length-1],full:ys.length===g[2]-g[1]+1};
+    });
+    var mx=Math.max.apply(null,rows.map(function(r){return r.v===null?0:Math.abs(r.v)}))||1;
+    h+='<div style="margin:14px 0 4px"><b>'+esc(I[1])+'</b> <small style="color:var(--muted)">'+esc(I[2])+'</small></div>';
+    rows.forEach(function(r){
+      var lab=r.v===null?'<small style="color:var(--muted)">pa të dhëna</small>':'<b>'+(I[3]?r.v.toFixed(1):Math.round(r.v).toLocaleString("sq"))+'</b>'+(r.full?'':' <small style="color:var(--muted)">('+r.a+(r.a===r.b?'':'–'+r.b)+')</small>');
+      h+='<div style="display:grid;grid-template-columns:78px 1fr;gap:8px;align-items:center;margin:3px 0"><span style="font-size:13px">'+esc(r.n)+'</span><div style="display:flex;align-items:center;gap:8px;min-width:0"><i style="display:block;height:12px;border-radius:6px;background:'+(r.v!==null&&r.v<0&&I[3]?'var(--bad-fill)':'var(--brand)')+';width:'+(r.v===null?0:Math.max(3,Math.abs(r.v)/mx*58))+'%;flex:none"></i><span style="font-size:13px;white-space:nowrap">'+lab+'</span></div></div>';
+    });
+  });
+  var tot=0,dn=0;SECTORS.forEach(function(x){tot+=x.objs.length;dn+=x.objs.filter(function(o){return o[1]==="done"||o[1]==="late"}).length});
+  h+='<div style="margin:16px 0 4px"><b>Plani i qeverisë: sa u realizua</b></div><p class="yn">Kurti II (Programi 2021–2025): '+dn+' nga '+tot+' objektiva të realizuar, sipas regjistrit tonë. Për qeveritë e tjera nuk kemi vlerësim të pavarur të realizimit të programit, prandaj nuk e krahasojmë.</p>';
+  h+='<p class="yn">Si ta lexosh: ky është krahasim i shifrave sipas kohës, jo vlerësim i punës së qeverisë. Rezultatet varen edhe nga faktorë jashtë kontrollit të saj, si pandemia (2020), kriza e çmimeve (2022) ose klima botërore. Papunësinë dhe punësimin nuk i krahasojmë sipas qeverive: seritë nisin nga 2012 dhe kanë një ndërprerje të madhe midis 2021 dhe 2022 që ende nuk është verifikuar. Migrimi është vlerësim modelues i OKB-së, jo numërim. Hoti është një vit (2020). 2026 nuk është përfshirë, sepse viti nuk ka mbaruar. Burimet janë ato të secilit tregues më poshtë.</p></section>';
+  box.innerHTML=h}
 function drawYrs(){
+  drawGov();
   var box=$("yrslist");if(box.getAttribute("data-done"))return;box.setAttribute("data-done","1");
   var h="";KRAH.seri.forEach(function(s){
     var ys=Object.keys(s.d).map(Number).sort(function(a,b){return a-b}),f=ys[0],l=ys[ys.length-1];
