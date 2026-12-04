@@ -1,1221 +1,1229 @@
 {
-"gjetur": "2026-12-04",
-"dokumentet": [
-{
-"url": "https://www.institutigap.org/documents/12412_SDG_Policy_Brief_ALBnentor.pdf",
-"institucioni": "Instituti GAP",
-"titulli": "12412_SDG_Policy_Brief_ALBnentor.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/gap-burime.json"
-},
-{
-"url": "https://www.institutigap.org/documents/83097_Pagaminimale.pdf",
-"institucioni": "Instituti GAP",
-"titulli": "83097_Pagaminimale.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/gap-burime.json"
-},
-{
-"url": "https://www.institutigap.org/documents/8457_projektbuxheti_2026.pdf",
-"institucioni": "Instituti GAP",
-"titulli": "8457_projektbuxheti_2026.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/gap-burime.json"
-},
-{
-"url": "https://bqk-kos.org/wp-content/uploads/2026/11/BQK_VTE_TM2_2026.pdf",
-"institucioni": "Banka Qendrore e Kosovës",
-"titulli": "BQK_VTE_TM2_2026.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/burimet-ekonomi.json"
-},
-{
-"url": "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf?lang=en",
-"institucioni": "Banka Qendrore e Kosovës",
-"titulli": "CBK_AnnualReport_2025-1.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/burimet-ekonomi.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/burimet-ekonomi.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/burimet-ekonomi.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/313bc233-f735-40a8-9081-1efa8960ae2d.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "313bc233-f735-40a8-9081-1efa8960ae2d.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/burimet-ekonomi.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/b5417996-ce3a-476f-9526-3915620c53a0.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "b5417996-ce3a-476f-9526-3915620c53a0.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/618693b2-b20b-464a-af32-4b1b150eb7f7.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "618693b2-b20b-464a-af32-4b1b150eb7f7.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/d8b6019c-eccf-419f-a5b0-9fb7df247ce3.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "d8b6019c-eccf-419f-a5b0-9fb7df247ce3.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/c1704156-ee8d-4715-b4d5-73f95ab4002b.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "c1704156-ee8d-4715-b4d5-73f95ab4002b.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/c2a35522-2d41-4213-b0cb-0cd9e2aa2272.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "c2a35522-2d41-4213-b0cb-0cd9e2aa2272.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/fe4e810b-da22-415a-a3ad-ac6e92c56cf6.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "fe4e810b-da22-415a-a3ad-ac6e92c56cf6.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/f61f569c-d3c9-4915-904e-44e59d60856e.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "f61f569c-d3c9-4915-904e-44e59d60856e.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/28e51dda-a50e-493d-be11-dad206e44144.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "28e51dda-a50e-493d-be11-dad206e44144.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/observations.json"
-},
-{
-"url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf",
-"institucioni": "Ministria e Administrimit të Pushtetit Lokal",
-"titulli": "Raporti-i-performances-komunale-2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/verifikime-pasqyra-qytetare.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Programi-i-Qeverise-se-Kosoves-2021-2025.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Programi-i-Qeverise-se-Kosoves-2021-2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf",
-"institucioni": "cdnc.heyzine.com",
-"titulli": "ca936ed5450348262d5fdc4e959a33c618400298.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
-"institucioni": "lidhjademokratike.eu",
-"titulli": "Programi_Botimi-i-trete.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf",
-"institucioni": "pdk.info",
-"titulli": "pdk-programi-elektoral.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Programi-i-Projekligjeve-per-vitet-2026-2028.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Programi-i-Projekligjeve-per-vitet-2026-2028.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Te-arriturat-kryesore-te-Qeverise-Kurti-2-.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Te-arriturat-kryesore-te-Qeverise-Kurti-2-.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/sources.json"
-},
-{
-"url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
-"institucioni": "aak-ks.com",
-"titulli": "KosovaFituese_compressed-WEB.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/programet-partive.json"
-},
-{
-"url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-"institucioni": "lidhjademokratike.eu",
-"titulli": "113_ZOTIMET_LDK_BOOKLET.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/programet-partive.json"
-},
-{
-"url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Annual%20Report%202021.pdf",
-"institucioni": "Zyra e Rregullatorit të Energjisë",
-"titulli": "Annual Report 2021.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/energjia-cmimet.json"
-},
-{
-"url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Raporti%20vjetor%202022_ZRRE.pdf",
-"institucioni": "Zyra e Rregullatorit të Energjisë",
-"titulli": "Raporti vjetor 2022_ZRRE.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/energjia-cmimet.json"
-},
-{
-"url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Vendimet/Vendimet%202025/Raporti%20Vjetor%202023_ZRRE.pdf",
-"institucioni": "Zyra e Rregullatorit të Energjisë",
-"titulli": "Raporti Vjetor 2023_ZRRE.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/energjia-cmimet.json"
-},
-{
-"url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/ERO_Annual%20Report%202025%20-_0.pdf",
-"institucioni": "Zyra e Rregullatorit të Energjisë",
-"titulli": "ERO_Annual Report 2025 -_0.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/energjia-cmimet.json"
-},
-{
-"url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026.docx",
-"institucioni": "Komuna Ferizaj",
-"titulli": "Plani-i-Punes-se-Kryetarit-2026.docx",
-"lloji": "docx",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-pa-lexuar.json"
-},
-{
-"url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/07/Programi-i-Punes-2026-2.docx",
-"institucioni": "Komuna Podujeve",
-"titulli": "Programi-i-Punes-2026-2.docx",
-"lloji": "docx",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-pa-lexuar.json"
-},
-{
-"url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx",
-"institucioni": "Komuna Mitroviceejugut",
-"titulli": "Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx",
-"lloji": "docx",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-pa-lexuar.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-13-te-te-Qeverise-se-Republikes-se-Kosoves1.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Vendimet-e-mbledhjes-se-13-te-te-Qeverise-se-Republikes-se-Kosoves1.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/vendimet.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-12-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Vendimet-e-mbledhjes-se-12-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/vendimet.json"
-},
-{
-"url": "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_kosovo.pdf",
-"institucioni": "static.heritage.org",
-"titulli": "2026_indexofeconomicfreedom_kosovo.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/renditjet-rajoni.json"
-},
-{
-"url": "https://www.visionofhumanity.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
-"institucioni": "www.visionofhumanity.org",
-"titulli": "Global-Peace-Index-2026-Report.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/renditjet-rajoni.json"
-},
-{
-"url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
-"institucioni": "www.v-dem.net",
-"titulli": "V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/renditjet-rajoni.json"
-},
-{
-"url": "https://www.institutigap.org/documents/59282_indeksi_transparences_2025.pdf",
-"institucioni": "Instituti GAP",
-"titulli": "59282_indeksi_transparences_2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/gap-transparenca-buxhetore-2025.json"
-},
-{
-"url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
-"institucioni": "Komuna Kacanik",
-"titulli": "Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
-"institucioni": "Komuna Haniielezit",
-"titulli": "PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://rahovec.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-kryetarit-2026.docx",
-"institucioni": "Komuna Rahovec",
-"titulli": "Plani-i-punes-i-kryetarit-2026.docx",
-"lloji": "docx",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Plani-i-Punes-se-Kryetarit-per-vitin-2026.pdf",
-"institucioni": "Komuna Obiliq",
-"titulli": "Plani-i-Punes-se-Kryetarit-per-vitin-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/05/Plani-i-punes-se-kryetarit-2026.pdf",
-"institucioni": "Komuna Lipjan",
-"titulli": "Plani-i-punes-se-kryetarit-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf",
-"institucioni": "Komuna Gllogoc",
-"titulli": "Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://fushekosove.rks-gov.net/wp-content/uploads/2026/07/PLANI-LOKAL-I-VEPRIMIT-PER-KOMUNITETE-2026.pdf",
-"institucioni": "Komuna Fushekosove",
-"titulli": "PLANI-LOKAL-I-VEPRIMIT-PER-KOMUNITETE-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://gjakova.rks-gov.net/wp-content/uploads/2025/08/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
-"institucioni": "Komuna Gjakova",
-"titulli": "Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-programe.json"
-},
-{
-"url": "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf",
-"institucioni": "Banka Qendrore e Kosovës",
-"titulli": "BQK_RaportiVjetor2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/bilanci-verifikime.json"
-},
-{
-"url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
-"institucioni": "Agjencia e Mjedisit",
-"titulli": "Raport per gjendjen e ajrit 2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/auditimi-2026-11.json"
-},
-{
-"url": "https://levizjafol.org/wp-content/uploads/2025/02/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf",
-"institucioni": "levizjafol.org",
-"titulli": "Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/auditimi-2026-11.json"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/da2c388e-d969-4e3f-a67a-c74a6eff81f8.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "da2c388e-d969-4e3f-a67a-c74a6eff81f8.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/auditimi-2026-11.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/1.-ALB_ENG_SRB_Projektligji-IPA-2026-2027.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "1.-ALB_ENG_SRB_Projektligji-IPA-2026-2027.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/fjalet-publike.json"
-},
-{
-"url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Kryetarit-dhe-drejtorive-2026.pdf",
-"institucioni": "Komuna Dragash",
-"titulli": "Plani-i-Kryetarit-dhe-drejtorive-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
-"institucioni": "Komuna Dragash",
-"titulli": "Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://gllogoc.rks-gov.net/wp-content/uploads/2025/12/PLANI-I-PUNES-PER-VITIN-2026-FINAL-1.pdf",
-"institucioni": "Komuna Gllogoc",
-"titulli": "PLANI-I-PUNES-PER-VITIN-2026-FINAL-1.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf",
-"institucioni": "Komuna Gllogoc",
-"titulli": "Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026-1.pdf",
-"institucioni": "Komuna Ferizaj",
-"titulli": "Plani-i-Punes-se-Kryetarit-2026-1.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-punAs-2025-FINAL-2.pdf",
-"institucioni": "Komuna Ferizaj",
-"titulli": "Raporti-i-punAs-2025-FINAL-2.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
-"institucioni": "Komuna Gracanica",
-"titulli": "2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
-"institucioni": "Komuna Haniielezit",
-"titulli": "Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://malisheve.rks-gov.net/wp-content/uploads/2025/04/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
-"institucioni": "Komuna Malisheve",
-"titulli": "Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf",
-"institucioni": "Komuna Mitroviceeveriut",
-"titulli": "Plani-i-Punes-2025.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf",
-"institucioni": "Komuna Mitroviceeveriut",
-"titulli": "Raporti-i-Punes-Janar-Qershor-2025.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://www.prishtinaonline.com/uploads/raporti_i_kryetarit_2023.pdf",
-"institucioni": "Komuna Prishtinë",
-"titulli": "raporti_i_kryetarit_2023.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://prizren.rks-gov.net/wp-content/uploads/2026/04/Plani-i-Punes-per-vitin-2026_compressed.pdf",
-"institucioni": "Komuna Prizren",
-"titulli": "Plani-i-Punes-per-vitin-2026_compressed.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://prizren.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-Punes-se-Kryetarit-Janar-Qershor-2026_compressed.pdf",
-"institucioni": "Komuna Prizren",
-"titulli": "Raporti-i-Punes-se-Kryetarit-Janar-Qershor-2026_compressed.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
-"institucioni": "Komuna Viti",
-"titulli": "Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga data/komunat-dokumentet.json"
-},
-{
-"url": "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf",
-"institucioni": "Komisioni Evropian",
-"titulli": "fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/dokumentet-burimore.json"
-},
-{
-"url": "https://thedocs.worldbank.org/en/doc/f0903e54371124d00b51069d6dae5f94-0080012026/original/WB29-FC-EN-02-KOS.pdf",
-"institucioni": "Banka Botërore",
-"titulli": "WB29-FC-EN-02-KOS.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/dokumentet-burimore.json"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2025_45724005-32b3-4b5d-b35d-232ce7464517.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2025_45724005-32b3-4b5d-b35d-232ce7464517.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/dokumentet-burimore.json"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2023_507ea4f9-4a24-40c1-a59e-ae8d1a22749f.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2023_507ea4f9-4a24-40c1-a59e-ae8d1a22749f.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/dokumentet-burimore.json"
-},
-{
-"url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
-"institucioni": "Ministria e Mjedisit",
-"titulli": "Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/lidhjet-raport.json"
-},
-{
-"url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf",
-"institucioni": "IMF",
-"titulli": "1kosea2026001-source-pdf.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/lidhjet-raport.json"
-},
-{
-"url": "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf",
-"institucioni": "www.energy-community.org",
-"titulli": "IR2024_Kosovo.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/lidhjet-raport.json"
-},
-{
-"url": "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf",
-"institucioni": "sigmaweb.org",
-"titulli": "Public-administration-in-Kosovo-2024.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga data/lidhjet-raport.json"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Plani-Strategjik-dhe-Operacional.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Plani-Strategjik-dhe-Operacional.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.klgi-ks.com/media/2ce29c2db04773c484ebb3ccedfbc017.pdf",
-"institucioni": "www.klgi-ks.com",
-"titulli": "2ce29c2db04773c484ebb3ccedfbc017.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf",
-"institucioni": "Ministria e Administrimit të Pushtetit Lokal",
-"titulli": "RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mapl.rks-gov.net/wp-content/uploads/2026/07/MPG-2026_ENG.pdf",
-"institucioni": "Ministria e Administrimit të Pushtetit Lokal",
-"titulli": "MPG-2026_ENG.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mapl.rks-gov.net/wp-content/uploads/2025/11/Municipal-Performance-Grant-Annual-Report-for-Fiscal-Year-2025.pdf",
-"institucioni": "Ministria e Administrimit të Pushtetit Lokal",
-"titulli": "Municipal-Performance-Grant-Annual-Report-for-Fiscal-Year-2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://bti-project.org/fileadmin/api/content/en/downloads/reports/country_report_2026_RKS.pdf",
-"institucioni": "bti-project.org",
-"titulli": "country_report_2026_RKS.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://worldjusticeproject.org/rule-of-law-index/downloads/CountryProfiles_2026_WJP_RuleofLawIndex.pdf",
-"institucioni": "worldjusticeproject.org",
-"titulli": "CountryProfiles_2026_WJP_RuleofLawIndex.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.economicsandpeace.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
-"institucioni": "www.economicsandpeace.org",
-"titulli": "Global-Peace-Index-2026-Report.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
-"institucioni": "hdr.undp.org",
-"titulli": "HDR25_Statistical_Annex_HDI_Table.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/d592150d-efd6-4fd9-864d-96278142b5b5.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "d592150d-efd6-4fd9-864d-96278142b5b5.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mapl.rks-gov.net/wp-content/uploads/2025/12/21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjenda.pdf",
-"institucioni": "Ministria e Administrimit të Pushtetit Lokal",
-"titulli": "21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjenda.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://viti.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-performances-komunale-2024.pdf",
-"institucioni": "Komuna Viti",
-"titulli": "Raporti-i-performances-komunale-2024.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20vjetor%20i%20gjendjes%20se%20mjedisit%202024%20al.pdf",
-"institucioni": "Agjencia e Mjedisit",
-"titulli": "Raporti vjetor i gjendjes se mjedisit 2024 al.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://minti.rks-gov.net/wp-content/uploads/2026/05/86492200-DF43-4948-95DB-F97EB18C47E3.pdf",
-"institucioni": "Ministria e Industrisë dhe Tregtisë",
-"titulli": "86492200-DF43-4948-95DB-F97EB18C47E3.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2025/10/Raporti_i_Gjelber_2023al.pdf",
-"institucioni": "Ministria e Bujqësisë, Pyjeve dhe Zhvillimit Rural",
-"titulli": "Raporti_i_Gjelber_2023al.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://levizjafol.org/wp-content/uploads/2025/02/86-Programi-i-Qeversie-ALB04.pdf",
-"institucioni": "levizjafol.org",
-"titulli": "86-Programi-i-Qeversie-ALB04.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf",
-"institucioni": "Grupi për Studime Ligjore dhe Politike (GLPS)",
-"titulli": "eu_reform_barometershkurt_2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf",
-"institucioni": "Grupi për Studime Ligjore dhe Politike (GLPS)",
-"titulli": "GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://fssh.rks-gov.net/wp-content/uploads/2026/06/LAW_NO._10_L-028_ON_COMPULSORY_HEALTHCARE_INSURANCE.pdf",
-"institucioni": "Fondi i Sigurimit Shëndetësor",
-"titulli": "LAW_NO._10_L-028_ON_COMPULSORY_HEALTHCARE_INSURANCE.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf",
-"institucioni": "extranet.who.int",
-"titulli": "IAR COVID-19 Kosovo (5-8 Oct 2021).pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
-"institucioni": "www.riinvestinstitute.org",
-"titulli": "Financing_and_digitalisation1775831414.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf",
-"institucioni": "www.etf.europa.eu",
-"titulli": "Country Fiche 2025_Kosovo_EN_web.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mash.rks-gov.net/wp-content/uploads/2025/11/Raporti-i-Auditimit-2024.ENGpdf.pdf",
-"institucioni": "Ministria e Arsimit",
-"titulli": "Raporti-i-Auditimit-2024.ENGpdf.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-"institucioni": "www.riinvestinstitute.org",
-"titulli": "Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf",
-"institucioni": "www.parlament.gv.at",
-"titulli": "imfname_11697336.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf",
-"institucioni": "www.ecoi.net",
-"titulli": "kosovo-report-2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf",
-"institucioni": "www.parlament.gv.at",
-"titulli": "imfname_11697301.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2024_c3f06ae0-1b77-44f8-b854-15454b2550ed.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2024_c3f06ae0-1b77-44f8-b854-15454b2550ed.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf",
-"institucioni": "Banka Qendrore e Kosovës",
-"titulli": "CBK_AnnualReport_2025-1.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf",
-"institucioni": "Ministria e Bujqësisë, Pyjeve dhe Zhvillimit Rural",
-"titulli": "Raporti_i_Gjelber_2025_Final.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.ammk-rks.net/assets/cms/uploads/files/ENG%20Raporti%20per%20gjendjen%20e%20mbeturinave%20ne%20Kosove%202023-2024.pdf",
-"institucioni": "Agjencia e Mjedisit",
-"titulli": "ENG Raporti per gjendjen e mbeturinave ne Kosove 2023-2024.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2025_5c520f06-b4af-4de6-ac97-d626790fa64f.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2025_5c520f06-b4af-4de6-ac97-d626790fa64f.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.transport-community.org/wp-content/uploads/2026/05/Preliminary-data-on-road-fatalities-for-2025-for-publishing.pdf",
-"institucioni": "www.transport-community.org",
-"titulli": "Preliminary-data-on-road-fatalities-for-2025-for-publishing.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf",
-"institucioni": "Policia e Kosovës",
-"titulli": "RAPORTI-VJETOR-2025-ANGLISHT.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://weber-new.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/31180351/PDC-Monitor-Report-Kosovo-2024-2025.pdf",
-"institucioni": "weber-new.s3.us-west-2.amazonaws.com",
-"titulli": "PDC-Monitor-Report-Kosovo-2024-2025.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
-"institucioni": "www.gfdrr.org",
-"titulli": "TAFF25_Project Fiche_Kosovo_Final.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf",
-"institucioni": "IFC (Grupi i Bankës Botërore)",
-"titulli": "kosovo-private-sector-diagnostic-summary-en.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://omik.osce.org/sites/default/files/documents/publications/2026/04/Info_Sheet_CCs_2025_ENG_clean.pdf",
-"institucioni": "omik.osce.org",
-"titulli": "Info_Sheet_CCs_2025_ENG_clean.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf",
-"institucioni": "omik.osce.org",
-"titulli": "Property Rights Monitor 2021-2025_final clean.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.ecoi.net/en/file/local/2062555/S_2021_861_E.pdf",
-"institucioni": "www.ecoi.net",
-"titulli": "S_2021_861_E.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://www.ecoi.net/en/file/local/2146194/n2624000.pdf",
-"institucioni": "www.ecoi.net",
-"titulli": "n2624000.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/07/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf",
-"institucioni": "Grupi për Studime Ligjore dhe Politike (GLPS)",
-"titulli": "WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/04/Projektligji-per-Energjine.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Projektligji-per-Energjine.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://kryeministri.rks-gov.net/wp-content/uploads/2021/07/Plani-Strategjik-dhe-Operacional-1.pdf",
-"institucioni": "Zyra e Kryeministrit",
-"titulli": "Plani-Strategjik-dhe-Operacional-1.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://mapl.rks-gov.net/wp-content/uploads/2025/11/MPG-2025-Shq.pdf",
-"institucioni": "Ministria e Administrimit të Pushtetit Lokal",
-"titulli": "MPG-2025-Shq.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/46055396-7108-4c24-91f7-2888a37bd18b.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "46055396-7108-4c24-91f7-2888a37bd18b.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://documents1.worldbank.org/curated/en/099062524135521211/pdf/P1813201033cf70518d3b117cd10a7f41d.pdf",
-"institucioni": "Banka Botërore",
-"titulli": "P1813201033cf70518d3b117cd10a7f41d.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/9f5f2359-b58c-413f-8a5a-3e8fb76c33a7.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "9f5f2359-b58c-413f-8a5a-3e8fb76c33a7.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/0e21347f-019f-49fb-af12-e7856c6741c8.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "0e21347f-019f-49fb-af12-e7856c6741c8.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/c4dd2a23-1d4c-4b3b-b513-7e534577a11f.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "c4dd2a23-1d4c-4b3b-b513-7e534577a11f.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://askapi.rks-gov.net/Custom/f291756d-7b09-41e9-a0fa-37de78de20fa.pdf",
-"institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
-"titulli": "f291756d-7b09-41e9-a0fa-37de78de20fa.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://ti-bih.org/wp-content/uploads/2022/04/CPI-2025-Report.pdf",
-"institucioni": "ti-bih.org",
-"titulli": "CPI-2025-Report.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://prizren.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-se-Njesise-per-Komunikim-me-Publikun-per-vitin-2026-PDF.pdf",
-"institucioni": "Komuna Prizren",
-"titulli": "Plani-i-Punes-se-Njesise-per-Komunikim-me-Publikun-per-vitin-2026-PDF.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf",
-"institucioni": "Komuna Haniielezit",
-"titulli": "Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026.pdf",
-"institucioni": "Komuna Suhareke",
-"titulli": "Plani-i-Punes-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/03/Planifikimi-Perfundimtar-i-Prokurimit-per-vitin-fiskal-2026.pdf",
-"institucioni": "Komuna Rahovec",
-"titulli": "Planifikimi-Perfundimtar-i-Prokurimit-per-vitin-fiskal-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-ZKIE-2026.docx",
-"institucioni": "Komuna Rahovec",
-"titulli": "Plani-i-Punes-ZKIE-2026.docx",
-"lloji": "docx",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/01/Plani-i-punes-se-Zyres-per-infromim.docx",
-"institucioni": "Komuna Ferizaj",
-"titulli": "Plani-i-punes-se-Zyres-per-infromim.docx",
-"lloji": "docx",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
-"institucioni": "Komuna Kamenice",
-"titulli": "8164-PPE-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://peja.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-9.pdf",
-"institucioni": "Komuna Peja",
-"titulli": "ilovepdf_merged-9.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://decan.rks-gov.net/wp-content/uploads/2026/07/Raporti-6-mujor-i-punes-se-Kryetarit-2026.pdf",
-"institucioni": "Komuna Decan",
-"titulli": "Raporti-6-mujor-i-punes-se-Kryetarit-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
-"institucioni": "Komuna Lipjan",
-"titulli": "6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf",
-"institucioni": "Komuna Obiliq",
-"titulli": "5.1-Raporti-Janar-Qershor-2026.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://prizren.rks-gov.net/wp-content/uploads/2026/07/Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf",
-"institucioni": "Komuna Prizren",
-"titulli": "Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/04/Raporti-Janar-Mars-2026-3.pdf",
-"institucioni": "Komuna Suhareke",
-"titulli": "Raporti-Janar-Mars-2026-3.pdf",
-"lloji": "pdf",
-"tema": "komuna",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2026_ebe830ab-e206-41f8-8a16-328396c75722.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2026_ebe830ab-e206-41f8-8a16-328396c75722.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2026_9adfea16-3afa-46cc-8f9e-8c2b3c8baf6b.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2026_9adfea16-3afa-46cc-8f9e-8c2b3c8baf6b.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2026_daa52852-8c4c-4331-ab14-f3f6ef6c99bc.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2026_daa52852-8c4c-4331-ab14-f3f6ef6c99bc.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-},
-{
-"url": "https://zka-rks.org/cms/ReportFiles/2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b.pdf",
-"institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
-"titulli": "2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b.pdf",
-"lloji": "pdf",
-"tema": "burim",
-"shenime": "burim nga site/index.html"
-}
-]
+ "gjetur": "2026-12-04",
+ "dokumentet": [
+  {
+   "url": "https://www.institutigap.org/documents/12412_SDG_Policy_Brief_ALBnentor.pdf",
+   "institucioni": "Instituti GAP",
+   "titulli": "12412_SDG_Policy_Brief_ALBnentor.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/gap-burime.json"
+  },
+  {
+   "url": "https://www.institutigap.org/documents/83097_Pagaminimale.pdf",
+   "institucioni": "Instituti GAP",
+   "titulli": "83097_Pagaminimale.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/gap-burime.json"
+  },
+  {
+   "url": "https://www.institutigap.org/documents/8457_projektbuxheti_2026.pdf",
+   "institucioni": "Instituti GAP",
+   "titulli": "8457_projektbuxheti_2026.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/gap-burime.json"
+  },
+  {
+   "url": "https://bqk-kos.org/wp-content/uploads/2026/11/BQK_VTE_TM2_2026.pdf",
+   "institucioni": "Banka Qendrore e Kosovës",
+   "titulli": "BQK_VTE_TM2_2026.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/burimet-ekonomi.json"
+  },
+  {
+   "url": "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf?lang=en",
+   "institucioni": "Banka Qendrore e Kosovës",
+   "titulli": "CBK_AnnualReport_2025-1.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/burimet-ekonomi.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/burimet-ekonomi.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/burimet-ekonomi.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/313bc233-f735-40a8-9081-1efa8960ae2d.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "313bc233-f735-40a8-9081-1efa8960ae2d.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/burimet-ekonomi.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/b5417996-ce3a-476f-9526-3915620c53a0.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "b5417996-ce3a-476f-9526-3915620c53a0.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/618693b2-b20b-464a-af32-4b1b150eb7f7.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "618693b2-b20b-464a-af32-4b1b150eb7f7.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/d8b6019c-eccf-419f-a5b0-9fb7df247ce3.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "d8b6019c-eccf-419f-a5b0-9fb7df247ce3.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/c1704156-ee8d-4715-b4d5-73f95ab4002b.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "c1704156-ee8d-4715-b4d5-73f95ab4002b.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/c2a35522-2d41-4213-b0cb-0cd9e2aa2272.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "c2a35522-2d41-4213-b0cb-0cd9e2aa2272.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/fe4e810b-da22-415a-a3ad-ac6e92c56cf6.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "fe4e810b-da22-415a-a3ad-ac6e92c56cf6.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/f61f569c-d3c9-4915-904e-44e59d60856e.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "f61f569c-d3c9-4915-904e-44e59d60856e.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/28e51dda-a50e-493d-be11-dad206e44144.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "28e51dda-a50e-493d-be11-dad206e44144.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/observations.json"
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf",
+   "institucioni": "Ministria e Administrimit të Pushtetit Lokal",
+   "titulli": "Raporti-i-performances-komunale-2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/verifikime-pasqyra-qytetare.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Programi-i-Qeverise-se-Kosoves-2021-2025.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Programi-i-Qeverise-se-Kosoves-2021-2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf",
+   "institucioni": "cdnc.heyzine.com",
+   "titulli": "ca936ed5450348262d5fdc4e959a33c618400298.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "institucioni": "lidhjademokratike.eu",
+   "titulli": "Programi_Botimi-i-trete.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf",
+   "institucioni": "pdk.info",
+   "titulli": "pdk-programi-elektoral.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Programi-i-Projekligjeve-per-vitet-2026-2028.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Programi-i-Projekligjeve-per-vitet-2026-2028.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Te-arriturat-kryesore-te-Qeverise-Kurti-2-.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Te-arriturat-kryesore-te-Qeverise-Kurti-2-.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/sources.json"
+  },
+  {
+   "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
+   "institucioni": "aak-ks.com",
+   "titulli": "KosovaFituese_compressed-WEB.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/programet-partive.json"
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "institucioni": "lidhjademokratike.eu",
+   "titulli": "113_ZOTIMET_LDK_BOOKLET.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/programet-partive.json"
+  },
+  {
+   "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Annual%20Report%202021.pdf",
+   "institucioni": "Zyra e Rregullatorit të Energjisë",
+   "titulli": "Annual Report 2021.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/energjia-cmimet.json"
+  },
+  {
+   "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/Raporti%20vjetor%202022_ZRRE.pdf",
+   "institucioni": "Zyra e Rregullatorit të Energjisë",
+   "titulli": "Raporti vjetor 2022_ZRRE.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/energjia-cmimet.json"
+  },
+  {
+   "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Vendimet/Vendimet%202025/Raporti%20Vjetor%202023_ZRRE.pdf",
+   "institucioni": "Zyra e Rregullatorit të Energjisë",
+   "titulli": "Raporti Vjetor 2023_ZRRE.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/energjia-cmimet.json"
+  },
+  {
+   "url": "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/ERO_Annual%20Report%202025%20-_0.pdf",
+   "institucioni": "Zyra e Rregullatorit të Energjisë",
+   "titulli": "ERO_Annual Report 2025 -_0.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/energjia-cmimet.json"
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026.docx",
+   "institucioni": "Komuna Ferizaj",
+   "titulli": "Plani-i-Punes-se-Kryetarit-2026.docx",
+   "lloji": "docx",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-pa-lexuar.json"
+  },
+  {
+   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/07/Programi-i-Punes-2026-2.docx",
+   "institucioni": "Komuna Podujeve",
+   "titulli": "Programi-i-Punes-2026-2.docx",
+   "lloji": "docx",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-pa-lexuar.json"
+  },
+  {
+   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx",
+   "institucioni": "Komuna Mitroviceejugut",
+   "titulli": "Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx",
+   "lloji": "docx",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-pa-lexuar.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-13-te-te-Qeverise-se-Republikes-se-Kosoves1.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Vendimet-e-mbledhjes-se-13-te-te-Qeverise-se-Republikes-se-Kosoves1.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/vendimet.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-12-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Vendimet-e-mbledhjes-se-12-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/vendimet.json"
+  },
+  {
+   "url": "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_kosovo.pdf",
+   "institucioni": "static.heritage.org",
+   "titulli": "2026_indexofeconomicfreedom_kosovo.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/renditjet-rajoni.json"
+  },
+  {
+   "url": "https://www.visionofhumanity.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+   "institucioni": "www.visionofhumanity.org",
+   "titulli": "Global-Peace-Index-2026-Report.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/renditjet-rajoni.json"
+  },
+  {
+   "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+   "institucioni": "www.v-dem.net",
+   "titulli": "V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/renditjet-rajoni.json"
+  },
+  {
+   "url": "https://www.institutigap.org/documents/59282_indeksi_transparences_2025.pdf",
+   "institucioni": "Instituti GAP",
+   "titulli": "59282_indeksi_transparences_2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/gap-transparenca-buxhetore-2025.json"
+  },
+  {
+   "url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
+   "institucioni": "Komuna Kacanik",
+   "titulli": "Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
+   "institucioni": "Komuna Haniielezit",
+   "titulli": "PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-kryetarit-2026.docx",
+   "institucioni": "Komuna Rahovec",
+   "titulli": "Plani-i-punes-i-kryetarit-2026.docx",
+   "lloji": "docx",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Plani-i-Punes-se-Kryetarit-per-vitin-2026.pdf",
+   "institucioni": "Komuna Obiliq",
+   "titulli": "Plani-i-Punes-se-Kryetarit-per-vitin-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/05/Plani-i-punes-se-kryetarit-2026.pdf",
+   "institucioni": "Komuna Lipjan",
+   "titulli": "Plani-i-punes-se-kryetarit-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf",
+   "institucioni": "Komuna Gllogoc",
+   "titulli": "Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://fushekosove.rks-gov.net/wp-content/uploads/2026/07/PLANI-LOKAL-I-VEPRIMIT-PER-KOMUNITETE-2026.pdf",
+   "institucioni": "Komuna Fushekosove",
+   "titulli": "PLANI-LOKAL-I-VEPRIMIT-PER-KOMUNITETE-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2025/08/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
+   "institucioni": "Komuna Gjakova",
+   "titulli": "Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-programe.json"
+  },
+  {
+   "url": "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf",
+   "institucioni": "Banka Qendrore e Kosovës",
+   "titulli": "BQK_RaportiVjetor2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/bilanci-verifikime.json"
+  },
+  {
+   "url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
+   "institucioni": "Agjencia e Mjedisit",
+   "titulli": "Raport per gjendjen e ajrit 2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/auditimi-2026-11.json"
+  },
+  {
+   "url": "https://levizjafol.org/wp-content/uploads/2025/02/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf",
+   "institucioni": "levizjafol.org",
+   "titulli": "Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/auditimi-2026-11.json"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/da2c388e-d969-4e3f-a67a-c74a6eff81f8.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "da2c388e-d969-4e3f-a67a-c74a6eff81f8.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/auditimi-2026-11.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/1.-ALB_ENG_SRB_Projektligji-IPA-2026-2027.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "1.-ALB_ENG_SRB_Projektligji-IPA-2026-2027.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/fjalet-publike.json"
+  },
+  {
+   "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Kryetarit-dhe-drejtorive-2026.pdf",
+   "institucioni": "Komuna Dragash",
+   "titulli": "Plani-i-Kryetarit-dhe-drejtorive-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
+   "institucioni": "Komuna Dragash",
+   "titulli": "Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2025/12/PLANI-I-PUNES-PER-VITIN-2026-FINAL-1.pdf",
+   "institucioni": "Komuna Gllogoc",
+   "titulli": "PLANI-I-PUNES-PER-VITIN-2026-FINAL-1.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf",
+   "institucioni": "Komuna Gllogoc",
+   "titulli": "Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026-1.pdf",
+   "institucioni": "Komuna Ferizaj",
+   "titulli": "Plani-i-Punes-se-Kryetarit-2026-1.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-punAs-2025-FINAL-2.pdf",
+   "institucioni": "Komuna Ferizaj",
+   "titulli": "Raporti-i-punAs-2025-FINAL-2.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
+   "institucioni": "Komuna Gracanica",
+   "titulli": "2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
+   "institucioni": "Komuna Haniielezit",
+   "titulli": "Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://malisheve.rks-gov.net/wp-content/uploads/2025/04/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
+   "institucioni": "Komuna Malisheve",
+   "titulli": "Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf",
+   "institucioni": "Komuna Mitroviceeveriut",
+   "titulli": "Plani-i-Punes-2025.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf",
+   "institucioni": "Komuna Mitroviceeveriut",
+   "titulli": "Raporti-i-Punes-Janar-Qershor-2025.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://www.prishtinaonline.com/uploads/raporti_i_kryetarit_2023.pdf",
+   "institucioni": "Komuna Prishtinë",
+   "titulli": "raporti_i_kryetarit_2023.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/04/Plani-i-Punes-per-vitin-2026_compressed.pdf",
+   "institucioni": "Komuna Prizren",
+   "titulli": "Plani-i-Punes-per-vitin-2026_compressed.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-Punes-se-Kryetarit-Janar-Qershor-2026_compressed.pdf",
+   "institucioni": "Komuna Prizren",
+   "titulli": "Raporti-i-Punes-se-Kryetarit-Janar-Qershor-2026_compressed.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
+   "institucioni": "Komuna Viti",
+   "titulli": "Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga data/komunat-dokumentet.json"
+  },
+  {
+   "url": "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf",
+   "institucioni": "Komisioni Evropian",
+   "titulli": "fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/dokumentet-burimore.json"
+  },
+  {
+   "url": "https://thedocs.worldbank.org/en/doc/f0903e54371124d00b51069d6dae5f94-0080012026/original/WB29-FC-EN-02-KOS.pdf",
+   "institucioni": "Banka Botërore",
+   "titulli": "WB29-FC-EN-02-KOS.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/dokumentet-burimore.json"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2025_45724005-32b3-4b5d-b35d-232ce7464517.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2025_45724005-32b3-4b5d-b35d-232ce7464517.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/dokumentet-burimore.json"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2023_507ea4f9-4a24-40c1-a59e-ae8d1a22749f.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2023_507ea4f9-4a24-40c1-a59e-ae8d1a22749f.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/dokumentet-burimore.json"
+  },
+  {
+   "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
+   "institucioni": "Ministria e Mjedisit",
+   "titulli": "Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/lidhjet-raport.json"
+  },
+  {
+   "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf",
+   "institucioni": "IMF",
+   "titulli": "1kosea2026001-source-pdf.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/lidhjet-raport.json"
+  },
+  {
+   "url": "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf",
+   "institucioni": "www.energy-community.org",
+   "titulli": "IR2024_Kosovo.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/lidhjet-raport.json"
+  },
+  {
+   "url": "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf",
+   "institucioni": "sigmaweb.org",
+   "titulli": "Public-administration-in-Kosovo-2024.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga data/lidhjet-raport.json"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Plani-Strategjik-dhe-Operacional.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Plani-Strategjik-dhe-Operacional.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.klgi-ks.com/media/2ce29c2db04773c484ebb3ccedfbc017.pdf",
+   "institucioni": "www.klgi-ks.com",
+   "titulli": "2ce29c2db04773c484ebb3ccedfbc017.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf",
+   "institucioni": "Ministria e Administrimit të Pushtetit Lokal",
+   "titulli": "RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/07/MPG-2026_ENG.pdf",
+   "institucioni": "Ministria e Administrimit të Pushtetit Lokal",
+   "titulli": "MPG-2026_ENG.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2025/11/Municipal-Performance-Grant-Annual-Report-for-Fiscal-Year-2025.pdf",
+   "institucioni": "Ministria e Administrimit të Pushtetit Lokal",
+   "titulli": "Municipal-Performance-Grant-Annual-Report-for-Fiscal-Year-2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://bti-project.org/fileadmin/api/content/en/downloads/reports/country_report_2026_RKS.pdf",
+   "institucioni": "bti-project.org",
+   "titulli": "country_report_2026_RKS.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://worldjusticeproject.org/rule-of-law-index/downloads/CountryProfiles_2026_WJP_RuleofLawIndex.pdf",
+   "institucioni": "worldjusticeproject.org",
+   "titulli": "CountryProfiles_2026_WJP_RuleofLawIndex.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.economicsandpeace.org/wp-content/uploads/2026/06/Global-Peace-Index-2026-Report.pdf",
+   "institucioni": "www.economicsandpeace.org",
+   "titulli": "Global-Peace-Index-2026-Report.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+   "institucioni": "hdr.undp.org",
+   "titulli": "HDR25_Statistical_Annex_HDI_Table.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/d592150d-efd6-4fd9-864d-96278142b5b5.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "d592150d-efd6-4fd9-864d-96278142b5b5.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2025/12/21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjenda.pdf",
+   "institucioni": "Ministria e Administrimit të Pushtetit Lokal",
+   "titulli": "21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjenda.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-performances-komunale-2024.pdf",
+   "institucioni": "Komuna Viti",
+   "titulli": "Raporti-i-performances-komunale-2024.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20vjetor%20i%20gjendjes%20se%20mjedisit%202024%20al.pdf",
+   "institucioni": "Agjencia e Mjedisit",
+   "titulli": "Raporti vjetor i gjendjes se mjedisit 2024 al.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://minti.rks-gov.net/wp-content/uploads/2026/05/86492200-DF43-4948-95DB-F97EB18C47E3.pdf",
+   "institucioni": "Ministria e Industrisë dhe Tregtisë",
+   "titulli": "86492200-DF43-4948-95DB-F97EB18C47E3.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2025/10/Raporti_i_Gjelber_2023al.pdf",
+   "institucioni": "Ministria e Bujqësisë, Pyjeve dhe Zhvillimit Rural",
+   "titulli": "Raporti_i_Gjelber_2023al.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://levizjafol.org/wp-content/uploads/2025/02/86-Programi-i-Qeversie-ALB04.pdf",
+   "institucioni": "levizjafol.org",
+   "titulli": "86-Programi-i-Qeversie-ALB04.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf",
+   "institucioni": "Grupi për Studime Ligjore dhe Politike (GLPS)",
+   "titulli": "eu_reform_barometershkurt_2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf",
+   "institucioni": "Grupi për Studime Ligjore dhe Politike (GLPS)",
+   "titulli": "GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://fssh.rks-gov.net/wp-content/uploads/2026/06/LAW_NO._10_L-028_ON_COMPULSORY_HEALTHCARE_INSURANCE.pdf",
+   "institucioni": "Fondi i Sigurimit Shëndetësor",
+   "titulli": "LAW_NO._10_L-028_ON_COMPULSORY_HEALTHCARE_INSURANCE.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf",
+   "institucioni": "extranet.who.int",
+   "titulli": "IAR COVID-19 Kosovo (5-8 Oct 2021).pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
+   "institucioni": "www.riinvestinstitute.org",
+   "titulli": "Financing_and_digitalisation1775831414.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf",
+   "institucioni": "www.etf.europa.eu",
+   "titulli": "Country Fiche 2025_Kosovo_EN_web.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mash.rks-gov.net/wp-content/uploads/2025/11/Raporti-i-Auditimit-2024.ENGpdf.pdf",
+   "institucioni": "Ministria e Arsimit",
+   "titulli": "Raporti-i-Auditimit-2024.ENGpdf.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
+   "institucioni": "www.riinvestinstitute.org",
+   "titulli": "Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf",
+   "institucioni": "www.parlament.gv.at",
+   "titulli": "imfname_11697336.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf",
+   "institucioni": "www.ecoi.net",
+   "titulli": "kosovo-report-2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf",
+   "institucioni": "www.parlament.gv.at",
+   "titulli": "imfname_11697301.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2024_c3f06ae0-1b77-44f8-b854-15454b2550ed.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2024_c3f06ae0-1b77-44f8-b854-15454b2550ed.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf",
+   "institucioni": "Banka Qendrore e Kosovës",
+   "titulli": "CBK_AnnualReport_2025-1.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf",
+   "institucioni": "Ministria e Bujqësisë, Pyjeve dhe Zhvillimit Rural",
+   "titulli": "Raporti_i_Gjelber_2025_Final.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/ENG%20Raporti%20per%20gjendjen%20e%20mbeturinave%20ne%20Kosove%202023-2024.pdf",
+   "institucioni": "Agjencia e Mjedisit",
+   "titulli": "ENG Raporti per gjendjen e mbeturinave ne Kosove 2023-2024.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2025_5c520f06-b4af-4de6-ac97-d626790fa64f.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2025_5c520f06-b4af-4de6-ac97-d626790fa64f.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.transport-community.org/wp-content/uploads/2026/05/Preliminary-data-on-road-fatalities-for-2025-for-publishing.pdf",
+   "institucioni": "www.transport-community.org",
+   "titulli": "Preliminary-data-on-road-fatalities-for-2025-for-publishing.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf",
+   "institucioni": "Policia e Kosovës",
+   "titulli": "RAPORTI-VJETOR-2025-ANGLISHT.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://weber-new.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/31180351/PDC-Monitor-Report-Kosovo-2024-2025.pdf",
+   "institucioni": "weber-new.s3.us-west-2.amazonaws.com",
+   "titulli": "PDC-Monitor-Report-Kosovo-2024-2025.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
+   "institucioni": "www.gfdrr.org",
+   "titulli": "TAFF25_Project Fiche_Kosovo_Final.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf",
+   "institucioni": "IFC (Grupi i Bankës Botërore)",
+   "titulli": "kosovo-private-sector-diagnostic-summary-en.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://omik.osce.org/sites/default/files/documents/publications/2026/04/Info_Sheet_CCs_2025_ENG_clean.pdf",
+   "institucioni": "omik.osce.org",
+   "titulli": "Info_Sheet_CCs_2025_ENG_clean.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf",
+   "institucioni": "omik.osce.org",
+   "titulli": "Property Rights Monitor 2021-2025_final clean.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.ecoi.net/en/file/local/2062555/S_2021_861_E.pdf",
+   "institucioni": "www.ecoi.net",
+   "titulli": "S_2021_861_E.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://www.ecoi.net/en/file/local/2146194/n2624000.pdf",
+   "institucioni": "www.ecoi.net",
+   "titulli": "n2624000.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://legalpoliticalstudies.org/wp-content/uploads/2026/07/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf",
+   "institucioni": "Grupi për Studime Ligjore dhe Politike (GLPS)",
+   "titulli": "WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/04/Projektligji-per-Energjine.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Projektligji-per-Energjine.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2021/07/Plani-Strategjik-dhe-Operacional-1.pdf",
+   "institucioni": "Zyra e Kryeministrit",
+   "titulli": "Plani-Strategjik-dhe-Operacional-1.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2025/11/MPG-2025-Shq.pdf",
+   "institucioni": "Ministria e Administrimit të Pushtetit Lokal",
+   "titulli": "MPG-2025-Shq.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/46055396-7108-4c24-91f7-2888a37bd18b.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "46055396-7108-4c24-91f7-2888a37bd18b.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://documents1.worldbank.org/curated/en/099062524135521211/pdf/P1813201033cf70518d3b117cd10a7f41d.pdf",
+   "institucioni": "Banka Botërore",
+   "titulli": "P1813201033cf70518d3b117cd10a7f41d.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/9f5f2359-b58c-413f-8a5a-3e8fb76c33a7.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "9f5f2359-b58c-413f-8a5a-3e8fb76c33a7.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/0e21347f-019f-49fb-af12-e7856c6741c8.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "0e21347f-019f-49fb-af12-e7856c6741c8.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/c4dd2a23-1d4c-4b3b-b513-7e534577a11f.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "c4dd2a23-1d4c-4b3b-b513-7e534577a11f.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://askapi.rks-gov.net/Custom/f291756d-7b09-41e9-a0fa-37de78de20fa.pdf",
+   "institucioni": "Agjencia e Statistikave të Kosovës (ASK)",
+   "titulli": "f291756d-7b09-41e9-a0fa-37de78de20fa.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://ti-bih.org/wp-content/uploads/2022/04/CPI-2025-Report.pdf",
+   "institucioni": "ti-bih.org",
+   "titulli": "CPI-2025-Report.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-se-Njesise-per-Komunikim-me-Publikun-per-vitin-2026-PDF.pdf",
+   "institucioni": "Komuna Prizren",
+   "titulli": "Plani-i-Punes-se-Njesise-per-Komunikim-me-Publikun-per-vitin-2026-PDF.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf",
+   "institucioni": "Komuna Haniielezit",
+   "titulli": "Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026.pdf",
+   "institucioni": "Komuna Suhareke",
+   "titulli": "Plani-i-Punes-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/03/Planifikimi-Perfundimtar-i-Prokurimit-per-vitin-fiskal-2026.pdf",
+   "institucioni": "Komuna Rahovec",
+   "titulli": "Planifikimi-Perfundimtar-i-Prokurimit-per-vitin-fiskal-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-ZKIE-2026.docx",
+   "institucioni": "Komuna Rahovec",
+   "titulli": "Plani-i-Punes-ZKIE-2026.docx",
+   "lloji": "docx",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/01/Plani-i-punes-se-Zyres-per-infromim.docx",
+   "institucioni": "Komuna Ferizaj",
+   "titulli": "Plani-i-punes-se-Zyres-per-infromim.docx",
+   "lloji": "docx",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
+   "institucioni": "Komuna Kamenice",
+   "titulli": "8164-PPE-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://peja.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-9.pdf",
+   "institucioni": "Komuna Peja",
+   "titulli": "ilovepdf_merged-9.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://decan.rks-gov.net/wp-content/uploads/2026/07/Raporti-6-mujor-i-punes-se-Kryetarit-2026.pdf",
+   "institucioni": "Komuna Decan",
+   "titulli": "Raporti-6-mujor-i-punes-se-Kryetarit-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
+   "institucioni": "Komuna Lipjan",
+   "titulli": "6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf",
+   "institucioni": "Komuna Obiliq",
+   "titulli": "5.1-Raporti-Janar-Qershor-2026.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/07/Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf",
+   "institucioni": "Komuna Prizren",
+   "titulli": "Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/04/Raporti-Janar-Mars-2026-3.pdf",
+   "institucioni": "Komuna Suhareke",
+   "titulli": "Raporti-Janar-Mars-2026-3.pdf",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2026_ebe830ab-e206-41f8-8a16-328396c75722.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2026_ebe830ab-e206-41f8-8a16-328396c75722.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2026_9adfea16-3afa-46cc-8f9e-8c2b3c8baf6b.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2026_9adfea16-3afa-46cc-8f9e-8c2b3c8baf6b.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2026_daa52852-8c4c-4331-ab14-f3f6ef6c99bc.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2026_daa52852-8c4c-4331-ab14-f3f6ef6c99bc.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://zka-rks.org/cms/ReportFiles/2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b.pdf",
+   "institucioni": "Zyra Kombëtare e Auditimit (ZKA)",
+   "titulli": "2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b.pdf",
+   "lloji": "pdf",
+   "tema": "burim",
+   "shenime": "burim nga site/index.html"
+  },
+  {
+   "url": "https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf",
+   "institucioni": "Komuna e Malishevës",
+   "titulli": "Raporti i punës i kryetarit dhe drejtorive, janar–dhjetor 2025",
+   "lloji": "pdf",
+   "tema": "komuna",
+   "shenime": "gjetur 4.12.2026"
+  }
+ ]
 }
