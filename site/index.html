@@ -1763,7 +1763,7 @@ function drawKom() {
     var cl = function (x) { return x >= 60 ? "var(--ok-fill)" : x >= 30 ? "var(--prog-fill)" : "var(--bad-fill)"; };
     var meter = function (lab, pc) { return pc === null ? '<span class="kc-m"><span>' + lab + '</span><i></i><b>–</b></span>' : '<span class="kc-m"><span>' + lab + '</span><i><u style="width:' + Math.max(3, pc) + '%;background:' + cl(pc) + '"></u></i><b>' + pc + '%</b></span>'; };
     var pr = KOMPR[k[0]] ? Math.round(KOMPR[k[0]][0] / KOMPR[k[0]][1] * 100) : (KOMPROM[k[0]] != null ? KOMPROM[k[0]] : null);
-    return '<div class="card" style="--c:var(--' + v[0] + '-fill);--ct:var(--' + v[0] + ');--p:' + (p || 0) + '"><span class="donut"><b>' + (p === null ? "–" : p + "%") + '</b></span><span class="ct"><span class="cn">' + esc(k[0]) + '</span>' +
+    return '<div class="card" style="--c:var(--' + v[0] + '-fill);--ct:var(--' + v[0] + ');--p:' + (p || 0) + '"><span class="donut"><b>' + (p === null ? "–" : p + "%") + '</b></span><span class="ct"><span class="cn"><button type="button" data-kgo="' + esc(k[0]) + '" aria-label="Hap gjithçka për komunën ' + esc(k[0]) + '" style="all:unset;cursor:pointer;color:var(--brand);text-decoration:underline;text-underline-offset:3px">' + esc(k[0]) + ' ›</button></span>' +
       '<span class="vp v-' + v[0] + '">' + v[1] + '</span>' +
       meter("Transparenca", Math.round(k[2])) + meter("Premtimet", pr) +
       '<details class="kc-d"><summary>Më shumë</summary>' +
@@ -5337,6 +5337,12 @@ calc();
         return '<span class="asv">' + esc(b.ic + " " + b.v) + '</span><b>' + esc(b.q) + '</b> · ' + esc(b.cap) + '<br>' + (b.sim ? esc(b.sim) : "") + (srcs ? '<span class="assrc">Burimi: ' + srcs + '</span>' : "") + (b.tr && b.tr.length > 2 ? go("Shih ndër vite", 'data-gom="yrs"') : "");
       }).join("<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>");
     }
+    if (/buxhet|shpenz|kapital|investim|rrog|\bpara\b|paraja|pensione/.test(qn) && typeof BUX !== "undefined") {
+      var tt = 0; for (i = 1; i < BUX.tot.length; i++) tt += BUX.tot[i];
+      var cp = BUX.cats[3][3], c5 = cp[5], t5 = BUX.tot[5];
+      return "<b>Në vitet 2021–2025 qeveria shpenzoi gjithsej €" + (tt / 1000).toFixed(1) + " miliardë.</b><br>Në 2025: €" + t5.toLocaleString("sq") + " mln, nga të cilat €" + c5 + " mln (" + (c5 / t5 * 100).toFixed(1) + "%) për investime kapitale dhe €" + BUX.cats[0][3][5] + " mln për rroga.<span class='assrc'>Burimi: IMF, Raporti i vendit 2026. Shifra e 2025 është paraprake.</span>" + go("Shih ku shkuan paratë", 'data-gom="bux"');
+    }
+    if (/qeveri.*(krahas|me mire|me keq)|krahas.*qeveri|mandat/.test(qn)) return "Krahasimi i rritjes, inflacionit dhe migrimit sipas qeverive është te “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
     if (/rrym|energji|elektrik/.test(qn)) return "Çmimi i rrymës ndër vite (nga 2008) është te faqja “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
     var tps = typeof TOPICS !== "undefined" ? TOPICS.map(function (t) { return [t, score(norm(t.k + " " + t.t), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
     if (tk.length && tps.length && tps[0][1] >= Math.ceil(tk.length / 2)) {
