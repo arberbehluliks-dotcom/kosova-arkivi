@@ -28,4 +28,15 @@ jobs:
       - name: Ruaj rezultatin
         run: |
           git config user.name "motori"; git config user.email "motori@users.noreply.github.com"
-          git add -A; git diff --cached --quiet || git commit -m "Përditësim automatik $(date -I)"; git pull --rebase -q; git push
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Përditësim automatik $(date -I)"
+          # Skedarët e prodhuar nga motori (p.sh. motor.log) mund të përplasen me ndryshime të njëkohshme: në konflikt fiton rezultati i ri i motorit; riprovo deri 4 herë.
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            if git rebase -q -X theirs "origin/$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "Ruajtja dështoi pas 4 provash; rezultati do të rigjenerohet në ekzekutimin tjetër." >&2
+          exit 0
