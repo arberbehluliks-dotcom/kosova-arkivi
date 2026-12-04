@@ -22,3 +22,11 @@
 - 2026-12-04: rishikuar manualisht 15 rreshta 'v': 5 shuma korrigjuar (MPJD 1.2.1, 1.7.2, 4.1.2, 4.3.11, ZKM 3.6.2), 3 fshehur (MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1 — nuk u gjet rreshti i saktë në PDF). Pjesa tjetër e 'v' (rreth 430) verifikuar me rregullin e totalit më herët.
 - 2026-12-04: kontroll automatik i 437 rreshtave 'v' me totalin e PDF (përputhje titulli+kodi): 434 përputhen; 2 të fshehur (ZKM 3.3.3 — ose €0.01 ose €0.02 mln, e paqartë; MPJD 2.4.1 — rreshti nuk u gjet); MSH 2.6.1 konfirmuar dorazi.
 - 2026-12-04: MAPL 1.2.16 (€0.05 mln) dhe MINT 1.4.2 (€0.192 mln) konfirmuar nga PDF. Mbeten të fshehura 7: MAPL 1.2.1, MMPHI 2.2.1 (SPAK €100,000 por kodi s'u konfirmua), MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1, ZKM 3.3.3, MPJD 2.4.1.
+
+## Investimet kapitale sipas komunave 2025 (4.12.2026)
+- Nuk ka tabelë publike të përbashkët për 38 komunat; çdo komunë e publikon raportin e vet financiar janar–dhjetor 2025.
+- Lexuar nga PDF: Hani i Elezit, Rahovec, Prishtinë, Junik, Obiliq, Pejë (me përqindje); Prizren (vetëm shpenzimi, pa buxhet kapital).
+- Të pa lexueshme me mjetin aktual (Word/docx): Deçan, Klinë, Kaçanik, Drenas, Dragash, Kamenicë, Mitrovicë e Veriut, Istog, Gjakovë, Skenderaj, Malishevë (raporti i kryetarit nuk ka total).
+- Vetëm janar–shtator në faqe: Ferizaj, Mitrovicë e Jugut. Pa raport të gjetur: Gjilan, Lipjan, Fushë Kosovë, Vushtrri, Viti, Shtime, komunat e veriut dhe serbe.
+- Suharekë: tabela e gjetur vlen vetëm për një drejtori (shërbime publike), jo për gjithë komunën; nuk përdoret.
+- Shtim i radhës: motor/shto_kapitale.py (shton rreshtin në data/ dhe duhet ri-ngulitur te blloku /*@@KAP*/ në site/index.html).

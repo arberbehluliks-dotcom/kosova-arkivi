@@ -1,0 +1,62 @@
+{
+ "viti": 2025,
+ "shenim": "Burimi: raporti financiar i vetë komunës për janar–dhjetor 2025. Buxheti final = buxheti i fundit i investimeve kapitale (kodi 300 / shpenzime kapitale). Përqindja = shpenzuar / buxheti final.",
+ "rreshtat": {
+  "Hani i Elezit": {
+   "buxheti_final": 1295254.03,
+   "shpenzuar": 838345.28,
+   "pct": 64.7,
+   "pct_raportuar": 64.72,
+   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-janar-dhjetor-2025-per-publikim-1.pdf",
+   "shenim": "Raporti thotë se përqindjet nuk janë përfundimtare"
+  },
+  "Rahovec": {
+   "buxheti_final": 6747309.67,
+   "shpenzuar": 6738852.83,
+   "pct": 99.9,
+   "pct_raportuar": 99.87,
+   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/01/Raporti-financiar-Janar-Dhjetor-2025-PDF.pdf",
+   "shenim": ""
+  },
+  "Prishtinë": {
+   "buxheti_final": 72428380.33,
+   "shpenzuar": 71520639.11,
+   "pct": 98.7,
+   "pct_raportuar": 98.75,
+   "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
+   "shenim": ""
+  },
+  "Junik": {
+   "buxheti_final": 973034.43,
+   "shpenzuar": 522473.17,
+   "pct": 53.7,
+   "pct_raportuar": 53.7,
+   "burimi": "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Dhjetor-2025-Final-1.pdf",
+   "shenim": "Buxheti final përfshin donacione"
+  },
+  "Obiliq": {
+   "buxheti_final": 5793600.13,
+   "shpenzuar": 5787115.5,
+   "pct": 99.9,
+   "pct_raportuar": null,
+   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/02/Raporti-i-Shpenzimeve-Janar-Dhjetor-2025-PDF-15.01.2026.pdf",
+   "shenim": "Kolonat e tabelës janë të ngatërruara në tekstin e lexuar; përqindja është llogaritur"
+  },
+  "Pejë": {
+   "buxheti_final": 15039847.54,
+   "shpenzuar": 13170856.63,
+   "pct": 87.6,
+   "pct_raportuar": 87.57,
+   "burimi": "https://peja.rks-gov.net/wp-content/uploads/2026/01/Raporti-Vjetor-2025.pdf",
+   "shenim": ""
+  },
+  "Prizren": {
+   "buxheti_final": null,
+   "shpenzuar": 22989232.01,
+   "pct": null,
+   "pct_raportuar": null,
+   "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/02/RAPORT-I-SHPENZIMEVE-202320242025.pdf",
+   "shenim": "Raporti jep vetëm shpenzimin; buxheti final për kapitalet nuk është i dukshëm, prandaj nuk llogaritet përqindja"
+  }
+ }
+}
