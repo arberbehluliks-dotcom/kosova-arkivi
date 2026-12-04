@@ -3026,7 +3026,7 @@ function runSearch(raw) {
   var tops = topicMatches(toks), topHtml = tops.map(drawTopicCard).join(""), pkh = pkzhBlock(toks);
   out.onclick = function (e) { if (e.target.id === "autotgl") { SRCAUTO = !SRCAUTO; runSearch(raw); return; } var li = e.target.closest(".res"); if (li && li.dataset.go) { goMode(li.dataset.go); if (li.dataset.tg) setTimeout(function () { flashRank(li.dataset.tg); }, 60); else if (li.dataset.go === "rank") window.scrollTo({ top: 0 }); } };
   if (!hits.length && tops.length) { out.innerHTML = topHtml + autoNote; return; }
-  if (!hits.length) { out.innerHTML = pkh + autoNote; return; }
+  if (!hits.length) { out.innerHTML = '<div class="notebox" style="margin:10px 0"><b>Nuk gjetëm aktivitet të regjistruar për "' + esc(raw) + '".</b> Kjo nuk do të thotë se nuk ka punë për këtë temë: plani mund ta quajë me fjalë të tjera. Provo një sinonim, ose hape <a href="https://kryeministri.rks-gov.net/wp-content/uploads/2021/07/Plani-Strategjik-dhe-Operacional-1.pdf" target="_blank" rel="noopener">planin zyrtar 2021-2025</a> dhe kërko aty. Programi 2026-2030 nuk është publikuar ende.</div>' + pkh + autoNote; return; }
   if (!hits.length) {
     out.innerHTML = '<p class="qcount">Asnjë rezultat për "' + esc(raw) + '"' + (sector ? ' në sektorin "' + esc(SLABEL[SEC]) + '"' : '') + '. Provo një fjalë tjetër ose hiq një filtër.</p>';
     return;
