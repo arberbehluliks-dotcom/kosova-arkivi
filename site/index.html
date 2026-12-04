@@ -3436,7 +3436,13 @@ var ES = {
   gap: ["Instituti GAP, rritja e pagës minimale 2026", "https://www.institutigap.org/news/3586"],
   get: ["German Economic Team, Kosovo 2026", "https://www.german-economic-team.com/en/newsletter/kosovo-solid-growth-amid-rising-headwinds/"],
   gap2: ["Instituti GAP, paga minimale 2026 (vendimi i Qeverisë, 31 tetor 2025)", "https://www.institutigap.org/documents/83097_Pagaminimale.pdf"],
-  dw: ["Decent Work Balkans, Kosovo Fact Sheet 2025", "https://decentworkbalkans.com/facts/kosovo-fact-sheet-2025/"]
+  dw: ["Decent Work Balkans, Kosovo Fact Sheet 2025", "https://decentworkbalkans.com/facts/kosovo-fact-sheet-2025/"],
+  askcens: ["ASK, Regjistrimi i Popullsisë 2024, rezultatet e para përfundimtare (dhjetor 2024)", "https://askapi.rks-gov.net/Custom/46055396-7108-4c24-91f7-2888a37bd18b.pdf"],
+  askp24: ["ASK, Popullsia e Kosovës 2024, vlerësim (qershor 2025)", "https://askapi.rks-gov.net/Custom/0e21347f-019f-49fb-af12-e7856c6741c8.pdf"],
+  askp23: ["ASK, Popullsia e Kosovës 2023, vlerësim", "https://askapi.rks-gov.net/Custom/c4dd2a23-1d4c-4b3b-b513-7e534577a11f.pdf"],
+  askp22: ["ASK, Popullsia e Kosovës 2022, vlerësim (dhjetor 2023)", "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf"],
+  askp21: ["ASK, Popullsia e Kosovës 2021, vlerësim", "https://askapi.rks-gov.net/Custom/1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf"],
+  askyb23: ["ASK, Vjetari Statistikor 2023, Tab. 2.1", "https://askapi.rks-gov.net/Custom/f291756d-7b09-41e9-a0fa-37de78de20fa.pdf"]
 };
 var ECO = [
   { k: "tm2026", n: "2026 (T2)", ico: "🆕",
@@ -3502,6 +3508,21 @@ var ECO = [
       { t: "Paga mesatare neto", u: "€", d: [["2023", 506], ["2024", 552], ["2025", 636]], s: "paga" },
       { t: "Paga mesatare bruto sipas sektorit, 2025", u: "€", d: [["Sektori privat", 666], ["Administrata publike", 840], ["Ndërmarrjet publike", 915]], s: "paga" },
       { t: "Papunësia", u: "%", d: [["2022", 12.6], ["2023", 10.9], ["2024", 10.8]], s: "cbk" }
+    ] },
+  { k: "migrimi", n: "Migrimi dhe popullsia", ico: "🧳",
+    lead: "Sa njerëz largohen nga Kosova dhe sa banorë ka sot.",
+    stats: [
+      ["−154,259", "Popullsia 2011 → 2024 (regjistrimet)", "1,739,825 → 1,585,566, pra −8.9%. Sot Kosova ka pothuajse aq banorë sa në 1981 (1,584,440).", "askcens"],
+      ["37,451", "Largime nga Kosova, 2024", "Kundrejt 9,038 që erdhën ose u kthyen: migrimi neto −28,413.", "askp24"],
+      ["−113,302", "Migrimi neto, shuma 2021–2024", "38,606 + 30,889 + 15,394 + 28,413 (llogaritje jona nga katër vlerësimet e ASK).", "askp24"],
+      ["€1.4 mld", "Remitencat, 2025", "+4.3%; rreth 12.4% e PBB-së.", "cbk"]
+    ],
+    series: [
+      { t: "Popullsia sipas regjistrimeve", u: "pers", d: [["1981", 1584440], ["2011", 1739825], ["2024", 1585566]], s: "askcens", note: "Zyra e Kryeministrit përmend 1,602,515 për 2024; këtu ASK, Tab. 2.1 (banorë të zakonshëm)" },
+      { t: "Largimet nga Kosova (emigrimi ndërkombëtar)", u: "pers", d: [["2021", 42728], ["2022", 41553], ["2023", 21244], ["2024", 37451]], ss: ["askp21", "askp22", "askp23", "askp24"], note: "2021 përfshin edhe largime të paligjshme të vlerësuara nga ASK. Çdo vit sipas vlerësimit të vet" },
+      { t: "Ardhjet në Kosovë (imigrimi ndërkombëtar)", u: "pers", d: [["2021", 4122], ["2022", 10665], ["2023", 5850], ["2024", 9038]], ss: ["askp21", "askp22", "askp23", "askp24"] },
+      { t: "Migrimi neto ndërkombëtar", u: "pers", d: [["2021", -38606], ["2022", -30889], ["2023", -15394], ["2024", -28413]], ss: ["askp21", "askp22", "askp23", "askp24"], note: "Negativ: më shumë largime se ardhje. Vlerësimi 2025 nuk u gjet (kërkuar 4.12.2026)" },
+      { t: "Popullsia në fund të vitit, vlerësimi i vjetër i ASK", u: "pers", d: [["2014", 1804944], ["2015", 1771604], ["2016", 1783531], ["2017", 1798506], ["2018", 1795666], ["2019", 1782115], ["2020", 1798186], ["2021", 1773971]], ss: ["askyb23", "askp21"], note: "Vlerësime para regjistrimit 2024, të rishikuara më pas nga ASK; mos i krahaso drejtpërdrejt me regjistrimin" }
     ] },
   { k: "tregtia", n: "Tregtia dhe remitencat", ico: "🚢",
     lead: "Çfarë shesim, çfarë blejmë dhe nga vijnë të hyrat.",
@@ -3573,16 +3594,16 @@ function drawEco() {
   h += g.series.map(function (c) {
     var mx = Math.max.apply(null, c.d.map(function (r) { return Math.abs(r[1]); })) || 1;
     return '<div class="ecochart"><h3>' + esc(c.t) + '</h3>' + c.d.map(function (r) {
-      var f = String(r[1]).replace(".", ",") + (c.u === "%" ? "%" : c.u === "€" ? " €" : c.u === "mld €" ? " mld €" : c.u === "mln €" ? " mln €" : "");
+      var f = c.u === "pers" ? (r[1] < 0 ? "\u2212" : "") + Math.abs(r[1]).toLocaleString("en-US") : String(r[1]).replace(".", ",") + (c.u === "%" ? "%" : c.u === "€" ? " €" : c.u === "mld €" ? " mld €" : c.u === "mln €" ? " mln €" : "");
       return '<div class="mrow"><span' + (c.hi === r[0] ? ' style="font-weight:800"' : '') + '>' + esc(r[0]) + '</span><div class="track"><div class="fill" style="width:' + Math.max(2, Math.abs(r[1]) / mx * 100) + '%;background:var(--brand);opacity:' + (r[2] ? .45 : c.hi && c.hi !== r[0] ? .55 : 1) + '"></div></div><span class="pc">' + f + '</span></div>';
-    }).join("") + '<div class="es" style="margin-top:6px">Burimi: ' + ecoSrc(c.s) + (c.s2 ? ' · ' + ecoSrc(c.s2) : '') + (c.note ? ' · ' + esc(c.note) : '') + '</div></div>';
+    }).join("") + '<div class="es" style="margin-top:6px">Burimi: ' + (c.ss ? c.ss.map(ecoSrc).join(' · ') : ecoSrc(c.s) + (c.s2 ? ' · ' + ecoSrc(c.s2) : '')) + (c.note ? ' · ' + esc(c.note) : '') + '</div></div>';
   }).join("");
   $("ecobody").innerHTML = h;
 }
 $("ecotabs").addEventListener("click", function (e) { var b = e.target.closest(".qchip"); if (b) { ECOTAB = b.dataset.g; drawEco(); } });
 ECO.forEach(function (g) {
   g.stats.forEach(function (s) { IDX.push({ t: "eco", title: s[1] + ": " + s[0], ctx: g.n + (s[2] ? " · " + s[2] : "") + " · " + ES[s[3]][0] }); });
-  g.series.forEach(function (c) { IDX.push({ t: "eco", title: c.t, ctx: g.n + " · " + c.d.map(function (r) { return r[0] + " " + r[1]; }).join(", ") + " · " + ES[c.s][0] }); });
+  g.series.forEach(function (c) { IDX.push({ t: "eco", title: c.t, ctx: g.n + " · " + c.d.map(function (r) { return r[0] + " " + r[1]; }).join(", ") + " · " + ES[c.s || c.ss[0]][0] }); });
 });
 
 $("ecoanalysis").innerHTML = '<b>Çfarë tregojnë numrat</b><ul class="goals" style="margin:8px 0 0">' +
