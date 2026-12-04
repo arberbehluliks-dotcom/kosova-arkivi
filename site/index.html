@@ -942,7 +942,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <button type="button" id="backbtn" class="bk" hidden>← Kthehu</button>
     <div class="modebar" id="modebar" role="group" aria-label="Zgjidh modulin" hidden>
       <button type="button" data-m="home" aria-pressed="false">Kreu</button>
-      <button type="button" data-m="min" aria-pressed="false">Premtimet e Qeverisë</button>
+      <button type="button" data-m="min" aria-pressed="false">Qeveria</button>
       <button type="button" data-m="plan" aria-pressed="false">Plani 2021-2025</button>
       <button type="button" data-m="kom" aria-pressed="false">Komunat</button>
       <button type="button" data-m="eu" aria-pressed="false">Evropa</button>
@@ -1096,7 +1096,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
   </section>
 
   <section id="planpage" hidden>
-    <button type="button" class="qchip" data-m="min">← Premtimet e Qeverisë</button>
+    <button type="button" class="qchip" data-m="min">← Qeveria</button>
     <h2>Plani i Qeverisë 2021-2025</h2>
     <div id="pp-hero"></div>
     <div class="blk"><h2>Sa u realizua nga plani i 2024?</h2><div class="pp-bars" id="pp-bars"></div><div class="pp-leg"><span><b style="color:var(--ok-fill)">●</b> Mirë (60%+)</span><span><b style="color:var(--prog-fill)">●</b> Pjesërisht (30-59%)</span><span><b style="color:var(--bad-fill)">●</b> Dobët (nën 30%)</span></div></div>
@@ -5142,7 +5142,7 @@ calc();
 <div id="menupanel" role="dialog" aria-modal="true" aria-label="Menyja" hidden><div class="mbox"><button type="button" class="mclose" id="menuclose">Mbylle ✕</button><div id="menulist"></div></div></div>
 <script>
 (function () {
-  var G = [["Fillimi", ["home"]], ["Qeveria dhe premtimet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
+  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
   var btn = document.getElementById("menubtn"), panel = document.getElementById("menupanel"), list = document.getElementById("menulist");
   if (!btn || !panel || !list) return;
   function build() {
@@ -5179,7 +5179,7 @@ calc();
   var BKW = { "Punësimi": "punesim punesuar vende pune", "Papunësia": "papunesi papune", "Çmimet": "cmim cmimet inflacion shtrenjtim shtrenje", "Rritja ekonomike": "rritje ekonomi ekonomike pbb zhvillim", "Prodhimi për banor": "pbb banor te ardhura koke", "Paga minimale": "pag minimal", "Paga në administratë": "pag administrat publik", "Komunat": "komun performanc", "Gjyqësori": "gjyqesor drejtesi gjykat gjyq", "Rruga drejt BE-së": "evropian evropa anetaresim bashkimi" };
   var CTX = {
     home: ["Kreu", ["Sa është paga minimale?", "Sa është papunësia?", "Si është komuna ime?"]],
-    min: ["Premtimet e Qeverisë", ["Çfarë ka bërë Qeveria për hekurudhat?", "Sa është paga minimale?"]],
+    min: ["Qeveria", ["Çfarë ka bërë Qeveria për hekurudhat?", "Sa është paga minimale?"]],
     plan: ["Plani 2021-2025", ["Çfarë ka bërë Qeveria për hekurudhat?", "Si është komuna ime?"]],
     kom: ["Komunat", ["Si është komuna ime?", "Si janë komunat në përgjithësi?"]],
     map: ["Harta e komunave", ["Si është komuna ime?"]],
