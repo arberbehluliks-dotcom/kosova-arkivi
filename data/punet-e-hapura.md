@@ -19,3 +19,4 @@
 - Vjetari Statistikor 2026 dhe rishikimi i ASK Benchmark: kontrollo faqen e ASK-së.
 
 - 2026-12-04: PKZH 1.3.10 (€1 mln), MSH 2.6.1 (€0.005 mln), MKRS 1.5.1 (€0.02 mln) korrigjuar sipas totalit në PDF. Mbeten të fshehura 4: MAPL 1.2.1 (kod i përplasur në PDF), MAPL 1.2.16, MMPHI 2.2.1, MINT 1.4.2 — kërkojnë lexim manual.
+- 2026-12-04: rishikuar manualisht 15 rreshta 'v': 5 shuma korrigjuar (MPJD 1.2.1, 1.7.2, 4.1.2, 4.3.11, ZKM 3.6.2), 3 fshehur (MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1 — nuk u gjet rreshti i saktë në PDF). Pjesa tjetër e 'v' (rreth 430) verifikuar me rregullin e totalit më herët.
