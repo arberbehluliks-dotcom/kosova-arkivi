@@ -2998,12 +2998,15 @@ function objCard(r, toks) {
     (FOLPK[r.title] && pkByCode(FOLPK[r.title]) ? (function () { var q = pkByCode(FOLPK[r.title]), b = pkBudget(q[2]); return '<div class="pknote"><b>Në PKZH:</b> ' + esc(/^PKZH /.test(q[0]) ? q[0] : "PKZH " + q[0]) + ', ' + esc(q[2].split(" · ")[0]) + ', buxheti ' + esc(b.t) + '.</div>'; })() : '') + '</li>';
 }
 function pkzhBlock(toks) {
-  var m = PKZH.filter(function (r) { if (r[4] === "a" && !SRCAUTO) return false; var h = norm(r[0] + " " + r[1] + " " + r[2] + " " + r[3]); return toks.every(function (t) { return h.indexOf(t) >= 0 || (t.length >= 5 && h.indexOf(t.slice(0, -1)) >= 0); }); });
+  var m = PKZH.filter(function (r) { if (r[4] === "a" && !SRCAUTO) return false; var h = norm(r[0] + " " + r[1] + " " + r[2] + " " + r[3]); return toks.every(function (t) { return tokOk(h, t); }); });
   var u = "https://kryeministri.rks-gov.net/wp-content/uploads/2021/07/Plani-Strategjik-dhe-Operacional-1.pdf";
   var cv = rzCover();
   return '<div class="tpz"><h4>📋 PKZH, plani i veprimit i Qeverisë</h4><div class="notebox" style="margin:6px 0"><b>Matësi i mbulimit:</b> për ' + cv.k + ' nga ' + cv.n + ' aktivitete të verifikuara me dokumentin kemi dëshmi të pavarur për realizimin. Për të tjerat statusi është „Pa të dhëna“: heshtja nuk numërohet si realizim, dhe vetëm raporti i vetë Qeverisë nuk mjafton për „Realizuar“.</div>' + (m.length ? '<ul>' + m.map(function (r) { return '<li><b>' + esc(/^PKZH /.test(r[0]) ? r[0] : 'PKZH ' + r[0]) + '</b><span>' + esc(r[1]) + '</span><span class="es">' + esc(r[2]) + '</span><span class="es"><b>Realizimi: ' + esc(rzOf(r[0])[0]) + '.</b> ' + esc(rzOf(r[0])[1]) + '</span></li>'; }).join("") + '</ul>' : '<div class="zn">Nuk gjetëm aktivitet në PKZH për këtë kërkim (u kërkua në aktivitetet e nxjerra nga PKZH 2021-2025; nuk është lista e plotë e 1,150 objektivave).</div>') + '<div class="zn"><a class="es" href="' + u + '" target="_blank" rel="noopener">Burimi: Plani Strategjik dhe Operacional 2021-2025</a>. PKZH për 2026-2030 nuk është publikuar.</div></div>';
 }
 var SHOWAUTO = false, SRCAUTO = true;
+var SYN = { ushtria: "ushtar", ushtri: "ushtar", ushtarake: "ushtar", mbrojtja: "mbrojtj", policia: "polic", tatime: "tatim", tatimet: "tatim", diellore: "diell", diellor: "diell", fotovoltaike: "diell", spitale: "spital", spitali: "spital", shkollat: "shkoll", shkolla: "shkoll", rruget: "rrug", rruga: "rrug", pagat: "pag", paga: "pag" };
+function stemT(t) { if (SYN[t]) return SYN[t]; if (t.length >= 7) return t.slice(0, -2); if (t.length >= 6) return t.slice(0, -1); return t; }
+function tokOk(hay, t) { return hay.indexOf(t) >= 0 || (t.length >= 5 && hay.indexOf(stemT(t)) >= 0); }
 function runSearch(raw) {
   var sector = SEC !== "all";
   $("scope").innerHTML = (sector ? '<button type="button" class="scopebtn" id="scopebtn">Kërkim vetëm në: ' + esc(SLABEL[SEC]) + ' ✕</button>' : "") + '<button type="button" class="sharebtn" id="sharebtn">🔗 Kopjo lidhjen</button>';
@@ -3013,7 +3016,7 @@ function runSearch(raw) {
   var hits = IDX.filter(function (r) {
     if (g[2] && g[2].indexOf(r.t) < 0) return false;
     if (sector && r.s !== SEC) return false;
-    var ok = toks.every(function (t) { return r.h.indexOf(t) >= 0 || (r.t === "pkzh" && t.length >= 5 && r.h.indexOf(t.slice(0, -1)) >= 0); });
+    var ok = toks.every(function (t) { return tokOk(r.h, t); });
     if (ok && r.pk && r.pk[4] === "a" && !SRCAUTO) { autoHid++; return false; }
     return ok;
   });
