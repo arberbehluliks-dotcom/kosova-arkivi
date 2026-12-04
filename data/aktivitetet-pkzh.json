@@ -315,7 +315,8 @@
   "PKZH 1.3.10",
   "Studim fizibiliteti për vendet e mundshme të akumulimit të ujërave",
   "ARPL · €2.0 mln",
-  "diga akumulim uji ujë ujëra"
+  "diga akumulim uji ujë ujëra",
+  "a"
  ],
  [
   "PKZH 1.3.11",
@@ -660,7 +661,7 @@
   "Ngritja e kapaciteteve për vlerësimin e ndikimit gjinor",
   "ZKM · €0.01 mln",
   "barazi gjinore kapacitete vlerësim ndikimi",
-  "v"
+  "a"
  ],
  [
   "ZKM 3.2.2",
@@ -1766,7 +1767,7 @@
   "Plani për Burime Njerëzore në shëndetësi",
   "MSH · €0.01 mln",
   "burime njerëzore plan",
-  "v"
+  "a"
  ],
  [
   "MSH 2.8.1",
@@ -1871,7 +1872,7 @@
   "Rekrutimi i burimeve njerëzore",
   "MSH · €0.25 mln",
   "rekrutim burime njerëzore",
-  "v"
+  "a"
  ],
  [
   "MSH 4.2.1",
@@ -2228,7 +2229,7 @@
   "Përditësimi i dokumentit për konservim të integruar",
   "MKRS · €0.04 mln",
   "trashëgimi përditësimi dokumentit konservim",
-  "v"
+  "a"
  ],
  [
   "MKRS 1.5.2",
@@ -2277,7 +2278,7 @@
   "Studim fizibiliteti për muzetë ekzistues",
   "MKRS · €0.3 mln",
   "trashëgimi studim fizibiliteti muzetë",
-  "v"
+  "a"
  ],
  [
   "MKRS 1.8.1",
@@ -2326,56 +2327,56 @@
   "Akte ligjore për institucionet e kulturës",
   "MKRS · €0.1 mln",
   "kulturë akte ligjore institucionet",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.1.4",
   "Mbështetje financiare e qëndrueshme për institucionet",
-  "MKRS · €8 mln",
+  "MKRS · €44 mln",
   "kulturë mbështetje financiare qëndrueshme",
-  "a"
+  "v"
  ],
  [
   "MKRS 2.1.5",
   "Mekanizma për të hyra vetanake",
   "MKRS · €0.02 mln",
   "kulturë mekanizma hyra vetanake",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.2.1",
   "Renovim emergjent i ndërtesave kombëtare",
   "MKRS · €0.2 mln",
   "kulturë renovim emergjent ndërtesave",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.2.2",
   "Renovim i ndërtesave të tjera kombëtare",
   "MKRS · €0.2 mln",
   "kulturë renovim ndërtesave tjera",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.2.3",
   "Themelimi i institucioneve të reja kulturore",
   "MKRS · €0.1 mln",
   "kulturë themelimi institucioneve reja",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.2.4",
   "Reformimi i legjislacionit për kulturën",
   "MKRS · €0.1 mln",
   "kulturë reformimi legjislacionit kulturën",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.2.5",
   "Dixhitalizimi i shërbimeve kulturore",
   "MKRS · €0.02 mln",
   "kulturë dixhitalizimi shërbimeve kulturore",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.2.6",
@@ -2389,21 +2390,21 @@
   "Programe të veçanta për bibliotekat",
   "MKRS · €0.05 mln",
   "kulturë programe veçanta bibliotekat",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.3.2",
   "Mbështetje për autorët dhe botuesit",
   "MKRS · €0.2 mln",
   "kulturë mbështetje autorët botuesit",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.3.3",
   "Programe për nxitjen e lexueshmërisë",
   "MKRS · €0.1 mln",
   "kulturë programe nxitjen lexueshmërisë",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.3.4",
@@ -2417,112 +2418,112 @@
   "Pjesëmarrja e nxënësve në ngjarje kulturore",
   "MKRS · €0.1 mln",
   "kulturë pjesëmarrja nxënësve ngjarje",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.4.2",
   "Bashkëpunimi për krijimtarinë artistike për të rinjtë",
   "MKRS · €0.02 mln",
   "kulturë bashkëpunimi krijimtarinë artistike",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.4.3",
   "Kapacitete për dokumentim dhe menaxhim kulturor",
   "MKRS · €0.1 mln",
   "kulturë kapacitete dokumentim menaxhim",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.5.1",
   "Themelimi i Fondit Kulturor",
-  "MKRS · €2.5 mln",
+  "MKRS · €14.5 mln",
   "kulturë themelimi fondit kulturor",
-  "a"
+  "v"
  ],
  [
   "MKRS 2.5.2",
   "Njohja ligjore e skenës së pavarur",
   "MKRS · €0.04 mln",
   "kulturë njohja ligjore skenës",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.5.3",
   "Regjistri i institucioneve dhe profesionistëve",
   "MKRS · €0.05 mln",
   "kulturë regjistri institucioneve profesionistëve",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.6.1",
   "Hapësira publike të pashfrytëzuara në hapësira kulturore",
   "MKRS · €0.5 mln",
   "kulturë hapësira publike pashfrytëzuara",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.6.2",
   "Organizimi i ngjarjeve të mëdha (Manifesta)",
   "MKRS · €0.5 mln",
   "kulturë organizimi ngjarjeve mëdha",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.7.1",
   "Promovimi ndërkombëtar i artit të Kosovës",
   "MKRS · €0.5 mln",
   "kulturë promovimi ndërkombëtar artit",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.7.2",
   "Fuqizimi i qendrave kulturore në mërgatë",
   "MKRS · €0.15 mln",
   "kulturë fuqizimi qendrave kulturore",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.8.1",
   "Zbatimi i tarifës së ritransmetimit",
   "MKRS · €0.02 mln",
   "kulturë zbatimi tarifës ritransmetimit",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.8.2",
   "Anëtarësimi në WIPO",
   "MKRS · €0.01 mln",
   "kulturë anëtarësimi wipo",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.8.3",
   "Kornizë ligjore për të drejtën e autorit",
   "MKRS · €0.02 mln",
   "kulturë kornizë ligjore drejtën",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.8.4",
   "Fuqizimi i kapaciteteve të institucioneve",
   "MKRS · €0.01 mln",
   "kulturë fuqizimi kapaciteteve institucioneve",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.8.5",
   "Edukimi dhe ngritja e vetëdijes për autorësinë",
   "MKRS · €0.01 mln",
   "kulturë edukimi ngritja vetëdijes",
-  "v"
+  "a"
  ],
  [
   "MKRS 2.8.6",
   "Ulja e piraterisë fizike dhe digjitale",
   "MKRS · €0.01 mln",
   "kulturë ulja piraterisë fizike",
-  "v"
+  "a"
  ],
  [
   "MKRS 3.1.3",
@@ -3026,7 +3027,7 @@
   "Plotësimi i Ligjit për Vetëqeverisje Lokale",
   "MAPL · €0.01 mln",
   "vetëqeverisje lokale plotësimi ligjit vetëqeverisje",
-  "v"
+  "a"
  ],
  [
   "MAPL 1.1.2",
@@ -3040,34 +3041,27 @@
   "Projektligji për menaxhimin e performancës komunale",
   "MAPL · €0.01 mln",
   "vetëqeverisje lokale projektligji menaxhimin performancës",
-  "v"
+  "a"
  ],
  [
   "MAPL 1.1.4",
   "Studimi i fizibilitetit për vetëqeverisjen lokale",
   "MAPL · €0.01 mln",
   "vetëqeverisje lokale studimi fizibilitetit vetëqeverisjen",
-  "v"
+  "a"
  ],
  [
   "MAPL 1.1.5",
   "Raporti final dhe programi afatmesëm i orientimeve",
   "MAPL · €0.01 mln",
   "vetëqeverisje lokale raporti final programi",
-  "v"
+  "a"
  ],
  [
   "MAPL 1.2.1",
   "Rishikimi funksional i zyrave të komuniteteve",
   "MAPL · €0.01 mln",
   "vetëqeverisje lokale rishikimi funksional zyrave",
-  "v"
- ],
- [
-  "MAPL 1.2.3",
-  "Fuqizimi i zyrtarëve për të drejtat e njeriut",
-  "MAPL · €0.01 mln",
-  "vetëqeverisje lokale fuqizimi zyrtarëve drejtat",
   "a"
  ],
  [
@@ -3075,7 +3069,7 @@
   "Hartimi i Programit Nacional për Grante 2022–2029",
   "MAPL · €0.01 mln",
   "vetëqeverisje lokale hartimi programit nacional",
-  "v"
+  "a"
  ],
  [
   "MAPL 2.2.3",
@@ -3087,9 +3081,9 @@
  [
   "MAPL 2.3.1",
   "Hartimi i termave të referencës",
-  "MAPL · €0.01 mln",
+  "MAPL · €0.001 mln",
   "vetëqeverisje lokale hartimi termave referencës",
-  "a"
+  "v"
  ],
  [
   "MAPL 2.3.2",
@@ -3157,9 +3151,9 @@
  [
   "MAPL 1.2.11",
   "Përmirësimi i deponisë së Pejës dhe celulat",
-  "MAPL · €11 mln",
+  "MAPL · €6 mln",
   "mjedis përmirësimi deponisë pejës",
-  "a"
+  "v"
  ],
  [
   "MAPL 1.2.15",
@@ -3173,7 +3167,7 @@
   "Projekti për reduktimin e qeseve plastike",
   "MAPL · €0.1 mln",
   "mjedis projekti reduktimin qeseve",
-  "v"
+  "a"
  ],
  [
   "MAPL 1.2.17",
@@ -3292,7 +3286,7 @@
   "Bazë hapësinore e të dhënave dhe platforma SPAK",
   "MMPHI · €0.2 mln",
   "planifikim hapësinor të dhëna platformë",
-  "v"
+  "a"
  ],
  [
   "MMPHI 2.3.10",
@@ -3523,7 +3517,7 @@
   "Forcimi i kapaciteteve të KIESA-së",
   "MINT · €0.19 mln",
   "kiesa kapacitete biznes investime",
-  "v"
+  "a"
  ],
  [
   "MINT 1.4.7",
