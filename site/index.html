@@ -4808,6 +4808,16 @@ function drawMap() {
   $("mlist").innerHTML = cur.map(function (x) { return '<li><button type="button" data-k="' + esc(x[0]) + '"><i style="background:' + MAPFILL[x[1]] + '"></i>' + esc(x[0]) + '</button></li>'; }).join("");
   drawMapPanel();
 }
+function komChain(n) {
+  var kp = typeof MAPKAP !== "undefined" ? MAPKAP[n] : null, pj = MAPPRJ[n], zk = MAPZKA[n], fe = function (v) { return "€" + Math.round(v).toLocaleString("sq"); };
+  var pct = kp && kp.b && kp.s != null ? Math.round(kp.s / kp.b * 100) : null;
+  var pr = pj ? '<b>' + pj[0] + ' projekte kapitale për 2025</b><small>' + pj[1] + ' të reja, ' + pj[2] + ' të bartura' + (kp && kp.b ? ' · buxheti final i kapitaleve ' + fe(kp.b) : '') + ' · <a href="' + esc(U.gapplan) + '" target="_blank" rel="noopener">GAP</a></small>' : (kp && kp.b ? '<b>Buxheti final i kapitaleve: ' + fe(kp.b) + '</b><small>Lista e projekteve të 2025 nuk u gjet.</small>' : '<b>Pa të dhëna</b><small>Plani i projekteve kapitale të 2025 nuk u gjet.</small>');
+  var money = kp ? '<li class="' + (pct !== null && pct < 50 ? "bad" : "on") + '"><span class="vz-ic" aria-hidden="true">💶</span><div class="vz-st"><span class="k">Paraja e shpenzuar</span><b>' + fe(kp.s) + (pct !== null ? ' <small>(' + pct + '% e buxhetit të kapitaleve)</small>' : '') + '</b>' + (pct !== null ? '<div class="vz-mb" role="img" aria-label="' + pct + '% e buxhetit të kapitaleve të shpenzuar"><i class="' + (pct < 50 ? "vz-bad" : "vz-ok") + '" style="width:' + Math.max(3, Math.min(100, pct)) + '%"></i></div>' : '') + '<small>Raporti i vetë komunës, 2025' + (kp.u ? ' · <a href="' + esc(kp.u) + '" target="_blank" rel="noopener">burimi</a>' : '') + '</small></div></li>'
+    : '<li class="no"><span class="vz-ic" aria-hidden="true">💶</span><div class="vz-st"><span class="k">Paraja e shpenzuar</span><b>Pa të dhëna</b><small>Raporti financiar vjetor i komunës nuk u gjet ose nuk lexohet automatikisht.</small></div></li>';
+  var res = zk ? '<li class="bad"><span class="vz-ic" aria-hidden="true">🏁</span><div class="vz-st"><span class="k">Rezultati</span><b>' + zk.length + ' gjetje të ZKA për paratë dhe investimet</b><small>Shih detajet më poshtë. Nuk ka burim publik për sa projekte u përfunduan.</small></div></li>'
+    : '<li class="no"><span class="vz-ic" aria-hidden="true">🏁</span><div class="vz-st"><span class="k">Rezultati</span><b>Pa të dhëna</b><small>Nuk ka burim publik për sa projekte u përfunduan ose u vonuan.</small></div></li>';
+  return '<div class="chn vzc"><span class="cc">Investimet kapitale 2025</span><ol class="vz-steps"><li class="on"><span class="vz-ic" aria-hidden="true">📌</span><div class="vz-st"><span class="k">Premtimi</span>' + pr + '</div></li>' + money + res + '</ol></div>';
+}
 function drawMapPanel() {
   var n = MAPSEL, el = $("mpanel");
   if (!n) { el.innerHTML = '<div class="notebox"><b>Prek një komunë</b> në hartë ose në listën më poshtë për të parë të gjitha të dhënat e saj.</div>' +
@@ -4817,9 +4827,7 @@ function drawMapPanel() {
   r += a ? mapRow(mapC("aud", n), "Auditimi (ZKA)", '<b>2025: opinion ' + yl(a[0]) + '</b>. 2024: ' + yl(a[1]) + '. 2023: ' + yl(a[2]) + '. <a href="' + esc(U.zka) + '" target="_blank" rel="noopener">ZKA, raporti vjetor 2025, tabela 41</a>') : mapRow("", "Auditimi (ZKA)", "Pa të dhëna.");
   r += MAPZKA[n] ? mapRow("bad", "Paratë dhe investimet (ZKA 2025)", '<ul class="p30pts">' + MAPZKA[n].map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul>') : mapRow("", "Paratë dhe investimet (ZKA 2025)", "Nuk gjetëm gjetje të publikuara për këtë komunë. Kjo nuk do të thotë se gjithçka është në rregull: nuk ka tabelë me realizimin e investimeve për çdo komunë.");
   var kp = typeof MAPKAP !== "undefined" ? MAPKAP[n] : null, fe = function (v) { return "€" + Math.round(v).toLocaleString("sq"); };
-  r += kp ? mapRow(kp.p === null || kp.p >= 85 ? "" : "bad", "Investimet kapitale 2025 (raporti i komunës)", (kp.b ? '<b>' + String(kp.p).replace(".", ",") + '% e buxhetit të kapitaleve u shpenzua</b>: ' + fe(kp.s) + ' nga ' + fe(kp.b) + '.' : '<b>' + fe(kp.s) + ' shpenzuar</b> për investime kapitale. Raporti nuk jep buxhetin përkatës, prandaj nuk llogaritet përqindja.') + ' <a href="' + esc(kp.u) + '" target="_blank" rel="noopener">Raporti i komunës</a>' + (kp.n ? '<br><small>' + esc(kp.n) + '</small>' : "")) : mapRow("", "Investimet kapitale 2025 (raporti i komunës)", "Nuk e kemi ende: raporti financiar vjetor i komunës nuk u gjet ose nuk lexohet automatikisht (shumë komuna e publikojnë në Word). Nuk ka tabelë publike të përbashkët për 38 komunat.");
   var pj = MAPPRJ[n];
-  r += mapRow("", "Projektet kapitale", pj ? '<b>' + pj[0] + ' projekte të planifikuara për 2025</b>, ' + pj[1] + ' të reja dhe ' + pj[2] + ' të bartura nga vitet e mëparshme. <a href="' + esc(U.gapplan) + '" target="_blank" rel="noopener">GAP</a>. Nuk ka burim publik për sa prej tyre u përfunduan ose u vonuan.' : "Nuk gjetëm burim publik për projektet e përfunduara ose të vonuara të kësaj komune.");
   if (k) { var p = komPct(k); r += mapRow(mapC("perf", n), "Performanca dhe transparenca", (p === null ? "Nuk raportoi për vlerësimin e performancës." : '<b>' + p + '%</b> e pikëve në vlerësimin e performancës 2024 (' + k[1] + ' nga 98).') + ' Transparenca buxhetore: <b>' + String(k[2]).replace(".", ",") + ' nga 100</b> (GAP).' + (k[4] ? ' ' + esc(k[4]) + '.' : '')); }
   if (m) {
     var out = m[3] === 0;
@@ -4829,7 +4837,7 @@ function drawMapPanel() {
   }
   r += '<div class="notebox"><b>Mbeturinat, uji, kanalizimi:</b> burimet zyrtare i japin këto vetëm si mesatare kombëtare (2025): kanalizim 36.84%, ujësjellës 29.82% realizim i investimeve, tarifa e mbeturinave 64.26% e mbledhur (MAPL).</div>';
   r += '<button type="button" data-kom="' + esc(n) + '" style="font:inherit;font-weight:700;font-size:14.5px;padding:13px 14px;border-radius:12px;border:0;background:var(--brand);color:#fff;cursor:pointer;text-align:left">Shiko kartën e plotë të komunës →</button>';
-  el.innerHTML = '<h3>' + esc(n) + '</h3>' + r;
+  el.innerHTML = '<h3>' + esc(n) + '</h3>' + komChain(n) + r;
 }
 $("mapwrap").addEventListener("click", function (e) {
   var l = e.target.closest("[data-l]"), g = e.target.closest("[data-k]"), kk = e.target.closest("[data-kom]");
