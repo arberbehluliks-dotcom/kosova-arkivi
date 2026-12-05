@@ -1,5 +1,5 @@
 {
- "data": "2026-12-04",
+ "data": "2026-12-05",
  "ok": [
   "qeveria",
   "mapl",
@@ -107,9 +107,9 @@
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [249316 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
+   "html /lajmet/: pa lajme me datë [249343 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
    "html /lajmet-2/: pa lajme me datë [254128 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /news/: pa lajme me datë [244436 bajt, 4 lidhje /news/, 0 data; property=\"og:url\" content=\"https://zubinpotok.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zubinpotok.rks-gov.net/wp-content/uploads/2026/02/Zubin-Potok-EN.png\"> <meta name=\"twitter:card\" content=\"summary_large_]",
+   "html /news/: pa lajme me datë [244463 bajt, 4 lidhje /news/, 0 data; property=\"og:url\" content=\"https://zubinpotok.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zubinpotok.rks-gov.net/wp-content/uploads/2026/02/Zubin-Potok-EN.png\"> <meta name=\"twitter:card\" content=\"summary_large_]",
    "html /: pa lajme me datë [368030 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
   ]
  }

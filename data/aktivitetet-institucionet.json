@@ -1,5 +1,5 @@
 {
- "azhurnuar": "2026-12-04",
+ "azhurnuar": "2026-12-05",
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
@@ -225,6 +225,24 @@
    "ministria": null,
    "titulli": "U mbajt debati publik për ndryshimin dhe plotësimin e Rregullores për Menaxhimin e Mbeturinave  Komuna e Podujevës ka mbajtur sot debatin publik për Draft-Rregulloren për ndryshimin dhe plotësimin e R",
    "url": "https://podujeve.rks-gov.net/news/u-mbajt-debati-publik-per-ndryshimin-dhe-plotesimin-e-rregullores-per-menaxhimin-e-mbeturinave/",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Katër vite pa Erion Kajtazin, Mitrovica e përkujton futbollistin e saj  Me rastin e katërvjetorit të ndarjes nga jeta të futbollistit mitrovicas, Erion Kajtazi, është organizuar një turne përkujtimor ",
+   "url": "https://mitroviceejugut.rks-gov.net/news/kater-vite-pa-erion-kajtazin-mitrovica-e-perkujton-futbollistin-e-saj-2/",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nga sot edhe zyrtarisht, rinia, paqja dhe siguria në qendēr të politikave komunale në Mitrovicë  Kryetari i Komunës së Mitrovicës, Faton Peci, ka bërë të ditur se Kuvendi Komunal ka miratuar Deklaratë",
+   "url": "https://mitroviceejugut.rks-gov.net/news/nga-sot-edhe-zyrtarisht-rinia-paqja-dhe-siguria-ne-qender-te-politikave-komunale-ne-mitrovice-2/",
    "data": "2026-12-04"
   },
   {
@@ -3601,33 +3619,6 @@
    "titulli": "NËNSHKRUHET PROTOKOLLI I BINJAKËZIMIT NDËRMJET KOMUNËS SË MAMUSHËS DHE KOMUNËS SË HAVZËS  Komuna e Mamushës dhe Komuna e Havzës (Samsun, Turqi) nënshkruan protokollin e binjakëzimit, me qëllim të forc",
    "url": "https://mamushe.rks-gov.net/news/nenshkruhet-protokolli-i-binjakezimit-ndermjet-komunes-se-mamushes-dhe-komunes-se-havzes/",
    "data": "2026-11-05"
-  },
-  {
-   "id": "mapl",
-   "emri": "MAPL",
-   "lloji": "ministri",
-   "ministria": "mapl",
-   "titulli": "KOSOVO, PART OF THE EUROPEAN DIALOGUE ON INCLUSION AND SOCIAL COHESION  During his visit to Germany, the Minister of MLGA, Elbert Krasniqi, is participating in the Schleswig-Holstein Dialogue Conferen",
-   "url": "https://mapl.rks-gov.net/en/news/kosovo-part-of-the-european-dialogue-on-inclusion-and-social-cohesion/",
-   "data": "2026-11-04"
-  },
-  {
-   "id": "k-drenas",
-   "emri": "Komuna e Drenas",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Mbahet punëtoria njëditore për menaxhimin e emergjencave dhe reagimin ndaj vërshimeve  Në kuadër të forcimit të kapaciteteve institucionale për menaxhimin e emergjencave dhe fatkeqësive natyrore, ësht",
-   "url": "https://gllogoc.rks-gov.net/news/mbahet-punetoria-njeditore-per-menaxhimin-e-emergjencave-dhe-reagimin-ndaj-vershimeve/",
-   "data": "2026-11-04"
-  },
-  {
-   "id": "k-shterpce",
-   "emri": "Komuna e Shtërpcë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "THIRRJE PUBLIKE PËR GRUPIN DYTË TË PRAKTIKANTËVE NË KOMUNËB E SHTËRPCËS  Pas zbatimit me sukses të raundit të parë të praktikave tremujore për të rinjtë e moshës 16 deri në 24...",
-   "url": "https://shterpce.rks-gov.net/news/thirrje-publike-per-grupin-dyte-te-praktikanteve-ne-komuneb-e-shterpces/",
-   "data": "2026-11-04"
   }
  ]
 }
