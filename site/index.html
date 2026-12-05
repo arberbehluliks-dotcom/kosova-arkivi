@@ -1765,7 +1765,7 @@ function drawKom() {
     return '<div class="card" style="--c:var(--' + v[0] + '-fill);--ct:var(--' + v[0] + ');--p:' + (p || 0) + '"><span class="donut"><b>' + (p === null ? "–" : p + "%") + '</b></span><span class="ct"><span class="cn"><button type="button" data-kgo="' + esc(k[0]) + '" aria-label="Hap gjithçka për komunën ' + esc(k[0]) + '" style="all:unset;cursor:pointer;color:var(--brand);text-decoration:underline;text-underline-offset:3px">' + esc(k[0]) + ' ›</button></span>' +
       '<span class="vp v-' + v[0] + '">' + v[1] + '</span>' +
       meter("Transparenca", Math.round(k[2])) + meter("Premtimet", pr) +
-      '<details class="kc-d"><summary>Më shumë</summary>' +
+      '<details class="kc-d"><summary>Më shumë</summary>' + komChain(k[0]) +
       '<span class="kmeta">' + (p === null ? "Nuk raportoi të dhëna për vlerësimin e performancës" : "Performanca: " + k[1] + " nga 98 pikë (MAPL)") + '</span>' +
       '<span class="kmeta">Transparenca buxhetore: ' + tr + ' nga 100</span>' +
       (k[4] ? '<span class="kmeta">' + esc(k[4]) + '</span>' : '') +
