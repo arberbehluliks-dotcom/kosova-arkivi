@@ -3971,7 +3971,7 @@ var CHAIN = [
 function chainScore(c) { return 1 + (c.pl != null ? 1 : 0) + (c.sp != null ? 1 : 0) + (c.rs ? 1 : 0); }
 function chainOf(code) { return CHAIN.filter(function (c) { return c.code === code; })[0] || null; }
 function mln(v) { return "€" + (v < 10 ? v.toFixed(2).replace(/\.?0+$/, "") : String(Math.round(v * 10) / 10)) + " mln"; }
-function vzCls(rs) { return !rs || rs === "Pa të dhëna" ? "no" : /^(Realizuar|Arritur)/.test(rs) ? "ok" : /Vonuar|Me mangësi/.test(rs) ? "bad" : "prog"; }
+function vzCls(rs) { return !rs || rs === "Pa të dhëna" ? "no" : /^(Realizuar|Arritur)/.test(rs) ? "ok" : /Vonuar|Me mangësi|Ngecur|Dështuar/.test(rs) ? "bad" : "prog"; }
 function chainCard(c) {
   var n = chainScore(c), sp = c.sp, pl = c.pl, cls = vzCls(c.rs ? c.rsT : null);
   var pct = sp != null && pl ? Math.round(sp / pl * 100) : null;
@@ -4665,7 +4665,7 @@ function chUniverse() {
   PKZH.forEach(function (r) {
     if (inCh[r[0]]) return; if (r[4] === "a" && !SHOWAUTO) return;
     var z = rzOf(r[0]), b = pkBudget(r[2]);
-    u.push({ k: "pk", t: r[1], code: r[0], sec: chSecOf(r[0]), pl: b.v || null, rs: z[0], rsT: z[1], bad: z[0] === "Vonuar" || z[0] === "Me mangësi", ok: z[0] === "Realizuar", auto: r[4] === "a" });
+    u.push({ k: "pk", t: r[1], code: r[0], sec: chSecOf(r[0]), pl: b.v || null, rs: z[0], rsT: z[1], bad: z[0] === "Vonuar" || z[0] === "Me mangësi" || z[0] === "Ngecur", ok: z[0] === "Realizuar", auto: r[4] === "a" });
   });
   return u;
 }
