@@ -30,3 +30,7 @@
 - Vetëm janar–shtator në faqe: Ferizaj, Mitrovicë e Jugut. Pa raport të gjetur: Gjilan, Lipjan, Fushë Kosovë, Vushtrri, Viti, Shtime, komunat e veriut dhe serbe.
 - Suharekë: tabela e gjetur vlen vetëm për një drejtori (shërbime publike), jo për gjithë komunën; nuk përdoret.
 - Shtim i radhës: motor/shto_kapitale.py (shton rreshtin në data/ dhe duhet ri-ngulitur te blloku /*@@KAP*/ në site/index.html).
+
+## Plane veprimi të komunave (5.12.2026)
+- data/komunat-plani-veprimit.json: 36 aktivitete të matshme nga 7 komuna (Hani i Elezit, Kamenicë, Lipjan, Pejë, Obiliq, Suharekë, Mitrovicë e Jugut). Mitrovica e Jugut vjen nga Buxheti komunal 2026–2028 (kapitale €7.71 mln).
+- Rezultati vihet vetëm kur raporti i vetë komunës e thotë. Mungojnë: Rahovec (plani 2026 nuk u hap, vetëm Word), Gjakovë (plan transparence, jo kapitale), Ferizaj (faqja e projekteve nuk u hap), Gjilan (pa plan pune 2026), Podujevë (Word) dhe komunat e tjera.
