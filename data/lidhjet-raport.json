@@ -1,5 +1,5 @@
 {
- "data": "2026-12-05",
+ "data": "2026-12-06",
  "kontrolluar": 409,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
@@ -63,20 +63,6 @@
    "ku": [
     "data/burimet.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": "TimeoutError",
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": "TimeoutError",
-   "ku": [
     "site/index.html"
    ]
   },
@@ -183,18 +169,6 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mbpzhr.json",
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf",
    "kodi": 403,
    "ku": [
@@ -285,17 +259,6 @@
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/burimet.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
    "kodi": 429,
    "ku": [
@@ -314,15 +277,6 @@
   {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
-   "ku": [
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/programet-partive.json"
-   ]
-  },
-  {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-   "kodi": 429,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
