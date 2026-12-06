@@ -3,51 +3,51 @@
  "prioritetet": [
   {
    "emoji": "🏥",
-   "situata": "Mesnatë. Dikush në familje ka nevojë urgjente për mjek. A je i sigurt se sistemi do të ndihmojë?",
+   "situata": "Është mesnatë dhe dikush në familje ka nevojë urgjente për mjek. A je i sigurt se do ta marrë ndihmën?",
    "fusha": "msh",
    "pergjigjet": [
     "Jo, kjo më frikëson",
-    "Mezi, por shpresoj",
+    "Jo plotësisht, por shpresoj",
     "Po, jam i qetë"
    ]
   },
   {
    "emoji": "🎓",
-   "situata": "Një fëmijë që e do nis shkollën nesër. A beson se do të mësojë sa duhet?",
+   "situata": "Një fëmijë që e do e nis shkollën nesër. A beson se do të mësojë sa duhet?",
    "fusha": "mashti",
    "pergjigjet": [
     "Më shqetëson shumë",
-    "Disi dyshoj",
+    "Kam dyshime",
     "Jam i sigurt"
    ]
   },
   {
    "emoji": "💼",
-   "situata": "Ditën 25 të muajit. A të mjafton paga ose pensioni deri në fund?",
+   "situata": "Është data 25 e muajit. A të mjafton paga ose pensioni deri në fund të muajit?",
    "fusha": "mfpt",
    "pergjigjet": [
     "Rrallë, jam në vështirësi",
-    "Për pak",
+    "Mezi",
     "Pothuajse gjithmonë"
    ]
   },
   {
    "emoji": "⚡",
-   "situata": "Dimër. Fiket drita për tre orë. Sa të prek kjo?",
+   "situata": "Është dimër dhe rryma ndërpritet për tri orë. Sa të prek kjo?",
    "fusha": "me",
    "pergjigjet": [
     "Shumë, më ndodh shpesh",
-    "Më prish punë",
+    "Më krijon telashe",
     "Pak ose aspak"
    ]
   },
   {
    "emoji": "🛣️",
-   "situata": "Rruga për në punë ose në shkollë: sa kohë ose nerva humb çdo ditë?",
+   "situata": "Rruga për në punë ose në shkollë: sa kohë dhe sa durim humb çdo ditë?",
    "fusha": "mmphi",
    "pergjigjet": [
     "Shumë, është e lodhshme",
-    "Ca",
+    "Disi",
     "Aspak"
    ]
   },
@@ -63,17 +63,17 @@
   },
   {
    "emoji": "⚖️",
-   "situata": "Të bëhet një padrejtësi. A beson se do ta gjesh drejtësinë shpejt?",
+   "situata": "Të bëhet një padrejtësi. A beson se drejtësia do të vihet në vend shpejt?",
    "fusha": "md",
    "pergjigjet": [
-    "Jo, as nuk do të provoja",
+    "Jo, as nuk do të përpiqesha",
     "Me vështirësi",
     "Po"
    ]
   },
   {
    "emoji": "🌾",
-   "situata": "Në treg: a të godet çmimi i ushqimit dhe a dëshiron më shumë prodhim vendas?",
+   "situata": "Në treg: a të rëndojnë çmimet e ushqimeve dhe a do të doje më shumë prodhim vendor?",
    "fusha": "mbpzhr",
    "pergjigjet": [
     "Po, shumë",
@@ -83,7 +83,7 @@
   },
   {
    "emoji": "🏘️",
-   "situata": "Problem në lagje (ujë, mbeturina, rrugë). A zgjidhet nga komuna?",
+   "situata": "Ka një problem në lagje (ujë, mbeturina, rrugë). A e zgjidh komuna?",
    "fusha": "mapl",
    "pergjigjet": [
     "Rrallë, kjo më shqetëson",
@@ -93,12 +93,12 @@
   },
   {
    "emoji": "🎭",
-   "situata": "Ku shkojnë të rinjtë të krijojnë, sportojnë ose argëtohen në vendin tënd?",
+   "situata": "Ku mund të merren të rinjtë me art, me sport ose me argëtim në vendin tënd?",
    "fusha": "mkrs",
    "pergjigjet": [
-    "Pothuajse nuk ka ku",
-    "Ca vende",
-    "Ka mjaft"
+    "Pothuajse askund",
+    "Në pak vende",
+    "Ka mjaft vende"
    ]
   }
  ],
