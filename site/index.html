@@ -989,6 +989,8 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" data-m="p30" aria-pressed="false">Qeveria e re</button>
       <button type="button" data-m="skzh" aria-pressed="false">Strategjia 2030</button>
       <button type="button" data-m="acc" aria-pressed="false">Raporti im</button>
+      <button type="button" data-m="friend" aria-pressed="false">Miku i platformës</button>
+      <button type="button" data-m="priv" aria-pressed="false">Privatësia</button>
       <button type="button" data-m="about" aria-pressed="false">Rreth faqes</button>
       <button type="button" data-m="sdg" aria-pressed="false">Jeta në Kosovë</button>
       <button type="button" data-m="prio" aria-pressed="false">Prioritetet e mia</button>
@@ -1023,6 +1025,8 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" class="tile" data-m="qual"><span class="ti" aria-hidden="true">🔍</span><h2>A mund t’u besoj të dhënave?</h2><div class="tl"><span id="t-qual">0</span> grupe të dhënash, me vitin dhe burimin.</div></button>
     </div>
     <button type="button" class="accpromo" data-m="acc"><span aria-hidden="true">📬</span><span><b>Merr raportin e detajuar</b><small>Me email, pa fjalëkalim. Zgjidh komunën dhe temat që të interesojnë.</small></span></button>
+    <button type="button" class="accpromo" data-m="friend"><span aria-hidden="true">🤝</span><span><b>Miku i platformës</b><small>Platforma është pa reklama dhe pa ndikim politik. Mbaje të pavarur.</small></span></button>
+    <p class="es" style="margin:8px 2px 0"><button type="button" class="linkbtn" data-m="priv">Privatësia</button></p>
     <h2 class="hm-h">Kosova sot: dhjetë gjëra që duhen parë</h2>
     <p class="hl">Prek një kartë për të kuptuar më shumë.</p>
     <div id="board"></div>
@@ -1316,6 +1320,54 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <div class="rkgrid" id="chpk"></div>
     <div class="row" style="margin:12px 0"><button type="button" class="scopebtn" id="chmore" hidden>Shfaq më shumë</button></div>
   </section>
+  <section id="privwrap" hidden>
+    <div class="pagehead"><h2>Privatësia</h2><p class="lead">Përmbledhje e shkurtër: platforma përdoret plotësisht pa llogari. Llogaria është vullnetare, vetëm për ata që duan raporte më të detajuara.</p></div>
+    <div class="accf" style="max-width:720px;gap:14px">
+      <h3 class="p30sec">Pa llogari</h3>
+      <p>Mund ta shohësh gjithë platformën pa dhënë asnjë të dhënë personale. Nuk kërkojmë emër, telefon ose vendndodhje.</p>
+      <h3 class="p30sec">Me llogari (vullnetare)</h3>
+      <ul class="p30pts">
+        <li><b>Çfarë ruajmë:</b> emailin tënd dhe zgjedhjet që bën: komunën, temat, nëse do raport tremujor ose njoftime, dhe kërkesën e lirë nëse e shkruan.</li>
+        <li><b>Pse:</b> vetëm për të të dërguar raportet që ke zgjedhur dhe për të shfaqur raportin e komunës sate.</li>
+        <li><b>Çfarë nuk bëjmë:</b> nuk e shesim emailin, nuk e japim për reklama dhe nuk të dërgojmë asgjë që nuk e ke zgjedhur.</li>
+        <li><b>Mbrojtja:</b> secili sheh vetëm të dhënat e veta. Hyrja bëhet me kod të përkohshëm që vjen në email, pa fjalëkalim.</li>
+        <li><b>Kush e përpunon:</b> të dhënat ruhen te ofruesi i bazës së të dhënave (Supabase). Emailet do t'i dërgojë një shërbim dërgimi, që do ta shënojmë këtu kur të zgjidhet.</li>
+        <li><b>Pëlqimi:</b> e jep vetë kur krijon llogarinë dhe mund ta tërheqësh kurdo.</li>
+      </ul>
+      <h3 class="p30sec">Të drejtat e tua</h3>
+      <ul class="p30pts">
+        <li><b>Fshirje:</b> te «Raporti im», butoni «Fshij llogarinë dhe të dhënat» i heq përgjithmonë emailin dhe zgjedhjet tua.</li>
+        <li><b>Korrigjim dhe kopje:</b> zgjedhjet i ndryshon vetë në çdo kohë. Për kopje të të dhënave, na shkruaj te kontakti më poshtë.</li>
+        <li><b>Ankesë:</b> ke të drejtë t'i drejtohesh Agjencisë së Informimit dhe Privatësisë të Kosovës, sipas Ligjit nr. 06/L-082 për Mbrojtjen e të Dhënave Personale.</li>
+        <li><b>Në rast shkeljeje:</b> sipas ligjit, e njoftojmë Agjencinë brenda 72 orëve, dhe ty pa vonesë nëse rreziku është i lartë.</li>
+      </ul>
+      <h3 class="p30sec">Statistikat anonime</h3>
+      <p>Përgjigjet e pyetësorit dhe numrat e klikimeve ruhen pa emër, pa IP dhe pa lidhje me ty. Nuk lidhen me llogarinë.</p>
+      <h3 class="p30sec">Dhurimet</h3>
+      <p>Pagesat i përpunon ofruesi i pagesës. Platforma nuk i sheh dhe nuk i ruan të dhënat e kartës.</p>
+      <h3 class="p30sec">Kontakti</h3>
+      <p id="privk">Kontakti zyrtar për privatësinë publikohet para nisjes së platformës.</p>
+    </div>
+  </section>
+
+  <section id="friendwrap" hidden>
+    <div class="pagehead"><h2>Miku i platformës</h2><p class="lead">Monitori i Planit është pa reklama dhe pa lidhje me parti ose institucione. Ti e mban të pavarur.</p></div>
+    <div class="accf" style="max-width:720px;gap:14px">
+      <h3 class="p30sec">Për çfarë shërben mbështetja</h3>
+      <ul class="p30pts">
+        <li>Mbajtja e platformës dhe dërgimi i raporteve me email.</li>
+        <li>Kontrolli i çdo shifre te dokumenti origjinal dhe te burimet ndërkombëtare.</li>
+        <li>Leximi dhe arkivimi i dokumenteve zyrtare të Qeverisë dhe komunave.</li>
+      </ul>
+      <h3 class="p30sec">Pavarësia</h3>
+      <ul class="p30pts">
+        <li>Dhurimi nuk të jep ndikim mbi çfarë shfaqet ose si vlerësohet.</li>
+        <li>Nuk pranojmë dhurime nga parti politike, ministri ose institucione që monitorohen.</li>
+      </ul>
+      <div id="frdon"></div>
+    </div>
+  </section>
+
   <section id="accwrap" hidden>
     <div class="pagehead"><h2>Raporti im</h2><p class="lead">Krijo një llogari vetëm me email dhe merr raportin e detajuar për komunën dhe temat që të interesojnë.</p></div>
     <div id="accbody"></div>
@@ -3134,6 +3186,9 @@ function render() {
   $("p30wrap").hidden = searching || M !== "p30";
   $("skzhwrap").hidden = searching || M !== "skzh";
   $("accwrap").hidden = searching || M !== "acc";
+  $("privwrap").hidden = searching || M !== "priv";
+  $("friendwrap").hidden = searching || M !== "friend";
+  if (M === "friend" && !searching) drawFriend();
   if (M === "acc" && !searching) drawAcc();
   $("chainwrap").hidden = searching || M !== "chain";
   $("mapwrap").hidden = searching || M !== "map";
@@ -5223,7 +5278,7 @@ function drawAcc() {
     if (ACC.st === "code") {
       b.innerHTML = m + '<form class="accf" id="accf2"><p>Të dërguam një kod në <b>' + esc(ACC.em) + '</b>. Shkruaje këtu (kontrollo edhe dosjen «Spam»).</p><label>Kodi nga emaili<input type="text" id="acccode" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required></label><button class="pri" type="submit">Hyr</button><button class="sec" type="button" id="accback">Ndrysho emailin</button></form>';
     } else {
-      b.innerHTML = m + '<form class="accf" id="accf1"><label>Emaili yt<input type="email" id="accmail" autocomplete="email" required placeholder="emri@shembull.com"></label><label class="chk"><input type="checkbox" id="accok" required><span>Pranoj që emaili im të përdoret vetëm për raportet që zgjedh. Nuk ruhet asgjë tjetër për mua. Mund ta fshij llogarinë në çdo kohë.</span></label><button class="pri" type="submit">Më dërgo kodin e hyrjes</button><p class="es">Pa fjalëkalim: çdo herë hyn me një kod të ri që të vjen në email.</p></form>';
+      b.innerHTML = m + '<form class="accf" id="accf1"><label>Emaili yt<input type="email" id="accmail" autocomplete="email" required placeholder="emri@shembull.com"></label><label class="chk"><input type="checkbox" id="accok" required><span>Pranoj që emaili im të përdoret vetëm për raportet që zgjedh. Nuk ruhet asgjë tjetër për mua. Mund ta fshij llogarinë në çdo kohë. <button type=\"button\" class=\"linkbtn\" data-m=\"priv\">Privatësia</button></span></label><button class="pri" type="submit">Më dërgo kodin e hyrjes</button><p class="es">Pa fjalëkalim: çdo herë hyn me një kod të ri që të vjen në email.</p></form>';
     }
     return;
   }
@@ -5280,6 +5335,12 @@ document.addEventListener("click", function (e) {
   }
 });
 accLoad();
+var MPD = window.MPDONATE || { url: "" };
+function drawFriend() {
+  var el = $("frdon"); if (!el) return;
+  var ok = /^https:\/\//.test(MPD.url || "");
+  el.innerHTML = ok ? '<a class="accpromo" style="text-decoration:none" href="' + esc(MPD.url) + '" target="_blank" rel="noopener"><span aria-hidden="true">🤝</span><span><b>Bëhu mik i platformës</b><small>Hapet te ofruesi i pagesës. Platforma nuk ruan të dhënat e kartës.</small></span></a>' : '<p class="accmsg">Dhurimet hapen së shpejti. Nëse do të njoftohesh kur të hapen, krijo <button type="button" class="linkbtn" data-m="acc">një llogari vullnetare</button>.</p>';
+}
 var SKGN = {1:"Ekonomi digjitale, qarkore dhe konkurruese",2:"Infrastrukturë e cilësisë së lartë, e qëndrueshme dhe e integruar",3:"Mjedis i pastër dhe shfrytëzim më i mirë i burimeve natyrore",4:"Arsim i qasshëm dhe cilësor",5:"Punësim i lartë, i denjë dhe gjithëpërfshirës",6:"Shëndet dhe mirëqenie e përmirësuar",7:"Kulturë krijuese dhe shoqëri aktive",8:"Gatishmëri e lartë për paqe dhe siguri",9:"Drejtësi efektive",10:"Qeveri efektive dhe llogaridhënëse",11:"Forcimi i subjektivitetit ndërkombëtar"};
 function drawSkzhPk() {
   var G = {}; SKP.forEach(function (x) { var g = G[x.g] = G[x.g] || {}; (g[x.m] = g[x.m] || { t: x.mt, a: [] }).a.push(x); });
@@ -5298,7 +5359,9 @@ function drawSkzh() {
   var gs = {}; SKP.forEach(function (x) { gs[x.g] = 1; });
   $("skzhsum").innerHTML = '<div class="skz"><div><b>' + SKP.length + '</b><span>aktivitete të PKZH 2025–2027</span></div><div><b>' + Object.keys(gs).length + ' nga 11</b><span>objektiva të përfshirë</span></div><div><b>' + P30TG.length + '</b><span>synime të matshme 2030</span></div></div><p class="es">Realizimi i aktiviteteve nuk është vlerësuar ende: vlerësohet vetëm me dëshmi të pavarura.</p>';
   $("skzhtg").innerHTML = P30TG.map(p30Tg).join("");
-  IDX.push({ t: "acc", title: "Raporti im: llogari me email", ctx: "Merr raportin e detajuar për komunën dhe temat e tua, pa fjalëkalim", kw: "llogari regjistrim email raport njoftim abonim user" });
+  IDX.push({ t: "friend", title: "Miku i platformës", ctx: "Mbështet platformën e pavarur me dhurim", kw: "dhurim donacion mbështetje miku platforma" });
+IDX.push({ t: "priv", title: "Privatësia", ctx: "Çfarë të dhënash ruhen dhe të drejtat e tua", kw: "privatësia të dhëna personale email fshirje gdpr" });
+IDX.push({ t: "acc", title: "Raporti im: llogari me email", ctx: "Merr raportin e detajuar për komunën dhe temat e tua, pa fjalëkalim", kw: "llogari regjistrim email raport njoftim abonim user" });
 IDX.push({ t: "skzh", title: "Strategjia Kombëtare për Zhvillim 2030", ctx: "Synimet 2030 dhe aktivitetet e PKZH 2025–2027", kw: "strategjia kombëtare zhvillim 2030 skzh plani synime aktivitete" });
 }
 drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawSkzhPk(); drawMap(); if (accHash()) { ACC.msg = "U hyre me sukses."; MODE = "acc"; } drawZot(); drawQual(); drawAud();
@@ -5409,7 +5472,7 @@ calc();
 <div id="menupanel" role="dialog" aria-modal="true" aria-label="Menyja" hidden><div class="mbox"><button type="button" class="mclose" id="menuclose">Mbylle ✕</button><div id="menulist"></div></div></div>
 <script>
 (function () {
-  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "bux", "pas", "eu", "rank"]], ["Për ty", ["acc", "prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
+  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "bux", "pas", "eu", "rank"]], ["Për ty", ["acc", "prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about", "friend", "priv"]]];
   var btn = document.getElementById("menubtn"), panel = document.getElementById("menupanel"), list = document.getElementById("menulist");
   if (!btn || !panel || !list) return;
   function build() {
