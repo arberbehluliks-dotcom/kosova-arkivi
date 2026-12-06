@@ -22,6 +22,8 @@
 #arkwrap .ark-a{margin-top:6px;display:flex;gap:12px;flex-wrap:wrap}
 .accpromo{display:flex;gap:12px;align-items:center;width:100%;margin:10px 0 0;padding:14px 16px;border-radius:16px;border:1px solid var(--line,#2c3a6b);background:var(--card,#16224a);color:inherit;font:inherit;text-align:left;cursor:pointer}.accpromo b{display:block;font-size:16px}.accpromo small{display:block;color:var(--muted);margin-top:2px}.accpromo>span:first-child{font-size:26px}
 .accf{display:grid;gap:12px;max-width:560px}.accf label{display:grid;gap:4px;font-weight:600}.accf input[type=email],.accf input[type=text],.accf select,.accf textarea{font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line,#2c3a6b);background:var(--bg,#0f1733);color:inherit;width:100%;box-sizing:border-box}.accf .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.accf .chk input{margin-top:3px;width:20px;height:20px;flex:none}.accf .tg{display:grid;gap:8px}.accf button.pri{padding:13px 16px;border-radius:12px;border:0;background:var(--accent,#7c9cff);color:#0b1230;font:inherit;font-weight:700;cursor:pointer}.accf button.sec{padding:11px 14px;border-radius:12px;border:1px solid var(--line,#2c3a6b);background:transparent;color:inherit;font:inherit;cursor:pointer}.accmsg{padding:10px 12px;border-radius:12px;background:var(--card,#16224a)}
+.komlk{cursor:pointer;color:var(--brand);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.komlk:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:3px}
 </style></head><body>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikona/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="ikona/ikona-192.png"><meta name="theme-color" content="#2447a6">
 <title>Monitori i Planit</title>
@@ -4616,6 +4618,23 @@ function drawHomeMap() {
   t.push("Transparenca: " + (k ? k[2] + "%" : "nuk kemi të dhëna") + ".");
   el.innerHTML = '<b>' + esc(HMS) + '</b>' + t.map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("") + '<button type="button" class="kb-go" data-hmgo="' + esc(HMS) + '">Shih të gjitha për ' + esc(HMS) + ' →</button>';
 }
+/* Emrat e komunave kudo në faqe lidhen me panelin e plotë të komunës */
+var KOMLK = null, KOMLKT = 0;
+function komLink() {
+  if (!KOMLK) { KOMLK = {}; KOM.forEach(function (k) { KOMLK[k[0]] = 1; }); }
+  var els = document.querySelectorAll("b,strong,h3,h4,td,th,summary b,.kdr b,.kchip b,li>b,span.cn,.mk b");
+  for (var i = 0; i < els.length; i++) {
+    var el = els[i];
+    if (el.hasAttribute("data-kgo") || el.closest("[data-kgo],#mpanel > h3,select,button,a") || el.children.length > 1) continue;
+    var t = (el.textContent || "").replace(/\s*[›→]\s*$/, "").trim();
+    if (!KOMLK[t]) continue;
+    el.setAttribute("data-kgo", t); el.setAttribute("role", "link"); el.setAttribute("tabindex", "0"); el.classList.add("komlk");
+    el.setAttribute("aria-label", "Hap gjithçka për komunën " + t);
+  }
+}
+document.addEventListener("keydown", function (e) { if ((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("komlk")) { e.preventDefault(); e.target.click(); } });
+new MutationObserver(function () { clearTimeout(KOMLKT); KOMLKT = setTimeout(komLink, 120); }).observe(document.body, { childList: true, subtree: true });
+setTimeout(komLink, 300);
 document.addEventListener("click", function (e) {
   var g = e.target.closest && e.target.closest("[data-kgo]");
   if (!g) return;
@@ -4955,6 +4974,30 @@ function komChain(n) {
     : '<li class="no"><span class="vz-ic" aria-hidden="true">🏁</span><div class="vz-st"><span class="k">Rezultati</span><b>Pa të dhëna</b><small>Nuk ka burim publik për sa projekte u përfunduan ose u vonuan.</small></div></li>';
   return '<div class="chn vzc"><span class="cc">Investimet kapitale 2025</span><ol class="vz-steps"><li class="on"><span class="vz-ic" aria-hidden="true">📌</span><div class="vz-st"><span class="k">Premtimi</span>' + pr + '</div></li>' + money + res + '</ol></div>';
 }
+function komDocs(n) {
+  var h = "", dk = (KOMDOK.komunat || []).filter(function (x) { return x.komuna === n; })[0];
+  var LB = { dok: "Dokument", faqe: "Faqe me dokumente", pjes: "Pjesërisht", fin: "Vetëm financiar" };
+  var chip = function (lab, x) { if (!x || x.lloji === "-") return '<li><span>' + lab + '</span><b class="kdc kd0">Nuk u gjet</b></li>'; return '<li><span>' + lab + '</span>' + (x.url ? '<a class="kdc kd' + (x.lloji === "dok" ? 1 : 2) + '" href="' + esc(x.url) + '" target="_blank" rel="noopener">' + LB[x.lloji] + ' →</a>' : '<b class="kdc kd2">' + LB[x.lloji] + '</b>') + '</li>'; };
+  if (dk) h += mapRow("", "Dokumentet e komunës", '<ul class="p30pts">' + chip("Plani i punës 2026", dk.plani) + chip("Raporti i realizimit", dk.raporti) + chip("Plani zhvillimor (PZhK)", dk.pzhk) + '</ul>');
+  var pl = KOMPL.filter(function (r) { return r[0] === n; });
+  if (pl.length) h += mapRow("", "Plane pune 2026", '<ul class="p30pts">' + pl.map(function (r) { return '<li><a href="' + esc(r[3]) + '" target="_blank" rel="noopener">' + esc(r[2]) + '</a></li>'; }).join("") + '</ul>');
+  var ak = (KPV.rreshtat || []).filter(function (x) { return x.k === n; });
+  if (ak.length) {
+    var pt = ak.reduce(function (a, x) { return a + (x.pl || 0); }, 0);
+    h += mapRow("", "Premtimet e planit 2026", '<b>' + ak.length + (ak.length === 1 ? ' aktivitet' : ' aktivitete') + '</b>' + (pt ? ' me buxhet të planifikuar €' + Math.round(pt).toLocaleString("sq") : '') + '<ul class="p30pts">' + ak.slice(0, 6).map(function (x) { return '<li>' + esc(x.t) + ' <small>(' + esc(x.rs) + ')</small></li>'; }).join("") + (ak.length > 6 ? '<li><small>Edhe ' + (ak.length - 6) + ' të tjera te fusha "Plani i veprimit"</small></li>' : '') + '</ul>');
+  }
+  var km = KOMMEAS.filter(function (x) { return x.n === n; })[0];
+  if (km) h += mapRow("", "Plani i kryetarit dhe zbatimi", '<a href="' + esc(km.u) + '" target="_blank" rel="noopener">' + esc(km.t) + '</a> · ' + km.it.length + ' projekte të matura');
+  var pg = KOMPROG.filter(function (r) { return r[0] === n; })[0], pu = KOMPROGU.filter(function (r) { return r[0] === n; })[0];
+  if (pg) h += mapRow("", "Programi qeverisës", '<a href="' + esc(pg[3]) + '" target="_blank" rel="noopener">' + esc(pg[1]) + '</a><br><small>' + esc(pg[2]) + '</small>');
+  else if (pu) h += mapRow("", "Programi qeverisës", '<a href="' + esc(pu[2]) + '" target="_blank" rel="noopener">' + esc(pu[1]) + '</a> <small>(skedar Word, ende i palexuar)</small>');
+  else h += mapRow("no", "Programi qeverisës", "Nuk gjetëm program qeverisës 2025-2029 të publikuar.");
+  if (KOMPR[n]) h += mapRow("", "Premtimet e kryetarit (GAP)", '<b>' + KOMPR[n][0] + ' nga ' + KOMPR[n][1] + '</b> të përmbushura plotësisht.');
+  else if (KOMPROM[n] != null) h += mapRow("", "Premtimet e kryetarit", '<b>' + KOMPROM[n] + '%</b> të përmbushura.');
+  h += mapRow("", "Raporti i Agjendës Evropiane 2024", KOMEU.indexOf(n) >= 0 ? "Nuk raportoi" : "Raportoi");
+  if (KOMWEB[n]) h += mapRow("", "Faqja zyrtare", '<a href="https://' + KOMWEB[n] + '.rks-gov.net/" target="_blank" rel="noopener">' + KOMWEB[n] + '.rks-gov.net →</a>');
+  return h;
+}
 function drawMapPanel() {
   var n = MAPSEL, el = $("mpanel");
   if (!n) { el.innerHTML = '<div class="notebox"><b>Prek një komunë</b> në hartë ose në listën më poshtë për të parë të gjitha të dhënat e saj.</div>' +
@@ -4973,6 +5016,7 @@ function drawMapPanel() {
     r += mapRow(mapC("inf", n), "Planifikimi, transporti dhe mjedisi (MAPL, viti 2023)", out ? "Komuna nuk ishte pjesë e matjes." : '<b>' + m[0] + ' pikë</b>. Nuk ka tregues të ndarë për mbeturina, ujë ose rrugë për komunë. <a href="' + esc(U.mpg) + '" target="_blank" rel="noopener">MAPL, Granti i performancës</a>');
   }
   r += '<div class="notebox"><b>Mbeturinat, uji, kanalizimi:</b> burimet zyrtare i japin këto vetëm si mesatare kombëtare (2025): kanalizim 36.84%, ujësjellës 29.82% realizim i investimeve, tarifa e mbeturinave 64.26% e mbledhur (MAPL).</div>';
+  r += komDocs(n);
   r += '<button type="button" data-kom="' + esc(n) + '" style="font:inherit;font-weight:700;font-size:14.5px;padding:13px 14px;border-radius:12px;border:0;background:var(--brand);color:#fff;cursor:pointer;text-align:left">Shiko kartën e plotë të komunës →</button>';
   el.innerHTML = '<h3>' + esc(n) + '</h3>' + komChain(n) + r;
 }
