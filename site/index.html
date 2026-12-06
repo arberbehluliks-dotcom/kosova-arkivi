@@ -1318,9 +1318,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <h3 class="p30sec">Synimet për 2030 dhe ku jemi sot</h3>
     <p class="lead" style="margin:0 0 10px">Shiriti tregon sa e arritur është shifra e premtuar.</p>
     <div class="rkgrid" id="skzhtg"></div>
-    <h3 class="p30sec">Aktivitetet sipas ministrisë</h3>
-    <p class="lead" style="margin:0 0 10px">Këto janë aktivitetet e Planit Strategjik dhe Operacional të Qeverisë 2021–2025 (PSO). Nuk janë aktivitetet e Planit Kombëtar për Zhvillim (PKZH) 2025–2027, që zbaton drejtpërdrejt SKZH 2030; ato po i shtojmë pasi t'i verifikojmë me dokumentin zyrtar.</p>
-    <div id="skzhmin"></div>
+    <div class="notebox"><b>Dy plane të ndara.</b> Këtu shihen vetëm aktivitetet që zbatojnë SKZH 2030 (PKZH 2025–2027). Aktivitetet e planit të mëparshëm (PSO 2021–2025) janë te «Ku shkoi paraja».<br><button type="button" class="scopebtn" id="skzhpso">Shiko planin 2021–2025 →</button></div>
     <h3 class="p30sec">Plani Kombëtar për Zhvillim 2025–2027 (zbatimi i SKZH 2030)</h3>
     <p class="lead" style="margin:0 0 10px">Aktivitetet e këtij plani zbatojnë drejtpërdrejt SKZH 2030. Shfaqen siç i përcakton dokumenti: aktiviteti dhe institucioni përgjegjës. Realizimi vlerësohet vetëm me dëshmi të pavarura; deri atëherë mbetet «pa të dhëna».</p>
     <div id="skzhpk"></div>
@@ -5180,13 +5178,14 @@ $("backbtn").addEventListener("click", function () {
   if (history.state && history.state.app) { history.back(); } else { goMode("home"); }
 });
 readHash();
+var SKGN = {1:"Ekonomi digjitale, qarkore dhe konkurruese",2:"Infrastrukturë e cilësisë së lartë, e qëndrueshme dhe e integruar",3:"Mjedis i pastër dhe shfrytëzim më i mirë i burimeve natyrore",4:"Arsim i qasshëm dhe cilësor",5:"Punësim i lartë, i denjë dhe gjithëpërfshirës",6:"Shëndet dhe mirëqenie e përmirësuar",7:"Kulturë krijuese dhe shoqëri aktive",8:"Gatishmëri e lartë për paqe dhe siguri",9:"Drejtësi efektive",10:"Qeveri efektive dhe llogaridhënëse",11:"Forcimi i subjektivitetit ndërkombëtar"};
 function drawSkzhPk() {
   var G = {}; SKP.forEach(function (x) { var g = G[x.g] = G[x.g] || {}; (g[x.m] = g[x.m] || { t: x.mt, a: [] }).a.push(x); });
   var ks = Object.keys(G).sort(function (a, b) { return a - b; });
   $("skzhpk").innerHTML = '<p class="es">Deri tani janë përfshirë ' + SKP.length + ' aktivitete nga ' + ks.length + ' objektiva të planit. Objektivat e tjerë shtohen vetëm pasi t\u2019i verifikojmë me dokumentin zyrtar, që të mos shfaqet asnjë shifër e pasaktë.</p>' + ks.map(function (g) {
     var n = 0, ms = Object.keys(G[g]).sort(function (a, b) { var p = a.split("."), q = b.split("."); return p[1] - q[1] || p[2] - q[2]; });
     ms.forEach(function (m) { n += G[g][m].a.length; });
-    return '<details class="rk-d"><summary>Objektivi ' + g + ' · ' + n + ' aktivitete</summary>' + ms.map(function (m) {
+    return '<details class="rk-d"><summary>' + g + '. ' + esc(SKGN[g] || "") + ' · ' + n + ' aktivitete</summary>' + ms.map(function (m) {
       return '<div class="skm"><div class="skmh"><b>' + esc(m) + ' · ' + esc(G[g][m].t) + '</b></div><ul class="p30pts">' + G[g][m].a.map(function (x) {
         return '<li>' + esc(x.t) + (x.i ? ' <small>(' + esc(x.i) + ')</small>' : '') + ' · <small>Pa të dhëna për realizimin</small></li>';
       }).join("") + '</ul></div>';
@@ -5194,24 +5193,12 @@ function drawSkzhPk() {
   }).join("");
 }
 function drawSkzh() {
-  var cnt = { ok: 0, prog: 0, bad: 0, no: 0 };
-  P30TG.forEach(function (g) { cnt[g.c === "ok" ? "ok" : g.c === "bad" ? "bad" : g.c === "prog" ? "prog" : "no"]++; });
-  var by = {}; PKZH.forEach(function (a) { var sc = chSecOf(a[0]); (by[sc] = by[sc] || { n: 0, ok: 0, prog: 0, bad: 0, ev: 0 }).n++; });
-  Object.keys(RZ).forEach(function (k) { var sc = chSecOf(k), b = by[sc]; var c = vzCls(RZ[k][0]); if (!b || c === "no") return; b.ev++; b[c]++; });
-  var tot = PKZH.length, ev = 0; Object.keys(by).forEach(function (k) { ev += by[k].ev; });
-  var pct = Math.round(ev / tot * 100);
-  $("skzhsum").innerHTML = '<div class="skz"><div><b>' + tot + '</b><span>aktivitete në plan</span></div><div><b>' + ev + '</b><span>të vlerësuara me dëshmi</span></div><div><b>' + P30TG.length + '</b><span>synime të matshme 2030</span></div></div>' +
-    '<div class="vz-mb" role="img" aria-label="' + pct + '% e aktiviteteve janë vlerësuar"><i class="vz-ok" style="width:' + Math.max(pct, 2) + '%"></i></div><p class="es">Vlerësimi ka mbuluar ' + pct + '% të aktiviteteve; pjesa tjetër është «pa të dhëna», jo «e pa realizuar». Synimet 2030: ' + cnt.ok + ' të arritura, ' + cnt.prog + ' në proces, ' + cnt.bad + ' larg ose pa progres, ' + cnt.no + ' pa të dhëna.</p>';
+  var gs = {}; SKP.forEach(function (x) { gs[x.g] = 1; });
+  $("skzhsum").innerHTML = '<div class="skz"><div><b>' + SKP.length + '</b><span>aktivitete të PKZH 2025–2027</span></div><div><b>' + Object.keys(gs).length + ' nga 11</b><span>objektiva të përfshirë</span></div><div><b>' + P30TG.length + '</b><span>synime të matshme 2030</span></div></div><p class="es">Realizimi i aktiviteteve nuk është vlerësuar ende: vlerësohet vetëm me dëshmi të pavarura.</p>';
   $("skzhtg").innerHTML = P30TG.map(p30Tg).join("");
-  $("skzhmin").innerHTML = Object.keys(by).sort(function (a, b) { return by[b].n - by[a].n; }).map(function (k) {
-    var b = by[k], nm = MINNAME[k] || k, w = function (v) { return Math.round(v / b.n * 100); };
-    return '<div class="skm"><div class="skmh"><b>' + esc(nm) + '</b><small>' + b.n + ' aktivitete · ' + b.ev + ' të vlerësuara</small></div>' +
-      '<div class="vz-bar2" role="img" aria-label="' + b.ok + ' të realizuara, ' + b.prog + ' në proces, ' + b.bad + ' me vonesë ose mangësi, ' + (b.n - b.ev) + ' pa vlerësim"><i class="vz-ok" style="width:' + w(b.ok) + '%"></i><i class="vz-prog" style="width:' + w(b.prog) + '%"></i><i class="vz-bad" style="width:' + w(b.bad) + '%"></i></div>' +
-      '<button type="button" class="scopebtn" data-skm="' + esc(k) + '">Shiko aktivitetet →</button></div>';
-  }).join("");
   IDX.push({ t: "skzh", title: "Strategjia Kombëtare për Zhvillim 2030", ctx: "Synimet 2030 dhe aktivitetet e planit të veprimit, me gjendjen e realizimit", kw: "strategjia kombëtare zhvillim 2030 skzh plani synime aktivitete" });
 }
-$("skzhwrap").addEventListener("click", function (e) { var b = e.target.closest("[data-skm]"); if (!b) return; CHST.sec = b.getAttribute("data-skm"); CHST.n = 30; drawChain(); $("chsec").value = CHST.sec; goMode("chain"); });
+$("skzhpso").addEventListener("click", function () { goMode("chain"); });
 drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawSkzhPk(); drawMap(); drawZot(); drawQual(); drawAud();
 IDX.forEach(function (r) { r.h = norm(r.title + " " + r.ctx + " " + (r.pill ? r.pill.l : "") + " " + (r.kw || "") + " " + TYPE[r.t]); });
 render();
