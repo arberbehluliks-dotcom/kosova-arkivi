@@ -75,3 +75,31 @@ grant execute on function inc_prio(jsonb), inc_km(jsonb), get_prio(text), get_km
 -- Dërgohen VETËM kur qytetari shtyp "Ndihmo platformën" në fund të pyetësorit. Pa IP, pa identifikues, pa orë: vetëm muaji.
 -- add_set(t, p): pranon vetëm çelësat/përgjigjet ekzistuese të pr_counts/km_counts; fshin paketat më të vjetra se 12 muaj.
 -- get_sets(kk): vetëm me çelësin e administratorit; site/admin.html i shkarkon si CSV.
+
+-- Llogaritë me email (2026-12): abonentët për raportin e detajuar. RLS: secili sheh vetëm rreshtin e vet.
+create table if not exists public.abonentet (
+  uid uuid primary key references auth.users(id) on delete cascade,
+  email text not null default (auth.jwt() ->> 'email'),
+  komuna text check (komuna is null or length(komuna) <= 40),
+  temat text[] not null default '{}' check (cardinality(temat) <= 12),
+  tremujor boolean not null default true,
+  njoftime boolean not null default false,
+  kerkesa text check (kerkesa is null or length(kerkesa) <= 500),
+  krijuar timestamptz not null default now(),
+  perditesuar timestamptz not null default now()
+);
+alter table public.abonentet enable row level security;
+create policy abonentet_lexo on public.abonentet for select to authenticated using ((select auth.uid()) = uid);
+create policy abonentet_shto on public.abonentet for insert to authenticated with check ((select auth.uid()) = uid);
+create policy abonentet_ndrysho on public.abonentet for update to authenticated using ((select auth.uid()) = uid) with check ((select auth.uid()) = uid);
+create policy abonentet_fshi on public.abonentet for delete to authenticated using ((select auth.uid()) = uid);
+revoke all on public.abonentet from anon;
+create or replace function public.fshi_llogarine() returns void language sql security definer set search_path = '' as $$
+  delete from auth.users where id = (select auth.uid());
+$$;
+revoke all on function public.fshi_llogarine() from public, anon;
+grant execute on function public.fshi_llogarine() to authenticated;
+create or replace function public.abonentet_email() returns trigger language plpgsql set search_path = '' as $$
+begin new.email := auth.jwt() ->> 'email'; new.uid := (select auth.uid()); new.perditesuar := now(); return new; end $$;
+create trigger abonentet_email_trg before insert or update on public.abonentet for each row execute function public.abonentet_email();
+revoke all on function public.abonentet_email() from public, anon, authenticated;

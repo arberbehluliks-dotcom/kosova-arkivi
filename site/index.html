@@ -20,6 +20,8 @@
 #arkwrap .ark-b{display:inline-block;font-size:.75em;font-weight:700;padding:2px 7px;border-radius:99px;margin-right:6px;border:1px solid currentColor}
 #arkwrap .ark-b.ok{color:#1a7f37}#arkwrap .ark-b.no{color:#b3261e}#arkwrap .ark-b.rd{color:#0b57d0}
 #arkwrap .ark-a{margin-top:6px;display:flex;gap:12px;flex-wrap:wrap}
+.accpromo{display:flex;gap:12px;align-items:center;width:100%;margin:10px 0 0;padding:14px 16px;border-radius:16px;border:1px solid var(--line,#2c3a6b);background:var(--card,#16224a);color:inherit;font:inherit;text-align:left;cursor:pointer}.accpromo b{display:block;font-size:16px}.accpromo small{display:block;color:var(--muted);margin-top:2px}.accpromo>span:first-child{font-size:26px}
+.accf{display:grid;gap:12px;max-width:560px}.accf label{display:grid;gap:4px;font-weight:600}.accf input[type=email],.accf input[type=text],.accf select,.accf textarea{font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line,#2c3a6b);background:var(--bg,#0f1733);color:inherit;width:100%;box-sizing:border-box}.accf .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.accf .chk input{margin-top:3px;width:20px;height:20px;flex:none}.accf .tg{display:grid;gap:8px}.accf button.pri{padding:13px 16px;border-radius:12px;border:0;background:var(--accent,#7c9cff);color:#0b1230;font:inherit;font-weight:700;cursor:pointer}.accf button.sec{padding:11px 14px;border-radius:12px;border:1px solid var(--line,#2c3a6b);background:transparent;color:inherit;font:inherit;cursor:pointer}.accmsg{padding:10px 12px;border-radius:12px;background:var(--card,#16224a)}
 </style></head><body>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikona/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="ikona/ikona-192.png"><meta name="theme-color" content="#2447a6">
 <title>Monitori i Planit</title>
@@ -986,6 +988,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" data-m="chain" aria-pressed="false">Ku shkoi paraja</button>
       <button type="button" data-m="p30" aria-pressed="false">Qeveria e re</button>
       <button type="button" data-m="skzh" aria-pressed="false">Strategjia 2030</button>
+      <button type="button" data-m="acc" aria-pressed="false">Raporti im</button>
       <button type="button" data-m="about" aria-pressed="false">Rreth faqes</button>
       <button type="button" data-m="sdg" aria-pressed="false">Jeta në Kosovë</button>
       <button type="button" data-m="prio" aria-pressed="false">Prioritetet e mia</button>
@@ -1019,6 +1022,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" class="tile" data-m="krah"><span class="ti" aria-hidden="true">⚖️</span><h2>Çfarë thonë partitë?</h2><div class="tl">18 çështje, pozicionet krah për krah. Pa pikë.</div></button>
       <button type="button" class="tile" data-m="qual"><span class="ti" aria-hidden="true">🔍</span><h2>A mund t’u besoj të dhënave?</h2><div class="tl"><span id="t-qual">0</span> grupe të dhënash, me vitin dhe burimin.</div></button>
     </div>
+    <button type="button" class="accpromo" data-m="acc"><span aria-hidden="true">📬</span><span><b>Merr raportin e detajuar</b><small>Me email, pa fjalëkalim. Zgjidh komunën dhe temat që të interesojnë.</small></span></button>
     <h2 class="hm-h">Kosova sot: dhjetë gjëra që duhen parë</h2>
     <p class="hl">Prek një kartë për të kuptuar më shumë.</p>
     <div id="board"></div>
@@ -1312,6 +1316,11 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <div class="rkgrid" id="chpk"></div>
     <div class="row" style="margin:12px 0"><button type="button" class="scopebtn" id="chmore" hidden>Shfaq më shumë</button></div>
   </section>
+  <section id="accwrap" hidden>
+    <div class="pagehead"><h2>Raporti im</h2><p class="lead">Krijo një llogari vetëm me email dhe merr raportin e detajuar për komunën dhe temat që të interesojnë.</p></div>
+    <div id="accbody"></div>
+  </section>
+
   <section id="skzhwrap" hidden>
     <div class="pagehead"><h2>Strategjia Kombëtare për Zhvillim 2030</h2><p class="lead">Plani afatgjatë i Kosovës: synime të matshme për 2030 dhe aktivitete konkrete. Këtu shihet sa ka ecur, çfarë nuk dihet dhe si përditësohet.</p></div>
     <div class="mapbox" id="skzhsum" style="margin-bottom:14px"></div>
@@ -3124,6 +3133,8 @@ function render() {
   $("rankwrap").hidden = searching || M !== "rank";
   $("p30wrap").hidden = searching || M !== "p30";
   $("skzhwrap").hidden = searching || M !== "skzh";
+  $("accwrap").hidden = searching || M !== "acc";
+  if (M === "acc" && !searching) drawAcc();
   $("chainwrap").hidden = searching || M !== "chain";
   $("mapwrap").hidden = searching || M !== "map";
   $("zotwrap").hidden = searching || M !== "zot";
@@ -5177,6 +5188,98 @@ $("backbtn").addEventListener("click", function () {
   if (history.state && history.state.app) { history.back(); } else { goMode("home"); }
 });
 readHash();
+
+var ACC = { s: null, st: "mail", em: "", msg: "", wait: 0 };
+var ACCT = [["plan", "Plani i Qeverisë dhe realizimi"], ["cmime", "Çmimet dhe rryma"], ["paga", "Pagat dhe punësimi"], ["kom", "Komunat"], ["eu", "Integrimi evropian"], ["sh", "Arsimi dhe shëndetësia"], ["rank", "Kosova në renditjet ndërkombëtare"]];
+function accStore(v) { try { if (v) localStorage.setItem("mp_s", JSON.stringify(v)); else localStorage.removeItem("mp_s"); } catch (e) {} }
+function accLoad() { try { ACC.s = JSON.parse(localStorage.getItem("mp_s") || "null"); } catch (e) { ACC.s = null; } }
+function accOk() { return !!(MPCLOUD.url && MPCLOUD.key); }
+function accFetch(path, opt) {
+  opt = opt || {}; var h = { apikey: MPCLOUD.key, "Content-Type": "application/json" };
+  h.Authorization = "Bearer " + (ACC.s ? ACC.s.access_token : MPCLOUD.key);
+  Object.keys(opt.headers || {}).forEach(function (k) { h[k] = opt.headers[k]; });
+  return fetch(MPCLOUD.url.replace(/\/$/, "") + path, { method: opt.method || "GET", headers: h, body: opt.body });
+}
+function accSession(j) { if (j && j.access_token) { ACC.s = { access_token: j.access_token, refresh_token: j.refresh_token, expires_at: j.expires_at || Math.floor(Date.now() / 1000) + (j.expires_in || 3600), email: (j.user && j.user.email) || ACC.em }; accStore(ACC.s); return true; } return false; }
+function accEnsure() {
+  if (!ACC.s) return Promise.resolve(false);
+  if (ACC.s.expires_at - 60 > Date.now() / 1000) return Promise.resolve(true);
+  return fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: ACC.s.refresh_token }) })
+    .then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && accSession(j)) return true; ACC.s = null; accStore(null); return false; }).catch(function () { return false; });
+}
+function accHash() {
+  var h = location.hash || ""; if (h.indexOf("access_token=") < 0) return false;
+  var p = {}; h.replace(/^#/, "").split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) p[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); });
+  try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+  if (p.access_token) { accSession({ access_token: p.access_token, refresh_token: p.refresh_token, expires_in: +p.expires_in || 3600 }); return true; }
+  return false;
+}
+function accKomOpts(sel) { return '<option value="">Zgjidh komunën</option>' + KOM.map(function (k) { return '<option' + (k[0] === sel ? " selected" : "") + '>' + esc(k[0]) + '</option>'; }).join(""); }
+function drawAcc() {
+  var b = $("accbody"); if (!b) return;
+  if (!accOk()) { b.innerHTML = '<p class="accmsg">Llogaritë nuk janë të gatshme tani. Provo më vonë.</p>'; return; }
+  var m = ACC.msg ? '<p class="accmsg" role="status">' + esc(ACC.msg) + '</p>' : "";
+  if (!ACC.s) {
+    if (ACC.st === "code") {
+      b.innerHTML = m + '<form class="accf" id="accf2"><p>Të dërguam një kod në <b>' + esc(ACC.em) + '</b>. Shkruaje këtu (kontrollo edhe dosjen «Spam»).</p><label>Kodi nga emaili<input type="text" id="acccode" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required></label><button class="pri" type="submit">Hyr</button><button class="sec" type="button" id="accback">Ndrysho emailin</button></form>';
+    } else {
+      b.innerHTML = m + '<form class="accf" id="accf1"><label>Emaili yt<input type="email" id="accmail" autocomplete="email" required placeholder="emri@shembull.com"></label><label class="chk"><input type="checkbox" id="accok" required><span>Pranoj që emaili im të përdoret vetëm për raportet që zgjedh. Nuk ruhet asgjë tjetër për mua. Mund ta fshij llogarinë në çdo kohë.</span></label><button class="pri" type="submit">Më dërgo kodin e hyrjes</button><p class="es">Pa fjalëkalim: çdo herë hyn me një kod të ri që të vjen në email.</p></form>';
+    }
+    return;
+  }
+  b.innerHTML = '<p class="accmsg">Po ngarkohet…</p>';
+  accEnsure().then(function (ok) {
+    if (!ok) { ACC.s = null; ACC.msg = "Seanca skadoi. Hyr përsëri."; return drawAcc(); }
+    return accFetch("/rest/v1/abonentet?select=*").then(function (r) { return r.ok ? r.json() : []; }).then(function (rows) {
+      var p = rows[0] || { komuna: "", temat: [], tremujor: true, njoftime: false, kerkesa: "" };
+      var tg = ACCT.map(function (t) { return '<label class="chk"><input type="checkbox" name="tema" value="' + t[0] + '"' + (p.temat.indexOf(t[0]) > -1 ? " checked" : "") + '><span>' + esc(t[1]) + '</span></label>'; }).join("");
+      b.innerHTML = m + '<p>Hyrë si <b>' + esc(ACC.s.email || "") + '</b></p><form class="accf" id="accf3"><label>Komuna ime<select id="acckom">' + accKomOpts(p.komuna) + '</select></label><div class="tg"><b>Temat që më interesojnë</b>' + tg + '</div><label class="chk"><input type="checkbox" id="acctr"' + (p.tremujor ? " checked" : "") + '><span>Raport tremujor me email</span></label><label class="chk"><input type="checkbox" id="accnj"' + (p.njoftime ? " checked" : "") + '><span>Njoftim kur ka të dhëna të reja për temat e mia</span></label><label>Çfarë tjetër do të shohësh? (opsionale)<textarea id="acckr" rows="3" maxlength="500" placeholder="P.sh. të dhëna për një projekt ose shërbim në komunën time">' + esc(p.kerkesa || "") + '</textarea></label><button class="pri" type="submit">Ruaj zgjedhjet</button><button class="sec" type="button" id="accout">Dil</button><button class="sec" type="button" id="accdel">Fshij llogarinë dhe të dhënat</button></form><div id="acckomrep"></div>';
+      accKomRep(p.komuna);
+    });
+  }).catch(function () { b.innerHTML = '<p class="accmsg">Nuk u lidh me shërbimin. Provo përsëri.</p>'; });
+}
+function accKomRep(n) {
+  var el = $("acckomrep"); if (!el) return; if (!n) { el.innerHTML = ""; return; }
+  el.innerHTML = '<h3 class="p30sec">Raporti i komunës: ' + esc(n) + '</h3>' + komChain(n);
+}
+document.addEventListener("submit", function (e) {
+  var id = e.target.id; if (id !== "accf1" && id !== "accf2" && id !== "accf3") return;
+  e.preventDefault();
+  if (id === "accf1") {
+    var em = $("accmail").value.trim(); if (Date.now() < ACC.wait) { ACC.msg = "Prit pak para se të kërkosh kod tjetër."; return drawAcc(); }
+    ACC.wait = Date.now() + 30000; ACC.msg = "";
+    fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/otp", { method: "POST", headers: { apikey: MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify({ email: em, create_user: true }) })
+      .then(function (r) { ACC.em = em; if (r.ok) { ACC.st = "code"; ACC.msg = "Kodi u dërgua."; } else { ACC.msg = r.status === 429 ? "Shumë kërkesa. Provo pas pak." : "Nuk u dërgua kodi. Kontrollo emailin dhe provo përsëri."; } drawAcc(); })
+      .catch(function () { ACC.msg = "Nuk u lidh me shërbimin. Provo përsëri."; drawAcc(); });
+  } else if (id === "accf2") {
+    fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/verify", { method: "POST", headers: { apikey: MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify({ type: "email", email: ACC.em, token: $("acccode").value.trim() }) })
+      .then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && accSession(j)) { ACC.msg = "U hyre me sukses."; ACC.st = "mail"; } else ACC.msg = "Kodi nuk është i saktë ose ka skaduar."; drawAcc(); })
+      .catch(function () { ACC.msg = "Nuk u lidh me shërbimin. Provo përsëri."; drawAcc(); });
+  } else {
+    var temat = Array.prototype.map.call(document.querySelectorAll('#accf3 input[name=tema]:checked'), function (x) { return x.value; });
+    var body = { uid: null, komuna: $("acckom").value || null, temat: temat, tremujor: $("acctr").checked, njoftime: $("accnj").checked, kerkesa: $("acckr").value.trim() || null, perditesuar: new Date().toISOString() };
+    accEnsure().then(function () {
+      return fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/user", { headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + ACC.s.access_token } }).then(function (r) { return r.json(); });
+    }).then(function (u) {
+      body.uid = u.id; delete body.perditesuar;
+      return accFetch("/rest/v1/abonentet?on_conflict=uid", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify(body) });
+    }).then(function (r) { ACC.msg = r.ok ? "Zgjedhjet u ruajtën." : "Nuk u ruajtën. Provo përsëri."; drawAcc(); })
+      .catch(function () { ACC.msg = "Nuk u lidh me shërbimin. Provo përsëri."; drawAcc(); });
+  }
+});
+document.addEventListener("change", function (e) { if (e.target.id === "acckom") accKomRep(e.target.value); });
+document.addEventListener("click", function (e) {
+  var id = e.target.id;
+  if (id === "accback") { ACC.st = "mail"; ACC.msg = ""; drawAcc(); }
+  else if (id === "accout") { ACC.s = null; accStore(null); ACC.msg = "Dole nga llogaria."; drawAcc(); }
+  else if (id === "accdel") {
+    if (e.target.dataset.sure !== "1") { e.target.dataset.sure = "1"; e.target.textContent = "Konfirmo: fshi përgjithmonë"; return; }
+    accEnsure().then(function () { return accFetch("/rest/v1/rpc/fshi_llogarine", { method: "POST", body: "{}" }); })
+      .then(function (r) { if (r.ok) { ACC.s = null; accStore(null); ACC.msg = "Llogaria dhe të dhënat u fshinë."; } else ACC.msg = "Nuk u fshi. Provo përsëri."; drawAcc(); })
+      .catch(function () { ACC.msg = "Nuk u lidh me shërbimin."; drawAcc(); });
+  }
+});
+accLoad();
 var SKGN = {1:"Ekonomi digjitale, qarkore dhe konkurruese",2:"Infrastrukturë e cilësisë së lartë, e qëndrueshme dhe e integruar",3:"Mjedis i pastër dhe shfrytëzim më i mirë i burimeve natyrore",4:"Arsim i qasshëm dhe cilësor",5:"Punësim i lartë, i denjë dhe gjithëpërfshirës",6:"Shëndet dhe mirëqenie e përmirësuar",7:"Kulturë krijuese dhe shoqëri aktive",8:"Gatishmëri e lartë për paqe dhe siguri",9:"Drejtësi efektive",10:"Qeveri efektive dhe llogaridhënëse",11:"Forcimi i subjektivitetit ndërkombëtar"};
 function drawSkzhPk() {
   var G = {}; SKP.forEach(function (x) { var g = G[x.g] = G[x.g] || {}; (g[x.m] = g[x.m] || { t: x.mt, a: [] }).a.push(x); });
@@ -5195,9 +5298,10 @@ function drawSkzh() {
   var gs = {}; SKP.forEach(function (x) { gs[x.g] = 1; });
   $("skzhsum").innerHTML = '<div class="skz"><div><b>' + SKP.length + '</b><span>aktivitete të PKZH 2025–2027</span></div><div><b>' + Object.keys(gs).length + ' nga 11</b><span>objektiva të përfshirë</span></div><div><b>' + P30TG.length + '</b><span>synime të matshme 2030</span></div></div><p class="es">Realizimi i aktiviteteve nuk është vlerësuar ende: vlerësohet vetëm me dëshmi të pavarura.</p>';
   $("skzhtg").innerHTML = P30TG.map(p30Tg).join("");
-  IDX.push({ t: "skzh", title: "Strategjia Kombëtare për Zhvillim 2030", ctx: "Synimet 2030 dhe aktivitetet e PKZH 2025–2027", kw: "strategjia kombëtare zhvillim 2030 skzh plani synime aktivitete" });
+  IDX.push({ t: "acc", title: "Raporti im: llogari me email", ctx: "Merr raportin e detajuar për komunën dhe temat e tua, pa fjalëkalim", kw: "llogari regjistrim email raport njoftim abonim user" });
+IDX.push({ t: "skzh", title: "Strategjia Kombëtare për Zhvillim 2030", ctx: "Synimet 2030 dhe aktivitetet e PKZH 2025–2027", kw: "strategjia kombëtare zhvillim 2030 skzh plani synime aktivitete" });
 }
-drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawSkzhPk(); drawMap(); drawZot(); drawQual(); drawAud();
+drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawSkzhPk(); drawMap(); if (accHash()) { ACC.msg = "U hyre me sukses."; MODE = "acc"; } drawZot(); drawQual(); drawAud();
 IDX.forEach(function (r) { r.h = norm(r.title + " " + r.ctx + " " + (r.pill ? r.pill.l : "") + " " + (r.kw || "") + " " + TYPE[r.t]); });
 render();
 
@@ -5305,7 +5409,7 @@ calc();
 <div id="menupanel" role="dialog" aria-modal="true" aria-label="Menyja" hidden><div class="mbox"><button type="button" class="mclose" id="menuclose">Mbylle ✕</button><div id="menulist"></div></div></div>
 <script>
 (function () {
-  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "bux", "pas", "eu", "rank"]], ["Për ty", ["prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
+  var G = [["Fillimi", ["home"]], ["Qeveria dhe planet", ["min", "plan", "chain", "zot", "mat", "p30"]], ["Komunat", ["kom", "map"]], ["Jeta, ekonomia dhe Evropa", ["sdg", "eco", "yrs", "bux", "pas", "eu", "rank"]], ["Për ty", ["acc", "prio", "krah"]], ["Besueshmëria", ["qual", "ark", "about"]]];
   var btn = document.getElementById("menubtn"), panel = document.getElementById("menupanel"), list = document.getElementById("menulist");
   if (!btn || !panel || !list) return;
   function build() {
