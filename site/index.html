@@ -4130,17 +4130,17 @@ var BUX={y:[2020,2021,2022,2023,2024,2025],tot:[2265,2311,2565,2882,3123,3437],r
   cap:[5.6,5.3,4.8,5.8,6.3,6.7]};
 function drawBux(){
   var box=$("buxbox");if(!box||box.getAttribute("data-done"))return;box.setAttribute("data-done","1");
-  var n=BUX.y.length,i,k,fm=function(v){return v.toLocaleString("sq")};
+  var n=BUX.y.length,i,k,fm=function(v){return v.toLocaleString("sq")},fd=function(v){return (v/1000).toFixed(2).replace(".",",")};
   var oth=BUX.tot.map(function(t,i){var u=0;BUX.cats.forEach(function(c){u+=c[3][i]});return t-u});
   var all=BUX.cats.concat([["Të tjera","•","#8a97b0",oth,"Zëra të tjerë që nuk futen në katër grupet."]]);
   var s5=function(a){var u=0;for(i=1;i<n;i++)u+=a[i];return u};
   var T5=s5(BUX.tot);
-  var h='<section class="yc"><h3>Në vitet 2021–2025 qeveria shpenzoi gjithsej</h3><div style="font:800 34px/1.1 var(--font-display,inherit)">€'+(T5/1000).toFixed(1)+' miliardë</div><p class="yn">Shuma e shpenzimeve të realizuara të qeverisë në pesë vjet (2021–2025): '+BUX.tot.slice(1).map(fm).join(" + ")+' milionë euro. Për 2025 shifra është paraprake.</p></section>';
+  var h='<section class="yc"><h3>Në vitet 2021–2025 qeveria shpenzoi gjithsej</h3><div style="font:800 34px/1.1 var(--font-display,inherit)">€'+(T5/1000).toFixed(1).replace('.',',')+' miliardë</div><p class="yn">Shuma e shpenzimeve të realizuara të qeverisë në pesë vjet (2021–2025): '+BUX.tot.slice(1).map(fd).join(" + ")+' miliardë euro. Për 2025 shifra është paraprake.</p></section>';
   /* buxheti i miratuar */
   var BL=[[2021,2454,1,"Ligji nr. 07/L-041"],[2022,2736,1,"Ligji nr. 08/L-066"],[2023,3200,0,"GAP: rreth €3.2 mld"],[2024,3332,0,"nga rritja e 2025 (KWN)"],[2025,3625,0,"Ligji nr. 08/L-332, rreth €3.6 mld"],[2026,4000,0,"Ligji nr. 10/L-001, rreth €4 mld"]];
   var bt=0,bm=0;BL.forEach(function(r){bt+=r[1];if(r[1]>bm)bm=r[1]});
-  var hb='<section class="yc"><h3>Buxheti i miratuar 2021–2026</h3><div style="font:800 34px/1.1 var(--font-display,inherit)">rreth €'+(bt/1000).toFixed(1)+' miliardë</div><p class="yu">shuma e buxheteve vjetore të miratuara nga Kuvendi (të gjitha burimet)</p>';
-  BL.forEach(function(r){hb+='<div style="margin:8px 0"><div style="display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center"><b style="font-size:13px">'+r[0]+'</b><i style="display:block;height:12px;border-radius:6px;background:#4f7ee8;opacity:'+(r[2]?1:.65)+';width:'+(r[1]/bm*100).toFixed(0)+'%"></i></div><div style="font-size:13px;margin-left:52px"><b>'+(r[2]?'':'≈ ')+'€'+fm(r[1])+' mln</b> <span style="color:var(--muted)">· '+esc(r[3])+'</span></div></div>'});
+  var hb='<section class="yc"><h3>Buxheti i miratuar 2021–2026</h3><div style="font:800 34px/1.1 var(--font-display,inherit)">rreth €'+(bt/1000).toFixed(1).replace('.',',')+' miliardë</div><p class="yu">shuma e buxheteve vjetore të miratuara nga Kuvendi (të gjitha burimet)</p>';
+  BL.forEach(function(r){hb+='<div style="margin:8px 0"><div style="display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center"><b style="font-size:13px">'+r[0]+'</b><i style="display:block;height:12px;border-radius:6px;background:#4f7ee8;opacity:'+(r[2]?1:.65)+';width:'+(r[1]/bm*100).toFixed(0)+'%"></i></div><div style="font-size:13px;margin-left:52px"><b>'+(r[2]?'':'≈ ')+'€'+fd(r[1])+' mld</b> <span style="color:var(--muted)">· '+esc(r[3])+'</span></div></div>'});
   hb+='<p class="yn">Shifrat e plota janë nga teksti i ligjit (2021, 2022). Për 2023–2026 kemi vetëm shifra të rrumbullakosura nga analizat e Institutit GAP dhe Rrjetit të Grave të Kosovës, prandaj janë shënuar me ≈; shuma gjithsej është rreth. Shuma e 2026 është e planifikuar, jo e shpenzuar. Buxheti i miratuar përfshin edhe të hyra të veta dhe donacione dhe nuk është e njëjta gjë me shpenzimet e realizuara më poshtë. Të dy llojet nuk mblidhen bashkë. Burimet: <a href="https://www.sipri.org/sites/default/files/2022-09/20210106_mof-ksv_finance_law_2021.pdf" target="_blank" rel="noopener">Gazeta Zyrtare, ligji 2021</a> · <a href="https://www.sipri.org/sites/default/files/2023-06/20211231_mof-ksv_finance_law_2022_a.pdf" target="_blank" rel="noopener">ligji 2022</a> · <a href="https://www.institutigap.org/news/2993" target="_blank" rel="noopener">GAP, buxheti 2023</a> · <a href="https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf" target="_blank" rel="noopener">Rrjeti i Grave të Kosovës, 2025</a> · <a href="https://www.institutigap.org/documents/90395_Draft%20budget%202026.pdf" target="_blank" rel="noopener">GAP, buxheti 2026</a>.</p></section>';
   h=hb+h;
   /* 100 euro */
@@ -4154,9 +4154,9 @@ function drawBux(){
   var W=340,H=210,L=8,B=26,mx=Math.max.apply(null,BUX.tot),bw=34,gap=(W-2*L-n*bw)/(n-1),svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Shpenzimet sipas llojit dhe vitit" style="max-width:420px">';
   for(i=0;i<n;i++){var x=L+i*(bw+gap),y=H-B;
     all.forEach(function(c){var v=c[3][i],hh=v/mx*(H-B-26);y-=hh;svg+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw+'" height="'+Math.max(0,hh).toFixed(1)+'" fill="'+c[2]+'"/>'});
-    svg+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-5).toFixed(1)+'" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">'+fm(BUX.tot[i])+'</text><text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="currentColor">'+BUX.y[i]+'</text>'}
+    svg+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y-5).toFixed(1)+'" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">'+fd(BUX.tot[i])+'</text><text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="currentColor">'+BUX.y[i]+'</text>'}
   svg+='</svg>';
-  h+='<section class="yc"><h3>Sa u shpenzua çdo vit</h3><p class="yu">milionë euro, sipas llojit të shpenzimit</p>'+svg+'<p class="yn">Shpenzimet u rritën nga €'+fm(BUX.tot[1])+' mln në 2021 në €'+fm(BUX.tot[5])+' mln në 2025.</p></section>';
+  h+='<section class="yc"><h3>Sa u shpenzua çdo vit</h3><p class="yu">miliardë euro, sipas llojit të shpenzimit</p>'+svg+'<p class="yn">Shpenzimet u rritën nga €'+fd(BUX.tot[1])+' mld në 2021 në €'+fd(BUX.tot[5])+' mld në 2025.</p></section>';
   /* kapitalet */
   var cp=BUX.cats[3][3];
   h+='<section class="yc"><h3>Sa shkon për investime kapitale</h3><p class="yu">pjesa e shpenzimeve totale dhe e PBB-së</p>';
@@ -5626,7 +5626,7 @@ calc();
     if (/buxhet|shpenz|kapital|investim|rrog|\bpara\b|paraja|pensione/.test(qn) && typeof BUX !== "undefined") {
       var tt = 0; for (i = 1; i < BUX.tot.length; i++) tt += BUX.tot[i];
       var cp = BUX.cats[3][3], c5 = cp[5], t5 = BUX.tot[5];
-      return "<b>Në vitet 2021–2025 qeveria shpenzoi gjithsej €" + (tt / 1000).toFixed(1) + " miliardë.</b><br>Në 2025: €" + t5.toLocaleString("sq") + " mln, nga të cilat €" + c5 + " mln (" + (c5 / t5 * 100).toFixed(1) + "%) për investime kapitale dhe €" + BUX.cats[0][3][5] + " mln për rroga.<span class='assrc'>Burimi: IMF, Raporti i vendit 2026. Shifra për 2025 është paraprake.</span>" + go("Shih ku shkuan paratë", 'data-gom="bux"');
+      return "<b>Në vitet 2021–2025 qeveria shpenzoi gjithsej €" + (tt / 1000).toFixed(1).replace(".", ",") + " miliardë.</b><br>Në 2025: €" + (t5 / 1000).toFixed(2).replace(".", ",") + " miliardë, nga të cilat €" + c5 + " mln (" + (c5 / t5 * 100).toFixed(1) + "%) për investime kapitale dhe €" + BUX.cats[0][3][5] + " mln për rroga.<span class='assrc'>Burimi: IMF, Raporti i vendit 2026. Shifra për 2025 është paraprake.</span>" + go("Shih ku shkuan paratë", 'data-gom="bux"');
     }
     if (/qeveri.*(krahas|me mire|me keq)|krahas.*qeveri|mandat/.test(qn)) return "Krahasimi i rritjes, inflacionit dhe migrimit sipas qeverive është në “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
     if (/rrym|energji|elektrik/.test(qn)) { var e0 = EPR[0], e1 = EPR[EPR.length - 1]; return "<b>Çmimi mesatar i rrymës për familjet u rrit " + Math.round((e1[1] / e0[1] - 1) * 100) + "%</b>, nga " + e0[1].toFixed(2) + " €cent/kWh (" + e0[0] + ") në " + e1[1].toFixed(2) + " (" + e1[0] + "). Nga 1 maji 2025 tarifat e rregulluara u rritën 16.1%.<span class='assrc'>Burimi: ZRRE, raportet vjetore. Vetëm raporti 2025 e shënon «pa TVSH», ndaj krahasimi është i përafërt.</span>" + go("Shih grafikun ndër vite", 'data-gom="yrs"'); }
