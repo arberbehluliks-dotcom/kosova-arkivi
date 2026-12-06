@@ -34,3 +34,10 @@
 ## Plane veprimi të komunave (5.12.2026)
 - data/komunat-plani-veprimit.json: 36 aktivitete të matshme nga 7 komuna (Hani i Elezit, Kamenicë, Lipjan, Pejë, Obiliq, Suharekë, Mitrovicë e Jugut). Mitrovica e Jugut vjen nga Buxheti komunal 2026–2028 (kapitale €7.71 mln).
 - Rezultati vihet vetëm kur raporti i vetë komunës e thotë. Mungojnë: Rahovec (plani 2026 nuk u hap, vetëm Word), Gjakovë (plan transparence, jo kapitale), Ferizaj (faqja e projekteve nuk u hap), Gjilan (pa plan pune 2026), Podujevë (Word) dhe komunat e tjera.
+
+## SKZH 2030 (6.12.2026)
+- Treguesit (205) u rindërtuan nga dokumenti i publikuar (mars 2023), jo nga drafti i gushtit 2022. Rreshtat 11.4 dhe 11.5 janë pa emër/vlera edhe në dokument.
+- PKZH 2025-2027: të 11 objektivat (1,375 aktivitete). Përmbledhja e PDF-së numëron 1,385; dallime te objektivat 6 (166 kundrejt 162), 8 (175 kundrejt 164), 11 (66 kundrejt 91). Kontrollo me dorë nëse mungojnë faqe në PDF për objektivin 11.
+- Rishikimi afatmesëm (vendimi 10/03, 30.9.2026): kur Qeveria ta miratojë, zëvendëso treguesit dhe caqet. Vlerësimi afatmesëm nuk është publikuar në faqen e Kryeministrisë; kërko dokumentin origjinal (lajmet e nëntorit e citojnë, por nuk përdoren si burim).
+- Anketa e Fuqisë Punëtore 2025: mediat raportojnë shkallë punësimi 44.6% pas rishikimit me regjistrimin 2024. Gjej publikimin e ASK-së (PxWeb ka vetëm deri 2024) dhe përditëso kartat e punësimit.
+- WGI (efektiviteti i qeverisë): metodologjia u rishikua në dhjetor 2025; kontrollo nëse vlera e re krahasohet me nisjen -0.32.

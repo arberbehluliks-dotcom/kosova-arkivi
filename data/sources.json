@@ -295,5 +295,59 @@
   "type": "Institucion vendor (vetëvlerësim)",
   "series": 34,
   "checked": "2026-11-25"
+ },
+ {
+  "id": "pkzh2527",
+  "inst": "Kryeministria",
+  "title": "Plani Kombëtar për Zhvillim 2025-2027 (PDF)",
+  "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/02/Plani-Kombetar-per-Zvillim-2025-2027.pdf",
+  "type": "Institucion vendor",
+  "series": 0,
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "skzhrev",
+  "inst": "Kryeministria",
+  "title": "Takimet e Grupeve Tematike për rishikimin afatmesëm të SKZH 2030 (vendimi 10/03, 30.9.2026)",
+  "url": "https://kryeministri.rks-gov.net/news/takohen-grupet-tematike-per-rishikimin-afatmesem-te-strategjise-kombetare-per-zhvillim-2030/",
+  "type": "Institucion vendor",
+  "series": 0,
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "bb25",
+  "inst": "RCC",
+  "title": "Barometri i Ballkanit: besimi në qeveri, Kosova 2017-2025",
+  "url": "https://www.rcc.int/balkanbarometer/inc/get_indic.php?id=345&cat_id=2",
+  "type": "Organizatë ndërkombëtare",
+  "series": 0,
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "pisa25",
+  "inst": "OECD",
+  "title": "PISA 2025: shënimi për Kosovën",
+  "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/kosovo_7d284f95-en.html",
+  "type": "Organizatë ndërkombëtare",
+  "series": 0,
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "pisa25t",
+  "inst": "Ministria e Arsimit e Singaporit",
+  "title": "Pikët mesatare PISA 2025 sipas OECD",
+  "url": "https://www.moe.gov.sg/media/newsroom/news/press/2026/c483088f-19b8-4bf3-8014-3591d4cc44b9.pdf",
+  "type": "Institucion shtetëror i huaj",
+  "series": 0,
+  "checked": "2026-12-06"
+ },
+ {
+  "id": "wble",
+  "inst": "Banka Botërore",
+  "title": "Kosova: treguesit kryesorë (jetëgjatësia 2023)",
+  "url": "https://thedocs.worldbank.org/en/doc/2e568c12a212688f9960b9bb8f1907d8-0140012025/original/Kosovo.pdf",
+  "type": "Organizatë ndërkombëtare",
+  "series": 0,
+  "checked": "2026-12-06"
  }
 ]
