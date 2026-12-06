@@ -3953,13 +3953,12 @@ function drawP30Min() {
     var chips = '';
     if (m[3]) chips += '<span class="pm-ch">📜 ' + (m[3][0] + m[3][1] + m[3][2]) + ' projektligje 2026-2028</span>';
     if (goals.length) chips += '<span class="pm-ch">🎯 ' + goals.length + ' premtim' + (goals.length > 1 ? 'e' : '') + ' të matshëm</span>';
-    if (!chips && m[5]) chips = '<span class="pm-ch">📰 Lajm i ri nga ministria (nuk është premtim)</span>';
     if (!chips) chips = '<span class="pm-ch pm-no">Pa të dhëna të verifikuara ende</span>';
     var det = goals.length ? '<details class="rk-d"><summary>Shih premtimet</summary>' + goals.map(function (g) {
       var col = g.c === "ok" ? "var(--ok-fill)" : g.c === "bad" ? "var(--bad-fill)" : "var(--prog-fill)";
       return '<div class="pm-g"><div class="pm-gh"><b>' + esc(g.t) + '</b><span style="color:' + col.replace('-fill', '') + '">' + esc(g.st) + '</span></div><div class="track"><div class="fill" style="width:' + g.pct + '%;background:' + col + '"></div></div><small>' + esc(g.pr) + ' · sot: ' + esc(g.now) + '</small></div>';
     }).join("") + '</details>' : '';
-    return '<div class="pm-c"><div class="pm-t"><span class="e" aria-hidden="true">' + m[1] + '</span><b>' + esc(m[0]) + '</b></div><div class="pm-f">Vijon nga: ' + esc(m[2]) + '</div><div class="pm-chs">' + chips + '</div>' + (m[5] ? '<details class="rk-d"><summary>Shih lajmin</summary><p style="margin:6px 0">' + esc(m[5]) + ' <span class="es">Burimi: ' + psrc(m[6]) + '</span></p></details>' : '') + det + '</div>';
+    return '<div class="pm-c"><div class="pm-t"><span class="e" aria-hidden="true">' + m[1] + '</span><b>' + esc(m[0]) + '</b></div><div class="pm-f">Vijon nga: ' + esc(m[2]) + '</div><div class="pm-chs">' + chips + '</div>' + '' + det + '</div>';
   }).join("");
 }
 function p30Tg(g) {
