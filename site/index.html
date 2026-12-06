@@ -5340,21 +5340,8 @@ calc();
 (function () {
   var STOP = "a e i u te ne me nga per ka kane eshte jane si sa kur ku kush pse po dhe ose qe cfare cili cila cilat cilet bere bene ndodhi mund dua duhet ishte do qeveria qeverise kosove kosova kosoves ketu keto kjo ky ate tek mbi nen pas para vit viti vitin vitet".split(" ");
   var BKW = { "Punësimi": "punesim punesuar vende pune", "Papunësia": "papunesi papune", "Çmimet": "cmim cmimet inflacion shtrenjtim shtrenje", "Rritja ekonomike": "rritje ekonomi ekonomike pbb zhvillim", "Prodhimi për banor": "pbb banor te ardhura koke", "Paga minimale": "pag minimal", "Paga në administratë": "pag administrat publik", "Komunat": "komun performanc", "Gjyqësori": "gjyqesor drejtesi gjykat gjyq", "Rruga drejt BE-së": "evropian evropa anetaresim bashkimi" };
-  var CTX = {
-    home: ["Kreu", ["Sa është paga minimale?", "Sa është papunësia?", "Si është komuna ime?"]],
-    min: ["Qeveria", ["Çfarë ka bërë Qeveria për hekurudhat?", "Sa është paga minimale?"]],
-    plan: ["Plani 2021-2025", ["Çfarë ka bërë Qeveria për hekurudhat?", "Si është komuna ime?"]],
-    kom: ["Komunat", ["Si është komuna ime?", "Si janë komunat në përgjithësi?"]],
-    map: ["Harta e komunave", ["Si është komuna ime?"]],
-    eu: ["Evropa", ["Si po ecim drejt BE-së?", "Si është gjyqësori?"]],
-    pas: ["Paga dhe çmimet", ["Sa është paga minimale?", "Sa është inflacioni?", "Sa është paga në administratë?"]],
-    eco: ["Ekonomia", ["Sa është inflacioni?", "Si është rritja ekonomike?", "Sa është papunësia?"]],
-    bux: ["Buxheti", ["Sa shpenzoi Qeveria për investime?", "Sa shkon për rroga?", "Si u ndanë paratë e buxhetit?"]],
-    yrs: ["Ndër vite", ["Si ka ndryshuar çmimi i rrymës?", "Sa është inflacioni?", "Sa është papunësia?"]],
-    rank: ["Si na sheh bota", ["Si është gjyqësori?", "Si po ecim drejt BE-së?"]],
-    sdg: ["Jeta në Kosovë", ["Sa është papunësia?", "Si është rritja ekonomike?"]]
-  };
-  var DEF = ["Sa është paga minimale?", "Sa është papunësia?", "Si është komuna ime?"];
+  var CTX = {};
+  var DEF = ["Sa është realizuar plani i punës së Qeverisë?", "Sa është rritur çmimi i rrymës?"];
   var open = false, started = false;
   var btn = document.createElement("button");
   btn.type = "button"; btn.id = "asbtn"; btn.setAttribute("aria-haspopup", "dialog"); btn.setAttribute("aria-controls", "aspanel"); btn.setAttribute("aria-expanded", "false");
@@ -5385,7 +5372,7 @@ calc();
     chips(c.q);
   }
   function intro() {
-    add("a", "Përshëndetje! Më pyet për pagat, çmimet, punësimin, komunën tënde ose çfarë ka bërë Qeveria. <span class='assrc'>Nuk shpik përgjigje: përgjigjem vetëm me të dhënat që ka kjo platformë, me burimin. Nëse nuk di diçka, e them.</span>");
+    add("a", "Përshëndetje! Më pyet gjithçka që të intereson. <span class='assrc'>Nuk shpik përgjigje: përgjigjem vetëm me të dhënat që ka kjo platformë, me burimin. Nëse nuk di diçka, e them.</span>");
   }
   function toks(q) {
     return norm(q).replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(function (t) { return t && STOP.indexOf(t) < 0 && (t.length >= 3 || t === "be"); }).map(function (t) { return t === "be" ? "evropian" : t; });
@@ -5400,6 +5387,11 @@ calc();
   }
   function answer(q) {
     var qn = norm(q), tk = toks(q), out = [], i;
+    if (/plan.*(realizu|zbatu|ecur)|realizu.*plan|zbatim.*plan|(realizu|zbatu|ecur).*(plan|premtim)/.test(qn) && /qeveri|plan/.test(qn) && !/komun/.test(qn)) {
+      var rc = { ok: 0, prog: 0, bad: 0 }, rn = 0;
+      Object.keys(RZ).forEach(function (k) { var c = vzCls(RZ[k][0]); if (c !== "no") { rc[c]++; rn++; } });
+      return "<b>Plani i mandatit të kaluar (Plani Strategjik dhe Operacional 2021–2025) ka " + PKZH.length + " aktivitete.</b><br>Vetëm " + rn + " janë vlerësuar me dëshmi të pavarura: " + rc.ok + " të realizuara, " + rc.prog + " në proces, " + rc.bad + " me vonesë ose mangësi. Për " + (PKZH.length - rn) + " aktivitete nuk ka ende dëshmi të mjaftueshme, ndaj nuk japim vlerësim.<span class='assrc'>Plani 2026–2030 ende nuk është publikuar. Burimi: dokumentet zyrtare të Qeverisë dhe burime të pavarura, të listuara te çdo aktivitet.</span>" + go("Shih aktivitetet", 'data-gom="chain"');
+    }
     var kn = komFind(qn);
     if (kn) {
       var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
@@ -5425,7 +5417,7 @@ calc();
       return "<b>Në vitet 2021–2025 qeveria shpenzoi gjithsej €" + (tt / 1000).toFixed(1) + " miliardë.</b><br>Në 2025: €" + t5.toLocaleString("sq") + " mln, nga të cilat €" + c5 + " mln (" + (c5 / t5 * 100).toFixed(1) + "%) për investime kapitale dhe €" + BUX.cats[0][3][5] + " mln për rroga.<span class='assrc'>Burimi: IMF, Raporti i vendit 2026. Shifra për 2025 është paraprake.</span>" + go("Shih ku shkuan paratë", 'data-gom="bux"');
     }
     if (/qeveri.*(krahas|me mire|me keq)|krahas.*qeveri|mandat/.test(qn)) return "Krahasimi i rritjes, inflacionit dhe migrimit sipas qeverive është në “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
-    if (/rrym|energji|elektrik/.test(qn)) return "Çmimi i rrymës ndër vite (nga 2008) është në faqen “Ndër vite”." + go("Hap “Ndër vite”", 'data-gom="yrs"');
+    if (/rrym|energji|elektrik/.test(qn)) { var e0 = EPR[0], e1 = EPR[EPR.length - 1]; return "<b>Çmimi mesatar i rrymës për familjet u rrit " + Math.round((e1[1] / e0[1] - 1) * 100) + "%</b>, nga " + e0[1].toFixed(2) + " €cent/kWh (" + e0[0] + ") në " + e1[1].toFixed(2) + " (" + e1[0] + "). Nga 1 maji 2025 tarifat e rregulluara u rritën 16.1%.<span class='assrc'>Burimi: ZRRE, raportet vjetore. Vetëm raporti 2025 e shënon «pa TVSH», ndaj krahasimi është i përafërt.</span>" + go("Shih grafikun ndër vite", 'data-gom="yrs"'); }
     var tps = typeof TOPICS !== "undefined" ? TOPICS.map(function (t) { return [t, score(norm(t.k + " " + t.t), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; }) : [];
     if (tk.length && tps.length && tps[0][1] >= Math.ceil(tk.length / 2)) {
       var t = tps[0][0];
