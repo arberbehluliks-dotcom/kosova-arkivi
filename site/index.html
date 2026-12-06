@@ -659,6 +659,16 @@ body:not(.narr-on) #sechead .lead { display: none; }
 .p30h { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
 .p30pr { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; font-size: 13px; color: var(--muted); }
 .p30pr b { font: 800 22px/1.1 var(--font-display, inherit); color: var(--brand); }
+.skz { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+.skz div { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 10px; display: grid; gap: 2px; min-width: 0; }
+.skz b { font-size: 26px; line-height: 1; color: var(--brand); }
+.skz span { font-size: 12px; color: var(--muted); line-height: 1.25; }
+.skm { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin-bottom: 8px; display: grid; gap: 8px; }
+.skmh { display: grid; gap: 2px; }
+.skmh small { color: var(--muted); }
+.vz-bar2 { display: flex; height: 10px; border-radius: 99px; overflow: hidden; background: var(--track); }
+.vz-bar2 i { display: block; height: 100%; }
+.vz-bar2 .vz-ok { background: var(--ok-fill); } .vz-bar2 .vz-prog { background: var(--prog-fill); } .vz-bar2 .vz-bad { background: var(--bad-fill); }
 .gcard { background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px; min-width: 0; overflow: hidden; }
 .gcard.open { grid-column: 1 / -1; border-color: var(--brand); }
 .gh { all: unset; box-sizing: border-box; display: grid; grid-template-columns: auto 1fr auto; gap: 4px 10px; align-items: center; width: 100%; padding: 13px; cursor: pointer; color: var(--fg); }
@@ -975,6 +985,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
       <button type="button" data-m="map" aria-pressed="false">Harta</button>
       <button type="button" data-m="chain" aria-pressed="false">Ku shkoi paraja</button>
       <button type="button" data-m="p30" aria-pressed="false">Qeveria e re</button>
+      <button type="button" data-m="skzh" aria-pressed="false">Strategjia 2030</button>
       <button type="button" data-m="about" aria-pressed="false">Rreth faqes</button>
       <button type="button" data-m="sdg" aria-pressed="false">Jeta në Kosovë</button>
       <button type="button" data-m="prio" aria-pressed="false">Prioritetet e mia</button>
@@ -1001,7 +1012,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
 
     <a class="verdict" id="verdict" href="#board" hidden></a>
     <div class="tiles" id="hubtiles">
-      <div class="gcard" id="g-gov"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-gov"><span class="ti" aria-hidden="true">🏛️</span><span class="gt"><h2>Qeveria</h2><span class="gd">Plani, premtimet dhe paraja e shpenzuar.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-gov" hidden><button type="button" class="gc" data-m="min"><span>Sa u realizua plani 2021–2025</span><small><span id="t-gov">0</span>%</small></button><button type="button" class="gc" data-m="chain"><span>Ku shkoi paraja?</span><small><span id="t-chain">0</span> premtime</small></button><button type="button" class="gc" data-m="zot"><span>Çfarë është premtuar?</span><small></small></button><button type="button" class="gc" data-m="p30"><span>Çfarë premton Qeveria e re?<span class="nw2">E RE</span></span><small></small></button><button type="button" class="gc" data-m="mat"><span>Kush bën çfarë, deri kur?</span><small></small></button><a class="gc" href="bilanci.html"><span>Bilanci i Qeverisë 2021–2026</span><small></small></a><button type="button" class="gc" data-m="prio"><span>Çfarë më intereson mua?</span><small>10 pohime</small></button></div></div>
+      <div class="gcard" id="g-gov"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-gov"><span class="ti" aria-hidden="true">🏛️</span><span class="gt"><h2>Qeveria</h2><span class="gd">Plani, premtimet dhe paraja e shpenzuar.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-gov" hidden><button type="button" class="gc" data-m="skzh"><span>Strategjia Kombëtare 2030<span class="nw2">E RE</span></span><small></small></button><button type="button" class="gc" data-m="min"><span>Sa u realizua plani 2021–2025</span><small><span id="t-gov">0</span>%</small></button><button type="button" class="gc" data-m="chain"><span>Ku shkoi paraja?</span><small><span id="t-chain">0</span> premtime</small></button><button type="button" class="gc" data-m="zot"><span>Çfarë është premtuar?</span><small></small></button><button type="button" class="gc" data-m="p30"><span>Çfarë premton Qeveria e re?<span class="nw2">E RE</span></span><small></small></button><button type="button" class="gc" data-m="mat"><span>Kush bën çfarë, deri kur?</span><small></small></button><a class="gc" href="bilanci.html"><span>Bilanci i Qeverisë 2021–2026</span><small></small></a><button type="button" class="gc" data-m="prio"><span>Çfarë më intereson mua?</span><small>10 pohime</small></button></div></div>
       <div class="gcard" id="g-kom"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-kom"><span class="ti" aria-hidden="true">🏘️</span><span class="gt"><h2>Komuna ime</h2><span class="gd">38 komuna: performanca, transparenca, premtimet.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-kom" hidden><button type="button" class="gc" data-m="map"><span>Gjej komunën në hartë</span><small></small></button><button type="button" class="gc" data-m="kom"><span>Lista e 38 komunave</span><small></small></button></div></div>
       <div class="gcard" id="g-eco"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-eco"><span class="ti" aria-hidden="true">📈</span><span class="gt"><h2>Ekonomia dhe çmimet</h2><span class="gd">Paga, çmimet, buxheti dhe puna.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-eco" hidden><button type="button" class="gc" data-m="eco"><span>Si po ecën ekonomia?</span><small><span id="t-eco">3.6</span>% rritja e PBB-së, 2025</small></button><button type="button" class="gc" data-m="yrs"><span>Ndër vite, nga 2008</span><small></small></button><button type="button" class="gc" data-m="bux"><span>Ku shkuan paratë e buxhetit?</span><small>2020–2025</small></button><button type="button" class="gc" data-m="pas"><span>Sa më mbetet nga paga?</span><small><span id="t-pas">639</span> € neto</small></button><button type="button" class="gc" data-m="pas" data-go="pz-tiles"><span>Sa po shtrenjtohet jeta?</span><small>7.1% inflacioni, tetor 2026</small></button></div></div>
       <div class="gcard" id="g-bot"><button type="button" class="gh" aria-expanded="false" aria-controls="gs-bot"><span class="ti" aria-hidden="true">🌐</span><span class="gt"><h2>Kosova dhe bota</h2><span class="gd">Evropa, renditjet ndërkombëtare dhe jeta e përditshme.</span></span><span class="gx" aria-hidden="true">▾</span></button><div class="gsub" id="gs-bot" hidden><button type="button" class="gc" data-m="eu"><span>A po i afrohemi Evropës?</span><small><span id="t-eu">0</span> nga 7 fusha ecin mirë</small></button><button type="button" class="gc" data-m="rank"><span>Kosova në renditjet ndërkombëtare</span><small><span id="t-rank">0</span> renditje</small></button><button type="button" class="gc" data-m="sdg"><span>Kosova sipas SDG</span><small><span id="t-sdg">0</span> tregues</small></button></div></div>
@@ -1300,6 +1311,18 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <p class="es" id="chh3n">Pjesa më e madhe e këtyre rreshtave është nxjerrë automatikisht nga PDF-ja e planit. Kodi dhe shuma duhen verifikuar te dokumenti zyrtar.</p>
     <div class="rkgrid" id="chpk"></div>
     <div class="row" style="margin:12px 0"><button type="button" class="scopebtn" id="chmore" hidden>Shfaq më shumë</button></div>
+  </section>
+  <section id="skzhwrap" hidden>
+    <div class="pagehead"><h2>Strategjia Kombëtare për Zhvillim 2030</h2><p class="lead">Plani afatgjatë i Kosovës: synime të matshme për 2030 dhe aktivitete konkrete. Këtu shihet sa ka ecur, çfarë nuk dihet dhe si përditësohet.</p></div>
+    <div class="mapbox" id="skzhsum" style="margin-bottom:14px"></div>
+    <h3 class="p30sec">Synimet për 2030 dhe ku jemi sot</h3>
+    <p class="lead" style="margin:0 0 10px">Shiriti tregon sa e arritur është shifra e premtuar.</p>
+    <div class="rkgrid" id="skzhtg"></div>
+    <h3 class="p30sec">Aktivitetet sipas ministrisë</h3>
+    <p class="lead" style="margin:0 0 10px">Çdo aktivitet i planit të veprimit (PKZH). Vlerësimi i secilit bëhet vetëm me dëshmi të pavarura; kolona «të vlerësuara» rritet me çdo përditësim.</p>
+    <div id="skzhmin"></div>
+    <h3 class="p30sec">Si përditësohet</h3>
+    <ul class="p30pts"><li>Kontrollet automatike të të dhënave bëhen çdo të hënë.</li><li>«Realizuar» vihet vetëm me dëshmi të pavarur (audit, statistika zyrtare, organizata ndërkombëtare, dokument parësor).</li><li>Raporti i vetë Qeverisë nuk mjafton: shënohet «Pa të dhëna» derisa të gjendet dëshmi.</li><li>Çdo aktivitet i vlerësuar ka burimin dhe vitin.</li></ul>
   </section>
   <section id="p30wrap" hidden>
     <div class="pagehead"><h2>Plani i Qeverisë 2026-2030</h2><p class="lead">Programi katërvjeçar ende nuk është publikuar. Këtu shihet çfarë është premtuar deri tani dhe ku qëndron sot.</p></div>
@@ -3099,6 +3122,7 @@ function render() {
   $("paswrap").hidden = searching || M !== "pas";
   $("rankwrap").hidden = searching || M !== "rank";
   $("p30wrap").hidden = searching || M !== "p30";
+  $("skzhwrap").hidden = searching || M !== "skzh";
   $("chainwrap").hidden = searching || M !== "chain";
   $("mapwrap").hidden = searching || M !== "map";
   $("zotwrap").hidden = searching || M !== "zot";
@@ -3937,6 +3961,12 @@ function drawP30Min() {
     return '<div class="pm-c"><div class="pm-t"><span class="e" aria-hidden="true">' + m[1] + '</span><b>' + esc(m[0]) + '</b></div><div class="pm-f">Vijon nga: ' + esc(m[2]) + '</div><div class="pm-chs">' + chips + '</div>' + (m[5] ? '<div class="pm-f">' + esc(m[5]) + ' <span class="es">Burimi: ' + psrc(m[6]) + '</span></div>' : '') + det + '</div>';
   }).join("");
 }
+function p30Tg(g) {
+    var col = g.c === "ok" ? "var(--ok-fill)" : g.c === "bad" ? "var(--bad-fill)" : g.c === "prog" ? "var(--prog-fill)" : "var(--track)";
+    return '<div class="rkcard flat" style="border-top-color:' + col + '"><div class="p30h"><div class="rkt">' + esc(g.t) + '</div><span class="rktr ' + (g.c === "ok" ? "up" : g.c === "bad" ? "down" : "flat") + '">' + esc(g.st) + '</span></div><div class="p30pr"><span>Premtimi</span><b>' + esc(g.pr) + '</b></div><div class="rkw" style="display:block;color:var(--fg)">Sot: ' + esc(g.now) + '</div>' +
+      (g.pct != null ? '<div class="track"><div class="fill" style="width:' + g.pct + '%;background:' + col + '"></div></div>' : '') +
+      (g.note ? '<div class="rkw">' + esc(g.note) + '</div>' : '') + '<div class="es">Burimi: ' + g.s.map(psrc).join(" · ") + '</div></div>';
+}
 function drawP30() {
   drawP30Min();
   $("p30tl").innerHTML = P30TL.map(function (r, i) {
@@ -3946,12 +3976,7 @@ function drawP30() {
     var rows = c.rows ? '<div class="p30rows"><div class="p30r h"><span></span><span>2026</span><span>2027</span><span>2028</span></div>' + c.rows.map(function (r) { return '<div class="p30r"><span>' + esc(r[0]) + '</span><b>' + r[1] + '</b><b>' + r[2] + '</b><b>' + r[3] + '</b></div>'; }).join("") + '</div>' : '';
     return '<div class="rkcard flat"><div class="rkt">' + esc(c.t) + '</div><div class="rkbig"><b>' + esc(c.n) + '</b> <span>' + esc(c.l) + '</span></div>' + rows + '<details class="rk-d"><summary>Më shumë</summary><ul class="p30pts">' + c.pts.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul><div class="es">Burimi: ' + c.src.map(psrc).join(" · ") + '</div></details></div>';
   }).join("");
-  $("p30tg").innerHTML = P30TG.map(function (g) {
-    var col = g.c === "ok" ? "var(--ok-fill)" : g.c === "bad" ? "var(--bad-fill)" : g.c === "prog" ? "var(--prog-fill)" : "var(--track)";
-    return '<div class="rkcard flat" style="border-top-color:' + col + '"><div class="p30h"><div class="rkt">' + esc(g.t) + '</div><span class="rktr ' + (g.c === "ok" ? "up" : g.c === "bad" ? "down" : "flat") + '">' + esc(g.st) + '</span></div><div class="p30pr"><span>Premtimi</span><b>' + esc(g.pr) + '</b></div><div class="rkw" style="display:block;color:var(--fg)">Sot: ' + esc(g.now) + '</div>' +
-      (g.pct != null ? '<div class="track"><div class="fill" style="width:' + g.pct + '%;background:' + col + '"></div></div>' : '') +
-      (g.note ? '<div class="rkw">' + esc(g.note) + '</div>' : '') + '<div class="es">Burimi: ' + g.s.map(psrc).join(" · ") + '</div></div>';
-  }).join("");
+  $("p30tg").innerHTML = P30TG.map(p30Tg).join("");
 }
 (function () {
   IDX.push({ t: "p30", title: "Programi i Qeverisë 2026-2030: ende i papublikuar", ctx: "Qeveria Kurti IV mori mandatin më 13 shtator 2026 · programi katërvjeçar nuk është miratuar" });
@@ -5149,7 +5174,26 @@ $("backbtn").addEventListener("click", function () {
   if (history.state && history.state.app) { history.back(); } else { goMode("home"); }
 });
 readHash();
-drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawMap(); drawZot(); drawQual(); drawAud();
+function drawSkzh() {
+  var cnt = { ok: 0, prog: 0, bad: 0, no: 0 };
+  P30TG.forEach(function (g) { cnt[g.c === "ok" ? "ok" : g.c === "bad" ? "bad" : g.c === "prog" ? "prog" : "no"]++; });
+  var by = {}; PKZH.forEach(function (a) { var sc = chSecOf(a[0]); (by[sc] = by[sc] || { n: 0, ok: 0, prog: 0, bad: 0, ev: 0 }).n++; });
+  Object.keys(RZ).forEach(function (k) { var sc = chSecOf(k), b = by[sc]; var c = vzCls(RZ[k][0]); if (!b || c === "no") return; b.ev++; b[c]++; });
+  var tot = PKZH.length, ev = 0; Object.keys(by).forEach(function (k) { ev += by[k].ev; });
+  var pct = Math.round(ev / tot * 100);
+  $("skzhsum").innerHTML = '<div class="skz"><div><b>' + tot + '</b><span>aktivitete në plan</span></div><div><b>' + ev + '</b><span>të vlerësuara me dëshmi</span></div><div><b>' + P30TG.length + '</b><span>synime të matshme 2030</span></div></div>' +
+    '<div class="vz-mb" role="img" aria-label="' + pct + '% e aktiviteteve janë vlerësuar"><i class="vz-ok" style="width:' + Math.max(pct, 2) + '%"></i></div><p class="es">Vlerësimi ka mbuluar ' + pct + '% të aktiviteteve; pjesa tjetër është «pa të dhëna», jo «e pa realizuar». Synimet 2030: ' + cnt.ok + ' të arritura, ' + cnt.prog + ' në proces, ' + cnt.bad + ' larg ose pa progres, ' + cnt.no + ' pa të dhëna.</p>';
+  $("skzhtg").innerHTML = P30TG.map(p30Tg).join("");
+  $("skzhmin").innerHTML = Object.keys(by).sort(function (a, b) { return by[b].n - by[a].n; }).map(function (k) {
+    var b = by[k], nm = MINNAME[k] || k, w = function (v) { return Math.round(v / b.n * 100); };
+    return '<div class="skm"><div class="skmh"><b>' + esc(nm) + '</b><small>' + b.n + ' aktivitete · ' + b.ev + ' të vlerësuara</small></div>' +
+      '<div class="vz-bar2" role="img" aria-label="' + b.ok + ' të realizuara, ' + b.prog + ' në proces, ' + b.bad + ' me vonesë ose mangësi, ' + (b.n - b.ev) + ' pa vlerësim"><i class="vz-ok" style="width:' + w(b.ok) + '%"></i><i class="vz-prog" style="width:' + w(b.prog) + '%"></i><i class="vz-bad" style="width:' + w(b.bad) + '%"></i></div>' +
+      '<button type="button" class="scopebtn" data-skm="' + esc(k) + '">Shiko aktivitetet →</button></div>';
+  }).join("");
+  IDX.push({ t: "skzh", title: "Strategjia Kombëtare për Zhvillim 2030", ctx: "Synimet 2030 dhe aktivitetet e planit të veprimit, me gjendjen e realizimit", kw: "strategjia kombëtare zhvillim 2030 skzh plani synime aktivitete" });
+}
+$("skzhwrap").addEventListener("click", function (e) { var b = e.target.closest("[data-skm]"); if (!b) return; CHST.sec = b.getAttribute("data-skm"); CHST.n = 30; drawChain(); $("chsec").value = CHST.sec; goMode("chain"); });
+drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawMap(); drawZot(); drawQual(); drawAud();
 IDX.forEach(function (r) { r.h = norm(r.title + " " + r.ctx + " " + (r.pill ? r.pill.l : "") + " " + (r.kw || "") + " " + TYPE[r.t]); });
 render();
 
