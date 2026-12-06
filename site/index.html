@@ -3565,7 +3565,7 @@ function setHash() {
 function readHash() {
   var h = (location.hash || "").replace(/^#/, ""), m;
   if ((m = /^k-([a-z0-9-]+)$/.exec(h))) { $("q").value = m[1].replace(/-/g, " "); return true; }
-  if ((m = /^m-(min|plan|pas|kom|eu|eco|rank|p30|chain|map|zot|qual|sdg|about|prio|krah|mat)(?:~([a-z0-9-]{1,70}))?$/.exec(h))) { MODE = m[1]; $("q").value = ""; DEEPCARD = m[2] || ""; return true; }
+  if ((m = /^m-(min|plan|pas|kom|eu|eco|rank|p30|chain|map|zot|qual|sdg|about|prio|krah|mat|skzh)(?:~([a-z0-9-]{1,70}))?$/.exec(h))) { MODE = m[1]; $("q").value = ""; DEEPCARD = m[2] || ""; return true; }
   return false;
 }
 function goMode(m) {
