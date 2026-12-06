@@ -5387,10 +5387,10 @@ calc();
   }
   function answer(q) {
     var qn = norm(q), tk = toks(q), out = [], i;
-    if (/plan.*(realizu|zbatu|ecur)|realizu.*plan|zbatim.*plan|(realizu|zbatu|ecur).*(plan|premtim)/.test(qn) && /qeveri|plan/.test(qn) && !/komun/.test(qn)) {
+    if (/plan|premtim/.test(qn) && /realiz|zbatu|zbatim|ecur|ecje|perqind|%|progres|arritur|kryer/.test(qn) && !/komun|kryetar|partia|partit/.test(qn)) {
       var rc = { ok: 0, prog: 0, bad: 0 }, rn = 0;
       Object.keys(RZ).forEach(function (k) { var c = vzCls(RZ[k][0]); if (c !== "no") { rc[c]++; rn++; } });
-      return "<b>Plani i mandatit të kaluar (Plani Strategjik dhe Operacional 2021–2025) ka " + PKZH.length + " aktivitete.</b><br>Vetëm " + rn + " janë vlerësuar me dëshmi të pavarura: " + rc.ok + " të realizuara, " + rc.prog + " në proces, " + rc.bad + " me vonesë ose mangësi. Për " + (PKZH.length - rn) + " aktivitete nuk ka ende dëshmi të mjaftueshme, ndaj nuk japim vlerësim.<span class='assrc'>Plani 2026–2030 ende nuk është publikuar. Burimi: dokumentet zyrtare të Qeverisë dhe burime të pavarura, të listuara te çdo aktivitet.</span>" + go("Shih aktivitetet", 'data-gom="chain"');
+      return "<span class=\"asv\">" + rc.ok + " nga " + PKZH.length + " aktivitete janë provuar si të realizuara</span>Plani i mandatit të kaluar (Plani Strategjik dhe Operacional 2021–2025) ka " + PKZH.length + " aktivitete.<br>• " + rc.ok + " janë realizuar (" + (rc.ok / PKZH.length * 100).toFixed(1).replace(".", ",") + "%)<br>• " + rc.prog + " janë në proces (" + (rc.prog / PKZH.length * 100).toFixed(1).replace(".", ",") + "%)<br>• " + rc.bad + " me vonesë ose mangësi (" + (rc.bad / PKZH.length * 100).toFixed(1).replace(".", ",") + "%)<br>• " + (PKZH.length - rn) + " pa të dhëna të mjaftueshme (" + ((PKZH.length - rn) / PKZH.length * 100).toFixed(1).replace(".", ",") + "%)<br>Realizimi vihet vetëm me dëshmi të pavarura; për shumicën e aktiviteteve nuk ka ende dëshmi, ndaj përqindja e vërtetë mund të jetë më e lartë.<span class='assrc'>Plani 2026–2030 ende nuk është publikuar. Burimi: dokumentet zyrtare të Qeverisë dhe burime të pavarura, të listuara te çdo aktivitet.</span>" + go("Shih aktivitetet", 'data-gom="chain"');
     }
     var kn = komFind(qn);
     if (kn) {
