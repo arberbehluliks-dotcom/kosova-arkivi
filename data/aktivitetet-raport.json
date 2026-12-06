@@ -21,7 +21,6 @@
   "k-gracanice",
   "k-haniielezit",
   "k-istog",
-  "k-junik",
   "k-kacanik",
   "k-kamenice",
   "k-kline",
@@ -54,6 +53,7 @@
   "mfpt",
   "mpb",
   "mmphi",
+  "k-junik",
   "k-zubinpotok"
  ],
  "pse": {
@@ -66,7 +66,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [258723 bajt, 6 lidhje /news/, 12 data; cript> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
-   "html /: pa lajme me datë [348780 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/publikohen-rezultatet-e-thirrjes-ne-programin-erasmus-2026-kosova-e-para-ne-ballkanin-perendimor-dhe-e-dyta-ne-te-gjitha-rajonet-e-erasmus-per-numrin-e-koordinatoreve-per-projekte-te-arsimit-te-lar/\"> <picture fetchpriority=\"high\" decoding=\"async\"]"
+   "html /: pa lajme me datë [349354 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/publikohen-rezultatet-e-thirrjes-ne-programin-erasmus-2026-kosova-e-para-ne-ballkanin-perendimor-dhe-e-dyta-ne-te-gjitha-rajonet-e-erasmus-per-numrin-e-koordinatoreve-per-projekte-te-arsimit-te-lar/\"> <picture fetchpriority=\"high\" decoding=\"async\"]"
   ],
   "mfpt": [
    "/feed/: 2",
@@ -100,6 +100,17 @@
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [48520 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]",
    "html /: pa lajme me datë [33515 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
+  ],
+  "k-junik": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë [330133 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
+   "html /lajmet-2/: URLError",
+   "html /news/: pa lajme me datë [327281 bajt, 7 lidhje /news/, 0 data; meta property=\"og:url\" content=\"https://junik.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://junik.rks-gov.net/wp-content/uploads/2024/10/Logo-1.png\"> <meta name=\"twitter:card\" content=\"summary_large_image\"> <meta]",
+   "html /: pa lajme me datë [1085311 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
   ],
   "k-zubinpotok": [
    "/feed/: 2",
