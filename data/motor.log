@@ -3,7 +3,8 @@ OK test_krahasimi
 OK test_vetem_shtim
 OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
+OK test_numrat_e_komunave_perputhen_me_te_dhenat
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 47 | pa feed: 5 | aktivitete: 411
+burime me feed: 46 | pa feed: 6 | aktivitete: 438
 lidhje unike: 414
-kontrolluar 414 | të prishura 14 | të bllokuara 25
+kontrolluar 414 | të prishura 14 | të bllokuara 27

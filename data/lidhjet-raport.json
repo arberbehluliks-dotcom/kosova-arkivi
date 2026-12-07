@@ -272,6 +272,17 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
    "kodi": 429,
    "ku": [
@@ -290,6 +301,15 @@
   {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
+   "ku": [
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
