@@ -1,5 +1,5 @@
 {
- "azhurnuar": "2026-12-06",
+ "azhurnuar": "2026-12-07",
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
@@ -243,6 +243,15 @@
    "ministria": null,
    "titulli": "Nga sot edhe zyrtarisht, rinia, paqja dhe siguria në qendēr të politikave komunale në Mitrovicë  Kryetari i Komunës së Mitrovicës, Faton Peci, ka bërë të ditur se Kuvendi Komunal ka miratuar Deklaratë",
    "url": "https://mitroviceejugut.rks-gov.net/news/nga-sot-edhe-zyrtarisht-rinia-paqja-dhe-siguria-ne-qender-te-politikave-komunale-ne-mitrovice-2/",
+   "data": "2026-12-04"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti’s Address at the 15th Government Meeting  Prishtina, 4 December 2026 Dear Deputy Prime Ministers, Ministers and Deputy Ministers,Dear members of the Government Cabinet and represe",
+   "url": "https://kryeministri.rks-gov.net/en/news/adresimi-i-kryeministrit-kurti-ne-mbledhjen-e-15-te-te-qeverise/",
    "data": "2026-12-04"
   },
   {
@@ -732,6 +741,24 @@
    "data": "2026-12-02"
   },
   {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti Meets with President of the Estonian Parliament, Hussar  Prishtina, 2 December 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, met with the President of the...",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-priti-ne-takim-kryetarin-e-parlamentit-te-estonise-hussar/",
+   "data": "2026-12-02"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti hosts a Thanksgiving lunch for the Chargé d’Affaires of the U.S. Embassy and her staff  Pristina, 2 December 2026 To mark Thanksgiving, the Prime Minister of the Republic of Kosov",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-shtroi-dreke-per-te-ngarkuaren-me-pune-ne-ambasaden-e-shba-se-dhe-stafin-e-saj-ne-shenim-te-dites-se-falenderimeve/",
+   "data": "2026-12-02"
+  },
+  {
    "id": "me",
    "emri": "Ministria e Ekonomisë",
    "lloji": "ministri",
@@ -1060,6 +1087,33 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
+   "titulli": "New Bridge over the Ibër River Inaugurated in Mitrovica, Connecting the Villages of Gushac and Zhabar  Mitrovica, 1 December 2026 Today, the Prime Minister of the Republic of Kosovo, Albin Kurti, toge",
+   "url": "https://kryeministri.rks-gov.net/en/news/perurohet-ura-e-re-mbi-lumin-iber-ne-mitrovice-qe-lidh-fshatrat-gushac-dhe-zhabar/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Statement by Prime Minister Kurti following President Shiroka Pula’s appointment of Lieutenant General Enver Cikaqi as the new Commander of the Kosovo Security Force (KSF)  Pristina, 1 December, 2026 ",
+   "url": "https://kryeministri.rks-gov.net/en/news/deklarimi-i-kryeministrit-kurti-pasi-presidentja-shiroka-pula-emeroi-gjenerallejtenant-enver-cikaqin-komandant-te-ri-te-fsk-se/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "New Municipal Building Inaugurated in Shtime  Shtime, 1 December, 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti—together with the Mayor of the Municipality...",
+   "url": "https://kryeministri.rks-gov.net/en/news/perurohet-objekti-i-ri-i-komunes-se-shtimes/",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
    "titulli": "Svečano otvorena dva renovirana odeljenja prizrenske bolnice  Prizren, 30. novembar 2026. Premijer Republike Kosovo, Albin Kurti, zajedno sa ministrom Zdravlja, Arben Vitia, predsedavajućim Upravnog o",
    "url": "https://kryeministri.rks-gov.net/sr/news/perurohen-dy-reparte-te-transformuara-te-spitalit-te-prizrenit/",
    "data": "2026-11-30"
@@ -1141,6 +1195,15 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
+   "titulli": "Two Transformed Departments of Prizren Hospital Officially Inaugurated  Prizren, 30 November 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, together with the Minister of Health,...",
+   "url": "https://kryeministri.rks-gov.net/en/news/perurohen-dy-reparte-te-transformuara-te-spitalit-te-prizrenit/",
+   "data": "2026-11-30"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
    "titulli": "Premijer Kurti primio je novoizabrane članove Albanskog nacionalnog saveta u cilju formalizacije sporazuma o zajedničkom upravljanju ovom institucijom  Priština, 29. novembar 2026. Sinoć, na Dan naci",
    "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-priti-anetaret-e-sapozgjedhur-te-keshillit-kombetar-shqiptar-per-formalizimin-e-marreveshjes-per-drejtimin-e-perbashket-te-ketij-institucioni/",
    "data": "2026-11-29"
@@ -1179,6 +1242,15 @@
    "ministria": null,
    "titulli": "Të gjitha rrugët në Komunën e Gjilanit janë të kalueshme  Pas reshjeve të borës, ekipet e mirëmbajtjes dimërore janë angazhuar në terren për pastrimin e rrugëve dhe sigurimin e qarkullimit...",
    "url": "https://gjilan.rks-gov.net/news/te-gjitha-rruget-ne-komunen-e-gjilanit-jane-te-kalueshme-3/",
+   "data": "2026-11-29"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti Meets Newly Elected Members of the Albanian National Council to Formalize Agreement on the Joint Leadership of the Institution  Prishtina, 29 November 2026 Last night, on National",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-priti-anetaret-e-sapozgjedhur-te-keshillit-kombetar-shqiptar-per-formalizimin-e-marreveshjes-per-drejtimin-e-perbashket-te-ketij-institucioni/",
    "data": "2026-11-29"
   },
   {
@@ -1377,6 +1449,33 @@
    "ministria": null,
    "titulli": "Kryetari Shaqir Totaj bën homazhe në Varrezat e Dëshmorëve në Landovicë  Urime 28 Nëntori – Dita e Flamurit! \"Siç e kemi bërë tradicionalisht, këtë ditë të shenjtë për kombin tonë e...",
    "url": "https://prizren.rks-gov.net/news/kryetari-shaqir-totaj-ben-homazhe-ne-varrezat-e-deshmoreve-ne-landovice/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti Visited the “Masnesër” Exhibition  Pristina, 28 November, 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, visited the exhibition “Masnesër” (The Day...",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-vizitoi-ekspoziten-masneser/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti paid homage at the “Adem Jashari” Memorial Complex in Prekaz  Prekaz, Skënderaj, 28 November, 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, after returning from ",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-beri-homazhe-ne-kompleksin-memorial-adem-jashari-ne-prekaz-2/",
+   "data": "2026-11-28"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti attended the National Flag-raising ceremony in Vlorë, on the occasion of the 114th anniversary of Albania’s Independence  Vlorë, 28 November, 2026 The Prime Minister of the Republ",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-mori-pjese-ne-ceremonine-e-ngritjes-se-flamurit-kombetar-ne-vlore-me-rastin-e-114-vjetorit-te-pavaresise-se-shqiperise/",
    "data": "2026-11-28"
   },
   {
@@ -1791,6 +1890,15 @@
    "ministria": null,
    "titulli": "Gjimnazi “Ismail Qemali” në Kamenicë shënon Ditën e Shkollës me program festiv kuq e zi  Me një atmosferë festive, të mbushur me emocione dhe frymë atdhetare, Gjimnazi “Ismail Qemali” në Kamenicë ka s",
    "url": "https://kamenice.rks-gov.net/news/gjimnazi-ismail-qemali-ne-kamenice-shenon-diten-e-shkolles-me-program-festiv-kuq-e-zi/",
+   "data": "2026-11-27"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Prime Minister Kurti Attends Reception Hosted by the Embassy of Kosovo in Tirana in Honour of Kosovo Security Force Day  Tirana, 27 November 2026 Tonight, the Prime Minister of the Republic of Kosovo,",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-mori-pjese-ne-pritjen-per-nder-te-dites-se-forces-organizuar-nga-ambasada-e-kosoves-ne-tirane/",
    "data": "2026-11-27"
   },
   {
