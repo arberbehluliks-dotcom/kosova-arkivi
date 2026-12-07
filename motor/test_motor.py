@@ -51,6 +51,34 @@ def test_zbulimi():
     assert r == [{"burimi": "x", "tremujori": "TM1 2027", "url": "https://s/2027/02/V_TM1_2027.pdf"}], r
     assert motor.zbulo(b, "2027-01-15", head=lambda u: 404) == []
 
+def _rrenja():
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+
+def test_numrat_e_komunave_perputhen_me_te_dhenat():
+    """Çdo numër i shkruar dorazi në faqe duhet të përputhet me të dhënat. Gabim = dështim i ndërtimit."""
+    import re
+    R = _rrenja()
+    s = open(os.path.join(R, "site", "index.html"), encoding="utf8").read()
+    d = json.load(open(os.path.join(R, "data", "komunat-dokumentet.json"), encoding="utf8"))
+    K = d["komunat"]
+    assert len(K) == 38, "Duhen 38 komuna në dosjen e dokumenteve"
+    P = d["permbledhje"]
+    for w in ("plani", "raporti", "pzhk"):
+        for l in ("dok", "faqe", "pjes", "fin", "-"):
+            real = sum(1 for k in K if (k.get(w) or {"lloji": "-"})["lloji"] == l)
+            assert P.get(w + "_" + l) == real, "permbledhje e vjetëruar: %s_%s %s != %s" % (w, l, P.get(w + "_" + l), real)
+    m = re.search(r"var KOM = \[(.*?)\n\];", s, re.S)
+    rows = re.findall(r'\[\s*"([^"]+)"\s*,\s*([^,]+),\s*([^,]+),\s*([^,\]]+)', m.group(1))
+    assert len(rows) == 38, "KOM duhet të ketë 38 rreshta"
+    grant = sum(1 for r in rows if r[3].strip() in ("true", "1"))
+    for n in re.findall(r"Vetëm (\d+) nga 38 komunat i plotësuan", s):
+        assert int(n) == grant, "Granti i performancës: teksti thotë %s, të dhënat %s" % (n, grant)
+    assert re.search(r'(\d+) nga 38</span></summary><div class="body">\s*<p class="lead">Vetëm', s).group(1) == str(grant)
+    meas = len(set(re.findall(r'\{ n: "([^"]+)", t: ', s)))
+    for n in re.findall(r"Vetëm (\d+) nga 38 komunat kanë të dhëna të tilla", s):
+        assert int(n) == meas, "Matjet: teksti thotë %s, të dhënat %s" % (n, meas)
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
