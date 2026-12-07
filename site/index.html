@@ -24,6 +24,22 @@
 .accf{display:grid;gap:12px;max-width:560px}.accf label{display:grid;gap:4px;font-weight:600}.accf input[type=email],.accf input[type=text],.accf select,.accf textarea{font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line,#2c3a6b);background:var(--bg,#0f1733);color:inherit;width:100%;box-sizing:border-box}.accf .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.accf .chk input{margin-top:3px;width:20px;height:20px;flex:none}.accf .tg{display:grid;gap:8px}.accf button.pri{padding:13px 16px;border-radius:12px;border:0;background:var(--accent,#7c9cff);color:#0b1230;font:inherit;font-weight:700;cursor:pointer}.accf button.sec{padding:11px 14px;border-radius:12px;border:1px solid var(--line,#2c3a6b);background:transparent;color:inherit;font:inherit;cursor:pointer}.accmsg{padding:10px 12px;border-radius:12px;background:var(--card,#16224a)}
 .komlk{cursor:pointer;color:var(--brand);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .komlk:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:3px}
+.skgg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+@media(min-width:760px){.skgg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.skgc{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:14px;border-radius:16px;background:var(--surface);color:var(--fg);border:1.5px solid var(--line);min-width:0;transition:transform .15s,border-color .15s}
+.skgc:hover{transform:translateY(-2px);border-color:var(--brand)}
+.skgc:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.skgc.on{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand) inset}
+.skgi{font-size:30px;line-height:1}
+.skgn{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
+.skgt{font-size:14px;font-weight:700;line-height:1.25;flex:1;overflow-wrap:anywhere}
+.skgb{display:block;height:7px;border-radius:99px;background:var(--track);overflow:hidden}
+.skgb i{display:block;height:100%;background:var(--brand);border-radius:99px}
+.skgf{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;gap:6px}
+.skgf b{font-size:20px}
+.skgf em{font-style:normal;font-weight:700;color:var(--brand);white-space:nowrap}
+.skgp{margin:6px 0 14px;padding:14px;border-radius:16px;border:1.5px solid var(--brand);scroll-margin-top:80px}
+.skgp h3{margin:0 0 4px}
 </style></head><body>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="ikona/ikona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="ikona/ikona-192.png"><meta name="theme-color" content="#2447a6">
 <title>Monitori i Planit</title>
@@ -5429,19 +5445,30 @@ function drawSkzhPk() {
   // numri që jep vetë përmbledhja e PKZH 2025-2027 (faqja 1), kur ndryshon nga rreshtat e listuar në tabelë
   var SKPDOC = { 6: 162, 8: 164, 11: 91 };
   var NG = {}, mx = 0; ks.forEach(function (g) { var n = 0; Object.keys(G[g]).forEach(function (m) { n += G[g][m].a.length; }); NG[g] = n; if (n > mx) mx = n; });
-  $("skzhpk").innerHTML = '<p class="es">' + SKP.length.toLocaleString("sq") + ' aktivitete në ' + ks.length + ' objektiva, të marra nga tabelat e dokumentit zyrtar (PDF, shkurt 2025).</p>'
-    + '<div class="skpb">' + ks.map(function (g) {
-      return '<div class="skpr"><span class="skpn">' + g + '</span><span class="skpt">' + esc(SKGN[g] || "") + '</span><span class="skpk"><i style="width:' + Math.max(3, Math.round(NG[g] / mx * 100)) + '%"></i></span><b>' + NG[g] + '</b></div>';
-    }).join("") + '</div>'
-    + '<p class="es">Për objektivat 6, 8 dhe 11, numri i aktiviteteve në tabelë ndryshon nga përmbledhja në faqen e parë të dokumentit (162, 164 dhe 91). Këtu shfaqen aktivitetet ashtu siç janë të listuara në tabelë.</p>' + ks.map(function (g) {
-    var n = NG[g], ms = Object.keys(G[g]).sort(function (a, b) { var p = a.split("."), q = b.split("."); return p[1] - q[1] || p[2] - q[2]; });
-    return '<details class="rk-d"><summary>' + g + '. ' + esc(SKGN[g] || "") + ' · ' + n + ' aktivitete' + (SKPDOC[g] ? ' <small>(përmbledhja e dokumentit: ' + SKPDOC[g] + ')</small>' : '') + '</summary>' + ms.map(function (m) {
-      return '<div class="skm"><div class="skmh"><b>' + esc(m) + ' · ' + esc(G[g][m].t) + '</b></div><ul class="p30pts">' + G[g][m].a.map(function (x) {
+  var IC = { 1: "💻", 2: "🛣️", 3: "🌿", 4: "🎓", 5: "💼", 6: "🏥", 7: "🎭", 8: "🛡️", 9: "⚖️", 10: "🏛️", 11: "🌍" };
+  var sel = SKPSEL && G[SKPSEL] ? SKPSEL : 0;
+  var card = function (g) {
+    return '<button type="button" class="skgc' + (+g === +sel ? ' on' : '') + '" data-skg="' + g + '" aria-expanded="' + (+g === +sel) + '"><span class="skgi" aria-hidden="true">' + (IC[g] || "📌") + '</span><span class="skgn">Objektivi ' + g + '</span><span class="skgt">' + esc(SKGN[g] || "") + '</span><span class="skgb"><i style="width:' + Math.max(6, Math.round(NG[g] / mx * 100)) + '%"></i></span><span class="skgf"><b>' + NG[g] + '</b> aktivitete<em>' + (+g === +sel ? 'Mbyll ▲' : 'Hap ▼') + '</em></span></button>';
+  };
+  var panel = "";
+  if (sel) {
+    var ms = Object.keys(G[sel]).sort(function (a, b) { var p = a.split("."), q = b.split("."); return p[1] - q[1] || p[2] - q[2]; });
+    panel = '<div class="skgp" id="skgp"><h3>' + (IC[sel] || "") + ' ' + sel + '. ' + esc(SKGN[sel] || "") + '</h3><p class="es">' + NG[sel] + ' aktivitete të listuara në tabelë' + (SKPDOC[sel] ? ' <small>(përmbledhja e dokumentit: ' + SKPDOC[sel] + ')</small>' : '') + '</p>' + ms.map(function (m) {
+      return '<div class="skm"><div class="skmh"><b>' + esc(m) + ' · ' + esc(G[sel][m].t) + '</b></div><ul class="p30pts">' + G[sel][m].a.map(function (x) {
         return '<li>' + esc(x.t) + (x.i ? ' <small>(' + esc(x.i) + ')</small>' : '') + ' · <small>Pa të dhëna për realizimin</small></li>';
       }).join("") + '</ul></div>';
-    }).join("") + '</details>';
-  }).join("");
+    }).join("") + '</div>';
+  }
+  $("skzhpk").innerHTML = '<p class="es">' + SKP.length.toLocaleString("sq") + ' aktivitete në ' + ks.length + ' objektiva (PKZH 2025–2027). Prek një objektiv për të parë aktivitetet.</p>'
+    + '<div class="skgg">' + ks.map(card).join("") + '</div>' + panel
+    + '<p class="es">Për objektivat 6, 8 dhe 11, numri në tabelë ndryshon nga përmbledhja në faqen e parë të dokumentit (162, 164 dhe 91). Këtu shfaqen aktivitetet ashtu siç janë të listuara në tabelë. Burimi: dokumenti zyrtar (PDF, shkurt 2025).</p>';
 }
+var SKPSEL = 0;
+document.addEventListener("click", function (e) {
+  var b = e.target.closest && e.target.closest("[data-skg]"); if (!b) return;
+  var g = +b.getAttribute("data-skg"); SKPSEL = SKPSEL === g ? 0 : g; drawSkzhPk();
+  if (SKPSEL) setTimeout(function () { var p = $("skgp"); if (p && p.scrollIntoView) p.scrollIntoView({ block: "start", behavior: "smooth" }); }, 60);
+});
 function drawSkzh() {
   var gs = {}; SKP.forEach(function (x) { gs[x.g] = 1; });
   $("skzhsum").innerHTML = '<div class="p30ban" style="margin-bottom:10px"><span class="st">Gjendja më 6 dhjetor 2026</span><h3>Strategjia është në rishikim</h3><p>Qeveria nisi rishikimin afatmesëm me vendimin nr. 10/03 të 30 shtatorit 2026. Vlerësimi afatmesëm ka përfunduar, por nuk është publikuar. Qëllimet dhe treguesit e rinj do të miratohen në Qeveri; deri atëherë vlejnë ata më poshtë.</p><p class="br-n">Burimet: ' + psrc("skzhrev") + ' · ' + psrc("ndspdf") + ' · ' + psrc("pkzh2527") + '</p></div><div class="skz"><div><b>' + SKP.length + '</b><span>aktivitete të PKZH 2025–2027</span></div><div><b>' + Object.keys(gs).length + ' nga 11</b><span>objektiva të përfshirë</span></div><div><b>' + SKT.length + '</b><span>tregues të Strategjisë</span></div></div><p class="es">Realizimi i aktiviteteve nuk është vlerësuar ende: vlerësohet vetëm me dëshmi të pavarura.</p>';
