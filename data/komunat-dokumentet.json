@@ -8,18 +8,18 @@
  },
  "permbledhje": {
   "plani_dok": 20,
-  "plani_faqe": 4,
-  "plani_pjes": 4,
+  "plani_faqe": 3,
+  "plani_pjes": 5,
   "plani_fin": 0,
   "plani_-": 10,
   "raporti_dok": 17,
-  "raporti_faqe": 12,
-  "raporti_pjes": 6,
-  "raporti_fin": 3,
+  "raporti_faqe": 11,
+  "raporti_pjes": 5,
+  "raporti_fin": 5,
   "raporti_-": 0,
   "pzhk_dok": 0,
-  "pzhk_faqe": 25,
-  "pzhk_pjes": 2,
+  "pzhk_faqe": 24,
+  "pzhk_pjes": 3,
   "pzhk_fin": 0,
   "pzhk_-": 11
  },
@@ -109,9 +109,9 @@
     "shenim": "Raporti i performancës komunale 2025 dhe raporti i Kuvendit 2025; raport vjetor i kryetarit nuk gjendet në sitemap"
    },
    "pzhk": {
-    "lloji": "faqe",
-    "url": "https://fushekosove.rks-gov.net/plani-zhvillimor-komunal-ne-fushe-kosove-2013-2023/",
-    "shenim": "PZhK 2013–2023 (skaduar); ftesë për debat publik për PZhK 2023–2031 (draft); nuk gjendet version i miratuar"
+    "lloji": "pjes",
+    "url": "https://fushekosove.rks-gov.net/wp-content/uploads/2025/10/RaportishqyrtimitPublikPerPZHK20252033KomunaFusheKosove.pdf",
+    "shenim": "Raporti i shqyrtimit publik për PZhK 2025–2033 (shqyrtimi 4.8–4.9.2025; 17 kërkesa të pranuara, 8 qytetarë; dokumenti final i pandryshuar). Vetë plani nuk u gjet; lexuar nga ne më 7.12.2026"
    }
   },
   {
@@ -194,9 +194,9 @@
     "shenim": ""
    },
    "raporti": {
-    "lloji": "pjes",
-    "url": "https://istog.rks-gov.net/wp-content/uploads/2026/02/Procesverbal-nga-Degjimi-Publik-Takimi-i-dyte-i-Kryetarit.pdf",
-    "shenim": "Gjendet vetëm procesverbali i dëgjimit publik (takimi i dytë i kryetarit; 2 f., skanim; verifikuar 4.12.2026), JO raporti vjetor i punës; raporti vjetor i kryetarit nuk u gjet"
+    "lloji": "fin",
+    "url": "https://istog.rks-gov.net/wp-content/uploads/2026/04/RAPORTI-FINANCIAR-JANAR-MARS-2026.docx",
+    "shenim": "Raporti financiar janar–mars 2026 (skedar Word; gjetur, ende i palexuar nga ne). Nuk gjendet raport pune i kryetarit; më parë: procesverbal i dëgjimit publik (2026)"
    },
    "pzhk": {
     "lloji": "faqe",
@@ -207,14 +207,14 @@
   {
    "komuna": "Junik",
    "plani": {
-    "lloji": "faqe",
-    "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026?jd_folder=1582",
-    "shenim": "Dosja \"08. Planet strategjike, strategjitë dhe performanca MAPL\" te Transparenca"
+    "lloji": "pjes",
+    "url": "https://junik.rks-gov.net/wp-content/uploads/2026/04/Binder1-1.pdf",
+    "shenim": "Draft i planit të punës 2026 të Kuvendit Komunal (21.4.2026): kalendar seancash; nuk është plani i ekzekutivit/kryetarit. Lexuar nga ne më 7.12.2026"
    },
    "raporti": {
-    "lloji": "faqe",
-    "url": "https://junik.rks-gov.net/raporti-financiar-tm1-per-vitin-2026/",
-    "shenim": "Faqja Transparenca; ka kategori \"Plane Pune dhe Raporte Vjetore\""
+    "lloji": "fin",
+    "url": "https://junik.rks-gov.net/wp-content/uploads/2026/04/Binder1-1.pdf",
+    "shenim": "Raporti i buxhetit komunal janar–mars 2026 (prill 2026): buxheti i miratuar €2.54 mln, shpenzimet 47.45% të mjeteve të alokuara. Raport financiar, jo raport pune. Lexuar nga ne më 7.12.2026"
    },
    "pzhk": {
     "lloji": "faqe",
