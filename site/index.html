@@ -3324,19 +3324,19 @@ var MPCL = {
     return '<p class="br-n" style="margin-top:10px">🔒 Përgjigjet numërohen anonimisht (pa emër, pa IP, pa lidhje mes përgjigjeve), që të kuptojmë çfarë u intereson qytetarëve.</p>' + help;
   },
   sendSet: function (t) {
-    var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KM.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
+    var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KMQ.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
     if (!body.length) return Promise.resolve();
     return this.rpc("add_set", { t: t, p: body });
   },
   auto: function (t) {
     if (!this.on() || this.sent(t)) return;
-    var n = t === "prio" ? PRIO.length : KM.filter(function (q) { return KMA[q[0]]; }).length; if (!n) return;
+    var n = t === "prio" ? PRIO.length : KMQ.filter(function (q) { return KMA[q[0]]; }).length; if (!n) return;
     this.send(t).catch(function () {});
     try { if (localStorage.getItem("mp-set-" + t) === "1") return; } catch (e) {}
     this.sendSet(t).then(function () { try { localStorage.setItem("mp-set-" + t, "1"); } catch (e) {} }).catch(function () {});
   },
   send: function (t) {
-    var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KM.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
+    var body = t === "prio" ? PRIO.map(function (q, i) { return { f: q[2], w: PRA[i] || 0 }; }) : KMQ.filter(function (q) { return KMA[q[0]]; }).map(function (q) { return { c: q[0], a: KMA[q[0]] }; });
     return this.rpc(t === "prio" ? "inc_prio" : "inc_km", { p: body }).then(function () { try { localStorage.setItem("mp-sent-" + t, "1"); } catch (e) {} });
   }
 };
@@ -3379,14 +3379,28 @@ var KM = [["pagat", "💶", "Pagat në sektorin publik duhet të rriten me 50%."
 /*@@KM-END*/
 function shuf(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 var KMA = {}, KMI = 0, KMO = null;
+/* 3 shabllone pyetjesh (nga programet e partive); çdo përsëritje jep shabllonin tjetër */
+var KMSET = [
+  ["pagat", "tvsh-en", "shendet", "serbi", "bursa", "vetting"],
+  ["pensione", "gaz", "bujqesi", "asoc", "klasa", "banesa"],
+  ["tatim", "kosovaa", "mbrojtje", "rinia", "femije", "diaspora"]
+], KMQ = null, KMN = 0;
+function kmPick() {
+  var last = -1; try { last = parseInt(localStorage.getItem("mp_kmt"), 10); if (isNaN(last)) last = -1; } catch (e) { }
+  KMN = (last + 1) % KMSET.length; try { localStorage.setItem("mp_kmt", String(KMN)); } catch (e) { }
+  KMQ = KM.filter(function (q) { return KMSET[KMN].indexOf(q[0]) >= 0; });
+  if (KMQ.length !== KMSET[KMN].length) KMQ = KM.slice(0, 6);
+  KMO = null;
+}
 function drawKm() {
   $("kmnote").textContent = "Partitë janë renditur alfabetikisht. Ulëset janë nga zgjedhjet e 7 qershorit 2026 (KQZ). Programet janë ato që gjetëm të publikuara nga vetë partitë: AAK 2026-2029, LDK 2024, PDK programi elektoral. Numrat e faqeve janë sipas shënimeve të dokumenteve dhe mund të ndryshojnë pak. Pozicionet e VV-së nuk janë përfshirë ende, sepse faqja zyrtare e partisë (vetevendosje.org) shfaq njoftim mirëmbajtjeje (“Së shpejti”) dhe programi nuk është i disponueshëm atje; do të shtohet sapo të publikohet; lidhja drejt programit mbetet më poshtë. Lista Serbe dhe partitë e pakicave nuk janë përfshirë ende.";
-  if (!KMO || KMO.length !== KM.length || KMI === 0) KMO = shuf(KM.map(function (_, i) { return i; }));
-  if (KMI >= KM.length) { drawKmRes(); return; }
+  if (!KMQ) kmPick();
+  if (!KMO || KMO.length !== KMQ.length || KMI === 0) KMO = shuf(KMQ.map(function (_, i) { return i; }));
+  if (KMI >= KMQ.length) { drawKmRes(); return; }
   $("kmres").hidden = true; $("kmq").hidden = false;
-  var q = KM[KMO[KMI]];
+  var q = KMQ[KMO[KMI]];
   var kb = shuf([["Pajtohem", "Pajtohem"], ["Neutral", "Neutral"], ["Nuk pajtohem", "Nuk pajtohem"]]).map(function (x) { return '<button type="button" data-a="' + x[0] + '">' + x[1] + '</button>'; }).join("");
-  $("kmq").innerHTML = '<div class="pr-step">Çështja ' + (KMI + 1) + ' nga ' + KM.length + '</div><div class="pr-bar"><i style="width:' + (KMI / KM.length * 100) + '%"></i></div><div style="font-size:34px" aria-hidden="true">' + q[1] + '</div><p class="pr-st">' + esc(q[2]) + '</p><p class="br-n" style="margin:0 0 8px">Pohimi rrjedh nga programet e partive. Pas përgjigjes shikon çfarë thotë secila, me faqen e programit.</p><div class="pr-ans">' + kb + '</div><button type="button" class="pr-skip" data-a="">Kapërce</button><button type="button" class="pr-skip" data-all="1">Shih krahasimin tani</button>';
+  $("kmq").innerHTML = '<div class="pr-step">Pyetësori ' + (KMN + 1) + ' nga ' + KMSET.length + ' · çështja ' + (KMI + 1) + ' nga ' + KMQ.length + '</div><div class="pr-bar"><i style="width:' + (KMI / KMQ.length * 100) + '%"></i></div><div style="font-size:34px" aria-hidden="true">' + q[1] + '</div><p class="pr-st">' + esc(q[2]) + '</p><p class="br-n" style="margin:0 0 8px">Pohimi rrjedh nga programet e partive. Pas përgjigjes shikon çfarë thotë secila, me faqen e programit.</p><div class="pr-ans">' + kb + '</div><button type="button" class="pr-skip" data-a="">Kapërce</button><button type="button" class="pr-skip" data-all="1">Shih krahasimin tani</button>';
 }
 var KMB = { po: ["✔ E mbështet pohimin", "po"], ndryshe: ["↔ Ofron diçka tjetër", "nd"], hesht: ["– Nuk e trajton", "he"] };
 var KMT = [
@@ -3416,7 +3430,7 @@ function kmOrient() {
 }
 var KMS = { pagat: "Pagat +50%", pensione: "Pension min. €250", tatim: "Pa tatim deri €400", "tvsh-en": "TVSH energji 0%", gaz: "Termocentral me gaz", kosovaa: "Mbyllja e Kosovës A", shendet: "Sigurime shëndetësore", femije: "€50 për fëmijë", serbi: "Njohje reciproke", asoc: "Asociacioni", mbrojtje: "Mbrojtja 4% e PBB", bujqesi: "Bujqësia x3", diaspora: "Agjenci diaspore", bursa: "Fond bursash", klasa: "Klasa me 20 nxënës", vetting: "Vetting", banesa: "Banesa për nevojtarë", rinia: "Trajnim punëkërkuesish" };
 function kmMatrix() {
-  var qs = KM.filter(function (q) { return KMA[q[0]] === "Pajtohem" || KMA[q[0]] === "Nuk pajtohem"; });
+  var qs = KMQ.filter(function (q) { return KMA[q[0]] === "Pajtohem" || KMA[q[0]] === "Nuk pajtohem"; });
   if (!qs.length) return "";
   var th = '<tr><th></th>' + KMP.map(function (pt) { return '<th>' + pt[0] + '</th>'; }).join("") + '</tr>';
   var rows = qs.map(function (q) {
@@ -3439,8 +3453,8 @@ function kmMatrix() {
 }
 function drawKmRes() {
   $("kmq").hidden = true; var r = $("kmres"); r.hidden = false;
-  if (!KMSAVED) { KMSAVED = true; MPCL.auto("km"); MPDB.add("krahasimi-partive", KM.map(function (q) { return { ceshtja: q[0], pohimi: q[2], pergjigjja: KMA[q[0]] || null }; })); }
-  r.innerHTML = kmOrient() + kmMatrix() + KM.map(function (q) {
+  if (!KMSAVED) { KMSAVED = true; MPCL.auto("km"); MPDB.add("krahasimi-partive", KMQ.map(function (q) { return { ceshtja: q[0], pohimi: q[2], pergjigjja: KMA[q[0]] || null }; })); }
+  r.innerHTML = kmOrient() + kmMatrix() + KMQ.map(function (q) {
     var a = KMA[q[0]];
     var ex = KMP.filter(function (pt) { var d = q[3][pt[0]]; return d && d[0] !== "hesht"; }).length;
     return '<div class="km-t"><div class="km-h"><h3>' + q[1] + ' ' + esc(q[2]) + '</h3>' + (ex < 2 ? '<span class="km-chip">Vetëm ' + ex + ' parti e ka trajtuar shprehimisht</span>' : '') + (a ? '<span class="km-chip">Përgjigjja ime: ' + esc(a) + '</span>' : '') + '</div>' + KMP.map(function (pt) {
@@ -3451,7 +3465,7 @@ function drawKmRes() {
       else if (d[0] === "po" && a === "Nuk pajtohem") mt = '<em class="km-m km-m2">Ndryshon nga përgjigjja jote</em>';
       return '<div class="km-p km-' + bd[1] + '"><b>' + pt[0] + '<small>' + esc(pt[3]) + '</small><em class="km-b">' + bd[0] + '</em></b>' + mt + '<span>' + esc(d[1]) + '</span><i>' + (d[2] ? esc(d[2]) + ' · ' : '') + '<a href="' + esc(src[1]) + '" target="_blank" rel="noopener">Burimi</a></i></div>';
     }).join("") + '</div>';
-  }).join("") + '<div class="ab-go"><button type="button" class="shr-btn" id="kmcp">Kopjo orientimin tim</button> <button type="button" class="shr-btn" id="kmre">Fillo përsëri</button></div>' + MPCL.card('km') + MPDB.bar();
+  }).join("") + '<div class="ab-go"><button type="button" class="shr-btn" id="kmcp">Kopjo orientimin tim</button> <button type="button" class="shr-btn" id="kmre">Pyetësor i ri (pyetje të tjera)</button></div>' + MPCL.card('km') + MPDB.bar();
 }
 function kmText() {
   var d = document.createElement("div"); d.innerHTML = kmOrient();
@@ -3465,10 +3479,10 @@ document.getElementById("krahwrap").addEventListener("click", function (e) {
     try { navigator.clipboard.writeText(t).then(function () { b.textContent = "U kopjua"; }, function () { b.textContent = "Nuk u kopjua"; }); } catch (x) { b.textContent = "Nuk u kopjua"; }
     return;
   }
-  if (e.target.closest("#kmre")) { KMA = {}; KMI = 0; KMSAVED = false; drawKm(); return; }
-  if (e.target.closest("[data-all]")) { KMI = KM.length; drawKm(); return; }
+  if (e.target.closest("#kmre")) { KMA = {}; KMI = 0; KMSAVED = false; KMQ = null; drawKm(); return; }
+  if (e.target.closest("[data-all]")) { KMI = KMQ.length; drawKm(); return; }
   var a = e.target.closest("[data-a]"); if (!a) return;
-  if (a.dataset.a) KMA[KM[KMO[KMI]][0]] = a.dataset.a;
+  if (a.dataset.a) KMA[KMQ[KMO[KMI]][0]] = a.dataset.a;
   KMI++; drawKm();
 });
 
