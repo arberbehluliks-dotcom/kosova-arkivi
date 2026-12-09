@@ -1,0 +1,199 @@
+#!/usr/bin/env python3
+"""Arkivi i dokumenteve: ruan kopjen e çdo dokumenti (PDF, Word, Excel) të përmendur në të dhënat.
+
+Pse: një dokument publik (program partie, plan, raport) mund të hiqet nga faqja e burimit.
+Platforma duhet të mbajë vetë kopjen, me datën e marrjes dhe gjurmën SHA-256.
+
+Rregulla:
+- Çdo URL në data/*.json që mban .pdf/.doc/.docx/.xls/.xlsx/.ppt/.pptx, plus data/arkivi-shtese.json.
+- Një skedar i ruajtur nuk mbishkruhet kurrë. Nëse burimi ndryshon, ruhet versioni i ri si skedar i ri.
+- Vetëm dokumente të vërteta (kontroll i kokës së skedarit); faqet HTML nuk ruhen.
+- Nuk dështon kurrë: gabimet shkruhen në indeks dhe procesi del me kod 0.
+- Teksti i nxjerrë (.txt) ruhet pranë skedarit për kërkim.
+"""
+import argparse, glob, hashlib, json, os, re, subprocess, sys, time, zipfile, datetime
+from urllib.parse import urlparse, unquote
+
+EXT = r"(?:pdf|docx?|xlsx?|pptx?)"
+MAX_FILE = 40 * 1024 * 1024        # mbi 40 MB: shënohet "tepër i madh"
+MAX_RUN = 300 * 1024 * 1024        # sa shkarkohet në një ekzekutim
+MAGIC = {
+    "pdf": [b"%PDF"], "doc": [b"\xd0\xcf\x11\xe0"], "xls": [b"\xd0\xcf\x11\xe0"], "ppt": [b"\xd0\xcf\x11\xe0"],
+    "docx": [b"PK\x03\x04"], "xlsx": [b"PK\x03\x04"], "pptx": [b"PK\x03\x04"],
+}
+
+
+def sot():
+    return datetime.date.today().isoformat()
+
+
+def gjej_urlt(data_dir):
+    """Rendi: shtesat e dorëzuara dorazi (programet e partive) së pari, pastaj çdo URL tjetër."""
+    dalja, parë = [], set()
+
+    def shto(u, grupi, titulli=""):
+        u = u.strip().replace("&amp;", "&")
+        if u and u not in parë:
+            parë.add(u)
+            dalja.append({"url": u, "grupi": grupi, "titulli": titulli})
+
+    sh = os.path.join(data_dir, "arkivi-shtese.json")
+    if os.path.exists(sh):
+        for x in json.load(open(sh, encoding="utf8")).get("dokumentet", []):
+            shto(x["url"], x.get("grupi", "shtesë"), x.get("titulli", ""))
+    for f in sorted(glob.glob(os.path.join(data_dir, "**", "*.json"), recursive=True)):
+        if os.path.basename(f) == "arkivi-shtese.json":
+            continue
+        try:
+            t = open(f, encoding="utf8").read()
+        except Exception:
+            continue
+        for u in re.findall(r"https?://[^\"\s\\\)\]]+\.%s(?:\?[^\"\s\\]*)?" % EXT, t, re.I):
+            shto(u, os.path.basename(f)[:-5])
+    return dalja
+
+
+def lloji_nga(url, cd=""):
+    m = re.search(r"\.(%s)(?:\?|$)" % EXT, url, re.I)
+    return (m.group(1).lower() if m else "pdf")
+
+
+def emri(url, lloji):
+    p = urlparse(url)
+    baza = unquote(os.path.basename(p.path)) or "dokument"
+    baza = re.sub(r"\.%s$" % EXT, "", baza, flags=re.I)
+    baza = re.sub(r"[^A-Za-z0-9._-]+", "-", baza).strip("-")[:70] or "dokument"
+    h = hashlib.sha1(url.encode()).hexdigest()[:8]
+    host = re.sub(r"[^a-z0-9.-]", "", p.netloc.lower())
+    return os.path.join(host, "%s-%s.%s" % (baza, h, lloji))
+
+
+def tekst_pdf(shteg):
+    try:
+        r = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", shteg, "-"], capture_output=True, timeout=180)
+        return r.stdout.decode("utf8", "replace")[:6_000_000]
+    except Exception:
+        return ""
+
+
+def tekst_ooxml(shteg, lloji):
+    try:
+        z = zipfile.ZipFile(shteg)
+        pjes = {"docx": ["word/document.xml"], "pptx": [n for n in z.namelist() if n.startswith("ppt/slides/slide")],
+                "xlsx": ["xl/sharedStrings.xml"]}.get(lloji, [])
+        t = []
+        for n in pjes:
+            try:
+                x = z.read(n).decode("utf8", "replace")
+            except KeyError:
+                continue
+            x = re.sub(r"</w:p>|</a:p>|</si>", "\n", x)
+            t.append(re.sub(r"<[^>]+>", "", x))
+        return "\n".join(t)[:6_000_000]
+    except Exception:
+        return ""
+
+
+def merr(url, kufi):
+    import requests
+    s = requests.Session()
+    s.headers["User-Agent"] = "Mozilla/5.0 (compatible; MonitoriPlanitArkivi/1.0)"
+    gabim = ""
+    for prov in range(3):
+        try:
+            r = s.get(url, timeout=(15, 90), stream=True, allow_redirects=True)
+            if r.status_code != 200:
+                return None, "HTTP %d" % r.status_code
+            gj = int(r.headers.get("Content-Length") or 0)
+            if gj > kufi:
+                return None, "tepër i madh (%d MB)" % (gj // 1048576)
+            buf = bytearray()
+            for ch in r.iter_content(262144):
+                buf += ch
+                if len(buf) > kufi:
+                    return None, "tepër i madh (>%d MB)" % (kufi // 1048576)
+            return bytes(buf), ""
+        except Exception as e:
+            gabim = type(e).__name__ + ": " + str(e)[:120]
+            time.sleep(2 * (prov + 1))
+    return None, gabim
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--data", default="data")
+    ap.add_argument("--arkivi", default="arkivi/dokumentet")
+    ap.add_argument("--rikontrollo", action="store_true", help="shkarko edhe të ruajturit për të gjetur ndryshime")
+    ap.add_argument("--max-run", type=int, default=MAX_RUN)
+    a = ap.parse_args()
+    os.makedirs(a.arkivi, exist_ok=True)
+    ix_shteg = os.path.join(a.arkivi, "indeksi.json")
+    ix = json.load(open(ix_shteg, encoding="utf8")) if os.path.exists(ix_shteg) else {"pershkrim": "", "dokumentet": {}}
+    ix["pershkrim"] = ("Kopje e dokumenteve publike të përmendura në platformë, me datën e marrjes dhe SHA-256. "
+                       "Nuk mbishkruhen; ndryshimet e burimit ruhen si version i ri.")
+    D = ix["dokumentet"]
+    urls = gjej_urlt(a.data)
+    shkarkuar = 0
+    stat = {"ri": 0, "ekzistues": 0, "dështuar": 0, "ndryshuar": 0}
+    for x in urls:
+        u = x["url"]
+        rec = D.get(u)
+        if rec and rec.get("statusi") == "ruajtur" and not a.rikontrollo:
+            stat["ekzistues"] += 1
+            continue
+        if rec and rec.get("statusi") in ("tepër i madh", "jo-dokument") and not a.rikontrollo:
+            continue
+        if shkarkuar >= a.max_run:
+            break
+        lloji = lloji_nga(u)
+        trup, gabim = merr(u, MAX_FILE)
+        if trup is None:
+            D[u] = {"statusi": "tepër i madh" if gabim.startswith("tepër") else "dështuar", "gabimi": gabim,
+                    "provuar": sot(), "grupi": x["grupi"], "titulli": x["titulli"]}
+            stat["dështuar"] += 1
+            continue
+        if not any(trup.startswith(m) for m in MAGIC.get(lloji, [b"%PDF"])):
+            D[u] = {"statusi": "jo-dokument", "gabimi": "përgjigja nuk është skedar %s (ndoshta faqe HTML)" % lloji,
+                    "provuar": sot(), "grupi": x["grupi"], "titulli": x["titulli"]}
+            stat["dështuar"] += 1
+            continue
+        sha = hashlib.sha256(trup).hexdigest()
+        if rec and rec.get("sha256") == sha:
+            rec["kontrolluar"] = sot()
+            stat["ekzistues"] += 1
+            continue
+        rel = emri(u, lloji)
+        if rec and rec.get("skedari"):
+            rel = rel.rsplit(".", 1)[0] + "--" + sot() + "." + lloji
+            stat["ndryshuar"] += 1
+        shteg = os.path.join(a.arkivi, rel)
+        os.makedirs(os.path.dirname(shteg), exist_ok=True)
+        with open(shteg, "wb") as f:
+            f.write(trup)
+        shkarkuar += len(trup)
+        tx = tekst_pdf(shteg) if lloji == "pdf" else tekst_ooxml(shteg, lloji)
+        txs = ""
+        if tx.strip():
+            txs = rel.rsplit(".", 1)[0] + ".txt"
+            open(os.path.join(a.arkivi, txs), "w", encoding="utf8").write(tx)
+        versione = (rec or {}).get("versione", [])
+        if rec and rec.get("skedari"):
+            versione = versione + [{"skedari": rec["skedari"], "sha256": rec["sha256"], "arkivuar": rec["arkivuar"]}]
+        D[u] = {"statusi": "ruajtur", "skedari": rel, "teksti": txs, "bajte": len(trup), "sha256": sha, "arkivuar": sot(),
+                "kontrolluar": sot(), "grupi": x["grupi"], "titulli": x["titulli"], "lloji": lloji,
+                "tekst_i_lexueshem": bool(txs), "versione": versione}
+        stat["ri"] += 1
+    ix["azhurnuar"] = sot()
+    ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument")}
+    ix["permbledhje"]["total_urla"] = len(urls)
+    json.dump(ix, open(ix_shteg, "w", encoding="utf8"), ensure_ascii=False, indent=1)
+    print("Arkivi:", stat, ix["permbledhje"], "MB shkarkuar:", shkarkuar // 1048576)
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as e:  # nuk dështon kurrë
+        print("Arkivi: gabim i papritur, ndërpritet pa dështim:", type(e).__name__, e)
+        sys.exit(0)

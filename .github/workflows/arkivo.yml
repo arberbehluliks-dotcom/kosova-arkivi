@@ -1,0 +1,38 @@
+name: Arkivo dokumentet
+# Ruan kopjen e çdo dokumenti publik (PDF/Word/Excel) të përmendur në të dhëna, në arkivi/dokumentet/.
+# Nuk dështon kurrë: gabimet shkruhen në arkivi/dokumentet/indeksi.json.
+on:
+  schedule: [{cron: "30 3 * * *"}]   # çdo ditë 03:30 UTC (pas përfundimit të arkivimit fillestar nuk bën asgjë)
+  workflow_dispatch: {}
+  push:
+    paths: ["data/arkivi-shtese.json", "motor/arkivo.py", ".github/workflows/arkivo.yml"]
+permissions: {contents: write}
+concurrency: {group: arkivo, cancel-in-progress: false}
+jobs:
+  arkivo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests==2.34.2
+        continue-on-error: true
+      - name: Arkivo
+        continue-on-error: true
+        run: python3 motor/arkivo.py --data data --arkivi arkivi/dokumentet
+      - name: Ruaj në depo
+        continue-on-error: true
+        run: |
+          git config user.name "arkivi"; git config user.email "arkivi@users.noreply.github.com"
+          git add -A arkivi/dokumentet
+          git diff --cached --quiet && exit 0
+          git commit -qm "Arkivi i dokumenteve $(date -I)"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            if git rebase -q -X theirs "origin/$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          echo "Ruajtja dështoi pas 4 provash; do të riprovohet në ekzekutimin tjetër." >&2
+          exit 0
