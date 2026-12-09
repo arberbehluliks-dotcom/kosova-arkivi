@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- © 2026 Monitori i Planit. Të gjitha të drejtat e rezervuara. Ndalohet kopjimi i kodit, dizajnit dhe metodologjisë pa leje me shkrim. -->
+<!-- © 2026 Pasqyra e Kosovës. Të gjitha të drejtat e rezervuara. Ndalohet kopjimi i kodit, dizajnit dhe metodologjisë pa leje me shkrim. -->
 <html lang="sq"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://chhmoyqhhcvqudaewnjw.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Pasqyra për administratorin</title>
@@ -82,9 +82,9 @@ function loadEmail(){var m=ST("mp-emails")||{};$("le").value=m[inst()]||""}
 function build(){
   var I=inst(),k=$("lk").value,P=$("lp").value.trim()||"janar–qershor 2026",A=$("la").value.trim()||"[aktiviteti]",N=$("ln").value.trim()||"[Emri yt]";
   $("lbact").hidden=!(k==="verifiko"||k==="korrigjim");
-  var head="I nderuar/E nderuar,\n\nPo ju drejtohem nga projekti civil «Monitori i Planit», që ndjek publikisht realizimin e planeve të institucioneve të Kosovës vetëm me burime të hapura.\n\n";
+  var head="I nderuar/E nderuar,\n\nPo ju drejtohem nga projekti civil «Pasqyra e Kosovës», që ndjek publikisht realizimin e planeve të institucioneve të Kosovës vetëm me burime të hapura.\n\n";
   var law="Bazuar në Ligjin Nr. 06/L-081 për Qasje në Dokumente Publike, ";
-  var tail="\n\nKërkesa është për qëllim publik. Nëse dokumenti është i publikuar, mjafton të më dërgoni lidhjen ku gjendet.\n\nFaleminderit për bashkëpunimin.\n\n"+N+"\nMonitori i Planit";
+  var tail="\n\nKërkesa është për qëllim publik. Nëse dokumenti është i publikuar, mjafton të më dërgoni lidhjen ku gjendet.\n\nFaleminderit për bashkëpunimin.\n\n"+N+"\nPasqyra e Kosovës";
   var sub,body;
   if(k==="plan"){sub="Kërkesë për planin e punës 2026 – "+I;body=head+law+"ju lutem të më dërgoni:\n1. Planin e punës të "+I+" për vitin 2026, me afate, drejtoritë përgjegjëse dhe buxhetin për secilin projekt.\n2. Çdo program ose strategji qeverisëse në fuqi për vitin 2026."+tail}
   else if(k==="raport"){sub="Kërkesë për raportin e realizimit ("+P+") – "+I;body=head+law+"ju lutem të më dërgoni raportin e realizimit të planit të punës për periudhën "+P+", ku për secilin aktivitet të shihet:\n1. çfarë ishte planifikuar (afati dhe buxheti),\n2. çfarë është realizuar deri më tani (në numra ose përqindje),\n3. nëse ka vonesa, arsyeja dhe afati i ri."+tail}

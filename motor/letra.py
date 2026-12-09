@@ -29,7 +29,7 @@ def letter(code, rows, rz):
     o = [f"<!doctype html><meta charset=utf-8><title>Letër provë: {code}</title><body style='font:15px/1.5 system-ui;max-width:760px;margin:24px auto;padding:0 16px'>",
          f"<p><b>PROVË: nuk është dërguar.</b> Data e gjenerimit: {today}</p>",
          f"<h2>Njoftim tremujor për realizimin e planit: {html.escape(INST.get(code, code))}</h2>",
-         "<p>Monitori i Planit është platformë qytetare që krahason Planin Strategjik dhe Operacional 2021-2025 me dëshmitë e pavarura. "
+         "<p>Pasqyra e Kosovës është platformë qytetare që krahason Planin Strategjik dhe Operacional 2021-2025 me dëshmitë e pavarura. "
          "Më poshtë janë aktivitetet e institucionit tuaj dhe statusi ynë i tanishëm. Nëse keni dokument që e ndryshon një status, dërgojeni dhe do ta shqyrtojmë.</p>",
          f"<p><b>Mbulimi:</b> për {len(known)} nga {len(mine)} aktivitete të verifikuara me dokumentin kemi dëshmi të pavarur.</p>",
          "<table border=1 cellpadding=6 cellspacing=0 style='border-collapse:collapse;width:100%'><tr><th>Kodi</th><th>Aktiviteti</th><th>Buxheti</th><th>Statusi</th><th>Çka e ndryshon</th></tr>"]

@@ -1,4 +1,4 @@
-# Monitori i Planit: arkitektura
+# Pasqyra e Kosovës: arkitektura
 
 ## Parimi
 Të dhënat dhe kodi jetojnë këtu (GitHub), jo në bisedë. Faqja është vetëm një pamje e të dhënave.

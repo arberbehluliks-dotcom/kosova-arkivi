@@ -1,4 +1,4 @@
--- Monitori i Planit: statistika anonime e pyetësorëve (vetëm numëratorë, pa të dhëna individuale)
+-- Pasqyra e Kosovës: statistika anonime e pyetësorëve (vetëm numëratorë, pa të dhëna individuale)
 -- Ekzekutoje te Supabase > SQL Editor. Pastaj kopjo "Project URL" dhe "anon public key" te site/index.html (MPCLOUD).
 create table if not exists pr_counts (
   fusha text not null check (char_length(fusha) <= 12),
