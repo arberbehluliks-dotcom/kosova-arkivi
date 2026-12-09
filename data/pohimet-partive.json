@@ -34,7 +34,7 @@
    "AAK": [
     "po",
     "Pensionet bazike të moshës rriten në 250 euro.",
-    "f. 31"
+    "f. 29"
    ],
    "LDK": [
     "ndryshe",
@@ -125,9 +125,9 @@
     "sek. 3.5"
    ],
    "AAK": [
-    "hesht",
-    "Nuk e trajton në pjesën e lexuar.",
-    ""
+    "po",
+    "Dekompozim i termocentralit Kosova A, si masë për ajrin e pastër.",
+    "f. 50"
    ]
   }
  ],
@@ -164,14 +164,14 @@
     "sek. 2.3"
    ],
    "AAK": [
-    "hesht",
-    "Nuk e trajton në pjesën e lexuar.",
-    ""
+    "ndryshe",
+    "Shtesë €150 në muaj për çdo fëmijë deri në 16 vjeç, jo €50.",
+    "f. 67"
    ],
    "LDK": [
-    "hesht",
-    "Nuk e trajton në pjesën e lexuar.",
-    ""
+    "ndryshe",
+    "Grant €5,000 për fëmijën e tretë dhe skemë për të posalindurit, jo shtesë mujore.",
+    "sek. 5.1-5.2"
    ]
   }
  ],
@@ -296,9 +296,9 @@
     "sek. 7.9"
    ],
    "LDK": [
-    "hesht",
-    "Bursat nuk trajtohen në pjesën e lexuar. Premton rritje të përhershme të buxhetit të arsimit.",
-    "f. 28"
+    "ndryshe",
+    "Bursa vetëm për trajnim profesional të të pafavorizuarve. Fond bursash për studentët nuk parashikohet. Premton rritje të përhershme të buxhetit të arsimit.",
+    "sek. 3.1"
    ],
    "AAK": [
     "hesht",
@@ -358,13 +358,13 @@
   {
    "AAK": [
     "ndryshe",
-    "Rritje investimesh në strehim publik, pa numra.",
-    "f. 36"
+    "Banesa për çiftet e reja përmes programit të qeverisë dhe partneritetit publiko-privat; më shumë investime në strehim publik.",
+    "f. 36, 67"
    ],
    "LDK": [
-    "hesht",
-    "Ka vetëm titullin “Incentiva për banim”, pa përmbajtje në pjesën e lexuar.",
-    "sek. 5.4, f. 84"
+    "ndryshe",
+    "Norma të ulëta interesi, hipoteka speciale dhe subvencione direkte për familjet e reja që blejnë shtëpi.",
+    "sek. 5.4"
    ],
    "PDK": [
     "hesht",
@@ -392,6 +392,402 @@
     "ndryshe",
     "Fond për Papunësinë dhe programe të arsimit profesional që çojnë drejt punësimit.",
     "sek. 2.5, 7.7"
+   ]
+  }
+ ],
+ [
+  "tvsh-brenda",
+  "🧾",
+  "TVSH-ja për mallrat e importuara duhet të mblidhet brenda vendit, jo në kufi.",
+  {
+   "PDK": [
+    "po",
+    "Pagesa e TVSH-së kalon në brendësi të vendit, pas shitjes së produkteve, jo në momentin e importit.",
+    "sek. 1.2"
+   ],
+   "AAK": [
+    "po",
+    "Brenda një viti nga ardhja në qeveri, mbledhja e TVSH-së bëhet pas shitjes dhe në brendësi të vendit.",
+    "f. 34"
+   ],
+   "LDK": [
+    "po",
+    "Struktura për mbledhjen e TVSH-së brenda vendit (Pakoja Fiskale 2.0).",
+    "sek. 1.9"
+   ]
+  }
+ ],
+ [
+  "pagamin",
+  "💼",
+  "Paga minimale duhet të jetë së paku €500 në muaj.",
+  {
+   "AAK": [
+    "po",
+    "Nuk do të ketë pagë minimale nën 500 euro.",
+    "f. 5"
+   ],
+   "PDK": [
+    "hesht",
+    "Nuk cakton pagë minimale në pjesën e lexuar.",
+    ""
+   ],
+   "LDK": [
+    "hesht",
+    "Nuk cakton pagë minimale. Koeficienti i pagave publike rritet nga €110 në €150.",
+    "sek. 1.3"
+   ]
+  }
+ ],
+ [
+  "lehonia",
+  "🍼",
+  "Pushimi i lehonisë duhet të zgjatet deri në 16 muaj.",
+  {
+   "AAK": [
+    "po",
+    "Pushim lehonie deri në 16 muaj për nënën dhe tre muaj për babain.",
+    "f. 67"
+   ],
+   "PDK": [
+    "ndryshe",
+    "Mbështetje financiare për lehonat përmes skemave shtet–punëdhënës. Afati nuk caktohet.",
+    "sek. 2.4"
+   ],
+   "LDK": [
+    "hesht",
+    "Nuk e trajton pushimin e lehonisë në pjesën e lexuar.",
+    ""
+   ]
+  }
+ ],
+ [
+  "fmije3",
+  "👪",
+  "Familjet duhet të marrin grant të veçantë për fëmijën e tretë.",
+  {
+   "LDK": [
+    "po",
+    "Grant €5,000 për çdo fëmijë të tretë.",
+    "sek. 5.1"
+   ],
+   "AAK": [
+    "po",
+    "Subvencion €1,500 për lindjen e parë, €2,500 për të dytën dhe €3,500 për të tretën.",
+    "f. 67"
+   ],
+   "PDK": [
+    "ndryshe",
+    "Shtesë €50 në muaj për çdo fëmijë deri në 16 vjeç, pa grant sipas radhës së lindjes.",
+    "sek. 2.3"
+   ]
+  }
+ ],
+ [
+  "veteranet",
+  "🎖️",
+  "Pensioni i veteranëve të UÇK-së duhet të barazohet me pagën minimale.",
+  {
+   "AAK": [
+    "po",
+    "Pensioni i veteranëve barazohet me pagën minimale, që nis në €500.",
+    "f. 29"
+   ],
+   "PDK": [
+    "ndryshe",
+    "Përfitimet e kategorive të luftës rriten 50%. Vlera nuk lidhet me pagën minimale.",
+    "sek. 2.2"
+   ],
+   "LDK": [
+    "hesht",
+    "Nuk cakton vlerën e pensionit. Synon heqjen e përfituesve të rremë nga lista.",
+    "sek. 21.1"
+   ]
+  }
+ ],
+ [
+  "cerdhe",
+  "🧸",
+  "Shteti duhet të ndërtojë 80 çerdhe publike brenda katër vjetësh.",
+  {
+   "LDK": [
+    "po",
+    "80 çerdhe publike të reja në 4 vjet, me buxhet €60 milionë.",
+    "sek. 7.1"
+   ],
+   "PDK": [
+    "ndryshe",
+    "Ndërtim dhe renovim çerdhesh e kopshtesh të reja, pa numër dhe pa afat.",
+    "sek. 7.1"
+   ],
+   "AAK": [
+    "ndryshe",
+    "Zgjerim i shërbimeve të kujdesit për fëmijë, përfshirë çerdhe. Pa numër.",
+    "f. 66"
+   ]
+  }
+ ],
+ [
+  "hekurudha",
+  "🚆",
+  "Duhet të ndërtohet hekurudhë që e lidh Kosovën me Shqipërinë.",
+  {
+   "AAK": [
+    "po",
+    "Ndërtim i hekurudhës Kosovë–Shqipëri për qasje në porte.",
+    "f. 47"
+   ],
+   "PDK": [
+    "po",
+    "Lidhja hekurudhore Kosovë–Shqipëri si projekt strategjik.",
+    "sek. 1.7"
+   ],
+   "LDK": [
+    "ndryshe",
+    "Rehabilitim i tri linjave ekzistuese: Xërxe–Prizren, Klinë–Pejë dhe Hani i Elezit–Fushë Kosovë.",
+    "sek. 4.8"
+   ]
+  }
+ ],
+ [
+  "garda",
+  "🪖",
+  "Kosova duhet të ketë Gardë Kombëtare.",
+  {
+   "PDK": [
+    "po",
+    "Garda Kombëtare si strukturë shtesë mbështetëse, me rol civil e mbrojtës.",
+    "sek. 9.4"
+   ],
+   "AAK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ],
+   "LDK": [
+    "hesht",
+    "Nuk parashikon Gardë Kombëtare. Përmend vetëm bashkëpunimin me Gardën Kombëtare të Iowa-s.",
+    ""
+   ]
+  }
+ ],
+ [
+  "solare",
+  "☀️",
+  "Shteti duhet të subvencionojë panelet solare për familjet dhe bizneset.",
+  {
+   "PDK": [
+    "po",
+    "Subvencione 30–50% për panelet solare, për familje dhe biznese.",
+    "sek. 3.8"
+   ],
+   "LDK": [
+    "ndryshe",
+    "Parqe solare me 500 MW dhe panele solare në mbi 70% të institucioneve publike.",
+    "sek. 2.4"
+   ],
+   "AAK": [
+    "ndryshe",
+    "Zhvillim i kapaciteteve të rinovueshme nga dielli, era dhe energjia gjeotermale.",
+    "f. 41"
+   ]
+  }
+ ],
+ [
+  "ngrohje",
+  "🌡️",
+  "Ngrohja qendrore duhet të ndërtohet në qytete të tjera.",
+  {
+   "PDK": [
+    "po",
+    "Ngrohje qendrore nga termocentralet në të paktën pesë qytete.",
+    "sek. 3.9"
+   ],
+   "AAK": [
+    "po",
+    "Ndërtimi i 7 qendrave për ngrohje qendrore me biomasë.",
+    "f. 41"
+   ],
+   "LDK": [
+    "ndryshe",
+    "Dyfishim i koogjenerimit dhe zgjerim i ngrohjes qendrore në Prishtinë dhe Obiliq.",
+    "sek. 2.11"
+   ]
+  }
+ ],
+ [
+  "gazifik",
+  "🔥",
+  "Kosova duhet të ketë rrjet të gazit natyror.",
+  {
+   "PDK": [
+    "po",
+    "Gazifikim i fazuar, me projekte pilot në zona urbane e industriale.",
+    "sek. 3.6"
+   ],
+   "LDK": [
+    "po",
+    "Linjë gazi nga Hani i Elezit deri në Mitrovicë, rreth €120 milionë.",
+    "sek. 2.2"
+   ],
+   "AAK": [
+    "po",
+    "Kërkim i mundësisë për gazsjellës nga Shkupi dhe plan master për infrastrukturën e gazit.",
+    "f. 41, 47"
+   ]
+  }
+ ],
+ [
+  "telekom",
+  "📞",
+  "Telekomi i Kosovës duhet të privatizohet.",
+  {
+   "LDK": [
+    "po",
+    "Privatizim i Telekomit dhe liberalizim i tregut.",
+    "sek. 1.4"
+   ],
+   "AAK": [
+    "ndryshe",
+    "Do të përfundojë procesi i privatizimit. Telekomi nuk përmendet.",
+    "f. 33"
+   ],
+   "PDK": [
+    "ndryshe",
+    "Listim i pjesshëm i ndërmarrjeve publike në Bursë, pa cenuar pronësinë publike. Telekomi nuk përmendet.",
+    "sek. 1.9"
+   ]
+  }
+ ],
+ [
+  "avio",
+  "✈️",
+  "Kosova duhet të ketë aviokompani kombëtare.",
+  {
+   "LDK": [
+    "po",
+    "Aviokompani kombëtare me 4 deri në 8 avionë, rreth €70 milionë nga qeveria.",
+    "sek. 1.8"
+   ],
+   "AAK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ],
+   "PDK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ]
+  }
+ ],
+ [
+  "tereditor",
+  "🏫",
+  "Shkollat publike duhet të kalojnë në mësim tërëditor.",
+  {
+   "LDK": [
+    "po",
+    "Mësim tërëditor, pilot në 5 komuna nga viti i tretë i qeverisjes.",
+    "sek. 7.3"
+   ],
+   "AAK": [
+    "po",
+    "Zgjerim i shërbimeve të kujdesit, përfshirë shkolla me orar të plotë ditor. Pa afat.",
+    "f. 66"
+   ],
+   "PDK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ]
+  }
+ ],
+ [
+  "legaliz",
+  "🏗️",
+  "Ndërtimet e paligjshme duhet të legalizohen me tarifë simbolike.",
+  {
+   "PDK": [
+    "po",
+    "Legalizim i ndërtimeve me tarifë simbolike.",
+    "sek. 1.8"
+   ],
+   "LDK": [
+    "ndryshe",
+    "Mbikëqyrje rigoroze e ndërtimeve dhe digjitalizim i procesit. Legalizimi nuk përmendet.",
+    "sek. 14.3, 14.6"
+   ],
+   "AAK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ]
+  }
+ ],
+ [
+  "fondpun",
+  "🛟",
+  "Duhet të krijohet Fond i Papunësisë për ata që humbasin punën.",
+  {
+   "PDK": [
+    "po",
+    "Fond për Papunësinë me mbështetje financiare të përkohshme dhe trajnim.",
+    "sek. 2.5"
+   ],
+   "AAK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ],
+   "LDK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ]
+  }
+ ],
+ [
+  "vetpune",
+  "🛠️",
+  "Veteranët e UÇK-së me pension duhet të mund të punojnë.",
+  {
+   "AAK": [
+    "po",
+    "Veteranëve u mundësohet të punojnë pa u zbritur pensioni.",
+    "f. 33"
+   ],
+   "PDK": [
+    "po",
+    "Hiqen kufizimet për veteranët pensionistë që të jenë aktivë në tregun e punës.",
+    "sek. 2.2"
+   ],
+   "LDK": [
+    "hesht",
+    "Nuk e trajton në pjesën e lexuar.",
+    ""
+   ]
+  }
+ ],
+ [
+  "stadium",
+  "🏟️",
+  "Shteti duhet të ndërtojë Stadiumin Olimpik Kombëtar.",
+  {
+   "PDK": [
+    "po",
+    "Ndërtim i Stadiumit Olimpik Kombëtar si projekt strategjik.",
+    "sek. 8.6"
+   ],
+   "AAK": [
+    "ndryshe",
+    "Stadiume olimpike e gjysmë-olimpike me partneritet publiko-privat; prioritet “Adem Jashari” në Mitrovicë.",
+    "f. 71"
+   ],
+   "LDK": [
+    "ndryshe",
+    "Pesë stadiume rajonale dhe Qendër Kombëtare e Sportit.",
+    "sek. 13.1-13.2"
    ]
   }
  ]
