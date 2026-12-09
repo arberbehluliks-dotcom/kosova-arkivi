@@ -2774,11 +2774,18 @@
    "versione": []
   },
   "https://www.moe.gov.sg/media/newsroom/news/press/2026/c483088f-19b8-4bf3-8014-3591d4cc44b9.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 202",
-   "provuar": "2026-12-09",
+   "statusi": "ruajtur",
+   "skedari": "www.moe.gov.sg/c483088f-19b8-4bf3-8014-3591d4cc44b9-f16aab86.pdf",
+   "teksti": "www.moe.gov.sg/c483088f-19b8-4bf3-8014-3591d4cc44b9-f16aab86.txt",
+   "bajte": 197619,
+   "sha256": "1e0f4efd6ab4783bebad4a1a164c38787d52cf7c881cf7baaeda55215cf72ca3",
+   "arkivuar": "2026-12-09",
+   "kontrolluar": "2026-12-09",
    "grupi": "sources",
-   "titulli": ""
+   "titulli": "",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   },
   "https://thedocs.worldbank.org/en/doc/2e568c12a212688f9960b9bb8f1907d8-0140012025/original/Kosovo.pdf": {
    "statusi": "ruajtur",
@@ -2797,8 +2804,8 @@
  },
  "azhurnuar": "2026-12-09",
  "permbledhje": {
-  "ruajtur": 196,
-  "dështuar": 7,
+  "ruajtur": 197,
+  "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
   "total_urla": 193
