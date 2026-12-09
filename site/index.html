@@ -3380,16 +3380,15 @@ var KM = [["pagat", "💶", "Pagat në sektorin publik duhet të rriten me 50%."
 function shuf(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 var KMA = {}, KMI = 0, KMO = null;
 /* 3 shabllone pyetjesh (nga programet e partive); çdo përsëritje jep shabllonin tjetër */
-var KMSET = [
-  ["pagat", "tvsh-en", "shendet", "serbi", "bursa", "vetting"],
-  ["pensione", "gaz", "bujqesi", "asoc", "klasa", "banesa"],
-  ["tatim", "kosovaa", "mbrojtje", "rinia", "femije", "diaspora"]
-], KMQ = null, KMN = 0;
+var KMX1 = ["pagat", "tvsh-en", "shendet", "serbi", "bursa", "vetting"],
+  KMX2 = ["pensione", "gaz", "bujqesi", "asoc", "klasa", "banesa"],
+  KMX3 = ["tatim", "kosovaa", "mbrojtje", "rinia", "femije", "diaspora"];
+var KMSET = [KMX1.concat(KMX2), KMX2.concat(KMX3), KMX3.concat(KMX1)], KMQ = null, KMN = 0;
 function kmPick() {
   var last = -1; try { last = parseInt(localStorage.getItem("mp_kmt"), 10); if (isNaN(last)) last = -1; } catch (e) { }
   KMN = (last + 1) % KMSET.length; try { localStorage.setItem("mp_kmt", String(KMN)); } catch (e) { }
   KMQ = KM.filter(function (q) { return KMSET[KMN].indexOf(q[0]) >= 0; });
-  if (KMQ.length !== KMSET[KMN].length) KMQ = KM.slice(0, 6);
+  if (KMQ.length !== KMSET[KMN].length) KMQ = KM.slice(0, 12);
   KMO = null;
 }
 function drawKm() {
