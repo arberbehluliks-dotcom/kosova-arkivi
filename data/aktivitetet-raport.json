@@ -1,5 +1,5 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-09",
  "ok": [
   "qeveria",
   "mapl",
@@ -65,8 +65,8 @@
    "wp-json: 403",
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [251704 bajt, 6 lidhje /news/, 12 data; high\"> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
-   "html /: pa lajme me datë [349716 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/publikohen-listat-e-perfituesve-te-bursave-per-studime-master-dhe-te-doktorates/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-183774\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.n]"
+   "html /news/: pa lajme me datë [251699 bajt, 6 lidhje /news/, 12 data; high\"> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
+   "html /: pa lajme me datë [349768 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/publikohen-listat-e-perfituesve-te-bursave-per-studime-master-dhe-te-doktorates/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-183774\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.n]"
   ],
   "mfpt": [
    "/feed/: 2",
@@ -88,18 +88,18 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: 500",
-   "html /: pa lajme me datë [370701 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
+   "html /: pa lajme me datë [371211 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
   ],
   "mm": [
    "/feed/: 2",
-   "/rss.xml: URLError",
+   "/rss.xml: 404",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [144571 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
+   "html /lajmet/: pa lajme me datë [144784 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
    "html /lajmet-2/: 404",
    "html /news/: URLError",
-   "html /: pa lajme me datë [235672 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://mod.rks-gov.net/news/ministri-maqedonci-prezanton-kontributin-e-kosoves-ne-sigurine-euroatlantike-ne-forumin-ekonomik-te-tiranes/\"> <picture loading=\"lazy\" decoding=\"async\" class=\"attachment-full size-full wp-image-206673\"> <source type=\"image/avif\" data-lazy-srcset=\"]"
+   "html /: pa lajme me datë [233380 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://mod.rks-gov.net/news/ministri-maqedonci-prezanton-kontributin-e-kosoves-ne-sigurine-euroatlantike-ne-forumin-ekonomik-te-tiranes/\"> <picture loading=\"lazy\" decoding=\"async\" class=\"attachment-full size-full wp-image-206673\"> <source type=\"image/avif\" data-lazy-srcset=\"]"
   ],
   "mmphi": [
    "/feed/: 404",
@@ -110,7 +110,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [48520 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]",
-   "html /: pa lajme me datë [32899 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
+   "html /: pa lajme me datë [33861 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
   ],
   "k-zubinpotok": [
    "/feed/: 2",
@@ -118,10 +118,10 @@
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [249343 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [254128 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /news/: URLError",
-   "html /: pa lajme me datë [368030 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
+   "html /lajmet/: pa lajme me datë [249572 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
+   "html /lajmet-2/: pa lajme me datë [254384 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
+   "html /news/: pa lajme me datë [244692 bajt, 4 lidhje /news/, 0 data; property=\"og:url\" content=\"https://zubinpotok.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zubinpotok.rks-gov.net/wp-content/uploads/2026/02/Zubin-Potok-EN.png\"> <meta name=\"twitter:card\" content=\"summary_large_]",
+   "html /: pa lajme me datë [368111 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
   ]
  }
 }

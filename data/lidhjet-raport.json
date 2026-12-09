@@ -1,5 +1,5 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-09",
  "kontrolluar": 414,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
@@ -59,10 +59,17 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
+   "kodi": "TimeoutError",
+   "ku": [
     "site/index.html"
    ]
   },
@@ -78,6 +85,13 @@
    "kodi": 400,
    "ku": [
     "site/index.html"
+   ]
+  },
+  {
+   "url": "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
    ]
   },
   {
@@ -118,6 +132,7 @@
     "data/auditimi-2026-11.json",
     "data/qellimet/mpb.json",
     "data/renditjet-rajoni.json",
+    "data/skzh-treguesit-2030.json",
     "site/index.html"
    ]
   },
@@ -128,6 +143,7 @@
     "data/auditimi-2026-11.json",
     "data/dokumentet-burimore.json",
     "data/qellimet/mashti.json",
+    "data/skzh-treguesit-2030.json",
     "data/sources.json",
     "site/index.html"
    ]
@@ -145,15 +161,6 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/msh.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
@@ -166,18 +173,6 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mbpzhr.json",
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
@@ -272,17 +267,6 @@
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/burimet.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
    "kodi": 429,
    "ku": [
@@ -302,15 +286,7 @@
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
    "ku": [
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/programet-partive.json"
-   ]
-  },
-  {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-   "kodi": 429,
-   "ku": [
+    "data/arkivi-shtese.json",
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
     "data/programet-partive.json"
