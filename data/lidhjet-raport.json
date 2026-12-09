@@ -115,13 +115,6 @@
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
-  },
-  {
-   "url": "https://internationalbudget.org",
-   "kodi": 520,
-   "ku": [
-    "data/renditjet-per-verifikim.json"
-   ]
   }
  ],
  "te_bllokuara": [
@@ -205,6 +198,15 @@
    ]
   },
   {
+   "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/mm.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://pace.coe.int/en/files/35898/html",
    "kodi": 403,
    "ku": [
@@ -267,18 +269,24 @@
    ]
   },
   {
-   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
-   "kodi": 429,
+   "url": "https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx",
+   "kodi": 403,
    "ku": [
     "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
   {
-   "url": "https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx",
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
    "kodi": 403,
    "ku": [
-    "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
+   "kodi": 403,
+   "ku": [
     "site/index.html"
    ]
   },
