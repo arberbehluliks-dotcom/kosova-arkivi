@@ -20,8 +20,11 @@ Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pro
 
 ## 15 dhjetor
 - [ ] Hiq `noindex` nga index.html, site/index.html, site/bilanci.html, site/arritjet.html (komenti "PROVË")
-- [ ] Hiq `Disallow: /` nga robots.txt
-- [ ] Vendos domenin (nëse ka)
+- [ ] Hiq `Disallow: /` nga robots.txt (versioni përfundimtar është te komenti në krye të skedarit; admin.html mbetet i bllokuar)
+- [ ] Vendos domenin (nëse ka). Nëse ndryshon adresa, zëvendëso `arberbehluliks-dotcom.github.io/kosova-arkivi` te: canonical dhe og:* (index.html, site/*.html), JSON-LD te site/index.html, sitemap.xml, robots.txt
+- [ ] Google Search Console: verifiko pronësinë (ti, me llogarinë tënde), dërgo sitemap.xml, kërko indeksimin e site/index.html
+- [ ] Bing Webmaster Tools: importo nga Search Console
+- [ ] Provo pamjen e lidhjes së ndarë (Facebook Sharing Debugger) dhe të dhënat e strukturuara (Rich Results Test)
 
 ## Pengesat
 - Raportet origjinale të ZKA-së nuk hapen nga ky mjedis; gjej vetëm artikuj lajmesh që i citojnë (të përjashtuara nga rregulli i burimeve). Për të kaluar nga 27 në 40+ aktivitete duhen PDF-të e ZKA-së (auditimet e performancës 2025–2026) ose raportet vjetore të ministrive, të dërguara si bashkëngjitje.

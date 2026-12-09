@@ -9,7 +9,7 @@ const OUT = path.resolve(process.argv[2] || path.join(ROOT, "_publike"));
 const SHENIMI = "<!-- © 2026 Monitori i Planit. Të gjitha të drejtat e rezervuara. Ndalohet kopjimi i kodit, dizajnit dhe metodologjisë pa leje me shkrim. -->";
 
 // Çka publikohet. Gjithçka tjetër (motor/, debug/, docs/, site/ndertimi/, .github/) mbetet private.
-const PERFSHIHEN = ["index.html", "robots.txt", "LICENSE", "site", "data"];
+const PERFSHIHEN = ["index.html", "robots.txt", "sitemap.xml", "LICENSE", "site", "data"];
 const PERJASHTOHEN = [/^site\/ndertimi(\/|$)/, /(^|\/)__pycache__(\/|$)/, /\.py$/, /\.md$/];
 
 async function kopjo(rel) {

@@ -1,3 +1,10 @@
-# PROVË deri më 15 dhjetor 2026: hiqe këtë rregull në publikim
+# PROVË deri më 15 dhjetor 2026: hiqe rregullin "Disallow: /" në publikim.
+# Pas lansimit duhet të mbetet vetëm:
+#   User-agent: *
+#   Disallow: /site/admin.html
+#   Disallow: /debug/
+#   Sitemap: https://arberbehluliks-dotcom.github.io/kosova-arkivi/sitemap.xml
 User-agent: *
 Disallow: /
+
+Sitemap: https://arberbehluliks-dotcom.github.io/kosova-arkivi/sitemap.xml

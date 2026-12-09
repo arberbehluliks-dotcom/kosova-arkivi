@@ -5,7 +5,7 @@ name: Publiko faqen (kopje e minifikuar)
 on:
   push:
     branches: [main]
-    paths: ["site/**", "data/**", "index.html", "robots.txt", "LICENSE", ".github/scripts/publiko.mjs", ".github/workflows/publiko.yml"]
+    paths: ["site/**", "data/**", "index.html", "robots.txt", "sitemap.xml", "LICENSE", ".github/scripts/publiko.mjs", ".github/workflows/publiko.yml"]
   workflow_run:
     workflows: ["Përditëso të dhënat"]
     types: [completed]
