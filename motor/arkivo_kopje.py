@@ -45,12 +45,15 @@ def main():
     n = 0
     for f, k in kop.items():
         if n >= a.wayback: break
-        if k.get("wayback") or not k.get("burimi", "").startswith("http"): continue
+        if k.get("wayback") or k.get("wayback_gabim") == 200 and False or not k.get("burimi", "").startswith("http"): continue
         try:
             r = s.get("https://web.archive.org/save/" + k["burimi"], timeout=120, allow_redirects=True)
             loc = r.headers.get("content-location") or ""
-            if r.status_code == 200 and loc.startswith("/web/"): k["wayback"] = "https://web.archive.org" + loc
-            else: k["wayback_gabim"] = r.status_code
+            if r.status_code == 200 and loc.startswith("/web/"): k["wayback"] = "https://web.archive.org" + loc; k.pop("wayback_gabim", None)
+            elif r.status_code == 200 and "/web/" in r.url and "/save/" not in r.url: k["wayback"] = r.url; k.pop("wayback_gabim", None)
+            else:
+                k["wayback_gabim"] = r.status_code
+                if r.status_code == 429: break
         except Exception as e: k["wayback_gabim"] = str(e)[:80]
         n += 1; time.sleep(15)
     json.dump(kop, open(kp, "w", encoding="utf8"), ensure_ascii=False, indent=1, sort_keys=True)
