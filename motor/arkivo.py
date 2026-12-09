@@ -183,6 +183,17 @@ def main():
                 "kontrolluar": sot(), "grupi": x["grupi"], "titulli": x["titulli"], "lloji": lloji,
                 "tekst_i_lexueshem": bool(txs), "versione": versione}
         stat["ri"] += 1
+    # plotëso tekstin që mungon për skedarët e ruajtur (p.sh. kur pdftotext nuk ishte i instaluar)
+    for v in D.values():
+        if v.get("statusi") == "ruajtur" and not v.get("tekst_i_lexueshem") and v.get("skedari"):
+            shteg = os.path.join(a.arkivi, v["skedari"])
+            if not os.path.exists(shteg):
+                continue
+            tx = tekst_pdf(shteg) if v.get("lloji") == "pdf" else tekst_ooxml(shteg, v.get("lloji", ""))
+            if len(tx.strip()) > 200:
+                txs = v["skedari"].rsplit(".", 1)[0] + ".txt"
+                open(os.path.join(a.arkivi, txs), "w", encoding="utf8").write(tx)
+                v["teksti"], v["tekst_i_lexueshem"] = txs, True
     ix["azhurnuar"] = sot()
     ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument")}
     ix["permbledhje"]["total_urla"] = len(urls)
