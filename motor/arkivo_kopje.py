@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Ngarkon skedarët e arkivit në kovën publike të Supabase (përmes funksionit arkivi-ngarko),
+i verifikon duke i shkarkuar përsëri (SHA-256) dhe i dorëzon në Internet Archive (Wayback).
+Nuk dështon kurrë: rezultatet shkruhen në kopja-publike.json."""
+import argparse, hashlib, json, os, sys, time, datetime
+import requests
+BAZA = "https://chhmoyqhhcvqudaewnjw.supabase.co"
+FN = BAZA + "/functions/v1/arkivi-ngarko"
+PUB = BAZA + "/storage/v1/object/public/arkivi/"
+
+def sha(b): return hashlib.sha256(b).hexdigest()
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--arkivi", default="arkivi/dokumentet"); ap.add_argument("--wayback", type=int, default=30)
+    a = ap.parse_args()
+    ip = os.path.join(a.arkivi, "indeksi.json"); kp = os.path.join(a.arkivi, "kopja-publike.json")
+    idx = json.load(open(ip, encoding="utf8"))["dokumentet"]
+    kop = json.load(open(kp, encoding="utf8")) if os.path.exists(kp) else {}
+    s = requests.Session()
+    try:
+        r = s.post(FN + "?veprim=sinkro", timeout=60); print("sinkro", r.status_code, r.text[:120])
+    except Exception as e: print("sinkro dështoi", e)
+    today = datetime.date.today().isoformat(); ok = bad = 0
+    for url, v in idx.items():
+        f = v.get("skedari")
+        if not f or v.get("statusi") != "ruajtur": continue
+        loc = os.path.join(a.arkivi, f)
+        if not os.path.exists(loc): continue
+        h = v.get("sha256") or sha(open(loc, "rb").read())
+        k = kop.get(f, {})
+        if k.get("sha256") == h and k.get("verifikuar"): ok += 1; continue
+        try:
+            b = open(loc, "rb").read()
+            if sha(b) != h: raise RuntimeError("vula lokale nuk përputhet")
+            ct = {"pdf": "application/pdf", "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}.get(f.rsplit(".", 1)[-1].lower(), "application/octet-stream")
+            r = s.put(FN, params={"path": f}, data=b, headers={"content-type": ct}, timeout=300)
+            if r.status_code != 200: raise RuntimeError(f"ngarkimi {r.status_code} {r.text[:100]}")
+            d = s.get(PUB + f, timeout=300)
+            if d.status_code != 200 or sha(d.content) != h: raise RuntimeError(f"verifikimi dështoi {d.status_code}")
+            kop[f] = {"url": PUB + f, "sha256": h, "verifikuar": today, "burimi": url, "wayback": k.get("wayback", "")}
+            ok += 1
+        except Exception as e:
+            bad += 1; kop[f] = {**k, "gabim": str(e)[:160], "provuar": today}; print("GABIM", f, e)
+    # Wayback
+    n = 0
+    for f, k in kop.items():
+        if n >= a.wayback: break
+        if k.get("wayback") or not k.get("burimi", "").startswith("http"): continue
+        try:
+            r = s.get("https://web.archive.org/save/" + k["burimi"], timeout=120, allow_redirects=True)
+            loc = r.headers.get("content-location") or ""
+            if r.status_code == 200 and loc.startswith("/web/"): k["wayback"] = "https://web.archive.org" + loc
+            else: k["wayback_gabim"] = r.status_code
+        except Exception as e: k["wayback_gabim"] = str(e)[:80]
+        n += 1; time.sleep(15)
+    json.dump(kop, open(kp, "w", encoding="utf8"), ensure_ascii=False, indent=1, sort_keys=True)
+    print(f"ngarkuar/verifikuar {ok}, gabime {bad}, wayback provuar {n}")
+
+if __name__ == "__main__":
+    try: main()
+    except Exception as e: print("gabim i përgjithshëm", e)

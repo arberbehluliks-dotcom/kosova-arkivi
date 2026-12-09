@@ -5,7 +5,7 @@ on:
   schedule: [{cron: "30 3 * * *"}]   # çdo ditë 03:30 UTC (pas përfundimit të arkivimit fillestar nuk bën asgjë)
   workflow_dispatch: {}
   push:
-    paths: ["data/arkivi-shtese.json", "motor/arkivo.py", ".github/workflows/arkivo.yml"]
+    paths: ["data/arkivi-shtese.json", "motor/arkivo.py", "motor/arkivo_kopje.py", ".github/workflows/arkivo.yml"]
 permissions: {contents: write}
 concurrency: {group: arkivo, cancel-in-progress: false}
 jobs:
@@ -24,6 +24,10 @@ jobs:
       - name: Arkivo
         continue-on-error: true
         run: python3 motor/arkivo.py --data data --arkivi arkivi/dokumentet
+      - name: Kopje publike (Supabase) dhe Internet Archive
+        continue-on-error: true
+        timeout-minutes: 60
+        run: python3 motor/arkivo_kopje.py --arkivi arkivi/dokumentet --wayback 30
       - name: Ruaj në depo
         continue-on-error: true
         run: |
