@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 Dec 2026 16:45:52 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 Dec 2026 19:46:04 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1128,6 +1128,34 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
             				 
 			           
          
+            Raport i Vlerësimit Ex-Post për Ligjin Nr. 06/L-035 për Veprimtaritë Hidrometeorologjike         
+         
+            08/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Projektligji për Shërbimin e Jashtëm të Republikës së Kosovës         
+         
+            08/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
             Projektligji për Informacionin Elektronik të Transportit (eFTI)         
          
             08/12/2026         
@@ -1167,26 +1195,12 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
  
      
           
-            				 
+            				    
 			           
          
-            Raport i Vlerësimit Ex-Post për Ligjin Nr. 06/L-035 për Veprimtaritë Hidrometeorologjike         
+            Deklarata nën betim         
          
-            08/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Projektligji për Shërbimin e Jashtëm të Republikës së Kosovës         
-         
-            08/12/2026         
+            07/12/2026         
      
                       
                 
@@ -1198,7 +1212,21 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
             				    
 			           
          
-            Deklarata nën betim         
+            KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
+         
+            07/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				    
+			           
+         
+            KONKURS PLOTËSUES për Plotësimin e Anëtarit të Bordit Mbikëqyrës Trepça Sh.A         
          
             07/12/2026         
      
@@ -1227,34 +1255,6 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
 			           
          
             Vendimet e mbledhjes së 16-të të Qeverisë         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Projektkodi Civil i Republikës së Kosovës         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Projektligji për Arsimin dhe Aftësimin Profesional         
          
             07/12/2026         
      
@@ -1958,6 +1958,12 @@ Projektligj për Ndryshimin dhe Plotësimin e Ligjit Nr. 08/l-250 për Ndryshime
 Udhëzim Administrativ (QRK) nr. 02/2026 për Përbërjen dhe Mandatin e Anëtarëve të Komisionit të Ankesave për Shtetësi         
          
             09/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/UDHEZIM-ADMINISTRATIV-QRK-NR.-02-2026-PER-PERBERJEN-DHE-MANDATIN-E-ANETAREVE-TE-KOMISIONIT-TE-ANKESAVE-PER-SHTETESI.pdf
+Raport i Vlerësimit Ex-Post për Ligjin Nr. 06/L-035 për Veprimtaritë Hidrometeorologjike         
+         
+            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hidrometeorologjike.pdf
+Projektligji për Shërbimin e Jashtëm të Republikës së Kosovës         
+         
+            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Drafti-i-Projektligjit-per-Sherbimin-e-Jashtem-te-Republikes-se-Kosoves.pdf
 Projektligji për Informacionin Elektronik të Transportit (eFTI)         
          
             08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projektligji-per-e-FTI.pdf
@@ -1967,27 +1973,21 @@ Vendimet e mbledhjes së 17-të të Qeverisë
 Raportit për Vlerësimin Ex-Post për Ligjin nr. 08/l-181 për Vlerësimin e Ndikimit në Mjedis         
          
             08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-08L-181-per-Vleresimin-e-Ndikimit-ne-Mjedis.pdf
-Raport i Vlerësimit Ex-Post për Ligjin Nr. 06/L-035 për Veprimtaritë Hidrometeorologjike         
-         
-            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hidrometeorologjike.pdf
-Projektligji për Shërbimin e Jashtëm të Republikës së Kosovës         
-         
-            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Drafti-i-Projektligjit-per-Sherbimin-e-Jashtem-te-Republikes-se-Kosoves.pdf
 Deklarata nën betim         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Shq.-Deklarata-nen-betim.docx
+KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
+         
+            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/1.-Konkursi-per-KMDK-TRain-Kos.docx
+KONKURS PLOTËSUES për Plotësimin e Anëtarit të Bordit Mbikëqyrës Trepça Sh.A         
+         
+            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Konkursi-per-Trepcen-plotsues.docx
 Strategjia Shtetërore Kundër Krimit të Organizuar 2026 &#8211; 2030 dhe Plani i Veprimit 2026 &#8211; 2028         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia_dhe_Plani_SHQ.pdf
 Vendimet e mbledhjes së 16-të të Qeverisë         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-16-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Projektkodi Civil i Republikës së Kosovës         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projekt-Kodi-Civil-per-Qeveri.pdf
-Projektligji për Arsimin dhe Aftësimin Profesional         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Pojektligji-per-Arsimin-dhe-Aftesimin-Profesional-.pdf
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
 346 => https://kryeministri.rks-gov.net/dokumente/page/346/
 347 => https://kryeministri.rks-gov.net/dokumente/page/347/
