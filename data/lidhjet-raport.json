@@ -59,7 +59,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/sources.json",
@@ -154,15 +154,6 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/msh.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2025-010-e",
    "kodi": 403,
    "ku": [
@@ -175,18 +166,6 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mbpzhr.json",
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },

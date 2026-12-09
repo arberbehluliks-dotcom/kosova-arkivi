@@ -2,7 +2,6 @@
  "data": "2026-12-09",
  "ok": [
   "qeveria",
-  "mapl",
   "mbpzhr",
   "md",
   "mint",
@@ -50,6 +49,7 @@
   "k-zvecan"
  ],
  "pa_feed": [
+  "mapl",
   "mashti",
   "mfpt",
   "mpb",
@@ -57,6 +57,17 @@
   "k-zubinpotok"
  ],
  "pse": {
+  "mapl": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë [153767 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
+   "html /lajmet-2/: 404",
+   "html /news/: URLError",
+   "html /: pa lajme me datë [312190 bajt, 16 lidhje /news/, 13 data; ontainer\"> <a href=\"https://mapl.rks-gov.net/news/ministri-i-mapl-se-elbert-krasniqi-ka-pritur-ne-takim-komisionerin-e-larte-te-osbe-se-per-pakicat-kombetare-z-christoph-kamp-i-shoqeruar-nga-shefi-i-misionit-te-osbe-se-ne-kosove-ambasadori-gerar/\"> <img fetchpriority=\"high\" decoding=\"async\" alt=\"]"
+  ],
   "mashti": [
    "/feed/: 2",
    "/rss.xml: 404",
