@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 Dec 2026 15:19:29 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 Dec 2026 16:45:52 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1209,34 +1209,6 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
  
      
           
-            				    
-			           
-         
-            KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				    
-			           
-         
-            KONKURS PLOTËSUES për Plotësimin e Anëtarit të Bordit Mbikëqyrës Trepça Sh.A         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
             				 
 			           
          
@@ -1255,6 +1227,34 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
 			           
          
             Vendimet e mbledhjes së 16-të të Qeverisë         
+         
+            07/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Projektkodi Civil i Republikës së Kosovës         
+         
+            07/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Projektligji për Arsimin dhe Aftësimin Profesional         
          
             07/12/2026         
      
@@ -1976,18 +1976,18 @@ Projektligji për Shërbimin e Jashtëm të Republikës së Kosovës
 Deklarata nën betim         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Shq.-Deklarata-nen-betim.docx
-KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/1.-Konkursi-per-KMDK-TRain-Kos.docx
-KONKURS PLOTËSUES për Plotësimin e Anëtarit të Bordit Mbikëqyrës Trepça Sh.A         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Konkursi-per-Trepcen-plotsues.docx
 Strategjia Shtetërore Kundër Krimit të Organizuar 2026 &#8211; 2030 dhe Plani i Veprimit 2026 &#8211; 2028         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia_dhe_Plani_SHQ.pdf
 Vendimet e mbledhjes së 16-të të Qeverisë         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-16-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
+Projektkodi Civil i Republikës së Kosovës         
+         
+            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projekt-Kodi-Civil-per-Qeveri.pdf
+Projektligji për Arsimin dhe Aftësimin Profesional         
+         
+            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Pojektligji-per-Arsimin-dhe-Aftesimin-Profesional-.pdf
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
 346 => https://kryeministri.rks-gov.net/dokumente/page/346/
 347 => https://kryeministri.rks-gov.net/dokumente/page/347/
