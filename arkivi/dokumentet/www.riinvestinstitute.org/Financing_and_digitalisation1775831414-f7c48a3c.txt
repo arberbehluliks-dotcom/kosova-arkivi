@@ -1,0 +1,764 @@
+                                         Financing and digitalisation
+                                         of the healthcare sector in
+                                         Kosovo
+
+
+
+Main author: Benet Maloku
+Responsible organisation: Riinvest Institute
+Date: 7 April 2026
+D2.5
+
+
+
+
+    Contributing authors   Muhamet Mustafa, Alban Hashani
+    Work Package           WP3 Capacity Building
+    Submission date        December 2025; April 2026
+    Dissemination level    Public
+    doi                    n/a
+
+
+
+
+2
+D2.5
+
+
+
+Revision History
+    Version    Date              Author         Contributors       Description
+    v0.1       1 December 2025   Benet Maloku   Muhamet Mustafa,   Preparation of
+                                 (RIINVEST)     Alban Hashani      report
+                                                (RIINVEST)
+    v0.2       13 January 2026                  Inese Gavarane     Quality assurance
+                                                (ZSI)              (QA) comments
+    v0.2       1 April 2026                     Katharina          QA revision
+                                                Lehmeier (DLR)
+    v0.3       7 April 2026      Benet Maloku                      Accepting QA
+                                                                   comments, related
+                                                                   adaptations and
+                                                                   minor updates
+    v1.0       4 April 2026                     Elke Dall (ZSI)    Finalisation for
+                                                                   publication and
+                                                                   inclusion in
+                                                                   project
+                                                                   deliverable D2.5
+
+
+
+
+3
+D2.5
+
+
+
+Disclaimer
+POLICY ANSWERS is funded by the European Commission through the Horizon Europe project "R&I
+policy making, implementation and support in the Western Balkans", Grant Agreement N°
+101058873. Views and opinions expressed are, however, those of the author(s) only and do not
+necessarily reflect those of the European Union (EU) or the European Commission (EC). Neither
+the EU nor the EC can be held responsible for them. For further information regarding POLICY
+ANSWERS visit www.westernbalkans-infohub.eu
+
+
+
+
+4
+D2.5
+
+
+
+
+Content
+List of Abbreviations ............................................................................................. 6
+Introduction ....................................................................................................... 7
+Executive summary .............................................................................................. 7
+Developments in the health sector ........................................................................... 9
+    Budgeting and capital investments ......................................................................... 9
+    Waiting lists and the essential medicines list ............................................................ 11
+    Major delays related to the Health Insurance System .................................................. 12
+    Health Information System .................................................................................. 12
+    Health personnel .............................................................................................. 14
+Annex: statistical data .......................................................................................... 15
+
+
+
+
+List of tables
+Table 1: Budget execution data for health sector institutions in EUR .................................. 9
+Table 2: Health expenditures as a percent of GDP in the Western Balkans in 2021(government
+spending and household out-of-pocket spending). ....................................................... 15
+
+
+
+List of figures
+Figure 1: Healthcare budget expenditures as a percentage of GDP during the years 2019–2025... 15
+Figure 2: Budget execution of the Ministry of Health for the years 2023–2024 ....................... 16
+Figure 3: Budget execution of CUHSK for the years 2023–2024 ......................................... 16
+Figure 4: Budget execution of the Health Insurance Fund for the years 2023–2024. ................. 17
+
+
+
+
+5
+D2.5
+
+
+
+
+List of Abbreviations
+    BHIS    Basic Health Information System
+
+    CDSS    Communicable Disease Surveillance System
+
+    CUHSK   Clinical and University Hospital Service of Kosovo
+
+    DS      Dentistry System
+
+    EC      European Commission
+
+    EIS     Emergency Information System
+
+    EMR     Electronic Medical Records
+
+    EU      European Union
+
+    FMC     Family Medicine Center
+
+    GDP     Gross Domestic Product
+
+    HIE     Health Information Exchange
+
+    HIFIS   Health Insurance Fund Information System
+
+    HIS     Health Information System
+
+    HMIS    Hospital Management Information System
+
+    LIS     Laboratory Information System
+
+    NAO     National Audit Office
+
+    PACS    Picture Archiving and Communication System
+
+    PHCI    Primary Healthcare Institution
+
+    PSMS    Pharmaceutical Stock Management System
+
+    RIS     Radiology Information System
+
+    WB      Western Balkans
+
+
+
+
+6
+D2.5
+
+
+
+
+Introduction
+This report aims to assess recent developments in the healthcare sector in Kosovo*, particularly in
+relation to financing, the digitalisation of the sector, and the volume and execution of the
+healthcare budget. Within the POLICY ANSWERS project1, funded by the European Commission
+through the Horizon Europe programme, the Riinvest Institute prepared and presented the report
+“An absent therapy for healthcare financing” in March 20242. That report identified several serious
+challenges in the financing of the health sector, including: the low share of health expenditures
+in the national budget and GDP; the under-execution and underutilisation of planned budgets by
+health institutions; the high burden of out-of-pocket spending borne by households; and significant
+delays in operationalising health insurance and the Health Information System (HIS). The report
+yielded several key recommendations:
+     •    increasing the health budget from 3.5 % to around 6 % of GDP within a three-year period;
+     •    ensuring effective management and full execution of the budget to improve infrastructure,
+          equipment, and capital investments;
+     •    raising salaries for health personnel; and
+     •    accelerating the timeline for implementing health insurance.
+
+The preparation of this report, which primarily reviews developments during 2024–2025, is
+grounded in an analysis of digital sources, including strategic documents, official institutional
+publications on websites and social media, work reports, audit reports, budget data, and statistics
+from international organisations. The report also outlines the actions undertaken in line with the
+recommendations of the previous report, which are presented below.
+
+
+Executive summary
+The development of the health system in the post-war period has faced serious stagnation,
+resulting in an insufficient level and quality of healthcare protection and services in Kosovo, both
+in relation to the population’s needs and compared with other Western Balkan3 (WB) economies.
+Previous studies have confirmed that inadequate budgetary financing remains a recurring problem,
+linked to the low execution of capital expenditures, the absence of health insurance and the
+incomplete operationalisation of the HIS4.
+In 2024, health expenditures accounted for only 3.14 % of GDP and 9.8 % of budget expenditures,
+with projections to reach 3.33 % of GDP and 10.3 % of budget expenditures in 2025. This level
+remains significantly lower than the average health spending of European Union (EU) economies
+as a share of GDP, which was around 7.4 % in 2023 and also below the average of WB economies,
+at 5.15 %5. According to projections for 2025, health expenditures per capita are expected to
+reach 231 EUR, whereas in 2024 they amounted to 205 EUR per capita. Overall, in terms of public
+financing levels, the execution of the 2024 budget, and the planned budget allocations for 2025,
+the necessary changes have still not been undertaken.
+
+
+
+*
+  This designation is without prejudice to positions on status and is in line with UNSC 1244/1999 and the ICJ Opinion on the Kosovo
+Declaration of Independence.
+1
+  Western Balkans Info Hub. POLICY ANSWERS: R&I Policy making, Implementation and Support in the Western Balkans. (2026).
+https://westernbalkans-infohub.eu/theme/policy-answers-ri-policy-making-implementation-and-support-in-the-western-balkans/.
+Accessed April 2026.
+2
+  Mustafa, Muhammet. (2024). And absent therapy for healthcare financing. https://westernbalkans-infohub.eu/documents/an-
+absent-therapy-for-healthcare-financing/. Accessed April 2026.
+3
+  The Western Balkans comprise Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia.
+4
+  Hashani, Alban, Mustafa, Muhamet, Maloku, Benet, Shkodra, Tringë. (2024). Riinvest Institute.
+https://www.riinvestinstitute.org/uploads/files/2024/March/06/Nje_terapi_e_munguar_per_financimin_e_shendetesise1709743810.
+pdf. Accessed August 2025.
+5
+  World Bank Data. (2025). Domestic general government health expenditure (% of GDP).
+https://data.worldbank.org/indicator/SH.XPD.GHED.GD.ZS. Accessed August 2025.
+
+
+7
+D2.5
+
+
+
+However, during 2024, there was an improvement in budget management. The Ministry of Health
+executed 83 % of its budget in 2024, although execution of capital investments lagged behind at
+56 %. Meanwhile, the Clinical and University Hospital Service of Kosovo (CUHSK) has maintained a
+high level of budget execution, at around 98 % in recent years. Its 2025 budget has increased by
+9.3 % to surpass 190 million EUR. This budget includes clinic renovations and the purchase of new
+medical equipment. However, many existing devices remain outdated or non-functional. In
+primary healthcare, the health grant increased by 12.7 % from 2022 to 2023 and by 16 % from 2023
+to 2024, while in 2025 it remained unchanged.
+From the citizens’ perspective, the financial burden remains high. Out-of-pocket expenditures
+accounted for around 40 % of total health spending, amounting to approximately 197 million EUR
+(2021). An important development was the adoption of the new Health Insurance Draft Law in
+20246. However, its implementation has remained delayed, as it was sent to the Constitutional
+Court for review which recently issued a statement regarding the case. The collection of
+contributions has not yet begun, and the Health Insurance Fund continues to rely entirely on the
+state budget.
+Although the number of departures among healthcare staff has declined in recent years, personnel
+shortages remain evident in several clinics and family medicine centres, affecting the provision of
+quality services for citizens. Moreover, the level of salaries continues to be a serious concern and
+remains significantly below the recently increased base wage levels for healthcare professionals.
+The digitalisation of the health sector is another area that remains insufficiently developed. The
+Basic Health Information System (BHIS) has begun to be rolled out, but at a very slow pace, which
+still does not enable real-time sharing of health data with other systems. This situation limits
+service efficiency and hinders the integrated management of the sector, including the
+implementation of health insurance. Strengthening technological infrastructure, standardisation,
+completion of diagnostic and treatment protocols, and ensuring sustainable financial support
+remain serious challenges that urgently require effective action and resolution. The Riinvest
+Institute recommends:
+     (1) The Law on Budget Appropriations should strengthen the position of the health sector,
+         ensuring that the level of government spending reaches the average of WB economies
+         (around 6 % of GDP).
+     (2) The condition of technical equipment for patient diagnostics and treatment should be
+         improved through extraordinary investments, with the aim of reducing long waiting lists,
+         replacing outdated devices and lowering out-of-pocket expenses for citizens.
+     (3) The planned timelines should be reconsidered to ensure the completion, within no more
+         than two years, of the health insurance system and the HIS, as well as the broader
+         digitalisation of the health sector.
+     (4) The salary system should be reviewed and made more competitive to address the turnover
+         of medical and support staff.
+
+
+
+
+6
+  Government of the Republic of Kosovo. (2024). Draft Law on Compulsory Healthcare Insurance. https://kryeministri.rks-
+gov.net/wp-content/uploads/2024/08/PROJEKTLIGJI-PER-SIGURIMIN-E-DETYRUESHEM-TE-KUJDESIT-SHENDETESOR.pdf. Accessed
+April 2026.
+
+
+8
+D2.5
+
+
+
+
+Developments in the health sector
+Overall, apart from a somewhat better execution of the allocated budget, no meaningful progress
+has been made during 2024 and 2025 in addressing the long-standing challenges of this sector,
+which is essential for sustainable development and for strengthening society’s absorptive
+capacities. We still lack qualitative improvements with regard to:
+
+         •      The level of government financing for healthcare remains very low compared with EU
+                countries and regional peers.
+         •      Even after 15 years of efforts to build and operationalise an integrated HIS, this project
+                remains incomplete. According to the Ministry of Health projections, full
+                implementation may require an additional 4–5 years; therefore, the timeline should be
+                revisited and shortened.
+         •      The Health Insurance Fund has still not been implemented, nearly a decade and a half
+                after its initiation, leaving Kosovo as the only country in Europe without a functional
+                health insurance system.
+         •      The import of healthcare services from abroad remains excessively high.
+         •      Public trust in the quality of healthcare services in the public sector has not reached
+                an adequate level.
+         •      The turnover of healthcare personnel, particularly highly specialised physicians,
+                continues to pose a serious challenge.
+
+
+Budgeting and capital investments
+The Ministry of Health and other budgetary agencies within the sector, such as the CUHSK, have
+recorded an improvement in their budget execution levels during 2024 and 2025.
+
+
+Table 1: Budget execution data for health sector institutions in EUR.
+
+    Institution                  CUHSK                    Ministry of Health           Health Insurance Fund
+    Timeline           2025*             2024            2025*            2024             2025*       2024
+    Planned         190,656,752     174,387,768      83,422,713       80,395,329       10,987,998   8,877,671
+    budget
+    Budget at       193,320,410     173,821,273      83,915,514       69,030,812       11,004,387   12,723,112
+    the end of
+    the period
+    Budget          90,554,676      170,460,810      21,713,204       57,306,037       4,252,921    12,637,057
+    spent
+    Execution       46.8 %          98.1 %           25.9 %           83.0 %           38.6 %       99.3 %
+    (%)
+* The budget expenditure data (i.e., budget spent) for 2025 covers the first six months.
+
+
+
+
+9
+D2.5
+
+
+
+Source: The data have been calculated by the authors based on the audit reports of the National Audit Office (NAO)7,
+8, 9 and the semi-annual expenditure report of the Ministry of Finance of Kosovo 10.
+
+
+
+The Ministry’s budget for 2025 is planned to reach 83,422,713 EUR. In 2024, the Ministry executed
+around 83 % of its budget, representing an improvement compared to 2023 (57 %). However, it
+continues to lag behind in implementing planned capital investments, with only 56.6 % execution
+in 2024. The low execution rates over the years have been attributed to poor project preparation
+and delays in procurement procedures, which often led to the cancellation or postponement of
+tendering processes, as well as suboptimal management of the capital investment project cycle11,
+12, 13
+      .
+The 2025 budget of the CUHSK is 190,656,752 EUR, which is 9.3 % higher than in 2024. During the
+first six months of the year, around 47 % of the budget was executed. The institution’s budget
+execution has been stable over the years, reaching around 98 % of most budget allocations in 2023
+and 2024. Capital investments have included infrastructure projects such as the renovation or
+construction of facilities for the Oncology14, Hematology-Oncology and Nephrology15,
+Orthopedics16, Cardiac Surgery17, Urology18 and Gynecology19 clinics.
+Investment in medical equipment at CUHSK in 2024 amounted to 8,517,508 EUR 20; an increase
+compared to 2023 (5,660,000 EUR). Newly purchased or donated equipment includes an MRI
+machine at the Prizren Hospital21, a plasmaphoresis device at the Pediatrics Clinic22, a 128-slice
+
+
+
+7
+  National Audit Office. (2025). Audit Report on the Annual Financial Statements of the Clinical and University Hospital Service of
+Kosovo for 2024. https://zka-rks.org/Reports/ReportDetails?reportId=8055. Accessed August 2025.
+8
+  National Audit Office. (2025). Audit Report on the Annual Financial Statements of the Ministry of Health for 2024. https://zka-
+rks.org/Reports/ReportDetails?reportId=8005. Accessed August 2025.
+9
+  National Audit Office. (2025). Audit Report on the Annual Financial Statements of the Health Insurance Fund for 2024. https://zka-
+rks.org/Reports/ReportDetails?reportId=8060. Accessed August 2025.
+10
+   Ministry of Finance, Labour and Transfers. (2025). Semi-Annual Financial Report 2025. https://mfpt.rks-
+gov.net/desk/content/media/8e1543a5-69e7-48ce-8d02-7f767557fce4.pdf. Accessed August 2025.
+11
+   Annual Report of the Ministry of Health for 2022. (2023). https://msh.rks-
+gov.net/Documents/DownloadDocument?fileName=Rapor43426769.6408.pdf . Accessed August 2025.
+12
+   Annual Report of the Ministry of Health for 2023. (2024). https://msh.rks-
+gov.net/Documents/DownloadDocument?fileName=Rapor53888604.1245.pdf . Accessed August 2025.
+13
+   Annual Report of the Ministry of Health for 2024. (2025). https://msh.rks-
+gov.net/Documents/DownloadDocument?fileName=Rapor53663729.561.pdf. Accessed August 2025.
+14
+   Ministry of Health. Information posted on social media on 5 March 5 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid054rQNJCnBZnpa4eWyigGHsAp17wbiJDJi8GGFsUcTK78hF8XVoeLq
+qEK7vUbGDs6l. Accessed September 2025.
+15
+   Ministry of Health. Information posted on social media on 2 May 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid0WiHsZDrbYBaK4ZFbMk6rJci98U3PmidUhyn9BG1kxLPVg8STrQgtJD
+k3G3xyoRE4l. Accessed September 2025.
+16
+   Ministry of Health. Information posted on social media on 3 October 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid02KYnRSP8fogvqZNoDxC3dbEwopuLyfbdjSWtPrZH2T111UyfsAox8X
+j5T4gPYFoqel. Accessed September 2025.
+17
+   Ministry of Health. Information posted on social media on 24 July 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid0MDeuTNUvhctvvgKzTkj4XxH4CuUyBJUSfH4nkHBMJmx2cLH824nv
+BD1akLCED9KVl. Accessed September 2025.
+18
+   Ministry of Health. 10 July 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid032immH9omNgF5kkFo4nbNLX4MZxNFdjDftzWkewEN436SsyQBSh
+GANEWm9oxmTy2Nl. Accessed September 2025.
+19
+   Ministry of Health. Information posted on social media on 18 June 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/transformohen-kat%C3%ABr-reparte-n%C3%AB-klinik%C3%ABn-e-
+gjinekologjis%C3%AB-dhe-u-shtuan-tri-sh%C3%ABrbi/774592134844604/. Accessed September 2025.
+20
+   Clinical and University Hospital Service of Kosovo. (2025). Financial Report January–December 2024. https://shskukadmin.rks-
+gov.net/Medias/Raport%20Financiar%20Janar-Dhjetor%202024%20i%20aprovuar%20(1).pdf. Accessed September 2025.
+21
+   Ministry of Health. The Magnetic Resonance Imaging (MRI) service is operationalized at the Regional Hospital of Prizren. (2024).
+https://msh.rks-gov.net/Publications/Details/2370. Accessed September 2025.
+22
+   Ministry of Health. New equipment for the Pediatrics Clinic to improve healthcare services for children. (2024). https://msh.rks-
+gov.net/Publications/Details/2422. Accessed September 2025.
+
+
+
+10
+D2.5
+
+
+
+CT scanner23 and PET Scan at the Clinical Nuclear Medicine Service 24. The majority of the existing
+equipment has an overall value of around 29 million EUR; however, much of it is over a decade
+old25, creating difficulties in meeting service demands and contributing to long waiting lists.
+
+
+Waiting lists and the essential medicines list
+The clinics of CUHSK still have waiting lists, some of which extend beyond one year, although
+several clinics reported reductions in waiting times. A continuing challenge is the absence of a
+central database for waiting lists, as each clinic maintains separate and unintegrated data. In
+2025, the Radiology Clinic reported waiting times of up to 2 months for MRI scans and up to 1
+month for CT and PET CT scans26. Other clinics, such as the Orthopedics Clinic, faced long waiting
+lists due to capacity overload27, while in the Cardiology Clinic the waiting time exceeded one year,
+with more than 1,900 patients on the list28. During 2024, the Nephrology Clinic29 reported having
+no waiting lists, and the Thoracic Clinic had no waiting lists for certain services30.
+Regarding the Essential Medicines List, it has been updated and restructured several times during
+its existence, including revisions in 2019 and 2023. The budget for the Essential Medicines List was
+24 million EUR in 2018, increased to around 35 million euros in 2019, and after the 2023 update,
+the budget reached approximately 60 million EUR31.
+Over the years, the supply of medicines from the Essential Medicines List has faced challenges and
+shortcomings. According to the Ministry of Health’s work reports, the unsatisfactory level of supply
+to healthcare institutions has been attributed to the non-implementation of planned procurement
+activities, regulatory ambiguities and insufficient budgeting. Another factor that has hindered
+efficient supply from the Essential Medicines List has been the incomplete use of the
+Pharmaceutical Stock Management System32.
+During 2024, the supply of medicines from the Essential Medicines List increased compared to
+2023, but full supply levels had not yet been reached. The most pronounced shortages were
+reported in Primary Healthcare Institutions (PHCIs), where Family Medicine Centers (FMCs) in
+certain municipalities stated that their supply was below 50 %. In other institutions, according to
+
+
+
+
+23
+   Ministry of Health. The Radiology Clinic is equipped with modern medical devices CT 128. (2024). https://msh.rks-
+gov.net/Publications/Details/2413. Accessed September 2025.
+24
+   Ministry of Health. Information posted on social media on 26 April 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid021npiD2EAMFtnaij1omSiaG22nAgZhco7t6PxeV9bRWjUCxViVSmfg
+yLZwhizXCa3l. Accessed September 2025.
+25
+   Ministry of Health. (2024). Health Sector Strategy 2025-2030. https://gzk.rks-gov.net/ActDetail.aspx?ActID=99025. Accessed
+September 2025.
+26
+   Clinical and University Hospital Service of Kosovo. Information posted on social media on 18 February 2025.
+https://www.facebook.com/shskuk.rksgov.net/posts/pfbid02sMEeEegx5KTptabFANoGiT6MS1sksnZ7kajm3VLSWM3oQyXPHMECURcX3y
+wMwuHQl. Accessed September 2025.
+27
+   Clinical and University Hospital Service of Kosovo. Information posted on social media on 16 May 2025.
+https://www.facebook.com/shskuk.rksgov.net/posts/pfbid02jU1LNRWSUi7dfW6HawaTWkJgirx1ofovXD3pmTfoNZfNnpr8CjY1yVJXf7gs
+Ve6Dl. Accessed September 2025.
+28
+   Clinical and University Hospital Service of Kosovo. Information posted on social media on 25 July 2025.
+https://www.facebook.com/shskuk.rksgov.net/videos/1525076585566909/. Accessed September 2025.
+29
+   Clinical and University Hospital Service of Kosovo. Information posted on social media on 10 January 2024.
+https://www.facebook.com/shskuk.rksgov.net/posts/pfbid0kHbCEuDb2jnBHPeyU9GBv3su1pQ4LzWmiL5nBerdxYGfLHJsyh43KPUwRZW
+Giy6tl. Accessed September 2025.
+30
+   Clinical and University Hospital Service of Kosovo. Information posted on social media on 10 October 2024.
+https://www.facebook.com/shskuk.rksgov.net/posts/pfbid02xda318in9gL14mWokKmoV82KfKa1fi6Qs9puQDBUjudXXDzibHjZXDhFLdNt
+j8jbl. Accessed September 2025.
+31
+   Ministry of Health. Information posted on social media on 23 May 2023.
+https://www.facebook.com/Ministria.Shendetesise.RKS/videos/3550741645215434/. Accessed September 2025.
+32
+   National Audit Office. (2024). Information Technology Audit Report: Pharmaceutical Stock Management Information System.
+https://zka-rks.org/cms/ReportFiles/2024_a6343707-6451-4040-a744-6447d7b8dd56.pdf. Accessed August 2025.
+
+
+11
+D2.5
+
+
+
+CUHSK’s 2024 report, supply levels at the University Clinical Center of Kosovo (UCCK) were 75 %,
+while regional hospitals reported a supply level of 73 %33.
+
+
+Major delays related to the Health Insurance System
+The Law on Health Insurance34 was passed by the Assembly of Kosovo in 2014, while the new draft
+Law on Health Insurance, adopted in 2024, introduced changes to several aspects of the previous
+law. This law regulates the functioning of the fund, and the institutional responsibilities related
+to its operation. However, the new draft Law was subsequently annulled by Constitutional Court.
+Currently, although the Health Insurance Law has been passed, its implementation remains limited
+only to the fund for treatment abroad and outside the public institutions. The Health Insurance
+Fund is still not collecting the contributions defined by the law, and as a result, compulsory health
+insurance is not functional35, delays that have persisted for nearly a decade and a half. The lack
+of full implementation of compulsory health insurance has been attributed to the incomplete
+operationalisation of HIS and gaps in enforcing the legislation36. The Health Sector Strategy 2025–
+2030 sets the objective of beginning contribution collection by 2027 and achieving full
+operationalization of health insurance by 2030.
+On the other hand, one of the current services provided by the Health Insurance Fund is the
+Medical Treatment Program Outside Public Health Institutions, which is financed by Kosovo’s
+budget. According to the institution’s work reports, the main challenges over the years have
+included delays in legal processes, limited budget, outstanding obligations carried over from
+previous years, and a shortage of human resources—insufficient staff within the institution37,38.
+The planned budget for the Health Insurance Fund for 2025 is 10.987 million EUR, which is about
+24 % higher than the 2024 budget. Budget execution in 2024 reached 99 %39.
+Out-of-pocket spending by citizens for treatment in private clinics and abroad remains extremely
+high. It has been estimated that remittances are spent at least twice as much as in other countries
+on healthcare services40. There is still no comprehensive study addressing this important issue.
+
+
+Health Information System
+The digitalisation of the health sector in Kosovo is primarily linked to the development of the
+Health Information System (HIS). The structure, responsibilities, access and organisation of the
+HIS are defined by Law No. 04/L-125 on Health41. The broader HIS includes several existing and
+planned subsystems, such as the Basic Health Information System (BHIS), the Hospital Management
+
+33
+   Clinical and University Hospital Service of Kosovo (CUHSK). (2025). Work Report January–December 2024. https://shskukadmin.rks-
+gov.net/Medias/Raporti%20i%20punes%202024%20janar%20dhjetor%20SHSKUK%20i%20aprovuar%20(1).pdf. Accessed September 2025.
+34
+   Official Gazette of the Republic of Kosovo. (2014). LAW NO. 04/L‑249 ON HEALTH INSURANCE. https://gzk.rks-
+gov.net/ActDetail.aspx?ActID=9450#. Accessed April 2026.
+35
+   Radio Free Europe. Information posted on social media on 20 September 2025.
+https://www.facebook.com/evropaelire/videos/ligji-i-kontestuar-qytetar%C3%ABt-e-kosov%C3%ABs-ende-pa-sigurime-
+sh%C3%ABndet%C3%ABsore/648746541282246/. Accessed September 2025.
+36
+   World Bank. (2023). Kosovo Public Expenditure Review.
+https://documents1.worldbank.org/curated/en/099071723122023431/pdf/P178218048f6a30d90b0510c549a2ce48b7.pdf. Accessed
+September 2025.
+37
+   Health Insurance Fund. Annual Work Report 2024. https://fssh.rks-gov.net/desk/inc/media/7A135CED-AB1C-4522-B53B-
+7256CDE509A3.pdf. Accessed September 2025.
+38
+   Health Insurance Fund. (2024). Annual Work Report 2023. https://fssh.rks-gov.net/desk/inc/media/A2E6BFD6-946E-4EE9-B269-
+8D89D5818C8F.pdf. Accessed September 2025.
+39
+   National Audit Office. (2025). Audit Report on the Annual Financial Statements of the Health Insurance Fund for the Year 2024.
+https://zka-rks.org/cms/ReportFiles/2025_e17c7bbb-f705-45ba-93b6-14a2684f5390.pdf. Accessed August 2025.
+40
+   Riinvest Institute. (2007). Diaspora and Migration Policies.
+https://www.riinvestinstitute.org/uploads/files/2016/October/17/shqip1476702625.pdf. Accessed September 2025.
+41
+   Official Gazette of the Republic of Kosovo. (2013). LAW NO. 04/L‑125 ON HEALTH. https://gzk.rks-
+gov.net/ActDetail.aspx?ActID=8666. Accessed April 2026.
+
+
+12
+D2.5
+
+
+
+Information System (HMIS), the Pharmaceutical Stock Management System (PSMS), the Laboratory
+Information System (LIS), the Radiology Information System (RIS), the Emergency Information
+System (EIS), the Dentistry System (DS), and Electronic Medical Records (EMR). These systems are
+intended to be interconnected and to provide integrated data platforms that enable the flow and
+exchange of information within a national Health Information Exchange (HIE) framework, designed
+on the OpenHIE architecture42.
+The current digital health systems implemented so far are disconnected from one another,
+resulting in a lack of real-time exchange of health data. The development and full
+operationalisation of a comprehensive HIS through the creation of new digital systems is still an
+unfinished process, which, according to the HIS Development Strategy, is expected to be
+completed by 2030. This appears to be an excessively long timeframe and should be shortened,
+especially considering that such delays also hinder the implementation of health insurance.
+In 2024, it was reported that the Basic Health Information System (BHIS) had been rolled out in
+more than half of primary healthcare institutions43. However, despite these reports on coverage,
+the system was fully functional in only around 32 % of Family Medicine Centers (FMCs), with low
+levels of electronic patient registration and a lack of integrated digital protocols44. According to
+the 2023 feasibility study45, several implementation challenges were identified, including unstable
+internet connectivity, insufficient equipment, uneven and inconsistent use across institutions, and
+limited integration with other systems. In 2024, the Communicable Disease Surveillance System
+(CDSS) was reported to be connected to the BHIS13, but data exchange with other health systems
+remained unachieved due to their incomplete operationalisation.
+Regarding the Health Insurance Fund Information System (HIFIS), the system was developed and
+connected to data exchange from institutions in 2019. However, in the years that followed, reports
+indicated a lack of full operationalisation and insufficient system maintenance46, 47. Likewise, in
+2024, it was reported that the PSMS had been implemented in the central pharmacy of UCCK and
+in regional hospitals, but according to the Audit Report, it was found that not all institutional
+pharmacies were using it, nor were all of its functions being utilised32, 48. On the other hand, within
+the digital services offered on the eKosova platform, pilot implementation of the “Selection of
+Family Doctor” 49 and “Childbirth”50 modules was carried out in 2024 and 2025.
+The further rollout and operationalisation of several current and new systems — including the HIS,
+the Laboratory Information System (LIS) and the Picture Archiving and Communication System
+
+
+42
+   Ministry of Health. (2024). Publication of a “Buildable” Digital Health Plan for Kosovo. https://msh.rks-
+gov.net/Documents/DownloadDocument?fileName=Publi52100964.48.pdf . Accessed August 2025.
+43
+   UNDP Kosovo. (2025). Digital Development Profile. https://www.undp.org/sites/g/files/zskgke326/files/2025-
+06/digital_profile_en.pdf. Accessed August 2025.
+44
+   The World Bank. (2024). KOMPAS – Kosovo Comprehensive Approach to Health System Strengthening Project.
+https://documents1.worldbank.org/curated/en/099041824104539871/pdf/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8.pdf.
+Accessed August 2025.
+45
+   World Bank Group. (2023). Kosovo eHealth Feasibility Study Development. https://msh.rks-
+gov.net/Documents/DownloadDocument?fileName=Kosov41051093.5132.pdf. Accessed August 2025.
+46
+   Ministry of Health. (2024). Strategic Plan for the Development of the Health Information System 2024-2030. Pg. 14-15.
+https://msh.rks-gov.net/Documents/DownloadDocument?fileName=STRAT56292449.6279.pdf. Accessed August 2025.
+47
+   Health Insurance Fund. Annual Work Report 2024. https://fssh.rks-gov.net/desk/inc/media/7A135CED-AB1C-4522-B53B-
+7256CDE509A3.pdf. Accessed August 2025.
+48
+   EUROSAI IT Working Group National Audit Office of Estonia (Riigikontroll). (2024). https://eurosai-it.org/news/newsletter/itwg-
+newsletter-2-2024/updates-from-itwg-members/kosovo-highlights-of-it-audit-from-sai-
+kosovo#:~:text=10.12.2024,public%20healthcare%20institutions%20in%20Kosovo. Accessed September 2025.
+49
+   Ministry of Health. Information posted on social media on 8 February 2024.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid02Fhp4s44Ekostr5arkqMVRJCPnorfq7eH3FKPUVGRE9hT7gdg3KfuN
+gd2QCrWXuqLl. Accessed September 2025.
+50
+   Ministry of Health. Information posted on social media on 27 March 2025.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid0BVQF3wVtLY4SGUm9ZdKFNThRuT78j4s5utvKTjtKj1doBzcLo9S27
+uiXF5DmkRLdl. Accessed September 2025.
+
+
+
+13
+D2.5
+
+
+
+(PACS) — are planned to continue throughout 202551. For the current year, 3 million EUR have been
+allocated in the annual budget as a continuation of the investments initiated in 2024 for the
+development and advancement of the HIS and its supporting systems.
+
+
+Health personnel
+Kosovo’s health system continues to face shortages of medical personnel in several key areas,
+while challenges related to the management and distribution of this workforce have also been
+identified and addressed. In addition to departures from the public sector, the emigration of
+medical personnel from Kosovo remains a major concern.
+According to data from the Kosovo Medical Chamber52, by March 2025, a total of 16 certificates of
+good ethical standing had been withdrawn for use abroad, while during the entire year 2024 this
+number reached 111, including 97 doctors and 12 residents53. According to a survey conducted by
+the same institution, the main reasons for the emigration of medical personnel were inadequate
+financial compensation, working environment factors and the lack of career prospects.
+In recent years, shortages of doctors and support staff have been particularly severe in several
+clinics, including the Clinic of Anaesthesiology and Intensive Care54, the Gynaecology Clinic, the
+Paediatrics Clinic and Family Medicine Centres.
+In 2024, the base coefficient for public-sector salaries increased only from 105 EUR to 110 EUR. In
+2025, the salary coefficient increased by one unit, affecting health workers with the lowest
+coefficients, including nurses. However, this increase is merely symbolic and does not address the
+underlying issue of low wages. Specialist doctors’ salaries remain among the lowest compared to
+other WB economies.
+
+
+
+
+51
+  Ministry of Health. (2025). Annual Work Plan of the Ministry of Health for 2025. https://msh.rks-
+gov.net/Documents/DownloadDocument?fileName=Plani51929733.7359.pdf . Accessed September 2025.
+52
+    Kosovo Medical Chamber (KMC). (2025). First Quarter 2025 Report. https://omk-rks.org/wp-content/uploads/Raport-per-
+tremujorin-e-pare-2025-1.pdf
+53
+   Kosovo Medical Chamber (KMC). (2025). Work Report 2024. https://omk-rks.org/wp-content/uploads/Raport-i-punes-per-vitin-
+2024.pdf. Accessed August 2025.
+54
+   Ministry of Health. Information posted on social media on 28 April 2022.
+https://www.facebook.com/Ministria.Shendetesise.RKS/posts/pfbid0NtrgF39khhibwGinYxPeLfNnaTL6DLAQ683BFF9i99znnVXBpb6X8V
+STa6eDPmV6l. Accessed September 2025.
+
+
+
+14
+D2.5
+
+
+
+
+Annex: statistical data
+Table 2: Health expenditures as a percent of GDP in the Western Balkans in 2021(government spending
+and household out-of-pocket spending), sorted from highest to lowest total spending 55.
+
+ WB economy                              Government                      Household                 Total
+                                          spending                     out-of-pocket
+                                                                      spending (o-o-p)
+
+ Montenegro                                    6.46                           4.02                 10.47
+
+ Serbia                                        6.26                           3.58                 9.84
+
+ BiH                                           6.53                           2.94                 9.47
+
+ North Macedonia                               4.64                           3.56                 8.20
+
+
+ Albania                                       2.88                           4.34                 7.22
+
+ Kosovo                                        3.48                            2.4                 5.88
+
+
+
+
+Figure 1: Healthcare budget expenditures as a percentage of GDP during the years 2019–2025
+
+
+
+
+55
+     The data is based on information from “An Absent Therapy for Healthcare Financing” (2024)4.
+
+
+15
+D2.5
+
+
+
+
+Budget execution in health sector institutions56
+
+
+
+
+Figure 2: Budget execution of the Ministry of Health for the years 2023–2024.
+
+
+
+
+Figure 3: Budget execution of CUHSK for the years 2023–2024
+
+
+
+
+56
+  The budget execution data for the institutions have been calculated by the authors based on the audit reports of the National
+Audit Office (NAO) for 2023 and 2024.
+
+
+16
+D2.5
+
+
+
+
+Figure 4: Budget execution of the Health Insurance Fund for the years 2023–2024.
+
+
+
+
+17
+D7.X
+
+
+
+
+18
+
