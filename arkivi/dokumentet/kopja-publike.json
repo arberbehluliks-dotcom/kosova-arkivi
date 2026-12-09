@@ -5,7 +5,7 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ammk-rks.net/Raport-per-gjendjen-e-ajrit-2025-45c11603.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "",
-  "wayback_gabim": 200
+  "wayback_gabim": 429
  },
  "askapi.rks-gov.net/085719f6-0ef0-4365-afa7-9a02c8d10cf5-b5ca5604.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
@@ -1239,8 +1239,11 @@
   "wayback": ""
  },
  "www.moe.gov.sg/c483088f-19b8-4bf3-8014-3591d4cc44b9-f16aab86.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "provuar": "2026-12-09"
+  "burimi": "https://www.moe.gov.sg/media/newsroom/news/press/2026/c483088f-19b8-4bf3-8014-3591d4cc44b9.pdf",
+  "sha256": "1e0f4efd6ab4783bebad4a1a164c38787d52cf7c881cf7baaeda55215cf72ca3",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.moe.gov.sg/c483088f-19b8-4bf3-8014-3591d4cc44b9-f16aab86.pdf",
+  "verifikuar": "2026-12-09",
+  "wayback": ""
  },
  "www.parlament.gv.at/imfname_11697301-0c48eeed.pdf": {
   "burimi": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf",
