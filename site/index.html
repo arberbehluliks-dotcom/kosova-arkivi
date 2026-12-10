@@ -5712,12 +5712,14 @@ calc();
     }
     var pkHits = [], pkExtra = "";
     if (tk.length) {
-      var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t; }), need = Math.max(1, Math.ceil(tk.length * 0.6)), lg = 0;
-      tk.forEach(function (t, i) { if (t.length > tk[lg].length) lg = i; });
-      pkHits = PKZH.filter(function (r) { return r[4] !== "a"; }).map(function (r) {
-        var hay = norm(r[1] + " " + r[2] + " " + r[3]), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; });
-        return [r, n, rzUnk(rzOf(r[0])[0]) ? 0 : 1, hay.indexOf(pst[lg]) >= 0];
-      }).filter(function (x) { return x[1] >= need || (tk.length <= 3 && x[3] && tk[lg].length >= 6); }).sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
+      var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t; }), need = Math.max(1, Math.ceil(tk.length * 0.6)), lg = 0, cnt = [];
+      var pool = PKZH.filter(function (r) { return r[4] !== "a"; }).map(function (r) { return [r, norm(r[1] + " " + r[2] + " " + r[3])]; });
+      pst.forEach(function (s, i) { cnt[i] = pool.filter(function (p) { return p[1].indexOf(s) >= 0; }).length; });
+      cnt.forEach(function (c, i) { if (c > 0 && (cnt[lg] === 0 || c < cnt[lg])) lg = i; });
+      pkHits = pool.map(function (p) {
+        var n = 0; pst.forEach(function (s) { if (p[1].indexOf(s) >= 0) n++; });
+        return [p[0], n, rzUnk(rzOf(p[0][0])[0]) ? 0 : 1, p[1].indexOf(pst[lg]) >= 0];
+      }).filter(function (x) { return x[3] && (x[1] >= need || tk.length <= 3); }).sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
       if (pkHits.length) {
         var shown = pkHits.slice(0, 4);
         pkExtra = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës 2021–2025 ka " + pkHits.length + (pkHits.length === 1 ? " aktivitet" : " aktivitete") + " për këtë temë:</b><br>" + shown.map(function (x) {
