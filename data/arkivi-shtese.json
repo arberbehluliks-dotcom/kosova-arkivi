@@ -1,9 +1,55 @@
-{"pershkrim": "Dokumente që duhen arkivuar patjetër, edhe kur nuk përmenden diku tjetër në të dhëna. Programet e partive: pasi faqet e partive mund t'i heqin, kopja jonë është prova e zotimeve publike.",
+{
+ "pershkrim": "Dokumente që duhen arkivuar patjetër, edhe kur nuk përmenden diku tjetër në të dhëna. Programet e partive: pasi faqet e partive mund t'i heqin, kopja jonë është prova e zotimeve publike.",
  "dokumentet": [
-  {"grupi": "programet-e-partive", "titulli": "AAK, Programi Zgjedhor 2026-2029", "url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf"},
-  {"grupi": "programet-e-partive", "titulli": "AAK, Programi Zgjedhor 2025-2029 (Kosova Fituese)", "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf"},
-  {"grupi": "programet-e-partive", "titulli": "PDK, Programi Elektoral 2025", "url": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf"},
-  {"grupi": "programet-e-partive", "titulli": "PDK, Programi Elektoral 2025 (kopje në onlinefiles)", "url": "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf"},
-  {"grupi": "programet-e-partive", "titulli": "LDK, Programi Politik, botimi i tretë (dhjetor 2024)", "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf"},
-  {"grupi": "programet-e-partive", "titulli": "LDK, 113 zotimet (broshurë)", "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf"}
- ]}
+  {
+   "grupi": "programet-e-partive",
+   "titulli": "AAK, Programi Zgjedhor 2026-2029",
+   "url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf"
+  },
+  {
+   "grupi": "programet-e-partive",
+   "titulli": "AAK, Programi Zgjedhor 2025-2029 (Kosova Fituese)",
+   "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf"
+  },
+  {
+   "grupi": "programet-e-partive",
+   "titulli": "PDK, Programi Elektoral 2025",
+   "url": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf"
+  },
+  {
+   "grupi": "programet-e-partive",
+   "titulli": "PDK, Programi Elektoral 2025 (kopje në onlinefiles)",
+   "url": "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf"
+  },
+  {
+   "grupi": "programet-e-partive",
+   "titulli": "LDK, Programi Politik, botimi i tretë (dhjetor 2024)",
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf"
+  },
+  {
+   "grupi": "programet-e-partive",
+   "titulli": "LDK, 113 zotimet (broshurë)",
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf"
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
+   "grupi": "ikd",
+   "titulli": "IKD: Dyshimet për skandale qeveritare (raportimet gjatë vitit 2026), 8.12.2026"
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+   "grupi": "ikd",
+   "titulli": "IKD: Moszbatimi i vendimeve të Gjykatës Kushtetuese, 6.11.2026"
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
+   "grupi": "ikd",
+   "titulli": "IKD: Llogaridhënia dhe integriteti në sistemin e drejtësisë, 16.10.2026"
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
+   "grupi": "ikd",
+   "titulli": "IKD: Reforma e Këshillit Gjyqësor, Këshillit Prokurorial dhe Akademisë së Drejtësisë, 16.10.2026"
+  }
+ ]
+}
