@@ -5692,7 +5692,9 @@ calc();
     if (!best) names.forEach(function (n) { var nn = norm(n).slice(0, 6); if (!best && nn.length >= 5 && qn.indexOf(nn) >= 0) best = n; });
     return best;
   }
+  var lastPk = "";
   function answer(q) {
+    lastPk = "";
     var qn = norm(q), tk = toks(q), out = [], i;
     if (/plan|premtim/.test(qn) && /realiz|zbatu|zbatim|ecur|ecje|perqind|%|progres|arritur|kryer/.test(qn) && !/komun|kryetar|partia|partit/.test(qn)) {
       var rc = { ok: 0, prog: 0, bad: 0 }, rn = 0;
@@ -5719,7 +5721,7 @@ calc();
       pkHits = pool.map(function (p) {
         var n = 0; pst.forEach(function (s) { if (p[1].indexOf(s) >= 0) n++; });
         return [p[0], n, rzUnk(rzOf(p[0][0])[0]) ? 0 : 1, p[1].indexOf(pst[lg]) >= 0];
-      }).filter(function (x) { return x[3] && (x[1] >= need || tk.length <= 3); }).sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
+      }).filter(function (x) { return x[3] && (x[1] >= need || tk.length <= 2); }).sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
       if (pkHits.length) {
         var shown = pkHits.slice(0, 4);
         pkExtra = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës 2021–2025 ka " + pkHits.length + (pkHits.length === 1 ? " aktivitet" : " aktivitete") + " për këtë temë:</b><br>" + shown.map(function (x) {
@@ -5730,6 +5732,7 @@ calc();
         }).join("<br><br>") + (pkHits.length > shown.length ? "<br><br>" : "") + go("Shih të gjitha aktivitetet (" + pkHits.length + ")", 'data-gos="' + esc(tk.join(" ")) + '"');
       }
     }
+    lastPk = pkExtra;
     var BD = window.BOARDDATA || [];
     var sc = BD.map(function (b) { return [b, score(norm(b.q + " " + (BKW[b.q] || "")), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
     if (tk.length && sc.length && sc[0][1] >= (pkHits.length ? tk.length : Math.ceil(tk.length / 2))) {
@@ -5760,7 +5763,7 @@ calc();
     }
     return "Nuk kam të dhëna për këtë në platformë, prandaj nuk po jap përgjigje të hamendësuar. Kjo nuk do të thotë se nuk ka punë për temën: mund të jetë quajtur me fjalë të tjera." + go("Kërko në platformë", 'data-gos="' + esc(tk.join(" ")) + '"') + "<span class='assrc'>Provo: pagat, çmimet, papunësia, hekurudhat, ose emrin e komunës.</span>";
   }
-  function ask(q) { q = q.trim(); if (!q) return; try { $in.blur(); } catch (e) {} add("u", esc(q)); var h; try { h = answer(q); } catch (e) { h = "Nuk e kuptova pyetjen. Provo me një fjalë kyçe, p.sh. “paga”, “çmimet” ose emrin e komunës."; } setTimeout(function () { var d = add("a", h); setTimeout(function () { fit(); $m.scrollTop = Math.max(0, d.offsetTop - $m.offsetTop - 8); }, 60); }, 150); }
+  function ask(q) { q = q.trim(); if (!q) return; try { $in.blur(); } catch (e) {} add("u", esc(q)); var h; try { h = answer(q); if (lastPk && h.indexOf("Në planin e punës") < 0) h += lastPk; } catch (e) { h = "Nuk e kuptova pyetjen. Provo me një fjalë kyçe, p.sh. “paga”, “çmimet” ose emrin e komunës."; } setTimeout(function () { var d = add("a", h); setTimeout(function () { fit(); $m.scrollTop = Math.max(0, d.offsetTop - $m.offsetTop - 8); }, 60); }, 150); }
   var lockY = 0, touch = window.matchMedia && matchMedia("(pointer: coarse)").matches;
   function lock() { lockY = window.scrollY || 0; var b = document.body.style; b.position = "fixed"; b.top = -lockY + "px"; b.left = "0"; b.right = "0"; b.width = "100%"; b.overflow = "hidden"; document.documentElement.style.overscrollBehavior = "none"; }
   function unlock() { var b = document.body.style; b.position = ""; b.top = ""; b.left = ""; b.right = ""; b.width = ""; b.overflow = ""; document.documentElement.style.overscrollBehavior = ""; window.scrollTo(0, lockY); }
