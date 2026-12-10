@@ -2800,14 +2800,70 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.pdf",
+   "teksti": "kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.txt",
+   "bajte": 688997,
+   "sha256": "ef33819ec4f7cf7682ba7014df382f67195623d1482d3e347b699764d9533444",
+   "arkivuar": "2026-12-10",
+   "kontrolluar": "2026-12-10",
+   "grupi": "ikd",
+   "titulli": "IKD: Dyshimet për skandale qeveritare (raportimet gjatë vitit 2026), 8.12.2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kli-ks.org/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026-1d554d04.pdf",
+   "teksti": "kli-ks.org/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026-1d554d04.txt",
+   "bajte": 807461,
+   "sha256": "ccbcb4a2aeda9fdf9fc6753dbea2ae49f0d0f6c017972fed67bc2fa815a722e0",
+   "arkivuar": "2026-12-10",
+   "kontrolluar": "2026-12-10",
+   "grupi": "ikd",
+   "titulli": "IKD: Moszbatimi i vendimeve të Gjykatës Kushtetuese, 6.11.2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kli-ks.org/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejt-a631c56a.pdf",
+   "teksti": "kli-ks.org/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejt-a631c56a.txt",
+   "bajte": 759714,
+   "sha256": "91ded42018eace089dec3e30367bcca7e3d4a466f973a9b0513d99fa931721c3",
+   "arkivuar": "2026-12-10",
+   "kontrolluar": "2026-12-10",
+   "grupi": "ikd",
+   "titulli": "IKD: Llogaridhënia dhe integriteti në sistemin e drejtësisë, 16.10.2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kli-ks.org/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokuroria-85d76f62.pdf",
+   "teksti": "kli-ks.org/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokuroria-85d76f62.txt",
+   "bajte": 771965,
+   "sha256": "3c8cafb4afbd728163236f92ae5e7cac4a9b392127844a20cf1a972ca9382023",
+   "arkivuar": "2026-12-10",
+   "kontrolluar": "2026-12-10",
+   "grupi": "ikd",
+   "titulli": "IKD: Reforma e Këshillit Gjyqësor, Këshillit Prokurorial dhe Akademisë së Drejtësisë, 16.10.2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-10",
  "permbledhje": {
-  "ruajtur": 197,
+  "ruajtur": 201,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 193
+  "total_urla": 197
  }
 }
