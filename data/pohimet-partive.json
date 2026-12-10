@@ -2,7 +2,7 @@
  [
   "pagat",
   "💶",
-  "Pagat në sektorin publik duhet të rriten me 50%.",
+  "Pagat në sektorin publik duhet të rriten për 50%.",
   {
    "PDK": [
     "po",
@@ -11,7 +11,7 @@
    ],
    "AAK": [
     "ndryshe",
-    "Pagat rriten 31% në 2026; paga mesatare 1,100 euro.",
+    "Pagat rriten 31% në vitin 2026; paga mesatare 1.100 euro.",
     "f. 28"
    ],
    "LDK": [
@@ -24,7 +24,7 @@
  [
   "pensione",
   "👵",
-  "Asnjë pension nuk duhet të jetë nën €250 në muaj.",
+  "Asnjë pension nuk duhet të jetë më i ulët se 250 euro në muaj.",
   {
    "PDK": [
     "po",
@@ -46,7 +46,7 @@
  [
   "tatim",
   "🧾",
-  "Të ardhurat deri në €400 në muaj duhet të jenë pa tatim.",
+  "Të ardhurat deri në 400 euro në muaj nuk duhet të tatohen.",
   {
    "PDK": [
     "po",
@@ -55,12 +55,12 @@
    ],
    "AAK": [
     "ndryshe",
-    "Tatim progresiv, 8% për €500-1,000; paga minimale e liruar nga tatimi.",
+    "Tatim progresiv, 8% për 500–1.000 euro; paga minimale e liruar nga tatimi.",
     "f. 34"
    ],
    "LDK": [
     "ndryshe",
-    "TVSH 0% për shportën bazë dhe energjinë; kthim 2% i TVSH-së përmes kodit QR.",
+    "Nuk cakton prag pa tatim për të ardhurat. Propozon TVSH 0% për shportën bazë dhe energjinë, si dhe kthim 2% të TVSH-së përmes kodit QR.",
     "f. 45"
    ]
   }
@@ -68,7 +68,7 @@
  [
   "tvsh-en",
   "⚡",
-  "TVSH për energjinë elektrike duhet të jetë 0%.",
+  "Energjia elektrike duhet të jetë pa TVSH.",
   {
    "PDK": [
     "po",
@@ -90,7 +90,7 @@
  [
   "gaz",
   "🔥",
-  "Termocentrali i ri duhet të jetë me gaz, jo me linjit.",
+  "Termocentrali i ri duhet të punojë me gaz, jo me linjit.",
   {
    "LDK": [
     "po",
@@ -126,7 +126,7 @@
    ],
    "AAK": [
     "po",
-    "Dekompozim i termocentralit Kosova A, si masë për ajrin e pastër.",
+    "Nxjerrja nga përdorimi dhe çmontimi i termocentralit Kosova A, si masë për ajër të pastër.",
     "f. 50"
    ]
   }
@@ -134,7 +134,7 @@
  [
   "shendet",
   "🏥",
-  "Ligji për Sigurime Shëndetësore duhet të zbatohet plotësisht menjëherë.",
+  "Sigurimet shëndetësore publike duhet të zbatohen plotësisht dhe pa vonesë.",
   {
    "AAK": [
     "po",
@@ -156,7 +156,7 @@
  [
   "femije",
   "👶",
-  "Çdo fëmijë deri në 16 vjeç duhet të marrë €50 në muaj nga shteti.",
+  "Çdo fëmijë deri në moshën 16 vjeç duhet të marrë 50 euro në muaj nga shteti.",
   {
    "PDK": [
     "po",
@@ -200,7 +200,7 @@
  [
   "asoc",
   "🏛️",
-  "Asociacioni i komunave me shumicë serbe duhet të themelohet sipas Kushtetutës.",
+  "Asociacioni i komunave me shumicë serbe duhet të themelohet në përputhje me Kushtetutën.",
   {
    "LDK": [
     "po",
@@ -222,7 +222,7 @@
  [
   "mbrojtje",
   "🪖",
-  "Buxheti i mbrojtjes duhet të jetë 4% e PBB-së.",
+  "Kosova duhet të shpenzojë për mbrojtje 4% të PBB-së.",
   {
    "AAK": [
     "po",
@@ -288,7 +288,7 @@
  [
   "bursa",
   "🎓",
-  "Shteti duhet të ketë fond bursash për studentët, 30 milionë euro në vit.",
+  "Shteti duhet të ndajë 30 milionë euro në vit për bursa studentore.",
   {
    "PDK": [
     "po",
@@ -332,7 +332,7 @@
  [
   "vetting",
   "⚖️",
-  "Gjyqtarët dhe prokurorët duhet të kalojnë vetting.",
+  "Gjyqtarët dhe prokurorët duhet t'i nënshtrohen vetingut.",
   {
    "LDK": [
     "po",
@@ -376,7 +376,7 @@
  [
   "rinia",
   "🧑‍🎓",
-  "Çdo punëkërkues i regjistruar duhet të trajnohet brenda një viti.",
+  "Çdo punëkërkues i regjistruar duhet të përfshihet në trajnim brenda një viti.",
   {
    "AAK": [
     "po",
@@ -398,7 +398,7 @@
  [
   "tvsh-brenda",
   "🧾",
-  "TVSH-ja për mallrat e importuara duhet të mblidhet brenda vendit, jo në kufi.",
+  "TVSH-ja për mallrat e importuara duhet të paguhet pas shitjes, jo në kufi.",
   {
    "PDK": [
     "po",
@@ -420,7 +420,7 @@
  [
   "pagamin",
   "💼",
-  "Paga minimale duhet të jetë së paku €500 në muaj.",
+  "Paga minimale duhet të jetë së paku 500 euro në muaj.",
   {
    "AAK": [
     "po",
@@ -486,7 +486,7 @@
  [
   "veteranet",
   "🎖️",
-  "Pensioni i veteranëve të UÇK-së duhet të barazohet me pagën minimale.",
+  "Pensioni i veteranëve të UÇK-së duhet të jetë sa paga minimale.",
   {
    "AAK": [
     "po",
@@ -530,7 +530,7 @@
  [
   "hekurudha",
   "🚆",
-  "Duhet të ndërtohet hekurudhë që e lidh Kosovën me Shqipërinë.",
+  "Duhet të ndërtohet hekurudha Kosovë–Shqipëri.",
   {
    "AAK": [
     "po",
@@ -596,7 +596,7 @@
  [
   "ngrohje",
   "🌡️",
-  "Ngrohja qendrore duhet të ndërtohet në qytete të tjera.",
+  "Ngrohja qendrore duhet të shtrihet edhe në qytete të tjera.",
   {
    "PDK": [
     "po",
@@ -618,7 +618,7 @@
  [
   "gazifik",
   "🔥",
-  "Kosova duhet të ketë rrjet të gazit natyror.",
+  "Kosova duhet të ndërtojë rrjet të gazit natyror.",
   {
    "PDK": [
     "po",
@@ -649,7 +649,7 @@
    ],
    "AAK": [
     "ndryshe",
-    "Do të përfundojë procesi i privatizimit. Telekomi nuk përmendet.",
+    "Përfundim i procesit të privatizimit, pa përmendur Telekomin.",
     "f. 33"
    ],
    "PDK": [
@@ -728,7 +728,7 @@
  [
   "fondpun",
   "🛟",
-  "Duhet të krijohet Fond i Papunësisë për ata që humbasin punën.",
+  "Duhet të krijohet një fond që i mbështet financiarisht ata që humbin punën.",
   {
    "PDK": [
     "po",
@@ -750,7 +750,7 @@
  [
   "vetpune",
   "🛠️",
-  "Veteranët e UÇK-së me pension duhet të mund të punojnë.",
+  "Veteranët e UÇK-së duhet ta ruajnë pensionin edhe kur punësohen.",
   {
    "AAK": [
     "po",
@@ -781,7 +781,7 @@
    ],
    "AAK": [
     "ndryshe",
-    "Stadiume olimpike e gjysmë-olimpike me partneritet publiko-privat; prioritet “Adem Jashari” në Mitrovicë.",
+    "Stadiume olimpike e gjysmolimpike me partneritet publiko-privat; përparësi stadiumi “Adem Jashari” në Mitrovicë.",
     "f. 71"
    ],
    "LDK": [

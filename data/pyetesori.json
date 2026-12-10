@@ -43,12 +43,12 @@
   },
   {
    "emoji": "🛣️",
-   "situata": "Rruga për në punë ose në shkollë: sa kohë dhe sa durim humb çdo ditë?",
+   "situata": "Sa kohë dhe sa nerva të merr çdo ditë rruga për në punë ose në shkollë?",
    "fusha": "mmphi",
    "pergjigjet": [
     "Shumë, është e lodhshme",
     "Disi",
-    "Aspak"
+    "Pak ose aspak"
    ]
   },
   {
@@ -63,22 +63,22 @@
   },
   {
    "emoji": "⚖️",
-   "situata": "Të bëhet një padrejtësi. A beson se drejtësia do të vihet në vend shpejt?",
+   "situata": "Nëse të bëhet një padrejtësi, a beson se drejtësia do të vihet në vend shpejt?",
    "fusha": "md",
    "pergjigjet": [
     "Jo, as nuk do të përpiqesha",
     "Me vështirësi",
-    "Po"
+    "Po, besoj"
    ]
   },
   {
    "emoji": "🌾",
-   "situata": "Në treg: a të rëndojnë çmimet e ushqimeve dhe a do të doje më shumë prodhim vendor?",
+   "situata": "Në treg: a gjen mjaft ushqime vendore me çmim të përballueshëm?",
    "fusha": "mbpzhr",
    "pergjigjet": [
-    "Po, shumë",
-    "Pak",
-    "Jo"
+    "Rrallë",
+    "Ndonjëherë",
+    "Po, zakonisht"
    ]
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "emoji": "🎭",
-   "situata": "Ku mund të merren të rinjtë me art, me sport ose me argëtim në vendin tënd?",
+   "situata": "Ku mund të merren të rinjtë me art, sport ose argëtim në vendbanimin tënd?",
    "fusha": "mkrs",
    "pergjigjet": [
     "Pothuajse askund",
@@ -106,7 +106,7 @@
   {
    "id": "pagat",
    "emoji": "💶",
-   "pohimi": "Pagat në sektorin publik duhet të rriten me 50%.",
+   "pohimi": "Pagat në sektorin publik duhet të rriten për 50%.",
    "pozicionet": {
     "PDK": [
      "po",
@@ -115,7 +115,7 @@
     ],
     "AAK": [
      "ndryshe",
-     "Pagat rriten 31% në 2026; paga mesatare 1,100 euro.",
+     "Pagat rriten 31% në vitin 2026; paga mesatare 1.100 euro.",
      "f. 28"
     ],
     "LDK": [
@@ -128,7 +128,7 @@
   {
    "id": "pensione",
    "emoji": "👵",
-   "pohimi": "Asnjë pension nuk duhet të jetë nën €250 në muaj.",
+   "pohimi": "Asnjë pension nuk duhet të jetë më i ulët se 250 euro në muaj.",
    "pozicionet": {
     "PDK": [
      "po",
@@ -138,7 +138,7 @@
     "AAK": [
      "po",
      "Pensionet bazike të moshës rriten në 250 euro.",
-     "f. 31"
+     "f. 29"
     ],
     "LDK": [
      "ndryshe",
@@ -150,7 +150,7 @@
   {
    "id": "tatim",
    "emoji": "🧾",
-   "pohimi": "Të ardhurat deri në €400 në muaj duhet të jenë pa tatim.",
+   "pohimi": "Të ardhurat deri në 400 euro në muaj nuk duhet të tatohen.",
    "pozicionet": {
     "PDK": [
      "po",
@@ -159,12 +159,12 @@
     ],
     "AAK": [
      "ndryshe",
-     "Tatim progresiv, 8% për €500-1,000; paga minimale e liruar nga tatimi.",
+     "Tatim progresiv, 8% për 500–1.000 euro; paga minimale e liruar nga tatimi.",
      "f. 34"
     ],
     "LDK": [
      "ndryshe",
-     "TVSH 0% për shportën bazë dhe energjinë; kthim 2% i TVSH-së përmes kodit QR.",
+     "Nuk cakton prag pa tatim për të ardhurat. Propozon TVSH 0% për shportën bazë dhe energjinë, si dhe kthim 2% të TVSH-së përmes kodit QR.",
      "f. 45"
     ]
    }
@@ -172,7 +172,7 @@
   {
    "id": "tvsh-en",
    "emoji": "⚡",
-   "pohimi": "TVSH për energjinë elektrike duhet të jetë 0%.",
+   "pohimi": "Energjia elektrike duhet të jetë pa TVSH.",
    "pozicionet": {
     "PDK": [
      "po",
@@ -194,7 +194,7 @@
   {
    "id": "gaz",
    "emoji": "🔥",
-   "pohimi": "Termocentrali i ri duhet të jetë me gaz, jo me linjit.",
+   "pohimi": "Termocentrali i ri duhet të punojë me gaz, jo me linjit.",
    "pozicionet": {
     "LDK": [
      "po",
@@ -229,16 +229,16 @@
      "sek. 3.5"
     ],
     "AAK": [
-     "hesht",
-     "Nuk e trajton në pjesën e lexuar.",
-     ""
+     "po",
+     "Nxjerrja nga përdorimi dhe çmontimi i termocentralit Kosova A, si masë për ajër të pastër.",
+     "f. 50"
     ]
    }
   },
   {
    "id": "shendet",
    "emoji": "🏥",
-   "pohimi": "Ligji për Sigurime Shëndetësore duhet të zbatohet plotësisht menjëherë.",
+   "pohimi": "Sigurimet shëndetësore publike duhet të zbatohen plotësisht dhe pa vonesë.",
    "pozicionet": {
     "AAK": [
      "po",
@@ -260,7 +260,7 @@
   {
    "id": "femije",
    "emoji": "👶",
-   "pohimi": "Çdo fëmijë deri në 16 vjeç duhet të marrë €50 në muaj nga shteti.",
+   "pohimi": "Çdo fëmijë deri në moshën 16 vjeç duhet të marrë 50 euro në muaj nga shteti.",
    "pozicionet": {
     "PDK": [
      "po",
@@ -268,14 +268,14 @@
      "sek. 2.3"
     ],
     "AAK": [
-     "hesht",
-     "Nuk e trajton në pjesën e lexuar.",
-     ""
+     "ndryshe",
+     "Shtesë €150 në muaj për çdo fëmijë deri në 16 vjeç, jo €50.",
+     "f. 67"
     ],
     "LDK": [
-     "hesht",
-     "Nuk e trajton në pjesën e lexuar.",
-     ""
+     "ndryshe",
+     "Grant €5,000 për fëmijën e tretë dhe skemë për të posalindurit, jo shtesë mujore.",
+     "sek. 5.1-5.2"
     ]
    }
   },
@@ -304,7 +304,7 @@
   {
    "id": "asoc",
    "emoji": "🏛️",
-   "pohimi": "Asociacioni i komunave me shumicë serbe duhet të themelohet sipas Kushtetutës.",
+   "pohimi": "Asociacioni i komunave me shumicë serbe duhet të themelohet në përputhje me Kushtetutën.",
    "pozicionet": {
     "LDK": [
      "po",
@@ -326,7 +326,7 @@
   {
    "id": "mbrojtje",
    "emoji": "🪖",
-   "pohimi": "Buxheti i mbrojtjes duhet të jetë 4% e PBB-së.",
+   "pohimi": "Kosova duhet të shpenzojë për mbrojtje 4% të PBB-së.",
    "pozicionet": {
     "AAK": [
      "po",
@@ -392,7 +392,7 @@
   {
    "id": "bursa",
    "emoji": "🎓",
-   "pohimi": "Shteti duhet të ketë fond bursash për studentët, 30 milionë euro në vit.",
+   "pohimi": "Shteti duhet të ndajë 30 milionë euro në vit për bursa studentore.",
    "pozicionet": {
     "PDK": [
      "po",
@@ -400,9 +400,9 @@
      "sek. 7.9"
     ],
     "LDK": [
-     "hesht",
-     "Bursat nuk trajtohen në pjesën e lexuar. Premton rritje të përhershme të buxhetit të arsimit.",
-     "f. 28"
+     "ndryshe",
+     "Bursa vetëm për trajnim profesional të të pafavorizuarve. Fond bursash për studentët nuk parashikohet. Premton rritje të përhershme të buxhetit të arsimit.",
+     "sek. 3.1"
     ],
     "AAK": [
      "hesht",
@@ -436,7 +436,7 @@
   {
    "id": "vetting",
    "emoji": "⚖️",
-   "pohimi": "Gjyqtarët dhe prokurorët duhet të kalojnë vetting.",
+   "pohimi": "Gjyqtarët dhe prokurorët duhet t'i nënshtrohen vetingut.",
    "pozicionet": {
     "LDK": [
      "po",
@@ -462,13 +462,13 @@
    "pozicionet": {
     "AAK": [
      "ndryshe",
-     "Rritje investimesh në strehim publik, pa numra.",
-     "f. 36"
+     "Banesa për çiftet e reja përmes programit të qeverisë dhe partneritetit publiko-privat; më shumë investime në strehim publik.",
+     "f. 36, 67"
     ],
     "LDK": [
-     "hesht",
-     "Ka vetëm titullin “Incentiva për banim”, pa përmbajtje në pjesën e lexuar.",
-     "sek. 5.4, f. 84"
+     "ndryshe",
+     "Norma të ulëta interesi, hipoteka speciale dhe subvencione direkte për familjet e reja që blejnë shtëpi.",
+     "sek. 5.4"
     ],
     "PDK": [
      "hesht",
@@ -480,7 +480,7 @@
   {
    "id": "rinia",
    "emoji": "🧑‍🎓",
-   "pohimi": "Çdo punëkërkues i regjistruar duhet të trajnohet brenda një viti.",
+   "pohimi": "Çdo punëkërkues i regjistruar duhet të përfshihet në trajnim brenda një viti.",
    "pozicionet": {
     "AAK": [
      "po",
@@ -496,6 +496,402 @@
      "ndryshe",
      "Fond për Papunësinë dhe programe të arsimit profesional që çojnë drejt punësimit.",
      "sek. 2.5, 7.7"
+    ]
+   }
+  },
+  {
+   "id": "tvsh-brenda",
+   "emoji": "🧾",
+   "pohimi": "TVSH-ja për mallrat e importuara duhet të paguhet pas shitjes, jo në kufi.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Pagesa e TVSH-së kalon në brendësi të vendit, pas shitjes së produkteve, jo në momentin e importit.",
+     "sek. 1.2"
+    ],
+    "AAK": [
+     "po",
+     "Brenda një viti nga ardhja në qeveri, mbledhja e TVSH-së bëhet pas shitjes dhe në brendësi të vendit.",
+     "f. 34"
+    ],
+    "LDK": [
+     "po",
+     "Struktura për mbledhjen e TVSH-së brenda vendit (Pakoja Fiskale 2.0).",
+     "sek. 1.9"
+    ]
+   }
+  },
+  {
+   "id": "pagamin",
+   "emoji": "💼",
+   "pohimi": "Paga minimale duhet të jetë së paku 500 euro në muaj.",
+   "pozicionet": {
+    "AAK": [
+     "po",
+     "Nuk do të ketë pagë minimale nën 500 euro.",
+     "f. 5"
+    ],
+    "PDK": [
+     "hesht",
+     "Nuk cakton pagë minimale në pjesën e lexuar.",
+     ""
+    ],
+    "LDK": [
+     "hesht",
+     "Nuk cakton pagë minimale. Koeficienti i pagave publike rritet nga €110 në €150.",
+     "sek. 1.3"
+    ]
+   }
+  },
+  {
+   "id": "lehonia",
+   "emoji": "🍼",
+   "pohimi": "Pushimi i lehonisë duhet të zgjatet deri në 16 muaj.",
+   "pozicionet": {
+    "AAK": [
+     "po",
+     "Pushim lehonie deri në 16 muaj për nënën dhe tre muaj për babain.",
+     "f. 67"
+    ],
+    "PDK": [
+     "ndryshe",
+     "Mbështetje financiare për lehonat përmes skemave shtet–punëdhënës. Afati nuk caktohet.",
+     "sek. 2.4"
+    ],
+    "LDK": [
+     "hesht",
+     "Nuk e trajton pushimin e lehonisë në pjesën e lexuar.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "fmije3",
+   "emoji": "👪",
+   "pohimi": "Familjet duhet të marrin grant të veçantë për fëmijën e tretë.",
+   "pozicionet": {
+    "LDK": [
+     "po",
+     "Grant €5,000 për çdo fëmijë të tretë.",
+     "sek. 5.1"
+    ],
+    "AAK": [
+     "po",
+     "Subvencion €1,500 për lindjen e parë, €2,500 për të dytën dhe €3,500 për të tretën.",
+     "f. 67"
+    ],
+    "PDK": [
+     "ndryshe",
+     "Shtesë €50 në muaj për çdo fëmijë deri në 16 vjeç, pa grant sipas radhës së lindjes.",
+     "sek. 2.3"
+    ]
+   }
+  },
+  {
+   "id": "veteranet",
+   "emoji": "🎖️",
+   "pohimi": "Pensioni i veteranëve të UÇK-së duhet të jetë sa paga minimale.",
+   "pozicionet": {
+    "AAK": [
+     "po",
+     "Pensioni i veteranëve barazohet me pagën minimale, që nis në €500.",
+     "f. 29"
+    ],
+    "PDK": [
+     "ndryshe",
+     "Përfitimet e kategorive të luftës rriten 50%. Vlera nuk lidhet me pagën minimale.",
+     "sek. 2.2"
+    ],
+    "LDK": [
+     "hesht",
+     "Nuk cakton vlerën e pensionit. Synon heqjen e përfituesve të rremë nga lista.",
+     "sek. 21.1"
+    ]
+   }
+  },
+  {
+   "id": "cerdhe",
+   "emoji": "🧸",
+   "pohimi": "Shteti duhet të ndërtojë 80 çerdhe publike brenda katër vjetësh.",
+   "pozicionet": {
+    "LDK": [
+     "po",
+     "80 çerdhe publike të reja në 4 vjet, me buxhet €60 milionë.",
+     "sek. 7.1"
+    ],
+    "PDK": [
+     "ndryshe",
+     "Ndërtim dhe renovim çerdhesh e kopshtesh të reja, pa numër dhe pa afat.",
+     "sek. 7.1"
+    ],
+    "AAK": [
+     "ndryshe",
+     "Zgjerim i shërbimeve të kujdesit për fëmijë, përfshirë çerdhe. Pa numër.",
+     "f. 66"
+    ]
+   }
+  },
+  {
+   "id": "hekurudha",
+   "emoji": "🚆",
+   "pohimi": "Duhet të ndërtohet hekurudha Kosovë–Shqipëri.",
+   "pozicionet": {
+    "AAK": [
+     "po",
+     "Ndërtim i hekurudhës Kosovë–Shqipëri për qasje në porte.",
+     "f. 47"
+    ],
+    "PDK": [
+     "po",
+     "Lidhja hekurudhore Kosovë–Shqipëri si projekt strategjik.",
+     "sek. 1.7"
+    ],
+    "LDK": [
+     "ndryshe",
+     "Rehabilitim i tri linjave ekzistuese: Xërxe–Prizren, Klinë–Pejë dhe Hani i Elezit–Fushë Kosovë.",
+     "sek. 4.8"
+    ]
+   }
+  },
+  {
+   "id": "garda",
+   "emoji": "🪖",
+   "pohimi": "Kosova duhet të ketë Gardë Kombëtare.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Garda Kombëtare si strukturë shtesë mbështetëse, me rol civil e mbrojtës.",
+     "sek. 9.4"
+    ],
+    "AAK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ],
+    "LDK": [
+     "hesht",
+     "Nuk parashikon Gardë Kombëtare. Përmend vetëm bashkëpunimin me Gardën Kombëtare të Iowa-s.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "solare",
+   "emoji": "☀️",
+   "pohimi": "Shteti duhet të subvencionojë panelet solare për familjet dhe bizneset.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Subvencione 30–50% për panelet solare, për familje dhe biznese.",
+     "sek. 3.8"
+    ],
+    "LDK": [
+     "ndryshe",
+     "Parqe solare me 500 MW dhe panele solare në mbi 70% të institucioneve publike.",
+     "sek. 2.4"
+    ],
+    "AAK": [
+     "ndryshe",
+     "Zhvillim i kapaciteteve të rinovueshme nga dielli, era dhe energjia gjeotermale.",
+     "f. 41"
+    ]
+   }
+  },
+  {
+   "id": "ngrohje",
+   "emoji": "🌡️",
+   "pohimi": "Ngrohja qendrore duhet të shtrihet edhe në qytete të tjera.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Ngrohje qendrore nga termocentralet në të paktën pesë qytete.",
+     "sek. 3.9"
+    ],
+    "AAK": [
+     "po",
+     "Ndërtimi i 7 qendrave për ngrohje qendrore me biomasë.",
+     "f. 41"
+    ],
+    "LDK": [
+     "ndryshe",
+     "Dyfishim i koogjenerimit dhe zgjerim i ngrohjes qendrore në Prishtinë dhe Obiliq.",
+     "sek. 2.11"
+    ]
+   }
+  },
+  {
+   "id": "gazifik",
+   "emoji": "🔥",
+   "pohimi": "Kosova duhet të ndërtojë rrjet të gazit natyror.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Gazifikim i fazuar, me projekte pilot në zona urbane e industriale.",
+     "sek. 3.6"
+    ],
+    "LDK": [
+     "po",
+     "Linjë gazi nga Hani i Elezit deri në Mitrovicë, rreth €120 milionë.",
+     "sek. 2.2"
+    ],
+    "AAK": [
+     "po",
+     "Kërkim i mundësisë për gazsjellës nga Shkupi dhe plan master për infrastrukturën e gazit.",
+     "f. 41, 47"
+    ]
+   }
+  },
+  {
+   "id": "telekom",
+   "emoji": "📞",
+   "pohimi": "Telekomi i Kosovës duhet të privatizohet.",
+   "pozicionet": {
+    "LDK": [
+     "po",
+     "Privatizim i Telekomit dhe liberalizim i tregut.",
+     "sek. 1.4"
+    ],
+    "AAK": [
+     "ndryshe",
+     "Përfundim i procesit të privatizimit, pa përmendur Telekomin.",
+     "f. 33"
+    ],
+    "PDK": [
+     "ndryshe",
+     "Listim i pjesshëm i ndërmarrjeve publike në Bursë, pa cenuar pronësinë publike. Telekomi nuk përmendet.",
+     "sek. 1.9"
+    ]
+   }
+  },
+  {
+   "id": "avio",
+   "emoji": "✈️",
+   "pohimi": "Kosova duhet të ketë aviokompani kombëtare.",
+   "pozicionet": {
+    "LDK": [
+     "po",
+     "Aviokompani kombëtare me 4 deri në 8 avionë, rreth €70 milionë nga qeveria.",
+     "sek. 1.8"
+    ],
+    "AAK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ],
+    "PDK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "tereditor",
+   "emoji": "🏫",
+   "pohimi": "Shkollat publike duhet të kalojnë në mësim tërëditor.",
+   "pozicionet": {
+    "LDK": [
+     "po",
+     "Mësim tërëditor, pilot në 5 komuna nga viti i tretë i qeverisjes.",
+     "sek. 7.3"
+    ],
+    "AAK": [
+     "po",
+     "Zgjerim i shërbimeve të kujdesit, përfshirë shkolla me orar të plotë ditor. Pa afat.",
+     "f. 66"
+    ],
+    "PDK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "legaliz",
+   "emoji": "🏗️",
+   "pohimi": "Ndërtimet e paligjshme duhet të legalizohen me tarifë simbolike.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Legalizim i ndërtimeve me tarifë simbolike.",
+     "sek. 1.8"
+    ],
+    "LDK": [
+     "ndryshe",
+     "Mbikëqyrje rigoroze e ndërtimeve dhe digjitalizim i procesit. Legalizimi nuk përmendet.",
+     "sek. 14.3, 14.6"
+    ],
+    "AAK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "fondpun",
+   "emoji": "🛟",
+   "pohimi": "Duhet të krijohet një fond që i mbështet financiarisht ata që humbin punën.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Fond për Papunësinë me mbështetje financiare të përkohshme dhe trajnim.",
+     "sek. 2.5"
+    ],
+    "AAK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ],
+    "LDK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "vetpune",
+   "emoji": "🛠️",
+   "pohimi": "Veteranët e UÇK-së duhet ta ruajnë pensionin edhe kur punësohen.",
+   "pozicionet": {
+    "AAK": [
+     "po",
+     "Veteranëve u mundësohet të punojnë pa u zbritur pensioni.",
+     "f. 33"
+    ],
+    "PDK": [
+     "po",
+     "Hiqen kufizimet për veteranët pensionistë që të jenë aktivë në tregun e punës.",
+     "sek. 2.2"
+    ],
+    "LDK": [
+     "hesht",
+     "Nuk e trajton në pjesën e lexuar.",
+     ""
+    ]
+   }
+  },
+  {
+   "id": "stadium",
+   "emoji": "🏟️",
+   "pohimi": "Shteti duhet të ndërtojë Stadiumin Olimpik Kombëtar.",
+   "pozicionet": {
+    "PDK": [
+     "po",
+     "Ndërtim i Stadiumit Olimpik Kombëtar si projekt strategjik.",
+     "sek. 8.6"
+    ],
+    "AAK": [
+     "ndryshe",
+     "Stadiume olimpike e gjysmolimpike me partneritet publiko-privat; përparësi stadiumi “Adem Jashari” në Mitrovicë.",
+     "f. 71"
+    ],
+    "LDK": [
+     "ndryshe",
+     "Pesë stadiume rajonale dhe Qendër Kombëtare e Sportit.",
+     "sek. 13.1-13.2"
     ]
    }
   }
@@ -529,12 +925,19 @@
  "grupet": [
   {
    "emoji": "💶",
-   "titulli": "Të ardhurat dhe tatimet",
+   "titulli": "Të ardhurat, tatimet dhe mbrojtja sociale",
    "ceshtjet": [
     "pagat",
     "pensione",
     "tatim",
-    "femije"
+    "femije",
+    "tvsh-brenda",
+    "pagamin",
+    "lehonia",
+    "fmije3",
+    "veteranet",
+    "vetpune",
+    "fondpun"
    ]
   },
   {
@@ -543,14 +946,23 @@
    "ceshtjet": [
     "tvsh-en",
     "gaz",
-    "kosovaa"
+    "kosovaa",
+    "solare",
+    "ngrohje",
+    "gazifik"
    ]
   },
   {
    "emoji": "🏥",
-   "titulli": "Shëndetësia dhe bujqësia",
+   "titulli": "Shëndetësia",
    "ceshtjet": [
-    "shendet",
+    "shendet"
+   ]
+  },
+  {
+   "emoji": "🌾",
+   "titulli": "Bujqësia",
+   "ceshtjet": [
     "bujqesi"
    ]
   },
@@ -560,7 +972,8 @@
    "ceshtjet": [
     "serbi",
     "asoc",
-    "mbrojtje"
+    "mbrojtje",
+    "garda"
    ]
   },
   {
@@ -569,15 +982,28 @@
    "ceshtjet": [
     "bursa",
     "klasa",
-    "rinia"
+    "rinia",
+    "cerdhe",
+    "tereditor"
    ]
   },
   {
    "emoji": "⚖️",
-   "titulli": "Drejtësia dhe banesat",
+   "titulli": "Drejtësia, banesat dhe ndërtimi",
    "ceshtjet": [
     "vetting",
-    "banesa"
+    "banesa",
+    "legaliz"
+   ]
+  },
+  {
+   "emoji": "🚆",
+   "titulli": "Infrastruktura dhe ndërmarrjet publike",
+   "ceshtjet": [
+    "hekurudha",
+    "telekom",
+    "avio",
+    "stadium"
    ]
   },
   {
