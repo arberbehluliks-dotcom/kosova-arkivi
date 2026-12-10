@@ -5693,6 +5693,19 @@ calc();
     return best;
   }
   var lastPk = "";
+  function mln(v) { return v >= 1e6 ? "€" + (v / 1e6).toFixed(2).replace(".", ",") + " mln" : "€" + Math.round(v / 1000) + " mijë"; }
+  function kpvItem(x) {
+    var unk = !x.rs || x.rs === "Pa të dhëna";
+    return "• <b>" + esc(x.t) + "</b><span class=\"assrc\">" + esc(x.k + " · " + x.s + (x.pl ? " · planifikuar " + mln(x.pl) + " (" + x.af + ")" : "")) + "</span>" +
+      (unk ? "Faza e realizimit: <b>nuk është verifikuar</b>. " + esc(x.rl || "Komuna nuk ka publikuar raport për këtë projekt.") : "Faza e realizimit: <b>" + esc(x.rs) + "</b>. " + esc(x.rl || "")) +
+      (x.bu ? "<span class=\"assrc\">Burimi: <a href=\"" + esc(x.bu) + "\" target=\"_blank\" rel=\"noopener\">" + esc(x.bl || "dokumenti i komunës") + "</a></span>" : "");
+  }
+  function kpvFind(kn, tk) {
+    var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t; });
+    return (KPV.rreshtat || []).filter(function (x) { return !kn || norm(x.k).slice(0, 6) === norm(kn).slice(0, 6); }).map(function (x) {
+      var hay = norm(x.t + " " + x.s), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; }); return [x, n];
+    }).filter(function (p) { return kn ? (!pst.length || p[1] > 0) : (p[1] >= Math.max(1, Math.ceil(pst.length * 0.6)) && (pst.length <= 2 || p[1] >= 2)); }).sort(function (a, b) { return b[1] - a[1]; }).map(function (p) { return p[0]; });
+  }
   function answer(q) {
     lastPk = "";
     var qn = norm(q), tk = toks(q), out = [], i;
@@ -5706,7 +5719,10 @@ calc();
     if (kn) {
       var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
       var ln = k ? (komPct(k) === null ? "nuk raportoi për vlerësimin e performancës" : "performanca 2024: " + k[1] + " nga 98 pikë") + " · transparenca buxhetore: " + k[2] + " nga 100" : "";
-      return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) gjenden në panelin e saj.' + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
+      var kq = tk.filter(function (t) { return norm(kn).indexOf(t.slice(0, 5)) < 0 && t !== "komuna" && t !== "komunes" && t !== "komuni"; }), kh = kpvFind(kn, kq), kb;
+      if (kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës dhe buxhetin e komunës 2026 kemi " + kh.length + (kh.length === 1 ? " aktivitet" : " aktivitete") + (kq.length ? " për këtë temë" : "") + ":</b><br>" + kh.slice(0, 4).map(kpvItem).join("<br><br>") + "<br>";
+      else kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + (kq.length && kpvFind(kn, []).length ? "Në planin e komunës nuk gjetëm aktivitet për këtë temë." : "Për këtë komunë nuk kemi ende aktivitete të lexuara nga plani i punës.") + "<br>";
+      return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) gjenden në panelin e saj.' + kb + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
     }
     if (/komun/.test(qn) && !tk.some(function (t) { return t.length > 5 && !/komun/.test(t); })) {
       var all = Object.keys(MAPLL).sort(function (a, b) { return a.localeCompare(b, "sq"); });
@@ -5732,6 +5748,9 @@ calc();
         }).join("<br><br>") + (pkHits.length > shown.length ? "<br><br>" : "") + go("Shih të gjitha aktivitetet (" + pkHits.length + ")", 'data-gos="' + esc(tk.join(" ")) + '"');
       }
     }
+    var kg = tk.length ? kpvFind(null, tk) : [];
+    if (kg.length) pkExtra += (pkExtra ? "<br><br>" : "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>") + "<b>Në planet e komunave 2026:</b><br>" + kg.slice(0, 3).map(kpvItem).join("<br><br>");
+    if (!pkHits.length && kg.length) pkHits = kg;
     lastPk = pkExtra;
     var BD = window.BOARDDATA || [];
     var sc = BD.map(function (b) { return [b, score(norm(b.q + " " + (BKW[b.q] || "")), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
