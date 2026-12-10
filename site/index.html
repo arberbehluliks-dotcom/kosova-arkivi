@@ -5710,15 +5710,34 @@ calc();
       var all = Object.keys(MAPLL).sort(function (a, b) { return a.localeCompare(b, "sq"); });
       return "Cila është komuna jote? Prek emrin:" + "<br>" + all.map(function (n) { return go(n, 'data-kgo="' + esc(n) + '"'); }).join("") + "<br>" + go("Performanca e të gjitha komunave", 'data-gom="kom"');
     }
+    var pkHits = [], pkExtra = "";
+    if (tk.length) {
+      var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t; }), need = Math.max(1, Math.ceil(tk.length * 0.6)), lg = 0;
+      tk.forEach(function (t, i) { if (t.length > tk[lg].length) lg = i; });
+      pkHits = PKZH.filter(function (r) { return r[4] !== "a"; }).map(function (r) {
+        var hay = norm(r[1] + " " + r[2] + " " + r[3]), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; });
+        return [r, n, rzUnk(rzOf(r[0])[0]) ? 0 : 1, hay.indexOf(pst[lg]) >= 0];
+      }).filter(function (x) { return x[1] >= need || (tk.length <= 3 && x[3] && tk[lg].length >= 6); }).sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
+      if (pkHits.length) {
+        var shown = pkHits.slice(0, 4);
+        pkExtra = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës 2021–2025 ka " + pkHits.length + (pkHits.length === 1 ? " aktivitet" : " aktivitete") + " për këtë temë:</b><br>" + shown.map(function (x) {
+          var r = x[0], z = rzOf(r[0]), unk = rzUnk(z[0]);
+          return "• <b>" + esc(r[1]) + "</b><span class=\"assrc\">" + esc((/^PKZH /.test(r[0]) ? r[0] : "PKZH " + r[0]) + " · " + r[2]) + "</span>" +
+            (unk ? "Faza e realizimit: <b>nuk është verifikuar</b>. Nuk kemi dëshmi të pavarur, prandaj nuk po japim vlerësim."
+                 : "Faza e realizimit: <b>" + esc(z[0]) + "</b>. " + esc(z[1].length > 230 ? z[1].slice(0, 227).replace(/\s+\S*$/, "") + "…" : z[1]));
+        }).join("<br><br>") + (pkHits.length > shown.length ? "<br><br>" : "") + go("Shih të gjitha aktivitetet (" + pkHits.length + ")", 'data-gos="' + esc(tk.join(" ")) + '"');
+      }
+    }
     var BD = window.BOARDDATA || [];
     var sc = BD.map(function (b) { return [b, score(norm(b.q + " " + (BKW[b.q] || "")), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
-    if (tk.length && sc.length && sc[0][1] >= Math.ceil(tk.length / 2)) {
+    if (tk.length && sc.length && sc[0][1] >= (pkHits.length ? tk.length : Math.ceil(tk.length / 2))) {
       var top = sc.filter(function (x) { return x[1] === sc[0][1]; }).slice(0, 2);
       return top.map(function (x) {
         var b = x[0], srcs = (b.src || []).map(function (s) { var z = Array.isArray(s) ? s : (window.PS && PS[s]) || (window.ES && ES[s]); return z ? '<a href="' + esc(z[1]) + '" target="_blank" rel="noopener">' + esc(z[0]) + '</a>' : ""; }).filter(Boolean).slice(0, 2).join(" · ");
         return '<span class="asv">' + esc(b.ic + " " + b.v) + '</span><b>' + esc(b.q) + '</b> · ' + esc(b.cap) + '<br>' + (b.sim ? esc(b.sim) : "") + (srcs ? '<span class="assrc">Burimi: ' + srcs + '</span>' : "") + (b.tr && b.tr.length > 2 ? go("Shih ndër vite", 'data-gom="yrs"') : "");
-      }).join("<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>");
+      }).join("<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>") + pkExtra;
     }
+    if (pkHits.length && !/buxhet|shpenz|rrym|energji|elektrik|krahas|mandat/.test(qn)) return pkExtra.replace(/^<hr[^>]*>/, "");
     if (/buxhet|shpenz|kapital|investim|rrog|\bpara\b|paraja|pensione/.test(qn) && typeof BUX !== "undefined") {
       var tt = 0; for (i = 1; i < BUX.tot.length; i++) tt += BUX.tot[i];
       var cp = BUX.cats[3][3], c5 = cp[5], t5 = BUX.tot[5];
