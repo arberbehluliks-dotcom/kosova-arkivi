@@ -8,6 +8,7 @@
 
 #yrswrap .yc{background:var(--surface,#fff);border:1px solid var(--bd,#cfd6e4);border-radius:14px;padding:14px;margin:12px 0;min-width:0}
 #yrswrap .yc h3{margin:0 0 2px;font-size:18px}#yrswrap .yu{opacity:.75;font-size:13px;margin:0 0 6px}
+#yrswrap .yhit{cursor:pointer;outline:none}#yrswrap .yrd{font-weight:800;font-size:18px;margin:2px 0 0;min-height:24px}#yrswrap .yhint{font-size:12px;opacity:.65;margin:0 0 4px}
 #yrswrap .yb{display:flex;gap:18px;flex-wrap:wrap;margin:4px 0 6px}#yrswrap .yb b{display:block;font-size:24px}#yrswrap .yb small{opacity:.75}
 #yrswrap svg{width:100%;height:auto;display:block}#yrswrap .yn{font-size:13px;margin:6px 0 0;border-left:3px solid #f5b700;padding-left:8px}#yrswrap .ys{font-size:12.5px;opacity:.75;margin:6px 0 0}
 #arkwrap .ark-st{margin:8px 0;font-weight:600}
@@ -4163,7 +4164,14 @@ function yChart(s){
     o+='<path d="'+path+'" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round"/>';
     yrs.forEach(function(y,i){var v=s.d[y];if(v!=null)o+='<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="3.5" fill="#1d4ed8"/>'})}
   yrs.forEach(function(y,i){if(y%2===0||y===2025)o+='<text x="'+X(i)+'" y="'+(H-6)+'" font-size="15" text-anchor="middle" fill="currentColor" opacity=".7">'+y+'</text>'});
-  return o+'</svg>'}
+  var last=null;
+  yrs.forEach(function(y,i){var v=s.d[y];if(v==null)return;last=y+": "+yFmt(v)+" "+s.u;
+    o+='<rect class="yhit" data-yt="'+esc(y+": "+yFmt(v)+" "+s.u)+'" x="'+(X(i)-pw/n/2)+'" y="0" width="'+(pw/n)+'" height="'+H+'" fill="currentColor" fill-opacity="0" tabindex="0" role="button" aria-label="'+esc(y+": "+yFmt(v)+" "+s.u)+'"/>'});
+  return o+'</svg><div class="yrd" aria-live="polite">'+(last?esc(last):"")+'</div><div class="yhint">Prek një vit për të parë shifrën</div>'}
+document.addEventListener("click",function(e){var t=e.target;if(!t||!t.classList||!t.classList.contains("yhit"))return;
+  var sec=t.closest(".yc");if(!sec)return;var rd=sec.querySelector(".yrd");if(rd)rd.textContent=t.getAttribute("data-yt");
+  sec.querySelectorAll(".yhit").forEach(function(r){r.setAttribute("fill-opacity","0")});t.setAttribute("fill-opacity",".14")});
+document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target&&e.target.classList&&e.target.classList.contains("yhit")){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
 
 /* ---------- Buxheti: ku shkuan paratë (IMF, Raporti i vendit 2026 dhe 2025; BQK, Raporti vjetor 2025) ---------- */
 var BUX={y:[2020,2021,2022,2023,2024,2025],tot:[2265,2311,2565,2882,3123,3437],rev:[1736,2212,2499,2860,3094,3349],
