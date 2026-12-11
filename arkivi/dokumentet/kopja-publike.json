@@ -4,23 +4,22 @@
   "sha256": "ad4c8a60feb9c4c5490784b1472932110e8d9ec3272fef745f472872126767e5",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ammk-rks.net/Raport-per-gjendjen-e-ajrit-2025-45c11603.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261210051141/https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf"
  },
  "askapi.rks-gov.net/085719f6-0ef0-4365-afa7-9a02c8d10cf5-b5ca5604.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
   "sha256": "d6f86b302dd50d377c08c7f48d4bf6295286848cf0754f3b8ad87661e7270fb9",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/085719f6-0ef0-4365-afa7-9a02c8d10cf5-b5ca5604.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 200
+  "wayback": "https://web.archive.org/web/20261209164626/https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf"
  },
  "askapi.rks-gov.net/0e21347f-019f-49fb-af12-e7856c6741c8-8505dc97.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/0e21347f-019f-49fb-af12-e7856c6741c8.pdf",
   "sha256": "7f27078559cc21b05b910016f49dc895ca64cfe128f5822633c675cab811b6ab",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/0e21347f-019f-49fb-af12-e7856c6741c8-8505dc97.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 429
  },
  "askapi.rks-gov.net/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39-60835eeb.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
@@ -444,20 +443,32 @@
   "wayback": ""
  },
  "kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-10"
+  "burimi": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
+  "sha256": "ef33819ec4f7cf7682ba7014df382f67195623d1482d3e347b699764d9533444",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.pdf",
+  "verifikuar": "2026-12-11",
+  "wayback": ""
  },
  "kli-ks.org/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejt-a631c56a.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-10"
+  "burimi": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
+  "sha256": "91ded42018eace089dec3e30367bcca7e3d4a466f973a9b0513d99fa931721c3",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kli-ks.org/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejt-a631c56a.pdf",
+  "verifikuar": "2026-12-11",
+  "wayback": ""
  },
  "kli-ks.org/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokuroria-85d76f62.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-10"
+  "burimi": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
+  "sha256": "3c8cafb4afbd728163236f92ae5e7cac4a9b392127844a20cf1a972ca9382023",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kli-ks.org/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokuroria-85d76f62.pdf",
+  "verifikuar": "2026-12-11",
+  "wayback": ""
  },
  "kli-ks.org/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026-1d554d04.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-10"
+  "burimi": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+  "sha256": "ccbcb4a2aeda9fdf9fc6753dbea2ae49f0d0f6c017972fed67bc2fa815a722e0",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kli-ks.org/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026-1d554d04.pdf",
+  "verifikuar": "2026-12-11",
+  "wayback": ""
  },
  "kline.rks-gov.net/Plani-i-Punes-se-Ekzekutivit-per-vitin-2026-f256c918.pdf": {
   "burimi": "https://kline.rks-gov.net/wp-content/uploads/2026/02/Plani-i-Punes-se-Ekzekutivit-per-vitin-2026.pdf",
