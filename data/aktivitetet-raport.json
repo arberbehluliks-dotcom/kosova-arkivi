@@ -1,7 +1,8 @@
 {
- "data": "2026-12-09",
+ "data": "2026-12-12",
  "ok": [
   "qeveria",
+  "mapl",
   "mbpzhr",
   "md",
   "mint",
@@ -49,7 +50,6 @@
   "k-zvecan"
  ],
  "pa_feed": [
-  "mapl",
   "mashti",
   "mfpt",
   "mpb",
@@ -57,17 +57,6 @@
   "k-zubinpotok"
  ],
  "pse": {
-  "mapl": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [153767 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: 404",
-   "html /news/: URLError",
-   "html /: pa lajme me datë [312190 bajt, 16 lidhje /news/, 13 data; ontainer\"> <a href=\"https://mapl.rks-gov.net/news/ministri-i-mapl-se-elbert-krasniqi-ka-pritur-ne-takim-komisionerin-e-larte-te-osbe-se-per-pakicat-kombetare-z-christoph-kamp-i-shoqeruar-nga-shefi-i-misionit-te-osbe-se-ne-kosove-ambasadori-gerar/\"> <img fetchpriority=\"high\" decoding=\"async\" alt=\"]"
-  ],
   "mashti": [
    "/feed/: 2",
    "/rss.xml: 404",
@@ -76,15 +65,15 @@
    "wp-json: 403",
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
-   "html /news/: pa lajme me datë [251678 bajt, 6 lidhje /news/, 12 data; high\"> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
-   "html /: pa lajme me datë [349602 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/shenohet-25-vjetori-i-themelimit-te-departamentit-te-psikologjise/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-184485\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.net/wp-content/]"
+   "html /news/: pa lajme me datë [251973 bajt, 6 lidhje /news/, 12 data; high\"> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
+   "html /: pa lajme me datë [345766 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/publikohet-lista-e-perfituesve-te-bursave-per-postdoktorate/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-183774\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.net/wp-content/upload]"
   ],
   "mfpt": [
    "/feed/: 2",
    "/rss.xml: 2",
    "/?feed=rss2: 2",
    "autodiscovery: pa lidhje feed",
-   "wp-json: JSONDecodeError",
+   "wp-json: URLError",
    "html /lajmet/: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]",
    "html /lajmet-2/: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]",
    "html /news/: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]",
@@ -95,7 +84,7 @@
    "/rss.xml: 404",
    "/?feed=rss2: 4",
    "autodiscovery: pa lidhje feed",
-   "wp-json: 404",
+   "wp-json: URLError",
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: 500",
@@ -107,21 +96,21 @@
    "/?feed=rss2: 7",
    "autodiscovery: pa lidhje feed",
    "wp-json: 404",
-   "html /lajmet/: 404",
+   "html /lajmet/: URLError",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [48520 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]",
-   "html /: pa lajme me datë [32675 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
+   "html /: pa lajme me datë [32957 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
   ],
   "k-zubinpotok": [
    "/feed/: 2",
    "/rss.xml: 404",
-   "/?feed=rss2: 2",
+   "/?feed=rss2: URLError",
    "autodiscovery: pa lidhje feed",
    "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [249599 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
+   "html /lajmet/: URLError",
    "html /lajmet-2/: pa lajme me datë [254384 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /news/: pa lajme me datë [244719 bajt, 4 lidhje /news/, 0 data; property=\"og:url\" content=\"https://zubinpotok.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zubinpotok.rks-gov.net/wp-content/uploads/2026/02/Zubin-Potok-EN.png\"> <meta name=\"twitter:card\" content=\"summary_large_]",
-   "html /: pa lajme me datë [368111 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
+   "html /news/: URLError",
+   "html /: pa lajme me datë [368419 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
   ]
  }
 }

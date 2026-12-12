@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 Dec 2026 19:46:04 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sun, 13 Dec 2026 13:45:57 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1100,6 +1100,48 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
             				 
 			           
          
+            Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
+         
+            11/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Vendimet e mbledhjes së 19-të të Qeverisë         
+         
+            11/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Vendimet e mbledhjes së 18-të të Qeverisë         
+         
+            09/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
             Projektligj për Ndryshimin dhe Plotësimin e Ligjit Nr. 08/l-250 për Ndryshimet Klimatike         
          
             09/12/2026         
@@ -1117,6 +1159,34 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
             Udhëzim Administrativ (QRK) nr. 02/2026 për Përbërjen dhe Mandatin e Anëtarëve të Komisionit të Ankesave për Shtetësi         
          
             09/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Vendimet e mbledhjes së 17-të të Qeverisë         
+         
+            08/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Raportit për Vlerësimin Ex-Post për Ligjin nr. 08/l-181 për Vlerësimin e Ndikimit në Mjedis         
+         
+            08/12/2026         
      
                       
                 
@@ -1167,34 +1237,6 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
  
      
           
-            				 
-			           
-         
-            Vendimet e mbledhjes së 17-të të Qeverisë         
-         
-            08/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Raportit për Vlerësimin Ex-Post për Ligjin nr. 08/l-181 për Vlerësimin e Ndikimit në Mjedis         
-         
-            08/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
             				    
 			           
          
@@ -1218,56 +1260,14 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 10 
      
                       
                 
-                                                 
-                        
- 
-     
-          
-            				    
-			           
-         
-            KONKURS PLOTËSUES për Plotësimin e Anëtarit të Bordit Mbikëqyrës Trepça Sh.A         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Strategjia Shtetërore Kundër Krimit të Organizuar 2026 &#8211; 2030 dhe Plani i Veprimit 2026 &#8211; 2028         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Vendimet e mbledhjes së 16-të të Qeverisë         
-         
-            07/12/2026         
-     
-                      
-                
                                  
 		 			 
 				 
 					 1 
  2 
  &hellip; 
- 346 
  347 
+ 348 
  >    				 
 			 
 		 
@@ -1866,7 +1866,7 @@ jQuery.uiBackCompat = true;
  
   
  
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.3.5","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"60ee28a5b4","atomicFormsSendForm":"929b0a1296"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_laptop"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":104014,"title":"Dokumente%20-%20Kryeministri","excerpt":"","featuredImage":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads\/2015\/08\/default-image-1-1024x492.png"}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.3.5","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"10aba33179","atomicFormsSendForm":"b37d6f4f8f"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_laptop"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":104014,"title":"Dokumente%20-%20Kryeministri","excerpt":"","featuredImage":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads\/2015\/08\/default-image-1-1024x492.png"}};
 //# sourceURL=elementor-frontend-js-before
  
   
@@ -1882,7 +1882,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
  
  
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","nonce":"1151d2e30c","urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/kryeministri.rks-gov.net\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"sq","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","nonce":"3732cc55c0","urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/kryeministri.rks-gov.net\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"sq","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
 //# sourceURL=elementor-pro-frontend-js-before
  
   
@@ -1952,12 +1952,27 @@ Lajme => https://kryeministri.rks-gov.net/lajme/
 Dokumente => https://kryeministri.rks-gov.net/dokumente/
 Konkurset => https://kryeministri.rks-gov.net/konkurset/
 Kontakti => https://kryeministri.rks-gov.net/kontakti-2/
+Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
+         
+            11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-QRK-NR.-102026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-QRK-NR.-012018-PER-KTHIMIN-E-PERSONAVE-TE-ZHVENDOSUR-DHE-ZGJIDHJE-TE-QENDRUESHME.pdf
+Vendimet e mbledhjes së 19-të të Qeverisë         
+         
+            11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
+Vendimet e mbledhjes së 18-të të Qeverisë         
+         
+            09/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1.pdf
 Projektligj për Ndryshimin dhe Plotësimin e Ligjit Nr. 08/l-250 për Ndryshimet Klimatike         
          
             09/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projektligj-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-08l-250-per-Ndryshimet-Klimatike.pdf
 Udhëzim Administrativ (QRK) nr. 02/2026 për Përbërjen dhe Mandatin e Anëtarëve të Komisionit të Ankesave për Shtetësi         
          
             09/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/UDHEZIM-ADMINISTRATIV-QRK-NR.-02-2026-PER-PERBERJEN-DHE-MANDATIN-E-ANETAREVE-TE-KOMISIONIT-TE-ANKESAVE-PER-SHTETESI.pdf
+Vendimet e mbledhjes së 17-të të Qeverisë         
+         
+            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
+Raportit për Vlerësimin Ex-Post për Ligjin nr. 08/l-181 për Vlerësimin e Ndikimit në Mjedis         
+         
+            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-08L-181-per-Vleresimin-e-Ndikimit-ne-Mjedis.pdf
 Raport i Vlerësimit Ex-Post për Ligjin Nr. 06/L-035 për Veprimtaritë Hidrometeorologjike         
          
             08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hidrometeorologjike.pdf
@@ -1967,30 +1982,15 @@ Projektligji për Shërbimin e Jashtëm të Republikës së Kosovës
 Projektligji për Informacionin Elektronik të Transportit (eFTI)         
          
             08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projektligji-per-e-FTI.pdf
-Vendimet e mbledhjes së 17-të të Qeverisë         
-         
-            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Raportit për Vlerësimin Ex-Post për Ligjin nr. 08/l-181 për Vlerësimin e Ndikimit në Mjedis         
-         
-            08/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-08L-181-per-Vleresimin-e-Ndikimit-ne-Mjedis.pdf
 Deklarata nën betim         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Shq.-Deklarata-nen-betim.docx
 KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/1.-Konkursi-per-KMDK-TRain-Kos.docx
-KONKURS PLOTËSUES për Plotësimin e Anëtarit të Bordit Mbikëqyrës Trepça Sh.A         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Konkursi-per-Trepcen-plotsues.docx
-Strategjia Shtetërore Kundër Krimit të Organizuar 2026 &#8211; 2030 dhe Plani i Veprimit 2026 &#8211; 2028         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia_dhe_Plani_SHQ.pdf
-Vendimet e mbledhjes së 16-të të Qeverisë         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-16-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
-346 => https://kryeministri.rks-gov.net/dokumente/page/346/
 347 => https://kryeministri.rks-gov.net/dokumente/page/347/
+348 => https://kryeministri.rks-gov.net/dokumente/page/348/
 > => https://kryeministri.rks-gov.net/dokumente/page/2/
  => https://kryeministri.rks-gov.net
 +383 (0)38 200 14 803 => tel:+383 (0)38 200 14 803

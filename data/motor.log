@@ -4,7 +4,7 @@ OK test_vetem_shtim
 OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
 OK test_numrat_e_komunave_perputhen_me_te_dhenat
-0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 46 | pa feed: 6 | aktivitete: 484
-lidhje unike: 418
-kontrolluar 418 | të prishura 15 | të bllokuara 23
+1 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
+burime me feed: 47 | pa feed: 5 | aktivitete: 551
+lidhje unike: 422
+kontrolluar 422 | të prishura 27 | të bllokuara 30

@@ -2518,5 +2518,11 @@
   "kind": "shtim",
   "target": "Rreth faqes",
   "summary": "Karta «Kush na financon» dhe lista «Çfarë u ndryshua së fundmi»."
+ },
+ {
+  "ts": "2026-12-12",
+  "kind": "periudhë e re",
+  "target": "cpi-vjetor",
+  "summary": "2026-11: None -> 5.9"
  }
 ]
