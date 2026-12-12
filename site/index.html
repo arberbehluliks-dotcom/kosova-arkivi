@@ -4642,6 +4642,8 @@ function drawBoard() {
     { ic: "🧑‍💼", q: "Papunësia", v: "10.8%", cap: "Papunësia, 2024", bar: null, c: "n", tr: [["2012", 30.9], ["2013", 30.0], ["2014", 35.3], ["2015", 32.9], ["2016", 27.5], ["2017", 30.5], ["2018", 29.6], ["2019", 25.7], ["2020", 25.9], ["2021", 20.7], ["2022", 12.6], ["2023", 10.9], ["2024", 10.8]], suf: "%", sim: "Rreth 11 nga 100 njerëz që kërkojnë punë nuk gjejnë. Viti i fundit i publikuar është 2024. Në 2012 ishte 30.9%. Rënia e menjëhershme nga 2021 në 2022 duhet lexuar me kujdes, sepse metodologjia e ASK-së nuk është kontrolluar ende.", src: ["cbk"], m: "eco" },
     { ic: "🇪🇺", q: "Rruga drejt BE-së", v: eu + " nga " + eun, cap: "fusha me progres të mirë", bar: Math.max(3, eu / eun * 100), c: eu === 0 ? "bad" : eu < eun / 2 ? "prog" : "ok", sim: eu === 0 ? "Komisioni Evropian nuk e vlerëson asnjë nga " + eun + " fushat me progres të mirë." : "Komisioni Evropian vlerëson " + eu + " nga " + eun + " fusha me progres të mirë.", src: ["ewb26"], m: "eu" }
   ];
+  var ORD = ["Rruga drejt BE-së", "Rritja ekonomike", "Çmimet", "Gjyqësori"];
+  B = ORD.map(function (n) { return B.filter(function (b) { return b.q === n; })[0]; }).concat(B.filter(function (b) { return ORD.indexOf(b.q) < 0; }));
   var cn = { ok: 0, prog: 0, bad: 0 }; B.forEach(function (b) { if (cn[b.c] !== undefined) cn[b.c]++; });
   var h = '<div class="kb-sum" aria-label="Përmbledhje"><span><i style="background:var(--ok-fill)"></i>' + cn.ok + ' realizuar</span><span><i style="background:var(--prog-fill)"></i>' + cn.prog + ' në proces</span><span><i style="background:var(--bad-fill)"></i>' + cn.bad + ' ngecur ose larg synimit</span></div><div class="board">';
   h += B.map(function (b) {
