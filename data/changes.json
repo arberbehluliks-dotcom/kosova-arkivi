@@ -2494,5 +2494,29 @@
   "kind": "permiresim",
   "target": "Kërkimi",
   "summary": "Kërkimi gjen të 548 aktivitetet e PKZH me referencë te plani zyrtar, 11 zotime 2026, rrënjëzim fjalësh dhe mesazh të ndershëm pa rezultat."
+ },
+ {
+  "ts": "2026-12-10",
+  "kind": "shtim",
+  "target": "Planet e komunave",
+  "summary": "Shtuam 29 aktivitete me fazën e realizimit nga raportet 6-mujore 2026 (Lipjan 10, Drenas 7, Deçan 7, Prizren 5). Fazat «Realizuar» janë pretendim i komunës, jo dëshmi e pavarur."
+ },
+ {
+  "ts": "2026-12-10",
+  "kind": "shtim",
+  "target": "Arkivi",
+  "summary": "4 raporte të Institutit të Kosovës për Drejtësi (IKD) dhe teksti i 18 dokumenteve të skanuara të komunave. Shifrat nga skanimet nuk shfaqen pa u kontrolluar te dokumenti origjinal."
+ },
+ {
+  "ts": "2026-12-11",
+  "kind": "permiresim",
+  "target": "Grafikët vjetorë",
+  "summary": "Prekja e një viti tregon shifrën e saktë (migrimi, rritja ekonomike, inflacioni, rryma, popullsia, papunësia)."
+ },
+ {
+  "ts": "2026-12-12",
+  "kind": "shtim",
+  "target": "Rreth faqes",
+  "summary": "Karta «Kush na financon» dhe lista «Çfarë u ndryshua së fundmi»."
  }
 ]
