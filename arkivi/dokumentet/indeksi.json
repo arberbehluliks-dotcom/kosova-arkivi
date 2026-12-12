@@ -18,7 +18,7 @@
   "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-11",
+   "provuar": "2026-12-12",
    "grupi": "programet-e-partive",
    "titulli": "AAK, Programi Zgjedhor 2025-2029 (Kosova Fituese)"
   },
@@ -39,7 +39,7 @@
   "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
-   "provuar": "2026-12-11",
+   "provuar": "2026-12-12",
    "grupi": "programet-e-partive",
    "titulli": "PDK, Programi Elektoral 2025 (kopje në onlinefiles)"
   },
@@ -1012,28 +1012,28 @@
   "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
-   "provuar": "2026-12-11",
+   "provuar": "2026-12-12",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-11",
+   "provuar": "2026-12-12",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-11",
+   "provuar": "2026-12-12",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-11",
+   "provuar": "2026-12-12",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
@@ -2858,7 +2858,7 @@
    "versione": []
   }
  },
- "azhurnuar": "2026-12-11",
+ "azhurnuar": "2026-12-12",
  "permbledhje": {
   "ruajtur": 201,
   "dështuar": 6,
