@@ -1,5 +1,5 @@
-const V="monitori-v135";
-self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(["./","./index.html","./bilanci.html","./arritjet.html"]).catch(()=>{})))});
+const V="monitori-v136";
+self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(["./","./index.html","./bilanci.html","./arritjet.html","./privatesia.html","./mbeshtetja.html"]).catch(()=>{})))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // Rrjeti së pari (përmbajtja është gjithmonë e freskët kur ka internet); cache vetëm si rezervë pa rrjet.
 self.addEventListener("fetch",e=>{

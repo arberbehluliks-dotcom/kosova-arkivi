@@ -2524,5 +2524,11 @@
   "kind": "periudhë e re",
   "target": "cpi-vjetor",
   "summary": "2026-11: None -> 5.9"
+ },
+ {
+  "ts": "2026-12-12",
+  "kind": "përmirësim",
+  "target": "Platforma",
+  "summary": "Shënimi i pavarësisë në fund të çdo faqeje, faqet publike «Privatësia dhe kushtet» dhe «Ndihma dhe kontakti», dhe përgatitja për App Store dhe Google Play."
  }
 ]
