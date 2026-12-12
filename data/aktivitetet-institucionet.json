@@ -30,6 +30,15 @@
    "data": "2026-12-12"
   },
   {
+   "id": "me",
+   "emri": "Ministria e Ekonomisë",
+   "lloji": "ministri",
+   "ministria": "me",
+   "titulli": "Qeveria obligon KEK-un të sigurojë energjinë elektrike që mungon nga njësia B1 për të rritur sigurinë e furnizimit",
+   "url": "https://me.rks-gov.net/blog/qeveria-obligon-kek-un-te-siguroje-energjine-elektrike-qe-mungon-nga-njesia-b1-per-te-rritur-sigurine-e-furnizimit/",
+   "data": "2026-12-12"
+  },
+  {
    "id": "mapl",
    "emri": "MAPL",
    "lloji": "ministri",

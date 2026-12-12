@@ -1,22 +1,6 @@
 {
  "data": "2026-12-12",
- "ndryshime": [
-  {
-   "lloji": "periudhë e re",
-   "seri": "cpi-vjetor",
-   "periudha": "2026-11",
-   "e_vjetra": null,
-   "e_reja": 5.9,
-   "data": "2026-12-12",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Indeksi i Harmonizuar i Çmimeve të Konsumit (PxWeb)",
-   "metodologjia": "ASK, IHÇK (2015=100); ndryshimi vjetor në përqindje krahasuar me të njëjtin muaj të vitit të kaluar, siç e publikon ASK",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Consumer%20Price%20Index/Monthly%20indicators/cpi01.px",
-   "hash": "px-2026-12-12"
-  }
- ],
+ "ndryshime": [],
  "prova": [],
  "perputhen": [
   {
@@ -728,6 +712,11 @@
    "seri": "ppi-2",
    "periudha": "T1 2021",
    "vlera": 1.6
+  },
+  {
+   "seri": "cpi-vjetor",
+   "periudha": "2026-11",
+   "vlera": 5.9
   },
   {
    "seri": "cpi-vjetor",

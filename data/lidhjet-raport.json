@@ -1,6 +1,6 @@
 {
  "data": "2026-12-12",
- "kontrolluar": 422,
+ "kontrolluar": 423,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -19,51 +19,8 @@
   },
   {
    "url": "https://kryeministri.rks-gov.net/?p=260084",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/me.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2024_c3f06ae0-1b77-44f8-b854-15454b2550ed.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mint.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2024_6b6840dc-8460-4c6d-857c-76294930b86f.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mbpzhr.json",
     "site/index.html"
    ]
   },
@@ -72,34 +29,6 @@
    "kodi": 404,
    "ku": [
     "data/qellimet/mmphi.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2025_5c520f06-b4af-4de6-ac97-d626790fa64f.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mmphi.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mpb.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/News/NewsArticle/7121",
-   "kodi": "URLError",
-   "ku": [
-    "data/qellimet/mapl.json",
-    "data/qellimet/mm.json",
-    "data/verifikime-pasqyra-qytetare.json",
     "site/index.html"
    ]
   },
@@ -121,15 +50,6 @@
    ]
   },
   {
-   "url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
-   "kodi": 522,
-   "ku": [
-    "data/auditimi-2026-11.json",
-    "data/dokumentet-seed.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://epi.yale.edu/measure/2024/EPI",
    "kodi": 404,
    "ku": [
@@ -139,7 +59,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/sources.json",
@@ -161,22 +81,6 @@
    ]
   },
   {
-   "url": "https://zka-rks.org/cms/ReportFiles/2026_daa52852-8c4c-4331-ab14-f3f6ef6c99bc.pdf",
-   "kodi": 503,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b.pdf",
-   "kodi": 503,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf",
    "kodi": 404,
    "ku": [
@@ -189,14 +93,6 @@
    "ku": [
     "data/dokumentet-burimore.json",
     "data/programet-partive.json"
-   ]
-  },
-  {
-   "url": "https://zka-rks.org/cms/ReportFiles/2023_507ea4f9-4a24-40c1-a59e-ae8d1a22749f.pdf",
-   "kodi": 503,
-   "ku": [
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json"
    ]
   },
   {
@@ -279,6 +175,18 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/mbpzhr.json",
+    "data/qellimet/me.json",
+    "data/qellimet/mfpt.json",
+    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
@@ -381,14 +289,6 @@
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },

@@ -314,7 +314,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sun, 13 Dec 2026 13:45:57 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sun, 13 Dec 2026 20:51:13 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1100,6 +1100,20 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sun, 13 
             				 
 			           
          
+            Vendimi i mbledhjes së 20-të i Qeverisë         
+         
+            12/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
             Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
          
             11/12/2026         
@@ -1241,20 +1255,6 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sun, 13 
 			           
          
             Deklarata nën betim         
-         
-            07/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				    
-			           
-         
-            KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
          
             07/12/2026         
      
@@ -1952,6 +1952,9 @@ Lajme => https://kryeministri.rks-gov.net/lajme/
 Dokumente => https://kryeministri.rks-gov.net/dokumente/
 Konkurset => https://kryeministri.rks-gov.net/konkurset/
 Kontakti => https://kryeministri.rks-gov.net/kontakti-2/
+Vendimi i mbledhjes së 20-të i Qeverisë         
+         
+            12/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
 Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
          
             11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-QRK-NR.-102026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-QRK-NR.-012018-PER-KTHIMIN-E-PERSONAVE-TE-ZHVENDOSUR-DHE-ZGJIDHJE-TE-QENDRUESHME.pdf
@@ -1985,9 +1988,6 @@ Projektligji për Informacionin Elektronik të Transportit (eFTI)
 Deklarata nën betim         
          
             07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Shq.-Deklarata-nen-betim.docx
-KONKURS për Drejtorë të Bordit të Ndërmarrjeve Publike Qendrore: Kompania për Menaxhimin e Deponive, Sh.A. dhe Hekurudhat e Kosovës &#8211; Trainkos SH.A         
-         
-            07/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/1.-Konkursi-per-KMDK-TRain-Kos.docx
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
 347 => https://kryeministri.rks-gov.net/dokumente/page/347/
 348 => https://kryeministri.rks-gov.net/dokumente/page/348/
