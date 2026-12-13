@@ -2856,14 +2856,28 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://www.institutigap.org/documents/67812_Strategjia%20komb%C3%ABtare%20p%C3%ABr%20zhvillim.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.institutigap.org/67812_Strategjia-komb-tare-p-r-zhvillim-d13e6f87.pdf",
+   "teksti": "www.institutigap.org/67812_Strategjia-komb-tare-p-r-zhvillim-d13e6f87.txt",
+   "bajte": 1245861,
+   "sha256": "9906d7f226576939594f970243a3140fa91dd6c75e23525b115a17f4cefa5954",
+   "arkivuar": "2026-12-13",
+   "kontrolluar": "2026-12-13",
+   "grupi": "gap",
+   "titulli": "GAP: Strategjia kombëtare për zhvillim — arritjet, ngecjet dhe pritjet për të ardhmen (prill 2021)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-13",
  "permbledhje": {
-  "ruajtur": 201,
+  "ruajtur": 202,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 197
+  "total_urla": 198
  }
 }
