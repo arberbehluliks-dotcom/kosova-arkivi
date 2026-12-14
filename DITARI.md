@@ -52,3 +52,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Testi në telefon (400 px) dhe PWA: kaloi (shih prioritetin 5).
 - BPV TM3-2026: publikimi i ASK-së ende i paarritshëm nga mjetet; provohet në seancën e radhës.
 - 22:23: pronari njoftoi se lansimi i 15.12 është shtyrë, pa datë të re. Puna vazhdon me prioritetet 2–10; lansimi pret vendimin e tij.
+
+### 14.12.2026 (seanca e dytë, 23:00)
+- **Shifrat e kryefaqes u konfirmuan nga dokumenti origjinal:** inflacioni 6.8% (BQK, VTE TM2 2026, f. 9) dhe rritja 4.1% TM2 (po aty, f. 7); paga në sektorin publik €840 (ASK, Niveli i pagave 2025, f. 1); Komunat 43.46% (MAPL, Raporti i Performancës 2025, f. 9). Burimi i kartës «Komunat» u korrigjua te raporti i performancës (më parë lidhej gabimisht me raportin e funksionimit).
+- BPV TM3-2026: askdata PxWeb ende ka vetëm deri në TM2 2026; provo përsëri nga Chrome ose kur kopja të përditësohet.
+- Prioriteti 6 (7 shumat e fshehura të PKZH): teksti i PDF-së është i ç'rregulluar (kodimi dhe kolonat); duhet pamje vizuale e faqeve (ZKM 3.3.3 f. 33, MPJD 2.4.1 f. 43, MPB 4.3.4 f. 30, MMPHI 2.2.1 f. 15). Nuk u përfundua; mbeten të fshehura.
