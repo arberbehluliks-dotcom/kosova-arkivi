@@ -1,6 +1,6 @@
 # Afatet e lansimit (azhurnuar 01.12.2026)
 
-Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pronarit 29.11). Lansimi publik: **15 dhjetor**.
+Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pronarit 29.11). Lansimi publik: **i shtyrë, pa datë** (njoftim i pronarit 14.12.2026; më parë 15 dhjetor).
 
 ## Deri më 8 dhjetor
 - [x] Realizimi: 50 aktivitete të verifikuara (objektivi 40+ u arrit 29.11). Rregull: për secilin kontrollohet edhe faqja e ministrisë dhe e Qeverisë; mkrs-ks.org dhe masht/mash.rks-gov.net nuk hapen nga ky mjedis
@@ -18,7 +18,7 @@ Ngrirja e veçorive: **8 dhjetor** (shtyrë nga 1 dhjetori, me kërkesë të pro
 - [x] Komunat: plan i matshëm 2026 (Hani i Elezit, Lipjan, Obiliq, Prizren)
 - [ ] Test në telefon (400px), shpejtësia, PWA
 
-## 15 dhjetor
+## Dita e lansimit (data e re pa u caktuar)
 - [ ] Hiq `noindex` nga index.html, site/index.html, site/bilanci.html, site/arritjet.html (komenti "PROVË")
 - [ ] Hiq `Disallow: /` nga robots.txt (versioni përfundimtar është te komenti në krye të skedarit; admin.html mbetet i bllokuar)
 - [ ] Vendos domenin (nëse ka). Nëse ndryshon adresa, zëvendëso `arberbehluliks-dotcom.github.io/kosova-arkivi` te: canonical dhe og:* (index.html, site/*.html), JSON-LD te site/index.html, sitemap.xml, robots.txt

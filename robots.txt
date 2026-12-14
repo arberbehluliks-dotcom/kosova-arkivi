@@ -1,4 +1,4 @@
-# PROVË deri më 15 dhjetor 2026: hiqe rregullin "Disallow: /" në publikim.
+# PROVË deri në lansimin publik (data pa u caktuar): hiqe rregullin "Disallow: /" në publikim.
 # Pas lansimit duhet të mbetet vetëm:
 #   User-agent: *
 #   Disallow: /site/admin.html

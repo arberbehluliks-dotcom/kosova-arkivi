@@ -20,7 +20,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ## Prioritetet (renditja sipas rëndësisë për publikim)
 
-1. **Lansimi publik, 15.12.2026** — lista e plotë te `docs/AFATET.md`:
+1. **Lansimi publik — i shtyrë, pa datë (vendos pronari).** Deri atëherë `noindex` dhe `Disallow: /` mbeten; mos i hiq pa urdhër të qartë. Kur të caktohet data, ndiq listën te `docs/AFATET.md`:
    - [ ] Hiq `noindex` (index.html, site/index.html, site/bilanci.html, site/arritjet.html; admin.html mbetet).
    - [ ] `robots.txt`: lë vetëm rregullat e komentit në krye.
    - [ ] Pas publikimit: kontrollo faqen live, pamjen e lidhjes së ndarë dhe të dhënat e strukturuara.
@@ -36,6 +36,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ## Presin vendimin e pronarit
 
+- Data e re e lansimit publik.
 - Adresa e emailit për kontakt dhe korrigjime (e detyrueshme për App Store dhe Google Play; `kontrollo_dyqanet.py` e paralajmëron).
 - Domeni (nëse ndryshon adresa, shih `docs/AFATET.md`).
 - Google Search Console dhe Bing Webmaster Tools (me llogarinë e pronarit).
@@ -49,5 +50,5 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Gjendja: të gjithë workflow-t `success` (Publiko, Përditëso të dhënat, Arkivo dokumentet); `kontrollo_dyqanet.py` kalon, me paralajmërimin për emailin e kontaktit.
 - Puna e fundit para kësaj seance: moduli «Shqetësimet e qytetarit» në faqen e parë (14.12, 16:38).
 - Testi në telefon (400 px) dhe PWA: kaloi (shih prioritetin 5).
-- BPV TM3-2026: publikimi i ASK-së ende i paarritshëm nga mjetet; mbetet për 15.12.
-- Mbetet: lansimi (15.12), pastaj prioritetet 2–4 sipas datave të ASK-së.
+- BPV TM3-2026: publikimi i ASK-së ende i paarritshëm nga mjetet; provohet në seancën e radhës.
+- 22:23: pronari njoftoi se lansimi i 15.12 është shtyrë, pa datë të re. Puna vazhdon me prioritetet 2–10; lansimi pret vendimin e tij.
