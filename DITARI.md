@@ -24,10 +24,10 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
    - [ ] Hiq `noindex` (index.html, site/index.html, site/bilanci.html, site/arritjet.html; admin.html mbetet).
    - [ ] `robots.txt`: lë vetëm rregullat e komentit në krye.
    - [ ] Pas publikimit: kontrollo faqen live, pamjen e lidhjes së ndarë dhe të dhënat e strukturuara.
-2. **BPV TM3-2026 (ASK, 14.12.2026)** — lexo publikimin dhe përditëso rritjen ekonomike tremujore.
+2. **BPV TM3-2026 (ASK, 14.12.2026)** — lexo publikimin dhe përditëso rritjen ekonomike tremujore. Më 14.12 (22:40) nuk u arrit: faqja Releases ngarkohet me JS dhe tabelat PxWeb dalin nga kopje e vjetër (TM1/TM2). Provo nga Chrome ose kërko te askdata «Rritja reale e BPV-së … 2026/TM3».
 3. **Seritë e rishikuara të BPV-së (ASK, 18.12.2026)** — përditëso PBB, PBB/frymë, rritjen, borxhin/PBB, remitencat/PBB, deficitin/PBB dhe çdo përqindje ndaj PBB-së.
 4. **Anketa e Fuqisë Punëtore TM3-2026 (ASK, 23.12.2026)** — përditëso punësimin, papunësinë, pjesëmarrjen.
-5. **Testi në telefon (400 px), shpejtësia, PWA** — para dorëzimit në dyqane.
+5. [x] **Testi në telefon (400 px), shpejtësia, PWA** — 14.12: 5 faqet pa tejkalim horizontal, pa butona më të vegjël se 24 px, ngarkim ~2.5–3 s lokalisht, pa gabime JS; manifesti dhe sw.js (v136) në rregull. Mbetet testi në një telefon të vërtetë (pronari). Shënim i vogël: ikonat kanë `purpose: "any maskable"` bashkë; më mirë dy ikona të ndara.
 6. **PKZH: 7 shuma të fshehura** (MAPL 1.2.1, MMPHI 2.2.1, MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1, ZKM 3.3.3, MPJD 2.4.1) — lexim manual i PDF-së.
 7. **Shifrat nga OCR** (Kaçanik, Viti, Vushtrri, Skenderaj) — krahasim me PDF-në origjinale, pastaj publikim (`data/ocr-pa-verifikuar.md`).
 8. **Komunat pa raport vjetor** dhe investimet kapitale 2025 në Word/docx — shih `data/punet-e-hapura.md`.
@@ -48,4 +48,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - U krijua ky ditar dhe aftësia `pasqyra-e-kosoves`; u shkrua manuali i punës me Claude.
 - Gjendja: të gjithë workflow-t `success` (Publiko, Përditëso të dhënat, Arkivo dokumentet); `kontrollo_dyqanet.py` kalon, me paralajmërimin për emailin e kontaktit.
 - Puna e fundit para kësaj seance: moduli «Shqetësimet e qytetarit» në faqen e parë (14.12, 16:38).
-- Mbetet: prioritetet 1–10 më lart.
+- Testi në telefon (400 px) dhe PWA: kaloi (shih prioritetin 5).
+- BPV TM3-2026: publikimi i ASK-së ende i paarritshëm nga mjetet; mbetet për 15.12.
+- Mbetet: lansimi (15.12), pastaj prioritetet 2–4 sipas datave të ASK-së.
