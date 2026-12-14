@@ -19,29 +19,29 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/0e21347f-019f-49fb-af12-e7856c6741c8-8505dc97.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "",
-  "wayback_gabim": 429
+  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
  },
  "askapi.rks-gov.net/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39-60835eeb.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
   "sha256": "d2668dea5f3cb0abd85836043b5c0a363f41dd89711751fb938ce4460526871d",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39-60835eeb.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261209163921/https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
  },
  "askapi.rks-gov.net/1b49ac85-a166-4c0d-b6e2-a79c32a825ae-d6ee4c51.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf",
   "sha256": "bc266029080b961242c9fa01533050e7310a44a80b849f237af2e78430e1ce98",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/1b49ac85-a166-4c0d-b6e2-a79c32a825ae-d6ee4c51.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261214051545/https://askapi.rks-gov.net/Custom/1b49ac85-a166-4c0d-b6e2-a79c32a825ae.pdf"
  },
  "askapi.rks-gov.net/28e51dda-a50e-493d-be11-dad206e44144-44469dd9.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/28e51dda-a50e-493d-be11-dad206e44144.pdf",
   "sha256": "a5f850a756c8bf6bfc05cacb538fb1c03d1eac1146eab418afc58eed2ca25e9c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/28e51dda-a50e-493d-be11-dad206e44144-44469dd9.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 429
  },
  "askapi.rks-gov.net/313bc233-f735-40a8-9081-1efa8960ae2d-8f615529.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/313bc233-f735-40a8-9081-1efa8960ae2d.pdf",
@@ -1236,8 +1236,11 @@
   "wayback": ""
  },
  "www.institutigap.org/67812_Strategjia-komb-tare-p-r-zhvillim-d13e6f87.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-13"
+  "burimi": "https://www.institutigap.org/documents/67812_Strategjia%20komb%C3%ABtare%20p%C3%ABr%20zhvillim.pdf",
+  "sha256": "9906d7f226576939594f970243a3140fa91dd6c75e23525b115a17f4cefa5954",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.institutigap.org/67812_Strategjia-komb-tare-p-r-zhvillim-d13e6f87.pdf",
+  "verifikuar": "2026-12-14",
+  "wayback": ""
  },
  "www.institutigap.org/83097_Pagaminimale-15d0efe3.pdf": {
   "burimi": "https://www.institutigap.org/documents/83097_Pagaminimale.pdf",
