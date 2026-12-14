@@ -1,5 +1,5 @@
 {
- "azhurnuar": "2026-12-12",
+ "azhurnuar": "2026-12-14",
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
@@ -19,6 +19,33 @@
    "titulli": "Ftesa për mbledhjen e Këshillit Komunal për Siguri në Bashkësi për datën   Në bazë të Udhëzimit Administrativ nr. 27/2012 MPB- 03/2012 MAPL për Këshillat Komunale për Siguri në Bashkësi, përkatësisht ",
    "url": "https://gllogoc.rks-gov.net/news/ftesa-per-mbledhjen-e-keshillit-komunal-per-siguri-ne-bashkesi-per-daten-16-12-2026/",
    "data": "2026-12-16"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "PRICES OF PETROLEUM PRODUCTS FOR THE DATE 13",
+   "url": "https://minti.rks-gov.net/en/news/prices-of-petroleum-products-for-the-date-13-14-12-2026/",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "k-haniielezit",
+   "emri": "Komuna e Hani i Elezit",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Jona Market dhe Afani Restaurant ndihmojn për sigurimin e dhuratave për fëmijët.  Në kuadër të përgatitjeve për festat e fundvitit, Komuna ka nënshkruar marrëveshjet e bashkëpunimit me Jona Market dhe",
+   "url": "https://haniielezit.rks-gov.net/news/jona-market-dhe-afani-restaurant-ndihmojn-per-sigurimin-e-dhuratave-per-femijet/",
+   "data": "2026-12-14"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja 11 – Pika 5 – Raport i punës së Këshillit Komunal për Siguri në Bashkësi, për vitin 2026",
+   "url": "https://gjakova.rks-gov.net/mbledhja-11-pika-5-raport-i-punes-se-keshillit-komunal-per-siguri-ne-bashkesi-per-vitin-2026/",
+   "data": "2026-12-13"
   },
   {
    "id": "mint",
@@ -189,6 +216,69 @@
    "ministria": null,
    "titulli": "Njoftim për takimin e dytë publik për vitin 2026  Duke u bazuar në nenin 68 të Ligjit Nr.03/L-040 për Vetëqeverisjen Lokale, ndërlidhur menenin 6 të Rregullores për Transparencë në...",
    "url": "https://skenderaj.rks-gov.net/news/takimi-i-dyte-publik/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja 11 – Pika 8 – Raporti vjetor- Monitorimi dhe Zbatimi i Planit per Integritet Komuna e Gjakoves 2026",
+   "url": "https://gjakova.rks-gov.net/mbledhja-11-pika-8-raporti-vjetor-monitorimi-dhe-zbatimi-i-planit-per-integritet-komuna-e-gjakoves-2026/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja 11 – Pika 8 – PLANI I INTEGRITETIT 2027-2029",
+   "url": "https://gjakova.rks-gov.net/mbledhja-11-pika-8-plani-i-integritetit-2027-2029/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja 11 – Pika 7 – Draft Plani i punes se Kuvendit 2027",
+   "url": "https://gjakova.rks-gov.net/mbledhja-11-pika-7-draft-plani-i-punes-se-kuvendit-2027/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja 11 – Pika 6 – Plani i Punes se KKSB- se per vitin 2027",
+   "url": "https://gjakova.rks-gov.net/mbledhja-11-pika-6-plani-i-punes-se-kksb-se-per-vitin-2027/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mbledhja 11 – Pika 3 – Raporti i Kryetarit mbi gjendjen ekonomiko-financiare dhe Zbatimi i Planeve Investuese në Komunën e Gjakovës për vitin 2026.",
+   "url": "https://gjakova.rks-gov.net/mbledhja-11-pika-3-raporti-i-kryetarit-mbi-gjendjen-ekonomiko-financiare-dhe-zbatimi-i-planeve-investuese-ne-komunen-e-gjakoves-per-vitin-2026/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ftese dhe Rend Dite per mbledhjen e 11-te te Kuvendit per vitin 2026",
+   "url": "https://gjakova.rks-gov.net/ftese-dhe-rend-dite-per-mbledhjen-e-11-te-te-kuvendit-per-vitin-2026/",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Lista e perfituesve per publikim per pajisje Bujqesore – Ri shpallje",
+   "url": "https://gjakova.rks-gov.net/lista-e-perfituesve-per-publikim-per-pajisje-bujqesore-ri-shpallje/",
    "data": "2026-12-11"
   },
   {
@@ -4852,123 +4942,6 @@
    "titulli": "U mbajt tryeza me temën “Mbrojtja nga diskriminimi dhe standardet e barazisë”  Sektori për të Drejtat e Njeriut dhe Komunitete, në kuadër të Drejtorisë për Administratë Komunale të Komunës së Istogut,",
    "url": "https://istog.rks-gov.net/news/u-mbajt-tryeza-me-temen-mbrojtja-nga-diskriminimi-dhe-standardet-e-barazise/",
    "data": "2026-11-16"
-  },
-  {
-   "id": "k-decan",
-   "emri": "Komuna e Deçan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Pas erërave të forta që përfshinë Deçanin gjatë natës së kaluar ekipet emergjente të Komunës kanë qenë në terren gjatë gjithë natës duke intervenuar në rastet e nevojshme  Edhe sot, ekipet e NPL “Higj",
-   "url": "https://decan.rks-gov.net/news/pas-ererave-te-forta-qe-perfshine-decanin-gjate-nates-se-kaluar-ekipet-emergjente-te-komunes-kane-qene-ne-terren-gjate-gjithe-nates-duke-intervenuar-ne-rastet-e-nevojshme/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "k-decan",
-   "emri": "Komuna e Deçan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Kryetari i Komunës, z. Ramosaj gjatë vizitës zyrtare në Norvegji zhvilloi dy takime të rëndësishme që synojnë krijimin e mundësive të reja të bashkëpunimit në fushën e arsimit profesional dhe zhvillim",
-   "url": "https://decan.rks-gov.net/news/kryetari-i-komunes-z-ramosaj-gjate-vizites-zyrtare-ne-norvegji-zhvilloi-dy-takime-te-rendesishme-qe-synojne-krijimin-e-mundesive-te-reja-te-bashkepunimit-ne-fushen-e-arsimit-profesional-dhe-zhvillim/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "k-gjilan",
-   "emri": "Komuna e Gjilan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Njoftim për mbylljen e përkohshme të rrugës “Nënë Tereza” në Gjilan  Komuna e Gjilanit njofton qytetarët se të shtunën, më 14 nëntor 2026, nga ora 08:00 deri në orën 17:00, një...",
-   "url": "https://gjilan.rks-gov.net/news/njoftim-per-mbylljen-e-perkohshme-te-rruges-nene-tereza-ne-gjilan/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "k-gjilan",
-   "emri": "Komuna e Gjilan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Komuna e Gjilanit ndërmerr hapa konkretë për parandalimin e dhunës dhe mbrojtjen e viktimave  Komuna e Gjilanit po vazhdon angazhimin për parandalimin e dhunës në familje dhe formave të tjera të dhunë",
-   "url": "https://gjilan.rks-gov.net/news/komuna-e-gjilanit-ndermerr-hapa-konkrete-per-parandalimin-e-dhunes-dhe-mbrojtjen-e-viktimave/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "k-rahovec",
-   "emri": "Komuna e Rahovec",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "FILLON PROCESI I ZGJEDHJES SË KRYETARËVE TË FSHATRAVE DHE LAGJEVE URBANE",
-   "url": "https://rahovec.rks-gov.net/news/fillon-procesi-i-zgjedhjes-se-kryetareve-te-fshatrave-dhe-lagjeve-urbane/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "k-rahovec",
-   "emri": "Komuna e Rahovec",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "NJOFTIM PËR QYTETARËT  Të nderuar qytetarë, Duke pasur parasysh erërat e forta dhe mundësinë e shkaktimit të dëmeve materiale apo situatave që mund...",
-   "url": "https://rahovec.rks-gov.net/news/njoftim-per-qytetaret-6/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "k-rahovec",
-   "emri": "Komuna e Rahovec",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "NJOFTIM  Të nderuar qytetarë, pas dëmeve të shkaktuara nga erërat e fuqishme në disa prona dhe objekte në territorin e komunës...",
-   "url": "https://rahovec.rks-gov.net/news/njoftim-63/",
-   "data": "2026-11-13"
-  },
-  {
-   "id": "mapl",
-   "emri": "MAPL",
-   "lloji": "ministri",
-   "ministria": "mapl",
-   "titulli": "Deputy Minister of MLGA, Agon Batusha, meets with the Director of the Kosovo Energy Efficiency Fund (KEEF), Ms. Njomza Hoxha  The Deputy Minister of Local Government Administration, Agon Batusha, met ",
-   "url": "https://mapl.rks-gov.net/en/news/deputy-minister-of-mlga-agon-batusha-meets-with-the-director-of-the-kosovo-energy-efficiency-fund-keef-ms-njomza-hoxha/",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "k-drenas",
-   "emri": "Komuna e Drenas",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Thirrejt mbledhja e Komitetit për Politkë dhe Financa  Në bazë të nenit 52 të Ligjit nr. 03/L-40 për Vetëqeverisje Lokale, nenit 42, neni 44 pika 44.4 dhe pika...",
-   "url": "https://gllogoc.rks-gov.net/news/thirrejt-mbledhja-e-komitetit-per-politke-dhe-financa/",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "k-gjilan",
-   "emri": "Komuna e Gjilan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Drejtoria për Mbrojtje dhe Shpëtim vazhdon aktivitetet edukative me nxënësit e shkollave të Gjilanit  Drejtoria për Mbrojtje dhe Shpëtim e Komunës së Gjilanit po vazhdon organizimin e aktiviteteve vet",
-   "url": "https://gjilan.rks-gov.net/news/drejtoria-per-mbrojtje-dhe-shpetim-vazhdon-aktivitetet-edukative-me-nxenesit-e-shkollave-te-gjilanit/",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "k-mamushe",
-   "emri": "Komuna e Mamushë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "U MBAJT MBLEDHJA E PARË E JASHTËZAKONSHME E KUVENDIT KOMUNAL TË MAMUSHËS  Është mbajtur mbledhja e parë e jashtëzakonshme e Kuvendit Komunal të Mamushës, gjatë së cilës janë shqyrtuar dhe diskutuar çë",
-   "url": "https://mamushe.rks-gov.net/news/u-mbajt-mbledhja-e-pare-e-jashtezakonshme-e-kuvendit-komunal-te-mamushes/",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "k-mamushe",
-   "emri": "Komuna e Mamushë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "NJOFTIM – PËR HAPJEN E DISKUTIMIT PUBLIK MBI PLANIN ZHVILLIMOR KOMUNAL TË MAMUSHËS 2026–2034",
-   "url": "https://mamushe.rks-gov.net/news/njoftim-per-hapjen-e-diskutimit-publik-mbi-planin-zhvillimor-komunal-te-mamushes-2026-2034/",
-   "data": "2026-11-12"
-  },
-  {
-   "id": "k-shterpce",
-   "emri": "Komuna e Shtërpcë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "THIRRJE PUBLIKE PËR ORGANIZATAT JOQEVERITARE: MBËSHTETJE FINANCIARE PËR PROJEKTET E PROMOVIMIT DHE ZHVILLIMIT TË TURIZMIT  Komuna e Shtërpcës fton të gjitha organizatat joqeveritare (OJQ), të cilat ka",
-   "url": "https://shterpce.rks-gov.net/news/thirrje-publike-per-organizatat-joqeveritare-mbeshtetje-financiare-per-projektet-e-promovimit-dhe-zhvillimit-te-turizmit/",
-   "data": "2026-11-12"
   }
  ]
 }

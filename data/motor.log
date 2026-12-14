@@ -5,6 +5,6 @@ OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
 OK test_numrat_e_komunave_perputhen_me_te_dhenat
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 47 | pa feed: 5 | aktivitete: 552
-lidhje unike: 423
-kontrolluar 423 | të prishura 15 | të bllokuara 30
+burime me feed: 47 | pa feed: 5 | aktivitete: 549
+lidhje unike: 424
+kontrolluar 424 | të prishura 21 | të bllokuara 24
