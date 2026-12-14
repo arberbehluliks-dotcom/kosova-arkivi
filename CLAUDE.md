@@ -2,6 +2,7 @@
 
 - Faqja: `site/index.html` është burimi i vërtetë (shih `site/ndertimi/LEXOMA.md`). Arkitektura: `docs/ARKITEKTURA.md`.
 - Ndryshimet zbatohen direkt në platformë (dega `main`), jo në version test.
+- Çdo seancë nis duke lexuar `DITARI.md` dhe mbyllet duke e përditësuar (çfarë u bë, çfarë mbetet, rreziqet, prioritetet).
 
 ## Gatishmëria për App Store dhe Google Play (e detyrueshme për çdo ndryshim)
 
