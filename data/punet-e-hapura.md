@@ -41,3 +41,9 @@
 - Rishikimi afatmesëm (vendimi 10/03, 30.9.2026): kur Qeveria ta miratojë, zëvendëso treguesit dhe caqet. Vlerësimi afatmesëm nuk është publikuar në faqen e Kryeministrisë; kërko dokumentin origjinal (lajmet e nëntorit e citojnë, por nuk përdoren si burim).
 - Anketa e Fuqisë Punëtore 2025: mediat raportojnë shkallë punësimi 44.6% pas rishikimit me regjistrimin 2024. Gjej publikimin e ASK-së (PxWeb ka vetëm deri 2024) dhe përditëso kartat e punësimit.
 - WGI (efektiviteti i qeverisë): metodologjia u rishikua në dhjetor 2025; kontrollo nëse vlera e re krahasohet me nisjen -0.32.
+
+## SKZH 2030 — Rishikimi Afatmesëm (dokument i marrë 14.12.2026)
+- Arkivuar: arkivi/dokumentet/kryeministri.rks-gov.net/SKZH-2030-Rishikimi-Afatmesem-Nentor-2026.docx (+ .txt). Titulli: «Rishikimi Afatmesëm, nëntor 2026».
+- Statusi: DRAFT i pamiratuar (vlerat «në konfirmim nga institucionet», shtojcat do t'i bashkëngjiten versionit përfundimtar). Prandaj treguesit në faqe (data/skzh-treguesit-2030.json) NUK zëvendësohen; zëvendësohen vetëm pas miratimit nga Qeveria.
+- Çfarë sjell: 11 QZH + 44 QS; 6 tregues të Ndikimit Kombëtar (BPV/banor, punësimi sipas gjinisë e moshës, varfëria, Indeksi i Kapitalit Njerëzor, shpresa e jetës, emetimet GHG/banor); vlera bazë 2025; synime të reja 2030 (p.sh. industria prodhuese 12,51% → 25% e BPV-së; IHD 9,5% → 16%).
+- Kontroll i shifrave të faqes me këtë dokument: rritja reale 3.6% (2025), 4.6% (2024) përputhen. Dokumenti jep edhe: inflacioni mesatar 3.9% (2025), deficiti 0.8% (2025), borxhi 16.7% e BPV-së (fund 2025), popullsia 1,602,515 (RPP 2024), zbatimi mesatar i aktiviteteve PKZH 25–50% — të verifikohen me burim të dytë para se të përdoren.
