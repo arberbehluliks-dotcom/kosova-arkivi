@@ -299,7 +299,7 @@
    "pl": 100000,
    "sp": null,
    "rs": "Pa të dhëna",
-   "rl": "Raporti i kryetarit nuk u hap; nuk dihet sa u realizua.",
+   "rl": "Nuk u gjet status ose vlerë e shpenzuar për këtë aktivitet te raporti 6-mujor 2026. Pretendim i komunës, i paverifikuar në terren.",
    "bu": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
    "bl": "Plani i punës së kryetarit 2026"
   },
@@ -311,7 +311,7 @@
    "pl": 30000,
    "sp": null,
    "rs": "Pa të dhëna",
-   "rl": "Raporti i kryetarit nuk u hap; nuk dihet sa u realizua.",
+   "rl": "Nuk u gjet status ose vlerë e shpenzuar për këtë aktivitet te raporti 6-mujor 2026. Pretendim i komunës, i paverifikuar në terren.",
    "bu": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
    "bl": "Plani i punës së kryetarit 2026"
   },
@@ -323,7 +323,7 @@
    "pl": 15000,
    "sp": null,
    "rs": "Pa të dhëna",
-   "rl": "Raporti i kryetarit nuk u hap; nuk dihet sa u realizua.",
+   "rl": "Nuk u gjet status ose vlerë e shpenzuar për këtë aktivitet te raporti 6-mujor 2026. Pretendim i komunës, i paverifikuar në terren.",
    "bu": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
    "bl": "Plani i punës së kryetarit 2026"
   },
@@ -334,22 +334,10 @@
    "af": "gjatë vitit",
    "pl": 25000,
    "sp": null,
-   "rs": "Pa të dhëna",
-   "rl": "Raporti i kryetarit nuk u hap; nuk dihet sa u realizua.",
-   "bu": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
-   "bl": "Plani i punës së kryetarit 2026"
-  },
-  {
-   "k": "Kamenicë",
-   "s": "Infrastrukturë",
-   "t": "Investime kapitale",
-   "af": "gjatë vitit",
-   "pl": 155000,
-   "sp": null,
-   "rs": "Pa të dhëna",
-   "rl": "Raporti i kryetarit nuk u hap; nuk dihet sa u realizua.",
-   "bu": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
-   "bl": "Plani i punës së kryetarit 2026"
+   "rs": "Në proces",
+   "rl": "Raporti 6-mujor 2026 (f. 44): «është në proces»; menaxheri i kontratës ka dalur në terren më 22.04.2026. Vlera e shpenzuar nuk raportohet. Pretendim i komunës, i paverifikuar në terren.",
+   "bu": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
+   "bl": "Raporti 6-mujor 2026, f. 44; vlera nga Plani i punës 2026"
   },
   {
    "k": "Lipjan",
@@ -548,10 +536,10 @@
    "s": "Arsim",
    "t": "Ndërtimi i çerdhes në Dobrajë të Madhe",
    "af": "2026",
-   "pl": 110000,
+   "pl": 210000,
    "sp": 109767,
    "rs": "Në proces",
-   "rl": "Shpenzuar 99,8% e buxhetit deri në qershor; përfundimi i objektit nuk është raportuar.",
+   "rl": "Buxheti i projektit: 210.000 € (110.000 grant qeveritar + 100.000 të hyra vetanake); shpenzuar 109.767 € (52,3%) deri në qershor; përfundimi i objektit nuk është raportuar. Pretendim i komunës, i paverifikuar në terren.",
    "bu": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
    "bl": "Raporti 6-mujor 2026"
   },
@@ -560,10 +548,10 @@
    "s": "Arsim",
    "t": "Renovimi i shkollës \"Vëllezërit Frashëri\" në Lipjan",
    "af": "2026",
-   "pl": 45000,
+   "pl": 100000,
    "sp": 44646,
    "rs": "Në proces",
-   "rl": "Kontratë dyvjeçare; shpenzuar 99,2% e mjeteve të vitit deri në qershor.",
+   "rl": "Buxheti i projektit: 100.000 € (45.000 grant qeveritar + 55.000 të hyra vetanake); shpenzuar 44.646 € (44,6%) deri në qershor; kontratë dyvjeçare. Pretendim i komunës, i paverifikuar në terren.",
    "bu": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
    "bl": "Raporti 6-mujor 2026"
   },
@@ -584,10 +572,10 @@
    "s": "Arsim",
    "t": "Tabela digjitale (smart board) për të gjitha shkollat",
    "af": "2026",
-   "pl": 65000,
+   "pl": 110000,
    "sp": 0,
    "rs": "Pa progres",
-   "rl": "€0 të shpenzuar deri në qershor.",
+   "rl": "Buxheti i projektit: 110.000 € (65.000 grant qeveritar + 45.000 të hyra vetanake); €0 të shpenzuar deri në qershor. Pretendim i komunës, i paverifikuar në terren.",
    "bu": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
    "bl": "Raporti 6-mujor 2026"
   },
@@ -786,7 +774,7 @@
   {
    "k": "Deçan",
    "s": "Energji",
-   "t": "Mirëmbajtja e ndriçimit publik (kontratë €124 mijë)",
+   "t": "Mirëmbajtja e ndriçimit publik (vlera e parashikuar €124 mijë)",
    "af": "2026",
    "pl": 124000,
    "sp": null,

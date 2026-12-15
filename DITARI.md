@@ -84,3 +84,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Suharekë «Festari»: lidhja e burimit u korrigjua.
 - Të bëhet: përsëritje e mostrës me seed tjetër nga agjent i pavarur para lançimit; kartë «kontrolluar më» për çdo shifër; faqe metodologjie publike; arkivim i IMF Neni IV 2026 (për parashikimin 10.5%).
 - Dokumenti CBK_AnnualReport_2025-1 është arkivuar dy herë (dy hash-e): të pastrohet dublikati.
+
+## 15.12.2026 (natë) — rikontrolli i pavarur i 100 shifrave
+- Raporti: `data/kontrolli-i-pavarur-2026-12-15.md`. 88 të sakta, 5 gabime (rreshta komunalë), 2 burime të gabuara, 5 të paverifikueshme (IMF).
+- Korrigjuar: 3 rreshta Lipjani (buxheti i plotë, jo vetëm granti), Kamenicë qen → Në proces, Kamenicë 155.000 € hequr, shënimet «raporti nuk u hap», Deçan titulli, burimi i pagave 2019/2023. sw v146.
+- Mbetet: PDF e IMF-së (Neni IV 2026 / CR 2026) nga pronari, sepse roboti merr HTTP 403; pastaj verifikim i `financat-0`.
+- Mbetet: rishikim i çdo rreshti komunal me kod projekti në dy fonde (Granti/Të hyrat vetanake) në të gjitha komunat; rikontroll me seed tjetër.
