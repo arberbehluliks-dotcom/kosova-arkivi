@@ -1,0 +1,47 @@
+# Regjistri i mbulimit — komunat
+Gjeneruar më 2026-12-15 nga `arkivi/dokumentet/` dhe `data/komunat-plani-veprimit.json`.
+
+Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifikuar · aktivitete të regjistruara në platformë. Mungesa e dokumentit nuk do të thotë se komuna nuk ka raporte: do të thotë se ne nuk i kemi arkivuar.
+
+| Komuna | Dokumente | Vetëm OCR | Aktivitete | Gjendja |
+|---|---|---|---|---|
+| Deçan | 2 | 0 | 7 | me aktivitete |
+| Dragash | 2 | 2 | 5 | me aktivitete |
+| Drenas | 3 | 0 | 7 | me aktivitete |
+| Ferizaj | 4 | 0 | 5 | me aktivitete |
+| Fushë Kosovë | 2 | 0 | 0 | dokumente pa status projektesh |
+| Gjakovë | 3 | 0 | 0 | dokumente pa status projektesh |
+| Gjilan | 1 | 0 | 13 | me aktivitete |
+| Graçanicë | 1 | 1 | 0 | dokumente pa status projektesh |
+| Hani i Elezit | 4 | 0 | 5 | me aktivitete |
+| Istog | 1 | 0 | 0 | dokumente pa status projektesh |
+| Junik | 2 | 0 | 0 | dokumente pa status projektesh |
+| Kamenicë | 3 | 0 | 19 | me aktivitete |
+| Kaçanik | 2 | 1 | 4 | me aktivitete |
+| Kllinë | 2 | 2 | 1 | me aktivitete |
+| Kllokot | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Leposaviq | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Lipjan | 3 | 1 | 14 | me aktivitete |
+| Malishevë | 2 | 1 | 3 | me aktivitete |
+| Mamushë | 1 | 0 | 0 | dokumente pa status projektesh |
+| Mitrovicë e Jugut | 4 | 1 | 19 | me aktivitete |
+| Mitrovicë e Veriut | 2 | 2 | 0 | dokumente pa status projektesh |
+| Novobërdë | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Obiliq | 5 | 1 | 8 | me aktivitete |
+| Partesh | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Pejë | 3 | 0 | 6 | me aktivitete |
+| Podujevë | 2 | 0 | 0 | dokumente pa status projektesh |
+| Prishtinë | 2 | 0 | 0 | dokumente pa status projektesh |
+| Prizren | 5 | 0 | 5 | me aktivitete |
+| Rahovec | 9 | 1 | 6 | me aktivitete |
+| Ranillug | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Shtime | 1 | 0 | 0 | dokumente pa status projektesh |
+| Shtërpcë | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Skenderaj | 1 | 1 | 0 | dokumente pa status projektesh |
+| Suharekë | 3 | 0 | 1 | me aktivitete |
+| Viti | 3 | 2 | 0 | dokumente pa status projektesh |
+| Vushtrri | 1 | 1 | 0 | dokumente pa status projektesh |
+| Zubin Potok | 0 | 0 | 0 | asnjë dokument i arkivuar |
+| Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
+
+**Përmbledhje:** 38 komuna · 17 me aktivitete të regjistruara · 13 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.

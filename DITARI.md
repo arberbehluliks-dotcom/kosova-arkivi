@@ -76,3 +76,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Suharekë raporti vjetor 2025: tabela e kontratave (vlera, operatori, sasi), pa përqindje/status të progresit → nuk shtohet (do të ishte hamendje).
 - Shtuar për arkivim: Prishtinë, materialet e Kuvendit (mars 2026). Të lexohen pasi të arkivohen.
 - Mbetet: Vushtrri, Skenderaj, Istog, Podujevë, Viti, Shtime, Junik, Fushë Kosovë, Mamushë, Gjakovë, Prishtinë (rreshta me status). noindex/Disallow mbeten.
+
+## 15.12.2026 (mbrëmje) — regjistri i mbulimit dhe kontrolli i 50 shifrave
+- Krijuar `data/mbulimi.md` (38 komuna: 17 me aktivitete, 13 me dokumente pa status projektesh, 8 pa asnjë dokument). Korrigjim: më parë thashë 18 komuna me aktivitete; saktë 17.
+- Mostra e rastit (50 shifra), raporti te `data/kontrolli-mostres-2026-12-15.md`: 44 të sakta, 2 defekte të korrigjuara, 1 e paverifikuar (e fshehur), 3 të pakontrolluara (ASK PxWeb).
+- Defekt live i korrigjuar: karta «Papunësia» 10.9% → periudha «2025 (3 tremujorët e parë)», burimi KE (f. 61–62). Vlera e vitit të plotë: 10.8% (2024).
+- Suharekë «Festari»: lidhja e burimit u korrigjua.
+- Të bëhet: përsëritje e mostrës me seed tjetër nga agjent i pavarur para lançimit; kartë «kontrolluar më» për çdo shifër; faqe metodologjie publike; arkivim i IMF Neni IV 2026 (për parashikimin 10.5%).
+- Dokumenti CBK_AnnualReport_2025-1 është arkivuar dy herë (dy hash-e): të pastrohet dublikati.
