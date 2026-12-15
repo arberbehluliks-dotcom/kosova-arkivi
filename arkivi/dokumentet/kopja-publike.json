@@ -453,8 +453,11 @@
   "wayback": ""
  },
  "kamenice.rks-gov.net/ilovepdf_merged-16_compressed-cde5e097.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-15"
+  "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-16_compressed.pdf",
+  "sha256": "fe0f60e58b760f9bd110e4fbaa3719a17d4a2784393007ca55a7f12753cc5ed4",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kamenice.rks-gov.net/ilovepdf_merged-16_compressed-cde5e097.pdf",
+  "verifikuar": "2026-12-15",
+  "wayback": ""
  },
  "kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.pdf": {
   "burimi": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
@@ -764,8 +767,11 @@
   "wayback": ""
  },
  "mitroviceejugut.rks-gov.net/Raporti-gjate-mujor-i-punes-ne-QKMF-eb18c4d0.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "provuar": "2026-12-15"
+  "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Raporti-gjate-mujor-i-punes-ne-QKMF.pdf",
+  "sha256": "c8b9cb86fd67bab75c7a239fa04e40773498289ebc40a36df251e7f0ddea8e8c",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceejugut.rks-gov.net/Raporti-gjate-mujor-i-punes-ne-QKMF-eb18c4d0.pdf",
+  "verifikuar": "2026-12-15",
+  "wayback": ""
  },
  "mitroviceeveriut.rks-gov.net/Plani-i-Punes-2025-d4332a48.pdf": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf",
@@ -943,6 +949,10 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "prishtina.rks-gov.net/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit-711d903f.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-15"
+ },
  "prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Jan-8a82afb5.pdf": {
   "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
   "sha256": "72c8ff79e088ec9c6b2241cabffd34d3f76ee65c1b3353a4c60ce4e70034fc8b",
@@ -1014,8 +1024,11 @@
   "wayback": ""
  },
  "rahovec.rks-gov.net/Raporti-6-mujor-i-punes-Janar-Qershor-2026-3bb1c6c1.docx": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "provuar": "2026-12-15"
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-6-mujor-i-punes-Janar-Qershor-2026.docx",
+  "sha256": "2d2a092a176e8ba57680cb0ff1d7c957d9856b6daa11c666173959218391a8dc",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/rahovec.rks-gov.net/Raporti-6-mujor-i-punes-Janar-Qershor-2026-3bb1c6c1.docx",
+  "verifikuar": "2026-12-15",
+  "wayback": ""
  },
  "rahovec.rks-gov.net/Raporti-financiar-Janar-Dhjetor-2025-PDF-1f150fae.pdf": {
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/01/Raporti-financiar-Janar-Dhjetor-2025-PDF.pdf",
@@ -1039,8 +1052,11 @@
   "wayback": ""
  },
  "rahovec.rks-gov.net/Raporti-i-punes-Janar-Qershor-2026-PDF-1-b8a1952b.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "provuar": "2026-12-15"
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-Janar-Qershor-2026-PDF-1.pdf",
+  "sha256": "d9c43106120d0b2b286acfcbb57e246e49f9a3f5baf4ff5e67824c21ccd42ade",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/rahovec.rks-gov.net/Raporti-i-punes-Janar-Qershor-2026-PDF-1-b8a1952b.pdf",
+  "verifikuar": "2026-12-15",
+  "wayback": ""
  },
  "shtime.rks-gov.net/PLANI-I-PUNES-SE-KABINETIT-TE-KRYETARIT-TE-KOMUNES-2026-5e9a8bc9.pdf": {
   "burimi": "https://shtime.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KABINETIT-TE-KRYETARIT-TE-KOMUNES-2026.pdf",

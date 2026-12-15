@@ -2968,14 +2968,28 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "prishtina.rks-gov.net/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit-711d903f.pdf",
+   "teksti": "prishtina.rks-gov.net/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit-711d903f.txt",
+   "bajte": 3866368,
+   "sha256": "3366ac1ab5ab7c8f815202dfe79e00c97c9c92191ec99895d9682fc5e3f7720a",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Prishtinë",
+   "titulli": "Materialet përcjellëse të mbledhjes së dytë të Kuvendit të Kryeqytetit (2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-15",
  "permbledhje": {
-  "ruajtur": 209,
+  "ruajtur": 210,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 205
+  "total_urla": 206
  }
 }
