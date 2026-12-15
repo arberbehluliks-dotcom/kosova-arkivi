@@ -18,8 +18,7 @@
   "sha256": "7f27078559cc21b05b910016f49dc895ca64cfe128f5822633c675cab811b6ab",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/0e21347f-019f-49fb-af12-e7856c6741c8-8505dc97.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+  "wayback": "https://web.archive.org/web/20261213053214/https://askapi.rks-gov.net/Custom/0e21347f-019f-49fb-af12-e7856c6741c8.pdf"
  },
  "askapi.rks-gov.net/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39-60835eeb.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
@@ -40,46 +39,43 @@
   "sha256": "a5f850a756c8bf6bfc05cacb538fb1c03d1eac1146eab418afc58eed2ca25e9c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/28e51dda-a50e-493d-be11-dad206e44144-44469dd9.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261214051609/https://askapi.rks-gov.net/Custom/28e51dda-a50e-493d-be11-dad206e44144.pdf"
  },
  "askapi.rks-gov.net/313bc233-f735-40a8-9081-1efa8960ae2d-8f615529.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/313bc233-f735-40a8-9081-1efa8960ae2d.pdf",
   "sha256": "a1a7e7559201086384bc23cb5363dd339a680434fddebb30cdcac691db259b2c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/313bc233-f735-40a8-9081-1efa8960ae2d-8f615529.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261209164020/https://askapi.rks-gov.net/Custom/313bc233-f735-40a8-9081-1efa8960ae2d.pdf"
  },
  "askapi.rks-gov.net/46055396-7108-4c24-91f7-2888a37bd18b-b397a3fe.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/46055396-7108-4c24-91f7-2888a37bd18b.pdf",
   "sha256": "c1e501f43dd0a1c7be47a3f156f43a578d0433badce801677bbb393c21177adc",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/46055396-7108-4c24-91f7-2888a37bd18b-b397a3fe.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260808220232/https://askapi.rks-gov.net/Custom/46055396-7108-4c24-91f7-2888a37bd18b.pdf"
  },
  "askapi.rks-gov.net/618693b2-b20b-464a-af32-4b1b150eb7f7-302afc75.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/618693b2-b20b-464a-af32-4b1b150eb7f7.pdf",
   "sha256": "f1c4355592de9570a987e654d36a532c9e692a9a1789086a15e87fd6f1ee72da",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/618693b2-b20b-464a-af32-4b1b150eb7f7-302afc75.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 200
+  "wayback": "https://web.archive.org/web/20261209164528/https://askapi.rks-gov.net/Custom/618693b2-b20b-464a-af32-4b1b150eb7f7.pdf"
  },
  "askapi.rks-gov.net/6710f2b6-7a5e-48cd-bded-80d9df03c8b7-0ead9a23.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf",
   "sha256": "8699366144dd2f2175f21c88fddd5db0925410c535e9841d01d108839d92a102",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/6710f2b6-7a5e-48cd-bded-80d9df03c8b7-0ead9a23.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261209163956/https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf"
  },
  "askapi.rks-gov.net/989a1c6d-b8b8-4136-b864-68afda22d817-1d0bc1b9.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
   "sha256": "d0b1a1d4bb5afa559de3ad86bb7fd9c50a942a489d3c54c2a86459f57845a200",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/989a1c6d-b8b8-4136-b864-68afda22d817-1d0bc1b9.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 429
  },
  "askapi.rks-gov.net/9f5f2359-b58c-413f-8a5a-3e8fb76c33a7-2790b0bd.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/9f5f2359-b58c-413f-8a5a-3e8fb76c33a7.pdf",
