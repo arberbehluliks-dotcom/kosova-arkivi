@@ -1441,7 +1441,7 @@ body:not(.narr-on) .unofnote,body:not(.narr-on) .hero-card p.hl,body:not(.narr-o
     <div class="p30ban"><span class="st">Statusi më 15 nëntor 2026</span><h3>Programi 2026-2030 nuk është publikuar</h3><p>Qeveria funksionon me programin legjislativ 2026-2028 dhe buxhetin 2027. Në faqen e Kryeministrisë ka vetëm Programin 2021-2025.</p>
       <details class="rk-d"><summary>Shih datat</summary><ul class="p30tl" id="p30tl"></ul></details></div>
     <h3 class="p30sec">Sipas ministrive të reja</h3>
-    <p class="lead" style="margin:0 0 10px">Struktura e Qeverisë së shtatorit 2026. Çdo ministri shfaq çfarë kemi të verifikuar për të.</p>
+    <p class="lead" style="margin:0 0 10px">Struktura e Qeverisë së shtatorit 2026. Çdo ministri shfaq projektligjet, premtimet e matshme dhe aktivitetet e Planit Kombëtar për Zhvillim 2025–2027, plani që është në fuqi derisa të publikohet Programi 2026–2030. Realizimi i aktiviteteve mbetet «pa të dhëna» deri në dëshmi të pavarura.</p>
     <div class="pm-grid" id="p30min"></div>
     <p class="br-n" style="margin-top:8px">Emrat e ministrive të reja janë nga faqja e Kryeministrisë (adresimi i kryeministrit në mbledhjen e parë të Qeverisë së re, shtator 2026); të tjerat vijojnë me emrin e mëparshëm. Fusha e secilës është caktuar sipas emërtimit, jo sipas vendimit zyrtar të kompetencave.</p>
     <h3 class="p30sec">Çfarë ka në dispozicion</h3>
@@ -4111,17 +4111,54 @@ var P30MIN = [
   ["Ministria e Zhvillimit Rajonal", "🧭", "Ministria e Zhvillimit Rajonal", null, []],
   ["Ministria për Komunitete dhe Kthim", "🤝", "Ministria për Komunitete dhe Kthim", null, []]
 ];
+// aktivitetet e PKZH 2025–2027 sipas ministrisë paraardhëse: [kodet, ndahet mes dy ministrive të reja]
+var PMC = {
+  "Zyra e Kryeministrit": [["ZKM"], 0],
+  "Ministria e Punëve të Jashtme dhe Diasporës": [["MPJD"], 0],
+  "Ministria e Drejtësisë": [["MD"], 0],
+  "Ministria e Financave": [["MFPT"], 1],
+  "Ministria e Punës, Familjes dhe Vlerave të Luftës Çlirimtare": [["MFPT"], 1],
+  "Ministria e Ekonomisë": [["ME"], 0],
+  "Ministria e Industrisë, Ndërmarrësisë, Tregtisë dhe Inovacionit": [["MINT"], 0],
+  "Ministria e Bujqësisë, Pylltarisë dhe Zhvillimit Rural": [["MBPZHR"], 0],
+  "Ministria e Mjedisit dhe Planifikimit Hapësinor": [["MMPHI"], 1],
+  "Ministria e Infrastrukturës dhe Transportit": [["MMPHI"], 1],
+  "Ministria e Arsimit, Shkencës, Teknologjisë dhe Inovacionit": [["MASHTI"], 0],
+  "Ministria e Shëndetësisë": [["MSH"], 0],
+  "Ministria e Punëve të Brendshme": [["MPB"], 0],
+  "Ministria e Mbrojtjes": [["MM"], 0],
+  "Ministria e Kulturës dhe Turizmit": [["MKRS"], 1],
+  "Ministria e Sportit dhe Rinisë": [["MKRS"], 1],
+  "Ministria e Administrimit të Pushtetit Lokal": [["MAPL"], 0],
+  "Ministria e Zhvillimit Rajonal": [["MZHR"], 0],
+  "Ministria për Komunitete dhe Kthim": [["MKK"], 0]
+};
+function pmAct(m) {
+  var c = PMC[m[0]]; if (!c) return { n: 0, h: "" };
+  var L = SKP.filter(function (x) { return c[0].indexOf(x.i) >= 0; });
+  if (!L.length) return { n: 0, h: "" };
+  var G = {}; L.forEach(function (x) { (G[x.m] = G[x.m] || { t: x.mt, a: [] }).a.push(x); });
+  var ks = Object.keys(G).sort(function (a, b) { var p = a.split("."), q = b.split("."); return p[0] - q[0] || p[1] - q[1] || p[2] - q[2]; });
+  var note = c[1] ? '<p class="es">Ministria paraardhëse u nda në dy ministri të reja dhe ndarja e aktiviteteve nuk është publikuar. Shfaqen të gjitha aktivitetet e ministrisë paraardhëse; disa i përkasin ministrisë tjetër.</p>' : '<p class="es">Aktivitetet e ministrisë paraardhëse, që vijon në këtë ministri.</p>';
+  var h = '<details class="rk-d"><summary>Shih aktivitetet (' + L.length + ')</summary>' + note + ks.map(function (k) {
+    return '<div class="skm"><div class="skmh"><b>' + esc(k) + ' · ' + esc(G[k].t) + '</b></div><ul class="p30pts">' + G[k].a.map(function (x) { return '<li>' + esc(x.t) + ' · <small>Pa të dhëna për realizimin</small></li>'; }).join("") + '</ul></div>';
+  }).join("") + '</details>';
+  return { n: L.length, h: h };
+}
 function drawP30Min() {
   $("p30min").innerHTML = P30MIN.map(function (m) {
     var goals = m[4].map(function (t) { return P30TG.filter(function (g) { return g.t === t; })[0]; }).filter(Boolean);
     var chips = '';
     if (m[3]) chips += '<span class="pm-ch">📜 ' + (m[3][0] + m[3][1] + m[3][2]) + ' projektligje 2026-2028</span>';
-    if (goals.length) chips += '<span class="pm-ch">🎯 ' + goals.length + ' premtim' + (goals.length > 1 ? 'e' : '') + ' të matshëm</span>';
+    if (goals.length) chips += '<span class="pm-ch">🎯 ' + goals.length + ' premtim' + (goals.length > 1 ? 'e' : '') + ' ' + (goals.length > 1 ? 'të matshme' : 'të matshëm') + '</span>';
+    var pa = pmAct(m);
+    if (pa.n) chips += '<span class="pm-ch">📋 ' + pa.n + ' aktivitete (PKZH 2025–2027)</span>';
     if (!chips) chips = '<span class="pm-ch pm-no">Pa të dhëna të verifikuara ende</span>';
     var det = goals.length ? '<details class="rk-d"><summary>Shih premtimet</summary>' + goals.map(function (g) {
       var col = g.c === "ok" ? "var(--ok-fill)" : g.c === "bad" ? "var(--bad-fill)" : "var(--prog-fill)";
       return '<div class="pm-g"><div class="pm-gh"><b>' + esc(g.t) + '</b><span style="color:' + col.replace('-fill', '') + '">' + esc(g.st) + '</span></div><div class="track"><div class="fill" style="width:' + g.pct + '%;background:' + col + '"></div></div><small>' + esc(g.pr) + ' · sot: ' + esc(g.now) + '</small></div>';
     }).join("") + '</details>' : '';
+    det += pa.h;
     return '<div class="pm-c"><div class="pm-t"><span class="e" aria-hidden="true">' + m[1] + '</span><b>' + esc(m[0]) + '</b></div><div class="pm-f">Vijon nga: ' + esc(m[2]) + '</div><div class="pm-chs">' + chips + '</div>' + '' + det + '</div>';
   }).join("");
 }

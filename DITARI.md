@@ -93,3 +93,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ## 15.12.2026 (natë) — faqja e parë
 - «Shqetësimet e qytetarit» u kthye në kartelë të palosshme si të tjerat (Qeveria, Komuna ime…): e mbyllur tregon titullin dhe «Çfarë më intereson mua?»; e hapur tregon 10 shqetësimet dhe lidhjen te moduli. sw v147.
+
+## 15.12.2026 (natë) — «Çfarë premton Qeveria e re?»
+- Kartat e ministrive të reja shfaqnin vetëm numrin e projektligjeve. Shtuar aktivitetet e PKZH 2025–2027 (plani në fuqi, pasi Programi 2026–2030 nuk është publikuar), sipas ministrisë paraardhëse; «Shih aktivitetet» me objektivin/masën. Realizimi: «Pa të dhëna».
+- Ministritë e ndara (Financa/Punë, Mjedis/Infrastrukturë, Kulturë/Sport) shfaqin aktivitetet e paraardhëses me shënim se ndarja nuk është publikuar. Digjitalizimi (ministri e re) mbetet pa aktivitete.
+- 24 aktivitete pa institucion dhe 1 me kod «MMPH» nuk shfaqen. sw v148.
+- Mbetet: lista e projektligjeve të secilës ministri (tituj, tremujori) nga Programi i Projektligjeve 2026–2028; kur të publikohet Programi 2026–2030, zëvendësohet.
