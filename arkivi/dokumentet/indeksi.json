@@ -2912,14 +2912,70 @@
    "lloji": "docx",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-Janar-Qershor-2026-PDF-1.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/Raporti-i-punes-Janar-Qershor-2026-PDF-1-b8a1952b.pdf",
+   "teksti": "rahovec.rks-gov.net/Raporti-i-punes-Janar-Qershor-2026-PDF-1-b8a1952b.txt",
+   "bajte": 196480,
+   "sha256": "d9c43106120d0b2b286acfcbb57e246e49f9a3f5baf4ff5e67824c21ccd42ade",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Rahovec: Raporti i punës janar–qershor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-6-mujor-i-punes-Janar-Qershor-2026.docx": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/Raporti-6-mujor-i-punes-Janar-Qershor-2026-3bb1c6c1.docx",
+   "teksti": "rahovec.rks-gov.net/Raporti-6-mujor-i-punes-Janar-Qershor-2026-3bb1c6c1.txt",
+   "bajte": 136629,
+   "sha256": "2d2a092a176e8ba57680cb0ff1d7c957d9856b6daa11c666173959218391a8dc",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Rahovec: Raporti 6-mujor i punës janar–qershor 2026 (version Word)",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-16_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kamenice.rks-gov.net/ilovepdf_merged-16_compressed-cde5e097.pdf",
+   "teksti": "kamenice.rks-gov.net/ilovepdf_merged-16_compressed-cde5e097.txt",
+   "bajte": 20298636,
+   "sha256": "fe0f60e58b760f9bd110e4fbaa3719a17d4a2784393007ca55a7f12753cc5ed4",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Kamenicë: raport i bashkuar, korrik 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Raporti-gjate-mujor-i-punes-ne-QKMF.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mitroviceejugut.rks-gov.net/Raporti-gjate-mujor-i-punes-ne-QKMF-eb18c4d0.pdf",
+   "teksti": "mitroviceejugut.rks-gov.net/Raporti-gjate-mujor-i-punes-ne-QKMF-eb18c4d0.txt",
+   "bajte": 496108,
+   "sha256": "c8b9cb86fd67bab75c7a239fa04e40773498289ebc40a36df251e7f0ddea8e8c",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Mitrovicë e Jugut: Raporti gjashtëmujor i QKMF-së 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-15",
  "permbledhje": {
-  "ruajtur": 205,
+  "ruajtur": 209,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 201
+  "total_urla": 205
  }
 }
