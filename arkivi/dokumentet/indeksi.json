@@ -2870,14 +2870,56 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kamenice.rks-gov.net/RAPORTI-I-KRYETARIT-723bcb11.pdf",
+   "teksti": "kamenice.rks-gov.net/RAPORTI-I-KRYETARIT-723bcb11.txt",
+   "bajte": 2124833,
+   "sha256": "cd1749c964297d64a55d1aea458da56f812b02f3feb76ff402a9fb3bab7d945c",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Kamenicë: Raporti i Kryetarit, gjashtëmujori i parë 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-gjashtemujor-Janar-Qershor-2026.docx": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/Raporti-gjashtemujor-Janar-Qershor-2026-0bf1addb.docx",
+   "teksti": "rahovec.rks-gov.net/Raporti-gjashtemujor-Janar-Qershor-2026-0bf1addb.txt",
+   "bajte": 113812,
+   "sha256": "1ed384140c6af1d7db2fe35cdba867c77566963c608ef97482b06656fc9c2f99",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Rahovec: Raporti gjashtëmujor janar–qershor 2026",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://gjakova.rks-gov.net/wp-content/uploads/2026/07/Mbledhja-7-Pika-4-Informata-e-II-Financiare-korrik-2026.docx": {
+   "statusi": "ruajtur",
+   "skedari": "gjakova.rks-gov.net/Mbledhja-7-Pika-4-Informata-e-II-Financiare-korrik-2026-7fa457fa.docx",
+   "teksti": "gjakova.rks-gov.net/Mbledhja-7-Pika-4-Informata-e-II-Financiare-korrik-2026-7fa457fa.txt",
+   "bajte": 1851571,
+   "sha256": "ebf5854119e9a56983b6ac7e23b2ce2bd128d8ba3259db665e5e574309bfed2c",
+   "arkivuar": "2026-12-15",
+   "kontrolluar": "2026-12-15",
+   "grupi": "Komunat",
+   "titulli": "Gjakovë: Informata e II financiare, korrik 2026",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-15",
  "permbledhje": {
-  "ruajtur": 202,
+  "ruajtur": 205,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 198
+  "total_urla": 201
  }
 }
