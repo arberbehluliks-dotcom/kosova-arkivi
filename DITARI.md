@@ -90,3 +90,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Korrigjuar: 3 rreshta Lipjani (buxheti i plotë, jo vetëm granti), Kamenicë qen → Në proces, Kamenicë 155.000 € hequr, shënimet «raporti nuk u hap», Deçan titulli, burimi i pagave 2019/2023. sw v146.
 - Mbetet: PDF e IMF-së (Neni IV 2026 / CR 2026) nga pronari, sepse roboti merr HTTP 403; pastaj verifikim i `financat-0`.
 - Mbetet: rishikim i çdo rreshti komunal me kod projekti në dy fonde (Granti/Të hyrat vetanake) në të gjitha komunat; rikontroll me seed tjetër.
+
+## 15.12.2026 (natë) — faqja e parë
+- «Shqetësimet e qytetarit» u kthye në kartelë të palosshme si të tjerat (Qeveria, Komuna ime…): e mbyllur tregon titullin dhe «Çfarë më intereson mua?»; e hapur tregon 10 shqetësimet dhe lidhjen te moduli. sw v147.
