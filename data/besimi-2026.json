@@ -1,0 +1,152 @@
+{
+ "burimi": {
+  "t": "QKSS dhe FES, Barometri Kosovar i Sigurisë 2026 (dhjetor 2026)",
+  "u": "https://qkss.org/images/uploads/files/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT.pdf",
+  "arkiv": "arkivi/dokumentet/qkss.org/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT-9e49a648.pdf"
+ },
+ "metoda": "Intervista në shtëpi me të rritur 18+ në të 38 komunat, 24.09–02.10.2026; përzgjedhja brenda familjes sipas ditëlindjes më të afërt. Gabimi i mostrës rreth ±3 pikë përqindjeje (±11 për serbët e Kosovës).",
+ "besimi": [
+  [
+   "FSK",
+   "Forca e Sigurisë së Kosovës",
+   86,
+   8,
+   "siguri"
+  ],
+  [
+   "Policia",
+   "Policia e Kosovës",
+   82,
+   10,
+   "siguri"
+  ],
+  [
+   "KFOR",
+   "KFOR-i",
+   77,
+   10,
+   "siguri"
+  ],
+  [
+   "IP",
+   "Inspektorati Policor i Kosovës",
+   70,
+   12,
+   "siguri"
+  ],
+  [
+   "MM",
+   "Ministria e Mbrojtjes",
+   69,
+   12,
+   "siguri"
+  ],
+  [
+   "AME",
+   "Agjencia e Menaxhimit të Emergjencave",
+   63,
+   13,
+   "siguri"
+  ],
+  [
+   "AKI",
+   "Agjencia e Kosovës për Inteligjencë",
+   57,
+   12,
+   "siguri"
+  ],
+  [
+   "KOM",
+   "Komuna",
+   57,
+   21,
+   "vetqeverisje"
+  ],
+  [
+   "BF",
+   "Bashkësitë fetare",
+   48,
+   24,
+   "tjera"
+  ],
+  [
+   "AP",
+   "Institucioni i Avokatit të Popullit",
+   43,
+   20,
+   "drejtesi"
+  ],
+  [
+   "PRO",
+   "Prokuroria",
+   39,
+   23,
+   "drejtesi"
+  ],
+  [
+   "GJY",
+   "Gjykatat",
+   38,
+   24,
+   "drejtesi"
+  ],
+  [
+   "QEV",
+   "Qeveria",
+   34,
+   42,
+   "politike"
+  ],
+  [
+   "PAR",
+   "Partitë politike",
+   18,
+   50,
+   "politike"
+  ]
+ ],
+ "kercenimet": [
+  [
+   "Lajmet e rreme dhe dezinformimi",
+   82
+  ],
+  [
+   "Korrupsioni",
+   81
+  ],
+  [
+   "Emigrimi",
+   79
+  ],
+  [
+   "Krimi i organizuar",
+   78
+  ],
+  [
+   "Manipulimi me IA dhe deepfakes",
+   75
+  ],
+  [
+   "Papunësia",
+   73
+  ],
+  [
+   "Polarizimi politik",
+   71
+  ]
+ ],
+ "fakte": [
+  [
+   "13%",
+   "mendojnë se institucionet janë gati për një sulm kibernetik"
+  ],
+  [
+   "91%",
+   "mbështesin anëtarësimin në BE"
+  ],
+  [
+   "97%",
+   "mbështesin anëtarësimin në NATO"
+  ]
+ ]
+}

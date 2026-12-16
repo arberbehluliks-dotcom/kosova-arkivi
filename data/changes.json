@@ -2548,5 +2548,11 @@
   "kind": "korrigjim",
   "target": "Plani 2026-2030 / projektligjet sipas ministrive",
   "summary": "Numrat e projektligjeve sipas ministrive ishin të pasaktë (p.sh. Punët e Jashtme 10, saktë 4; Drejtësia 11, saktë 23). Tani nxirren nga Programi i Projektligjeve 2026–2028 (174 projektligje) dhe shfaqen me titull dhe afat."
+ },
+ {
+  "ts": "2026-12-16",
+  "kind": "shtim",
+  "target": "Besimi në institucione",
+  "summary": "Moduli i ri «Sa u besojnë qytetarët institucioneve?» nga Barometri Kosovar i Sigurisë 2026 (QKSS/FES, anketë 24.09–02.10.2026, ±3 pikë). Shifrat u kontrolluan në PDF-në e arkivuar."
  }
 ]

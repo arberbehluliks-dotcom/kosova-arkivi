@@ -115,3 +115,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Pronari dërgoi qkss.org/al/publikimet/cat/26 (51 publikime 2026). Radhitur për arkivim: Barometri Kosovar i Sigurisë 2026 (besimi në institucione, kërcënimet) dhe Vlerësimi i transformimit të sektorit të mbrojtjes (plani dhjetëvjeçar i FSK-së; plani nuk është publik, pa përqindje zbatimi).
 - Shifrat nga faqja (faqja e publikimit, jo PDF-ja) NUK shtohen në platformë para leximit të PDF-ve të arkivuara.
 - Mbetet: lexo të dyja PDF-të pas arkivimit; vlerëso nëse Barometri jep burim për «besimi në institucione» dhe «gatishmëria» (SDG 16 / siguria).
+
+### 16.12 (paradite) — Besimi në institucione
+- PDF-të e QKSS u arkivuan (workflow mori 60 min te hapi i Internet Archive; sukses). Shifrat e faqes u kontrolluan në PDF: përputhen (FSK 86, Policia 82, KFOR 77, MM 69, AME 63, AKI 57, Qeveria 34, Partitë 18; kërcënimet 82/81/79/78/75/73/71).
+- Moduli i ri `bes` («Sa u besojnë qytetarët institucioneve?», karta te «Kosova dhe bota»), të dhënat te data/besimi-2026.json (vlerat e deklaruara në tekst; jo shuma të llogaritura, sepse rrumbullakimi jep ±1).
+- Mbetet: lexo raportin e mbrojtjes (QKSS, plani dhjetëvjeçar i FSK-së; pa përqindje zbatimi); pyet pronarin për emailin e kontaktit.

@@ -24,6 +24,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("KPV", R / "data" / "komunat-plani-veprimit.json", "json", "KPV"),
     ("SKP", R / "data" / "skzh-pkzh-2025-2027.json", "json", "SKP"),
     ("PRL", R / "data" / "projektligjet-2026-2028.json", "json", "PRL"),
+    ("BES", R / "data" / "besimi-2026.json", "json", "BES"),
     ("SKT", R / "data" / "skzh-treguesit-2030.json", "json", "SKT"),
     ("CHG", R / "data" / "changes.json", "json", "CHG"),
 ]
