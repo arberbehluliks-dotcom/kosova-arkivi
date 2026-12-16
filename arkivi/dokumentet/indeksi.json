@@ -3332,14 +3332,56 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/03/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise-4fc51b1e.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise-4fc51b1e.txt",
+   "bajte": 4940324,
+   "sha256": "e15113a3bb8213ee702364807486ebf9aa7256076863d35243f99c953de06b0e",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 7-të të Qeverisë (mars 2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/05/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed-51004d46.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed-51004d46.txt",
+   "bajte": 4161156,
+   "sha256": "e348719d52da4a443e49118a310a5afcb57169f62539664af7a728b900738ca7",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 19-të të Qeverisë (maj 2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/Vendimet-e-mbledhjes-se-33-te-te-Qeverise.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-33-te-te-Qeverise-c0ca6855.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-33-te-te-Qeverise-c0ca6855.txt",
+   "bajte": 2533621,
+   "sha256": "40e6b53a1b3993cf695a94491d1260079ea9ff455a7bf830d3f4f27151197f28",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 33-të të Qeverisë (gusht 2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-16",
  "permbledhje": {
-  "ruajtur": 235,
+  "ruajtur": 238,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 231
+  "total_urla": 234
  }
 }
