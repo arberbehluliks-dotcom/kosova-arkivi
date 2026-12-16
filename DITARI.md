@@ -146,3 +146,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Zgjidhja 1 (e bërë): workflow `Mbaj bazën e të dhënave aktive` (çdo ditë 06:17 UTC) bën GET te `dokumentet`; provuar me dispatch: sukses, Supabase dha 200. Dizajnuar të mos dështojë (exit 0 + notice).
 - Zgjidhja 2 (vendim i pronarit): plani Pro para nisjes publike (pa pauzë, kopje rezervë ditore). Emailet e llogarive KURRË në depon publike.
 - Shënim: `gh workflow run` nuk punon në këtë seancë (GraphQL i bllokuar); përdor `gh api -X POST repos/.../actions/workflows/<id>/dispatches -f ref=main`.
+
+## 2026-12-16 — Kontrolli i «Të arriturat» dhe vendimeve të mbledhjeve
+- Lexuar teksti i arkivuar i «Të arriturat kryesore Kurti 2»; 7 shifra krahasuar me të dhënat tona (4 përputhen, 1 i 2024-ës paraqitet si i 2025-ës, 2 pa burim të pavarur). Detajet: `data/kontrolli-te-arriturat-2026-12-16.md`. Dy versionet e dokumentit ndryshojnë (4:1 vs 5:1).
+- Vendimet e mbledhjeve 17–21 verifikuar në tekstin e arkivuar (autostrada Banullë–Bresalë, Industria e Mbrojtjes, Plani i Kontingjencës, 46,029,972.00 €). Vendim ≠ realizim: statusi nuk ndryshon.
+- Mbetet: mbledhjet e tjera (1–6, 8–18, 20–32 të vjetra; 5–8, 10–12 të reja), PDF-ja e mbledhjes së 22-të, lidhja me projektligjet (PPP, Komunikimet Elektronike), autostrada Prishtinë–Gjilan pa aktivitet në PKZH.
