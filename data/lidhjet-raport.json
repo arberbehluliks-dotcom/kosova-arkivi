@@ -4,13 +4,6 @@
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
-   "url": "https://arberbehluliks-dotcom.github.io/kosova-arkivi/site/ikona/ikona-512.png",
-   "kodi": 503,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
    "ku": [
@@ -74,13 +67,6 @@
    ]
   },
   {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": "TimeoutError",
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://wa.me/?text=",
    "kodi": 400,
    "ku": [
@@ -126,13 +112,6 @@
   {
    "url": "https://olympics.com",
    "kodi": "TimeoutError",
-   "ku": [
-    "data/renditjet-per-verifikim.json"
-   ]
-  },
-  {
-   "url": "https://internationalbudget.org",
-   "kodi": 520,
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
