@@ -2,6 +2,7 @@
  "data": "2026-12-16",
  "ok": [
   "qeveria",
+  "mapl",
   "mbpzhr",
   "md",
   "mint",
@@ -49,7 +50,6 @@
   "k-zvecan"
  ],
  "pa_feed": [
-  "mapl",
   "mashti",
   "mfpt",
   "mpb",
@@ -57,17 +57,6 @@
   "k-zubinpotok"
  ],
  "pse": {
-  "mapl": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [153767 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: 404",
-   "html /news/: URLError",
-   "html /: pa lajme me datë [304555 bajt, 16 lidhje /news/, 14 data; ontainer\"> <a href=\"https://mapl.rks-gov.net/news/mapl-drejt-finalizimit-te-strategjise-per-veteqeverisje-lokale-2027-2030/\"> <img fetchpriority=\"high\" decoding=\"async\" alt=\"MAPL DREJT FINALIZIMIT TË STRATEGJISË PËR VETËQEVERISJE LOKALE 2027 – 2030\" class=\"attachment-full size-full wp-image-11865]"
-  ],
   "mashti": [
    "/feed/: 2",
    "/rss.xml: 404",
@@ -77,7 +66,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [251706 bajt, 6 lidhje /news/, 12 data; high\"> <link rel=\"canonical\" href=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:locale\" content=\"sq_AL\" /> <meta property=\"og:type\" content=\"article\" /> <meta property=\"og:title\" content=\"News - MASH\" /> <meta property=\"og:url\" content=\"https://mash.rks-gov.net/news/\" /> <meta property=\"og:site_name\" con]",
-   "html /: pa lajme me datë [334459 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/viti-2026-shenon-vitin-me-te-suksesshem-te-kosoves-ne-programin-horizon-europe/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-184630\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mash.rks-gov.ne]"
+   "html /: pa lajme me datë [348414 bajt, 16 lidhje /news/, 9 data; ontainer\"> <a href=\"https://mash.rks-gov.net/news/ministri-ceku-priti-ne-takim-kryetarin-e-ri-te-sbashk-ut-blendor-shatri-dhe-sekretarin-e-rizgjedhur-ymer-ymeri/\"> <picture fetchpriority=\"high\" decoding=\"async\" class=\"attachment-full size-full wp-image-184646\"> <source type=\"image/avif\" data-lazy]"
   ],
   "mfpt": [
    "/feed/: 2",
@@ -99,7 +88,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: 500",
-   "html /: pa lajme me datë [371619 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
+   "html /: pa lajme me datë [371572 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
   ],
   "mmphi": [
    "/feed/: 404",
@@ -110,7 +99,7 @@
    "html /lajmet/: 404",
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [48520 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]",
-   "html /: pa lajme me datë [32369 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
+   "html /: pa lajme me datë [32327 bajt, 0 lidhje /news/, 0 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"description\" content=\"Web faqja zyrtare e Ministrisë së Mjedisit dhe Planifikimit Hapësinor\"> <meta name]"
   ],
   "k-zubinpotok": [
    "/feed/: 2",

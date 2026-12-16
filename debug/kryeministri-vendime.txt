@@ -329,7 +329,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 17 Dec 2026 12:53:19 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 17 Dec 2026 14:37:47 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1153,7 +1153,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 17 
             				 
 			           
          
-            Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
+            Vendimet e mbledhjes së 19-të të Qeverisë         
          
             11/12/2026         
      
@@ -1167,7 +1167,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Thu, 17 
             				 
 			           
          
-            Vendimet e mbledhjes së 19-të të Qeverisë         
+            Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
          
             11/12/2026         
      
@@ -1972,12 +1972,12 @@ Projektligji për Partneritet Publiko &#8211; Privat
 Vendimi i mbledhjes së 20-të i Qeverisë         
          
             12/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
-         
-            11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-QRK-NR.-102026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-QRK-NR.-012018-PER-KTHIMIN-E-PERSONAVE-TE-ZHVENDOSUR-DHE-ZGJIDHJE-TE-QENDRUESHME.pdf
 Vendimet e mbledhjes së 19-të të Qeverisë         
          
             11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
+Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
+         
+            11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-QRK-NR.-102026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-QRK-NR.-012018-PER-KTHIMIN-E-PERSONAVE-TE-ZHVENDOSUR-DHE-ZGJIDHJE-TE-QENDRUESHME.pdf
 Vendimet e mbledhjes së 18-të të Qeverisë         
          
             09/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1.pdf

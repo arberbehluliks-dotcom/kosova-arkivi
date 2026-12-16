@@ -1,6 +1,6 @@
 {
  "data": "2026-12-16",
- "kontrolluar": 434,
+ "kontrolluar": 460,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -19,7 +19,7 @@
   },
   {
    "url": "https://kryeministri.rks-gov.net/?p=260084",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "site/index.html"
    ]
@@ -50,10 +50,27 @@
    ]
   },
   {
+   "url": "https://europeanwesternbalkans.com/2026/03/27/serbia-classified-as-moderate-autocracy-other-wb-countries-as-defective-democracies/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/renditjet-rajoni.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://epi.yale.edu/measure/2024/EPI",
    "kodi": 404,
    "ku": [
     "data/renditjet-rajoni.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://europeanwesternbalkans.com/2026/11/05/key-findings-on-kosovo-2/",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/burimet.json",
+    "data/sources.json",
     "site/index.html"
    ]
   },
