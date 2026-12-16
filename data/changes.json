@@ -2560,5 +2560,11 @@
   "kind": "korrigjim",
   "target": "Pyete Kosovën",
   "summary": "Pyetja me komunë dhe temë (p.sh. «Autostrada e Gjilanit») kthente vetëm kartën e komunës. Tani, kur plani i komunës nuk ka aktivitet për temën, tregohet qartë kjo dhe pastaj ajo që kemi në planet kombëtare, e shënuar si jo specifike për komunën."
+ },
+ {
+  "ts": "2026-12-16",
+  "kind": "korrigjim",
+  "target": "Pyete Kosovën",
+  "summary": "Rregulluar: «paga mesatare» (kthente pagën minimale), pyetjet për zyrtarët (kthenin aktivitete pa lidhje), pyetja për të drejtat e platformës, «undefined» te modulin e besimit; pyetjet për besimin tani përgjigjen drejtpërdrejt me burim. Karta e papunësisë përmend edhe 10.9% (T1–T3 2025, KE)."
  }
 ]

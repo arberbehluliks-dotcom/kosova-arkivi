@@ -34,6 +34,12 @@ def main():
                 if not a.strip(): gabime.append((q, "përgjigje bosh"))
             a = pg.evaluate(JS, k)
             if k.lower()[:5] not in a.lower(): gabime.append((k, "pyetja vetëm me emrin nuk e hap komunën"))
+        import json
+        for c in json.loads((R / "motor" / "pyete_pritjet.json").read_text(encoding="utf8")):
+            a = pg.evaluate(JS, c["q"]); n += 1
+            if c["ka"] and not any(x in a for x in c["ka"]): gabime.append((c["q"], "mungon çfarë pritej: " + " / ".join(c["ka"])))
+            for x in c["nuk"]:
+                if x in a: gabime.append((c["q"], "përmban çfarë s'duhet: " + x))
         if err: gabime.append(("JS", "; ".join(err[:3])))
         b.close()
     for g in gabime[:40]: print("GABIM:", *g)
