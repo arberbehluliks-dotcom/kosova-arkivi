@@ -28,9 +28,12 @@ for l in L:
         if d: cur["d"] = d.group(1); s = DT.sub("", l).strip()
         cur["t"] += " " + s
 # tre projektligje kanë kolonë të dytë (shënim miratimi) që përzihet në tekst; titujt janë nga kolona e parë e dokumentit
-OVR = {
+OVR = {  # titujt si në kolonën e parë të dokumentit (f. 3, 7–9)
     10: "Projektligji për Ratifikimin e “Marrëveshjes Ndërmjet Republikës së Kosovës dhe Bashkimit Evropian mbi Aranzhimet për Zbatimin e Përkrahjes së Unionit për Kosovën në Kuadër të Instrumentit për Reforma dhe Rritje”",
-    39: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë në mes të Republikës së Kosovës, e përfaqësuar nga Ministria e Financave, Punës dhe Transfereve, dhe Asociacionit Ndërkombëtar për Zhvillim për Projektin “Kompas” - Qasja Gjithëpërfshirëse e Kosovës për Forcimin e Sistemit të Shëndetësisë",
+    38: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë për “Instrumentin për Reforma dhe Rritje për Ballkanin Perëndimor” Ndërmjet Bashkimit Evropian, që Përfaqësohet nga Komisioni Evropian si Huadhënës, dhe Kosovës si Huamarrës dhe Bankës Qendrore të Kosovës si Agjent i Huamarrësit",
+    39: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë në mes të Republikës së Kosovës Përfaqësuar nga Ministria e Financave, Punës dhe Transfereve, dhe Asociacioni Ndërkombëtar për Zhvillim për Projektin “Kompas” - Qasja Gjithëpërfshirëse e Kosovës për Forcimin e Sistemit të Shëndetësisë",
+    40: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë në mes të Republikës së Kosovës përfaqësuar nga Ministria e Financave, Punës dhe Transfereve, dhe Asociacioni Ndërkombëtar për Zhvillim (ANZH) për projektin “Edukimi në Fëmijërinë e Hershme dhe Kujdesi për Kapitalin njerëzor të Kosovës”",
+    41: "Projektligji për Ratifikimin e Marrëveshjes së Financimit, për Programin e parë për “Financimin e Politikave Zhvillimore për Efektivitetin Fiskal, Konkurrueshmërinë dhe Rritjen e Gjelbër”, në mes të Republikës së Kosovës e përfaqësuar nga Ministria e Financave, Punës dhe Transfereve dhe Asociacionit të Ndërkombëtar për Zhvillim",
     45: "Projektligji mbi Ndarjet Buxhetore për Buxhetin e Republikës së Kosovës, për vitin 2026",
 }
 out = []

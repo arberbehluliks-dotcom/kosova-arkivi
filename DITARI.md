@@ -105,3 +105,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - DEFEKT i vjetër i gjetur: numrat e projektligjeve sipas ministrive në faqe ishin të pasaktë (Punët e Jashtme 10 → saktë 4; Drejtësia 11 → 23; Financa/Punë/Digjitalizim/Ekonomi pa numër). Zëvendësuar me të dhënat nga dokumenti; shfaqen titujt dhe afatet.
 - Tre projektligje (n. 10, 39, 45) kanë kolonë shënimi të përzier në tekst; titujt janë vendosur dorazi nga kolona e parë, statusi «Miratuar nga Qeveria më 12.02.2026». Të rikontrollohen vizualisht kundrejt PDF-së (f. 3, 6, 8).
 - Zhvillimi Rajonal dhe Komunitete nuk kanë seksion në Program. sw v150.
+
+### 16.12 (vazhdim) — projektligjet: rikontroll
+- Të 174 projektligjet krahasuar me tekstin e Programit 2026–2028: afatet përputhen për të gjitha (0 mospërputhje); titujt e n10, 38, 39, 40, 41, 45 vendosur dorazi (kolona e shënimit përzihej), me statusin «Miratuar nga Qeveria më 12.02.2026».
+- Sinjalizimet e mëparshme «afati larg» ishin artefakt i kontrollit (struktura me dy kolona/tri gjuhë).
+- Mbetet: lexo materialet e Kuvendit të Prishtinës; raportet 6-mujore për komunat pa regjistrime; PDF i FMN-së nga pronari.
