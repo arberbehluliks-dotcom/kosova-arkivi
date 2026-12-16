@@ -67,6 +67,13 @@
    ]
   },
   {
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
+   "kodi": "TimeoutError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://wa.me/?text=",
    "kodi": 400,
    "ku": [
