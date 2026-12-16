@@ -6,6 +6,7 @@
 
 Skedarët:
   data/realizimi.json        -> var RZ    (statusi i secilit aktivitet, me burim)
+  data/realizimi-matja.json  -> var RZM   (letër/terren dhe burimet e secilit vlerësim)
   data/aktivitetet-pkzh.json -> var PKZH  (aktivitetet e Planit Strategjik 2021-2025)
   data/pohimet-partive.json  -> var KM    (pohimet e partive te pyetësori "Kush e thotë?")
 
@@ -17,6 +18,7 @@ R = pathlib.Path(__file__).resolve().parent.parent
 HTML = R / "site" / "index.html"
 SPEC = [  # (shenja, skedari, forma)
     ("RZ", R / "data" / "realizimi.json", "dict", "RZ"),
+    ("RZM", R / "data" / "realizimi-matja.json", "json", "RZM"),
     ("PKZH", R / "data" / "aktivitetet-pkzh.json", "list", "PKZH"),
     ("KM", R / "data" / "pohimet-partive.json", "line", "KM"),
     ("QL", R / "data" / "qellimet", "qell", "MGOAL"),
@@ -86,6 +88,12 @@ def main():
                 print("NUK PËRPUTHET:", shenja); gabim += 1
             continue
         s = s[:m.start(1)] + new + s[m.end(1):]
+    rz = json.loads((R / "data" / "realizimi.json").read_text(encoding="utf-8"))
+    rzm = json.loads((R / "data" / "realizimi-matja.json").read_text(encoding="utf-8"))["aktivitetet"]
+    mung = sorted(set(rz) - set(rzm))
+    if mung:
+        print("MUNGON lloji/burimet te realizimi-matja.json për:", ", ".join(mung)); gabim += 1
+        if not kontroll: sys.exit(1)
     if kontroll:
         print("OK" if not gabim else "Ka mospërputhje: ekzekuto motor/ndertimi.py"); sys.exit(1 if gabim else 0)
     HTML.write_text(s, encoding="utf-8")

@@ -33,6 +33,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 8. **Komunat pa raport vjetor** dhe investimet kapitale 2025 në Word/docx — shih `data/punet-e-hapura.md`.
 9. **PKZH, dallimet në numërim** te objektivat 6, 8 dhe 11 — kontrollo faqet e PDF-së.
 10. **Rishikimi afatmesëm i SKZH 2030** — kur Qeveria ta miratojë, zëvendëso treguesit dhe caqet.
+11. **Kryqëzimi i vlerësimeve me një burim (rregulli kundër lojës me numra)** — 32 nga 42 vlerësimet e realizimit (data/realizimi-matja.json) mbështeten në një burim të vetëm (kryesisht KE 2026 ose ZKA). Për secilin: faqja e ministrisë, vendimet e Qeverisë, ASK/raport ndërkombëtar ose OJQ; shto burimin te `burimet` vetëm kur e mbështet vërtet vlerësimin.
+12. **🔁 Aktivitetet e bartura nga plani në plan** — krahaso PKZH 2021-2025 me SKZH/PKZH 2025-2027 dhe projektligjet 2026-2028; shëno ato që përsëriten. Rregulli në faqe thotë «Së shpejti»: pas zbatimit hiqe këtë fjalë.
+13. **Klasifikimi letër/terren për aktivitetet e reja** — çdo hyrje e re te realizimi.json kërkon hyrje te realizimi-matja.json (ndertimi.py ndalon ndryshe).
 
 ## Presin vendimin e pronarit
 
@@ -120,3 +123,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - PDF-të e QKSS u arkivuan (workflow mori 60 min te hapi i Internet Archive; sukses). Shifrat e faqes u kontrolluan në PDF: përputhen (FSK 86, Policia 82, KFOR 77, MM 69, AME 63, AKI 57, Qeveria 34, Partitë 18; kërcënimet 82/81/79/78/75/73/71).
 - Moduli i ri `bes` («Sa u besojnë qytetarët institucioneve?», karta te «Kosova dhe bota»), të dhënat te data/besimi-2026.json (vlerat e deklaruara në tekst; jo shuma të llogaritura, sepse rrumbullakimi jep ±1).
 - Mbetet: lexo raportin e mbrojtjes (QKSS, plani dhjetëvjeçar i FSK-së; pa përqindje zbatimi); pyet pronarin për emailin e kontaktit.
+
+## 16.12.2026 — Rregullat kundër «lojës me numra» (Goodhart)
+- Pronari miratoi qasjen: matja të mbetet e ndershme edhe kur institucionet e dinë se vlerësohen.
+- U shtua karta «Në letër apo në terren?» në pjesën e Qeverisë (pas numrit kryesor): 📄 ligje/strategji/takime 5 nga 11 të realizuara (45%); 🏗️ ndërtime/shërbime/para te qytetari 5 nga 31 (16%); 💶 sipas parasë €38,8 mln nga €1,12 miliardë (3%); 🔎 10 vlerësime me 2+ burime, 32 me një burim. Bazë: vetëm 42 aktivitetet me dëshmi (pa «Pa të dhëna» dhe «Ka auditim»).
+- Në kartat e PKZH: etiketat 📄/🏗️ dhe 🔎 N burime / ⚠️ 1 burim (me emrat e burimeve në titull).
+- Të dhënat: data/realizimi-matja.json (klasifikim me dorë nga titulli; burimet e cituara), blloku RZM në index.html përmes motor/ndertimi.py, që tani ndalon nëse një aktivitet i vlerësuar s'ka hyrje këtu.
+- Rishikim i pavarur (agjent që s'e pa punën): klasifikimi u pranua; 4 lista burimesh u korrigjuan (MFPT 4.3.3, MMPHI 3.1.1, MKRS 2.8.3, MKRS 4.2.5: u hoqën burimet që «nuk e përmendin» ose vetëm tituj të palexuar). Numri i vlerësimeve me një burim u rrit nga 29 në 32.
+- Rrezik: numri kryesor (mesatarja e tri matjeve) mbetet i pandryshuar; karta e re tregon se sipas parasë realizimi i verifikuar është shumë më i ulët. Mostra (42) nuk është përfaqësuese e gjithë planit; kjo thuhet në kartë.
