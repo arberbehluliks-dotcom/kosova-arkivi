@@ -1220,44 +1220,44 @@
 {
 "rruga": "Energy/Monthly indicators/tab01.px",
 "id": "tab01.px",
-"titulli": "Prodhimi dhe konsumi i energjisë elektrike, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:16:45"
+"titulli": "Prodhimi dhe konsumi i energjisë elektrike, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:47:21"
 },
 {
 "rruga": "Energy/Monthly indicators/tab02.px",
 "id": "tab02.px",
-"titulli": "Prodhimi i thëngjillit, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:17:00"
+"titulli": "Prodhimi i thëngjillit, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:47:37"
 },
 {
 "rruga": "Energy/Monthly indicators/tab03.px",
 "id": "tab03.px",
-"titulli": "Benzinë në Kosovë, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:17:16"
+"titulli": "Benzinë në Kosovë, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:47:51"
 },
 {
 "rruga": "Energy/Monthly indicators/tab04.px",
 "id": "tab04.px",
-"titulli": "Dizel në Kosovë, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:17:51"
+"titulli": "Dizel në Kosovë, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:48:04"
 },
 {
 "rruga": "Energy/Monthly indicators/tab05.px",
 "id": "tab05.px",
-"titulli": "GLN në Kosovë, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:18:08"
+"titulli": "GLN në Kosovë, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:48:16"
 },
 {
 "rruga": "Energy/Monthly indicators/tab06.px",
 "id": "tab06.px",
-"titulli": "Vajra Lubrifikante, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:18:37"
+"titulli": "Vajra Lubrifikante, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:48:28"
 },
 {
 "rruga": "Energy/Monthly indicators/tab07.px",
 "id": "tab07.px",
-"titulli": "Naftë me përmbajtje të sulfurit më tepër se 0,5%, 2022M01 - 2026M09",
-"perditesuar": "2026-11-17T14:19:10"
+"titulli": "Naftë me përmbajtje të sulfurit më tepër se 0,5%, 2022M01 - 2026M10",
+"perditesuar": "2026-12-16T11:48:42"
 },
 {
 "rruga": "Energy/Yearly indicator/tab1.px",
@@ -3638,50 +3638,50 @@
 {
 "rruga": "Transport/Monthly indicators/2.telefonia fikse.px",
 "id": "2.telefonia fikse.px",
-"titulli": "Përdoruesit dhe trafiku i realizuar ne telefoninë fikse, 2022M01 - 2026M07",
-"perditesuar": "2026-09-23T14:52:29"
+"titulli": "Përdoruesit dhe trafiku i realizuar ne telefoninë fikse, 2022M01 - 2026M08",
+"perditesuar": "2026-12-16T13:37:13"
 },
 {
 "rruga": "Transport/Monthly indicators/1.telefonia mobile.px",
 "id": "1.telefonia mobile.px",
-"titulli": "Përdoruesit e telefonisë mobile, 2022M01 - 2026M07",
-"perditesuar": "2026-09-23T14:52:16"
+"titulli": "Përdoruesit e telefonisë mobile, 2022M01 - 2026M08",
+"perditesuar": "2026-12-16T12:04:36"
 },
 {
 "rruga": "Transport/Monthly indicators/3.numri mesatar i udhetareve.px",
 "id": "3.numri mesatar i udhetareve.px",
 "titulli": "Numri mesatar i udhëtarëve për një fluturim në baza mujore , 2005M01 - 2022M12",
-"perditesuar": "2026-09-23T14:52:45"
+"perditesuar": "2026-12-16T12:04:44"
 },
 {
 "rruga": "Transport/Monthly indicators/4.numri i udhetareve hyres.px",
 "id": "4.numri i udhetareve hyres.px",
-"titulli": "Numri i udhëtarve hyrës përmes transportit ajror , 2012M01 -  2026M07",
-"perditesuar": "2026-09-23T14:53:01"
+"titulli": "Numri i udhëtarve hyrës përmes transportit ajror , 2012M01 -  2026M08",
+"perditesuar": "2026-12-16T12:04:56"
 },
 {
 "rruga": "Transport/Monthly indicators/5.numri i udhetareve dales.px",
 "id": "5.numri i udhetareve dales.px",
-"titulli": "Numri i udhëtarve dalës përmes transportit ajror, 2012M01 - 2026M07",
-"perditesuar": "2026-09-23T14:53:14"
+"titulli": "Numri i udhëtarve dalës përmes transportit ajror, 2012M01 - 2026M08",
+"perditesuar": "2026-12-16T12:05:09"
 },
 {
 "rruga": "Transport/Monthly indicators/6. numri i fluturimeve te realizuara.px",
 "id": "6. numri i fluturimeve te realizuara.px",
-"titulli": "Numri i fluturimeve të Transportit ajror, 2012M01 - 2026M07",
-"perditesuar": "2026-09-23T14:53:27"
+"titulli": "Numri i fluturimeve të Transportit ajror, 2012M01 - 2026M08",
+"perditesuar": "2026-12-16T12:05:20"
 },
 {
 "rruga": "Transport/Monthly indicators/7.numri total i udhetareve.px",
 "id": "7.numri total i udhetareve.px",
-"titulli": "Numri i udhëtarve përmes Transportit ajror në baza mujore, 2005M01 - 2026M07",
-"perditesuar": "2026-09-23T14:53:45"
+"titulli": "Numri i udhëtarve përmes Transportit ajror në baza mujore, 2005M01 - 2026M08",
+"perditesuar": "2026-12-16T12:05:30"
 },
 {
 "rruga": "Transport/Monthly indicators/8.transporti hekurudhor.px",
 "id": "8.transporti hekurudhor.px",
-"titulli": "Transporti hekurudhor, 2021M01 - 2026M07",
-"perditesuar": "2026-09-23T14:54:04"
+"titulli": "Transporti hekurudhor, 2021M01 - 2026M08",
+"perditesuar": "2026-12-16T12:05:42"
 },
 {
 "rruga": "Transport/Annual indicators/tr02.px",

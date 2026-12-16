@@ -52,6 +52,42 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
+   "titulli": "Obraćanje premijera Kurtija na 22. sednici Vlade  Priština, 16. decembar 2026.Poštovani zamenici premijera, ministri i zamenici ministara,Poštovani službenici kabineta,Prisutni zaposleni u medijima,D",
+   "url": "https://kryeministri.rks-gov.net/sr/news/adresimi-i-kryeministrit-kurti-ne-mbledhjen-e-22-te-te-qeverise/",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "k-fushekosove",
+   "emri": "Komuna e Fushë Kosovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Fushë Kosova po fuqizon kapacitetet për menaxhimin e mbeturinave  Komuna e Fushë Kosovës po ndërmerr hapa konkretë drejt përmirësimit të shërbimeve publike dhe krijimit të kapaciteteve të veta për...",
+   "url": "https://fushekosove.rks-gov.net/news/fushe-kosova-po-fuqizon-kapacitetet-per-menaxhimin-e-mbeturinave/",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Renovimi dhe mirëmbajtja e objekteve",
+   "url": "https://gjakova.rks-gov.net/renovimi-dhe-mirembajtja-e-objekteve-2/",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "k-obiliq",
+   "emri": "Komuna e Obiliq",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Obiliqi ndriçon në prag të festave të fundvitit  Sonte, kryetari i Komunës së Obiliqit, Halil Thaçi, së bashku me ekzekutivin komunal, ndezën zyrtarisht dritat festive të qytetit në...",
+   "url": "https://obiliq.rks-gov.net/news/obiliqi-ndricon-ne-prag-te-festave-te-fundvitit/",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
    "titulli": "Inauguracija objekta Crvenog krsta  Priština, 15. decembar 2026. Premijer Republike Kosovo, Albin Kurti, zajedno sa ministarkom kulture i turizma, Sarandom Bogujevci, i zamenikom ministra...",
    "url": "https://kryeministri.rks-gov.net/sr/news/perurohet-objekti-i-kryqit-te-kuq/",
    "data": "2026-12-15"
@@ -189,6 +225,33 @@
    "ministria": null,
    "titulli": "Njoftim për mbajtjen e Takimit të Dytë Publik të Kryetarit të Komunës së Prizrenit, Shaqir Totaj, për vitin 2026  Të dashur qytetarë/e, Në bazë të Ligjit Nr. 03/L-040 për Vetëqeverisjen Lokale, nenit ",
    "url": "https://prizren.rks-gov.net/news/njoftim-per-mbajtjen-e-takimit-te-dyte-publik-te-kryetarit-te-komunes-se-prizrenit-shaqir-totaj-per-vitin-2026/",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "Premijer Kurti primio zamenika pomoćnika državnog sekretara SAD, Danijela DŽ. Lotona  Priština, 15. decembar 2026. Premijer Republike Kosovo, Albin Kurti, primio je danas zamenika pomoćnika državnog",
+   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-priti-ne-takim-zevendesndihmessekretarin-amerikan-te-shtetit-daniel-j-lawton/",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "k-gjakove",
+   "emri": "Komuna e Gjakovë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Njoftim per shpalljen e fitusit te ankandit publik per dhenien ne shfrytezim afatshkurter te prones se paluajtshme komunale parkingu",
+   "url": "https://gjakova.rks-gov.net/njoftim-per-shpalljen-e-fitusit-te-ankandit-publik-per-dhenien-ne-shfrytezim-afatshkurter-te-prones-se-paluajtshme-komunale-parkingu/",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "k-rahovec",
+   "emri": "Komuna e Rahovec",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NDALOHET PËRDORIMI I MJETEVE PIROTEKNIKE NË VENDE PUBLIKE NË KOMUNËN E RAHOVECIT",
+   "url": "https://rahovec.rks-gov.net/news/ndalohet-perdorimi-i-mjeteve-piroteknike-ne-vende-publike-ne-komunen-e-rahovecit/",
    "data": "2026-12-15"
   },
   {
