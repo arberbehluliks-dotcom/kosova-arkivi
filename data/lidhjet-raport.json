@@ -1,8 +1,15 @@
 {
  "data": "2026-12-16",
- "kontrolluar": 432,
+ "kontrolluar": 434,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
+  {
+   "url": "https://arberbehluliks-dotcom.github.io/kosova-arkivi/site/ikona/ikona-512.png",
+   "kodi": 503,
+   "ku": [
+    "site/index.html"
+   ]
+  },
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
@@ -59,7 +66,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/sources.json",
@@ -92,6 +99,13 @@
    "kodi": 404,
    "ku": [
     "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://istog.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
    ]
   },
   {
@@ -243,23 +257,6 @@
    ]
   },
   {
-   "url": "https://www.nato-pa.int/news/improved-security-opens-door-political-progress-kosovo",
-   "kodi": 403,
-   "ku": [
-    "data/qellimet/mm.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
-   "kodi": 403,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mm.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://pace.coe.int/en/files/35898/html",
    "kodi": 403,
    "ku": [
@@ -355,27 +352,6 @@
    "kodi": 403,
    "ku": [
     "data/dokumentet-seed.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
-   "kodi": 403,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": 403,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": 403,
-   "ku": [
     "site/index.html"
    ]
   },
