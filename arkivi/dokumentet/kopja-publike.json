@@ -950,8 +950,11 @@
   "wayback": ""
  },
  "prishtina.rks-gov.net/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit-711d903f.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-15"
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit.pdf",
+  "sha256": "3366ac1ab5ab7c8f815202dfe79e00c97c9c92191ec99895d9682fc5e3f7720a",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/prishtina.rks-gov.net/Materialet-Percjellese-te-Mbledhjes-se-dyte-te-Kuvendit-te-Kryeqytetit-711d903f.pdf",
+  "verifikuar": "2026-12-16",
+  "wayback": ""
  },
  "prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Jan-8a82afb5.pdf": {
   "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
@@ -993,6 +996,20 @@
   "sha256": "a0d2d095f9df224be1d2bc4d5d722f3f4ecd15078fd0327fb6523bc83a65ec00",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/prizren.rks-gov.net/Raporti-per-takimin-e-pare-publik-te-kryetarit-Shaqir-Totaj-PDF-fa9d2bc8.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "qkss.org/Assessing_Kosovos_Defence_Sector_Transformation_ALB-ab9e7d1e.pdf": {
+  "burimi": "https://qkss.org/images/uploads/files/Assessing_Kosovos_Defence_Sector_Transformation_ALB.pdf",
+  "sha256": "613df64dbc0729456458bc866cec9eb2f2fef9390478a418c04c29e0042e6783",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/qkss.org/Assessing_Kosovos_Defence_Sector_Transformation_ALB-ab9e7d1e.pdf",
+  "verifikuar": "2026-12-16",
+  "wayback": ""
+ },
+ "qkss.org/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT-9e49a648.pdf": {
+  "burimi": "https://qkss.org/images/uploads/files/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT.pdf",
+  "sha256": "343e611ea204233c13255bf1ff3a970dc501246ebc8578f1a9256045f5b11421",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/qkss.org/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT-9e49a648.pdf",
+  "verifikuar": "2026-12-16",
   "wayback": ""
  },
  "rahovec.rks-gov.net/Plani-i-Punes-ZKIE-2026-9e800486.docx": {
