@@ -110,3 +110,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Të 174 projektligjet krahasuar me tekstin e Programit 2026–2028: afatet përputhen për të gjitha (0 mospërputhje); titujt e n10, 38, 39, 40, 41, 45 vendosur dorazi (kolona e shënimit përzihej), me statusin «Miratuar nga Qeveria më 12.02.2026».
 - Sinjalizimet e mëparshme «afati larg» ishin artefakt i kontrollit (struktura me dy kolona/tri gjuhë).
 - Mbetet: lexo materialet e Kuvendit të Prishtinës; raportet 6-mujore për komunat pa regjistrime; PDF i FMN-së nga pronari.
+
+### 16.12 (paradite) — QKSS
+- Pronari dërgoi qkss.org/al/publikimet/cat/26 (51 publikime 2026). Radhitur për arkivim: Barometri Kosovar i Sigurisë 2026 (besimi në institucione, kërcënimet) dhe Vlerësimi i transformimit të sektorit të mbrojtjes (plani dhjetëvjeçar i FSK-së; plani nuk është publik, pa përqindje zbatimi).
+- Shifrat nga faqja (faqja e publikimit, jo PDF-ja) NUK shtohen në platformë para leximit të PDF-ve të arkivuara.
+- Mbetet: lexo të dyja PDF-të pas arkivimit; vlerëso nëse Barometri jep burim për «besimi në institucione» dhe «gatishmëria» (SDG 16 / siguria).
