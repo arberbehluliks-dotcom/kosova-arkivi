@@ -1,0 +1,21 @@
+name: Kopja rezervë jashtë GitHub-it
+# Çdo të diel pasqyron tërë depon (kodi, të dhënat, arkivi me historik) te një depo e dytë JASHTË GitHub-it (p.sh. GitLab ose Codeberg).
+# Duhet një sekret: BACKUP_GIT_URL = https://<perdoruesi>:<token>@gitlab.com/<perdoruesi>/kosova-arkivi-kopje.git
+# Pa sekret, nuk bën asgjë dhe nuk dështon (vetëm njoftim). Nuk përmban të dhëna personale (ato nuk ruhen kurrë në depo).
+on:
+  schedule: [{cron: "23 3 * * 0"}]
+  workflow_dispatch: {}
+permissions: {contents: read}
+jobs:
+  kopje:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Pasqyrimi
+        env:
+          BACKUP_GIT_URL: ${{ secrets.BACKUP_GIT_URL }}
+        run: |
+          if [ -z "$BACKUP_GIT_URL" ]; then echo "::notice::Sekreti BACKUP_GIT_URL nuk është vendosur: kopja rezervë nuk u bë."; exit 0; fi
+          if git push --mirror "$BACKUP_GIT_URL" >/tmp/o 2>&1; then echo "::notice::Kopja rezervë u krye."; else sed -E 's#//[^@]*@#//***@#' /tmp/o | tail -5; echo "::warning::Kopja rezervë nuk u krye (shih regjistrin)."; fi
+          exit 0

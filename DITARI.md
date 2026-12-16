@@ -151,3 +151,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Lexuar teksti i arkivuar i «Të arriturat kryesore Kurti 2»; 7 shifra krahasuar me të dhënat tona (4 përputhen, 1 i 2024-ës paraqitet si i 2025-ës, 2 pa burim të pavarur). Detajet: `data/kontrolli-te-arriturat-2026-12-16.md`. Dy versionet e dokumentit ndryshojnë (4:1 vs 5:1).
 - Vendimet e mbledhjeve 17–21 verifikuar në tekstin e arkivuar (autostrada Banullë–Bresalë, Industria e Mbrojtjes, Plani i Kontingjencës, 46,029,972.00 €). Vendim ≠ realizim: statusi nuk ndryshon.
 - Mbetet: mbledhjet e tjera (1–6, 8–18, 20–32 të vjetra; 5–8, 10–12 të reja), PDF-ja e mbledhjes së 22-të, lidhja me projektligjet (PPP, Komunikimet Elektronike), autostrada Prishtinë–Gjilan pa aktivitet në PKZH.
+
+## 2026-12-16 — Kopja jashtë GitHub-it dhe kontrolli javor (miratuar nga pronari)
+- `.github/workflows/kontrolli-live.yml`: çdo të hënë kontrollon faqen live (hapet, noindex, sw.js, cloud-config, privatësia, manifesti, Supabase) dhe shkruan `data/kontrolli-live.md`; nuk dështon kurrë.
+- `.github/workflows/kopja-rezerve.yml`: çdo të diel `git push --mirror` te një depo e dytë jashtë GitHub-it. **Presin pronarin:** të hapë llogari falas në GitLab/Codeberg, të krijojë depon e zbrazët `kosova-arkivi-kopje` dhe të shtojë sekretin `BACKUP_GIT_URL` (Settings → Secrets → Actions). Pa të, workflow-ja vetëm njofton.
+- Kopja e Supabase (llogaritë/emailet) nuk shkon kurrë në depo; plani Pro mbetet zgjidhja për kopje të bazës.

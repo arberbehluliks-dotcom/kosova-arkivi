@@ -1,0 +1,39 @@
+name: Kontrolli javor i faqes live
+# Çdo të hënë kontrollon faqen e publikuar: hapet, skedarët kyç ekzistojnë, noindex/Disallow qëndrojnë, Supabase përgjigjet.
+# Nuk dështon kurrë: rezultati shkruhet te data/kontrolli-live.md dhe problemet dalin si paralajmërime (warning).
+on:
+  schedule: [{cron: "41 7 * * 1"}]
+  workflow_dispatch: {}
+permissions: {contents: write}
+jobs:
+  kontrollo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kontrollet
+        run: |
+          B="https://${GITHUB_REPOSITORY_OWNER}.github.io/kosova-arkivi"
+          D=$(date -u +%F); OUT=data/kontrolli-live.md; bad=0
+          { echo "# Kontrolli i faqes live"; echo; echo "Ekzekutuar: $D (UTC) — $B/site/index.html"; echo; } > $OUT
+          chk() { # emri, url, kërkesa opsionale
+            code=$(curl -s -o /tmp/p -w "%{http_code}" --max-time 40 -L "$2" || echo 000)
+            ok=1; [ "$code" = 200 ] || ok=0
+            if [ $ok = 1 ] && [ -n "$3" ]; then grep -q "$3" /tmp/p || ok=0; fi
+            if [ $ok = 1 ]; then echo "- ✅ $1" >> $OUT; else echo "- ❌ $1 (kodi $code)" >> $OUT; echo "::warning::$1 nuk kaloi (kodi $code)"; bad=$((bad+1)); fi
+          }
+          chk "Faqja kryesore hapet" "$B/site/index.html" "Pasqyra"
+          chk "noindex ende aktiv" "$B/site/index.html" "noindex"
+          chk "Service worker" "$B/site/sw.js" "monitori-v"
+          chk "Konfigurimi i cloud-it" "$B/site/cloud-config.js" "MPCLOUD"
+          chk "Politika e privatësisë" "$B/site/privatesia.html" ""
+          chk "Manifesti i aplikacionit" "$B/site/manifest.webmanifest" "" 
+          URL=$(grep -o 'url: "[^"]*"' site/cloud-config.js | head -1 | cut -d'"' -f2)
+          KEY=$(grep -o 'key: "[^"]*"' site/cloud-config.js | head -1 | cut -d'"' -f2)
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$URL/rest/v1/dokumentet?select=url&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" || echo 000)
+          if [ "$code" = 200 ]; then echo "- ✅ Supabase përgjigjet" >> $OUT; else echo "- ❌ Supabase (kodi $code)" >> $OUT; echo "::warning::Supabase kodi $code"; bad=$((bad+1)); fi
+          # lidhjet e jashtme në të dhëna (mostër e kufizuar)
+          echo >> $OUT; echo "Probleme gjithsej: $bad" >> $OUT
+          git config user.name "kontrolli-live"; git config user.email "actions@users.noreply.github.com"
+          git add $OUT; git commit -qm "Kontrolli javor i faqes live ($D): $bad probleme" || true
+          git pull -q --rebase -X theirs || true; git push -q || true
+          exit 0
