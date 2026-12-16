@@ -18,7 +18,7 @@
   "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-15",
+   "provuar": "2026-12-16",
    "grupi": "programet-e-partive",
    "titulli": "AAK, Programi Zgjedhor 2025-2029 (Kosova Fituese)"
   },
@@ -39,7 +39,7 @@
   "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
-   "provuar": "2026-12-15",
+   "provuar": "2026-12-16",
    "grupi": "programet-e-partive",
    "titulli": "PDK, Programi Elektoral 2025 (kopje në onlinefiles)"
   },
@@ -1012,28 +1012,28 @@
   "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
-   "provuar": "2026-12-15",
+   "provuar": "2026-12-16",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-15",
+   "provuar": "2026-12-16",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-15",
+   "provuar": "2026-12-16",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-15",
+   "provuar": "2026-12-16",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
@@ -2982,14 +2982,42 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://qkss.org/images/uploads/files/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "qkss.org/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT-9e49a648.pdf",
+   "teksti": "qkss.org/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT-9e49a648.txt",
+   "bajte": 3061610,
+   "sha256": "343e611ea204233c13255bf1ff3a970dc501246ebc8578f1a9256045f5b11421",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "QKSS 2026",
+   "titulli": "Barometri Kosovar i Sigurisë 2026 (QKSS/FES, 08.12.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://qkss.org/images/uploads/files/Assessing_Kosovos_Defence_Sector_Transformation_ALB.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "qkss.org/Assessing_Kosovos_Defence_Sector_Transformation_ALB-ab9e7d1e.pdf",
+   "teksti": "qkss.org/Assessing_Kosovos_Defence_Sector_Transformation_ALB-ab9e7d1e.txt",
+   "bajte": 1002773,
+   "sha256": "613df64dbc0729456458bc866cec9eb2f2fef9390478a418c04c29e0042e6783",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "QKSS 2026",
+   "titulli": "Vlerësimi i transformimit të sektorit të mbrojtjes së Kosovës (QKSS, 29.10.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
- "azhurnuar": "2026-12-15",
+ "azhurnuar": "2026-12-16",
  "permbledhje": {
-  "ruajtur": 210,
+  "ruajtur": 212,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 206
+  "total_urla": 208
  }
 }
