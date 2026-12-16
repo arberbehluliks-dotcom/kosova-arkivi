@@ -998,8 +998,8 @@
 {
 "rruga": "Prices/Import Price Index/IPI01_01.px",
 "id": "IPI01_01.px",
-"titulli": "Ndryshimet e indeksit te çmimeve të importit (2010 = 100), 2006TM1 - 2026TM2",
-"perditesuar": "2026-08-24T14:15:29"
+"titulli": "Ndryshimet e indeksit te çmimeve të importit (2010 = 100), 2006TM1 - 2026TM3",
+"perditesuar": "2026-12-15T13:44:38"
 },
 {
 "rruga": "Prices/Producer Price Index/PPI01.px",
@@ -1028,44 +1028,44 @@
 {
 "rruga": "Prices/Indeksi i Çmimeve të Pronës Banesore/IPBN01.px",
 "id": "IPBN01.px",
-"titulli": "IÇPB për Kosovë (2018 = 100), vlerat e indeksit, ndryshimi tremujor, ndryshimi vjetor dhe ndryshimi mesatar vjetore në % për periudhën 2018TM1 - 2026TM2",
-"perditesuar": "2026-09-03T12:47:16"
+"titulli": "IÇPB për Kosovë (2018 = 100), vlerat e indeksit, ndryshimi tremujor, ndryshimi vjetor dhe ndryshimi mesatar vjetore në % për periudhën 2018TM1 - 2026TM3",
+"perditesuar": "2026-12-15T09:09:56"
 },
 {
 "rruga": "Prices/Indeksi i Çmimeve të Pronës Banesore/IPBN02.px",
 "id": "IPBN02.px",
-"titulli": "IÇPB për Kosovë (2018 = 100), vlerat e indeksit, ndryshimi vjetor dhe ndryshimi mesatar vjetor në %, sipas tremujorit për Regjionin e Prishtinës dhe Regjionet e tjera të vendit 2018TM1 - 2026TM2",
-"perditesuar": "2026-09-03T12:47:38"
+"titulli": "IÇPB për Kosovë (2018 = 100), vlerat e indeksit, ndryshimi vjetor dhe ndryshimi mesatar vjetor në %, sipas tremujorit për Regjionin e Prishtinës dhe Regjionet e tjera të vendit 2018TM1 - 2026TM3",
+"perditesuar": "2026-12-15T09:10:05"
 },
 {
 "rruga": "Prices/Indeksi i Çmimeve të Pronës Banesore/Peshat.px",
 "id": "Peshat.px",
 "titulli": "Peshat sipas çmimit sipas shtresës dhe vitit, 2018 - 2025",
-"perditesuar": "2026-09-03T12:46:54"
+"perditesuar": "2026-12-15T09:10:09"
 },
 {
 "rruga": "Prices/Construction Cost Index/CCI01.px",
 "id": "CCI01.px",
-"titulli": "Indeksi i kostos të ndërtimit për ndërtesat shumëkatëshe, 2013TM1 - 2026TM2",
-"perditesuar": "2026-08-31T10:41:45"
+"titulli": "Indeksi i kostos të ndërtimit për ndërtesat shumëkatëshe, 2013TM1 - 2026TM3",
+"perditesuar": "2026-12-15T13:36:33"
 },
 {
 "rruga": "Prices/Construction Cost Index/CCI02.px",
 "id": "CCI02.px",
-"titulli": "Ndryshimet e Indeksit të Kostos të Ndërtimit, 2013TM1 - 2026TM2",
-"perditesuar": "2026-08-31T10:41:37"
+"titulli": "Ndryshimet e Indeksit të Kostos të Ndërtimit, 2013TM1 - 2026TM3",
+"perditesuar": "2026-12-15T13:38:03"
 },
 {
 "rruga": "Prices/Construction Cost Index/CCI03.px",
 "id": "CCI03.px",
 "titulli": "Peshat, ndryshimet sipas kategorive të kostove, 2017",
-"perditesuar": "2026-08-31T10:41:54"
+"perditesuar": "2026-12-15T13:38:11"
 },
 {
 "rruga": "Prices/Construction Cost Index/CCI04.px",
 "id": "CCI04.px",
 "titulli": "Peshat, ndryshimet tremujore dhe vjetore sipas kategorive të Kostove, 2018",
-"perditesuar": "2026-08-31T10:42:02"
+"perditesuar": "2026-12-15T13:38:22"
 },
 {
 "rruga": "Justice/Jurisprudenca për Persona Madhorë/law01.px",
@@ -2054,8 +2054,8 @@
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab01.px",
 "id": "tab01.px",
-"titulli": "Vdekjet sipas gjinisë, 2017 - 2022",
-"perditesuar": "2026-01-19T10:36:18"
+"titulli": "Vdekjet sipas gjinisë, 2017 - 2023",
+"perditesuar": "2026-12-11T12:17:01"
 },
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab018.px",
@@ -2066,20 +2066,20 @@
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab02.px",
 "id": "tab02.px",
-"titulli": "Vdekjeve e koduara dhe të pakoduara, 2018 - 2022",
-"perditesuar": "2026-01-19T10:44:55"
+"titulli": "Vdekjeve e koduara dhe të pakoduara, 2018 - 2023",
+"perditesuar": "2026-12-11T12:20:02"
 },
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab03.px",
 "id": "tab03.px",
-"titulli": "Vdekjet në Kosovë, sipas klasifikimit të grupeve të sëmundjeve dhe pjesëmarrjes për 100,000 banorë, 2018 - 2022",
-"perditesuar": "2026-01-19T14:28:33"
+"titulli": "Vdekjet në Kosovë, sipas klasifikimit të grupeve të sëmundjeve dhe pjesëmarrjes për 100,000 banorë, 2018 - 2023",
+"perditesuar": "2026-12-11T12:26:59"
 },
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab04dhe05.px",
 "id": "tab04dhe05.px",
-"titulli": "Meshkujt dhe femrat të vdekur, sipas klasifikimit të grupeve të sëmundjeve dhe pjesëmarrja në 100.000 meshkuj dhe femra, viti 2018 - 2021",
-"perditesuar": "2024-01-12T09:52:00"
+"titulli": "Meshkujt dhe femrat të vdekur, sipas klasifikimit të grupeve të sëmundjeve dhe pjesëmarrja në 100.000 meshkuj dhe femra, viti 2018 - 2023",
+"perditesuar": "2026-12-11T12:41:52"
 },
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab06.px",
@@ -2336,50 +2336,50 @@
 {
 "rruga": "Statistical business register/Monthly indicators/tab01m.px",
 "id": "tab01m.px",
-"titulli": "Numri i ndërmarrjeve të reja dhe të regjistruara sipas muajve, sipas seksioneve të aktiviteteve ekonomike, 2024M01 - 2026M09",
-"perditesuar": "2026-11-02T11:01:30"
+"titulli": "Numri i ndërmarrjeve të reja dhe të regjistruara sipas muajve, sipas seksioneve të aktiviteteve ekonomike, 2024M01 - 2026M10",
+"perditesuar": "2026-12-15T11:33:48"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab02m.px",
 "id": "tab02m.px",
-"titulli": "Numri i ndërmarrjeve të regjistruara sipas seksioneve të aktiviteteve ekonomike, tipit dhe kategorisë së numrit të punësuarve, 2024M01 - 2026M09",
-"perditesuar": "2026-11-02T11:01:37"
+"titulli": "Numri i ndërmarrjeve të regjistruara sipas seksioneve të aktiviteteve ekonomike, tipit dhe kategorisë së numrit të punësuarve, 2024M01 - 2026M10",
+"perditesuar": "2026-12-15T11:33:54"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab03m.px",
 "id": "tab03m.px",
-"titulli": "Struktura e ndërmarrjeve sipas gjinisë së pronarëve, 2024M01 -  2026M09",
-"perditesuar": "2026-11-02T11:01:54"
+"titulli": "Struktura e ndërmarrjeve sipas gjinisë së pronarëve, 2024M01 -  2026M10",
+"perditesuar": "2026-12-15T11:34:12"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab04m.px",
 "id": "tab04m.px",
-"titulli": "Struktura e ndërmarrjeve sipas gjinisë së pronarëve përqindje (%), 2024M01 -  2026M09",
-"perditesuar": "2026-11-02T11:02:07"
+"titulli": "Struktura e ndërmarrjeve sipas gjinisë së pronarëve përqindje (%), 2024M01 -  2026M10",
+"perditesuar": "2026-12-15T11:34:27"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab05m.px",
 "id": "tab05m.px",
-"titulli": "Numri i ndërmarrjeve sipas madhësisë përqindje (%), 2024M01 - 2026M09",
-"perditesuar": "2026-11-02T11:02:29"
+"titulli": "Numri i ndërmarrjeve sipas madhësisë përqindje (%), 2024M01 - 2026M10",
+"perditesuar": "2026-12-15T11:34:40"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab06m.px",
 "id": "tab06m.px",
-"titulli": "Numri i ndërmarrjeve të regjistruara sipas regjioneve dhe seksioneve të aktiviteteve ekonomike, 2024M01 - 2026M09",
-"perditesuar": "2026-11-02T11:02:44"
+"titulli": "Numri i ndërmarrjeve të regjistruara sipas regjioneve dhe seksioneve të aktiviteteve ekonomike, 2024M01 - 2026M10",
+"perditesuar": "2026-12-15T11:34:52"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab07m.px",
 "id": "tab07m.px",
-"titulli": "Numri i ndërmarrjeve të regjistruara sipas seksioneve të aktiviteteve ekonomike dhe formës legale të organizimit, 2024M01 - 2026M09",
-"perditesuar": "2026-11-02T11:04:15"
+"titulli": "Numri i ndërmarrjeve të regjistruara sipas seksioneve të aktiviteteve ekonomike dhe formës legale të organizimit, 2024M01 - 2026M10",
+"perditesuar": "2026-12-15T11:35:05"
 },
 {
 "rruga": "Statistical business register/Monthly indicators/tab08m.px",
 "id": "tab08m.px",
-"titulli": "Numri i ndërmarrjeve të shuara sipas regjioneve dhe seksioneve të aktiviteteve ekonomike, 2024M01 - 2026M09",
-"perditesuar": "2026-11-02T11:04:55"
+"titulli": "Numri i ndërmarrjeve të shuara sipas regjioneve dhe seksioneve të aktiviteteve ekonomike, 2024M01 - 2026M10",
+"perditesuar": "2026-12-15T11:35:17"
 },
 {
 "rruga": "Census population/Agriculture/agri01.px",

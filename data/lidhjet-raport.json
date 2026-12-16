@@ -1,6 +1,6 @@
 {
- "data": "2026-12-14",
- "kontrolluar": 424,
+ "data": "2026-12-16",
+ "kontrolluar": 432,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -58,31 +58,11 @@
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json",
-    "data/burimet.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
@@ -108,44 +88,6 @@
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/programet-partive.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
    "url": "https://pdk.info/library-content/pdk-programi-2026",
    "kodi": 404,
    "ku": [
@@ -163,6 +105,13 @@
   {
    "url": "https://olympics.com",
    "kodi": "TimeoutError",
+   "ku": [
+    "data/renditjet-per-verifikim.json"
+   ]
+  },
+  {
+   "url": "https://internationalbudget.org",
+   "kodi": 520,
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
@@ -189,6 +138,14 @@
     "data/qellimet/mashti.json",
     "data/skzh-treguesit-2030.json",
     "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20vjetor%20i%20gjendjes%20se%20mjedisit%202024%20al.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
@@ -262,9 +219,35 @@
    ]
   },
   {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/ENG%20Raporti%20per%20gjendjen%20e%20mbeturinave%20ne%20Kosove%202023-2024.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/mmphi.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://www.kas.de/en/web/kosovo/single-title/-/content/parliamentary-oversight-of-security-sector-amid-external-threats-in-kosovo",
    "kodi": 403,
    "ku": [
+    "data/qellimet/mm.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.nato-pa.int/news/improved-security-opens-door-political-progress-kosovo",
+   "kodi": 403,
+   "ku": [
+    "data/qellimet/mm.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
     "data/qellimet/mm.json",
     "site/index.html"
    ]
@@ -310,6 +293,15 @@
    ]
   },
   {
+   "url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/auditimi-2026-11.json",
+    "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://www.oecd.org/en/publications/economic-convergence-scoreboard-for-the-western-balkans-2026_0d625fbe-en.html",
    "kodi": 403,
    "ku": [
@@ -332,10 +324,51 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx",
    "kodi": 403,
    "ku": [
     "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
+   "kodi": 403,
+   "ku": [
     "site/index.html"
    ]
   },
@@ -347,6 +380,44 @@
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
     "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
    ]
   },
   {
