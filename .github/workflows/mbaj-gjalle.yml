@@ -1,0 +1,20 @@
+name: Mbaj bazën e të dhënave aktive
+# Supabase pauzon projektet falas pas 7 ditësh me pak aktivitet. Ky workflow bën një kërkesë leximi çdo ditë.
+# Nuk dështon kurrë: nëse kërkesa nuk kalon, shënon vetëm një njoftim (notice), jo gabim.
+on:
+  schedule: [{cron: "17 6 * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: read}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kërkesë leximi te Supabase
+        run: |
+          URL=$(grep -o 'url: "[^"]*"' site/cloud-config.js | head -1 | cut -d'"' -f2)
+          KEY=$(grep -o 'key: "[^"]*"' site/cloud-config.js | head -1 | cut -d'"' -f2)
+          code=$(curl -s -o /tmp/r.json -w "%{http_code}" --max-time 30 "$URL/rest/v1/dokumentet?select=url&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" || echo "000")
+          echo "Kodi i përgjigjes: $code"
+          if [ "$code" = "200" ]; then echo "::notice::Supabase u përgjigj (aktiv)."; else echo "::notice::Supabase nuk dha 200 (kodi $code). Kontrollo projektin te dashboard-i."; fi
+          exit 0
