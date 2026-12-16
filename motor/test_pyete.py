@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Test regresioni për «Pyete Kosovën»: pyetje me komunë + temë.
+Rregulli: kur pyetja ka temë (p.sh. «autostrada e Gjilanit»), përgjigjja nuk guxon të jetë karta e përgjithshme e komunës
+ose një listë aktivitetesh pa lidhje me temën. Ekzekuto para çdo commit-i që prek chat-in: python3 motor/test_pyete.py"""
+import re, sys, pathlib
+from playwright.sync_api import sync_playwright
+R = pathlib.Path(__file__).resolve().parent.parent
+TEMAT = ["autostrada", "shkolla", "ujësjellësi", "spitali", "rruga", "mbeturinat", "stadiumi", "parku"]
+JS = """q => new Promise(r => { var i = document.getElementById('asin'), n = document.getElementById('asmsgs');
+  var c = n.children.length; i.value = q; var f = i.form;
+  if (f) f.dispatchEvent(new Event('submit', {cancelable: true})); else i.dispatchEvent(new KeyboardEvent('keydown', {key: 'Enter', bubbles: true}));
+  var t = 0, iv = setInterval(function () { t++; if (n.children.length > c + 1 && t > 2 || t > 40) { clearInterval(iv); r(n.lastElementChild ? n.lastElementChild.innerText : ''); } }, 50); })"""
+def main():
+    gabime = []; n = 0
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={"width": 412, "height": 900}); err = []
+        pg.on("pageerror", lambda e: err.append(str(e)))
+        import os; pg.goto("file://" + os.environ.get("PYETE_FAQJA", str(R / "site" / "index.html"))); pg.wait_for_timeout(1500)
+        koms = pg.evaluate("Object.keys(window.MAPLL || {})") or []
+        if not koms: print("GABIM: s'u gjetën komunat (MAPLL)"); return 1
+        bare = {}
+        for t in TEMAT:
+            a0 = pg.evaluate(JS, t)
+            m = re.search(r"•\s*([^\n]{12,60})", a0)
+            bare[t] = m.group(1).strip()[:30] if (m and not a0.startswith("Nuk kam të dhëna")) else None
+        for k in koms:
+            for t in TEMAT:
+                q = f"{t.capitalize()} e {k}"; n += 1
+                a = pg.evaluate(JS, q)
+                if bare[t] and bare[t] not in a and not re.search(r"kemi \d+ aktivitet[e]? për këtë temë", a):
+                    gabime.append((q, "tema ka të dhëna kombëtare por përgjigja i humbi (u kthye vetëm komuna)"))
+                if re.search(r"kemi \d+ aktivitet[e]?:", a) and "për këtë temë" not in a and "kombëtare" not in a:
+                    gabime.append((q, "karta e komunës pa lidhje me temën"))
+                if not a.strip(): gabime.append((q, "përgjigje bosh"))
+            a = pg.evaluate(JS, k)
+            if k.lower()[:5] not in a.lower(): gabime.append((k, "pyetja vetëm me emrin nuk e hap komunën"))
+        if err: gabime.append(("JS", "; ".join(err[:3])))
+        b.close()
+    for g in gabime[:40]: print("GABIM:", *g)
+    print(f"{n} pyetje komunë+temë; {len(gabime)} gabime"); return 1 if gabime else 0
+sys.exit(main())

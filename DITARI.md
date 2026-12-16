@@ -127,3 +127,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 ### 16.12 (pasdite) — «Pyete Kosovën»: komuna + temë
 - Gabim i raportuar nga pronari: «Autostrada e Gjilanit» ktheu kartën e Gjilanit pa marrë parasysh temën. Rregulluar: kur komuna nuk ka aktivitet për temën, përgjigjja e thotë këtë dhe tregon planet kombëtare për temën, të shënuara «nuk është specifike për komunën». Testuar me 5 pyetje (Gjilan; Shkollat në Gjilan; autostrada; Rruga në Lipjan).
 - Mbetet: autostrada Prishtinë–Gjilan–Konçul nuk ka aktivitet në të dhënat tona; kontrollo MMPHI/PKZH dhe projektbuxhetin për të.
+- Pronari: gabimi i njëjtë kishte ndodhur edhe më parë. Shtuar `motor/test_pyete.py` (304 pyetje komunë+temë; kap gabimin në versionin e vjetër me dhjetëra raste, 0 gabime tani) dhe rregulli në CLAUDE.md. Rregull: çdo gabim i chat-it bëhet test para rregullimit.
