@@ -3010,14 +3010,98 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves-eccfaa3d.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves-eccfaa3d.txt",
+   "bajte": 1901827,
+   "sha256": "b838f918528cf69ae656d6e98d47fd43ba7b5c5de7e05f04a9d039380d171baa",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 17-të të Qeverisë (08.12.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1-2a967122.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1-2a967122.txt",
+   "bajte": 10237334,
+   "sha256": "494382f5c239ed7db24049189d41764ae3e6cdd65424d3d331b92955cf86f896",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 18-të të Qeverisë (09.12.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves-13d73954.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves-13d73954.txt",
+   "bajte": 597642,
+   "sha256": "29bd8cb96463b03d1ed95c1786fba3aa01ad590fc3ee3764e7cbd847c8fff848",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 19-të të Qeverisë (11.12.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves-aa286b42.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves-aa286b42.txt",
+   "bajte": 1112730,
+   "sha256": "5d6b4b6ff7ffad036f1952bb6c43c918a4aed513cd10f5db8bbab93a1646da6e",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimi i mbledhjes së 20-të të Qeverisë (12.12.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves-1343a06d.pdf",
+   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves-1343a06d.txt",
+   "bajte": 3456811,
+   "sha256": "7436bd2b5121c95cc3e7e33f851c35d6353ebe19682bded3831feaada7814278",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Vendimet e mbledhjes së 21-të të Qeverisë (14.12.2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projektligji-per-PPP-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Projektligji-per-PPP-2026-e986eb43.pdf",
+   "teksti": "kryeministri.rks-gov.net/Projektligji-per-PPP-2026-e986eb43.txt",
+   "bajte": 661862,
+   "sha256": "63e9640a7156a84083858b2317ddfe2240ed87052180c88dfc71607b43223b3f",
+   "arkivuar": "2026-12-16",
+   "kontrolluar": "2026-12-16",
+   "grupi": "Mbledhjet e Qeverisë 2026",
+   "titulli": "Projektligji për Partneritet Publiko-Privat (2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-16",
  "permbledhje": {
-  "ruajtur": 212,
+  "ruajtur": 218,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 208
+  "total_urla": 214
  }
 }
