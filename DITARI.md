@@ -99,3 +99,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Ministritë e ndara (Financa/Punë, Mjedis/Infrastrukturë, Kulturë/Sport) shfaqin aktivitetet e paraardhëses me shënim se ndarja nuk është publikuar. Digjitalizimi (ministri e re) mbetet pa aktivitete.
 - 24 aktivitete pa institucion dhe 1 me kod «MMPH» nuk shfaqen. sw v148.
 - Mbetet: lista e projektligjeve të secilës ministri (tituj, tremujori) nga Programi i Projektligjeve 2026–2028; kur të publikohet Programi 2026–2030, zëvendësohet.
+
+## 16.12.2026 — projektligjet sipas ministrive
+- Krijuar `motor/nxirr_projektligjet.py` → `data/projektligjet-2026-2028.json` (174 projektligje, numra 1–174 pa boshllëk, nga Programi i Projektligjeve 2026–2028 i arkivuar); injektuar me SPEC «PRL».
+- DEFEKT i vjetër i gjetur: numrat e projektligjeve sipas ministrive në faqe ishin të pasaktë (Punët e Jashtme 10 → saktë 4; Drejtësia 11 → 23; Financa/Punë/Digjitalizim/Ekonomi pa numër). Zëvendësuar me të dhënat nga dokumenti; shfaqen titujt dhe afatet.
+- Tre projektligje (n. 10, 39, 45) kanë kolonë shënimi të përzier në tekst; titujt janë vendosur dorazi nga kolona e parë, statusi «Miratuar nga Qeveria më 12.02.2026». Të rikontrollohen vizualisht kundrejt PDF-së (f. 3, 6, 8).
+- Zhvillimi Rajonal dhe Komunitete nuk kanë seksion në Program. sw v150.
