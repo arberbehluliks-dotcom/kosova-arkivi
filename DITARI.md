@@ -124,10 +124,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Moduli i ri `bes` («Sa u besojnë qytetarët institucioneve?», karta te «Kosova dhe bota»), të dhënat te data/besimi-2026.json (vlerat e deklaruara në tekst; jo shuma të llogaritura, sepse rrumbullakimi jep ±1).
 - Mbetet: lexo raportin e mbrojtjes (QKSS, plani dhjetëvjeçar i FSK-së; pa përqindje zbatimi); pyet pronarin për emailin e kontaktit.
 
-## 16.12.2026 — Rregullat kundër «lojës me numra» (Goodhart)
-- Pronari miratoi qasjen: matja të mbetet e ndershme edhe kur institucionet e dinë se vlerësohen.
-- U shtua karta «Në letër apo në terren?» në pjesën e Qeverisë (pas numrit kryesor): 📄 ligje/strategji/takime 5 nga 11 të realizuara (45%); 🏗️ ndërtime/shërbime/para te qytetari 5 nga 31 (16%); 💶 sipas parasë €38,8 mln nga €1,12 miliardë (3%); 🔎 10 vlerësime me 2+ burime, 32 me një burim. Bazë: vetëm 42 aktivitetet me dëshmi (pa «Pa të dhëna» dhe «Ka auditim»).
-- Në kartat e PKZH: etiketat 📄/🏗️ dhe 🔎 N burime / ⚠️ 1 burim (me emrat e burimeve në titull).
-- Të dhënat: data/realizimi-matja.json (klasifikim me dorë nga titulli; burimet e cituara), blloku RZM në index.html përmes motor/ndertimi.py, që tani ndalon nëse një aktivitet i vlerësuar s'ka hyrje këtu.
-- Rishikim i pavarur (agjent që s'e pa punën): klasifikimi u pranua; 4 lista burimesh u korrigjuan (MFPT 4.3.3, MMPHI 3.1.1, MKRS 2.8.3, MKRS 4.2.5: u hoqën burimet që «nuk e përmendin» ose vetëm tituj të palexuar). Numri i vlerësimeve me një burim u rrit nga 29 në 32.
-- Rrezik: numri kryesor (mesatarja e tri matjeve) mbetet i pandryshuar; karta e re tregon se sipas parasë realizimi i verifikuar është shumë më i ulët. Mostra (42) nuk është përfaqësuese e gjithë planit; kjo thuhet në kartë.
+### 16.12 (pasdite) — «Pyete Kosovën»: komuna + temë
+- Gabim i raportuar nga pronari: «Autostrada e Gjilanit» ktheu kartën e Gjilanit pa marrë parasysh temën. Rregulluar: kur komuna nuk ka aktivitet për temën, përgjigjja e thotë këtë dhe tregon planet kombëtare për temën, të shënuara «nuk është specifike për komunën». Testuar me 5 pyetje (Gjilan; Shkollat në Gjilan; autostrada; Rruga në Lipjan).
+- Mbetet: autostrada Prishtinë–Gjilan–Konçul nuk ka aktivitet në të dhënat tona; kontrollo MMPHI/PKZH dhe projektbuxhetin për të.

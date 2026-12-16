@@ -5909,22 +5909,30 @@ calc();
       var hay = norm(x.t + " " + x.s), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; }); return [x, n];
     }).filter(function (p) { return kn ? (!pst.length || p[1] > 0) : (p[1] >= Math.max(1, Math.ceil(pst.length * 0.6)) && (pst.length <= 2 || p[1] >= 2)); }).sort(function (a, b) { return b[1] - a[1]; }).map(function (p) { return p[0]; });
   }
-  function answer(q) {
+  function answer(q) { return answerCore(q, null); }
+  function answerCore(q, tkOv) {
     lastPk = "";
-    var qn = norm(q), tk = toks(q), out = [], i;
+    var qn = norm(q), tk = tkOv || toks(q), out = [], i;
     if (/plan|premtim/.test(qn) && /realiz|zbatu|zbatim|ecur|ecje|perqind|%|progres|arritur|kryer/.test(qn) && !/komun|kryetar|partia|partit/.test(qn)) {
       var rc = { ok: 0, prog: 0, bad: 0 }, rn = 0;
       Object.keys(RZ).forEach(function (k) { var c = vzCls(RZ[k][0]); if (c !== "no") { rc[c]++; rn++; } });
       var hv = Math.round(vals.reduce(function (x, y) { return x + y; }, 0) / vals.length);
       return "<span class=\"asv\">" + hv + "% e planit 2021–2025 është realizuar</span>Mesatare e tri matjeve:<br>" + COMPONENTS.map(function (c, i) { return "• " + esc(c.name) + ": " + esc(c.detail) + " (" + Math.round(vals[i]) + "%)"; }).join("<br>") + "<br><br>Veç kësaj, nga " + PKZH.length + " aktivitete të planit, " + rn + " janë vlerësuar me dëshmi të pavarura nga platforma: " + rc.ok + " të realizuara, " + rc.prog + " në proces, " + rc.bad + " me vonesë ose mangësi. Për " + (PKZH.length - rn) + " nuk ka ende dëshmi.<span class='assrc'>Burimet: Lëvizja FOL, Komisioni Evropian dhe dokumentet zyrtare të Qeverisë. Plani 2026–2030 ende nuk është publikuar.</span>" + go("Shih ku qëndron plani", 'data-gom="plan"');
     }
-    var kn = komFind(qn);
+    var kn = tkOv ? null : komFind(qn);
     if (kn) {
       var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
       var ln = k ? (komPct(k) === null ? "nuk raportoi për vlerësimin e performancës" : "performanca 2024: " + k[1] + " nga 98 pikë") + " · transparenca buxhetore: " + k[2] + " nga 100" : "";
       var kq = tk.filter(function (t) { return norm(kn).indexOf(t.slice(0, 5)) < 0 && t !== "komuna" && t !== "komunes" && t !== "komuni"; }), kh = kpvFind(kn, kq), kb;
       if (kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës dhe buxhetin e komunës 2026 kemi " + kh.length + (kh.length === 1 ? " aktivitet" : " aktivitete") + (kq.length ? " për këtë temë" : "") + ":</b><br>" + kh.slice(0, 4).map(kpvItem).join("<br><br>") + "<br>";
-      else kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + (kq.length && kpvFind(kn, []).length ? "Në planin e komunës nuk gjetëm aktivitet për këtë temë." : "Për këtë komunë nuk kemi ende aktivitete të lexuara nga plani i punës.") + "<br>";
+      else if (kq.length) {
+        var gen = answerCore(q, kq);
+        if (gen.indexOf("Nuk kam të dhëna") !== 0) {
+          lastPk = "";
+          return "<b>" + esc(kn) + "</b><br>Në planin e punës të komunës nuk gjetëm aktivitet për këtë temë. Më poshtë është ajo që kemi në planet kombëtare për temën (nuk është specifike për " + esc(kn) + "):<br><br>" + gen + "<br>" + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
+        }
+      }
+      if (!kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + (kq.length && kpvFind(kn, []).length ? "Në planin e komunës nuk gjetëm aktivitet për këtë temë." : "Për këtë komunë nuk kemi ende aktivitete të lexuara nga plani i punës.") + "<br>";
       return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) gjenden në panelin e saj.' + kb + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
     }
     if (/komun/.test(qn) && !tk.some(function (t) { return t.length > 5 && !/komun/.test(t); })) {

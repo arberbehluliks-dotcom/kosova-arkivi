@@ -2554,5 +2554,11 @@
   "kind": "shtim",
   "target": "Besimi në institucione",
   "summary": "Moduli i ri «Sa u besojnë qytetarët institucioneve?» nga Barometri Kosovar i Sigurisë 2026 (QKSS/FES, anketë 24.09–02.10.2026, ±3 pikë). Shifrat u kontrolluan në PDF-në e arkivuar."
+ },
+ {
+  "ts": "2026-12-16",
+  "kind": "korrigjim",
+  "target": "Pyete Kosovën",
+  "summary": "Pyetja me komunë dhe temë (p.sh. «Autostrada e Gjilanit») kthente vetëm kartën e komunës. Tani, kur plani i komunës nuk ka aktivitet për temën, tregohet qartë kjo dhe pastaj ajo që kemi në planet kombëtare, e shënuar si jo specifike për komunën."
  }
 ]
