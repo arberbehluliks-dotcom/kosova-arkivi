@@ -7,7 +7,6 @@
   "md",
   "mint",
   "msh",
-  "mm",
   "mzhr",
   "mkk",
   "me",
@@ -53,6 +52,7 @@
   "mashti",
   "mfpt",
   "mpb",
+  "mm",
   "mmphi",
   "k-zubinpotok"
  ],
@@ -89,6 +89,17 @@
    "html /lajmet-2/: 404",
    "html /news/: 500",
    "html /: pa lajme me datë [371572 bajt, 0 lidhje /news/, 4 data;  <!DOCTYPE html> <html lang=\"en\"> <head> <!-- Global site tag (gtag.js) - Google Analytics --> <script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-32939074-20\"></s]"
+  ],
+  "mm": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë [144811 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
+   "html /lajmet-2/: 404",
+   "html /news/: URLError",
+   "html /: pa lajme me datë [231812 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://mod.rks-gov.net/news/ministri-merr-pjese-ne-ceremonine-e-shenimit-te-114-vjetorit-te-krijimit-te-forcave-te-armatosura-te-shqiperise/\"> <picture loading=\"lazy\" decoding=\"async\" class=\"attachment-full size-full wp-image-206958\"> <source type=\"image/avif\" data-lazy-srcs]"
   ],
   "mmphi": [
    "/feed/: 404",
