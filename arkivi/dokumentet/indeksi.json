@@ -1011,7 +1011,7 @@
   },
   "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf": {
    "statusi": "dështuar",
-   "gabimi": "HTTP 404",
+   "gabimi": "ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne",
    "provuar": "2026-12-17",
    "grupi": "dokumentet-seed",
    "titulli": ""
@@ -3503,84 +3503,84 @@
   },
   "https://shterpce.rks-gov.net/wp-content/uploads/2025/10/Izvestaj-javnog-razmatranja-za-ORP.srb_.-14.10.2025.-STEFAN.FINAL_.DORADA.Oktombar.docx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='shterpce.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/10/I",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='shterpce.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/10/I",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "Shtërpcë, Raport i shqyrtimit publik për ORP (14.10.2025)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2025/10/Izvestaj-opstinskog-ucinka-za-2024-godinu.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/10/Izves",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/10/Izves",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti i performancës komunale 2024 (serbisht)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2026/06/serb-RAPORTI-PER-VLERESIMIN-E-TRANSPARENCES-KOMUNALE-S-per-vitin-2025-m.docx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/06/serb-",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/06/serb-",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti për vlerësimin e transparencës komunale 2025 (serbisht)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2026/03/Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/03/Izves",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/03/Izves",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti për përmbushjen e obligimeve të komunave nga Agjenda Evropiane, tremujori 1 2026 (serbisht)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2026/03/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/03/2.-Iz",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/03/2.-Iz",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti për përmbushjen e obligimeve të komunave nga Agjenda Evropiane (2), 2026 (serbisht)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2026/04/Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/04/Izves",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/04/Izves",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti për përmbushjen e obligimeve të komunave nga Agjenda Evropiane, prill 2026 (serbisht)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2025/09/Raporti-i-punes-se-Ministrise-se-Administrimit-te-Pushtetit-Lokal-Janar-Qershor-2025-srb.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/09/Rapor",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/09/Rapor",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti i punës janar–qershor 2025 (serbisht)"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-SRB.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/04/RAPOR",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/04/RAPOR",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Raporti për funksionimin e komunave të Republikës së Kosovës (serbisht), 2026"
   },
   "https://mapl.rks-gov.net/wp-content/uploads/2024/07/Opstina-Strpce.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2024/07/Opsti",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='mapl.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2024/07/Opsti",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "MAPL, Komuna e Shtërpcës (profil)"
   },
   "https://zubinpotok.rks-gov.net/wp-content/uploads/2025/07/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='zubinpotok.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/07",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='zubinpotok.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2025/07",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "Zubin Potok, Draft Statuti i Komunës (anglisht)"
   },
   "https://novoberde.rks-gov.net/wp-content/uploads/2018/03/PROCESVERBAL-I-K.K-12.01.2018.doc": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='novoberde.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2018/03/",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='novoberde.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2018/03/",
    "provuar": "2026-12-17",
    "grupi": "Komunat",
    "titulli": "Novobërdë, Procesverbal i Kuvendit 12.01.2018"
   },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2021/07/100DITE_Kthese-drejt-Zhvillimit.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='kryeministri.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2021/",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='kryeministri.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2021/",
    "provuar": "2026-12-17",
    "grupi": "lidhjet-raport",
    "titulli": ""
