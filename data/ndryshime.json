@@ -2130,14 +2130,5 @@
   }
  ],
  "dokumente_te_reja": [],
- "gabime": [
-  {
-   "burimi": "kryeministri-vendime",
-   "gabim": "HTTPSConnectionPool(host='kryeministri.rks-gov.net', port=443): Max retries exceeded with url: /dokumente/ (Caused by NewConnectionError(\"HTTPSConnection(host='kryeministri.rks-gov.net', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-  },
-  {
-   "burimi": "vendimet-13",
-   "gabim": "HTTPSConnectionPool(host='kryeministri.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-13-te-te-Qeverise-se-Republikes-se-Kosoves1.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='kryeministri.rks-gov.net', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-  }
- ]
+ "gabime": []
 }
