@@ -3689,6 +3689,20 @@
    "tekst_i_lexueshem": true,
    "versione": []
   },
+  "https://zka-rks.org/cms/ReportFiles/2026_eb32250e-b3be-43f5-aad8-d361827e48ae.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2026_eb32250e-b3be-43f5-aad8-d361827e48ae-174d7f38.pdf",
+   "teksti": "zka-rks.org/2026_eb32250e-b3be-43f5-aad8-d361827e48ae-174d7f38.txt",
+   "bajte": 2756733,
+   "sha256": "b46eb2a781f9920a7b7895585d051ab91f7ec4e9b8e8b054ab48f081b4f8394d",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
+   "grupi": "zka",
+   "titulli": "ZKA, Raporti i auditimit të pasqyrave financiare të MKRS për vitin 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
   "https://arberbehluliks-dotcom.github.io/kosova-arkivi/arkivi/dokumentet/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf": {
    "statusi": "ruajtur",
    "skedari": "arberbehluliks-dotcom.github.io/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6-7bde1b34.pdf",
@@ -3706,10 +3720,10 @@
  },
  "azhurnuar": "2026-12-17",
  "permbledhje": {
-  "ruajtur": 261,
+  "ruajtur": 262,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 256
+  "total_urla": 257
  }
 }
