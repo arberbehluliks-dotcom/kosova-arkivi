@@ -156,3 +156,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - `.github/workflows/kontrolli-live.yml`: çdo të hënë kontrollon faqen live (hapet, noindex, sw.js, cloud-config, privatësia, manifesti, Supabase) dhe shkruan `data/kontrolli-live.md`; nuk dështon kurrë.
 - `.github/workflows/kopja-rezerve.yml`: çdo të diel `git push --mirror` te një depo e dytë jashtë GitHub-it. **Presin pronarin:** të hapë llogari falas në GitLab/Codeberg, të krijojë depon e zbrazët `kosova-arkivi-kopje` dhe të shtojë sekretin `BACKUP_GIT_URL` (Settings → Secrets → Actions). Pa të, workflow-ja vetëm njofton.
 - Kopja e Supabase (llogaritë/emailet) nuk shkon kurrë në depo; plani Pro mbetet zgjidhja për kopje të bazës.
+
+## 2026-12-17 — Rregulli i hulumtimit të thellë; vendimet e 9 mbledhjeve të lexuara
+- Rregull i pronarit (CLAUDE.md): për çdo temë kontrollohet çdo faqe deri në dokumentin e fundit, çdo PDF lexohet plotësisht dhe të dhënat nxirren.
+- Arkivuar dhe lexuar mbledhjet 277, 280 (2025), 285 (janar), 2 (20.02.2026), 24 (19.06), 25 (24.06), 26 (30.06), 27 (10.07.2026). Regjistri: `data/vendimet-qeverise-2026.md` (70+ vendime; rreshtat «tekst i palexueshëm» duhen lexuar nga PDF: 04/24, 02/26, 09/280, 14/280, 11/02).
+- Gjetje: 03/02 (20.02.2026) Programi i Projektligjeve 2026–2028 (përputhet me të dhënat tona); 16/25 €3 mln për Masën 4.5 «Mbështetja e Mërgatës» (Pako e Ringjalljes Ekonomike); 12/280 €2.297 mln për masat 3.6, 4.5, 3.8; shpronësime rrugësh (R112, R118, Sanimi i rrëshqitjes në Hani i Elezit, Kyçja e Vitisë në autostradën «Arbën Xhaferi»); RTK €2.24 mln (27). Në tekstin zyrtar del «Gllogoc»; në platformë shkruhet «Drenas».
+- Mbetet: PDF-ja e mbledhjes së 22-të (nuk gjendet); mbledhjet e vjetra 1–6, 8–18, 20–23, 28–32 dhe të reja 5–8, 10–12; lidhja e vendimeve me veprimtaritë e PKZH (Ringjallja Ekonomike) dhe projektligjet.
