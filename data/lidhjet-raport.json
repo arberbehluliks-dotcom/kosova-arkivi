@@ -1,12 +1,13 @@
 {
  "data": "2026-12-17",
- "kontrolluar": 476,
+ "kontrolluar": 481,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
    "ku": [
+    "data/lidhjet-verifikuara.json",
     "site/index.html"
    ]
   },
@@ -14,13 +15,7 @@
    "url": "https://internationalbudget.org/open-budget-survey/country-results/2025/kosovo",
    "kodi": 500,
    "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://kryeministri.rks-gov.net/?p=260084",
-   "kodi": 404,
-   "ku": [
+    "data/lidhjet-verifikuara.json",
     "site/index.html"
    ]
   },
@@ -36,15 +31,17 @@
    "url": "https://epi.yale.edu/node/51146",
    "kodi": 404,
    "ku": [
+    "data/lidhjet-verifikuara.json",
     "data/renditjet-rajoni.json",
     "site/index.html"
    ]
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
+    "data/lidhjet-verifikuara.json",
     "data/sources.json",
     "site/index.html"
    ]
@@ -53,7 +50,16 @@
    "url": "https://pdk.info/library-content/pdk-programi-2026",
    "kodi": 404,
    "ku": [
-    "data/dokumentet-burimore.json"
+    "data/dokumentet-burimore.json",
+    "data/lidhjet-verifikuara.json"
+   ]
+  },
+  {
+   "url": "https://internationalbudget.org",
+   "kodi": 520,
+   "ku": [
+    "data/lidhjet-verifikuara.json",
+    "data/renditjet-per-verifikim.json"
    ]
   },
   {
@@ -66,13 +72,6 @@
   {
    "url": "https://olympics.com",
    "kodi": "TimeoutError",
-   "ku": [
-    "data/renditjet-per-verifikim.json"
-   ]
-  },
-  {
-   "url": "https://internationalbudget.org",
-   "kodi": 520,
    "ku": [
     "data/renditjet-per-verifikim.json"
    ]
@@ -306,17 +305,28 @@
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
    "kodi": 429,
    "ku": [
-    "data/arkivi-shtese.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/programet-partive.json"
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
    ]
   },
   {
    "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
    "kodi": 429,
    "ku": [
     "data/arkivi-shtese.json"
