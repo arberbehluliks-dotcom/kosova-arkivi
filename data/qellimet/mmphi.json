@@ -55,8 +55,14 @@
   {
    "qellimi": "Rrjet infrastrukturor cilësor, i sigurt dhe me kyçje ndërkombëtare",
    "status": "prog",
-   "permbledhje": "Pjesërisht: ndërtimi vazhdon, por Autostrada e Paqes nuk ka nisur, hekurudha 10 ecën ngadalë dhe ZKA gjeti vonesa dhe ekzekutim vetëm 63% të kapitaleve të ministrisë (2023).",
+   "permbledhje": "Pjesërisht: ndërtimi vazhdon, por Autostrada e Paqes nuk ka nisur, hekurudha 10 ecën ngadalë dhe ZKA gjeti vonesa; ministria realizoi 74% të investimeve kapitale në 2025 (63% në 2023) dhe nuk zbatoi plotësisht asnjë nga 13 rekomandimet e vitit 2024.",
    "prova": [
+    {
+     "burimi": "ZKA, Raporti i auditimit të MMPHI-së për vitin 2025 (qershor 2026)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar. Investimet kapitale: 179.91 mln € nga 244.35 mln € të buxhetit final (74%), kryesisht rrugë, shpronësime, bashkëfinancime me komunat dhe rregullim lumenjsh; realizimin e ulën prokurimet e zgjatura, ankesat në OSHP dhe vonesat e projekteve. 26 rekomandime (13 të reja, 10 të përsëritura, 3 pjesërisht); nga 13 rekomandimet e 2024: 3 pjesërisht të zbatuara, 10 pa filluar.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06.pdf"
+    },
     {
      "burimi": "KE, Raporti për Kosovën 2026 (kapitujt 14 dhe 21)",
      "lloji": "nderkombetare",

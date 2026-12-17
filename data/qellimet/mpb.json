@@ -80,8 +80,14 @@
   {
    "qellimi": "Forcimi i integritetit institucional",
    "status": "prog",
-   "permbledhje": "Kosova ka ende vetëm progres të kufizuar në luftën kundër korrupsionit, dhe vetë MPB-ja ka gjetje auditimi të përsëritura.",
+   "permbledhje": "Kosova ka ende vetëm progres të kufizuar në luftën kundër korrupsionit, dhe vetë MPB-ja ka gjetje auditimi të përsëritura. Edhe në auditimin e 2025-ës, 7 nga 12 rekomandimet e ZKA-së janë të përsëritura plotësisht ose pjesërisht.",
    "prova": [
+    {
+     "burimi": "ZKA, Raporti i auditimit të pasqyrave financiare vjetore të MPB-së për vitin 2025 (qershor 2026)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar. 10.07 mln € u paguan nga investimet kapitale me vendime gjyqësore, kryesisht për pagat e Policisë, dhe u klasifikuan gabim; detyrimet kontingjente u mbivlerësuan për 2.73 mln €. Investimet kapitale: 39.34 mln € nga 50.13 mln € (78%). 12 rekomandime (5 të reja, 4 të përsëritura, 3 pjesërisht të përsëritura); nga 9 rekomandimet e 2024 u zbatuan 2, 3 pjesërisht, 4 u përsëritën.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013.pdf"
+    },
     {
      "burimi": "Komisioni Evropian, Raporti për Kosovën 2026 (SWD(2026) 692)",
      "lloji": "nderkombetare",

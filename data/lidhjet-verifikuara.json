@@ -1,0 +1,11 @@
+{
+ "pershkrim": "Lidhje që robotët e GitHub-it i shohin si të prishura (404/500), por që u kontrolluan me shfletues. Roja i raporton si «të njohura» deri në datën e skadimit (30 ditë pas kontrollit); pas skadimit dalin sërish si probleme derisa të rikontrollohen. Statusi «hequr» do të thotë që faqja nuk ekziston më te burimi dhe lidhja ruhet vetëm si dëshmi historike, e shënuar në tekst.",
+ "lidhjet": [
+  {"url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income", "statusi": "punon", "shenim": "500 vetëm për robotin; hapet me shfletues (rishikuar nga PwC 07.08.2026)", "kontrolluar": "2026-12-17"},
+  {"url": "https://internationalbudget.org/open-budget-survey/country-results/2025/kosovo", "statusi": "punon", "shenim": "500 vetëm për robotin; hapet me shfletues (transparenca 57, pjesëmarrja 32, mbikëqyrja 61)", "kontrolluar": "2026-12-17"},
+  {"url": "https://internationalbudget.org", "statusi": "punon", "shenim": "520 vetëm për robotin (Cloudflare)", "kontrolluar": "2026-12-17"},
+  {"url": "https://epi.yale.edu/node/51146", "statusi": "punon", "shenim": "404 vetëm për robotin; faqja EPI 2026 për Evropën Lindore hapet", "kontrolluar": "2026-12-17"},
+  {"url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/", "statusi": "hequr", "shenim": "Faqja u hoq nga VV (404, nuk gjendet as me kërkim në faqe); ruhet si dëshmi historike, e shënuar në titull", "kontrolluar": "2026-12-17"},
+  {"url": "https://pdk.info/library-content/pdk-programi-2026", "statusi": "hequr", "shenim": "404; menyja e PDK-së lidh vetëm Programin Elektoral 2025 (i arkivuar)", "kontrolluar": "2026-12-17"}
+ ]
+}

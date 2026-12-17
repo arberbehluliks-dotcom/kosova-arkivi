@@ -55,8 +55,14 @@
   {
    "qellimi": "Menaxhim efektiv i sistemit të arsimit në të gjitha nivelet, i bazuar në mekanizma funksionalë",
    "status": "prog",
-   "permbledhje": "Auditimi dhe KE tregojnë mangësi: investimet kapitale u realizuan 63%, sistemi i të dhënave (EMIS) është i vjetër dhe strategjia e re e arsimit nuk është miratuar.",
+   "permbledhje": "Auditimi dhe KE tregojnë mangësi: investimet kapitale u realizuan 63% në 2024 dhe 90% në 2025, por 8 nga 15 rekomandimet e ZKA-së të vitit 2024 nuk u zbatuan; sistemi i të dhënave (EMIS) është i vjetër dhe strategjia e re e arsimit nuk është miratuar.",
    "prova": [
+    {
+     "burimi": "ZKA, Raporti i auditimit të MASHTI-së për vitin 2025 (qershor 2026)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar. Investimet kapitale: 33.39 mln € nga 37.16 mln € të buxhetit final (90%; 16.61 mln € në 2024). 1.82 mln € u paguan përmes përmbarimit, kryesisht për kontratën kolektive; 1.47 mln € shpenzime në kode të gabuara. 9 rekomandime (1 e re, 8 të përsëritura); nga 15 rekomandimet e 2024 u zbatuan 7, 8 jo.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2026_d2241568-1208-4ef9-a6bc-3b84629f992b.pdf"
+    },
     {
      "burimi": "ZKA, Raporti i auditimit për MASHTI 2024 (qershor 2025)",
      "lloji": "vendore-institucion",

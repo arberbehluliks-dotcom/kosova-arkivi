@@ -31,7 +31,7 @@ def main():
         k = kop.get(f, {})
         if k.get("sha256") == h and k.get("verifikuar"): ok += 1; continue
         if radhazi >= 3:
-            kop[f] = {**k, "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)", "provuar": today}; bad += 1; continue
+            kop[f] = {**k, "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)", "provuar": today, "gabim_qe_nga": k.get("gabim_qe_nga") or today}; bad += 1; continue
         try:
             b = open(loc, "rb").read()
             if sha(b) != h: raise RuntimeError("vula lokale nuk përputhet")
@@ -43,7 +43,7 @@ def main():
             kop[f] = {"url": PUB + f, "sha256": h, "verifikuar": today, "burimi": url, "wayback": k.get("wayback", "")}
             ok += 1; radhazi = 0
         except Exception as e:
-            bad += 1; kop[f] = {**k, "gabim": str(e)[:160], "provuar": today}; print("GABIM", f, e)
+            bad += 1; kop[f] = {**k, "gabim": str(e)[:160], "provuar": today, "gabim_qe_nga": k.get("gabim_qe_nga") or today}; print("GABIM", f, e)
             radhazi = radhazi + 1 if (" 5" in str(e)[:14] or "Timeout" in type(e).__name__ or "timed out" in str(e)) else 0
     # Wayback
     n = 0

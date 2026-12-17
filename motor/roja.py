@@ -57,8 +57,18 @@ def main():
     # 3. Lidhjet e burimeve: ndaj të prishurat e vërteta nga ato të paarritshme nga GitHub.
     lr = lexo("data/lidhjet-raport.json") or {}
     pr = lr.get("te_prishura", []) if isinstance(lr.get("te_prishura"), list) else []
-    vertet = [x for x in pr if isinstance(x.get("kodi"), int)]
-    rrjeti = [x for x in pr if not isinstance(x.get("kodi"), int)]
+    # Lidhjet e kontrolluara me dorë (shfletues) — të njohura deri në skadim (30 ditë).
+    njohura = {}
+    for v in (lexo("data/lidhjet-verifikuara.json") or {}).get("lidhjet", []):
+        try:
+            if (tani.date() - datetime.fromisoformat(v["kontrolluar"]).date()).days <= 30: njohura[v["url"]] = v
+        except Exception: pass
+    vertet = [x for x in pr if isinstance(x.get("kodi"), int) and x["url"] not in njohura]
+    tnjohura = [x for x in pr if x["url"] in njohura]
+    if tnjohura:
+        info.append(f"{len(tnjohura)} lidhje të njohura (kontrolluar me shfletues, shih data/lidhjet-verifikuara.json): " +
+                    "; ".join(f"{njohura[x['url']]['statusi']} — {x['url'][:60]}" for x in tnjohura[:8]))
+    rrjeti = [x for x in pr if not isinstance(x.get("kodi"), int) and x["url"] not in njohura]
     if vertet:
         probleme.append(f"{len(vertet)} lidhje burimesh të prishura (404/500), kontrolloji dhe zëvendësoji me kopjen e arkivit:\n" +
                         "\n".join(f"  - `{x['kodi']}` {x['url']} ({', '.join(x['ku'])})" for x in vertet[:20]))
@@ -80,7 +90,12 @@ def main():
 
     kp = lexo("arkivi/dokumentet/kopja-publike.json") or {}
     kp = kp.get("kopjet", kp) if isinstance(kp, dict) else {}
-    pa = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim")]
+    def vjeter(v):  # dështimi i parë i një dokumenti të ri zakonisht rregullohet në ekzekutimin pasues
+        try: return (tani.date() - datetime.fromisoformat(v.get("gabim_qe_nga") or v.get("provuar")).date()).days >= 2
+        except Exception: return True
+    pa = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim") and vjeter(v)]
+    ri = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim") and not vjeter(v)]
+    if ri: info.append(f"Kopja publike: {len(ri)} dokumente të reja presin ngarkimin (riprovohen në ekzekutimin e ardhshëm)")
     if pa: probleme.append(f"Kopja publike (Supabase): {len(pa)} dokumente nuk u ngarkuan (shembull: {pa[0]} — {kp[pa[0]]['gabim'][:60]}); dokumentet janë të ruajtura në GitHub")
 
     # 5. Kontrolli i faqes live.
