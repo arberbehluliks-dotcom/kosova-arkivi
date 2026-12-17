@@ -21,6 +21,7 @@ def main():
         r = s.post(FN + "?veprim=sinkro", timeout=60); print("sinkro", r.status_code, r.text[:120])
     except Exception as e: print("sinkro dështoi", e)
     today = datetime.date.today().isoformat(); ok = bad = 0
+    radhazi = 0  # dështime radhazi të shërbimit (5xx/afat): pas 3 shtyhet pjesa tjetër për ekzekutimin e ardhshëm
     for url, v in idx.items():
         f = v.get("skedari")
         if not f or v.get("statusi") != "ruajtur": continue
@@ -29,18 +30,21 @@ def main():
         h = v.get("sha256") or sha(open(loc, "rb").read())
         k = kop.get(f, {})
         if k.get("sha256") == h and k.get("verifikuar"): ok += 1; continue
+        if radhazi >= 3:
+            kop[f] = {**k, "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)", "provuar": today}; bad += 1; continue
         try:
             b = open(loc, "rb").read()
             if sha(b) != h: raise RuntimeError("vula lokale nuk përputhet")
             ct = {"pdf": "application/pdf", "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}.get(f.rsplit(".", 1)[-1].lower(), "application/octet-stream")
-            r = s.put(FN, params={"path": f}, data=b, headers={"content-type": ct}, timeout=300)
+            r = s.put(FN, params={"path": f}, data=b, headers={"content-type": ct}, timeout=(15, 170))
             if r.status_code != 200: raise RuntimeError(f"ngarkimi {r.status_code} {r.text[:100]}")
             d = s.get(PUB + f, timeout=300)
             if d.status_code != 200 or sha(d.content) != h: raise RuntimeError(f"verifikimi dështoi {d.status_code}")
             kop[f] = {"url": PUB + f, "sha256": h, "verifikuar": today, "burimi": url, "wayback": k.get("wayback", "")}
-            ok += 1
+            ok += 1; radhazi = 0
         except Exception as e:
             bad += 1; kop[f] = {**k, "gabim": str(e)[:160], "provuar": today}; print("GABIM", f, e)
+            radhazi = radhazi + 1 if (" 5" in str(e)[:14] or "Timeout" in type(e).__name__ or "timed out" in str(e)) else 0
     # Wayback
     n = 0
     for f, k in kop.items():

@@ -4667,6 +4667,14 @@ var MAT = [
   { m: "Ministria e Mjedisit dhe Planifikimit Hapësinor", t: "Projekti “Promoting and Leveraging Opportunities for Water Security”", inst: "Ministria e Mjedisit dhe Planifikimit Hapësinor", due: "Nuk del në vendim", pl: "€1,375,726.22 të kërkuara përmes Klauzolës së Investimeve", sp: "", st: "dec", stT: "Qeveria e miratoi kërkesën më 16.11.2026. Shpenzimi nuk është publikuar", docs: [["Qeveria, mbledhja e 11-të (16.11.2026)", MD + "en/news/mbledhja-e-njembedhjete-11-e-qeverise-se-kosoves/"]], ben: "Projekt për sigurinë e ujit (sipas titullit)." }
 ];
 var MATDEC = [
+  { n: 22, d: "16.12.2026", u: "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf", pdf: true, v: [
+    "Nga 1 janari 2027, veturat (tarifa 8703) me prejardhje nga BE-ja, Mbretëria e Bashkuar, Norvegjia, Lihtenshtajni, Zvicra dhe Islanda lirohen nga tatimi doganor, kur kanë statusin doganor të mallrave nga këto vende.",
+    "Nëpunësit e paguar nga buxheti marrin me prapavepruese diferencën e shtesës për përvojën e punës për 1 shkurt 2024 – 31 dhjetor 2025: 0.25% e pagës bazë për çdo vit përvoje, deri në 15 vitet e para, sipas Aktgjykimit KO79/23 të Gjykatës Kushtetuese. Për këtë ndahen 36.45 milionë €. Kush ka marrë shtesë tranzitore merr vetëm diferencën.",
+    "Ndërmarrjeve publike u kërkohen 30 milionë € dividendë: KEK 15 mln, KOSTT 10 mln, Ibër-Lepenc 3 mln, KRU «Prishtina» 1 mln dhe Kompania për Menaxhimin e Deponive 1 mln.",
+    "Miratohet Lista e Infrastrukturës Kritike Kombëtare; pronarët e saj kanë 15 ditë për të caktuar zyrtarin ndërlidhës të sigurisë.",
+    "«Guri i Hoxhës me Grykën e Lumit dhe Liqenin e Përlepnicës» shpallet peizazh i mbrojtur.",
+    "Miratohet propozimi për Fehmi Hotin si Drejtor të Përgjithshëm të Policisë së Kosovës dhe i rekomandohet Kryeministrit ta emërojë."
+  ] },
   { n: 21, d: "14.12.2026", u: "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves.pdf", pdf: true, v: [
     "Kursime dhe rishpërndarje në buxhet, me ndarje gjithsej 46.03 milionë € (Ministria e Financave, vendimi 01/21).",
     "Këshilli Gjyqësor lejohet të zhvendosë mjete brenda buxhetit të vet.",
@@ -4805,7 +4813,7 @@ function drawMat() {
   $("matbody").innerHTML = h;
   $("matdec").innerHTML = MATDEC.map(function (g, i) {
     return '<details class="acc" style="margin-bottom:10px"' + (i === 0 ? " open" : "") + '><summary>Mbledhja e ' + g.n + '-të, ' + esc(g.d) + ' <span class="cnt">' + g.v.length + (g.v.length > 1 ? " pika kryesore" : " pikë kryesore") + '</span></summary><div class="body"><ul class="kfun">' + g.v.map(function (v) { return "<li>" + esc(v) + "</li>"; }).join("") + '</ul><div class="es">Burimi: <a href="' + esc(g.u) + '" target="_blank" rel="noopener">Kryeministria, ' + (g.pdf ? "vendimet zyrtare (PDF)" : "njoftimi i mbledhjes") + '</a></div></div></details>';
-  }).join("") + '<p class="lead">Çfarë mungon: mbledhja e 22-të (16.12.2026) është njoftuar, por PDF-ja e vendimeve ende nuk është lexuar. Mbledhjet 1, 2, 3, 5, 7, 8, 9 dhe 10 nuk u gjetën me vendime në faqen zyrtare. Mbledhjet 12–21 u lexuan nga PDF-të zyrtare shqip; këtu jepen vendimet kryesore, jo emërimet e komisioneve. Mbledhjet 6 dhe 11 u lexuan nga versioni në anglisht, prandaj formulimet shqip janë përmbledhje tonat. Mbledhja e 4-t dhe e 6-ta mund të kenë më shumë vendime se sa listohen në njoftim. Lista plotësohet kur të dalë PDF-ja zyrtare e vendimeve.</p>';
+  }).join("") + '<p class="lead">Çfarë mungon: mbledhjet 1, 2, 3, 5, 7, 8, 9 dhe 10 nuk u gjetën me vendime në faqen zyrtare. Mbledhjet 12–22 u lexuan nga PDF-të zyrtare shqip; këtu jepen vendimet kryesore, jo emërimet e komisioneve. Mbledhjet 6 dhe 11 u lexuan nga versioni në anglisht, prandaj formulimet shqip janë përmbledhje tonat. Mbledhja e 4-t dhe e 6-ta mund të kenë më shumë vendime se sa listohen në njoftim. Lista plotësohet kur të dalë PDF-ja zyrtare e vendimeve.</p>';
 }
 document.getElementById("matwrap").addEventListener("click", function (e) {
   var b = e.target.closest("[data-mf]");

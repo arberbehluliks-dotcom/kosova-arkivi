@@ -77,6 +77,11 @@ def main():
     ia = [u for u, d in (ix.get("dokumentet") or {}).items() if isinstance(d, dict) and d.get("marre_nga")]
     if ia: info.append(f"{len(ia)} dokumente erdhën nga Internet Archive, sepse faqja zyrtare refuzoi serverët e GitHub-it")
 
+    kp = lexo("arkivi/dokumentet/kopja-publike.json") or {}
+    kp = kp.get("kopjet", kp) if isinstance(kp, dict) else {}
+    pa = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim")]
+    if pa: probleme.append(f"Kopja publike (Supabase): {len(pa)} dokumente nuk u ngarkuan (shembull: {pa[0]} — {kp[pa[0]]['gabim'][:60]}); dokumentet janë të ruajtura në GitHub")
+
     # 5. Kontrolli i faqes live.
     kl = (R / "data" / "kontrolli-live.md")
     if kl.exists():
