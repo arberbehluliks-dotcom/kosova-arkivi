@@ -15,7 +15,7 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Graçanicë | 1 | 1 | 0 | dokumente pa status projektesh |
 | Hani i Elezit | 4 | 0 | 5 | me aktivitete |
 | Istog | 1 | 0 | 0 | dokumente pa status projektesh |
-| Junik | 2 | 0 | 0 | dokumente pa status projektesh |
+| Junik | 2 | 0 | 8 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Kamenicë | 3 | 0 | 33 | me aktivitete |
 | Kaçanik | 2 | 1 | 18 | me aktivitete |
 | Kllinë | 2 | 2 | 17 | me aktivitete |
@@ -30,8 +30,8 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Obiliq | 5 | 1 | 11 | me aktivitete |
 | Partesh | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Pejë | 3 | 0 | 6 | me aktivitete |
-| Podujevë | 2 | 0 | 0 | dokumente pa status projektesh |
-| Prishtinë | 2 | 0 | 0 | dokumente pa status projektesh |
+| Podujevë | 2 | 0 | 6 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
+| Prishtinë | 2 | 0 | 14 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Prizren | 5 | 0 | 5 | me aktivitete |
 | Rahovec | 9 | 1 | 13 | me aktivitete |
 | Ranillug | 0 | 0 | 0 | asnjë dokument i arkivuar |
@@ -44,4 +44,4 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Zubin Potok | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
 
-**Përmbledhje:** 38 komuna · 22 me aktivitete të regjistruara · 8 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
+**Përmbledhje:** 38 komuna · 25 me aktivitete të regjistruara · 5 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
