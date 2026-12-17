@@ -4,6 +4,13 @@
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
+   "url": "https://crmm.atk-ks.org/sq/Public/CalculatorDetail?id=17",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
    "ku": [
@@ -67,14 +74,6 @@
    "ku": [
     "data/burimet.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
