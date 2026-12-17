@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "kontrolluar": 469,
+ "kontrolluar": 480,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -545,6 +545,7 @@
    "kodi": "URLError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -691,6 +692,7 @@
    "ku": [
     "data/dokumentet-seed.json",
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -700,6 +702,7 @@
    "ku": [
     "data/dokumentet-seed.json",
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -716,6 +719,7 @@
    "kodi": "URLError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -844,6 +848,7 @@
    "kodi": "URLError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -900,6 +905,7 @@
    "kodi": "URLError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -959,6 +965,7 @@
    "kodi": "URLError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -975,6 +982,7 @@
    "kodi": "URLError",
    "ku": [
     "data/komunat-dokumentet.json",
+    "data/komunat-plani-veprimit.json",
     "site/index.html"
    ]
   },
@@ -1159,6 +1167,44 @@
    ]
   },
   {
+   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-16_compressed.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/komunat-plani-veprimit.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/komunat-kapitale-2025.json",
+    "data/komunat-plani-veprimit.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Dhjetor-2025-Final-1.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/komunat-kapitale-2025.json",
+    "data/komunat-plani-veprimit.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/06/RPT-2025.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/komunat-plani-veprimit.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://rahovec.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-i-kryetarit-2026.docx",
    "kodi": "URLError",
    "ku": [
@@ -1246,24 +1292,6 @@
    ]
   },
   {
-   "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/komunat-kapitale-2025.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Dhjetor-2025-Final-1.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/komunat-kapitale-2025.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/02/Raporti-i-Shpenzimeve-Janar-Dhjetor-2025-PDF-15.01.2026.pdf",
    "kodi": "URLError",
    "ku": [
@@ -1329,13 +1357,6 @@
   },
   {
    "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-Janar-Qershor-2026-PDF-1.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-16_compressed.pdf",
    "kodi": "URLError",
    "ku": [
     "data/arkivi-shtese.json"
@@ -1604,6 +1625,83 @@
   },
   {
    "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/11/Vendimet-e-mbledhjes-se-277-te-te-Qeverise.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://shterpce.rks-gov.net/wp-content/uploads/2025/10/Izvestaj-javnog-razmatranja-za-ORP.srb_.-14.10.2025.-STEFAN.FINAL_.DORADA.Oktombar.docx",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2025/10/Izvestaj-opstinskog-ucinka-za-2024-godinu.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/06/serb-RAPORTI-PER-VLERESIMIN-E-TRANSPARENCES-KOMUNALE-S-per-vitin-2025-m.docx",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/03/Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/03/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/04/Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2025/09/Raporti-i-punes-se-Ministrise-se-Administrimit-te-Pushtetit-Lokal-Janar-Qershor-2025-srb.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-SRB.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mapl.rks-gov.net/wp-content/uploads/2024/07/Opstina-Strpce.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://zubinpotok.rks-gov.net/wp-content/uploads/2025/07/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://novoberde.rks-gov.net/wp-content/uploads/2018/03/PROCESVERBAL-I-K.K-12.01.2018.doc",
    "kodi": "URLError",
    "ku": [
     "data/arkivi-shtese.json"
@@ -1942,13 +2040,6 @@
    ]
   },
   {
-   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/06/RPT-2025.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/dokumentet-seed.json"
-   ]
-  },
-  {
    "url": "https://www.uefa.com",
    "kodi": "TimeoutError",
    "ku": [
@@ -2059,6 +2150,18 @@
    "kodi": 403,
    "ku": [
     "data/qellimet/md.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2025/November/19/Forumi_Ekonomik_2025_-_eng_final1763564698.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/mbpzhr.json",
+    "data/qellimet/me.json",
+    "data/qellimet/mfpt.json",
+    "data/qellimet/mint.json",
     "site/index.html"
    ]
   },
