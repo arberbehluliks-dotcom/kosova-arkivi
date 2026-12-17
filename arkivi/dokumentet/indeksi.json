@@ -1010,11 +1010,24 @@
    "versione": []
   },
   "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
-   "provuar": "2026-12-17",
+   "statusi": "ruajtur",
+   "skedari": "amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf",
+   "teksti": "amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.txt",
+   "bajte": 1736340,
+   "sha256": "38d888dd8304eb47f1d1e2d8fac7f9fab29e4fb145ba38d40381e12e3d5c3583",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
    "grupi": "dokumentet-seed",
-   "titulli": ""
+   "titulli": "",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": [],
+   "marre_nga": {
+    "burimi": "internet-archive",
+    "kopja": "https://web.archive.org/web/20250803014114id_/https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
+    "data_kopjes": "2025-08-03",
+    "mosha_dite": 501
+   }
   },
   "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf": {
    "statusi": "dështuar",
@@ -3679,8 +3692,8 @@
  },
  "azhurnuar": "2026-12-17",
  "permbledhje": {
-  "ruajtur": 259,
-  "dështuar": 7,
+  "ruajtur": 260,
+  "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
   "total_urla": 255
