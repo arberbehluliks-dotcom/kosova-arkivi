@@ -3758,14 +3758,28 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-kosovohighlights-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.deloitte.com/dttl-tax-kosovohighlights-2026-564de1d8.pdf",
+   "teksti": "www.deloitte.com/dttl-tax-kosovohighlights-2026-564de1d8.txt",
+   "bajte": 208752,
+   "sha256": "3f6018525c7109f95993502161a50b561e88210bc5f64f4bb295233faa382d06",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
+   "grupi": "tatimet",
+   "titulli": "Deloitte, Kosovo Tax Highlights 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-17",
  "permbledhje": {
-  "ruajtur": 265,
+  "ruajtur": 266,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 258
+  "total_urla": 259
  }
 }

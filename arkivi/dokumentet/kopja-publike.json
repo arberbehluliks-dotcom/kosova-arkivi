@@ -1546,6 +1546,10 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "www.deloitte.com/dttl-tax-kosovohighlights-2026-564de1d8.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "provuar": "2026-12-17"
+ },
  "www.ecoi.net/S_2021_861_E-34d268a5.pdf": {
   "burimi": "https://www.ecoi.net/en/file/local/2062555/S_2021_861_E.pdf",
   "sha256": "6bdc22e770dc585ac66f08a4b5dd9f7dd8de47b283124c4f2ec74d0ece4bd2e9",
@@ -1811,8 +1815,11 @@
   "wayback": ""
  },
  "zka-rks.org/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06-9b9ea29d.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-17"
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06.pdf",
+  "sha256": "b4923d54a731ea852c661ef03398d7d90c0cdd2d113cea25dfa9b5f9c7641374",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06-9b9ea29d.pdf",
+  "verifikuar": "2026-12-17",
+  "wayback": ""
  },
  "zka-rks.org/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb-ad9691dd.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
@@ -1829,8 +1836,11 @@
   "wayback": ""
  },
  "zka-rks.org/2026_d2241568-1208-4ef9-a6bc-3b84629f992b-a3840633.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-17"
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2026_d2241568-1208-4ef9-a6bc-3b84629f992b.pdf",
+  "sha256": "53071d67effccc47d4705a31e1f1f4315a0e6186d7a9ca08ec9939942df33cd5",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_d2241568-1208-4ef9-a6bc-3b84629f992b-a3840633.pdf",
+  "verifikuar": "2026-12-17",
+  "wayback": ""
  },
  "zka-rks.org/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd-eb4d2683.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
@@ -1861,8 +1871,11 @@
   "wayback": ""
  },
  "zka-rks.org/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013-cb1a616c.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-17"
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013.pdf",
+  "sha256": "3e2474add17bb137af2be327e013f63bf877093914ba316d40db621841c867ae",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013-cb1a616c.pdf",
+  "verifikuar": "2026-12-17",
+  "wayback": ""
  },
  "zubinpotok.rks-gov.net/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT-2c97b704.pdf": {
   "burimi": "https://zubinpotok.rks-gov.net/wp-content/uploads/2025/07/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT.pdf",
