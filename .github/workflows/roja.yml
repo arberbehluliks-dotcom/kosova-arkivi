@@ -1,0 +1,53 @@
+name: Roja e platformës
+# Çdo ditë (dhe pas motorit e arkivimit) kontrollon çfarë mund të ketë dështuar në heshtje:
+# workflow-t e dështuar ose të ndalur, gabimet e motorit, lidhjet e prishura, dokumentet e paarkivuara, faqen live.
+# Me probleme: hap ose përditëson një njoftim (issue); pa probleme: e mbyll. Vetë ky workflow nuk dështon kurrë.
+on:
+  schedule: [{cron: "47 6 * * *"}]
+  workflow_run:
+    workflows: ["Përditëso të dhënat", "Arkivo dokumentet", "Kontrolli javor i faqes live"]
+    types: [completed]
+  workflow_dispatch: {}
+permissions: {contents: read, actions: read, issues: write}
+concurrency: {group: roja, cancel-in-progress: true}
+jobs:
+  roja:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Kontrolli
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh run list -R "$GITHUB_REPOSITORY" -L 200 --json workflowName,status,conclusion,createdAt,url > /tmp/runs.json || echo "[]" > /tmp/runs.json
+          python3 motor/roja.py --ekzekutimet /tmp/runs.json > /tmp/roja.md; echo "kodi=$?" > /tmp/kodi
+          # Faqja live hapet sot?
+          B="https://${GITHUB_REPOSITORY_OWNER}.github.io/kosova-arkivi/site/index.html"
+          c=$(curl -s -o /tmp/f -w "%{http_code}" --max-time 40 -L "$B" || echo 000)
+          if [ "$c" != 200 ] || ! grep -q "Pasqyra" /tmp/f; then
+            sed -i "s/^## ✅ Asnjë problem/## ❌ Probleme\n/" /tmp/roja.md
+            sed -i "/^## ❌ Probleme/a - Faqja live nuk hapet sot (kodi $c): $B" /tmp/roja.md
+            echo "kodi=2" > /tmp/kodi
+          fi
+          cat /tmp/roja.md >> "$GITHUB_STEP_SUMMARY"; cat /tmp/roja.md
+          exit 0
+      - name: Njoftimi
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          T="⚠️ Roja: probleme në platformë"
+          N=$(gh issue list --state open --search "in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
+          if grep -q "kodi=0" /tmp/kodi; then
+            [ -n "$N" ] && gh issue close "$N" --comment "✅ Roja nuk gjeti më probleme." || true
+            exit 0
+          fi
+          if [ -n "$N" ]; then
+            # Përditëso trupin (një njoftim i vetëm, gjithmonë me gjendjen e fundit); koment vetëm kur ndryshon lista.
+            gh issue view "$N" --json body --jq .body | sed '/^Kontrolluar:/d' > /tmp/vjeter.md || true
+            sed '/^Kontrolluar:/d' /tmp/roja.md > /tmp/ri.md
+            gh issue edit "$N" --body-file /tmp/roja.md || true
+            cmp -s /tmp/vjeter.md /tmp/ri.md || gh issue comment "$N" --body "Lista e problemeve ndryshoi: shih përshkrimin e përditësuar." || true
+          else
+            gh issue create --title "$T" --body-file /tmp/roja.md || true
+          fi
+          exit 0

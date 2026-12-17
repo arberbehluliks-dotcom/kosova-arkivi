@@ -36,6 +36,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 11. **Kryqëzimi i vlerësimeve me një burim (rregulli kundër lojës me numra)** — 32 nga 42 vlerësimet e realizimit (data/realizimi-matja.json) mbështeten në një burim të vetëm (kryesisht KE 2026 ose ZKA). Për secilin: faqja e ministrisë, vendimet e Qeverisë, ASK/raport ndërkombëtar ose OJQ; shto burimin te `burimet` vetëm kur e mbështet vërtet vlerësimin.
 12. **🔁 Aktivitetet e bartura nga plani në plan** — krahaso PKZH 2021-2025 me SKZH/PKZH 2025-2027 dhe projektligjet 2026-2028; shëno ato që përsëriten. Rregulli në faqe thotë «Së shpejti»: pas zbatimit hiqe këtë fjalë.
 13. **Klasifikimi letër/terren për aktivitetet e reja** — çdo hyrje e re te realizimi.json kërkon hyrje te realizimi-matja.json (ndertimi.py ndalon ndryshe).
+14. **Faqet `rks-gov.net` refuzojnë serverët e GitHub-it** (17.12): 248 lidhje dhe 2 burime të motorit (vendimet e Qeverisë) nuk arrihen nga workflow-t, pra përditësimi automatik nga kryeministri.rks-gov.net nuk funksionon. Zgjidhje për t'u provuar: leximi përmes Internet Archive (`web.archive.org/web/2026/...`) ose një runner/ndërmjetës në Evropë. Deri atëherë këto burime përditësohen në seancë.
+15. **Lidhje burimesh me 404/500 (Roja, 17.12):** amkmk.rks-gov.net (raporti ZKA 2023 MKRS), epi.yale.edu/measure/2024/EPI, vetevendosje.org (zotimet 2025-2029), pdk.info (programi 2026) dhe një kopje e PDK-së, taxsummaries.pwc.com, internationalbudget.org. Për secilën: gjej adresën e re në faqen e institucionit ose lidhe me kopjen te `arkivi/`. Lista e përditësuar është te njoftimi «⚠️ Roja» në GitHub.
 
 ## Presin vendimin e pronarit
 
@@ -47,6 +49,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Autori / «Rreth nesh».
 
 ## Regjistri i seancave
+
+### 17.12.2026 (mbrëmje) — kontrollet automatike
+- **Porta e cilësisë** (`.github/workflows/porta.yml`): në çdo push ekzekuton `kontrollo_gjithcka.py`; kur dështon hap issue «❌ Porta e cilësisë nuk kaloi» (pronari merr email), e mbyll kur kalon.
+- **Kontrolli i integritetit** (`motor/kontrollo_te_dhenat.py`, pjesë e portës): JSON i të dhënave, sintaksa JavaScript e faqeve, lidhjet e brendshme dhe ikonat, pa portale lajmesh, shumat ≥ 1 miliard në miliardë, «Drenas», YAML i workflow-ve, data në të ardhmen. U provua me 6 gabime të futura qëllimisht: të gjitha u kapën.
+- **Roja e platformës** (`motor/roja.py` + `roja.yml`): çdo ditë dhe pas motorit/arkivimit kontrollon workflow-t e dështuar ose të ndalur, gabimet që fsheh `continue-on-error`, lidhjet 404/500 (të ndara nga ato të paarritshme nga GitHub), dokumentet e paarkivuara dhe faqen live; një issue i vetëm «⚠️ Roja» me gjendjen e fundit.
+- **Porta lokale** `.githooks/pre-commit` (aktivizim: `git config core.hooksPath .githooks`).
+- `kontrollo_lidhjet.py`: nuk i numëron më butonat «Shpërndaje» si lidhje të prishura dhe nuk i pret adresat me kllapa (EULEX).
+- Rregulli i miliardëve: 4 shuma te «mint» (IHD 1.10 miliardë; bilanci i mallrave -3.57/-4.93/-5.63 miliardë) u kthyen nga milionë në miliardë.
+- Gjetje: prioritetet 14 dhe 15 më lart.
 
 ### 14.12.2026
 - U krijua ky ditar dhe aftësia `pasqyra-e-kosoves`; u shkrua manuali i punës me Claude.

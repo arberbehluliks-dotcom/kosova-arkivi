@@ -9,6 +9,7 @@ def run(emri, cmd, cwd=R, ok=lambda r: r.returncode == 0):
     if not good: print((r.stdout + r.stderr)[-1500:])
     return good
 res = [
+  run("Integriteti (JSON, JavaScript, lidhjet, burimet, miliardët, «Drenas»)", ["python3", "motor/kontrollo_te_dhenat.py"]),
   run("Ndërtimi përputhet me burimet", ["python3", "motor/ndertimi.py", "--kontrollo"], ok=lambda r: r.stdout.strip().endswith("OK")),
   run("Testet e motorit", ["python3", "test_motor.py"], cwd=R / "motor", ok=lambda r: r.returncode == 0 and all(l.startswith("OK") or not l.strip() for l in r.stdout.splitlines())),
   run("Gatishmëria për dyqanet", ["python3", "motor/kontrollo_dyqanet.py"], ok=lambda r: "Gati për dyqanet" in r.stdout),

@@ -8,8 +8,8 @@ from datetime import date
 from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
-URL = re.compile(r'https?://[^\s"\'<>\\)\]}]+')
-MOSKONTROLLO = ("localhost", "127.0.0.1", "supabase.co", "fonts.googleapis.com", "fonts.gstatic.com", "schemas.", "w3.org", "example.")
+URL = re.compile(r'https?://[^\s"\'<>\\\]}]+')
+MOSKONTROLLO = ("localhost", "127.0.0.1", "supabase.co", "fonts.googleapis.com", "fonts.gstatic.com", "schemas.", "w3.org", "example.", "wa.me/?", "sharer.php", "twitter.com/intent", "x.com/intent", "t.me/share")
 
 def nxirr():
     ku = {}
@@ -18,6 +18,8 @@ def nxirr():
             continue
         for u in URL.findall(fp.read_text(encoding="utf-8", errors="ignore")):
             u = u.rstrip(".,;:'\"")
+            while u.endswith(")") and u.count(")") > u.count("("):  # kllapa mbyllëse që i përket tekstit, jo adresës
+                u = u[:-1].rstrip(".,;:")
             if any(x in u for x in MOSKONTROLLO) or len(u) < 14:
                 continue
             ku.setdefault(u, set()).add(str(fp.relative_to(R)))

@@ -1,0 +1,45 @@
+name: Porta e cilësisë
+# Në çdo ndryshim te main ekzekuton të gjitha kontrollet (motor/kontrollo_gjithcka.py):
+# ndërtimi, testet, dyqanet, «Pyete Kosovën», integriteti (JSON, JavaScript, lidhjet, burimet, miliardët, «Drenas»).
+# Nëse diçka nuk kalon: workflow-i del i kuq dhe hapet/përditësohet një njoftim (issue) që pronari e merr me email.
+# Kur kalon sërish, njoftimi mbyllet vetë.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "data/**", "motor/**", ".github/**", "index.html"]
+  pull_request: {}
+  workflow_dispatch: {}
+permissions: {contents: read, issues: write}
+concurrency:
+  group: porta-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  kontrollo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests==2.34.2 pdfplumber==0.11.10 pyyaml
+      - name: Të gjitha kontrollet
+        id: k
+        run: |
+          set -o pipefail
+          python3 motor/kontrollo_gjithcka.py 2>&1 | tee /tmp/porta.txt
+      - name: Njoftimi
+        if: always() && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GJENDJA: ${{ steps.k.outcome }}
+        run: |
+          T="❌ Porta e cilësisë nuk kaloi"
+          N=$(gh issue list --state open --search "in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
+          if [ "$GJENDJA" = "success" ]; then
+            [ -n "$N" ] && gh issue close "$N" --comment "✅ Kontrollet kaluan sërish (commit ${GITHUB_SHA::7})." || true
+            exit 0
+          fi
+          { echo "Kontrollet para publikimit nuk kaluan te commit-i \`${GITHUB_SHA::7}\`."
+            echo; echo "Regjistri: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo; echo '```'; tail -c 6000 /tmp/porta.txt; echo '```'; } > /tmp/trupi.md
+          if [ -n "$N" ]; then gh issue comment "$N" --body-file /tmp/trupi.md; else gh issue create --title "$T" --body-file /tmp/trupi.md; fi || true

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Porta lokale: commit-i ndalet nëse kontrollet nuk kalojnë.
+# Aktivizimi (një herë për çdo kopje të depos): git config core.hooksPath .githooks
+# Kalim i jashtëzakonshëm (vetëm për të dhënat e robotëve): git commit --no-verify
+exec python3 motor/kontrollo_gjithcka.py

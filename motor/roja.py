@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Roja e platformës: mbledh në një raport të vetëm çdo problem që përndryshe kalon pa u vënë re
+(hapa me continue-on-error, workflow që ndalojnë, lidhje të prishura, dokumente që nuk u arkivuan).
+Hyrja: skedari JSON i ekzekutimeve (gh run list --json ...), opsional.
+Dalja: Markdown në stdout; kodi 2 nëse ka probleme, 0 nëse jo (workflow-i nuk dështon prej tij).
+Përdorim: python3 motor/roja.py [--ekzekutimet runs.json]"""
+import argparse, json, re, sys
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+R = Path(__file__).resolve().parent.parent
+# Sa ditë pa ekzekutim pranohen për workflow-t me orar (emri në GitHub -> ditë).
+AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 8,
+         "Kontrolli javor i faqes live": 8, "Kopja rezervë jashtë GitHub-it": 8}
+# Gabime rrjeti (jo HTTP): serverët e GitHub nuk arrijnë faqen — zakonisht bllokim gjeografik, jo lidhje e prishur.
+RRJETI = {"URLError", "TimeoutError", "pa pergjigje", "ConnectionResetError", "RemoteDisconnected"}
+
+def lexo(p):
+    try: return json.loads((R / p).read_text(encoding="utf-8"))
+    except Exception: return None
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--ekzekutimet"); a = ap.parse_args()
+    probleme, info = [], []
+    tani = datetime.now(timezone.utc)
+
+    # 1. Workflow-t: ekzekutimi i fundit i secilit dhe afati.
+    if a.ekzekutimet and Path(a.ekzekutimet).exists():
+        runs = json.loads(Path(a.ekzekutimet).read_text())
+        fundit = {}
+        for r in sorted(runs, key=lambda x: x["createdAt"], reverse=True):
+            if r.get("status") == "completed": fundit.setdefault(r["workflowName"], r)
+        for emri, r in sorted(fundit.items()):
+            if r["conclusion"] not in ("success", "skipped", "neutral"):
+                probleme.append(f"Workflow **{emri}** përfundoi me «{r['conclusion']}» ({r['createdAt'][:10]}): {r.get('url','')}")
+        for emri, dite in AFATI.items():
+            r = fundit.get(emri)
+            if not r: probleme.append(f"Workflow **{emri}** nuk ka asnjë ekzekutim të fundit (orari mund të jetë çaktivizuar)"); continue
+            kur = datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00"))
+            if tani - kur > timedelta(days=dite):
+                probleme.append(f"Workflow **{emri}** nuk është ekzekutuar që nga {r['createdAt'][:10]} (pritet çdo {dite if dite > 2 else 1} ditë)")
+        info.append(f"Workflow të kontrolluar: {len(fundit)}")
+    else:
+        info.append("Lista e ekzekutimeve nuk u dha: workflow-t nuk u kontrolluan")
+
+    # 2. Motori: gabimet që continue-on-error i fsheh.
+    log = (R / "data" / "motor.log").read_text(encoding="utf-8", errors="ignore") if (R / "data" / "motor.log").exists() else ""
+    if "Traceback" in log: probleme.append("Motori ka një gabim programi (Traceback) te `data/motor.log`")
+    nd = lexo("data/ndryshime.json") or {}
+    g = nd.get("gabime", [])
+    if g:
+        rr = [x for x in g if re.search(r"Connection refused|NewConnectionError|timed out|Max retries", x.get("gabim", ""))]
+        if rr: probleme.append(f"Motori nuk arriti {len(rr)} burime zyrtare (lidhja refuzohet nga serverët e GitHub): " + ", ".join(sorted({x['burimi'] for x in rr})[:8]))
+        if len(g) > len(rr): probleme.append(f"Motori: {len(g)-len(rr)} burime pa vlerë/me gabim tjetër: " + ", ".join(sorted({x['burimi'] for x in g if x not in rr})[:8]))
+
+    # 3. Lidhjet e burimeve: ndaj të prishurat e vërteta nga ato të paarritshme nga GitHub.
+    lr = lexo("data/lidhjet-raport.json") or {}
+    pr = lr.get("te_prishura", []) if isinstance(lr.get("te_prishura"), list) else []
+    vertet = [x for x in pr if isinstance(x.get("kodi"), int)]
+    rrjeti = [x for x in pr if not isinstance(x.get("kodi"), int)]
+    if vertet:
+        probleme.append(f"{len(vertet)} lidhje burimesh të prishura (404/500), kontrolloji dhe zëvendësoji me kopjen e arkivit:\n" +
+                        "\n".join(f"  - `{x['kodi']}` {x['url']} ({', '.join(x['ku'])})" for x in vertet[:20]))
+    if rrjeti:
+        domenet = {}
+        for x in rrjeti:
+            d = re.sub(r"^https?://(www\.)?", "", x["url"]).split("/")[0]; domenet[d] = domenet.get(d, 0) + 1
+        info.append(f"{len(rrjeti)} lidhje të paarritshme nga GitHub (jo domosdoshmërisht të prishura), kryesisht: " +
+                    ", ".join(f"{d} ({n})" for d, n in sorted(domenet.items(), key=lambda t: -t[1])[:6]))
+    if lr.get("data"): info.append(f"Kontrolli i lidhjeve: {lr['data']}, {lr.get('kontrolluar','?')} lidhje")
+
+    # 4. Arkivi i dokumenteve.
+    ix = lexo("arkivi/dokumentet/indeksi.json") or {}
+    pm = ix.get("permbledhje", {})
+    if pm.get("dështuar"): probleme.append(f"Arkivi: {pm['dështuar']} dokumente nuk u ruajtën (nga {pm.get('total_urla','?')}); shih `arkivi/dokumentet/indeksi.json`")
+    if pm: info.append(f"Arkivi: {pm.get('ruajtur','?')} dokumente të ruajtura")
+
+    # 5. Kontrolli i faqes live.
+    kl = (R / "data" / "kontrolli-live.md")
+    if kl.exists():
+        for l in kl.read_text(encoding="utf-8").splitlines():
+            if l.startswith("- ❌"): probleme.append("Faqja live: " + l[4:])
+
+    print("# Roja e platformës\n")
+    print(f"Kontrolluar: {tani:%Y-%m-%d %H:%M} UTC\n")
+    print("## ❌ Probleme\n" if probleme else "## ✅ Asnjë problem\n")
+    for p in probleme: print(f"- {p}")
+    print("\n## Gjendja\n")
+    for i in info: print(f"- {i}")
+    return 2 if probleme else 0
+
+if __name__ == "__main__":
+    sys.exit(main())
