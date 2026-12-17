@@ -1,6 +1,6 @@
 {
  "pershkrim": "Indeks i programeve zgjedhore të partive: çështja, përmbledhja, vendi në dokument. Vetëm ajo që është lexuar në dokumentin zyrtar; mungesa e një rreshti NUK do të thotë se partia nuk e trajton.",
- "azhurnuar": "2026-11-27",
+ "azhurnuar": "2026-12-17",
  "burimet": {
   "AAK": {
    "titulli": "Programi Zgjedhor 2026-2029 (PDF, 129 faqe; titulli konfirmuar nga dokumenti)",
@@ -22,9 +22,10 @@
    "paralajmerim": "Faqja e PDK-së ka edhe https://pdk.info/library-content/pdk-programi-2026 (programi 2026), që nuk u hap nga ky mjedis. Pozicionet e PDK mund të ndryshojnë në programin 2026."
   },
   "LDK": {
-   "titulli": "113 zotimet e LDK (broshurë PDF)",
+   "titulli": "113 zotimet e LDK (broshurë PDF, 92 faqe)",
    "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-   "statusi": "PDF pa tekst të lexueshëm (imazh); duhet OCR ose version tekst. Çështjet LDK ende pa indeksuar"
+   "referenca": "numri i zotimit dhe faqja e PDF-së",
+   "statusi": "lexuar i plotë me OCR me rrotullim (17.12.2026); indeksuar vetëm çështjet që përputhen me indeksin ekzistues. Çështje pa rresht LDK (p.sh. gjinia, personat me aftësi të kufizuara, uji, media) NUK do të thotë se LDK nuk i trajton — nuk u gjet zotim i qartë për to në broshurë."
   },
   "VV": {
    "statusi": "programi nuk është publikuar; shfaqet «pa të dhëna»"
@@ -59,6 +60,10 @@
     "PDK": {
      "permbledhje": "Instrumente financiare për startup-e dhe lidhje e aftësimit profesional me punësimin.",
      "vendi": "§8.2, §1.4, §7.7"
+    },
+    "LDK": {
+     "permbledhje": "Punëdhënësi që punëson të diplomuar deri në 25 vjeç merr 500 € në muaj për 6–12 muaj; programi financon 15,000 vende pune në vit; fond kombëtar 40 mln € për AI, inovacion dhe startup-e.",
+     "vendi": "zotimet 6, 73–74, f. 7, 63–64"
     }
    },
    "fjale_kyce": "startup te rinj punesim sipermarrje"
@@ -75,6 +80,10 @@
     "PDK": {
      "permbledhje": "Tatime më të ulëta për bizneset e vogla, garanci kredie dhe diplomaci ekonomike për investime.",
      "vendi": "§1.3, §1.4, §10.6"
+    },
+    "LDK": {
+     "permbledhje": "Trepça: 200 mln € brenda mandatit (buxhet dhe PPP) për linja përpunimi; zona industriale dhe klasterë sektorialë në çdo rajon; lehtësime tatimore për eksportuesit (mbi 50% të prodhimit për eksport); mbështetje për NVM-të me garanci kreditore dhe grante; aviokompani kombëtare (70 mln € publike + ~100 mln € private).",
+     "vendi": "zotimet 53–56, 64, 66, f. 46–47, 56–57"
     }
    },
    "fjale_kyce": "biznes investim investitor ndermarrje"
@@ -91,6 +100,10 @@
     "PDK": {
      "permbledhje": "Ulje e ndotjes së ajrit, riciklim dhe impiante përpunimi, mbyllje e deponive ilegale.",
      "vendi": "§4.1, §4.2"
+    },
+    "LDK": {
+     "permbledhje": "Eko-Fond 50 mln € për mbeturinat dhe zonat e ndotura; standarde të ajrit, ujit dhe tokës sipas BE-së; pesëfishim i inspektorëve të ndërtimit dhe mjedisit; funksionalizim i laboratorëve të mjedisit; përafrim me EU Green Deal.",
+     "vendi": "zotimet 105–113, f. 85–89"
     }
    },
    "fjale_kyce": "mjedis ajr ndotje mbetur riciklim deponi"
@@ -107,6 +120,10 @@
     "PDK": {
      "permbledhje": "Digjitalizim i drejtësisë, shëndetësisë dhe arsimit; mjete dixhitale në inspektimet mjedisore.",
      "vendi": "§5.5, §6.6, §7.6, §4.7"
+    },
+    "LDK": {
+     "permbledhje": "120 mln € investim publik në infrastrukturë digjitale (cloud qeveritar, broadband universal); të gjitha shërbimet publike online brenda mandatit përmes e-Kosova të unifikuar; qendër digjitale për diasporën; Fond Kombëtar i AI-së 40 mln €.",
+     "vendi": "zotimet 72–75, f. 63–64"
     }
    },
    "fjale_kyce": "dixhital digjital e-qeverisje teknologji"
@@ -139,6 +156,10 @@
     "PDK": {
      "permbledhje": "Financim i artistëve dhe trashëgimisë, mbështetje e atletëve e federatave, stadium olimpik kombëtar.",
      "vendi": "§8.1, §8.4, §8.6"
+    },
+    "LDK": {
+     "permbledhje": "Teatër i Operës dhe Baletit (25 mln €); modernizim i Muzeut Kombëtar (15 mln €); fond kulturor vjetor 10 mln €; Stadium Kombëtar me 30,000 vende; kompleks sportiv kombëtar 110 mln € në katër vite; pesë stadiume rajonale (12 mln € secili); 50 mln € për salla sportive shkollore.",
+     "vendi": "zotimet 85–104, f. 73–83"
     }
    },
    "fjale_kyce": "kultur sport art trashegimi stadium"
@@ -155,6 +176,10 @@
     "PDK": {
      "permbledhje": "Përfundim i projekteve rrugore dhe zhvillim i hekurudhës, përfshirë lidhjen Kosovë–Shqipëri.",
      "vendi": "§1.7"
+    },
+    "LDK": {
+     "permbledhje": "Autostrada e Anamoravës dhe Magjistralja e Pejës ndërtohen njëkohësisht; përfundim i të gjitha magjistraleve brenda mandatit; Unaza e Jashtme e Prishtinës (rreth 300 mln €); hekurudha rreth 100 mln € në tri projekte (Xërxë–Prizren ~25 mln €, Klinë–Pejë ~22 mln €, Hani i Elezit–Fushë Kosovë).",
+     "vendi": "zotimet 67–69, f. 58–59"
     }
    },
    "fjale_kyce": "rruge autostrad hekurudh tren infrastruktur"
@@ -167,6 +192,10 @@
     "AAK": {
      "permbledhje": "Strategji turizmi, fushata promovimi dhe tri programe kryesore për Kosovën si destinacion.",
      "vendi": "f. 44, 46"
+    },
+    "LDK": {
+     "permbledhje": "Brezovica dhe Peja si resorte ndërkombëtare skijimi (rreth 200 mln €); Sharri park kombëtar dhe ekoturizëm; Dukagjini: grante deri 80% të investimeve private në bujtina rurale dhe rrugë turistike «Dukagjini Trail».",
+     "vendi": "zotimet 58–60, f. 51–52"
     }
    },
    "fjale_kyce": "turiz destinacion"
@@ -179,6 +208,10 @@
     "AAK": {
      "permbledhje": "Strategji shtetërore dhe plan veprimi kundër korrupsionit, institucione më të forta, ndëshkim për shkelësit.",
      "vendi": "f. 38"
+    },
+    "LDK": {
+     "permbledhje": "Gjykata/dhoma të specializuara për krimet ekonomike dhe korrupsionin e nivelit të lartë; reformë e Këshillit Gjyqësor dhe Prokurorial; veting në polici; mbrojtje ligjore për denoncuesit.",
+     "vendi": "zotimet 48–51, f. 42–44"
     }
    },
    "fjale_kyce": "korrupsion"
@@ -195,6 +228,10 @@
     "PDK": {
      "permbledhje": "Integrim në BE përmes reformave dhe anëtarësim në NATO përmes Partneritetit për Paqe e kapaciteteve mbrojtëse.",
      "vendi": "§10.1, §10.3"
+    },
+    "LDK": {
+     "permbledhje": "Anëtarësim në NATO brenda mandatit përmes partneritetit strategjik me SHBA-në; njohje nga shumica e anëtarëve të OKB-së.",
+     "vendi": "zotimet 33–35, f. 30–31"
     }
    },
    "fjale_kyce": "be bashkim evropian nato anetaresim"
@@ -255,6 +292,10 @@
     "PDK": {
      "permbledhje": "Kushte, trajnim e pajisje më të mira për policinë dhe policim në komunitet.",
      "vendi": "§9.1, §9.8"
+    },
+    "LDK": {
+     "permbledhje": "Veting në polici; forcim i policimit në lagje për sigurinë e shkollave; Qendër Kombëtare kundër Ekstremizmit dhe Terrorizmit në bashkëpunim me EUROPOL dhe INTERPOL.",
+     "vendi": "zotimet 24, 51–52, f. 21, 44"
     }
    },
    "fjale_kyce": "polic siguri krim"
@@ -271,6 +312,10 @@
     "PDK": {
      "permbledhje": "Zgjerim i sigurimit shëndetësor, ilaçe esenciale, modernizim i spitaleve, qendër emergjence.",
      "vendi": "§VI (6.1–6.17)"
+    },
+    "LDK": {
+     "permbledhje": "Zotime me shuma: QKUK e re me 38 klinika (500 mln €, dy faza në 6 vite), pajisje mjekësore 100 mln € në dy vitet e para, Fond i Sigurimeve Shëndetësore me kontribute 3.5% + 3.5% (viti i parë nga buxheti, rreth 150 mln €), kartelë shëndetësore kombëtare 30 mln €, mbulim i garantuar i barnave esenciale, linjë 24-orëshe për shëndetin mendor, spital rajonal në Mitrovicë.",
+     "vendi": "zotimet 12–20, f. 12–17"
     }
    },
    "fjale_kyce": "spital qkuk shendetesi mjek ilac"
@@ -283,6 +328,10 @@
     "AAK": {
      "permbledhje": "Banesa për çifte të reja përmes programeve qeveritare, partneriteteve publiko-private dhe subvencionimit të kredisë.",
      "vendi": "f. 66–67"
+    },
+    "LDK": {
+     "permbledhje": "Subvencionim i interesit të kredive hipotekare për blerësin e banesës së parë deri në 100,000 €; skema qiraje me mundësi blerjeje.",
+     "vendi": "zotimi 5, f. 7"
     }
    },
    "fjale_kyce": "banes strehim ceift kredi"
@@ -295,6 +344,10 @@
     "AAK": {
      "permbledhje": "Cilësi shkolle sipas standardeve perëndimore, mbështetje për mësuesit dhe rritje 40% e pagave të tyre.",
      "vendi": "f. 6, 9, 37"
+    },
+    "LDK": {
+     "permbledhje": "Standard i ri kombëtar për hyrje në profesionin e mësuesit, me qendër kombëtare testimi dhe rangim meritor (nuk prek mësuesit aktualë); modulet e AI dhe kodimit në kurrikulë nga klasa e katërt.",
+     "vendi": "zotimet 25, 76, f. 22, 65"
     }
    },
    "fjale_kyce": "mesues shkoll arsim para"
