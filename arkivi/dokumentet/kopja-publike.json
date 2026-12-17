@@ -19,7 +19,7 @@
   "sha256": "38d888dd8304eb47f1d1e2d8fac7f9fab29e4fb145ba38d40381e12e3d5c3583",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/arberbehluliks-dotcom.github.io/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6-7bde1b34.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261217210628/https://arberbehluliks-dotcom.github.io/kosova-arkivi/arkivi/dokumentet/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf"
  },
  "askapi.rks-gov.net/085719f6-0ef0-4365-afa7-9a02c8d10cf5-b5ca5604.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
@@ -1810,6 +1810,10 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "zka-rks.org/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06-9b9ea29d.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
  "zka-rks.org/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb-ad9691dd.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf",
   "sha256": "a8e949142bc40457d4307939b80ee5319ced7b32b928d9d31b8c494e38b1e199",
@@ -1823,6 +1827,10 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_9adfea16-3afa-46cc-8f9e-8c2b3c8baf6b-d9645ba4.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "zka-rks.org/2026_d2241568-1208-4ef9-a6bc-3b84629f992b-a3840633.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
  },
  "zka-rks.org/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd-eb4d2683.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2026_d9855bfb-7a2a-4ac3-8149-44199ab8ddcd.pdf",
@@ -1839,8 +1847,11 @@
   "wayback": ""
  },
  "zka-rks.org/2026_eb32250e-b3be-43f5-aad8-d361827e48ae-174d7f38.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "provuar": "2026-12-17"
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2026_eb32250e-b3be-43f5-aad8-d361827e48ae.pdf",
+  "sha256": "b46eb2a781f9920a7b7895585d051ab91f7ec4e9b8e8b054ab48f081b4f8394d",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_eb32250e-b3be-43f5-aad8-d361827e48ae-174d7f38.pdf",
+  "verifikuar": "2026-12-17",
+  "wayback": ""
  },
  "zka-rks.org/2026_ebe830ab-e206-41f8-8a16-328396c75722-52921df2.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2026_ebe830ab-e206-41f8-8a16-328396c75722.pdf",
@@ -1848,6 +1859,10 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_ebe830ab-e206-41f8-8a16-328396c75722-52921df2.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "zka-rks.org/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013-cb1a616c.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
  },
  "zubinpotok.rks-gov.net/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT-2c97b704.pdf": {
   "burimi": "https://zubinpotok.rks-gov.net/wp-content/uploads/2025/07/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT.pdf",

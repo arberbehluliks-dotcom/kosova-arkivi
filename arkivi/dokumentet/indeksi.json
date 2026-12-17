@@ -3716,14 +3716,56 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://zka-rks.org/cms/ReportFiles/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06-9b9ea29d.pdf",
+   "teksti": "zka-rks.org/2026_0b0dcc9e-ab33-400b-8eb9-4f739855df06-9b9ea29d.txt",
+   "bajte": 5479924,
+   "sha256": "b4923d54a731ea852c661ef03398d7d90c0cdd2d113cea25dfa9b5f9c7641374",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
+   "grupi": "zka",
+   "titulli": "ZKA, Raporti i auditimit të MMPHI-së për vitin 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://zka-rks.org/cms/ReportFiles/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013-cb1a616c.pdf",
+   "teksti": "zka-rks.org/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013-cb1a616c.txt",
+   "bajte": 1556525,
+   "sha256": "3e2474add17bb137af2be327e013f63bf877093914ba316d40db621841c867ae",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
+   "grupi": "zka",
+   "titulli": "ZKA, Raporti i auditimit të MPB-së për vitin 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://zka-rks.org/cms/ReportFiles/2026_d2241568-1208-4ef9-a6bc-3b84629f992b.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2026_d2241568-1208-4ef9-a6bc-3b84629f992b-a3840633.pdf",
+   "teksti": "zka-rks.org/2026_d2241568-1208-4ef9-a6bc-3b84629f992b-a3840633.txt",
+   "bajte": 1214838,
+   "sha256": "53071d67effccc47d4705a31e1f1f4315a0e6186d7a9ca08ec9939942df33cd5",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
+   "grupi": "zka",
+   "titulli": "ZKA, Raporti i auditimit të MASHTI-së për vitin 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-17",
  "permbledhje": {
-  "ruajtur": 262,
+  "ruajtur": 265,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 257
+  "total_urla": 258
  }
 }
