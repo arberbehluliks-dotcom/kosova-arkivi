@@ -5,6 +5,8 @@
 - Para çdo commit-i ekzekuto `python3 motor/kontrollo_gjithcka.py` (ndërtimi, testet e motorit, gatishmëria për dyqanet, «Pyete Kosovën»). Commit-i nuk bëhet nëse ka ❌. Çdo gabim i raportuar në chat shtohet së pari si rast te `motor/test_pyete.py` ose `motor/pyete_pritjet.json`, pastaj rregullohet.
 - Çdo seancë nis duke lexuar `DITARI.md` dhe mbyllet duke e përditësuar (çfarë u bë, çfarë mbetet, rreziqet, prioritetet).
 
+- Hulumtim i thellë për çdo temë (rregull i pronarit, 17.12.2026): kontrollohet çdo faqe e burimit deri në dokumentin e fundit, çdo PDF arkivohet, lexohet plotësisht dhe të dhënat nxirren; asnjë temë nuk mbyllet me përmbledhje faqeje ose me «nuk u gjet» pa listuar çfarë u kontrollua dhe çfarë mbetet.
+
 ## Gatishmëria për App Store dhe Google Play (e detyrueshme për çdo ndryshim)
 
 Platforma do të publikohet si aplikacion në App Store dhe Google Play. Çdo punë në këtë depo duhet të ruajë pranueshmërinë e saj:
