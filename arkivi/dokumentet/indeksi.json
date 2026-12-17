@@ -40,8 +40,8 @@
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
    "provuar": "2026-12-17",
-   "grupi": "programet-e-partive",
-   "titulli": "PDK, Programi Elektoral 2025 (kopje në onlinefiles)"
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   },
   "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf": {
    "statusi": "ruajtur",
@@ -3688,14 +3688,28 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://arberbehluliks-dotcom.github.io/kosova-arkivi/arkivi/dokumentet/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "arberbehluliks-dotcom.github.io/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6-7bde1b34.pdf",
+   "teksti": "arberbehluliks-dotcom.github.io/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6-7bde1b34.txt",
+   "bajte": 1736340,
+   "sha256": "38d888dd8304eb47f1d1e2d8fac7f9fab29e4fb145ba38d40381e12e3d5c3583",
+   "arkivuar": "2026-12-17",
+   "kontrolluar": "2026-12-17",
+   "grupi": "dokumentet-seed",
+   "titulli": "",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-17",
  "permbledhje": {
-  "ruajtur": 260,
+  "ruajtur": 261,
   "dështuar": 6,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 255
+  "total_urla": 256
  }
 }
