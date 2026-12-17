@@ -37,11 +37,11 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Ranillug | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Shtime | 1 | 0 | 0 | dokumente pa status projektesh |
 | Shtërpcë | 0 | 0 | 0 | asnjë dokument i arkivuar |
-| Skenderaj | 1 | 1 | 0 | dokumente pa status projektesh |
+| Skenderaj | 1 | 1 | 3 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Suharekë | 3 | 0 | 1 | me aktivitete |
-| Viti | 3 | 2 | 0 | dokumente pa status projektesh |
+| Viti | 3 | 2 | 5 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Vushtrri | 1 | 1 | 0 | dokumente pa status projektesh |
 | Zubin Potok | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
 
-**Përmbledhje:** 38 komuna · 19 me aktivitete të regjistruara · 11 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
+**Përmbledhje:** 38 komuna · 21 me aktivitete të regjistruara · 9 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
