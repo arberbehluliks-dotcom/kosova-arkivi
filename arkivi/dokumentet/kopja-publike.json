@@ -728,6 +728,10 @@
   "verifikuar": "2026-12-16",
   "wayback": ""
  },
+ "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves-2187e863.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-24-te-te-Qeverise-5f0c8506.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-24-te-te-Qeverise.pdf",
   "sha256": "ea54928f8179288908b1a053e6c75dd04e321cf569113ba98270c588be9d0e9a",
@@ -920,12 +924,28 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "mapl.rks-gov.net/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period--cd7cdba2.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
  "mapl.rks-gov.net/21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjend-acaee036.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2025/12/21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjenda.pdf",
   "sha256": "114b912b696ad2dc459acae38e2eaae76db27f728772830c9de0ad1e79217cff",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mapl.rks-gov.net/21_02_2025_Raporti-per-permbushjen-e-obligimeve-te-komunave-nga-Agjend-acaee036.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "mapl.rks-gov.net/Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-jan-87ea588f.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
+ "mapl.rks-gov.net/Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-jan-fc0efe1e.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
+ "mapl.rks-gov.net/Izvestaj-opstinskog-ucinka-za-2024-godinu-d405b58b.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
  },
  "mapl.rks-gov.net/MPG-2025-Shq-f9f6108d.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2025/11/MPG-2025-Shq.pdf",
@@ -948,6 +968,10 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "mapl.rks-gov.net/Opstina-Strpce-774f226e.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "provuar": "2026-12-17"
+ },
  "mapl.rks-gov.net/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG-b7a5c788.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf",
   "sha256": "158e29da34cc5adc3c5969975f2061584706663194ffe14ed8409b2076a71e6c",
@@ -955,12 +979,24 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "mapl.rks-gov.net/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-SRB-7d908b13.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
  "mapl.rks-gov.net/Raporti-i-performances-komunale-2025-4509c936.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf",
   "sha256": "7310af06ac1a9034028ec6cc99d292f287399ca94771ba5d79d31db35609bcaa",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mapl.rks-gov.net/Raporti-i-performances-komunale-2025-4509c936.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "mapl.rks-gov.net/Raporti-i-punes-se-Ministrise-se-Administrimit-te-Pushtetit-Lokal-Jana-7a55a407.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
+ },
+ "mapl.rks-gov.net/serb-RAPORTI-PER-VLERESIMIN-E-TRANSPARENCES-KOMUNALE-S-per-vitin-2025--0536dd00.docx": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
  },
  "mash.rks-gov.net/Raporti-i-Auditimit-2024.ENGpdf-ea02de5f.pdf": {
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2025/11/Raporti-i-Auditimit-2024.ENGpdf.pdf",
@@ -1101,6 +1137,10 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ngarkuar/ndsAL_draft1.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "novoberde.rks-gov.net/PROCESVERBAL-I-K.K-12.01.2018-3ea9bff7.doc": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
  },
  "obiliq.rks-gov.net/5.1-Raporti-Janar-Qershor-2026-c6785213.pdf": {
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf",
@@ -1319,6 +1359,10 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/rahovec.rks-gov.net/Raporti-i-punes-Janar-Qershor-2026-PDF-1-b8a1952b.pdf",
   "verifikuar": "2026-12-15",
   "wayback": ""
+ },
+ "shterpce.rks-gov.net/Izvestaj-javnog-razmatranja-za-ORP.srb_.-14.10.2025.-STEFAN.FINAL_.DOR-4e6d5228.docx": {
+  "gabim": "ngarkimi 503 ",
+  "provuar": "2026-12-17"
  },
  "shtime.rks-gov.net/PLANI-I-PUNES-SE-KABINETIT-TE-KRYETARIT-TE-KOMUNES-2026-5e9a8bc9.pdf": {
   "burimi": "https://shtime.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KABINETIT-TE-KRYETARIT-TE-KOMUNES-2026.pdf",
@@ -1752,5 +1796,9 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_ebe830ab-e206-41f8-8a16-328396c75722-52921df2.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "zubinpotok.rks-gov.net/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT-2c97b704.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "provuar": "2026-12-17"
  }
 }
