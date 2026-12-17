@@ -6,21 +6,31 @@ Kërkon rrjet të hapur dhe, për PDF, pdfplumber (pip install pdfplumber reques
 Nuk shkruan asgjë në arkiv vetë: prodhon propozime që shqyrtohen para publikimit."""
 import argparse, os, io, json, re, datetime, hashlib, sys
 import requests
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rezerva import merr_me_rezerve
 try: import pdfplumber
 except ImportError: pdfplumber = None
 
-def lexo(burimi):
-    r = requests.get(burimi["url"], timeout=60, headers={"User-Agent": "MonitoriPlanit/1.0"})
+def _merr_drejt(url):
+    r = requests.get(url, timeout=60, headers={"User-Agent": "MonitoriPlanit/1.0"})
     r.raise_for_status()
-    hash_ = hashlib.sha256(r.content).hexdigest()
+    return r.content
+
+def lexo(burimi):
+    # Faqja zyrtare së pari; vetëm kur lidhja refuzohet nga serverët e GitHub-it, kopja e Internet Archive (shih rezerva.py).
+    trup, info = merr_me_rezerve(burimi["url"], _merr_drejt)
+    burimi["_marre_nga"] = info
+    if info["burimi"] != "zyrtar": print(f"  ↪ {burimi['id']}: nga Internet Archive, kopja e {info['data_kopjes']}")
+    hash_ = hashlib.sha256(trup).hexdigest()
     if burimi["lloji"] == "pdf":
         if not pdfplumber: sys.exit("Mungon pdfplumber")
-        with pdfplumber.open(io.BytesIO(r.content)) as p:
+        with pdfplumber.open(io.BytesIO(trup)) as p:
             tekst = "\n".join((pg.extract_text() or "") for pg in p.pages)
             tabela = [t for pg in p.pages for t in pg.extract_tables()]
     else:
-        lidhje = "\n".join(f"{re.sub(r'<[^>]+>', ' ', t).strip()} => {h}" for h, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S))
-        tekst, tabela = re.sub(r"<[^>]+>", " ", r.text) + "\n\nLIDHJET\n" + lidhje, []
+        html = trup.decode("utf-8", errors="replace")
+        lidhje = "\n".join(f"{re.sub(r'<[^>]+>', ' ', t).strip()} => {h}" for h, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', html, re.S))
+        tekst, tabela = re.sub(r"<[^>]+>", " ", html) + "\n\nLIDHJET\n" + lidhje, []
     return tekst, tabela, hash_
 
 def tremujori_pas(q, vit): return (q + 1, vit) if q < 4 else (1, vit + 1)
@@ -141,7 +151,10 @@ def main():
             nd = krahaso(obs, r["seri"], r["periudha"], v, sot)
             if nd is None: perputhen.append({"seri": r["seri"], "periudha": r["periudha"], "vlera": v})
             nd and nd.update(burimi_emri=b["emri"], metodologjia=b.get("metodologjia", "Sipas dokumentit të burimit"), publikuar=b.get("publikuar"))
-            if nd: nd.update(burimi=b["url"], hash=h); ndryshime.append(nd)
+            if nd:
+                nd.update(burimi=b["url"], hash=h)
+                if b.get("_marre_nga", {}).get("burimi") == "internet-archive": nd.update(kopja=b["_marre_nga"])  # shënohet qartë që erdhi nga kopja
+                ndryshime.append(nd)
     json.dump({"data": sot, "ndryshime": ndryshime, "prova": prova, "perputhen": perputhen, "dokumente_te_reja": te_reja, "gabime": gabime}, open(a.dalja, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(ndryshime), "ndryshime,", len(prova), "vlera prove (rregull jo aktiv),", len(gabime), "gabime")
     if a.apliko: apliko(a.arkivi, obs, ndryshime, sot)

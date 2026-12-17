@@ -36,7 +36,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 11. **Kryqëzimi i vlerësimeve me një burim (rregulli kundër lojës me numra)** — 32 nga 42 vlerësimet e realizimit (data/realizimi-matja.json) mbështeten në një burim të vetëm (kryesisht KE 2026 ose ZKA). Për secilin: faqja e ministrisë, vendimet e Qeverisë, ASK/raport ndërkombëtar ose OJQ; shto burimin te `burimet` vetëm kur e mbështet vërtet vlerësimin.
 12. **🔁 Aktivitetet e bartura nga plani në plan** — krahaso PKZH 2021-2025 me SKZH/PKZH 2025-2027 dhe projektligjet 2026-2028; shëno ato që përsëriten. Rregulli në faqe thotë «Së shpejti»: pas zbatimit hiqe këtë fjalë.
 13. **Klasifikimi letër/terren për aktivitetet e reja** — çdo hyrje e re te realizimi.json kërkon hyrje te realizimi-matja.json (ndertimi.py ndalon ndryshe).
-14. **Faqet `rks-gov.net` refuzojnë serverët e GitHub-it** (17.12): 248 lidhje dhe 2 burime të motorit (vendimet e Qeverisë) nuk arrihen nga workflow-t, pra përditësimi automatik nga kryeministri.rks-gov.net nuk funksionon. Zgjidhje për t'u provuar: leximi përmes Internet Archive (`web.archive.org/web/2026/...`) ose një runner/ndërmjetës në Evropë. Deri atëherë këto burime përditësohen në seancë.
+14. **Faqet `rks-gov.net` refuzojnë serverët e GitHub-it** (17.12) — *rruga rezervë u ndërtua në të njëjtën ditë (`motor/rezerva.py`): motori dhe arkivimi marrin kopjen e Internet Archive kur faqja zyrtare refuzon; mbetet të shihet në ekzekutimin e parë nëse Internet Archive i arrin këto faqe.* 248 lidhje dhe 2 burime të motorit (vendimet e Qeverisë) nuk arrihen nga workflow-t, pra përditësimi automatik nga kryeministri.rks-gov.net nuk funksionon. Zgjidhje për t'u provuar: leximi përmes Internet Archive (`web.archive.org/web/2026/...`) ose një runner/ndërmjetës në Evropë. Deri atëherë këto burime përditësohen në seancë.
 15. **Lidhje burimesh me 404/500 (Roja, 17.12):** amkmk.rks-gov.net (raporti ZKA 2023 MKRS), epi.yale.edu/measure/2024/EPI, vetevendosje.org (zotimet 2025-2029), pdk.info (programi 2026) dhe një kopje e PDK-së, taxsummaries.pwc.com, internationalbudget.org. Për secilën: gjej adresën e re në faqen e institucionit ose lidhe me kopjen te `arkivi/`. Lista e përditësuar është te njoftimi «⚠️ Roja» në GitHub.
 
 ## Presin vendimin e pronarit
@@ -58,6 +58,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - `kontrollo_lidhjet.py`: nuk i numëron më butonat «Shpërndaje» si lidhje të prishura dhe nuk i pret adresat me kllapa (EULEX).
 - Rregulli i miliardëve: 4 shuma te «mint» (IHD 1.10 miliardë; bilanci i mallrave -3.57/-4.93/-5.63 miliardë) u kthyen nga milionë në miliardë.
 - Gjetje: prioritetet 14 dhe 15 më lart.
+
+### 17.12.2026 (vazhdim, 20:40) — vendimet 13–21 në faqe, rruga rezervë
+- **Vendimet e Qeverisë:** faqja tregonte vetëm mbledhjet 4–12 (lista `MATDEC` në `site/index.html`). U shtuan mbledhjet 13–21 (23.11–14.12.2026) nga PDF-të zyrtare të arkivuara, me pikat kryesore në gjuhë të thjeshtë; edhe `data/vendimet.json` (kontrolluar 17.12). Datat u kryqëzuan me listën në kryeministri.rks-gov.net/dokumente. Etiketa tani thotë «N pika kryesore», jo «N vendime» (p.sh. mbledhja 18 ka 17 vendime, ne japim 5 pikat kryesore). Verifikimi i pavarur (agjent i veçantë): të gjitha shifrat dhe datat përputhen; u korrigjuan «nis shpronësimi» → «vazhdon shqyrtimi i kërkesës» (15, 18), qiradhënia në Hanin e Elezit (Dogana është qiradhënëse, 13), data 26.08 (njoftimi i thirrjes), «kontingjencat» (14).
+- **Mbledhja e 22-të (16.12.2026):** adresa e PDF-së u gjet dhe u shtua te `data/arkivi-shtese.json`; pas arkivimit lexohet dhe shtohet.
+- **Rruga rezervë** `motor/rezerva.py`: vetëm për gabime rrjeti (jo 404), «Save Page Now» + kopja më e afërt e Internet Archive; motori e refuzon kopjen më të vjetër se 21 ditë dhe e shënon (`kopja`) në çdo ndryshim; arkivimi e shënon te `marre_nga`. Prova pa rrjet te `test_motor.py`.
 
 ### 14.12.2026
 - U krijua ky ditar dhe aftësia `pasqyra-e-kosoves`; u shkrua manuali i punës me Claude.

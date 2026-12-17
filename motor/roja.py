@@ -74,6 +74,8 @@ def main():
     pm = ix.get("permbledhje", {})
     if pm.get("dështuar"): probleme.append(f"Arkivi: {pm['dështuar']} dokumente nuk u ruajtën (nga {pm.get('total_urla','?')}); shih `arkivi/dokumentet/indeksi.json`")
     if pm: info.append(f"Arkivi: {pm.get('ruajtur','?')} dokumente të ruajtura")
+    ia = [u for u, d in (ix.get("dokumentet") or {}).items() if isinstance(d, dict) and d.get("marre_nga")]
+    if ia: info.append(f"{len(ia)} dokumente erdhën nga Internet Archive, sepse faqja zyrtare refuzoi serverët e GitHub-it")
 
     # 5. Kontrolli i faqes live.
     kl = (R / "data" / "kontrolli-live.md")

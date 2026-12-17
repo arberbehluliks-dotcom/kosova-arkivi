@@ -13,6 +13,8 @@ Rregulla:
 """
 import argparse, glob, hashlib, json, os, re, subprocess, sys, time, zipfile, datetime
 from urllib.parse import urlparse, unquote
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rezerva import kopja_ia, eshte_gabim_rrjeti
 
 EXT = r"(?:pdf|docx?|xlsx?|pptx?)"
 MAX_FILE = 40 * 1024 * 1024        # mbi 40 MB: shënohet "tepër i madh"
@@ -94,11 +96,14 @@ def tekst_ooxml(shteg, lloji):
         return ""
 
 
+KOPJET_IA = {}  # url -> info e kopjes, kur dokumenti erdhi nga Internet Archive
+
+
 def merr(url, kufi):
     import requests
     s = requests.Session()
     s.headers["User-Agent"] = "Mozilla/5.0 (compatible; MonitoriPlanitArkivi/1.0)"
-    gabim = ""
+    gabim, gabim_rrjeti = "", False
     for prov in range(3):
         try:
             r = s.get(url, timeout=(15, 90), stream=True, allow_redirects=True)
@@ -115,7 +120,19 @@ def merr(url, kufi):
             return bytes(buf), ""
         except Exception as e:
             gabim = type(e).__name__ + ": " + str(e)[:120]
+            gabim_rrjeti = eshte_gabim_rrjeti(e)
             time.sleep(2 * (prov + 1))
+    # Faqja zyrtare nuk u arrit (p.sh. rks-gov.net refuzon serverët e GitHub-it): provo kopjen e Internet Archive.
+    # Për një dokument (PDF/Word) kopja është i njëjti skedar, prandaj mosha e kopjes nuk e kufizon.
+    if gabim_rrjeti:
+        try:
+            trup, info = kopja_ia(url, max_dite=36500)
+            if len(trup) > kufi:
+                return None, "tepër i madh (>%d MB)" % (kufi // 1048576)
+            KOPJET_IA[url] = info
+            return trup, ""
+        except Exception as e2:
+            gabim += " | Internet Archive: " + str(e2)[:100]
     return None, gabim
 
 
@@ -182,6 +199,8 @@ def main():
         D[u] = {"statusi": "ruajtur", "skedari": rel, "teksti": txs, "bajte": len(trup), "sha256": sha, "arkivuar": sot(),
                 "kontrolluar": sot(), "grupi": x["grupi"], "titulli": x["titulli"], "lloji": lloji,
                 "tekst_i_lexueshem": bool(txs), "versione": versione}
+        if u in KOPJET_IA:
+            D[u]["marre_nga"] = KOPJET_IA[u]  # faqja zyrtare nuk u arrit; skedari erdhi nga Internet Archive
         stat["ri"] += 1
     # plotëso tekstin që mungon për skedarët e ruajtur (p.sh. kur pdftotext nuk ishte i instaluar)
     for v in D.values():

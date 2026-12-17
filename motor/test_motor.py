@@ -88,6 +88,28 @@ def test_pyetesori_pa_formulime_te_gabuara():
         assert e not in b, "Formulim i vjetër në pyetësor: " + e
 
 
+def test_rezerva_internet_archive():
+    """Kur faqja zyrtare refuzon lidhjen: kopja e Internet Archive, e shënuar; 404 nuk zëvendësohet; kopja e vjetër refuzohet."""
+    import urllib.error
+    from datetime import date
+    from rezerva import merr_me_rezerve, kopja_ia
+    sot = date(2026, 12, 17)
+    def hap(url, timeout):
+        if "/save/" in url: return b"", url
+        return b"PERMBAJTJA", "https://web.archive.org/web/20261215093000id_/https://kryeministri.rks-gov.net/dokumente/"
+    def refuzon(u): raise ConnectionRefusedError("[Errno 111] Connection refused")
+    trup, info = merr_me_rezerve("https://kryeministri.rks-gov.net/dokumente/", refuzon, hap=hap, sot=sot, ruaj=False)
+    assert trup == b"PERMBAJTJA" and info["burimi"] == "internet-archive" and info["data_kopjes"] == "2026-12-15" and info["mosha_dite"] == 2
+    trup, info = merr_me_rezerve("https://x.rks-gov.net/", lambda u: b"OK", hap=hap, sot=sot)
+    assert info == {"burimi": "zyrtar"}
+    def e404(u): raise urllib.error.HTTPError(u, 404, "Not Found", None, None)
+    try: merr_me_rezerve("https://x.rks-gov.net/a.pdf", e404, hap=hap, sot=sot, ruaj=False); assert False, "404 nuk duhet të zëvendësohet"
+    except urllib.error.HTTPError: pass
+    vjeter = lambda url, t: (b"", url) if "/save/" in url else (b"V", "https://web.archive.org/web/20260101000000id_/https://x/")
+    try: kopja_ia("https://x/", max_dite=21, hap=vjeter, sot=sot, ruaj=False); assert False, "kopja e vjetër duhet refuzuar"
+    except RuntimeError as e: assert "e vjetër" in str(e)
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
