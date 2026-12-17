@@ -1547,8 +1547,11 @@
   "wayback": ""
  },
  "www.deloitte.com/dttl-tax-kosovohighlights-2026-564de1d8.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "provuar": "2026-12-17"
+  "burimi": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-kosovohighlights-2026.pdf",
+  "sha256": "3f6018525c7109f95993502161a50b561e88210bc5f64f4bb295233faa382d06",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.deloitte.com/dttl-tax-kosovohighlights-2026-564de1d8.pdf",
+  "verifikuar": "2026-12-17",
+  "wayback": ""
  },
  "www.ecoi.net/S_2021_861_E-34d268a5.pdf": {
   "burimi": "https://www.ecoi.net/en/file/local/2062555/S_2021_861_E.pdf",
