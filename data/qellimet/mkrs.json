@@ -5,12 +5,18 @@
   {
    "qellimi": "Mbrojtja dhe zhvillimi i trashëgimisë kulturore",
    "status": "prog",
-   "permbledhje": "Ka restaurime dhe projekte, por realizimi i projekteve kapitale të trashëgimisë mbetet i ulët (rreth 40% në 2022-2024) dhe me vonesa.",
+   "permbledhje": "Ka restaurime dhe projekte. Projektet kapitale të trashëgimisë u realizuan rreth 40% në 2022-2024; në 2025 ministria realizoi 79% të investimeve kapitale, por ZKA nuk e ndan pjesën e trashëgimisë dhe 10 nga 17 rekomandimet e vitit të kaluar nuk u zbatuan.",
    "prova": [
+    {
+     "burimi": "ZKA, Raporti i auditimit të pasqyrave financiare të MKRS-së për vitin 2025 (qershor 2026)",
+     "lloji": "vendore-institucion",
+     "gjetja": "Opinion i kualifikuar. Investimet kapitale të ministrisë: 34.87 mln € të shpenzuara nga 43.96 mln € të buxhetit final (79%; raporti i ZKA-së për 2023 kishte gjetur 54%), kryesisht restaurim monumentesh, palestra dhe Lojërat Mesdhetare; ZKA nuk e ndan pjesën e trashëgimisë. 24 rekomandime (10 të përsëritura); nga 17 rekomandimet e vitit 2024 u zbatuan 6, 1 pjesërisht dhe 10 jo.",
+     "url": "https://zka-rks.org/cms/ReportFiles/2026_eb32250e-b3be-43f5-aad8-d361827e48ae.pdf"
+    },
     {
      "burimi": "ZKA, Raporti i auditimit të MKRS-së dhe AMMKM-së, viti 2023 (qershor 2024)",
      "lloji": "vendore-institucion",
-     "gjetja": "Opinion i kualifikuar. Investimet kapitale: 12.99 mln € nga 24.26 mln € të buxhetit (54%); punimet emergjente në Hamamin e Gazi Mehmet Pashës, shtëpinë në Prizren dhe hamamin e Mitrovicës (342,899 €) u vonuan; projekti i konservimit të Muzeut Kombëtar (95,000 €) u vonua.",
+     "gjetja": "Opinion i kualifikuar. Investimet kapitale: 13.00 mln € nga 24.26 mln € të buxhetit (54%); punimet emergjente në Hamamin e Gazi Mehmet Pashës, shtëpinë në Prizren dhe hamamin e Mitrovicës (342,899 €) u vonuan; projekti i konservimit të Muzeut Kombëtar (95,000 €) u vonua.",
      "url": "https://arberbehluliks-dotcom.github.io/kosova-arkivi/arkivi/dokumentet/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf"
     },
     {
