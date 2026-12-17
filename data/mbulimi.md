@@ -40,8 +40,8 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Skenderaj | 1 | 1 | 3 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Suharekë | 3 | 0 | 1 | me aktivitete |
 | Viti | 3 | 2 | 5 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
-| Vushtrri | 1 | 1 | 0 | dokumente pa status projektesh |
+| Vushtrri | 1 | 1 | 13 | me aktivitete (faza: pa të dhëna) |
 | Zubin Potok | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
 
-**Përmbledhje:** 38 komuna · 21 me aktivitete të regjistruara · 9 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
+**Përmbledhje:** 38 komuna · 22 me aktivitete të regjistruara · 8 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
