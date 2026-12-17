@@ -10,7 +10,7 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Drenas | 3 | 0 | 7 | me aktivitete |
 | Ferizaj | 4 | 0 | 5 | me aktivitete |
 | Fushë Kosovë | 2 | 0 | 0 | dokumente pa status projektesh |
-| Gjakovë | 3 | 0 | 0 | dokumente pa status projektesh |
+| Gjakovë | 3 | 0 | 20 | me aktivitete (faza: pa të dhëna) |
 | Gjilan | 1 | 0 | 13 | me aktivitete |
 | Graçanicë | 1 | 1 | 0 | dokumente pa status projektesh |
 | Hani i Elezit | 4 | 0 | 5 | me aktivitete |
@@ -44,4 +44,4 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Zubin Potok | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
 
-**Përmbledhje:** 38 komuna · 17 me aktivitete të regjistruara · 13 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
+**Përmbledhje:** 38 komuna · 18 me aktivitete të regjistruara · 12 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
