@@ -97,6 +97,8 @@ def tekst_ooxml(shteg, lloji):
 
 
 KOPJET_IA = {}  # url -> info e kopjes, kur dokumenti erdhi nga Internet Archive
+# Kufiri i kohës për rrugën rezervë në një ekzekutim: workflow-i ka afat 90 min dhe nuk guxon ta humbë punën e bërë.
+KOHA_IA = {"perdorur": 0.0, "kufiri": float(os.environ.get("ARKIVO_KOHA_IA", "1200"))}
 
 
 def merr(url, kufi):
@@ -124,15 +126,20 @@ def merr(url, kufi):
             time.sleep(2 * (prov + 1))
     # Faqja zyrtare nuk u arrit (p.sh. rks-gov.net refuzon serverët e GitHub-it): provo kopjen e Internet Archive.
     # Për një dokument (PDF/Word) kopja është i njëjti skedar, prandaj mosha e kopjes nuk e kufizon.
-    if gabim_rrjeti:
+    if gabim_rrjeti and KOHA_IA["perdorur"] < KOHA_IA["kufiri"]:
+        t0 = time.time()
         try:
-            trup, info = kopja_ia(url, max_dite=36500)
+            trup, info = kopja_ia(url, max_dite=36500, timeout=60)
             if len(trup) > kufi:
                 return None, "tepër i madh (>%d MB)" % (kufi // 1048576)
             KOPJET_IA[url] = info
             return trup, ""
         except Exception as e2:
             gabim += " | Internet Archive: " + str(e2)[:100]
+        finally:
+            KOHA_IA["perdorur"] += time.time() - t0
+    elif gabim_rrjeti:
+        gabim += " | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)"
     return None, gabim
 
 

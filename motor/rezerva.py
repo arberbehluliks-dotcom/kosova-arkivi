@@ -41,7 +41,7 @@ def kopja_ia(url, max_dite=21, ruaj=True, timeout=90, hap=_hap, sot=None):
     """Kthen (bajtët, info) nga Internet Archive ose ngre RuntimeError."""
     sot = sot or date.today()
     if ruaj:
-        try: hap("https://web.archive.org/save/" + url, 120)
+        try: hap("https://web.archive.org/save/" + url, min(120, timeout))
         except Exception: pass  # ruajtja është ndihmë, jo kusht; vazhdo me kopjen ekzistuese
         time.sleep(3)
     trup, fundi = hap(f"https://web.archive.org/web/{sot:%Y%m%d}id_/{url}", timeout)
