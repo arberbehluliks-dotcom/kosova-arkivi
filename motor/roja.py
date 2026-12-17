@@ -29,7 +29,8 @@ def main():
         runs = json.loads(Path(a.ekzekutimet).read_text())
         fundit = {}
         for r in sorted(runs, key=lambda x: x["createdAt"], reverse=True):
-            if r.get("status") == "completed": fundit.setdefault(r["workflowName"], r)
+            # «cancelled» = anuluar nga një ekzekutim më i ri (concurrency), jo dështim: kalohet te ekzekutimi i mëparshëm.
+            if r.get("status") == "completed" and r.get("conclusion") != "cancelled": fundit.setdefault(r["workflowName"], r)
         for emri, r in sorted(fundit.items()):
             if r["conclusion"] not in ("success", "skipped", "neutral"):
                 probleme.append(f"Workflow **{emri}** përfundoi me «{r['conclusion']}» ({r['createdAt'][:10]}): {r.get('url','')}")
