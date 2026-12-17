@@ -21,7 +21,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           gh run list -R "$GITHUB_REPOSITORY" -L 200 --json workflowName,status,conclusion,createdAt,url > /tmp/runs.json || echo "[]" > /tmp/runs.json
-          python3 motor/roja.py --ekzekutimet /tmp/runs.json > /tmp/roja.md; echo "kodi=$?" > /tmp/kodi
+          k=0; python3 motor/roja.py --ekzekutimet /tmp/runs.json > /tmp/roja.md || k=$?; echo "kodi=$k" > /tmp/kodi
           # Faqja live hapet sot?
           B="https://${GITHUB_REPOSITORY_OWNER}.github.io/kosova-arkivi/site/index.html"
           c=$(curl -s -o /tmp/f -w "%{http_code}" --max-time 40 -L "$B" || echo 000)
