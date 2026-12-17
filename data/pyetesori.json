@@ -3,22 +3,22 @@
  "prioritetet": [
   {
    "emoji": "🏥",
-   "situata": "Është mesnatë dhe dikush në familje ka nevojë urgjente për mjek. A je i sigurt se do ta marrë ndihmën?",
+   "situata": "Është mesnatë dhe dikujt në familje i duhet urgjentisht mjeku. A ke besim se do të marrë ndihmë në kohë?",
    "fusha": "msh",
    "pergjigjet": [
     "Jo, kjo më frikëson",
     "Jo plotësisht, por shpresoj",
-    "Po, jam i qetë"
+    "Po, kam besim"
    ]
   },
   {
    "emoji": "🎓",
-   "situata": "Një fëmijë do ta fillojë shkollën nesër. A beson se do të mësojë sa duhet?",
+   "situata": "Një fëmijë nis shkollën nesër. A beson se do të mësojë aq sa duhet?",
    "fusha": "mashti",
    "pergjigjet": [
     "Më shqetëson shumë",
     "Kam dyshime",
-    "Jam i sigurt"
+    "Kam besim të plotë"
    ]
   },
   {
@@ -27,63 +27,63 @@
    "fusha": "mfpt",
    "pergjigjet": [
     "Rrallë, jam në vështirësi",
-    "Mezi",
-    "Pothuajse gjithmonë"
+    "Mezi mjafton",
+    "Pothuajse çdo herë"
    ]
   },
   {
    "emoji": "⚡",
-   "situata": "Është dimër dhe rryma ndërpritet për tri orë. Sa të prek kjo?",
+   "situata": "Është dimër dhe energjia elektrike ndërpritet për tri orë. Sa ta vështirëson jetën kjo?",
    "fusha": "me",
    "pergjigjet": [
     "Shumë, më ndodh shpesh",
-    "Më krijon telashe",
+    "Mesatarisht, më krijon telashe",
     "Pak ose aspak"
    ]
   },
   {
    "emoji": "🛣️",
-   "situata": "Sa kohë dhe sa nerva të merr çdo ditë rruga për në punë ose në shkollë?",
+   "situata": "Sa kohë të merr çdo ditë udhëtimi për në punë ose në shkollë, dhe sa të lodh?",
    "fusha": "mmphi",
    "pergjigjet": [
-    "Shumë, është e lodhshme",
-    "Disi",
+    "Shumë, më lodh",
+    "Mesatarisht",
     "Pak ose aspak"
    ]
   },
   {
    "emoji": "🛡️",
-   "situata": "Kthehesh vonë natën, vetëm. Si ndihesh?",
+   "situata": "Po kthehesh vonë natën, vetëm. Sa siguri ndjen?",
    "fusha": "mpb",
    "pergjigjet": [
-    "I pasigurt",
+    "Pak ose aspak",
     "Varet nga vendi",
-    "I sigurt"
+    "Shumë"
    ]
   },
   {
    "emoji": "⚖️",
-   "situata": "Nëse të bëhet një padrejtësi, a beson se drejtësia do të vihet në vend shpejt?",
+   "situata": "Nëse të bëhet një padrejtësi, a beson se drejtësia do të vendoset shpejt?",
    "fusha": "md",
    "pergjigjet": [
-    "Jo, as nuk do të përpiqesha",
+    "Jo, as nuk do ta ndiqja",
     "Me vështirësi",
     "Po, besoj"
    ]
   },
   {
    "emoji": "🌾",
-   "situata": "Në treg: a gjen mjaft ushqime vendore me çmim të përballueshëm?",
+   "situata": "A gjen në treg mjaft ushqime vendore me çmim të përballueshëm?",
    "fusha": "mbpzhr",
    "pergjigjet": [
     "Rrallë",
     "Ndonjëherë",
-    "Po, zakonisht"
+    "Zakonisht po"
    ]
   },
   {
    "emoji": "🏘️",
-   "situata": "Ka një problem në lagje (ujë, mbeturina, rrugë). A e zgjidh komuna?",
+   "situata": "Kur lind një problem në lagje (ujë, mbeturina, rrugë), a e zgjidh komuna?",
    "fusha": "mapl",
    "pergjigjet": [
     "Rrallë, kjo më shqetëson",
@@ -93,12 +93,12 @@
   },
   {
    "emoji": "🎭",
-   "situata": "Ku mund të merren të rinjtë me art, sport ose argëtim në vendbanimin tënd?",
+   "situata": "A ka në vendbanimin tënd vende ku të rinjtë mund të merren me art, sport ose argëtim?",
    "fusha": "mkrs",
    "pergjigjet": [
-    "Pothuajse askund",
-    "Në pak vende",
-    "Ka mjaft vende"
+    "Pothuajse aspak",
+    "Ka pak",
+    "Ka mjaft"
    ]
   }
  ],

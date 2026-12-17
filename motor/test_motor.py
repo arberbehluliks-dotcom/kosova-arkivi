@@ -79,6 +79,15 @@ def test_numrat_e_komunave_perputhen_me_te_dhenat():
         assert int(n) == meas, "Matjet: teksti thotë %s, të dhënat %s" % (n, meas)
 
 
+def test_pyetesori_pa_formulime_te_gabuara():
+    """Pyetësori «Prioritetet e mia»: formulime të korrigjuara gjuhësore (17.12.2026), pa përgjigje të gjinisë mashkullore."""
+    import re
+    s = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    b = re.search(r"var PRIO = (\[\[.*?\]\]\]);", s, re.S).group(1)
+    for e in ("sa nerva", "vihet në vend", "do ta marrë ndihmën", "Jam i sigurt", "jam i qetë", "Po, zakonisht", "Në treg:"):
+        assert e not in b, "Formulim i vjetër në pyetësor: " + e
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
