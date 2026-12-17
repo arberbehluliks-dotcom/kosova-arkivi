@@ -7,7 +7,7 @@ Burimi: arkivi/dokumentet/kryeministri.rks-gov.net/. Çdo rresht: nr. i vendimit
 - 01/24 (19.06.2026): Emërohet Komisioni i Pranimit për kategorinë e lartë drejtuese për pozitën “Sekretar i Përgjithshëm” në Ministrinë e Industrisë, Ndërmarrësisë, Tregtisë dhe Inovacionit, në këtë përbërje: 1.1. — Ilir Mucaj, kryesues; 1.2. Jeton Qela, anët
 - 02/24 (19.06.2026): Emërohet Komisioni i Pranimit për kategorinë e lartë drejtuese për pozitën “Komisioner për Gjuhët” në këtë përbërje: ie, Edi Gusia, kryesuese; 42, Venera Cerkini, anëtare; 1.3. Bislim Bislimi, anëtar; 1.4. Arlinda Kamberaj, anëtare; 15. F
 - 03/24 (19.06.2026): Emërohet Komisioni i Pranimit për kategorinë e lartë drejtuese për pozitën “Drejtor Ekzekutiv” në Agjencinë e Kosovës për Produkte dhe Pajisje Medicinale, në këtë përbërje: 1.1. Vedat Maxhuni, kryesues; 1.2, Lyra Osmani, anëtare; LS. Avni
-- 04/24 (19.06.2026): [tekst i palexueshëm: shih PDF]
+- 04/24 (19.06.2026): Ndryshohet Vendimi 10/230 (13.11.2024) për Komisionin për Vlerësimin e Sistemeve të Informacionit dhe Komunikimit me Rëndësi Strategjike: ndryshim përbërjeje (lexuar nga PDF).
 - 05/24 (19.06.2026): Obligohet Komisioni nga pika 1. për zbatimin e këtij Vendimi. 3. Vendimi hyn në fugi ditën e publikimit në Gazetën Zyrtare të Republikës së Kosovës. Albin KURTI Kryeministër në detyrë i Republikës së Kosovës Tu dërgohet: © Zëvendëskryemini
 
 ## Vendimet-e-mbledhjes-se-25-te-te-Qeverise
@@ -27,7 +27,7 @@ Burimi: arkivi/dokumentet/kryeministri.rks-gov.net/. Çdo rresht: nr. i vendimit
 
 ## Vendimet-e-mbledhjes-se-26-te-te-Qeverise
 - 01/26 (30.06.2026): Aprovohet Raporti i Konsoliduar Vjetor për Funksionimin e Sistemit të Kontrollit të Brendshëm të Financave Publike, në Subjektet e Sektorit Publik, për vitin 2025. 2. Obligohet Sekretari i Përgjithshëm i Zyrës së Kryeministrit, që Raportin
-- 02/26 (30.06.2026): [tekst i palexueshëm: shih PDF]
+- 02/26 (30.06.2026): Autorizohet Ministria e Financave të hapë llogarinë «Fondi i Konfiskimit» në Llogarinë e Vetme të Thesarit; të hyrat nga konfiskimi i pasurisë së të hyra publike (lexuar nga PDF).
 
 ## Vendimet-e-mbledhjes-se-27-te-te-Qeverise
 - 01/27 (10.07.2026): Aprovohet alokimi i ndarjeve buxhetore në shumën prej 2,240,000€ (dy milionë e dyqind e dyzet mijë eurosh) për Radio Televizionin e Kosovës (RTK). 2. Mjetet sipas pikës 1. të këtij Vendimi alokohen nga ndarjet buxhetore të planifikuara për
@@ -53,11 +53,11 @@ Burimi: arkivi/dokumentet/kryeministri.rks-gov.net/. Çdo rresht: nr. i vendimit
 - 05/280 (19.12.2025): Miratohet shpronësimi për interes publik i pronave të paluajtshme, të cilat preken nga realizimi i projektit “Ndërtimi i Kycjes së Vitisë në Autoudhën “Arbën Xhaferi”, Prishtinë - zonat kadastrale: Gërlicë dhe Komogllavë, Komuna Ferizaj, d
 - 07/280 (19.12.2025): Miratohet shqyrtimi i mëtejmë i Kërkesës për shpronësim për interes publik të pronave të paluajtshme të pronarëve dhe zotëruesve të interesit, të cilat preken nga realizimi i projektit ”“Zejerimi i Rrugës Nacionale M25 Prishtinë - Podujevë
 - 08/280 (19.12.2025): Aprovohen Raporti i tretë i Punës së Komisionit për Vlerësimin e Sistemeve Shtetërore të Informacionit dhe Komunikimit me Rëndësi Strategjike, Lista e sistemeve të informacionit dhe komunikimit me rëndësi strategjike shtetërore dhe Lista e
-- 09/280 (19.12.2025): [tekst i palexueshëm: shih PDF]
+- 09/280 (19.12.2025): Ndryshohet Vendimi 05/220 (11.09.2024) për Komisionin e Ankesave për personat që u është refuzuar Certifikata e Sigurisë: ndryshim përbërjeje (lexuar nga PDF).
 - 10/280 (19.12.2025): Obligohet Komisioni nga pika 1. për zbatimin e këtij Vendimi. 3. Vendimi hyn në fugi ditën e publikimit në Gazetën Zyrtare të Republikës së Kosovës. Albin KURTI e c A Kryeministër në detyrë i Republikës së Kosovës Iu dërgohet: e Zëvendëskr
 - 12/280 (19.12.2025): Aprovohet ndarja e mjeteve buxhetore në shumë prej 2,297,290.00 € (dy milionë e dyqind e nëntëdhjeteshtatë myë e dyqind e nëntëdhjetë euro), për zbatimin e masave 3.6, 4.5 dhe 3.8 të Pakos së Ringjalljes Ekonomike. 2. Mjetet sipas pikës 1.
 - 13/280 (19.12.2025): Aprovohet ndarja e mjeteve buxhetore në shumë prej 1,500,000€ (një milion e pesëqind mijë euro) për subvencionimin e teksteve dhe materialeve mësimore. 2. Mjetet e lira buxhetore prej 1,000,000€ (një milion euro) gë rezultojnë të lira nga 
-- 14/280 (19.12.2025): [tekst i palexueshëm: shih PDF]
+- 14/280 (19.12.2025): Ndryshohet Aneksi 1 i Vendimit 15/158 (29.11.2013) për regjimin e vizave: ndryshon lista e shteteve me regjim vizash për hyrje në Kosovë; zbatojnë MPJD, MPB dhe Policia (lexuar nga PDF).
 - 15/280 (19.12.2025): Themelohet Komisioni Profesional për përzgjedhjen e artistit/ grupit të artistëve për ngritjen e “Memorialit për Familjen Jashari dhe Epopenë e UCK-së”, në Bashkinë Hora e Arbëreshëve, në Itali, donacion ky i Qeverisë së Republikës së Kosov
 - 16/280 (19.12.2025): Aprovohet ndarja e mjeteve buxhetore në shumë prej 50,000.00€ (pesëdhjetë mijë euro), me qëllim të mbështetjes financiare për mbulimin e shpenzimeve të trajtimit mjeckësor të veprimtarit të Republikës së Kosovës, z. Hafiz Gagica, i cili vu
 
@@ -73,5 +73,5 @@ Burimi: arkivi/dokumentet/kryeministri.rks-gov.net/. Çdo rresht: nr. i vendimit
 - 08/02 (20.02.2026): Aprovohet Rregullorja për Procedurën e Shqyrtimit Administrativ të Akteve të Komunave, 2. Obligohen Ministria e Administrimit të Pushtetit Lokal dhe institucionet e tjera kompetente për zbatimin e Rregullores nga pika 1. e këtij Vendimi. 3
 - 09/02 (20.02.2026): Themelohet Ndërmarrja Publike Lokale “Fushë Kosova” Sh. A., Fushë Kosovë, me 100% Aksione të Komunës së Fushë Kosovës. 2. Komuna e Fushë Kosovës autorizohet që të veprojë në emër të aksionarit të vetëm në NPL “Fushë Kosovë” Sh. A. dhe ti nd
 - 10/02 (20.02.2026): Themelohet Ndërmarija Publike Lokale “Eko Drenasi” Sh. A. Gllogoc, me 100% aksione të Komunës së Gllogocit. 2. Komuna e Gllogocit autorizohet gë të veprojë në emër të aksionarit të vetëm në NPL “Eko Drenasi” Sh. A. dhe ti ndërmarrë të gjith
-- 11/02 (20.02.2026): [tekst i palexueshëm: shih PDF]
+- 11/02 (20.02.2026): Ndryshohet Vendimi 01/64 (25.02.2022): Kosova zbaton sanksionet e BE-së ndaj Rusisë/Bjellorusisë për Ukrainën, të përditësuara deri më 18.12.2025 (lexuar nga PDF).
 - 12/02 (20.02.2026): Themelohet Zyra për Ekspertizë, Zbatim dhe Mbikëqyrje Strategjike, në kuadër të Zyrës së Kryeministrit (këtu e tutje referuar si: Zyrë). b) Paragrafi 2. mbi Detyrat dhe Përgjegjësitë kryesore të Zyrës ndryshon si në vijim: - Angazhimi i eks
