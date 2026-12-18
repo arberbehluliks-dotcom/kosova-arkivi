@@ -47,40 +47,11 @@
    ]
   },
   {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
-   "kodi": 502,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": 502,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": 502,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://pdk.info/library-content/pdk-programi-2026",
    "kodi": 404,
    "ku": [
     "data/dokumentet-burimore.json",
     "data/lidhjet-verifikuara.json"
-   ]
-  },
-  {
-   "url": "https://internationalbudget.org",
-   "kodi": 520,
-   "ku": [
-    "data/lidhjet-verifikuara.json",
-    "data/renditjet-per-verifikim.json"
    ]
   },
   {
@@ -139,6 +110,25 @@
     "data/qellimet/mfpt.json",
     "data/series.json",
     "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/msh.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "data/qellimet/mashti.json",
+    "data/qellimet/mkrs.json",
     "site/index.html"
    ]
   },
@@ -203,6 +193,15 @@
    "url": "https://www.kas.de/en/web/kosovo/single-title/-/content/parliamentary-oversight-of-security-sector-amid-external-threats-in-kosovo",
    "kodi": 403,
    "ku": [
+    "data/qellimet/mm.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/dokumentet-seed.json",
     "data/qellimet/mm.json",
     "site/index.html"
    ]
@@ -307,6 +306,27 @@
    ]
   },
   {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
    "ku": [
@@ -335,13 +355,6 @@
   },
   {
    "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
    "kodi": 429,
    "ku": [
     "data/arkivi-shtese.json"
