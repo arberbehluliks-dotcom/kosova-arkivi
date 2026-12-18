@@ -1,5 +1,5 @@
 {
- "azhurnuar": "2026-12-17",
+ "azhurnuar": "2026-12-18",
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
@@ -6238,33 +6238,6 @@
    "titulli": "Vizitë e një përfaqësuesi nga ekipi i Përfaqësuesit Special të BE-së për Dialogun Beograd-Prishtinë në Komunën e Zveçanit  Znj. Nina Suomalainen, përfaqësuese e ekipit të Përfaqësuesit Special të Bash",
    "url": "https://zvecan.rks-gov.net/news/vizite-e-nje-perfaqesuesi-nga-ekipi-i-perfaqesuesit-special-te-be-se-per-dialogun-beograd-prishtine-ne-komunen-e-zvecanit/",
    "data": "2026-11-18"
-  },
-  {
-   "id": "mzhr",
-   "emri": "Ministria e Zhvillimit Rajonal",
-   "lloji": "ministri",
-   "ministria": "mzhr",
-   "titulli": "The Kosovo delegation pays on official visit to the Government of Sarajevo Canton  A delegation from the Republic of Kosovo, led by the Minister of Regional Development, Rasim Demiri, has paid an offi",
-   "url": "https://mzhr.rks-gov.net/en/news/the-kosovo-delegation-pays-on-official-visit-to-the-government-of-sarajevo-canton/",
-   "data": "2026-11-17"
-  },
-  {
-   "id": "k-gjilan",
-   "emri": "Komuna e Gjilan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Komuna e Gjilanit nis shpërndarjen e 455 pakove “Baby Box” për të porsalindurit  Komuna e Gjilanit ka nisur shpërndarjen e grupit të parë të pakove “Baby Box”, përmes të cilave do të mbështeten...",
-   "url": "https://gjilan.rks-gov.net/news/komuna-e-gjilanit-nis-shperndarjen-e-455-pakove-baby-box-per-te-porsalindurit/",
-   "data": "2026-11-17"
-  },
-  {
-   "id": "k-prishtine",
-   "emri": "Komuna e Prishtinë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Njoftim për publikun – Mbledhja e tetë e Kuvendit të Kryeqytetit",
-   "url": "https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-tete-e-kuvendit-te-kryeqytetit-2/",
-   "data": "2026-11-17"
   }
  ]
 }
