@@ -38,11 +38,32 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
     "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
+   "kodi": "TimeoutError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
+   "kodi": 502,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
+   "kodi": 502,
+   "ku": [
     "site/index.html"
    ]
   },
@@ -119,16 +140,6 @@
    "ku": [
     "data/dokumentet-seed.json",
     "data/qellimet/msh.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.etf.europa.eu/sites/default/files/2026-03/Country%20Fiche%202025_Kosovo_EN_web.pdf",
-   "kodi": 403,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mashti.json",
-    "data/qellimet/mkrs.json",
     "site/index.html"
    ]
   },
