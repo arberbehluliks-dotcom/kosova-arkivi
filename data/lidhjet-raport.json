@@ -55,14 +55,14 @@
   },
   {
    "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": 502,
+   "kodi": "TimeoutError",
    "ku": [
     "site/index.html"
    ]
   },
   {
    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": 500,
+   "kodi": "TimeoutError",
    "ku": [
     "site/index.html"
    ]
