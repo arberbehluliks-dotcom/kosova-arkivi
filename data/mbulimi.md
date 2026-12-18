@@ -18,7 +18,7 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Junik | 2 | 0 | 8 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Kamenicë | 3 | 0 | 33 | me aktivitete |
 | Kaçanik | 2 | 1 | 18 | me aktivitete |
-| Kllinë | 2 | 2 | 17 | me aktivitete |
+| Klinë | 2 | 2 | 17 | me aktivitete |
 | Kllokot | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Leposaviq | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Lipjan | 3 | 1 | 14 | me aktivitete |
@@ -37,7 +37,7 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Ranillug | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Shtime | 1 | 0 | 0 | dokumente pa status projektesh |
 | Shtërpcë | 0 | 0 | 0 | asnjë dokument i arkivuar |
-| Skenderaj | 1 | 1 | 3 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
+| Skënderaj | 1 | 1 | 3 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Suharekë | 3 | 0 | 1 | me aktivitete |
 | Viti | 3 | 2 | 5 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Vushtrri | 1 | 1 | 13 | me aktivitete (faza: pa të dhëna) |

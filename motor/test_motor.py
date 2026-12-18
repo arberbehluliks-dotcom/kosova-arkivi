@@ -110,6 +110,17 @@ def test_rezerva_internet_archive():
     except RuntimeError as e: assert "e vjetër" in str(e)
 
 
+def test_komunat_e_veprimtarive_kane_panel():
+    """Çdo komunë te data/komunat-plani-veprimit.json duhet të ketë të njëjtin emër si paneli (MAPLL), përndryshe aktivitetet nuk lidhen me komunën (gabim i 18.12.2026: Kllinë/Klinë, Skenderaj/Skënderaj)."""
+    import re, json
+    s = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    m = re.search(r"MAPLL\s*=\s*(\{.*?\});", s, re.S)
+    panel = set(re.findall(r'"([^"]+)":\s*\[', m.group(1)))
+    kpv = json.load(open(os.path.join(_rrenja(), "data", "komunat-plani-veprimit.json"), encoding="utf-8"))["rreshtat"]
+    pa = sorted({r["k"] for r in kpv} - panel)
+    assert not pa, "Komuna pa panel: " + ", ".join(pa)
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
