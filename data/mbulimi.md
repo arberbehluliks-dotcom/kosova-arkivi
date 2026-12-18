@@ -9,12 +9,12 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Dragash | 2 | 2 | 15 | me aktivitete |
 | Drenas | 3 | 0 | 7 | me aktivitete |
 | Ferizaj | 4 | 0 | 5 | me aktivitete |
-| Fushë Kosovë | 2 | 0 | 0 | dokumente pa status projektesh |
+| Fushë Kosovë | 2 | 0 | 0 | lexuar 18.12: plani lokal për komunitetet Rom/Ashkali (të drejta, jo projekte kapitale), tabela e buxhetit e palexueshme; raporti i kryetarit s'është gjetur |
 | Gjakovë | 3 | 0 | 20 | me aktivitete (faza: pa të dhëna) |
 | Gjilan | 1 | 0 | 13 | me aktivitete |
-| Graçanicë | 1 | 1 | 0 | dokumente pa status projektesh |
+| Graçanicë | 1 | 1 | 0 | vetëm vendimi i Kuvendit; raporti 31.05–30.11.2024 (vendim.NR55-2024-KG.pdf) dhe pasqyrat 2025 (06-2026-2025.pdf) për t'u arkivuar |
 | Hani i Elezit | 4 | 0 | 5 | me aktivitete |
-| Istog | 1 | 0 | 0 | dokumente pa status projektesh |
+| Istog | 1 | 0 | 11 | me aktivitete (nga raporti financiar TM1 2026; pa raport fizik) |
 | Junik | 2 | 0 | 8 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Kamenicë | 3 | 0 | 33 | me aktivitete |
 | Kaçanik | 2 | 1 | 18 | me aktivitete |
@@ -23,7 +23,7 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Leposaviq | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Lipjan | 3 | 1 | 14 | me aktivitete |
 | Malishevë | 2 | 1 | 3 | me aktivitete |
-| Mamushë | 1 | 0 | 0 | dokumente pa status projektesh |
+| Mamushë | 1 | 0 | 0 | lexuar 18.12: plani i Drejtorisë së Administratës 2025 (turqisht), pa projekte kapitale |
 | Mitrovicë e Jugut | 4 | 1 | 19 | me aktivitete |
 | Mitrovicë e Veriut | 2 | 2 | 15 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Novobërdë | 0 | 0 | 0 | asnjë dokument i arkivuar |
@@ -35,7 +35,7 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Prizren | 5 | 0 | 5 | me aktivitete |
 | Rahovec | 9 | 1 | 13 | me aktivitete |
 | Ranillug | 0 | 0 | 0 | asnjë dokument i arkivuar |
-| Shtime | 1 | 0 | 0 | dokumente pa status projektesh |
+| Shtime | 1 | 0 | 12 | me aktivitete (faza: pa të dhëna; plani nuk jep shuma) |
 | Shtërpcë | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Skënderaj | 1 | 1 | 3 | me aktivitete (faza: pa të dhëna për pjesën më të madhe) |
 | Suharekë | 3 | 0 | 1 | me aktivitete |
@@ -44,4 +44,4 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Zubin Potok | 0 | 0 | 0 | asnjë dokument i arkivuar |
 | Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
 
-**Përmbledhje:** 38 komuna · 25 me aktivitete të regjistruara · 5 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
+**Përmbledhje:** 38 komuna · 27 me aktivitete të regjistruara · 3 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
