@@ -41,6 +41,17 @@ def main():
             if c["ka"] and not any(x in a for x in c["ka"]): gabime.append((c["q"], "mungon çfarë pritej: " + " / ".join(c["ka"])))
             for x in c["nuk"]:
                 if x in a: gabime.append((c["q"], "përmban çfarë s'duhet: " + x))
+        # Mbulimi: çdo aktivitet i planeve duhet të gjendet kur pyetet me titullin (kampion fiks: çdo i 14-ti i planit kombëtar, çdo i 7-ti i komunave).
+        # Matja e plotë (17.12.2026): komunat 275/276, plani kombëtar 541/547 → kampioni duhet të kalojë plotësisht.
+        import json as _j
+        _pl = lambda x: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x)).lower()
+        _kj = lambda t: re.sub(r"\s+", " ", t).lower()[:28]
+        pk = pg.evaluate("(window.PKZH||[]).map(r=>r[1])") or []
+        kv = _j.loads((R / "data" / "komunat-plani-veprimit.json").read_text(encoding="utf8"))["rreshtat"]
+        pyet = [(t, t) for t in pk[::14]] + [(r["t"], r["k"] + ": " + r["t"]) for r in kv[::7]]
+        for t, q in pyet:
+            n += 1
+            if _kj(t) not in _pl(pg.evaluate(JS, q)) and _kj(t)[:18] not in _pl(pg.evaluate(JS, q)): gabime.append((q[:80], "aktiviteti i planit nuk gjendet nga pyetja me titullin e tij"))
         if err: gabime.append(("JS", "; ".join(err[:3])))
         b.close()
     for g in gabime[:40]: print("GABIM:", *g)

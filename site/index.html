@@ -5966,7 +5966,7 @@ calc();
   function answerCore(q, tkOv) {
     lastPk = "";
     var qn = norm(q), tk = tkOv || toks(q), out = [], i;
-    if (/plan|premtim/.test(qn) && /realiz|zbatu|zbatim|ecur|ecje|perqind|%|progres|arritur|kryer/.test(qn) && !/komun|kryetar|partia|partit/.test(qn)) {
+    if (/plan|premtim/.test(qn) && /realiz|zbatu|zbatim|ecur|ecje|perqind|%|progres|arritur|kryer/.test(qn) && !/komun|kryetar|partia|partit/.test(qn) && tk.filter(function (w) { return w.length >= 4 && !/^(plan|plani|planit|punes|puna|qeveri\w*|realiz\w*|zbatu\w*|zbatim\w*|premtim\w*|perqind\w*|progres\w*|arritur|kryer|ecur\w*|ecje|2021|2025|2026|vit\w*|eshte)$/.test(w); }).length < 2) {
       var rc = { ok: 0, prog: 0, bad: 0 }, rn = 0;
       Object.keys(RZ).forEach(function (k) { var c = vzCls(RZ[k][0]); if (c !== "no") { rc[c]++; rn++; } });
       var hv = Math.round(vals.reduce(function (x, y) { return x + y; }, 0) / vals.length);
@@ -6004,6 +6004,10 @@ calc();
           lastPk = "";
           return "<b>" + esc(kn) + "</b><br>Në planin e punës të komunës nuk gjetëm aktivitet për këtë temë. Më poshtë është ajo që kemi në planet kombëtare për temën (nuk është specifike për " + esc(kn) + "):<br><br>" + gen + "<br>" + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
         }
+      }
+      if (kh.length && kq.length >= 2) {
+        var g2 = answerCore(q, kq); lastPk = "";
+        if (/^<b>Në planin e punës 2021–2025 ka/.test(g2)) kb += "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + g2.replace(/^<b>Në planin/, "<b>Edhe në planin kombëtar, në planin") + "<br>";
       }
       if (!kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + (kq.length && kpvFind(kn, []).length ? "Në planin e komunës nuk gjetëm aktivitet për këtë temë." : "Për këtë komunë nuk kemi ende aktivitete të lexuara nga plani i punës.") + "<br>";
       return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) gjenden në panelin e saj.' + kb + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
