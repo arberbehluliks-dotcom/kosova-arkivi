@@ -38,7 +38,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
@@ -48,7 +48,7 @@
   },
   {
    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
-   "kodi": "TimeoutError",
+   "kodi": 502,
    "ku": [
     "site/index.html"
    ]
@@ -62,9 +62,16 @@
   },
   {
    "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": 502,
+   "kodi": 500,
    "ku": [
     "site/index.html"
+   ]
+  },
+  {
+   "url": "https://shtime.rks-gov.net",
+   "kodi": 500,
+   "ku": [
+    "data/burime-aktivitetet.json"
    ]
   },
   {
@@ -73,6 +80,14 @@
    "ku": [
     "data/dokumentet-burimore.json",
     "data/lidhjet-verifikuara.json"
+   ]
+  },
+  {
+   "url": "https://internationalbudget.org",
+   "kodi": 520,
+   "ku": [
+    "data/lidhjet-verifikuara.json",
+    "data/renditjet-per-verifikim.json"
    ]
   },
   {
@@ -209,15 +224,6 @@
    ]
   },
   {
-   "url": "https://www.gfdrr.org/sites/default/files/2025-09/TAFF25_Project%20Fiche_Kosovo_Final.pdf",
-   "kodi": 403,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mm.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://pace.coe.int/en/files/35898/html",
    "kodi": 403,
    "ku": [
@@ -317,27 +323,6 @@
    ]
   },
   {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
-   "kodi": 403,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": 403,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": 403,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
    "ku": [
@@ -366,6 +351,13 @@
   },
   {
    "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
    "kodi": 429,
    "ku": [
     "data/arkivi-shtese.json"
