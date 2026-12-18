@@ -5901,7 +5901,7 @@ calc();
 <script>
 /* ---------- Pyete Kosovën: asistent që përgjigjet vetëm nga të dhënat e platformës ---------- */
 (function () {
-  var STOP = "a e i u te ne me nga per ka kane eshte jane si sa kur ku kush pse po dhe ose qe cfare cili cila cilat cilet bere bene ndodhi mund dua duhet ishte do qeveria qeverise kosove kosova kosoves ketu keto kjo ky ate tek mbi nen pas para vit viti vitin vitet".split(" ");
+  var STOP = "a e i u te ne me nga per ka kane eshte jane si sa kur ku kush pse po dhe ose qe cfare cili cila cilat cilet bere bene ndodhi mund dua duhet ishte do qeveria qeverise kosove kosova kosoves ketu keto kjo ky ate tek mbi nen pas para vit viti vitin vitet ben ministria ministrise ministrite ministri bejne planifikuar planifikon parashikon ecen ecuri".split(" ");
   var BKW = { "Punësimi": "punesim punesuar vende pune", "Papunësia": "papunesi papune", "Çmimet": "cmim cmimet inflacion shtrenjtim shtrenje", "Rritja ekonomike": "rritje ekonomi ekonomike pbb zhvillim", "Prodhimi për banor": "pbb banor te ardhura koke", "Paga minimale": "pag minimal", "Paga në administratë": "pag administrat publik", "Komunat": "komun performanc", "Gjyqësori": "gjyqesor drejtesi gjykat gjyq", "Rruga drejt BE-së": "evropian evropa anetaresim bashkimi" };
   var CTX = {};
   var DEF = ["Sa është realizuar plani i punës së Qeverisë?", "Sa është rritur çmimi i rrymës?"];
@@ -5938,16 +5938,23 @@ calc();
     add("a", "Përshëndetje! Më pyet gjithçka që të intereson. <span class='assrc'>Nuk shpik përgjigje: përgjigjem vetëm me të dhënat që ka kjo platformë, me burimin. Nëse nuk di diçka, e them.</span>");
   }
   function toks(q) {
-    return norm(q).replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(function (t) { return t && STOP.indexOf(t) < 0 && (t.length >= 3 || t === "be"); }).map(function (t) { return t === "be" ? "evropian" : t; });
+    return norm(q).replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(function (t) { return t && STOP.indexOf(t) < 0 && (t.length >= 3 || t === "be"); }).map(function (t) { return t === "be" ? "evropian" : /^(uji|ujin|ujit|ujra|ujrat|uje)$/.test(t) ? "uje" : t; });
   }
   function score(hay, tk) { var n = 0; tk.forEach(function (t) { if (tokOk(hay, t)) n++; }); return n; }
   function komFind(qn) {
     var names = Object.keys(typeof MAPLL !== "undefined" ? MAPLL : {}).concat(KOM.map(function (k) { return k[0]; }));
-    var best = null;
+    var best = null; komAmb = [];
     names.forEach(function (n) { var nn = norm(n); if (qn.indexOf(nn) >= 0 && (!best || nn.length > norm(best).length)) best = n; });
-    if (!best) names.forEach(function (n) { var nn = norm(n).slice(0, 6); if (!best && nn.length >= 5 && qn.indexOf(nn) >= 0) best = n; });
+    if (!best) {
+      var cand = []; names.forEach(function (n) { var nn = norm(n).slice(0, 6); if (nn.length >= 5 && qn.indexOf(nn) >= 0 && cand.map(norm).indexOf(norm(n)) < 0) cand.push(n); });
+      // dy komuna me të njëjtin fillim (Mitrovicë e Jugut / e Veriut): zgjidhet sipas fjalës dallues; pa të, pyetet qytetari (nuk hamendësohet)
+      var dis = cand.filter(function (n) { var w = norm(n).split(" ").pop().slice(0, 4); return cand.length > 1 && qn.indexOf(w) >= 0; });
+      if (dis.length === 1) best = dis[0]; else if (cand.length > 1) { komAmb = cand.filter(function (n, i) { return cand.map(norm).indexOf(norm(n)) === i; }); best = cand[0]; } else best = cand[0] || null;
+    }
     return best;
   }
+  var komAmb = [];
+  function sameK(a, b) { var na = norm(a), nb = norm(b); if (na === nb) return true; if (na.slice(0, 6) !== nb.slice(0, 6)) return false; var sa = /jugut|veriut/.exec(na), sb = /jugut|veriut/.exec(nb); return (sa || sb) ? !!(sa && sb && sa[0] === sb[0]) : true; }
   var lastPk = "";
   function mln(v) { return v >= 1e6 ? "€" + (v / 1e6).toFixed(2).replace(".", ",") + " mln" : "€" + Math.round(v / 1000) + " mijë"; }
   function kpvItem(x) {
@@ -5958,7 +5965,7 @@ calc();
   }
   function kpvFind(kn, tk) {
     var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t.length === 5 ? t.slice(0, 4) : t; });
-    return (KPV.rreshtat || []).filter(function (x) { return !kn || norm(x.k).slice(0, 6) === norm(kn).slice(0, 6); }).map(function (x) {
+    return (KPV.rreshtat || []).filter(function (x) { return !kn || sameK(x.k, kn); }).map(function (x) {
       var hay = norm(x.t + " " + x.s), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; }); return [x, n];
     }).filter(function (p) { return kn ? (!pst.length || p[1] > 0) : (p[1] >= Math.max(1, Math.ceil(pst.length * 0.6)) && (pst.length <= 2 || p[1] >= 2)); }).sort(function (a, b) { return b[1] - a[1]; }).map(function (p) { return p[0]; });
   }
@@ -5986,8 +5993,9 @@ calc();
       return '<b>Besimi më i lartë:</b> ' + esc(BES.besimi[0][1]) + ' (' + BES.besimi[0][2] + '%), ' + esc(BES.besimi[1][1]) + ' (' + BES.besimi[1][2] + '%). <b>Më i ulëti:</b> ' + esc(BES.besimi[12][1]) + ' (' + BES.besimi[12][2] + '%), ' + esc(BES.besimi[13][1]) + ' (' + BES.besimi[13][2] + '%).' + bsrc + go("Shih të gjitha institucionet", 'data-gom="bes"');
     }
     var kn = tkOv ? null : komFind(qn);
+    if (kn && komAmb.length > 1) return "Cilën komunë ke parasysh? Prek emrin:<br>" + komAmb.map(function (n) { return go(n, 'data-kgo="' + esc(n) + '"'); }).join("");
     if (kn) {
-      var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
+      var k = KOM.filter(function (r) { return sameK(r[0], kn); })[0];
       var ln = k ? (komPct(k) === null ? "nuk raportoi për vlerësimin e performancës" : "performanca 2024: " + k[1] + " nga 98 pikë") + " · transparenca buxhetore: " + k[2] + " nga 100" : "";
       var kq = tk.filter(function (t) { return norm(kn).indexOf(t.slice(0, 5)) < 0 && t !== "komuna" && t !== "komunes" && t !== "komuni"; }), kh = kpvFind(kn, kq), kb;
       var GEN = /^(rruga|rruge|rrugen|rruget|shkolla|shkolle|ujesjellesi|spitali|mbeturinat|stadiumi|parku|autostrada|projekti|projekte|plani|puna|buxheti)$/, sp = kq.filter(function (t) { return !GEN.test(t) && t.length >= 4; });
@@ -6006,8 +6014,9 @@ calc();
         }
       }
       if (kh.length && kq.length >= 2) {
-        var g2 = answerCore(q, kq); lastPk = "";
-        if (/^<b>Në planin e punës 2021–2025 ka/.test(g2)) kb += "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + g2.replace(/^<b>Në planin/, "<b>Edhe në planin kombëtar, në planin") + "<br>";
+        answerCore(q, kq); var pe = lastPk; lastPk = "";   // lastPk = pjesa e aktiviteteve (planit kombëtar dhe komunave) që gjeti answerCore
+        var pi = pe.indexOf("<b>Në planin e punës 2021–2025 ka");
+        if (pi >= 0) { var pj = pe.indexOf("<br><br><b>Në planet e komunave", pi); kb += "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + pe.slice(pi, pj > 0 ? pj : undefined).replace(/^<b>Në planin/, "<b>Edhe në planin kombëtar, në planin") + "<br>"; }
       }
       if (!kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + (kq.length && kpvFind(kn, []).length ? "Në planin e komunës nuk gjetëm aktivitet për këtë temë." : "Për këtë komunë nuk kemi ende aktivitete të lexuara nga plani i punës.") + "<br>";
       return '<b>' + esc(kn) + '</b>' + (ln ? '<br>' + esc(ln) + '.' : '') + '<br>Çdo gjë që kemi për këtë komunë (auditim, performancë, arsim, shëndetësi, planifikim) gjenden në panelin e saj.' + kb + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
@@ -6019,7 +6028,7 @@ calc();
     var pkHits = [], pkExtra = "";
     if (tk.length) {
       var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t; }), need = Math.max(1, Math.ceil(tk.length * 0.6)), lg = 0, cnt = [];
-      var pool = PKZH.filter(function (r) { return r[4] !== "a"; }).map(function (r) { return [r, norm(r[1] + " " + r[2] + " " + r[3])]; });
+      var pool = PKZH.map(function (r) { return [r, norm(r[1] + " " + r[2] + " " + r[3])]; });
       pst.forEach(function (s, i) { cnt[i] = pool.filter(function (p) { return p[1].indexOf(s) >= 0; }).length; });
       cnt.forEach(function (c, i) { if (c > 0 && (cnt[lg] === 0 || c < cnt[lg])) lg = i; });
       pkHits = pool.map(function (p) {
@@ -6030,7 +6039,7 @@ calc();
         var shown = pkHits.slice(0, 4);
         pkExtra = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës 2021–2025 ka " + pkHits.length + (pkHits.length === 1 ? " aktivitet" : " aktivitete") + " për këtë temë:</b><br>" + shown.map(function (x) {
           var r = x[0], z = rzOf(r[0]), unk = rzUnk(z[0]);
-          return "• <b>" + esc(r[1]) + "</b><span class=\"assrc\">" + esc((/^PKZH /.test(r[0]) ? r[0] : "PKZH " + r[0]) + " · " + r[2]) + "</span>" +
+          return "• <b>" + esc(r[1]) + "</b><span class=\"assrc\">" + esc((/^PKZH /.test(r[0]) ? r[0] : "PKZH " + r[0]) + " · " + (r[4] === "a" ? r[2].split(" · ")[0] + " · shuma: shih dokumentin zyrtar" : r[2])) + "</span>" +
             (unk ? "Faza e realizimit: <b>nuk është verifikuar</b>. Nuk kemi dëshmi të pavarur, prandaj nuk po japim vlerësim."
                  : "Faza e realizimit: <b>" + esc(z[0]) + "</b>. " + esc(z[1].length > 230 ? z[1].slice(0, 227).replace(/\s+\S*$/, "") + "…" : z[1]));
         }).join("<br><br>") + (pkHits.length > shown.length ? "<br><br>" : "") + go("Shih të gjitha aktivitetet (" + pkHits.length + ")", 'data-gos="' + esc(tk.join(" ")) + '"');
