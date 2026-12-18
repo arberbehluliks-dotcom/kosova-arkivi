@@ -5920,6 +5920,7 @@ calc();
     "#aspanel[hidden]{display:none}#aspanel .ash{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--brand-soft)}#aspanel .asp{font-size:12px;color:var(--muted);margin-top:2px}#asx{border:0;background:transparent;color:var(--fg);font-size:18px;cursor:pointer;padding:4px 8px}" +
     "#asmsgs{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:12px 14px;display:flex;flex-direction:column;gap:10px}.asb{max-width:92%;padding:10px 12px;border-radius:14px;font-size:15px;line-height:1.4;overflow-wrap:anywhere}.asb.u{align-self:flex-end;background:var(--brand);color:var(--onbrand)}.asb.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}.asb b{font-weight:700}" +
     ".asb .asv{font:800 24px/1.1 var(--font-display,inherit);display:block;margin:2px 0 4px}.asb .assrc{font-size:12px;color:var(--muted);display:block;margin-top:6px}" +
+    ".kdp{margin-top:10px;padding:8px 10px;border-left:3px solid #7aa2f7;background:rgba(127,127,127,.09);border-radius:6px}.kdp i{display:block;margin-top:6px;font-size:13px;line-height:1.45}.kdp mark{background:rgba(245,215,110,.35);color:inherit;border-radius:2px}" +
     ".asc{display:flex;flex-wrap:wrap;gap:6px;padding:6px 14px 4px;max-height:96px;overflow-y:auto}.asc button,.asb .asgo{border:1px solid var(--brand);background:var(--surface);color:var(--brand);border-radius:99px;padding:7px 11px;font:600 13px/1.2 var(--font-body,inherit);cursor:pointer;margin:6px 6px 0 0}.asb .asgo{background:var(--brand);color:var(--onbrand)}" +
     "#asform{display:flex;gap:8px;padding:10px 14px max(12px,env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}#asin{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:12px;padding:11px 12px;font:16px var(--font-body,inherit)}#asform button{border:0;background:var(--brand);color:var(--onbrand);border-radius:12px;padding:0 16px;font:700 14px var(--font-display,inherit);cursor:pointer}";
   document.head.appendChild(st); document.body.appendChild(btn); document.body.appendChild(pn);
@@ -6079,7 +6080,55 @@ calc();
     }
     return "Nuk kam të dhëna për këtë në platformë, prandaj nuk po jap përgjigje të hamendësuar. Kjo nuk do të thotë se nuk ka punë për temën: mund të jetë quajtur me fjalë të tjera." + go("Kërko në platformë", 'data-gos="' + esc(tk.join(" ")) + '"') + "<span class='assrc'>Provo: pagat, çmimet, papunësia, hekurudhat, ose emrin e komunës.</span>";
   }
-  function ask(q) { q = q.trim(); if (!q) return; try { $in.blur(); } catch (e) {} add("u", esc(q)); var h; try { h = answer(q); if (lastPk && h.indexOf("Në planin e punës") < 0) h += lastPk; } catch (e) { h = "Nuk e kuptova pyetjen. Provo me një fjalë kyçe, p.sh. “paga”, “çmimet” ose emrin e komunës."; } setTimeout(function () { var d = add("a", h); setTimeout(function () { fit(); $m.scrollTop = Math.max(0, d.offsetTop - $m.offsetTop - 8); }, 60); }, 150); }
+  // ===== Kërkim në dokumentet e arkivuara (pa AI, pa çelës; gjithçka në shfletues, asgjë nuk dërgohet askund) =====
+  var KD = { meta: null, c: {}, crc: null };
+  var KSTOP = " a e i u te ne me nga per ka kane jane eshte si sa kur ku qe dhe ose nje se do po jo por ky kjo keto ato ata ai ajo mbi nen pas para deri tek prej ishte duke edhe vet mund duhet dy tre sipas gjate nese apo kete vetem shume mjaft cdo ben cfare ministria ";
+  function kCrc(str) {
+    if (!KD.crc) { KD.crc = []; for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; KD.crc[n] = c >>> 0; } }
+    var x = 0xFFFFFFFF; for (var i = 0; i < str.length; i++) x = KD.crc[(x ^ str.charCodeAt(i)) & 0xFF] ^ (x >>> 8); return (x ^ 0xFFFFFFFF) >>> 0;
+  }
+  function kRr(t) { return t.length >= 6 ? t.slice(0, 5) : t.length === 5 ? t.slice(0, 4) : t; }
+  function kGet(path) { return KD.c[path] || (KD.c[path] = fetch("kerkimi/" + path).then(function (r) { if (!r.ok) throw new Error(path); return r.json(); })); }
+  function kNorm(t) { return t.toLowerCase().replace(/ë/g, "e").replace(/ç/g, "c"); }
+  function kEmri(d) { var t = d[0]; if (/^https?:/.test(t)) { try { t = decodeURIComponent(t.split("/").pop().replace(/\.[a-z]+$/i, "")).replace(/[-_]+/g, " "); } catch (e) { t = d[3] || t; } } return t; }
+  function kPjese(txt, rr) {
+    var ln = kNorm(txt), first = -1; rr.forEach(function (r) { var i = ln.indexOf(r); if (i >= 0 && (first < 0 || i < first)) first = i; });
+    var a = Math.max(0, first - 120), b = Math.min(txt.length, a + 380); a = a > 0 ? txt.lastIndexOf(" ", a) + 1 : 0;
+    var seg = txt.slice(a, b), ls = kNorm(seg), out = "", pos = 0, re = /[a-z0-9]+/g, m;
+    while ((m = re.exec(ls))) { if (rr.some(function (r) { return m[0].indexOf(r) === 0; })) { out += esc(seg.slice(pos, m.index)) + "<mark>" + esc(seg.slice(m.index, m.index + m[0].length)) + "</mark>"; pos = m.index + m[0].length; } }
+    return (a > 0 ? "… " : "") + out + esc(seg.slice(pos)).replace(/\s+/g, " ") + (b < txt.length ? " …" : "");
+  }
+  function kerkoDok(q) {
+    var rr = []; norm(q).replace(/[^a-z0-9\s]/g, " ").split(/\s+/).forEach(function (t) { if (t.length >= 3 && KSTOP.indexOf(" " + t + " ") < 0) { t = kRr(t); if (rr.indexOf(t) < 0) rr.push(t); } });
+    rr = rr.slice(0, 8);
+    if (!rr.length) return Promise.resolve("");
+    return kGet("meta.json").then(function (meta) {
+      return Promise.all(rr.map(function (r) { return kGet("i/" + (kCrc(r) % meta.kova) + ".json").then(function (b) { return b[r] || null; }); })).then(function (lists) {
+        var sc = {}, cnt = {};
+        lists.forEach(function (L) { if (!L) return; var idf = Math.log(meta.n / L.length), id = 0; L.forEach(function (dlt) { id += dlt; sc[id] = (sc[id] || 0) + idf; cnt[id] = (cnt[id] || 0) + 1; }); });
+        var need = rr.length <= 2 ? rr.length : Math.ceil(rr.length * 0.6);
+        var ids = Object.keys(sc).filter(function (i) { return cnt[i] >= need; }).sort(function (a, b) { return cnt[b] - cnt[a] || sc[b] - sc[a]; }).slice(0, 40);
+        if (!ids.length) return "";
+        return Promise.all(ids.map(function (i) { return kGet("p/" + Math.floor(i / meta.nga) + ".json").then(function (P) { return [i, P[i % meta.nga]]; }); })).then(function (pp) {
+          var perDok = {}, top = []; pp.forEach(function (x) { var d = x[1][0]; perDok[d] = (perDok[d] || 0) + 1; if (perDok[d] <= 2 && top.length < 4) top.push(x[1]); });
+          return top.map(function (p) {
+            var d = meta.dok[p[0]], cop = d[3] ? "../arkivi/dokumentet/" + d[3].split("/").map(encodeURIComponent).join("/") + (/\.pdf$/i.test(d[3]) ? "#page=" + p[1] : "") : "";
+            return '<div class="kdp"><b>' + esc(kEmri(d)) + '</b><span class="assrc">' + esc(d[2] ? d[2] + " · " : "") + "faqja " + p[1] + '</span><i>“' + kPjese(p[2], rr) + '”</i><span class="assrc">' + (cop ? '<a href="' + cop + '" target="_blank" rel="noopener">Hap kopjen në arkivin tonë</a> · ' : "") + '<a href="' + esc(d[1]) + '" target="_blank" rel="noopener">Burimi origjinal</a></span></div>';
+          }).join("");
+        });
+      });
+    });
+  }
+  window.pyeteKerkoDok = kerkoDok;
+  function kerkoNeDokumente(q, d) {
+    if (q.length < 6) return;
+    var box = document.createElement("div"); box.className = "kdok"; box.innerHTML = "<span class='assrc'>Po kërkoj te dokumentet e arkivuara…</span>"; d.appendChild(box);
+    kerkoDok(q).then(function (h) {
+      box.innerHTML = h ? "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Çfarë shkruhet në dokumentet e arkivuara</b><span class='assrc'>Citate nga dokumente zyrtare, jo vlerësim i platformës. Kontrolloje burimin para se ta përdorësh.</span>" + h : "<span class='assrc'>Nuk gjetëm pasazh që i përgjigjet kësaj pyetjeje në dokumentet e arkivuara.</span>";
+      setTimeout(function () { $m.scrollTop = Math.max(0, d.offsetTop - $m.offsetTop - 8); }, 60);
+    }).catch(function () { box.innerHTML = ""; });
+  }
+  function ask(q) { q = q.trim(); if (!q) return; try { $in.blur(); } catch (e) {} add("u", esc(q)); var h; try { h = answer(q); if (lastPk && h.indexOf("Në planin e punës") < 0) h += lastPk; } catch (e) { h = "Nuk e kuptova pyetjen. Provo me një fjalë kyçe, p.sh. “paga”, “çmimet” ose emrin e komunës."; } setTimeout(function () { var d = add("a", h); setTimeout(function () { fit(); $m.scrollTop = Math.max(0, d.offsetTop - $m.offsetTop - 8); }, 60); if (/Nuk kam të dhëna për këtë në platformë|Nuk gjetëm/.test(h)) kerkoNeDokumente(q, d); }, 150); }
   var lockY = 0, touch = window.matchMedia && matchMedia("(pointer: coarse)").matches;
   function lock() { lockY = window.scrollY || 0; var b = document.body.style; b.position = "fixed"; b.top = -lockY + "px"; b.left = "0"; b.right = "0"; b.width = "100%"; b.overflow = "hidden"; document.documentElement.style.overscrollBehavior = "none"; }
   function unlock() { var b = document.body.style; b.position = ""; b.top = ""; b.left = ""; b.right = ""; b.width = ""; b.overflow = ""; document.documentElement.style.overscrollBehavior = ""; window.scrollTo(0, lockY); }
