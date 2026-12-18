@@ -32,6 +32,7 @@ def main():
                 if re.search(r"kemi \d+ aktivitet[e]?:", a) and "për këtë temë" not in a and "kombëtare" not in a:
                     gabime.append((q, "karta e komunës pa lidhje me temën"))
                 if not a.strip(): gabime.append((q, "përgjigje bosh"))
+                if "Rruga drejt BE-së" in a: gabime.append((q, "karta «Rruga drejt BE-së» e përputhur rastësisht me fjalën «rruga» (pyetja nuk është për BE)"))
             a = pg.evaluate(JS, k)
             if k.lower()[:5] not in a.lower(): gabime.append((k, "pyetja vetëm me emrin nuk e hap komunën"))
         import json

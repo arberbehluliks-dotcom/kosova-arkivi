@@ -5957,7 +5957,7 @@ calc();
       (x.bu ? "<span class=\"assrc\">Burimi: <a href=\"" + esc(x.bu) + "\" target=\"_blank\" rel=\"noopener\">" + esc(x.bl || "dokumenti i komunës") + "</a></span>" : "");
   }
   function kpvFind(kn, tk) {
-    var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t; });
+    var pst = tk.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t.length === 5 ? t.slice(0, 4) : t; });
     return (KPV.rreshtat || []).filter(function (x) { return !kn || norm(x.k).slice(0, 6) === norm(kn).slice(0, 6); }).map(function (x) {
       var hay = norm(x.t + " " + x.s), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; }); return [x, n];
     }).filter(function (p) { return kn ? (!pst.length || p[1] > 0) : (p[1] >= Math.max(1, Math.ceil(pst.length * 0.6)) && (pst.length <= 2 || p[1] >= 2)); }).sort(function (a, b) { return b[1] - a[1]; }).map(function (p) { return p[0]; });
@@ -5990,10 +5990,17 @@ calc();
       var k = KOM.filter(function (r) { return norm(r[0]).slice(0, 6) === norm(kn).slice(0, 6); })[0];
       var ln = k ? (komPct(k) === null ? "nuk raportoi për vlerësimin e performancës" : "performanca 2024: " + k[1] + " nga 98 pikë") + " · transparenca buxhetore: " + k[2] + " nga 100" : "";
       var kq = tk.filter(function (t) { return norm(kn).indexOf(t.slice(0, 5)) < 0 && t !== "komuna" && t !== "komunes" && t !== "komuni"; }), kh = kpvFind(kn, kq), kb;
+      var GEN = /^(rruga|rruge|rrugen|rruget|shkolla|shkolle|ujesjellesi|spitali|mbeturinat|stadiumi|parku|autostrada|projekti|projekte|plani|puna|buxheti)$/, sp = kq.filter(function (t) { return !GEN.test(t) && t.length >= 4; });
+      if (kh.length && sp.length) {
+        var spq = sp.map(function (t) { return t.length >= 6 ? t.slice(0, 5) : t.length === 5 ? t.slice(0, 4) : t; });
+        if (!kh.some(function (x) { var h = norm(x.t + " " + x.s); return spq.some(function (w) { return h.indexOf(w) >= 0; }); }))
+          return "<b>" + esc(kn) + "</b><br>Nuk gjetëm «" + esc(sp.join(" ")) + "» në planin e punës të komunës." + (ln ? "<br>" + esc(ln) + "." : "") + "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Aktivitete të tjera për këtë temë në planin e komunës (" + kh.length + "):</b><br>" + kh.slice(0, 4).map(kpvItem).join("<br><br>") + "<br>" + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
+      }
       if (kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës dhe buxhetin e komunës 2026 kemi " + kh.length + (kh.length === 1 ? " aktivitet" : " aktivitete") + (kq.length ? " për këtë temë" : "") + ":</b><br>" + kh.slice(0, 4).map(kpvItem).join("<br><br>") + "<br>";
       else if (kq.length) {
         var gen = answerCore(q, kq);
-        if (gen.indexOf("Nuk kam të dhëna") !== 0) {
+        // Karta kombëtare lejohet vetëm nëse është aktivitet i planit 2021–2025 (jo kartë e përgjithshme që përputhet rastësisht me një fjalë të titullit).
+        if (gen.indexOf("Nuk kam të dhëna") !== 0 && gen.indexOf("Në planin e punës 2021–2025 ka") >= 0) {
           lastPk = "";
           return "<b>" + esc(kn) + "</b><br>Në planin e punës të komunës nuk gjetëm aktivitet për këtë temë. Më poshtë është ajo që kemi në planet kombëtare për temën (nuk është specifike për " + esc(kn) + "):<br><br>" + gen + "<br>" + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
         }
@@ -6030,7 +6037,7 @@ calc();
     if (!pkHits.length && kg.length) pkHits = kg;
     lastPk = pkExtra;
     var BD = window.BOARDDATA || [];
-    var sc = BD.map(function (b) { return [b, score(norm(b.q + " " + (BKW[b.q] || "")), tk)]; }).filter(function (x) { return x[1] > 0; }).sort(function (a, b) { return b[1] - a[1]; });
+    var sc = BD.map(function (b) { return [b, score(norm(b.q + " " + (BKW[b.q] || "")), tk)]; }).filter(function (x) { return x[1] > 0 && (x[0].q !== "Rruga drejt BE-së" || /\bbe\b|bashkim|evrop|anetares|integrim|kandidat|kriter|negociat|liberalizim|vize/.test(qn)); }).sort(function (a, b) { return b[1] - a[1]; });
     if (tk.length && sc.length && sc[0][1] >= (pkHits.length ? tk.length : Math.ceil(tk.length / 2))) {
       var top = sc.filter(function (x) { return x[1] === sc[0][1]; }).slice(0, 2);
       return top.map(function (x) {
