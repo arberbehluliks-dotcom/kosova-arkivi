@@ -32,6 +32,11 @@ def main():
             if h and ("Burimi origjinal" not in h or "faqja " not in h): gabime.append((q, "mungon burimi ose faqja"))
         for q in JO:
             if pg.evaluate("q=>window.pyeteKerkoDok(q)", q): gabime.append((q, "ktheu rezultat për pyetje pa kuptim"))
+        # offline: pasi faqja është vizituar një herë, hapet dhe kërkon pa rrjet
+        pg.wait_for_timeout(1500); pg.context.set_offline(True); pg.reload(); pg.wait_for_timeout(2000)
+        if len(pg.inner_text("body")) < 1000: gabime.append(("offline", "faqja nuk hapet pa rrjet"))
+        h = pg.evaluate("q=>window.pyeteKerkoDok(q).catch(()=>'')", ARTA[1][0])
+        if not h: gabime.append(("offline", "kërkimi nuk punon pa rrjet për pyetje të përdorur më parë"))
         if err: gabime.append(("JS", "; ".join(err[:3])))
         b.close()
     srv.shutdown()
