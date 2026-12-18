@@ -4,6 +4,13 @@
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
+   "url": "https://crmm.atk-ks.org/sq/Public/CalculatorDetail?id=17",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
    "ku": [
@@ -38,7 +45,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
@@ -48,7 +55,7 @@
   },
   {
    "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
-   "kodi": 502,
+   "kodi": 500,
    "ku": [
     "site/index.html"
    ]
@@ -65,13 +72,6 @@
    "kodi": "TimeoutError",
    "ku": [
     "site/index.html"
-   ]
-  },
-  {
-   "url": "https://shtime.rks-gov.net",
-   "kodi": 500,
-   "ku": [
-    "data/burime-aktivitetet.json"
    ]
   },
   {
@@ -303,14 +303,6 @@
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
