@@ -227,6 +227,11 @@
   "wayback": "",
   "wayback_gabim": 429
  },
+ "decan.rks-gov.net/Raporti-2025-804a2209.docx": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "decan.rks-gov.net/Raporti-6-mujor-i-punes-se-Kryetarit-2026-2074c228.pdf": {
   "burimi": "https://decan.rks-gov.net/wp-content/uploads/2026/07/Raporti-6-mujor-i-punes-se-Kryetarit-2026.pdf",
   "sha256": "2b5cb6ac56333d96f1738cd764480c1d6d0749e66d889352b231b2c496a4f0cf",
@@ -375,12 +380,22 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "gracanica.rks-gov.net/06-2026-2025-b2bbfd27.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "gracanica.rks-gov.net/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMU-e411624e.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
   "sha256": "7898fcff2fee0f3f17ad4c95da4681dda8811314aef1329e5269af6bdadb631b",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMU-e411624e.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "gracanica.rks-gov.net/vendim.NR55-2024-KG-02943622.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "haniielezit.rks-gov.net/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026-3480f648.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
@@ -409,6 +424,11 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-per-publikim-0e6b2d97.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "haniielezit.rks-gov.net/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane--9befd8da.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "hdr.undp.org/HDR25_Statistical_Annex_HDI_Table-f85b2972.pdf": {
   "burimi": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
@@ -1018,6 +1038,16 @@
   "verifikuar": "2026-12-17",
   "wayback": ""
  },
+ "mapl.rks-gov.net/RAPORT-PERMBLEDHES-I-PROJEKTEVE-TE-REALIZUARA-NGA-MAPL-NE-BASHKEPUNIM--fcaf4638.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
+ "mapl.rks-gov.net/Raport-per-zbatimin-e-Programit-Nacional-per-Zhvillim-Ekonomik-Lokal-2-ec96269c.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "mapl.rks-gov.net/Raporti-i-performances-komunale-2025-4509c936.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-performances-komunale-2025.pdf",
   "sha256": "7310af06ac1a9034028ec6cc99d292f287399ca94771ba5d79d31db35609bcaa",
@@ -1031,6 +1061,16 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mapl.rks-gov.net/Raporti-i-punes-se-Ministrise-se-Administrimit-te-Pushtetit-Lokal-Jana-7a55a407.pdf",
   "verifikuar": "2026-12-17",
   "wayback": ""
+ },
+ "mapl.rks-gov.net/Raporti-permbledhes-2024_Shqip-3c79de8f.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
+ "mapl.rks-gov.net/SUMMARY-REPORT-OF-PROJECTS-IMPLEMENTED-BY-MLGA-IN-COOPERATION-WITH-MUN-65e417bf.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "mapl.rks-gov.net/serb-RAPORTI-PER-VLERESIMIN-E-TRANSPARENCES-KOMUNALE-S-per-vitin-2025--0536dd00.docx": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/06/serb-RAPORTI-PER-VLERESIMIN-E-TRANSPARENCES-KOMUNALE-S-per-vitin-2025-m.docx",
@@ -1108,6 +1148,11 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceeveriut.rks-gov.net/Raporti-i-Punes-Janar-Qershor-2025-02f4291a.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "mzhr.rks-gov.net/838DC68B-AB0F-4DD3-B892-517A5E9B9823-09c6a250.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "ngarkuar/06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf": {
   "burimi": "ngarkuar:06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf",
@@ -1509,6 +1554,11 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/vushtrri.rks-gov.net/Plani-i-punes-i-Kryetarit-Qeverise-Komunale-per-vitin-2026-a6334fa3.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "vushtrri.rks-gov.net/Tabela-4.2-Financimi-i-investimeve-kapitale-2026-PDF-2f4be19c.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "weber-new.s3.us-west-2.amazonaws.com/PDC-Monitor-Report-Kosovo-2024-2025-d81b61ed.pdf": {
   "burimi": "https://weber-new.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/05/31180351/PDC-Monitor-Report-Kosovo-2024-2025.pdf",
