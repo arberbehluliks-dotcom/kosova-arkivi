@@ -4178,14 +4178,28 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": false,
    "versione": []
+  },
+  "https://zubinpotok.rks-gov.net/wp-content/uploads/2026/12/Vendim-per-miratimin-e-Buxhetit-te-Komunes-se-Zubin-Potokut-per-vitin-2024-dhe-parashikimet-buxhetore-per-vitet-2025–2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zubinpotok.rks-gov.net/Vendim-per-miratimin-e-Buxhetit-te-Komunes-se-Zubin-Potokut-per-vitin--b29e4ebb.pdf",
+   "teksti": "",
+   "bajte": 290518,
+   "sha256": "71b378f348fb6af3d69cfb99b945c58da538bf1f80b670ef91fa0e8f1062413f",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Zubin Potok, Vendim për miratimin e buxhetit 2024 dhe parashikimet 2025–2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-19",
  "permbledhje": {
-  "ruajtur": 296,
+  "ruajtur": 297,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 289
+  "total_urla": 290
  }
 }
