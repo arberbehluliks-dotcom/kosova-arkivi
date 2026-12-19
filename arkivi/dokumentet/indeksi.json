@@ -4192,14 +4192,56 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": false,
    "versione": []
+  },
+  "https://dragash.rks-gov.net/wp-content/uploads/2026/08/19.-KAB-2027-2029-Vendim-Lista-e-investimeve-kapitale.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "dragash.rks-gov.net/19.-KAB-2027-2029-Vendim-Lista-e-investimeve-kapitale-46754a8b.pdf",
+   "teksti": "dragash.rks-gov.net/19.-KAB-2027-2029-Vendim-Lista-e-investimeve-kapitale-46754a8b.txt",
+   "bajte": 1747256,
+   "sha256": "2e6d8e590098e9b3373fd7d603cdfb34bf55f65c16a30362ead3b229cd0f05b8",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Dragash, KAB 2027–2029, vendim dhe lista e investimeve kapitale",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Mars-2026-PDF.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ferizaj.rks-gov.net/Raporti-Financiar-Janar-Mars-2026-PDF-7500aafb.pdf",
+   "teksti": "ferizaj.rks-gov.net/Raporti-Financiar-Janar-Mars-2026-PDF-7500aafb.txt",
+   "bajte": 296883,
+   "sha256": "50f3277b5bdf7f7d1e260601aadcfe1a098e43c93a88ac840ca76640f5e6fa2f",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Ferizaj, Raporti financiar janar–mars 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://podujeve.rks-gov.net/wp-content/uploads/2026/01/KAB-2026-2028-FINALE-3.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "podujeve.rks-gov.net/KAB-2026-2028-FINALE-3-ab1f06b5.pdf",
+   "teksti": "podujeve.rks-gov.net/KAB-2026-2028-FINALE-3-ab1f06b5.txt",
+   "bajte": 816394,
+   "sha256": "b81857a38bad037752632cb02fc8d8f8b04998b05f168558b703638dfb9215ec",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Podujevë, KAB 2026–2028",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-19",
  "permbledhje": {
-  "ruajtur": 297,
+  "ruajtur": 300,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 290
+  "total_urla": 293
  }
 }
