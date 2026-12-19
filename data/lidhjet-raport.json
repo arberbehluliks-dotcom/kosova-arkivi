@@ -1,6 +1,6 @@
 {
- "data": "2026-12-18",
- "kontrolluar": 481,
+ "data": "2026-12-19",
+ "kontrolluar": 491,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -38,32 +38,11 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=XK",
-   "kodi": 500,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": 500,
-   "ku": [
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": 500,
-   "ku": [
     "site/index.html"
    ]
   },

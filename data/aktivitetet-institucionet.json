@@ -1,5 +1,5 @@
 {
- "azhurnuar": "2026-12-18",
+ "azhurnuar": "2026-12-19",
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
@@ -19,6 +19,15 @@
    "titulli": "Mbledhja e -VII- (shtatë) urgjente e Komitetit për Politikë dhe Financa për vitin 2026, e cila do të mbahet ditën e hënë me datë:  duke filluar nga ora: 11:00.  RENDI I DITËS 1.Shqyrtimi dhe miratimi ",
    "url": "https://malisheve.rks-gov.net/news/mbledhja-e-vii-shtate-urgjente-e-komitetit-per-politike-dhe-financa-per-vitin-2026-e-cila-do-te-mbahet-diten-e-hene-me-date-21-12-2026-duke-filluar-nga-ora-1100/",
    "data": "2026-12-21"
+  },
+  {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "PRICES OF PETROLEUM PRODUCTS FOR THE DATE",
+   "url": "https://minti.rks-gov.net/en/news/prices-of-petroleum-products-for-the-date-19-12-2026/",
+   "data": "2026-12-19"
   },
   {
    "id": "mint",
@@ -90,6 +99,60 @@
    "ministria": null,
    "titulli": "Komiteti për Politikë dhe Financa mban mbledhjen e dymbëdhjetë të rregullt për vitin 2026",
    "url": "https://haniielezit.rks-gov.net/news/komiteti-per-politike-dhe-financa-mban-mbledhjen-e-dymbedhjete-te-rregullt-per-vitin-2026/",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Ministri Maqedonci u takua me këshilltarin bilateral italian, kolonel Emanuele Mancini  Ministri Maqedonci, sot u takua me këshilltarin bilateral italian, kolonel Emanuele Mancini, me rastin e përfund",
+   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-u-takua-me-keshilltarin-bilateral-italian-kolonel-emanuele-mancini/",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "k-malisheve",
+   "emri": "Komuna e Malishevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Urdhëresë për kufizimin e përdorimit të mjeteve piroteknike",
+   "url": "https://malisheve.rks-gov.net/news/urdherese-per-kufizimin-e-perdorimit-te-mjeteve-piroteknike/",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "k-mitroviceeveriut",
+   "emri": "Komuna e Mitrovicë e Veriut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Обавештење за станаре / Njoftim për banorët  Обавештавају се сви станари који живе у овој згради да ће у понедељак, . године, у сарадњи са Ватрогасном јединицом...",
+   "url": "https://mitroviceeveriut.rks-gov.net/news/%d0%be%d0%b1%d0%b0%d0%b2%d0%b5%d1%88%d1%82%d0%b5%d1%9a%d0%b5-%d0%b7%d0%b0-%d1%81%d1%82%d0%b0%d0%bd%d0%b0%d1%80%d0%b5-njoftim-per-banoret/",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "DEBAT PUBLIK  Duke u bazuar në nenin 7 të Udhëzimin Administrativ (MMPHI) Nr.01/2025 për Ndryshimin dhe Plotësimin e Udhëzimit Administrativ (MMPHI) Nr....",
+   "url": "https://peja.rks-gov.net/news/debat-publik-26/",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Komuna e Podujevës pranon donacion një autoambulancë nga Ministria e Shëndetësisë  Komuna e Podujevës sot ka pranuar një autoambulancë nga Ministria e Shëndetësisë, e cila do të shërbejë për nevojat e",
+   "url": "https://podujeve.rks-gov.net/news/komuna-e-podujeves-pranon-donacion-nje-autoambulance-nga-ministria-e-shendetesise/",
+   "data": "2026-12-18"
+  },
+  {
+   "id": "k-podujeve",
+   "emri": "Komuna e Podujevë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt debati i dytë publik për ndryshimin dhe plotësimin e Rregullores për Menaxhimin e Mbeturinave  Në kuadër të procesit të konsultimit publik për Draft-Rregulloren për ndryshimin dhe plotësimin e",
+   "url": "https://podujeve.rks-gov.net/news/u-mbajt-debati-i-dyte-publik-per-ndryshimin-dhe-plotesimin-e-rregullores-per-menaxhimin-e-mbeturinave/",
    "data": "2026-12-18"
   },
   {
@@ -6310,96 +6373,6 @@
    "titulli": "Njoftim për publikun – Mbledhja e jashtëzakonshme e Kuvendit të Kryeqytetit",
    "url": "https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-jashtezakonshme-e-kuvendit-te-kryeqytetit-23/",
    "data": "2026-11-19"
-  },
-  {
-   "id": "me",
-   "emri": "Ministria e Ekonomisë",
-   "lloji": "ministri",
-   "ministria": "me",
-   "titulli": "Ministria e Ekonomisë dhe institucionet franceze diskutojnë për projektin e impiantit të trajtimit të ujërave të zeza në Prishtinë",
-   "url": "https://me.rks-gov.net/blog/ministria-e-ekonomise-dhe-institucionet-franceze-diskutojne-per-projektin-e-impiantit-te-trajtimit-te-ujerave-te-zeza-ne-prishtine/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "mapl",
-   "emri": "MAPL",
-   "lloji": "ministri",
-   "ministria": "mapl",
-   "titulli": "Deputy Minister of MLGA, Agon Batusha, Participates in MozaikFest  Deputy Minister of Local Government Administration, Agon Batusha, participated in MozaikFest, the inclusive cultural festival that pr",
-   "url": "https://mapl.rks-gov.net/en/news/deputy-minister-of-mlga-agon-batusha-participates-in-mozaikfest/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "mapl",
-   "emri": "MAPL",
-   "lloji": "ministri",
-   "ministria": "mapl",
-   "titulli": "Minister Elbert Krasniqi meets with Ms. Marian Benbow, the New Director of the IOM  Minister Elbert Krasniqi met today with Ms. Marian Benbow, the new Director of the International Organization for Mi",
-   "url": "https://mapl.rks-gov.net/en/news/minister-elbert-krasniqi-meets-with-ms-marian-benbow-the-new-director-of-the-iom/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "mm",
-   "emri": "Ministria e Mbrojtjes",
-   "lloji": "ministri",
-   "ministria": "mm",
-   "titulli": "Minister Maqedonci Participated in the 37th Meeting of the Ukraine Defense Contact Group  The Minister of Defense, Ejup Maqedonci, participated today in the 37th meeting of the Ukraine Defense Contact",
-   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-mori-pjese-ne-takimin-e-37-te-te-grupit-te-kontaktit-per-mbrojtjen-e-ukraines/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "mzhr",
-   "emri": "Ministria e Zhvillimit Rajonal",
-   "lloji": "ministri",
-   "ministria": "mzhr",
-   "titulli": "Minister Demiri Visits the Government of Zenica-Doboj Canton in Bosnia and Herzegovina  The Minister of Regional Development of the Republic of Kosovo, Mr. Rasim Demiri, at the invitation of ministers",
-   "url": "https://mzhr.rks-gov.net/en/news/minister-demiri-visits-the-government-of-zenica-doboj-canton-in-bosnia-and-herzegovina/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "k-decan",
-   "emri": "Komuna e Deçan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Dita e Kulturës Japoneze 2026 vjen në Deçan  Komuna e Deçanit në bashkëpunim me JICA Alumni Asociacioni i Kosovës (JAAK) ka kënaqësinë t'ju ftojë në \"Ditën e Kulturës...",
-   "url": "https://decan.rks-gov.net/news/dita-e-kultures-japoneze-2026-vjen-ne-decan/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "k-gjilan",
-   "emri": "Komuna e Gjilan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Njësia e Zjarrfikjes dhe Shpëtimit në Gjilan pajiset me pajisje moderne në vlerë prej 17,497 eurosh  Komuna e Gjilanit po vazhdon fuqizimin e kapaciteteve të emergjencave, me qëllim rritjen e sigurisë",
-   "url": "https://gjilan.rks-gov.net/news/njesia-e-zjarrfikjes-dhe-shpetimit-ne-gjilan-pajiset-me-pajisje-moderne-ne-vlere-prej-17497-eurosh/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "k-gjilan",
-   "emri": "Komuna e Gjilan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "KPF në Gjilan rekomandon për Kuvend Planin operativ emergjent me anekset funksionale  Gjilan, 18 nëntor 2026 – Komiteti për Politikë dhe Financa (KPF) në Gjilan, në mbledhjen e tretë të mbajtur për...",
-   "url": "https://gjilan.rks-gov.net/news/kpf-ne-gjilan-rekomandon-per-kuvend-planin-operativ-emergjent-me-anekset-funksionale/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "k-shterpce",
-   "emri": "Komuna e Shtërpcë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "KOMANDANTI RAJONAL I KFOR-it PËR RAJONIN PERËNDIMOR VIZITOI KOMUNËN E SHTËRPCËS – NË FOKUS BASHKËPUNIMI DHE ZHVILLIMI LOKAL  Komandanti Rajonal i Rajonit Perëndimor, Kolonel Giuseppe De Blasi, së bash",
-   "url": "https://shterpce.rks-gov.net/news/komandanti-rajonal-i-kfor-it-per-rajonin-perendimor-vizitoi-komunen-e-shterpces-ne-fokus-bashkepunimi-dhe-zhvillimi-lokal/",
-   "data": "2026-11-18"
-  },
-  {
-   "id": "k-zvecan",
-   "emri": "Komuna e Zveçan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Vizitë e një përfaqësuesi nga ekipi i Përfaqësuesit Special të BE-së për Dialogun Beograd-Prishtinë në Komunën e Zveçanit  Znj. Nina Suomalainen, përfaqësuese e ekipit të Përfaqësuesit Special të Bash",
-   "url": "https://zvecan.rks-gov.net/news/vizite-e-nje-perfaqesuesi-nga-ekipi-i-perfaqesuesit-special-te-be-se-per-dialogun-beograd-prishtine-ne-komunen-e-zvecanit/",
-   "data": "2026-11-18"
   }
  ]
 }
