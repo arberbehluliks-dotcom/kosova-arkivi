@@ -3661,13 +3661,6 @@
    "tekst_i_lexueshem": false,
    "versione": []
   },
-  "https://kryeministri.rks-gov.net/wp-content/uploads/2021/07/100DITE_Kthese-drejt-Zhvillimit.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='kryeministri.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2021/",
-   "provuar": "2026-12-17",
-   "grupi": "lidhjet-raport",
-   "titulli": ""
-  },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf": {
    "statusi": "ruajtur",
    "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves-2187e863.pdf",
@@ -3910,7 +3903,7 @@
  "azhurnuar": "2026-12-19",
  "permbledhje": {
   "ruajtur": 276,
-  "dështuar": 6,
+  "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
   "total_urla": 269
