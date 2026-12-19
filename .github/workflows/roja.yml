@@ -20,7 +20,12 @@ jobs:
       - name: Kontrolli
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          gh run list -R "$GITHUB_REPOSITORY" -L 200 --json workflowName,status,conclusion,createdAt,url > /tmp/runs.json || echo "[]" > /tmp/runs.json
+          # Çdo workflow merret më vete (5 të fundit): një listë e përbashkët me 200 ekzekutime i humb workflow-t javorë kur ka shumë push-e.
+          echo "[]" > /tmp/runs.json
+          for f in .github/workflows/*.yml; do
+            gh run list -R "$GITHUB_REPOSITORY" -w "$(basename "$f")" -L 5 --json workflowName,status,conclusion,createdAt,url > /tmp/r1.json 2>/dev/null || echo "[]" > /tmp/r1.json
+            jq -s 'add' /tmp/runs.json /tmp/r1.json > /tmp/r2.json && mv /tmp/r2.json /tmp/runs.json
+          done
           k=0; python3 motor/roja.py --ekzekutimet /tmp/runs.json > /tmp/roja.md || k=$?; echo "kodi=$k" > /tmp/kodi
           # Faqja live hapet sot?
           B="https://${GITHUB_REPOSITORY_OWNER}.github.io/kosova-arkivi/site/index.html"

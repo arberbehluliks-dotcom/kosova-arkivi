@@ -220,6 +220,10 @@ def main():
                 txs = v["skedari"].rsplit(".", 1)[0] + ".txt"
                 open(os.path.join(a.arkivi, txs), "w", encoding="utf8").write(tx)
                 v["teksti"], v["tekst_i_lexueshem"] = txs, True
+    # Gjurmët e dështimeve për URL që nuk përmenden më askund (nuk u ruajt asgjë) pastrohen: s'janë më problem i platformës.
+    aktive = {x["url"] for x in urls}
+    for u in [u for u, v in D.items() if v.get("statusi") == "dështuar" and u not in aktive]:
+        del D[u]
     ix["azhurnuar"] = sot()
     ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument")}
     ix["permbledhje"]["total_urla"] = len(urls)

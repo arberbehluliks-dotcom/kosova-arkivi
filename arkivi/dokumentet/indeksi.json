@@ -36,13 +36,6 @@
    "tekst_i_lexueshem": true,
    "versione": []
   },
-  "https://media1-prd-eu1.onlinefiles.info/4f68c284/a0a080f4/018b6a49/81dc9bdb/media/document/1234/pdk-programi-elektoral_5c524283.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
-   "provuar": "2026-12-17",
-   "grupi": "lidhjet-raport",
-   "titulli": ""
-  },
   "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf": {
    "statusi": "ruajtur",
    "skedari": "lidhjademokratike.eu/Programi_Botimi-i-trete-5d8e6ffa.pdf",
@@ -3777,7 +3770,7 @@
  "azhurnuar": "2026-12-19",
  "permbledhje": {
   "ruajtur": 266,
-  "dështuar": 6,
+  "dështuar": 5,
   "tepër i madh": 0,
   "jo-dokument": 0,
   "total_urla": 259
