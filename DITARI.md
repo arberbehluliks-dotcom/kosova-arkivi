@@ -229,3 +229,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - (28) 19.12.2026 Mitrovicë e Jugut +28 (buxheti 2026–2028). Material shtesë = qarkore pa projekte. MBETEN: Kamenicë raporti i kryetarit, Gjakovë (lista e projekteve), komuna pa dokument (Chrome).
 - (29) 19.12.2026 Kamenicë +11 (Raporti i Kryetarit). MBETEN: Gjakovë (lista e projekteve), komunat pa dokument (Chrome), rigjenero indeksin e kërkimit.
 - (30) 19.12.2026 Skënderaj +3. Ferizaj plan 2026 pa projekte. MBETEN: Viti (plani/raporti 2025 të lexuar pjesërisht), Malishevë (pa dokument 2026 në arkiv), Gjakovë, komuna pa dokument (Chrome).
+- (31) 19.12.2026 Chrome u lidh (plan i paguar). Novobërdë: 4 dokumente arkivuar, +2 rreshta. Metoda sitemap për komunat e tjera. MBETEN: Ranillug, Partesh, Shtërpcë, Leposaviq, Zubin Potok, Zveçan; Fushë Kosovë; Graçanicë; Gjakovë.

@@ -6758,6 +6758,30 @@
    "rl": "Plani i punës i ekzekutivit për 2026 (ky është plan, jo raport). Nuk ka raport publik për zbatimin.",
    "bu": "https://skenderaj.rks-gov.net/wp-content/uploads/2025/12/Plani-i-punes-se-Ekzekutivit-per-vitin-2026.pdf",
    "bl": "Plani i punës i ekzekutivit 2026"
+  },
+  {
+   "k": "Novobërdë",
+   "s": "Rrugë",
+   "t": "Asfaltimi i rrugëve lokale",
+   "af": "2026",
+   "pl": 100000.0,
+   "sp": null,
+   "rs": "Pa të dhëna",
+   "rl": "Planifikuar në KAB 2026–2028 (lista e projekteve kapitale 2026, totali 322.772 €). Nuk ka raport publik zbatimi.",
+   "bu": "https://novoberde.rks-gov.net/wp-content/uploads/2025/07/srednjorocni-alb.pdf",
+   "bl": "Korniza afatmesme buxhetore 2026–2028, Novobërdë, tabela 11 (f. 16)"
+  },
+  {
+   "k": "Novobërdë",
+   "s": "Banim",
+   "t": "Projekt rezidencial",
+   "af": "2026",
+   "pl": 15000.0,
+   "sp": null,
+   "rs": "Pa të dhëna",
+   "rl": "Planifikuar në KAB 2026–2028 (lista e projekteve kapitale 2026, totali 322.772 €). Nuk ka raport publik zbatimi. Burimi nuk e specifikon projektin.",
+   "bu": "https://novoberde.rks-gov.net/wp-content/uploads/2025/07/srednjorocni-alb.pdf",
+   "bl": "Korniza afatmesme buxhetore 2026–2028, Novobërdë, tabela 11 (f. 16)"
   }
  ]
 }
