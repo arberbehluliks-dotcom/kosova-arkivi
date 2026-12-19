@@ -4066,14 +4066,70 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://novoberde.rks-gov.net/wp-content/uploads/2025/07/srednjorocni-alb.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "novoberde.rks-gov.net/srednjorocni-alb-32a47418.pdf",
+   "teksti": "",
+   "bajte": 1426322,
+   "sha256": "f285c35f4865191cf0ce9c26cab87d647b5350da529a69a31d4e234af285eb70",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Novobërdë, Korniza afatmesme buxhetore 2026–2028",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://novoberde.rks-gov.net/wp-content/uploads/2025/06/Budzet-2025-2027-alb-1.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "novoberde.rks-gov.net/Budzet-2025-2027-alb-1-031270dd.pdf",
+   "teksti": "novoberde.rks-gov.net/Budzet-2025-2027-alb-1-031270dd.txt",
+   "bajte": 25059,
+   "sha256": "badd82ec6bcaf15b1c2fd85099688d1fe951fc8a598fdc51c8c6cc18a3490422",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Novobërdë, Buxheti 2025–2027",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://novoberde.rks-gov.net/wp-content/uploads/2026/01/shpenz.-raport-10-12.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "novoberde.rks-gov.net/shpenz.-raport-10-12-0a2143fa.pdf",
+   "teksti": "",
+   "bajte": 2612622,
+   "sha256": "ed721e70dbfcc27518724218aff1ca0487a3c4ecd5664c693a43351f19ed478d",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Novobërdë, Raporti financiar tetor–dhjetor 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://novoberde.rks-gov.net/wp-content/uploads/2025/07/tro.-april-jun-alb.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "novoberde.rks-gov.net/tro.-april-jun-alb-f05fc35b.pdf",
+   "teksti": "",
+   "bajte": 2449518,
+   "sha256": "025be6423e86802d5b9fd7fb9284dd0aab7f9d04cbef26dc1ea78fe0561d1221",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Novobërdë, Raporti tremujor prill–qershor 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-19",
  "permbledhje": {
-  "ruajtur": 288,
+  "ruajtur": 292,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 281
+  "total_urla": 285
  }
 }
