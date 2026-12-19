@@ -1580,19 +1580,25 @@
   "wayback": ""
  },
  "ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-qershor-2026-4a85e60e.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://ranillug.rks-gov.net/wp-content/uploads/2026/08/Vendim-per-raportin-financiar-per-periudhen-janar-qershor-2026.pdf",
+  "sha256": "81c3ea5e94c4956fdc426fd06a2fc9d38a7a871b0a6c9e158f9100e527e53753",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-qershor-2026-4a85e60e.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-shtator-0f9b0ea9.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://ranillug.rks-gov.net/wp-content/uploads/2026/11/Vendim-per-raportin-financiar-per-periudhen-janar-shtator.pdf",
+  "sha256": "89caa0c6a2a77cd35c265f9401d290a9800cbe5051b2ded30c66239c2597907a",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-shtator-0f9b0ea9.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "shterpce.rks-gov.net/01-020-08-5529-26-Vendimi-i-PZHK-7ccb5962.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://shterpce.rks-gov.net/wp-content/uploads/2026/07/01-020-08-5529-26-Vendimi-i-PZHK.pdf",
+  "sha256": "88bd8203baa98714b6de2d067eb5aceeb3fdd1784985aac962955cd120ea719b",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/shterpce.rks-gov.net/01-020-08-5529-26-Vendimi-i-PZHK-7ccb5962.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "shterpce.rks-gov.net/Izvestaj-javnog-razmatranja-za-ORP.srb_.-14.10.2025.-STEFAN.FINAL_.DOR-4e6d5228.docx": {
   "burimi": "https://shterpce.rks-gov.net/wp-content/uploads/2025/10/Izvestaj-javnog-razmatranja-za-ORP.srb_.-14.10.2025.-STEFAN.FINAL_.DORADA.Oktombar.docx",
@@ -1602,9 +1608,11 @@
   "wayback": ""
  },
  "shterpce.rks-gov.net/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.D-ebc48896.docx": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://shterpce.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.DORADA.Oktombar.docx",
+  "sha256": "c0fd4a60ce17d2606d9bdab328145da50ad17bdd2b949029711c608e913ec96a",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/shterpce.rks-gov.net/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.D-ebc48896.docx",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "shtime.rks-gov.net/PLANI-I-PUNES-SE-KABINETIT-TE-KRYETARIT-TE-KOMUNES-2026-5e9a8bc9.pdf": {
   "burimi": "https://shtime.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KABINETIT-TE-KRYETARIT-TE-KOMUNES-2026.pdf",
