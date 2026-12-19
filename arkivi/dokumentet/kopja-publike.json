@@ -1313,9 +1313,11 @@
   "wayback": ""
  },
  "novoberde.rks-gov.net/Budzet-2025-2027-alb-1-031270dd.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2025/06/Budzet-2025-2027-alb-1.pdf",
+  "sha256": "badd82ec6bcaf15b1c2fd85099688d1fe951fc8a598fdc51c8c6cc18a3490422",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/novoberde.rks-gov.net/Budzet-2025-2027-alb-1-031270dd.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "novoberde.rks-gov.net/PROCESVERBAL-I-K.K-12.01.2018-3ea9bff7.doc": {
   "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2018/03/PROCESVERBAL-I-K.K-12.01.2018.doc",
@@ -1325,19 +1327,25 @@
   "wayback": ""
  },
  "novoberde.rks-gov.net/shpenz.-raport-10-12-0a2143fa.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2026/01/shpenz.-raport-10-12.pdf",
+  "sha256": "ed721e70dbfcc27518724218aff1ca0487a3c4ecd5664c693a43351f19ed478d",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/novoberde.rks-gov.net/shpenz.-raport-10-12-0a2143fa.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "novoberde.rks-gov.net/srednjorocni-alb-32a47418.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2025/07/srednjorocni-alb.pdf",
+  "sha256": "f285c35f4865191cf0ce9c26cab87d647b5350da529a69a31d4e234af285eb70",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/novoberde.rks-gov.net/srednjorocni-alb-32a47418.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "novoberde.rks-gov.net/tro.-april-jun-alb-f05fc35b.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-19",
-  "provuar": "2026-12-19"
+  "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2025/07/tro.-april-jun-alb.pdf",
+  "sha256": "025be6423e86802d5b9fd7fb9284dd0aab7f9d04cbef26dc1ea78fe0561d1221",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/novoberde.rks-gov.net/tro.-april-jun-alb-f05fc35b.pdf",
+  "verifikuar": "2026-12-19",
+  "wayback": ""
  },
  "obiliq.rks-gov.net/5.1-Raporti-Janar-Qershor-2026-c6785213.pdf": {
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/5.1-Raporti-Janar-Qershor-2026.pdf",
