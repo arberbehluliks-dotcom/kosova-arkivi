@@ -45,3 +45,5 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 | Zveçan | 0 | 0 | 0 | asnjë dokument i arkivuar |
 
 **Përmbledhje:** 38 komuna · 27 me aktivitete të regjistruara · 3 me dokumente por pa status projektesh · 8 pa asnjë dokument të arkivuar.
+
+**19.12.2026:** +30 projekte të Masës 1 të MZHR (Tabela 5 e raportit të janarit 2026, lexuar nga kopja jonë e arkivuar): 13 Realizuar (100% e granteve të paguar), 11 Në proces, 6 Pa të dhëna; komunat: Prishtinë, Podujevë, Mitrovicë e Jugut, Vushtrri, Deçan, Klinë, Prizren, Suharekë, Mamushë, Dragash, Ferizaj, Kllokot, Rahovec, Junik, Shtime, Novobërdë, Hani i Elezit, Kamenicë, Partesh, Gjakovë, Gjilan, Zubin Potok.
