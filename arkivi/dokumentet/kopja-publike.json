@@ -269,6 +269,11 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "dragash.rks-gov.net/Raporti-i-realizimit-te-buxhetit-janar-qershor-2026-78373319.docx": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "enlargement.ec.europa.eu/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en-add6a290.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf",
   "sha256": "be7de3bb28720f64abd887b02344ae20ffc90cb97a57dec9394b3b27fdb816be",
@@ -332,6 +337,11 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/fushekosove.rks-gov.net/RaportishqyrtimitPublikPerPZHK20252033KomunaFusheKosove-6decc637.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "gjakova.rks-gov.net/Buxheti-2026-4f90b2c8.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "gjakova.rks-gov.net/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029-66bbc0ea.pdf": {
   "burimi": "https://gjakova.rks-gov.net/wp-content/uploads/2025/08/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
@@ -424,6 +434,11 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-c90b7c8f.docx": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-per-publikim-0e6b2d97.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
   "sha256": "3a5d5f524a8c419a0f9b35e9bbc927d4702b6757cc2dc63a9fbb4fa415c5d1de",
@@ -438,6 +453,11 @@
   "verifikuar": "2026-12-19",
   "wayback": ""
  },
+ "haniielezit.rks-gov.net/Tabela-4.2-2026-2028-049a0beb.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "hdr.undp.org/HDR25_Statistical_Annex_HDI_Table-f85b2972.pdf": {
   "burimi": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
   "sha256": "09ffbaa180e09a50b99503c55af14682a6331cb8e775d94a59639d8fc0883382",
@@ -451,6 +471,11 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/istog.rks-gov.net/RAPORTI-FINANCIAR-JANAR-MARS-2026-c82b6b6b.docx",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "istog.rks-gov.net/RAPORTI-FINANCIAR-JANAR-SHTATOR-2025-b61fb3ef.docx": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "junik.rks-gov.net/Binder1-1-ca2728e3.pdf": {
   "burimi": "https://junik.rks-gov.net/wp-content/uploads/2026/04/Binder1-1.pdf",
@@ -480,6 +505,11 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "kacanik.rks-gov.net/TM2-2026-Raport-financiar.word_-a293994d.docx": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "kamenice.rks-gov.net/8164-PPE-2026-ad63027b.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
   "sha256": "e3713352f937f0c19d0326a40e65a954dac2b1ce1e125116041b5d395cd52d72",
@@ -487,12 +517,27 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "kamenice.rks-gov.net/Janar-Mars-2026-1642c740.docx": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "kamenice.rks-gov.net/RAPORTI-I-KRYETARIT-723bcb11.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
   "sha256": "cd1749c964297d64a55d1aea458da56f812b02f3feb76ff402a9fb3bab7d945c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kamenice.rks-gov.net/RAPORTI-I-KRYETARIT-723bcb11.pdf",
   "verifikuar": "2026-12-15",
   "wayback": ""
+ },
+ "kamenice.rks-gov.net/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip-bfbc5451.docx": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
+ "kamenice.rks-gov.net/Tetor-Dhjetor-2025-6794c683.docx": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "kamenice.rks-gov.net/ilovepdf_merged-16_compressed-cde5e097.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-16_compressed.pdf",
@@ -1137,6 +1182,11 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "mitroviceejugut.rks-gov.net/Material-shtese-2c9beaf3.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
  "mitroviceejugut.rks-gov.net/Raport-nga-takimi-i-dyte-publik-i-Kryetarit-me-qytetare-per-vitin-2025-46f7f4aa.pdf": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/01/Raport-nga-takimi-i-dyte-publik-i-Kryetarit-me-qytetare-per-vitin-2025.pdf",
   "sha256": "c6e97dd74ae38b7e8601cd21849b88dc5562199e83446f842a3c53fc8c54030f",
@@ -1445,6 +1495,16 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/rahovec.rks-gov.net/Raporti-financiar-Janar-Dhjetor-2025-PDF-1f150fae.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-financiar-Janar-Mars-2026-PDF-259334d7.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
+ },
+ "rahovec.rks-gov.net/Raporti-financiar-Janar-Qeshor-2026-PDF-3884ad5c.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-19",
+  "provuar": "2026-12-19"
  },
  "rahovec.rks-gov.net/Raporti-gjashtemujor-Janar-Qershor-2026-0bf1addb.docx": {
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/07/Raporti-gjashtemujor-Janar-Qershor-2026.docx",
