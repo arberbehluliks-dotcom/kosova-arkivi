@@ -55,3 +55,5 @@ Rregull: kur Chrome nuk lidhet, detyra ruhet këtu dhe vazhdohet sapo shtesa të
 3. Graçanicë: arkivo https://gracanica.rks-gov.net/wp-content/uploads/2025/02/vendim.NR55-2024-KG.pdf dhe https://gracanica.rks-gov.net/wp-content/uploads/2026/03/06-2026-2025.pdf; kërko raportin e kryetares 2025 (qershor–nëntor).
 4. Fushë Kosovë: raporti i kryetarit/plani 2026 nga faqja e komunës; 8 komuna pa dokument (Novobërdë, Kllokot, Ranillug, Partesh, Shtërpcë, Leposaviq, Zubin Potok, Zveçan): provo menutë e faqeve në Chrome.
 5. Çdo shkarkim tjetër që shelli e bllokon (403/proxy) hyn këtu.
+
+- 19.12.2026 (pa shfletues): dokumentet e pikave 1–3 u shtuan te data/arkivi-shtese.json që roboti i GitHub (arkivo.yml, çdo ditë 03:30 UTC) t'i shkarkojë vetë; MAPL: raporti përmbledhës i projekteve 2025 (Tabela e projekteve të financuara në komunë, SH+EN), raporti i funksionimit të komunave 2025, PNZHEL 2030, Agjenda Evropiane 2025; plus Graçanicë (2), Deçan, Rahovec, MFPT Tabela 4.2. Hapi tjetër: kur të jenë arkivuar (kontrollo indeksin), lexoji plotësisht nga kopja jonë dhe shto rreshtat. Pika 4 (Fushë Kosovë, 8 komunat) mbetet për Chrome.
