@@ -4122,14 +4122,70 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": false,
    "versione": []
+  },
+  "https://shterpce.rks-gov.net/wp-content/uploads/2026/07/01-020-08-5529-26-Vendimi-i-PZHK.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "shterpce.rks-gov.net/01-020-08-5529-26-Vendimi-i-PZHK-7ccb5962.pdf",
+   "teksti": "",
+   "bajte": 810738,
+   "sha256": "88bd8203baa98714b6de2d067eb5aceeb3fdd1784985aac962955cd120ea719b",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Shtërpcë, Vendimi për miratimin e Planit zhvillimor komunal 2026–2034",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://shterpce.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.DORADA.Oktombar.docx": {
+   "statusi": "ruajtur",
+   "skedari": "shterpce.rks-gov.net/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.D-ebc48896.docx",
+   "teksti": "shterpce.rks-gov.net/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.D-ebc48896.txt",
+   "bajte": 4697959,
+   "sha256": "c0fd4a60ce17d2606d9bdab328145da50ad17bdd2b949029711c608e913ec96a",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Shtërpcë, Raporti i shqyrtimit publik për PZHK 2025–2033",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ranillug.rks-gov.net/wp-content/uploads/2026/08/Vendim-per-raportin-financiar-per-periudhen-janar-qershor-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-qershor-2026-4a85e60e.pdf",
+   "teksti": "",
+   "bajte": 246080,
+   "sha256": "81c3ea5e94c4956fdc426fd06a2fc9d38a7a871b0a6c9e158f9100e527e53753",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Ranillug, Vendim për raportin financiar janar–qershor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://ranillug.rks-gov.net/wp-content/uploads/2026/11/Vendim-per-raportin-financiar-per-periudhen-janar-shtator.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-shtator-0f9b0ea9.pdf",
+   "teksti": "",
+   "bajte": 260666,
+   "sha256": "89caa0c6a2a77cd35c265f9401d290a9800cbe5051b2ded30c66239c2597907a",
+   "arkivuar": "2026-12-19",
+   "kontrolluar": "2026-12-19",
+   "grupi": "Komunat",
+   "titulli": "Ranillug, Vendim për raportin financiar janar–shtator 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-19",
  "permbledhje": {
-  "ruajtur": 292,
+  "ruajtur": 296,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 285
+  "total_urla": 289
  }
 }
