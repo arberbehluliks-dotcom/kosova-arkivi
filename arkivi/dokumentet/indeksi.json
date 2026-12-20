@@ -18,7 +18,7 @@
   "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-19",
+   "provuar": "2026-12-20",
    "grupi": "programet-e-partive",
    "titulli": "AAK, Programi Zgjedhor 2025-2029 (Kosova Fituese)"
   },
@@ -1025,21 +1025,21 @@
   "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-19",
+   "provuar": "2026-12-20",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-19",
+   "provuar": "2026-12-20",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-19",
+   "provuar": "2026-12-20",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
@@ -4234,14 +4234,98 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://fushekosove.rks-gov.net/wp-content/uploads/2026/10/Informata-e-III-Financiare-Janar-30-shtator-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fushekosove.rks-gov.net/Informata-e-III-Financiare-Janar-30-shtator-2026-5b679cfd.pdf",
+   "teksti": "",
+   "bajte": 12617151,
+   "sha256": "0aaa453ca90e762b5bd7ed28fa1c61bd23d0ecfea36542b7b1f5e12105bfda65",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Fushë Kosovë, Informata e tretë financiare janar–shtator 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://fushekosove.rks-gov.net/wp-content/uploads/2026/07/Raporti-Financiar-Janar-Qershor-2026-1_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fushekosove.rks-gov.net/Raporti-Financiar-Janar-Qershor-2026-1_compressed-72afbaaf.pdf",
+   "teksti": "",
+   "bajte": 7327863,
+   "sha256": "6131da2a11dedf7087da5620594e2e86bf5c9ffae19c1d4c6a7b101712774f47",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Fushë Kosovë, Raporti financiar janar–qershor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://fushekosove.rks-gov.net/wp-content/uploads/2026/05/Informata-Financiare-Janar.Mars-2026-1_11zon.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fushekosove.rks-gov.net/Informata-Financiare-Janar.Mars-2026-1_11zon-1518015b.pdf",
+   "teksti": "",
+   "bajte": 3854449,
+   "sha256": "1137fc62bb6bc237b2587d606fc7def1f33c124352a01c40e77e3a0ac8ae4d95",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Fushë Kosovë, Informata financiare janar–mars 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://fushekosove.rks-gov.net/wp-content/uploads/2026/05/Informata-Financiare-Janar-Dhjetor-2025-1_11zon.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fushekosove.rks-gov.net/Informata-Financiare-Janar-Dhjetor-2025-1_11zon-c561c82c.pdf",
+   "teksti": "",
+   "bajte": 4203391,
+   "sha256": "ae0fc2d4ae760891328dda986e790b1b3ac0f3823504bb997c67da64f3a70bbb",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Fushë Kosovë, Informata financiare janar–dhjetor 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://fushekosove.rks-gov.net/wp-content/uploads/2026/07/Korniza-Afatmesme-Buxhetore-2027-2029_publikim_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fushekosove.rks-gov.net/Korniza-Afatmesme-Buxhetore-2027-2029_publikim_compressed-bb4db2c0.pdf",
+   "teksti": "",
+   "bajte": 3313116,
+   "sha256": "b64bd00bfbd4410211e000d756042907d19d4d40e4bf2a05cfd6553175bdcad1",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Fushë Kosovë, KAB 2027–2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://fushekosove.rks-gov.net/wp-content/uploads/2026/10/Buxheti-2027-2029_publikim_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fushekosove.rks-gov.net/Buxheti-2027-2029_publikim_compressed-76e40208.pdf",
+   "teksti": "",
+   "bajte": 7232990,
+   "sha256": "0251df33d9c411ffc2854b351e960bbb8e216ef3ab77cb19da824d06c536460f",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Fushë Kosovë, Buxheti 2027–2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
- "azhurnuar": "2026-12-19",
+ "azhurnuar": "2026-12-20",
  "permbledhje": {
-  "ruajtur": 300,
+  "ruajtur": 306,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 293
+  "total_urla": 299
  }
 }
