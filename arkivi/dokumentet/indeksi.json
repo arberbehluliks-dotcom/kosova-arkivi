@@ -4374,14 +4374,98 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": false,
    "versione": []
+  },
+  "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pdf_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "malisheve.rks-gov.net/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pd-f80b1d38.pdf",
+   "teksti": "malisheve.rks-gov.net/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pd-f80b1d38.txt",
+   "bajte": 7029563,
+   "sha256": "575efce9f60158b18b093c38f9515e326539bc2281127275f94c36cd75c75a56",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Malishevë, Raporti i të hyrave dhe shpenzimeve janar–shtator 2026 (pdf)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-Janar-Shtator-2026-final.docx": {
+   "statusi": "ruajtur",
+   "skedari": "malisheve.rks-gov.net/Raporti-Janar-Shtator-2026-final-8ea360e9.docx",
+   "teksti": "malisheve.rks-gov.net/Raporti-Janar-Shtator-2026-final-8ea360e9.txt",
+   "bajte": 1228378,
+   "sha256": "2c6431ee61a4e9887e718b1b1e71f7e4af0cd59096e0791aba241240f1db10e1",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Malishevë, Raporti janar–shtator 2026 (docx)",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "malisheve.rks-gov.net/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed-c9a6aad9.pdf",
+   "teksti": "malisheve.rks-gov.net/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed-c9a6aad9.txt",
+   "bajte": 6768812,
+   "sha256": "aea3bde8f318f5941ee3e2f7ca435fe49cfbe287142f56cd31416c896cb3db06",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Malishevë, Raporti i të hyrave dhe shpenzimeve janar–qershor 2026 (pdf)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-Janar-Qershor-2026-111111111111111.docx": {
+   "statusi": "ruajtur",
+   "skedari": "malisheve.rks-gov.net/Raporti-Janar-Qershor-2026-111111111111111-a66c591b.docx",
+   "teksti": "malisheve.rks-gov.net/Raporti-Janar-Qershor-2026-111111111111111-a66c591b.txt",
+   "bajte": 1218056,
+   "sha256": "ee79eadd73f048c3d3bff9441f3e0a658ea4b8cb33aaac42a018ee518009f978",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Malishevë, Raporti janar–qershor 2026 (docx)",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "malisheve.rks-gov.net/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026-7c991bb3.pdf",
+   "teksti": "",
+   "bajte": 4695839,
+   "sha256": "84f23f64af4e957e1ba5e7a55006c6d665c6bd25c7205b9d7b1bbbc858643c87",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Malishevë, Raporti gjashtëmujor i Drejtorisë së Arsimit janar–qershor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://malisheve.rks-gov.net/wp-content/uploads/2026/08/Raport-i-shkurter-per-degjime-per-buxhet.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "malisheve.rks-gov.net/Raport-i-shkurter-per-degjime-per-buxhet-a306dda6.pdf",
+   "teksti": "",
+   "bajte": 3365822,
+   "sha256": "cb8c284549a93e2b1b4c5b205d80c31dcbce70d0e59f41c68358131c870730ef",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Malishevë, Raporti i shkurtër i dëgjimeve buxhetore për KAB 2027–2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-20",
  "permbledhje": {
-  "ruajtur": 310,
+  "ruajtur": 316,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 303
+  "total_urla": 309
  }
 }
