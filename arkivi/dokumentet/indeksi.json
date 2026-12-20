@@ -4542,14 +4542,70 @@
    "lloji": "docx",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://partesh.rks-gov.net/wp-content/uploads/2026/11/Fin.9-mesecni-izv.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "partesh.rks-gov.net/Fin.9-mesecni-izv-c26bbbdb.pdf",
+   "teksti": "",
+   "bajte": 1041669,
+   "sha256": "43f20ffb844f5c5c9f6b9dd2e1a705013362f12004ef8c347eccabd404b12732",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Partesh, Raporti financiar 9-mujor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://partesh.rks-gov.net/wp-content/uploads/2026/07/Sest.mesecni-fin.izv_.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "partesh.rks-gov.net/Sest.mesecni-fin.izv_-c02406c6.pdf",
+   "teksti": "",
+   "bajte": 978312,
+   "sha256": "4cf36fbcc4f658cd7d8bf573b8e231d2852acb39895025490f773b43113f4104",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Partesh, Raporti financiar 6-mujor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://partesh.rks-gov.net/wp-content/uploads/2026/09/Odluka-Budzeta-2027.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "partesh.rks-gov.net/Odluka-Budzeta-2027-84799e32.pdf",
+   "teksti": "",
+   "bajte": 1564990,
+   "sha256": "80f3233ee1a95806d65e6b507a32671a237fbc2dfd75764251a35d2013905ce3",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Partesh, Vendimi për buxhetin 2027",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://partesh.rks-gov.net/wp-content/uploads/2026/06/Srednjorocni-okvir-budzeta-2027-2029.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "partesh.rks-gov.net/Srednjorocni-okvir-budzeta-2027-2029-f20b76d4.pdf",
+   "teksti": "",
+   "bajte": 4183178,
+   "sha256": "86aac55c5b6d5d493bc6bcdad36e750e83a125d04b6d61df19856d8492e53245",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Partesh, Korniza afatmesme e buxhetit 2027–2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-20",
  "permbledhje": {
-  "ruajtur": 322,
+  "ruajtur": 326,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 315
+  "total_urla": 319
  }
 }

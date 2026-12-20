@@ -293,9 +293,11 @@
   "wayback": ""
  },
  "ferizaj.rks-gov.net/PLANI-I-PUNES-I-VITIT-2026-1-03027eef.docx": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/PLANI-I-PUNES-I-VITIT-2026-1.docx",
+  "sha256": "412a23b546df592c80acbe6ad0fcca267a512be7c8a212d83d6ea8864336edeb",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ferizaj.rks-gov.net/PLANI-I-PUNES-I-VITIT-2026-1-03027eef.docx",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "ferizaj.rks-gov.net/Plani-i-Punes-se-Kryetarit-2026-1-5b079387.pdf": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026-1.pdf",
@@ -319,9 +321,11 @@
   "wayback": ""
  },
  "ferizaj.rks-gov.net/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures-5e7c9e9c.pdf": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/02/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures.pdf",
+  "sha256": "55a925961936f2e33a232a21f79729703c8a74996199caa3d4b6fdc550f6bc3b",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ferizaj.rks-gov.net/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures-5e7c9e9c.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "ferizaj.rks-gov.net/Raporti-Financiar-Janar-Mars-2026-PDF-7500aafb.pdf": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Mars-2026-PDF.pdf",
@@ -1526,6 +1530,26 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "partesh.rks-gov.net/Fin.9-mesecni-izv-c26bbbdb.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
+ "partesh.rks-gov.net/Odluka-Budzeta-2027-84799e32.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
+ "partesh.rks-gov.net/Sest.mesecni-fin.izv_-c02406c6.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
+ "partesh.rks-gov.net/Srednjorocni-okvir-budzeta-2027-2029-f20b76d4.pdf": {
+  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
  "pdk.info/pdk-programi-elektoral-9642302d.pdf": {
   "burimi": "https://pdk.info/wp-content/uploads/2026/06/pdk-programi-elektoral.pdf",
   "sha256": "cc8228e7d8a69e32d5a8f47b56865360094f8043a2a05933e88eeb8ed018fc72",
@@ -1823,9 +1847,11 @@
   "wayback": ""
  },
  "viti.rks-gov.net/Buxheti-MFPT-2027-2029-11cfb146.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/11/Buxheti-MFPT-2027-2029.pdf",
+  "sha256": "c3f7d3a264b779dfd6d0e098f5f09f9a9f08540d1e37c968943154a3a63120e7",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/viti.rks-gov.net/Buxheti-MFPT-2027-2029-11cfb146.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "viti.rks-gov.net/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025-97bba727.pdf": {
   "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025.pdf",
@@ -1835,19 +1861,25 @@
   "wayback": ""
  },
  "viti.rks-gov.net/Pasqyrat-financiare-janar-shator-2026-8df483f9.xlsx": {
-  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/10/Pasqyrat-financiare-janar-shator-2026.xlsx",
+  "sha256": "7b8ed5a8f4d22b057c957baea0d13ff1f2f761649e6167dbfdd9bdf5b6d1319e",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/viti.rks-gov.net/Pasqyrat-financiare-janar-shator-2026-8df483f9.xlsx",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "viti.rks-gov.net/Pasqyrat-financiare-janar-shtator-2026-a699870a.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/10/Pasqyrat-financiare-janar-shtator-2026.pdf",
+  "sha256": "20f4c20b34f9a0f09bbd82d046b96b0d8f3cda28837f5b88f1a5b89f160c4e5a",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/viti.rks-gov.net/Pasqyrat-financiare-janar-shtator-2026-a699870a.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "viti.rks-gov.net/Plan-buxheti-2027-2029-cb200099.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/11/Plan-buxheti-2027-2029.pdf",
+  "sha256": "7d0cebee50e0853db6dbee22b38778ee4ff6492d82ce85ecf2f6b51879cd50cd",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/viti.rks-gov.net/Plan-buxheti-2027-2029-cb200099.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "viti.rks-gov.net/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise-902d808b.pdf": {
   "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
