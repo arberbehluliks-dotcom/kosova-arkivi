@@ -4458,14 +4458,98 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": false,
    "versione": []
+  },
+  "https://viti.rks-gov.net/wp-content/uploads/2026/10/Pasqyrat-financiare-janar-shtator-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "viti.rks-gov.net/Pasqyrat-financiare-janar-shtator-2026-a699870a.pdf",
+   "teksti": "",
+   "bajte": 3828696,
+   "sha256": "20f4c20b34f9a0f09bbd82d046b96b0d8f3cda28837f5b88f1a5b89f160c4e5a",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Viti, Pasqyrat financiare janar–shtator 2026 (pdf)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://viti.rks-gov.net/wp-content/uploads/2026/10/Pasqyrat-financiare-janar-shator-2026.xlsx": {
+   "statusi": "ruajtur",
+   "skedari": "viti.rks-gov.net/Pasqyrat-financiare-janar-shator-2026-8df483f9.xlsx",
+   "teksti": "",
+   "bajte": 92891,
+   "sha256": "7b8ed5a8f4d22b057c957baea0d13ff1f2f761649e6167dbfdd9bdf5b6d1319e",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Viti, Pasqyrat financiare janar–shtator 2026 (xlsx)",
+   "lloji": "xlsx",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://viti.rks-gov.net/wp-content/uploads/2026/11/Plan-buxheti-2027-2029.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "viti.rks-gov.net/Plan-buxheti-2027-2029-cb200099.pdf",
+   "teksti": "",
+   "bajte": 2667659,
+   "sha256": "7d0cebee50e0853db6dbee22b38778ee4ff6492d82ce85ecf2f6b51879cd50cd",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Viti, Plani i buxhetit 2027–2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://viti.rks-gov.net/wp-content/uploads/2026/11/Buxheti-MFPT-2027-2029.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "viti.rks-gov.net/Buxheti-MFPT-2027-2029-11cfb146.pdf",
+   "teksti": "",
+   "bajte": 3107308,
+   "sha256": "c3f7d3a264b779dfd6d0e098f5f09f9a9f08540d1e37c968943154a3a63120e7",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Viti, Buxheti MFPT 2027–2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://ferizaj.rks-gov.net/wp-content/uploads/2026/02/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ferizaj.rks-gov.net/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures-5e7c9e9c.pdf",
+   "teksti": "ferizaj.rks-gov.net/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures-5e7c9e9c.txt",
+   "bajte": 80115,
+   "sha256": "55a925961936f2e33a232a21f79729703c8a74996199caa3d4b6fdc550f6bc3b",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Ferizaj, Plani vjetor i punës 2026, Drejtoria e Infrastrukturës",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/PLANI-I-PUNES-I-VITIT-2026-1.docx": {
+   "statusi": "ruajtur",
+   "skedari": "ferizaj.rks-gov.net/PLANI-I-PUNES-I-VITIT-2026-1-03027eef.docx",
+   "teksti": "ferizaj.rks-gov.net/PLANI-I-PUNES-I-VITIT-2026-1-03027eef.txt",
+   "bajte": 70392,
+   "sha256": "412a23b546df592c80acbe6ad0fcca267a512be7c8a212d83d6ea8864336edeb",
+   "arkivuar": "2026-12-20",
+   "kontrolluar": "2026-12-20",
+   "grupi": "Komunat",
+   "titulli": "Ferizaj, Plani i punës 2026, Drejtoria e Financave",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-20",
  "permbledhje": {
-  "ruajtur": 316,
+  "ruajtur": 322,
   "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
-  "total_urla": 309
+  "total_urla": 315
  }
 }

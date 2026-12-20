@@ -292,6 +292,11 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "ferizaj.rks-gov.net/PLANI-I-PUNES-I-VITIT-2026-1-03027eef.docx": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
  "ferizaj.rks-gov.net/Plani-i-Punes-se-Kryetarit-2026-1-5b079387.pdf": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Plani-i-Punes-se-Kryetarit-2026-1.pdf",
   "sha256": "2a9fa92ab36743a5050cf45c926498a494ee2babe08fb7c810f82f6174d1c246",
@@ -312,6 +317,11 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ferizaj.rks-gov.net/Plani-i-punes-se-Zyres-per-infromim-170be583.docx",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "ferizaj.rks-gov.net/Plani-vjetor-i-punes-2026-Drejtoria-e-Infrastruktures-5e7c9e9c.pdf": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
  },
  "ferizaj.rks-gov.net/Raporti-Financiar-Janar-Mars-2026-PDF-7500aafb.pdf": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Mars-2026-PDF.pdf",
@@ -1104,34 +1114,46 @@
   "wayback": ""
  },
  "malisheve.rks-gov.net/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026-7c991bb3.pdf": {
-  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026.pdf",
+  "sha256": "84f23f64af4e957e1ba5e7a55006c6d665c6bd25c7205b9d7b1bbbc858643c87",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026-7c991bb3.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "malisheve.rks-gov.net/Raport-i-shkurter-per-degjime-per-buxhet-a306dda6.pdf": {
-  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/08/Raport-i-shkurter-per-degjime-per-buxhet.pdf",
+  "sha256": "cb8c284549a93e2b1b4c5b205d80c31dcbce70d0e59f41c68358131c870730ef",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raport-i-shkurter-per-degjime-per-buxhet-a306dda6.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "malisheve.rks-gov.net/Raporti-Janar-Qershor-2026-111111111111111-a66c591b.docx": {
-  "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-Janar-Qershor-2026-111111111111111.docx",
+  "sha256": "ee79eadd73f048c3d3bff9441f3e0a658ea4b8cb33aaac42a018ee518009f978",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-Janar-Qershor-2026-111111111111111-a66c591b.docx",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "malisheve.rks-gov.net/Raporti-Janar-Shtator-2026-final-8ea360e9.docx": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-Janar-Shtator-2026-final.docx",
+  "sha256": "2c6431ee61a4e9887e718b1b1e71f7e4af0cd59096e0791aba241240f1db10e1",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-Janar-Shtator-2026-final-8ea360e9.docx",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "malisheve.rks-gov.net/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed-c9a6aad9.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed.pdf",
+  "sha256": "aea3bde8f318f5941ee3e2f7ca435fe49cfbe287142f56cd31416c896cb3db06",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed-c9a6aad9.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "malisheve.rks-gov.net/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pd-f80b1d38.pdf": {
-  "gabim": "ngarkimi 503 ",
-  "gabim_qe_nga": "2026-12-20",
-  "provuar": "2026-12-20"
+  "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pdf_compressed.pdf",
+  "sha256": "575efce9f60158b18b093c38f9515e326539bc2281127275f94c36cd75c75a56",
+  "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pd-f80b1d38.pdf",
+  "verifikuar": "2026-12-20",
+  "wayback": ""
  },
  "mamushe.rks-gov.net/2025-Genel-Idare-Mudurlugu-Calisma-Raporu-73a4e638.doc": {
   "burimi": "https://mamushe.rks-gov.net/wp-content/uploads/2025/12/2025-Genel-Idare-Mudurlugu-Calisma-Raporu.doc",
@@ -1800,12 +1822,32 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "viti.rks-gov.net/Buxheti-MFPT-2027-2029-11cfb146.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
  "viti.rks-gov.net/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025-97bba727.pdf": {
   "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025.pdf",
   "sha256": "9a5305f86c288c6ca80e8130a7be5865bd74bfc3c85deae36c3842948ed6f3c0",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/viti.rks-gov.net/Informat-Raport-i-kryetarit-te-komunes-per-vitin-2025-97bba727.pdf",
   "verifikuar": "2026-12-09",
   "wayback": ""
+ },
+ "viti.rks-gov.net/Pasqyrat-financiare-janar-shator-2026-8df483f9.xlsx": {
+  "gabim": "ngarkimi 403 {\"gabim\":\"nuk është në listën e lejuar\"}",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
+ "viti.rks-gov.net/Pasqyrat-financiare-janar-shtator-2026-a699870a.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
+ },
+ "viti.rks-gov.net/Plan-buxheti-2027-2029-cb200099.pdf": {
+  "gabim": "ngarkimi 503 ",
+  "gabim_qe_nga": "2026-12-20",
+  "provuar": "2026-12-20"
  },
  "viti.rks-gov.net/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise-902d808b.pdf": {
   "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/02/Plani-i-punes-se-kryetarit-te-komunes-se-Vitise.pdf",
