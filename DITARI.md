@@ -243,3 +243,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ### 20.12.2026 (37) Malishevë +32 (Chrome), Viti/Ferizaj kontrolluar
 - KPV 717. Mbeten: Viti (pasqyrat Q3 pas arkivimit), Ferizaj (raporte H1/Q3 pa gjetur), Graçanicë, Partesh, Leposaviq.
+
+### 20.12.2026 (38) Partesh, Leposaviq, Viti, Ferizaj kontrolluar
+- Partesh: vetëm totale ekonomike (kapitale 321.637,28 nga 645.836 €); Leposaviq: pa dokumente 2026 (11 sitemap); Viti/Ferizaj: pa listë projektesh 2026. KPV 717. Mbeten: Graçanicë (raporti i kryetarit), Ferizaj H1/Q3 (raporte të gjetura vetëm nga Kuvendi/prokurimi), Dragash PIP 2027–2029.
