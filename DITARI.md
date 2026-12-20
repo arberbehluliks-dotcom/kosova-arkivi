@@ -240,3 +240,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ### 20.12.2026 (36) Rahovec +7, Graçanicë pa rreshta
 - KPV 685. Chrome pa lidhje: Malishevë/Viti/Ferizaj 2026 ruajtur te punet-e-hapura.
+
+### 20.12.2026 (37) Malishevë +32 (Chrome), Viti/Ferizaj kontrolluar
+- KPV 717. Mbeten: Viti (pasqyrat Q3 pas arkivimit), Ferizaj (raporte H1/Q3 pa gjetur), Graçanicë, Partesh, Leposaviq.
