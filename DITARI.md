@@ -237,3 +237,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 ### 20.12.2026 (35) Fushë Kosovë + Graçanicë
 - Fushë Kosovë: +63 rreshta KPV (Tabela 10 e Informatës së III, janar–shtator 2026); shumat përputhen me dokumentin. Graçanicë: 4 dokumente nëntori 2026 në radhën e arkivimit (Chrome, sitemap). KPV gjithsej: 678.
 - Mbetet: OCR e 5 dokumenteve të tjera të Fushë Kosovës, leximi i Graçanicës pas arkivimit, Partesh, Leposaviq (6 sitemap), Tabela 4.2 e Vushtrrisë dhe e tjerave, rigjenerimi i indeksit të kërkimit.
+
+### 20.12.2026 (36) Rahovec +7, Graçanicë pa rreshta
+- KPV 685. Chrome pa lidhje: Malishevë/Viti/Ferizaj 2026 ruajtur te punet-e-hapura.
