@@ -233,3 +233,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - (32) 20.12.2026 Chrome: Ranillug/Shtërpcë/Zubin Potok/Zveçan/Leposaviq/Partesh/Kllokot kontrolluar (shih punet-e-hapura.md): vetëm vendime/lajme, pa projekte; Partesh refuzon lidhjen. Gjakovë: Buxheti 2026 (10 f.) pa listë projektesh. Hapi: Tabela 4.2 (Buxheti 2026) për komunat e tjera, p.sh. në formën vushtrri.rks-gov.net/wp-content/uploads/2026/01/Tabela-4.2-...; kërko në çdo komunë (Chrome, sitemap). MBETEN: Fushë Kosovë, Graçanicë, Partesh (rilidhje).
 - (33) 20.12.2026 Lipjan +15 (H1 2026). Dragash KAB 2027–2029 lista PIP në imazhe f. 23–25 (e pa-transkriptuar). Ferizaj Q1 2026 e arkivuar, pa lexuar. MBETEN: Ferizaj Q1 2026, Podujevë KAB, Fushë Kosovë, Graçanicë, Partesh.
 - (34) 20.12.2026 Podujevë +35 (KAB, plan). MBETEN: Fushë Kosovë, Graçanicë, Partesh (rilidhje), transkriptimi i Dragash PIP 2027–2029 (opsionale), raporti i 2026 i Podujevës.
+
+### 20.12.2026 (35) Fushë Kosovë + Graçanicë
+- Fushë Kosovë: +63 rreshta KPV (Tabela 10 e Informatës së III, janar–shtator 2026); shumat përputhen me dokumentin. Graçanicë: 4 dokumente nëntori 2026 në radhën e arkivimit (Chrome, sitemap). KPV gjithsej: 678.
+- Mbetet: OCR e 5 dokumenteve të tjera të Fushë Kosovës, leximi i Graçanicës pas arkivimit, Partesh, Leposaviq (6 sitemap), Tabela 4.2 e Vushtrrisë dhe e tjerave, rigjenerimi i indeksit të kërkimit.
