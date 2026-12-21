@@ -9,7 +9,8 @@
    "faqja": "https://gllogoc.rks-gov.net/draft-lista-e-investimeve-kapitale-nga-kab-2027-2029/",
    "data": "2026-12-16",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 21.12.2026; rreshtat te komunat-plani-veprimit."
   },
   {
    "id": "k-rahovec",
@@ -19,7 +20,8 @@
    "faqja": "https://rahovec.rks-gov.net/raporti-vjetor-i-punes-se-kryetarit-dhjetor-2026-2/",
    "data": "2026-12-17",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 21.12.2026; rreshtat te komunat-plani-veprimit."
   },
   {
    "id": "k-mitroviceejugut",
@@ -79,7 +81,8 @@
    "faqja": "https://prizren.rks-gov.net/draft-raporti-janar-dhjetor-2026/",
    "data": "2026-12-21",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 21.12.2026; rreshtat te komunat-plani-veprimit."
   },
   {
    "id": "k-prizren",
@@ -109,7 +112,8 @@
    "faqja": "https://rahovec.rks-gov.net/raporti-i-obligimeve-kontraktuale-deri-me-date-30-11-2026/",
    "data": "2026-12-16",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 21.12.2026; rreshtat te komunat-plani-veprimit."
   },
   {
    "id": "k-rahovec",
@@ -119,7 +123,8 @@
    "faqja": "https://rahovec.rks-gov.net/raporti-i-obligimeve-kontraktuale-deri-me-30-11-2026/",
    "data": "2026-12-16",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 21.12.2026; rreshtat te komunat-plani-veprimit."
   },
   {
    "id": "k-istog",
