@@ -246,3 +246,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ### 20.12.2026 (38) Partesh, Leposaviq, Viti, Ferizaj kontrolluar
 - Partesh: vetëm totale ekonomike (kapitale 321.637,28 nga 645.836 €); Leposaviq: pa dokumente 2026 (11 sitemap); Viti/Ferizaj: pa listë projektesh 2026. KPV 717. Mbeten: Graçanicë (raporti i kryetarit), Ferizaj H1/Q3 (raporte të gjetura vetëm nga Kuvendi/prokurimi), Dragash PIP 2027–2029.
+
+### 21.12.2026 (39) Automatizimi, hapat 1 dhe 2
+- Njoftimet merren çdo ditë (më parë vetëm të hënave). Shtuar MPJD (mfa-ks.net) dhe MKRS (faqja zyrtare në rikonstruktim, provohet çdo ditë). Lexues i ri për MASHTI, MPB, MMPHI dhe MFPT (kjo me shfletues). Feed-et e braktisura (Prishtinë, Graçanicë, Partesh, Junik, Kaçanik) merren nga sitemap-i. Burime të lexuara: 47 → 53 nga 54; njoftime 673 → 827.
+- `motor/zbulo_dokumente.py`: gjen vetë dokumentet e reja te sitemap-et, i rendit sipas vlerës dhe i vë në arkivim; 12 faqe nuk kanë sitemap (lista te `pa_sitemap`), përfshirë Ferizajn, MSH, MBPZHR, ME dhe MM.
+- RREZIK: arkivi 902 MB; GitHub Pages dhe plani falas i Supabase pranojnë rreth 1 GB. `arkivo.py` ndalon te 950 MB dhe Roja jep alarm. Duhet vendim i pronarit për ruajtjen.
+- Njoftimet dhe lëvizjet ende NUK shfaqen në faqe: hapi tjetër është paraqitja «Lëvizje e re» te aktiviteti dhe te komuna.
+- Leximi ditor: rregullat te `docs/LEXIMI-DITOR.md`. PSO-ja në faqe është plani 2021–2025, ndaj lidhja bëhet edhe me zotimet 2026–2030.
+- Për t'u lexuar të parat: Rahovec (raporti vjetor i kryetarit, dhjetor 2026), Drenas (lista e investimeve kapitale 2027–2029), Prizren (projekt-raporti 2026), Graçanicë (vendimi 52/2026).

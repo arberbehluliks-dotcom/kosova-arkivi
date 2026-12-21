@@ -2,12 +2,42 @@
  "shenim": "Dokumente të gjetura vetë nga roboti; «lexuar» bëhet true vetëm pasi dokumenti të lexohet dhe shifrat të kontrollohen.",
  "dokumentet": [
   {
-   "id": "mapl",
-   "institucioni": "MAPL",
-   "titulli": "Raportin e listës me vlerësimet përfundimtare – Vozitës",
-   "url": "https://mapl.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Listes-me-vleresimet-perfundimtare-Vozites_21.12.26.pdf",
-   "faqja": "https://mapl.rks-gov.net/raportin-e-listes-me-vleresimet-perfundimtare-vozites-3/",
-   "data": "2026-12-21",
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Draft-Lista e investimeve kapitale nga KAB 2027-2029",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/LISTA-E-PROJEKTEVE-KAPITALE-PER-VITIN-2027-2029.xlsx",
+   "faqja": "https://gllogoc.rks-gov.net/draft-lista-e-investimeve-kapitale-nga-kab-2027-2029/",
+   "data": "2026-12-16",
+   "gjetur": "2026-12-21",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raporti vjetor i punës së Kryetarit, dhjetor 2026",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026.docx",
+   "faqja": "https://rahovec.rks-gov.net/raporti-vjetor-i-punes-se-kryetarit-dhjetor-2026-2/",
+   "data": "2026-12-17",
+   "gjetur": "2026-12-21",
+   "lexuar": false
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "institucioni": "Komuna e Mitrovicë e Jugut",
+   "titulli": "Vendim Për rialokimin dhe transferimin e mjeteve buxhetore në kategorinë e shpenzimeve kapitale për vitin fiskal 2026",
+   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/12/10-Vendim-Per-rialokimin-dhe-transferimin-e-mjeteve-buxhetore-ne-kategorine-e-shpenzimeve-kapitale-per-vitin-fiskal-2026.pdf",
+   "faqja": "https://mitroviceejugut.rks-gov.net/vendim-per-rialokimin-dhe-transferimin-e-mjeteve-buxhetore-ne-kategorine-e-shpenzimeve-kapitale-per-vitin-fiskal-2026/",
+   "data": "2026-12-18",
+   "gjetur": "2026-12-21",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Plani i punës i kryetarit 2026",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-i-kryetarit-2026.docx",
+   "faqja": "https://rahovec.rks-gov.net/plani-i-punes-i-kryetarit-2026-5/",
+   "data": "2026-12-18",
    "gjetur": "2026-12-21",
    "lexuar": false
   },
@@ -22,12 +52,22 @@
    "lexuar": false
   },
   {
+   "id": "k-prizren",
+   "institucioni": "Komuna e Prizren",
+   "titulli": "Rapori i Auditorit te Pavarur dhe Pasqyrat Financiare per vitin 2025-K.R.M EkoRegjioni Sh.A",
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Rapori-i-Auditorit-te-Pavarur-dhe-Pasqyrat-Financiare-per-vitin-2025.pdf",
+   "faqja": "https://prizren.rks-gov.net/rapori-i-auditorit-te-pavarur-dhe-pasqyrat-financiare-per-vitin-2025/",
+   "data": "2026-12-21",
+   "gjetur": "2026-12-21",
+   "lexuar": false
+  },
+  {
    "id": "k-drenas",
    "institucioni": "Komuna e Drenas",
-   "titulli": "Memorandumi shpjegues për planifikimin e buxhetit për vitin 2027 dhe projeksionet 2028-2029 (pdf)",
-   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Memorandumi-shpjegues-per-buxhetin-2027-2029.pdf",
-   "faqja": "https://gllogoc.rks-gov.net/memorandumi-shpjegues-per-planifikimin-e-buxhetit-per-vitin-2027-dhe-projeksionet-2028-2029-pdf/",
-   "data": "2026-12-21",
+   "titulli": "Draft-Korniza Afatmesme Buxhetore 2027-2029 (word)",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/KAB-i-2027-2029.docx",
+   "faqja": "https://gllogoc.rks-gov.net/draft-korniza-afatmesme-buxhetore-2027-2029-word/",
+   "data": "2026-12-16",
    "gjetur": "2026-12-21",
    "lexuar": false
   },
@@ -52,162 +92,12 @@
    "lexuar": false
   },
   {
-   "id": "k-prizren",
-   "institucioni": "Komuna e Prizren",
-   "titulli": "Rapori i Auditorit te Pavarur dhe Pasqyrat Financiare per vitin 2025-K.R.M EkoRegjioni Sh.A",
-   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Rapori-i-Auditorit-te-Pavarur-dhe-Pasqyrat-Financiare-per-vitin-2025.pdf",
-   "faqja": "https://prizren.rks-gov.net/rapori-i-auditorit-te-pavarur-dhe-pasqyrat-financiare-per-vitin-2025/",
-   "data": "2026-12-21",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-istog",
-   "institucioni": "Komuna e Istog",
-   "titulli": "Plani i Veprimit për Energji të Qëndrueshme dhe Klimë",
-   "url": "https://istog.rks-gov.net/wp-content/uploads/2026/12/SECAP_ISTOG_V7_25.05.2024_Final-Draft_14.06.2024-11.docx",
-   "faqja": "https://istog.rks-gov.net/plani-i-veprimit-per-energji-te-qendrueshme-dhe-klime/",
-   "data": "2026-12-18",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-mitroviceejugut",
-   "institucioni": "Komuna e Mitrovicë e Jugut",
-   "titulli": "Vendim miratimi i Planit të veprimit për zbatimin e rekomandimeve të dhëna në Raportin e Auditimit nga ZKA për vitin 2025",
-   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/12/7-Vendim-miratimi-i-Planit-te-veprimit-per-zbatimin-e-rekomandimeve-te-dhena-ne-Raportin-e-Auditimit-nga-ZKA-per-vitin-2025.pdf",
-   "faqja": "https://mitroviceejugut.rks-gov.net/vendim-miratimi-i-planit-te-veprimit-per-zbatimin-e-rekomandimeve-te-dhena-ne-raportin-e-auditimit-nga-zka-per-vitin-2025/",
-   "data": "2026-12-18",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-mitroviceejugut",
-   "institucioni": "Komuna e Mitrovicë e Jugut",
-   "titulli": "Vendim Për rialokimin dhe transferimin e mjeteve buxhetore në kategorinë e shpenzimeve kapitale për vitin fiskal 2026",
-   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/12/10-Vendim-Per-rialokimin-dhe-transferimin-e-mjeteve-buxhetore-ne-kategorine-e-shpenzimeve-kapitale-per-vitin-fiskal-2026.pdf",
-   "faqja": "https://mitroviceejugut.rks-gov.net/vendim-per-rialokimin-dhe-transferimin-e-mjeteve-buxhetore-ne-kategorine-e-shpenzimeve-kapitale-per-vitin-fiskal-2026/",
-   "data": "2026-12-18",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-rahovec",
-   "institucioni": "Komuna e Rahovec",
-   "titulli": "Plani i punës i kryetarit 2026",
-   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-i-kryetarit-2026.pdf",
-   "faqja": "https://rahovec.rks-gov.net/plani-i-punes-i-kryetarit-2026-4/",
-   "data": "2026-12-18",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-rahovec",
-   "institucioni": "Komuna e Rahovec",
-   "titulli": "Plani i punës i kryetarit 2026",
-   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-i-kryetarit-2026.docx",
-   "faqja": "https://rahovec.rks-gov.net/plani-i-punes-i-kryetarit-2026-5/",
-   "data": "2026-12-18",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-drenas",
-   "institucioni": "Komuna e Drenas",
-   "titulli": "VENDIM PËR TRANSFER TË NDARJEVE BUXHETORE BRENDA KATEGORISË PAGA DHE SHTESA",
-   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-shtesa.pdf",
-   "faqja": "https://gllogoc.rks-gov.net/vendim-per-transfer-te-ndarjeve-buxhetore-brenda-kategorise-paga-dhe-shtesa/",
-   "data": "2026-12-17",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-kamenice",
-   "institucioni": "Komuna e Kamenicë",
-   "titulli": "Raport nga Konsultimi Publik për Projekt-Rregulloren për masat teknike dheorganizative për sigurinë e të dhënave personale",
-   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/12/36768.pdf",
-   "faqja": "https://kamenice.rks-gov.net/raport-nga-konsultimi-publik-per-projekt-rregulloren-per-masat-teknike-dheorganizative-per-sigurine-e-te-dhenave-personale/",
-   "data": "2026-12-17",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-obiliq",
-   "institucioni": "Komuna e Obiliq",
-   "titulli": "Raport i komsultimeve Publike Rregullorja per Transparence",
-   "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/12/Raport-i-komsultimeve-Publike-nr02-052-01-39235-26.pdf",
-   "faqja": "https://obiliq.rks-gov.net/raport-i-komsultimeve-publike-rregullorja-per-transparence/",
-   "data": "2026-12-17",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-rahovec",
-   "institucioni": "Komuna e Rahovec",
-   "titulli": "Raporti vjetor i punës së Kryetarit, dhjetor 2026",
-   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026.pdf",
-   "faqja": "https://rahovec.rks-gov.net/raporti-vjetor-i-punes-se-kryetarit-dhjetor-2026/",
-   "data": "2026-12-17",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-rahovec",
-   "institucioni": "Komuna e Rahovec",
-   "titulli": "Raporti vjetor i punës së Kryetarit, dhjetor 2026",
-   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026.docx",
-   "faqja": "https://rahovec.rks-gov.net/raporti-vjetor-i-punes-se-kryetarit-dhjetor-2026-2/",
-   "data": "2026-12-17",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
    "id": "k-shtime",
    "institucioni": "Komuna e Shtime",
    "titulli": "Raport i veçantë për monitorimin e realizimit të Kontratave dhe përmbushjes së qëllimit të dhënies në shfrytëzim të pronave të paluajtshme komunale",
    "url": "https://shtime.rks-gov.net/wp-content/uploads/2026/12/Raport-i-vecante-per-monitorimin-e-realizimit-te-Kontratave-dhe-permbushjes-se-qellimit-te-dhenies-ne-shfrytezim-te-pronave-te-paluajtshme-komunale.pdf",
    "faqja": "https://shtime.rks-gov.net/raport-i-vecante-per-monitorimin-e-realizimit-te-kontratave-dhe-permbushjes-se-qellimit-te-dhenies-ne-shfrytezim-te-pronave-te-paluajtshme-komunale/",
    "data": "2026-12-17",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-drenas",
-   "institucioni": "Komuna e Drenas",
-   "titulli": "Draft-Korniza Afatmesme Buxhetore 2027-2029",
-   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/Draft-korniza-afatmesme-buxhetore.pdf",
-   "faqja": "https://gllogoc.rks-gov.net/draft-korniza-afatmesme-buxhetore-2027-2029/",
-   "data": "2026-12-16",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-drenas",
-   "institucioni": "Komuna e Drenas",
-   "titulli": "Draft-Korniza Afatmesme Buxhetore 2027-2029 (word)",
-   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/KAB-i-2027-2029.docx",
-   "faqja": "https://gllogoc.rks-gov.net/draft-korniza-afatmesme-buxhetore-2027-2029-word/",
-   "data": "2026-12-16",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-drenas",
-   "institucioni": "Komuna e Drenas",
-   "titulli": "Draft-Lista e investimeve kapitale nga KAB 2027-2029",
-   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/LISTA-E-PROJEKTEVE-KAPITALE-PER-VITIN-2027-2029.xlsx",
-   "faqja": "https://gllogoc.rks-gov.net/draft-lista-e-investimeve-kapitale-nga-kab-2027-2029/",
-   "data": "2026-12-16",
-   "gjetur": "2026-12-21",
-   "lexuar": false
-  },
-  {
-   "id": "k-istog",
-   "institucioni": "Komuna e Istog",
-   "titulli": "Njoftim me raportin me të dhëna nga shkollat për asistente",
-   "url": "https://istog.rks-gov.net/wp-content/uploads/2026/12/njoftim-me-raportin-me-te-dhena-nga-shkollat-per-asistente.pdf",
-   "faqja": "https://istog.rks-gov.net/njoftim-me-raportin-me-te-dhena-nga-shkollat-per-asistente/",
-   "data": "2026-12-16",
    "gjetur": "2026-12-21",
    "lexuar": false
   },
@@ -232,22 +122,32 @@
    "lexuar": false
   },
   {
-   "id": "k-fushekosove",
-   "institucioni": "Komuna e Fushë Kosovë",
-   "titulli": "Njoftim Publik – Drejtoria për Kulturë, Rini dhe Sport për dorëzimin e raporteve financiare dhe narrative",
-   "url": "https://fushekosove.rks-gov.net/wp-content/uploads/2026/11/Njoftim-Publik-Drejtoria-per-Kulture-Rini-dhe-Sport-per-dorezimin-e-raporteve-financiare-dhe-narrative.pdf",
-   "faqja": "https://fushekosove.rks-gov.net/njoftim-publik-drejtoria-per-kulture-rini-dhe-sport-per-dorezimin-e-raporteve-financiare-dhe-narrative/",
-   "data": "2026-12-15",
+   "id": "k-istog",
+   "institucioni": "Komuna e Istog",
+   "titulli": "Plani i Veprimit për Energji të Qëndrueshme dhe Klimë",
+   "url": "https://istog.rks-gov.net/wp-content/uploads/2026/12/SECAP_ISTOG_V7_25.05.2024_Final-Draft_14.06.2024-11.docx",
+   "faqja": "https://istog.rks-gov.net/plani-i-veprimit-per-energji-te-qendrueshme-dhe-klime/",
+   "data": "2026-12-18",
    "gjetur": "2026-12-21",
    "lexuar": false
   },
   {
-   "id": "k-gjakove",
-   "institucioni": "Komuna e Gjakovë",
-   "titulli": "Vendim nr,43586- Menaxher Kontrate- Kontrate kornize Furnizim me artikuj te ndryshem ushqimor",
-   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/12/Vendim-nr43586-Menaxher-Kontrate-Kontrate-kornize-Furnizim-me-artikuj-te-ndryshem-ushqimor.pdf",
-   "faqja": "https://gjakova.rks-gov.net/document/vendim-nr43586-menaxher-kontrate-kontrate-kornize-furnizim-me-artikuj-te-ndryshem-ushqimor/",
-   "data": "2026-12-15",
+   "id": "k-mitroviceejugut",
+   "institucioni": "Komuna e Mitrovicë e Jugut",
+   "titulli": "Vendim miratimi i Planit të veprimit për zbatimin e rekomandimeve të dhëna në Raportin e Auditimit nga ZKA për vitin 2025",
+   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/12/7-Vendim-miratimi-i-Planit-te-veprimit-per-zbatimin-e-rekomandimeve-te-dhena-ne-Raportin-e-Auditimit-nga-ZKA-per-vitin-2025.pdf",
+   "faqja": "https://mitroviceejugut.rks-gov.net/vendim-miratimi-i-planit-te-veprimit-per-zbatimin-e-rekomandimeve-te-dhena-ne-raportin-e-auditimit-nga-zka-per-vitin-2025/",
+   "data": "2026-12-18",
+   "gjetur": "2026-12-21",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "VENDIM PËR TRANSFER TË NDARJEVE BUXHETORE BRENDA KATEGORISË PAGA DHE SHTESA",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-shtesa.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/vendim-per-transfer-te-ndarjeve-buxhetore-brenda-kategorise-paga-dhe-shtesa/",
+   "data": "2026-12-17",
    "gjetur": "2026-12-21",
    "lexuar": false
   }

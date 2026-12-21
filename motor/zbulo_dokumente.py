@@ -12,9 +12,28 @@ from aktivitetet import merr, pastro
 
 R = Path(__file__).resolve().parent.parent
 PO = re.compile(r"raport|izvestaj|izvješ|извешта|buxhet|budzet|budžet|буџет|korniz|okvir|оквир|\bkab\b|pasqyrat?-financ|finansij|plani?-(i-)?(punes|vjetor|veprim)|plan-rada|invest|kapital|tabela-4|realizim|performanc", re.I)
-JO = re.compile(r"konkurs|njoftim-per-pun|oglas|ftes|poziv|zapisnik|procesverbal|debat|degjim|rasprav|statut|vnm|ndikimit-ne-mjedis|deklarat|rekrutim|kandidat|intervist|gjobe", re.I)
+JO = re.compile(r"konkurs|njoftim-per-pun|oglas|ftes|poziv|zapisnik|procesverbal|debat|degjim|rasprav|statut|vnm|ndikimit-ne-mjedis|deklarat|rekrutim|kandidat|intervist|gjobe|njoftim-publik|njoftim-me|konsult|komsult|rregullor|pravilnik|vleresimet-perfundimtare|asistent|menaxher-kontrat|qasje-ne-dok|statistikor|subvencion|lejeve?-", re.I)
 SITEMAP = re.compile(r"/(post|page|news|lajme|document|dokument|alldocuments|raport)[a-z_-]*?-?sitemap\d*\.xml", re.I)
 MAX_FAQE, MAX_BURIM, MAX_DITE = 12, 6, 25   # kufij që depoja të mos fryhet dhe faqet zyrtare të mos ngarkohen
+
+VLERA = [(re.compile(x, re.I), n) for x, n in (
+    (r"kapital|investim", 5), (r"kryetar|gradonacel|predsednik", 4), (r"financiar|finansij|shpenzim|buxhet|budzet|kab\b|korniz", 3), (r"raport|izvest", 2), (r"plan", 1))]
+def vlera(d):
+    """Dokumentet që mbajnë projekte dhe shpenzime dalin para vendimeve formale, sepse vendi në arkiv është i kufizuar."""
+    t = (d["titulli"] + " " + urllib.parse.unquote(d["url"].split("/")[-1])).replace("_", "-")
+    return sum(n for r, n in VLERA if r.search(t)) - (3 if re.search(r"vendim|odluka", t, re.I) else 0)
+
+def pa_dyfishe(l):
+    """I njëjti dokument në Word/Excel dhe PDF: mbahet versioni i lexueshëm nga makina."""
+    ren, m = {"xlsx": 0, "docx": 1, "xls": 2, "doc": 3, "pdf": 4}, {}
+    for d in l:
+        k = (d["id"], re.sub(r"\W+", "", re.sub(r"\((word|pdf|excel)\)|\b(word|pdf|excel)\b", "", d["titulli"].lower())))
+        e = lambda x: ren.get(x["url"].rsplit(".", 1)[-1].lower(), 9)
+        m.setdefault(k, []).append(d)
+    out = []
+    for g in m.values():
+        w = [d for d in g if e(d) < 4]; out += w[:1] + [d for d in g if e(d) == 4][:0 if w else 3] if len(g) > 1 else g
+    return out
 
 def tekst(url, merr_fn): return merr_fn(url).decode("utf-8", "ignore")
 
@@ -66,10 +85,11 @@ def main(merr_fn=merr, data=None, dite=None):
     njohur = {d["url"] for d in sht["dokumentet"]} | {d["url"] for d in reg["dokumentet"]}
     ix = R / "arkivi" / "dokumentet" / "indeksi.json"
     if ix.exists(): njohur |= set(json.loads(ix.read_text(encoding="utf-8")).get("dokumentet", {}))
-    kand = sorted((d for _, l, _ in res for d in (l or []) if d["url"] not in njohur), key=lambda d: d["data"], reverse=True)
+    kand = sorted((d for _, l, _ in res for d in pa_dyfishe(l or []) if d["url"] not in njohur), key=lambda d: d["data"], reverse=True)
     rinj, pare = [], set()
     for d in kand:
         if d["url"] not in pare: pare.add(d["url"]); rinj.append(d)
+    rinj = sorted(rinj, key=lambda d: (vlera(d), d["data"]), reverse=True)
     presin, rinj = rinj[MAX_DITE:], rinj[:MAX_DITE]
     for d in rinj:
         sht["dokumentet"].append({"grupi": "Komunat" if d["id"].startswith("k-") else "Qeveria", "titulli": f"{d['institucioni']}: {d['titulli']}", "url": d["url"]})
