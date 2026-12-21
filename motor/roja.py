@@ -10,7 +10,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 # Sa ditë pa ekzekutim pranohen për workflow-t me orar (emri në GitHub -> ditë).
-AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 8,
+AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 2,
          "Kontrolli javor i faqes live": 8, "Kopja rezervë jashtë GitHub-it": 8}
 # Gabime rrjeti (jo HTTP): serverët e GitHub nuk arrijnë faqen — zakonisht bllokim gjeografik, jo lidhje e prishur.
 RRJETI = {"URLError", "TimeoutError", "pa pergjigje", "ConnectionResetError", "RemoteDisconnected"}
@@ -97,6 +97,21 @@ def main():
     ri = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim") and not vjeter(v)]
     if ri: info.append(f"Kopja publike: {len(ri)} dokumente të reja presin ngarkimin (riprovohen në ekzekutimin e ardhshëm)")
     if pa: probleme.append(f"Kopja publike (Supabase): {len(pa)} dokumente nuk u ngarkuan (shembull: {pa[0]} — {kp[pa[0]]['gabim'][:60]}); dokumentet janë të ruajtura në GitHub")
+
+    # 4b. Institucionet: faqe që nuk lexohen dhe faqe që lexohen por heshtin (mbi 45 ditë pa njoftim).
+    ar = lexo("data/aktivitetet-raport.json") or {}
+    bur = {b["id"]: b for b in (lexo("data/burime-aktivitetet.json") or {}).get("burimet", [])}
+    emri = lambda i: bur.get(i, {}).get("emri", i)
+    pal = [i for i in ar.get("pa_feed", []) if i in bur]
+    njohur = [i for i in pal if "rikonstruktim" in bur[i].get("statusi", "")]
+    mins = [i for i in pal if bur[i]["lloji"] != "komune" and i not in njohur]
+    kom = [i for i in pal if bur[i]["lloji"] == "komune"]
+    if mins: probleme.append("Njoftimet nuk lexohen nga: " + ", ".join(emri(i) for i in mins))
+    if njohur: info.append("Faqja zyrtare në rikonstruktim (provohet çdo ditë): " + ", ".join(emri(i) for i in njohur))
+    if kom: info.append("Komuna pa njoftime të lexueshme: " + ", ".join(emri(i) for i in kom))
+    kuf = (tani - timedelta(days=45)).date().isoformat()
+    hesht = [f"{emri(i)} ({d})" for i, d in sorted((ar.get("i_fundit") or {}).items(), key=lambda t: t[1]) if d < kuf and i in bur]
+    if hesht: info.append(f"{len(hesht)} institucione pa njoftim të ri mbi 45 ditë (njoftimi i fundit): " + ", ".join(hesht[:15]))
 
     # 5. Kontrolli i faqes live.
     kl = (R / "data" / "kontrolli-live.md")

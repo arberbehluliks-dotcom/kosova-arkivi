@@ -121,6 +121,20 @@ def test_komunat_e_veprimtarive_kane_panel():
     assert not pa, "Komuna pa panel: " + ", ".join(pa)
 
 
+def test_lexuesi_i_artikujve_te_ministrive():
+    """Tri strukturat e parë më 21.12.2026: data para titullit (MASHTI), data brenda artikullit (MPB, MMPHI). Pa datë = pa hyrje."""
+    import aktivitetet as A
+    mash = '<div>18/12/2026</div><a href="https://m.net/news/titulli-i-pare/"><img></a><h3><a href="https://m.net/news/titulli-i-pare/">Titulli i parë i lajmit</a></h3><div>16/12/2026</div><a href="https://m.net/news/titulli-i-dyte/">Titulli i dytë i lajmit</a><a href="/news/">Të gjitha lajmet e ministrisë</a>'
+    r = A.lexo_artikuj(mash.encode(), "https://m.net", r"/news/[^/?#]{8,}")
+    assert [(x[0], x[2].date().isoformat()) for x in r] == [("Titulli i parë i lajmit", "2026-12-18"), ("Titulli i dytë i lajmit", "2026-12-16")], r
+    mpb = '<a href="/f/57/1/A,ç">18.12.2026</a><a href="/f/57/1/A,ç">Ministri priti në takim</a><a href="/f/57/1/A,ç">Lexo më shumë</a><a href="/f/57/2/B">16.12.2026</a><a href="/f/57/2/B">Miratohet lista kombëtare</a>'
+    r = A.lexo_artikuj(mpb.encode(), "https://p.net", r"/f/57/\d+/")
+    assert [(x[0], x[2].day) for x in r] == [("Ministri priti në takim", 18), ("Miratohet lista kombëtare", 16)] and r[0][1].isascii(), r
+    mm = '<a href="/News/NewsArticle?ArticleID=9"><img></a><a href="/News/NewsArticle?ArticleID=9">MARRËVESHJE BASHKËPUNIMI</a><p>tekst 01.09.2026</p><span>02.11.2026</span><a href="/News/NewsArticle?ArticleID=9">LEXO MË SHUMË</a><a href="/News/NewsArticle?ArticleID=7">Lajm pa asnjë datë</a>'
+    r = A.lexo_artikuj(mm.encode(), "https://q.net", r"/News/NewsArticle\?ArticleID=\d+")
+    assert len(r) == 1 and r[0][0] == "MARRËVESHJE BASHKËPUNIMI" and r[0][2].month == 11, r
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

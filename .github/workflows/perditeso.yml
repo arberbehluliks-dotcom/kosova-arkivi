@@ -1,6 +1,6 @@
 name: Përditëso të dhënat
 on:
-  schedule: [{cron: "0 5 * * 1"}]   # çdo të hënë në 05:00 UTC
+  schedule: [{cron: "0 5 * * *"}]   # çdo ditë në 05:00 UTC (lidhjet vetëm të hënën)
   workflow_dispatch: {}
   push:
     paths: ["motor/**", ".github/workflows/**"]
@@ -19,12 +19,17 @@ jobs:
       - name: Motori
         continue-on-error: true
         run: cd motor && python motor.py --arkivi ../data --dalja ../data/ndryshime.json --apliko 2>&1 | tee -a ../data/motor.log
-      - name: Aktivitetet e institucioneve (RSS zyrtar)
+      - name: Shfletuesi për faqet me JavaScript (Ministria e Financave)
+        continue-on-error: true
+        run: pip install -q playwright==1.63.0 && python -m playwright install --with-deps chromium
+      - name: Aktivitetet e institucioneve (faqet zyrtare)
         continue-on-error: true
         run: python3 motor/aktivitetet.py 2>&1 | tee -a data/motor.log
       - name: Kontrolli i lidhjeve të burimeve
         continue-on-error: true
-        run: python3 motor/kontrollo_lidhjet.py 2>&1 | tee -a data/motor.log
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then echo "lidhjet: kontrollohen të hënën" | tee -a data/motor.log; exit 0; fi
+          python3 motor/kontrollo_lidhjet.py 2>&1 | tee -a data/motor.log
       - name: Ruaj rezultatin
         run: |
           git config user.name "motori"; git config user.email "motori@users.noreply.github.com"

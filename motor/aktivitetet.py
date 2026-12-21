@@ -3,7 +3,7 @@
 Hyrja: data/burime-aktivitetet.json. Dalja: data/aktivitetet-institucionet.json (30 ditët e fundit, maks 25 për burim)
 dhe data/aktivitetet-raport.json (cilat burime u përgjigjën). Vetëm bibliotekë standarde.
 Këto janë njoftime të institucionit, JO vlerësim i realizimit; faqja i shënon kështu."""
-import argparse, json, re, sys, urllib.request, html
+import argparse, json, re, sys, urllib.request, urllib.parse, html
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -98,9 +98,62 @@ def lexo_lista(bajt, baza):
             parë.add(url); out.append((tit, url, dt))
     return out
 
-def burimi(b, merr_fn=merr):
+def lexo_artikuj(bajt, baza, modeli):
+    """Lexues për faqe pa feed. `modeli` = shprehje e rregullt për adresën e artikullit.
+    Lidhjet e njëpasnjëshme me të njëjtën adresë janë një artikull. Titulli: teksti më i gjatë i lidhjeve.
+    Data: brenda artikullit (e fundit), përndryshe ajo që i paraprin menjëherë. Pa datë ose titull: anashkalohet, nuk hamendësohet."""
+    t = re.sub(r"<(script|style)\b.*?</\1>", " ", bajt.decode("utf-8", "ignore"), flags=re.I | re.S)
+    grupe = []
+    for m in re.finditer(r"<a\b[^>]*?href=[\"']([^\"']+)[\"'][^>]*>(.*?)</a>", t, re.I | re.S):
+        h = html.unescape(m.group(1)).strip()
+        if not re.search(modeli, h):
+            continue
+        if grupe and grupe[-1]["h"] == h:
+            grupe[-1]["fund"] = m.end(); grupe[-1]["tekste"].append(pastro(m.group(2)))
+        else:
+            grupe.append({"h": h, "nis": m.start(), "fund": m.end(), "tekste": [pastro(m.group(2))]})
+    DRE = re.compile(r"\b(\d{1,2})[/.](\d{1,2})[/.](20\d{2})\b")
+    out, pare, para = [], set(), 0
+    for g in grupe:
+        brenda = pastro(t[g["nis"]:g["fund"]]); perpara = pastro(t[max(para, g["nis"] - 3000):g["nis"]])
+        para = g["fund"]
+        d = (DRE.findall(brenda) or DRE.findall(perpara) or [None])[-1]
+        tekste = [x for x in (DRE.sub("", y).strip(" -–|") for y in g["tekste"]) if len(x) >= 12 and not re.match(r"(lexo|më) (më )?shumë", x, re.I)]
+        url = urllib.parse.quote(urllib.parse.urljoin(baza + "/", g["h"]), safe="/:?=&,%.-_~+")
+        if not d or not tekste or url in pare:
+            continue
+        try:
+            dt = datetime(int(d[2]), int(d[1]), int(d[0]), tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if dt > datetime.now(timezone.utc) + timedelta(days=1):
+            continue
+        pare.add(url); out.append((max(tekste, key=len)[:200], url, dt))
+    return out
+
+def merr_js(url):
+    """Faqe që ndërtohen me JavaScript: hapen me shfletues pa pamje (Playwright), kur është i instaluar."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        try:
+            f = b.new_page(locale="sq-AL"); f.goto(url, wait_until="networkidle", timeout=60000)
+            return f.content().encode("utf-8")
+        finally:
+            b.close()
+
+def burimi(b, merr_fn=merr, merr_js_fn=merr_js):
     gabime = []
     baza = b["baza"].rstrip("/")
+    if b.get("artikull"):
+        rr = b.get("faqja", "/")
+        try:
+            it = lexo_artikuj((merr_js_fn if b.get("js") else merr_fn)(baza + rr), baza, b["artikull"])
+            if it:
+                return b["id"], it, "artikuj:" + rr
+            gabime.append("artikuj %s: asnjë artikull me datë" % rr)
+        except Exception as e:
+            gabime.append("artikuj %s: %s" % (rr, getattr(e, "code", "") or type(e).__name__))
     for r in RRUGET:
         try:
             it = lexo_feed(merr_fn(baza + r))
@@ -153,10 +206,13 @@ def main(merr_fn=merr, hyrja=None, dalja=None):
     nga = {b["id"]: b for b in bur}
     raport = {"data": datetime.now(timezone.utc).date().isoformat(), "ok": [], "pa_feed": []}
     raport["pse"] = {}
+    raport["i_fundit"] = {}   # data e njoftimit më të ri që ka vetë faqja: zbulon burime që «punojnë» por heshtin
     for id_, items, rruga in res:
         if items is None:
             raport["pa_feed"].append(id_); raport["pse"][id_] = rruga; continue
         raport["ok"].append(id_)
+        datat = [d for _, _, d in items if d]
+        if datat: raport["i_fundit"][id_] = max(datat).date().isoformat()
         for t, u, d in sorted(items, key=lambda x: x[2] or kufiri, reverse=True)[:25]:
             if not t or not u or (d and d < kufiri):
                 continue

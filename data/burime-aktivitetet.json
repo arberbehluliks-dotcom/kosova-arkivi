@@ -29,7 +29,9 @@
    "lloji": "ministri",
    "baza": "https://mash.rks-gov.net",
    "ministria": "mashti",
-   "statusi": "i njohur"
+   "statusi": "i njohur",
+   "faqja": "/",
+   "artikull": "/news/[^/?#]{8,}"
   },
   {
    "id": "md",
@@ -61,7 +63,10 @@
    "lloji": "ministri",
    "baza": "https://mf.rks-gov.net",
    "ministria": "mfpt",
-   "statusi": "kandidat"
+   "statusi": "kandidat",
+   "faqja": "/",
+   "artikull": "/NewsDetails/\\d+/\\d+",
+   "js": true
   },
   {
    "id": "mpb",
@@ -69,7 +74,9 @@
    "lloji": "ministri",
    "baza": "https://mpb.rks-gov.net",
    "ministria": "mpb",
-   "statusi": "kandidat"
+   "statusi": "kandidat",
+   "faqja": "/",
+   "artikull": "/f/57/\\d+/"
   },
   {
    "id": "mm",
@@ -85,7 +92,9 @@
    "lloji": "ministri",
    "baza": "https://mmphi.rks-gov.net",
    "ministria": "mmphi",
-   "statusi": "kandidat"
+   "statusi": "kandidat",
+   "faqja": "/News",
+   "artikull": "/News/NewsArticle\\?ArticleID=\\d+"
   },
   {
    "id": "mzhr",
@@ -110,6 +119,22 @@
    "baza": "https://me.rks-gov.net",
    "ministria": "me",
    "statusi": "kandidat"
+  },
+  {
+   "id": "mpjd",
+   "emri": "Ministria e Punëve të Jashtme dhe Diasporës",
+   "lloji": "ministri",
+   "baza": "https://mfa-ks.net",
+   "ministria": "mpjd",
+   "statusi": "i njohur"
+  },
+  {
+   "id": "mkrs",
+   "emri": "Ministria e Kulturës, Rinisë dhe Sportit",
+   "lloji": "ministri",
+   "baza": "https://mkrs.rks-gov.net",
+   "ministria": "mkrs",
+   "statusi": "në rikonstruktim (kontrolluar 21.12.2026)"
   },
   {
    "id": "k-decan",
