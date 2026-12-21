@@ -52,11 +52,11 @@
   "k-suhareke",
   "k-viti",
   "k-vushtrri",
+  "k-zubinpotok",
   "k-zvecan"
  ],
  "pa_feed": [
-  "mkrs",
-  "k-zubinpotok"
+  "mkrs"
  ],
  "pse": {
   "mkrs": [
@@ -69,17 +69,6 @@
    "html /lajmet-2/: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]",
    "html /news/: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]",
    "html /: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]"
-  ],
-  "k-zubinpotok": [
-   "/feed/: 2",
-   "/rss.xml: 404",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: 403",
-   "html /lajmet/: pa lajme me datë [251764 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /lajmet-2/: pa lajme me datë [256576 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']",
-   "html /news/: pa lajme me datë [244692 bajt, 4 lidhje /news/, 0 data; property=\"og:url\" content=\"https://zubinpotok.rks-gov.net/en/news/\"> <meta property=\"og:type\" content=\"article\"> <meta property=\"og:locale\" content=\"en_US\"> <meta property=\"og:image\" content=\"https://zubinpotok.rks-gov.net/wp-content/uploads/2026/02/Zubin-Potok-EN.png\"> <meta name=\"twitter:card\" content=\"summary_large_]",
-   "html /: pa lajme me datë [370626 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name=']"
   ]
  },
  "i_fundit": {
@@ -103,13 +92,13 @@
   "k-drenas": "2026-12-16",
   "k-ferizaj": "2026-12-20",
   "k-fushekosove": "2026-12-21",
-  "k-gjakove": "2026-12-21",
+  "k-gjakove": "2026-12-07",
   "k-gjilan": "2026-12-18",
-  "k-gracanice": "2025-01-30",
+  "k-gracanice": "2026-12-21",
   "k-haniielezit": "2026-12-18",
   "k-istog": "2026-12-17",
-  "k-junik": "2025-04-22",
-  "k-kacanik": "2026-10-15",
+  "k-junik": "2026-12-21",
+  "k-kacanik": "2026-12-21",
   "k-kamenice": "2026-12-21",
   "k-kline": "2026-12-10",
   "k-kllokot": "2026-12-10",
@@ -121,12 +110,12 @@
   "k-mitroviceeveriut": "2026-12-18",
   "k-novoberde": "2015-05-18",
   "k-obiliq": "2026-12-16",
-  "k-partesh": "2026-05-12",
+  "k-partesh": "2026-12-21",
   "k-peje": "2026-12-21",
   "k-podujeve": "2026-12-18",
-  "k-prishtine": "2024-01-11",
+  "k-prishtine": "2026-12-18",
   "k-prizren": "2026-12-21",
-  "k-ranillug": "2026-05-04",
+  "k-ranillug": "2026-12-17",
   "k-rahovec": "2026-12-16",
   "k-shterpce": "2026-12-20",
   "k-shtime": "2026-12-10",
@@ -134,6 +123,7 @@
   "k-suhareke": "2026-12-17",
   "k-viti": "2026-12-17",
   "k-vushtrri": "2026-12-11",
+  "k-zubinpotok": "2026-12-18",
   "k-zvecan": "2026-12-10"
  }
 }
