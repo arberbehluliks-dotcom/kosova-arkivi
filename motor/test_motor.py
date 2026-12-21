@@ -135,6 +135,28 @@ def test_lexuesi_i_artikujve_te_ministrive():
     assert len(r) == 1 and r[0][0] == "MARRËVESHJE BASHKËPUNIMI" and r[0][2].month == 11, r
 
 
+def test_zbulimi_i_dokumenteve():
+    """Merr vetëm dokumentet e reja me rëndësi: jo konkurse, jo statute të menysë, jo dokumente të njohura, jo faqe të jashtme."""
+    import tempfile, json, pathlib, datetime as dt
+    import zbulo_dokumente as Z
+    sot = dt.date.today().isoformat(); v = sot[:4]; U = "https://k.net/wp-content/uploads/"
+    faqe = {
+      "https://k.net/sitemap_index.xml": f"<sitemap><loc>https://k.net/post-sitemap.xml</loc><lastmod>{sot}</lastmod></sitemap><sitemap><loc>https://k.net/author-sitemap.xml</loc></sitemap>",
+      "https://k.net/post-sitemap.xml": f"<url><loc><![CDATA[https://k.net/raporti-financiar/]]></loc><lastmod><![CDATA[{sot}T10:00]]></lastmod></url><url><loc>https://k.net/konkurs-per-buxhet/</loc><lastmod>{sot}</lastmod></url><url><loc>https://k.net/raporti-i-vjeter/</loc><lastmod>2020-01-01</lastmod></url>",
+      "https://k.net/raporti-financiar/": f'<h1>Raporti financiar</h1><a href="{U}{v}/12/Raporti.pdf">a</a><a href="{U}{v}/12/I-njohur.pdf">b</a><a href="{U}2019/02/Statut.pdf">c</a><a href="https://tjeter.net/wp-content/uploads/{v}/12/x.pdf">d</a>'}
+    def m(u):
+        if u not in faqe: raise RuntimeError(u)
+        return faqe[u].encode()
+    with tempfile.TemporaryDirectory() as t:
+        D = pathlib.Path(t)
+        (D / "arkivi-shtese.json").write_text(json.dumps({"dokumentet": [{"url": f"{U}{v}/12/I-njohur.pdf"}]}))
+        (D / "burime-aktivitetet.json").write_text(json.dumps({"burimet": [{"id": "k-x", "emri": "Komuna X", "lloji": "komune", "baza": "https://k.net"}]}))
+        import io, contextlib
+        with contextlib.redirect_stdout(io.StringIO()): Z.main(m, D); Z.main(m, D)
+        r = json.loads((D / "dokumente-te-reja.json").read_text())["dokumentet"]; s = json.loads((D / "arkivi-shtese.json").read_text())["dokumentet"]
+    assert [x["url"] for x in r] == [f"{U}{v}/12/Raporti.pdf"] and r[0]["lexuar"] is False and len(s) == 2, r
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

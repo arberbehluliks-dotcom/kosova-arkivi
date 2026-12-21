@@ -84,6 +84,10 @@ def main():
     ix = lexo("arkivi/dokumentet/indeksi.json") or {}
     pm = ix.get("permbledhje", {})
     if pm.get("dështuar"): probleme.append(f"Arkivi: {pm['dështuar']} dokumente nuk u ruajtën (nga {pm.get('total_urla','?')}); shih `arkivi/dokumentet/indeksi.json`")
+    if pm.get("pret hapësirë"): probleme.append(f"Arkivi është mbushur: {pm['pret hapësirë']} dokumente presin hapësirë (duhet vendim i pronarit për ruajtjen)")
+    if pm.get("bajte"): info.append(f"Hapësira e arkivit: {pm['bajte'] // 10**6} nga {pm['kufiri'] // 10**6} MB")
+    dr = [d for d in (lexo("data/dokumente-te-reja.json") or {}).get("dokumentet", []) if not d.get("lexuar")]
+    if dr: info.append(f"{len(dr)} dokumente të reja presin leximin: " + "; ".join(d["institucioni"] + " – " + d["titulli"][:50] for d in dr[:6]))
     if pm: info.append(f"Arkivi: {pm.get('ruajtur','?')} dokumente të ruajtura")
     ia = [u for u, d in (ix.get("dokumentet") or {}).items() if isinstance(d, dict) and d.get("marre_nga")]
     if ia: info.append(f"{len(ia)} dokumente erdhën nga Internet Archive, sepse faqja zyrtare refuzoi serverët e GitHub-it")

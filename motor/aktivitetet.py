@@ -142,7 +142,37 @@ def merr_js(url):
         finally:
             b.close()
 
+def lexo_sitemap(baza, merr_fn, dite=30, maks=12):
+    """Kur feed-i heshti: faqet e reja sipas sitemap-it të lajmeve; titulli nga <h1>, data nga data e publikimit të vetë faqes."""
+    from zbulo_dokumente import hyrjet
+    kuf = datetime.now(timezone.utc) - timedelta(days=dite); k10 = kuf.date().isoformat()
+    hyr = {}
+    for u, lm in hyrjet(merr_fn(baza + "/sitemap_index.xml").decode("utf-8", "ignore")):
+        if not re.search(r"/(news|post|lajme)-sitemap\d*\.xml", u) or (lm and lm < k10): continue
+        try: hyr.update({f: d for f, d in hyrjet(merr_fn(u).decode("utf-8", "ignore")) if d >= k10})
+        except Exception: continue
+    out = []
+    for f, _ in sorted(hyr.items(), key=lambda t: t[1], reverse=True)[:maks]:
+        try: h = merr_fn(f).decode("utf-8", "ignore")
+        except Exception: continue
+        d = re.search(r"article:published_time[\"'][^>]*content=[\"']([^\"']+)", h) or re.search(r"\"datePublished\":\s*\"([^\"]+)", h)
+        d = data_nga(d.group(1)) if d else None
+        ti = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S | re.I) or re.search(r"<title>(.*?)</title>", h, re.S | re.I)
+        ti = pastro(ti.group(1))[:200] if ti else ""
+        if d and d >= kuf and len(ti) >= 8: out.append((ti, f, d))
+    return out
+
 def burimi(b, merr_fn=merr, merr_js_fn=merr_js):
+    """Rrugët e zakonshme; nëse më i riu është mbi 30 ditë i vjetër (feed i braktisur), provohet edhe sitemap-i."""
+    id_, it, rr = burimi_baze(b, merr_fn, merr_js_fn)
+    dt = [d for _, _, d in (it or []) if d]
+    if it is None or (dt and max(dt) < datetime.now(timezone.utc) - timedelta(days=30)):
+        try: x = lexo_sitemap(b["baza"].rstrip("/"), merr_fn)
+        except Exception: x = []
+        if x: return id_, x + (it or []), "sitemap"
+    return id_, it, rr
+
+def burimi_baze(b, merr_fn=merr, merr_js_fn=merr_js):
     gabime = []
     baza = b["baza"].rstrip("/")
     if b.get("artikull"):

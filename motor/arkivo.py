@@ -18,6 +18,7 @@ from rezerva import kopja_ia, eshte_gabim_rrjeti
 
 EXT = r"(?:pdf|docx?|xlsx?|pptx?)"
 MAX_FILE = 40 * 1024 * 1024        # mbi 40 MB: shënohet "tepër i madh"
+MAX_ARKIVI = 950 * 1000 * 1000     # kufiri i gjithë arkivit: GitHub Pages dhe plani falas i Supabase pranojnë rreth 1 GB secili
 MAX_RUN = 300 * 1024 * 1024        # sa shkarkohet në një ekzekutim
 MAGIC = {
     "pdf": [b"%PDF"], "doc": [b"\xd0\xcf\x11\xe0"], "xls": [b"\xd0\xcf\x11\xe0"], "ppt": [b"\xd0\xcf\x11\xe0"],
@@ -143,12 +144,19 @@ def merr(url, kufi):
     return None, gabim
 
 
+def ruaj_ia(url):
+    import urllib.request
+    rq = urllib.request.Request("https://web.archive.org/save/" + url, headers={"User-Agent": "PasqyraEKosovesArkivi/1.0"})
+    urllib.request.urlopen(rq, timeout=90).read(1)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data")
     ap.add_argument("--arkivi", default="arkivi/dokumentet")
     ap.add_argument("--rikontrollo", action="store_true", help="shkarko edhe të ruajturit për të gjetur ndryshime")
     ap.add_argument("--max-run", type=int, default=MAX_RUN)
+    ap.add_argument("--max-arkivi", type=int, default=MAX_ARKIVI)
     a = ap.parse_args()
     os.makedirs(a.arkivi, exist_ok=True)
     ix_shteg = os.path.join(a.arkivi, "indeksi.json")
@@ -158,6 +166,7 @@ def main():
     D = ix["dokumentet"]
     urls = gjej_urlt(a.data)
     shkarkuar = 0
+    gjithsej = sum(v.get("bajte", 0) for v in D.values() if v.get("statusi") == "ruajtur")
     stat = {"ri": 0, "ekzistues": 0, "dështuar": 0, "ndryshuar": 0}
     for x in urls:
         u = x["url"]
@@ -166,6 +175,8 @@ def main():
             stat["ekzistues"] += 1
             continue
         if rec and rec.get("statusi") in ("tepër i madh", "jo-dokument") and not a.rikontrollo:
+            continue
+        if rec and rec.get("statusi") == "pret hapësirë" and gjithsej + rec.get("bajte", 0) > a.max_arkivi:
             continue
         if shkarkuar >= a.max_run:
             break
@@ -182,10 +193,17 @@ def main():
             stat["dështuar"] += 1
             continue
         sha = hashlib.sha256(trup).hexdigest()
-        if rec and rec.get("sha256") == sha:
+        if rec and rec.get("sha256") == sha and rec.get("statusi") == "ruajtur":
             rec["kontrolluar"] = sot()
             stat["ekzistues"] += 1
             continue
+        if gjithsej + len(trup) > a.max_arkivi:
+            # Nuk ruhet te ne, por kërkohet kopje te Internet Archive, që dokumenti të mos humbet nëse burimi e heq.
+            D[u] = {"statusi": "pret hapësirë", "bajte": len(trup), "sha256": sha, "provuar": sot(), "grupi": x["grupi"], "titulli": x["titulli"]}
+            try: ruaj_ia(u)
+            except Exception as e: D[u]["kopja_ia"] = "dështoi: " + type(e).__name__
+            continue
+        gjithsej += len(trup)
         rel = emri(u, lloji)
         if rec and rec.get("skedari"):
             rel = rel.rsplit(".", 1)[0] + "--" + sot() + "." + lloji
@@ -225,7 +243,8 @@ def main():
     for u in [u for u, v in D.items() if v.get("statusi") == "dështuar" and u not in aktive]:
         del D[u]
     ix["azhurnuar"] = sot()
-    ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument")}
+    ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument", "pret hapësirë")}
+    ix["permbledhje"]["bajte"], ix["permbledhje"]["kufiri"] = gjithsej, a.max_arkivi
     ix["permbledhje"]["total_urla"] = len(urls)
     json.dump(ix, open(ix_shteg, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     print("Arkivi:", stat, ix["permbledhje"], "MB shkarkuar:", shkarkuar // 1048576)

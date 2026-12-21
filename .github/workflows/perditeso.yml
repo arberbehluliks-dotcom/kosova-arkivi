@@ -25,6 +25,10 @@ jobs:
       - name: Aktivitetet e institucioneve (faqet zyrtare)
         continue-on-error: true
         run: python3 motor/aktivitetet.py 2>&1 | tee -a data/motor.log
+      - name: Dokumentet e reja (sitemap-et zyrtare)
+        id: zbulo
+        continue-on-error: true
+        run: python3 motor/zbulo_dokumente.py 2>&1 | tee -a data/motor.log
       - name: Kontrolli i lidhjeve të burimeve
         continue-on-error: true
         run: |
