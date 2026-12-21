@@ -1,15 +1,8 @@
 {
  "data": "2026-12-21",
- "kontrolluar": 547,
+ "kontrolluar": 549,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
-  {
-   "url": "https://crmm.atk-ks.org/sq/Public/CalculatorDetail?id=17",
-   "kodi": "URLError",
-   "ku": [
-    "site/index.html"
-   ]
-  },
   {
    "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income",
    "kodi": 500,
@@ -45,27 +38,11 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
     "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=XK",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/lidhjet-verifikuara.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=XK",
-   "kodi": "TimeoutError",
-   "ku": [
-    "data/lidhjet-verifikuara.json",
     "site/index.html"
    ]
   },
@@ -346,13 +323,6 @@
   },
   {
    "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
-   "kodi": 429,
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
    "kodi": 429,
    "ku": [
     "data/arkivi-shtese.json"

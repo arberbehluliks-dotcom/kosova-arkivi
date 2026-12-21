@@ -7,7 +7,8 @@ OK test_numrat_e_komunave_perputhen_me_te_dhenat
 OK test_pyetesori_pa_formulime_te_gabuara
 OK test_rezerva_internet_archive
 OK test_komunat_e_veprimtarive_kane_panel
+OK test_lexuesi_i_artikujve_te_ministrive
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 47 | pa feed: 5 | aktivitete: 673
-lidhje unike: 547
-kontrolluar 547 | të prishura 13 | të bllokuara 33
+burime me feed: 52 | pa feed: 2 | aktivitete: 753
+lidhje unike: 549
+kontrolluar 549 | të prishura 10 | të bllokuara 32
