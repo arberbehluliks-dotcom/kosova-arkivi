@@ -883,12 +883,12 @@
    "lexuar": false
   },
   {
-   "id": "k-haniielezit",
-   "institucioni": "Komuna e Hani i Elezit",
-   "titulli": "Tabela 4.3 2027-2029",
-   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Tabela-4.3-2027-2029-per-publikim.pdf",
-   "faqja": "https://haniielezit.rks-gov.net/tabela-4-3-2027-2029/",
-   "data": "2026-12-04",
+   "id": "k-gjakove",
+   "institucioni": "Komuna e Gjakovë",
+   "titulli": "Vendim nr.33889- Formohet grupi punues per pergatitjen e planit te veprimit dhe per monitorimin e implementimit e rekomandimeve per Raportin e Auditorit",
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/12/Vendim-nr.33889-Formohet-grupi-punues-per-pergatitjen-e-planit-te-veprimit-dhe-per-monitorimin-e-implementimit-e-rekomandimeve-per-Raportin-e-Auditorit.pdf",
+   "faqja": "https://gjakova.rks-gov.net/document/vendim-nr-33889-formohet-grupi-punues-per-pergatitjen-e-planit-te-veprimit-dhe-per-monitorimin-e-implementimit-e-rekomandimeve-per-raportin-e-auditorit/",
+   "data": "2026-12-10",
    "gjetur": "2026-12-22",
    "lexuar": false
   },
@@ -899,6 +899,86 @@
    "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/12/2.Odlluka-2.pdf",
    "faqja": "https://podujeve.rks-gov.net/sr/odlukuo-usvajanju-projekta-budzeta-opstine-podujevo-za-2027-godinu-ibudzetskih-projekcija-2028-2029/",
    "data": "2026-12-04",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-vushtrri",
+   "institucioni": "Komuna e Vushtrri",
+   "titulli": "Vendim për aprovimin e Buxhetit të Komunës së Vushtrrisë për vitin 2027 si dhe projeksionet për vitin 2028-2029",
+   "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/10/Vendim-per-aprovimin-e-Buxhetit-te-Komunes-se-Vushtrrise-per-vitin-2027-si-dhe-projeksionet-per-vitin-2028-2029.pdf",
+   "faqja": "https://vushtrri.rks-gov.net/vendim-per-aprovimin-e-buxhetit-te-komunes-se-vushtrrise-per-vitin-2027-si-dhe-projeksionet-per-vitin-2028-2029/",
+   "data": "2026-12-01",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-istog",
+   "institucioni": "Komuna e Istog",
+   "titulli": "Vendim i buxhetit",
+   "url": "https://istog.rks-gov.net/wp-content/uploads/2026/11/vendim-buxheti.pdf",
+   "faqja": "https://istog.rks-gov.net/vendim-i-buxhetit/",
+   "data": "2026-11-27",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Vendim për miratimin e raporteve përfundimtare të dëmeve, për muajt Korrik, Gusht, dhe Tetor – 2026",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/3.-Vendim-per-miratimin-e-raporteve-perfundimtare-te-demeve-per-muajt-korrik-Gusht-dhe-Tetor-2026-2.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/vendim-per-miratimin-e-raporteve-perfundimtare-te-demeve-per-muajt-korrik-gusht-dhe-tetor-2026/",
+   "data": "2026-12-07",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-viti",
+   "institucioni": "Komuna e Viti",
+   "titulli": "Vendim per miratimin e raportit te vleresimit te dëmeve",
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2026/12/57.dt_.26.10.2026-Vendim-per-miratimin-e-raportit-te-vleresimit-te-demeve.pdf",
+   "faqja": "https://viti.rks-gov.net/vendim-per-miratimin-e-raportit-te-vleresimit-te-demeve/",
+   "data": "2026-12-07",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-viti",
+   "institucioni": "Komuna e Viti",
+   "titulli": "Vendim per dhenien e pelqimit institucional dhe mbeshtetjen komunale per zhvillimin e projektei investues ne fushen e teknologjis",
+   "url": "https://viti.rks-gov.net/wp-content/uploads/2026/12/54.dt_.-26.10.2026-Vendim-per-dhenien-e-pelqimit-institucional-dhe-mbeshtetjen-komunale-per-zhvillimin-e-projektei-investues-ne-fushen-e-teknologjis.pdf",
+   "faqja": "https://viti.rks-gov.net/vendim-per-dhenien-e-pelqimit-institucional-dhe-mbeshtetjen-komunale-per-zhvillimin-e-projektei-investues-ne-fushen-e-teknologjis/",
+   "data": "2026-12-07",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-podujeve",
+   "institucioni": "Komuna e Podujevë",
+   "titulli": "ODLUKAO POVEĆANJU BUDŽETA I NOVOM KODU",
+   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/12/2.Odlluka-3.pdf",
+   "faqja": "https://podujeve.rks-gov.net/sr/odlukao-povecanju-budzeta-i-novom-kodu-2/",
+   "data": "2026-12-04",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-podujeve",
+   "institucioni": "Komuna e Podujevë",
+   "titulli": "4.ODLUKAO POVEĆANJU BUDŽETA I NOVOM KODU",
+   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/12/4.Odlluka-4.pdf",
+   "faqja": "https://podujeve.rks-gov.net/sr/4-odlukao-povecanju-budzeta-i-novom-kodu/",
+   "data": "2026-12-04",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-malisheve",
+   "institucioni": "Komuna e Malishevë",
+   "titulli": "VENDIM PER LEJE NDERTIMORE-AL INVEST",
+   "url": "https://malisheve.rks-gov.net/wp-content/uploads/2026/12/VENDIM-PER-LEJE-NDERTIMORE-AL-INVEST.pdf",
+   "faqja": "https://malisheve.rks-gov.net/vendim-per-leje-ndertimore-al-invest/",
+   "data": "2026-12-02",
    "gjetur": "2026-12-22",
    "lexuar": false
   }
@@ -912,8 +992,9 @@
   "mmphi": "sitemap: 404",
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
-  "mpjd": "sitemap: 415",
   "mkrs": "sitemap: bosh",
-  "k-ferizaj": "sitemap: 404"
- }
+  "k-ferizaj": "sitemap: 404",
+  "k-haniielezit": "sitemap: URLError"
+ },
+ "kontrolluar": "2026-12-22"
 }

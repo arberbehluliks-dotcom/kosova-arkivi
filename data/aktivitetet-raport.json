@@ -15,6 +15,7 @@
   "mzhr",
   "mkk",
   "me",
+  "mpjd",
   "k-decan",
   "k-dragash",
   "k-drenas",
@@ -55,21 +56,9 @@
   "k-zvecan"
  ],
  "pa_feed": [
-  "mpjd",
   "mkrs"
  ],
  "pse": {
-  "mpjd": [
-   "/feed/: 415",
-   "/rss.xml: 415",
-   "/?feed=rss2: 415",
-   "autodiscovery: 415",
-   "wp-json: 415",
-   "html /lajmet/: 415",
-   "html /lajmet-2/: 415",
-   "html /news/: 415",
-   "html /: 415"
-  ],
   "mkrs": [
    "/feed/: 7",
    "/rss.xml: 7",
@@ -81,6 +70,9 @@
    "html /news/: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]",
    "html /: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]"
   ]
+ },
+ "deshtime": {
+  "mkrs": "2026-12-22"
  },
  "i_fundit": {
   "qeveria": "2026-12-21",
@@ -97,6 +89,7 @@
   "mzhr": "2026-11-23",
   "mkk": "2026-12-04",
   "me": "2026-12-12",
+  "mpjd": "2026-12-17",
   "k-decan": "2026-12-21",
   "k-dragash": "2026-12-21",
   "k-drenas": "2026-12-16",
@@ -125,7 +118,7 @@
   "k-podujeve": "2026-12-18",
   "k-prishtine": "2026-12-18",
   "k-prizren": "2026-12-21",
-  "k-ranillug": "2026-05-04",
+  "k-ranillug": "2026-12-17",
   "k-rahovec": "2026-12-16",
   "k-shterpce": "2026-12-20",
   "k-shtime": "2026-12-10",
