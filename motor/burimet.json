@@ -280,5 +280,75 @@
   "periudha": 14,
   "frekuenca": "javore",
   "nxjerrjet": []
+ },
+ {
+  "id": "pxt-bpv-rritja",
+  "emri": "ASK, rritja reale e BPV-së, tremujore (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/National%20and%20government%20accounts/National%20accounts/Quarterly%20national%20accounts/gdp09_1.px",
+  "lloji": "pxtab",
+  "periudha": 24,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, rritja reale e BPV-së, tremujore (PxWeb)"
+ },
+ {
+  "id": "pxt-bpv-aktivitetet",
+  "emri": "ASK, BPV tremujore sipas aktiviteteve, çmime aktuale (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/National%20and%20government%20accounts/National%20accounts/Quarterly%20national%20accounts/BPV_CurrentT02_AL.px",
+  "lloji": "pxtab",
+  "periudha": 12,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, BPV tremujore sipas aktiviteteve, çmime aktuale (PxWeb)"
+ },
+ {
+  "id": "pxt-bpv-shpenzimet",
+  "emri": "ASK, BPV tremujore sipas shpenzimeve, çmime aktuale (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/National%20and%20government%20accounts/National%20accounts/Quarterly%20national%20accounts/BPV_CurrentT05_AL.px",
+  "lloji": "pxtab",
+  "periudha": 12,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, BPV tremujore sipas shpenzimeve, çmime aktuale (PxWeb)"
+ },
+ {
+  "id": "pxt-bpv-pyp",
+  "emri": "ASK, BPV tremujore sipas shpenzimeve, çmime të vitit paraprak (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/National%20and%20government%20accounts/National%20accounts/Quarterly%20national%20accounts/BPV_PYPT06_AL.px",
+  "lloji": "pxtab",
+  "periudha": 12,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, BPV tremujore sipas shpenzimeve, çmime të vitit paraprak (PxWeb)"
+ },
+ {
+  "id": "pxt-qeveria-te-hyrat",
+  "emri": "ASK, të hyrat e Qeverisë së Përgjithshme, tremujore (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/National%20and%20government%20accounts/Government%20accounts/Quarterly%20government%20accounts/kga01.px",
+  "lloji": "pxtab",
+  "periudha": 16,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, të hyrat e Qeverisë së Përgjithshme, tremujore (PxWeb)"
+ },
+ {
+  "id": "pxt-qeveria-shpenzimet",
+  "emri": "ASK, shpenzimet e Qeverisë së Përgjithshme, tremujore (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/National%20and%20government%20accounts/Government%20accounts/Quarterly%20government%20accounts/kga02.px",
+  "lloji": "pxtab",
+  "periudha": 16,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, shpenzimet e Qeverisë së Përgjithshme, tremujore (PxWeb)"
+ },
+ {
+  "id": "pxt-cci",
+  "emri": "ASK, Indeksi i Kostos së Ndërtimit, ndryshimet (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/Prices/Construction%20Cost%20Index/CCI02.px",
+  "lloji": "pxtab",
+  "periudha": 12,
+  "frekuenca": "ditore",
+  "nxjerrjet": [],
+  "metodologjia": "ASK, Indeksi i Kostos së Ndërtimit, ndryshimet (PxWeb)"
  }
 ]
