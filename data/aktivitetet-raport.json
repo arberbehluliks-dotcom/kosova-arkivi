@@ -10,12 +10,10 @@
   "msh",
   "mfpt",
   "mpb",
-  "mm",
   "mmphi",
   "mzhr",
   "mkk",
   "me",
-  "mpjd",
   "k-decan",
   "k-dragash",
   "k-drenas",
@@ -56,9 +54,33 @@
   "k-zvecan"
  ],
  "pa_feed": [
+  "mm",
+  "mpjd",
   "mkrs"
  ],
  "pse": {
+  "mm": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: URLError",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë [144784 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
+   "html /lajmet-2/: 404",
+   "html /news/: URLError",
+   "html /: pa lajme me datë [232996 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://mod.rks-gov.net/news/ministri-maqedonci-u-takua-me-keshilltarin-bilateral-italian-kolonel-emanuele-mancini/\"> <picture loading=\"lazy\" decoding=\"async\" class=\"attachment-full size-full wp-image-207083\"> <source type=\"image/avif\" srcset=\"https://mod.rks-gov.net/wp-conte]"
+  ],
+  "mpjd": [
+   "/feed/: 415",
+   "/rss.xml: 415",
+   "/?feed=rss2: 415",
+   "autodiscovery: 415",
+   "wp-json: 415",
+   "html /lajmet/: 415",
+   "html /lajmet-2/: 415",
+   "html /news/: 415",
+   "html /: 415"
+  ],
   "mkrs": [
    "/feed/: 7",
    "/rss.xml: 7",
@@ -72,6 +94,8 @@
   ]
  },
  "deshtime": {
+  "mm": "2026-12-22",
+  "mpjd": "2026-12-22",
   "mkrs": "2026-12-22"
  },
  "i_fundit": {
@@ -80,27 +104,25 @@
   "mbpzhr": "2026-11-25",
   "mashti": "2026-12-18",
   "md": "2026-03-13",
-  "mint": "2026-12-21",
+  "mint": "2026-12-22",
   "msh": "2026-10-08",
   "mfpt": "2026-12-09",
   "mpb": "2026-12-18",
-  "mm": "2026-12-18",
   "mmphi": "2026-11-02",
   "mzhr": "2026-11-23",
   "mkk": "2026-12-04",
   "me": "2026-12-12",
-  "mpjd": "2026-12-17",
-  "k-decan": "2026-12-21",
+  "k-decan": "2026-12-22",
   "k-dragash": "2026-12-21",
   "k-drenas": "2026-12-16",
-  "k-ferizaj": "2026-12-20",
-  "k-fushekosove": "2026-12-21",
+  "k-ferizaj": "2026-12-21",
+  "k-fushekosove": "2026-12-22",
   "k-gjakove": "2026-12-21",
   "k-gjilan": "2026-12-18",
   "k-gracanice": "2026-12-21",
   "k-haniielezit": "2026-12-18",
   "k-istog": "2026-12-17",
-  "k-junik": "2026-12-21",
+  "k-junik": "2025-04-22",
   "k-kacanik": "2026-10-15",
   "k-kamenice": "2026-12-21",
   "k-kline": "2026-12-10",
@@ -108,15 +130,15 @@
   "k-leposaviq": "2025-08-19",
   "k-lipjan": "2026-12-21",
   "k-malisheve": "2026-12-30",
-  "k-mamushe": "2026-12-16",
+  "k-mamushe": "2026-12-22",
   "k-mitroviceejugut": "2026-12-21",
   "k-mitroviceeveriut": "2026-12-18",
   "k-novoberde": "2015-05-18",
   "k-obiliq": "2026-12-16",
   "k-partesh": "2026-12-21",
-  "k-peje": "2026-12-21",
+  "k-peje": "2026-12-22",
   "k-podujeve": "2026-12-18",
-  "k-prishtine": "2026-12-18",
+  "k-prishtine": "2026-12-22",
   "k-prizren": "2026-12-21",
   "k-ranillug": "2026-12-17",
   "k-rahovec": "2026-12-16",
@@ -127,6 +149,6 @@
   "k-viti": "2026-12-17",
   "k-vushtrri": "2026-12-11",
   "k-zubinpotok": "2026-12-18",
-  "k-zvecan": "2026-12-10"
+  "k-zvecan": "2026-12-21"
  }
 }
