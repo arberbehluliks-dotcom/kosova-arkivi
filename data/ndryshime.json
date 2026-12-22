@@ -94,9 +94,39 @@
    "vlera": 124.0
   },
   {
+   "seri": "tj-import",
+   "periudha": "2026-10",
+   "vlera": 699.0
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-10",
+   "vlera": -575.0
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-10",
+   "vlera": 17.8
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2026-09",
    "vlera": 109.4
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2026-09",
+   "vlera": 643.4
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-09",
+   "vlera": -534.0
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-09",
+   "vlera": 17.0
   },
   {
    "seri": "tj-eksport",
@@ -104,9 +134,39 @@
    "vlera": 100.5
   },
   {
+   "seri": "tj-import",
+   "periudha": "2026-08",
+   "vlera": 668.5
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-08",
+   "vlera": -568.0
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-08",
+   "vlera": 15.0
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2026-07",
    "vlera": 104.8
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2026-07",
+   "vlera": 720.5
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-07",
+   "vlera": -615.7
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-07",
+   "vlera": 14.5
   },
   {
    "seri": "tj-eksport",
@@ -114,9 +174,39 @@
    "vlera": 102.0
   },
   {
+   "seri": "tj-import",
+   "periudha": "2026-06",
+   "vlera": 680.3
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-06",
+   "vlera": -578.3
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-06",
+   "vlera": 15.0
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2026-05",
    "vlera": 94.1
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2026-05",
+   "vlera": 638.6
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-05",
+   "vlera": -544.4
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-05",
+   "vlera": 14.7
   },
   {
    "seri": "tj-eksport",
@@ -124,9 +214,39 @@
    "vlera": 98.4
   },
   {
+   "seri": "tj-import",
+   "periudha": "2026-04",
+   "vlera": 674.8
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-04",
+   "vlera": -576.4
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-04",
+   "vlera": 14.6
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2026-03",
    "vlera": 88.4
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2026-03",
+   "vlera": 651.8
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-03",
+   "vlera": -563.5
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-03",
+   "vlera": 13.6
   },
   {
    "seri": "tj-eksport",
@@ -134,9 +254,39 @@
    "vlera": 78.1
   },
   {
+   "seri": "tj-import",
+   "periudha": "2026-02",
+   "vlera": 542.1
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-02",
+   "vlera": -464.0
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-02",
+   "vlera": 14.4
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2026-01",
    "vlera": 60.2
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2026-01",
+   "vlera": 426.1
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-01",
+   "vlera": -365.9
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-01",
+   "vlera": 14.1
   },
   {
    "seri": "tj-eksport",
@@ -144,14 +294,59 @@
    "vlera": 79.4
   },
   {
+   "seri": "tj-import",
+   "periudha": "2025-12",
+   "vlera": 636.9
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2025-12",
+   "vlera": -557.4
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2025-12",
+   "vlera": 12.5
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2025-11",
    "vlera": 87.7
   },
   {
+   "seri": "tj-import",
+   "periudha": "2025-11",
+   "vlera": 557.6
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2025-11",
+   "vlera": -469.9
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2025-11",
+   "vlera": 15.7
+  },
+  {
    "seri": "tj-eksport",
    "periudha": "2025-10",
    "vlera": 91.8
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2025-10",
+   "vlera": 621.8
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2025-10",
+   "vlera": -530.0
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2025-10",
+   "vlera": 14.8
   },
   {
    "seri": "tj-eksport",
@@ -160,208 +355,13 @@
   },
   {
    "seri": "tj-import",
-   "periudha": "2026-10",
-   "vlera": 699.0
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-09",
-   "vlera": 643.4
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-08",
-   "vlera": 668.5
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-07",
-   "vlera": 720.5
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-06",
-   "vlera": 680.3
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-05",
-   "vlera": 638.6
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-04",
-   "vlera": 674.8
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-03",
-   "vlera": 651.8
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-02",
-   "vlera": 542.1
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2026-01",
-   "vlera": 426.1
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2025-12",
-   "vlera": 636.9
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2025-11",
-   "vlera": 557.6
-  },
-  {
-   "seri": "tj-import",
-   "periudha": "2025-10",
-   "vlera": 621.8
-  },
-  {
-   "seri": "tj-import",
    "periudha": "2025-09",
    "vlera": 606.2
   },
   {
    "seri": "tj-bilanc",
-   "periudha": "2026-10",
-   "vlera": -575.0
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-09",
-   "vlera": -534.0
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-08",
-   "vlera": -568.0
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-07",
-   "vlera": -615.7
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-06",
-   "vlera": -578.3
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-05",
-   "vlera": -544.4
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-04",
-   "vlera": -576.4
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-03",
-   "vlera": -563.5
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-02",
-   "vlera": -464.0
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2026-01",
-   "vlera": -365.9
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2025-12",
-   "vlera": -557.4
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2025-11",
-   "vlera": -469.9
-  },
-  {
-   "seri": "tj-bilanc",
-   "periudha": "2025-10",
-   "vlera": -530.0
-  },
-  {
-   "seri": "tj-bilanc",
    "periudha": "2025-09",
    "vlera": -520.5
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-10",
-   "vlera": 17.8
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-09",
-   "vlera": 17.0
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-08",
-   "vlera": 15.0
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-07",
-   "vlera": 14.5
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-06",
-   "vlera": 15.0
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-05",
-   "vlera": 14.7
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-04",
-   "vlera": 14.6
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-03",
-   "vlera": 13.6
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-02",
-   "vlera": 14.4
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2026-01",
-   "vlera": 14.1
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2025-12",
-   "vlera": 12.5
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2025-11",
-   "vlera": 15.7
-  },
-  {
-   "seri": "tj-mbulim",
-   "periudha": "2025-10",
-   "vlera": 14.8
   },
   {
    "seri": "tj-mbulim",
@@ -374,228 +374,8 @@
    "vlera": 126.8
   },
   {
-   "seri": "ppi-0",
-   "periudha": "T2 2026",
-   "vlera": 125.3
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T1 2026",
-   "vlera": 124.1
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T4 2025",
-   "vlera": 121.3
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T3 2025",
-   "vlera": 121.2
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T2 2025",
-   "vlera": 119.7
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T1 2025",
-   "vlera": 115.0
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T4 2024",
-   "vlera": 115.1
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T3 2024",
-   "vlera": 114.9
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T2 2024",
-   "vlera": 107.6
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T1 2024",
-   "vlera": 105.7
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T4 2023",
-   "vlera": 106.1
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T3 2023",
-   "vlera": 104.7
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T2 2023",
-   "vlera": 106.6
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T1 2023",
-   "vlera": 106.7
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T4 2022",
-   "vlera": 104.8
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T3 2022",
-   "vlera": 121.5
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T2 2022",
-   "vlera": 109.1
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T1 2022",
-   "vlera": 108.4
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T4 2021",
-   "vlera": 102.8
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T3 2021",
-   "vlera": 102.1
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T2 2021",
-   "vlera": 97.8
-  },
-  {
-   "seri": "ppi-0",
-   "periudha": "T1 2021",
-   "vlera": 97.4
-  },
-  {
    "seri": "ppi-1",
    "periudha": "T3 2026",
-   "vlera": 1.2
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T2 2026",
-   "vlera": 0.9
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T1 2026",
-   "vlera": 2.3
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T4 2025",
-   "vlera": 0.1
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T3 2025",
-   "vlera": 1.3
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T2 2025",
-   "vlera": 4.1
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T1 2025",
-   "vlera": -0.1
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T4 2024",
-   "vlera": 0.2
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T3 2024",
-   "vlera": 6.8
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T2 2024",
-   "vlera": 1.7
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T1 2024",
-   "vlera": -0.4
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T4 2023",
-   "vlera": 1.4
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T3 2023",
-   "vlera": -1.8
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T2 2023",
-   "vlera": -0.1
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T1 2023",
-   "vlera": 1.8
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T4 2022",
-   "vlera": -13.7
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T3 2022",
-   "vlera": 11.3
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T2 2022",
-   "vlera": 0.7
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T1 2022",
-   "vlera": 5.5
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T4 2021",
-   "vlera": 0.7
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T3 2021",
-   "vlera": 4.4
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T2 2021",
-   "vlera": 0.4
-  },
-  {
-   "seri": "ppi-1",
-   "periudha": "T1 2021",
    "vlera": 1.2
   },
   {
@@ -604,9 +384,29 @@
    "vlera": 5.9
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T2 2026",
+   "vlera": 125.3
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T2 2026",
+   "vlera": 0.9
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T2 2026",
    "vlera": 4.6
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T1 2026",
+   "vlera": 124.1
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T1 2026",
+   "vlera": 2.3
   },
   {
    "seri": "ppi-2",
@@ -614,9 +414,29 @@
    "vlera": 7.9
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T4 2025",
+   "vlera": 121.3
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T4 2025",
+   "vlera": 0.1
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T4 2025",
    "vlera": 5.4
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T3 2025",
+   "vlera": 121.2
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T3 2025",
+   "vlera": 1.3
   },
   {
    "seri": "ppi-2",
@@ -624,9 +444,29 @@
    "vlera": 5.5
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T2 2025",
+   "vlera": 119.7
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T2 2025",
+   "vlera": 4.1
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T2 2025",
    "vlera": 11.3
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T1 2025",
+   "vlera": 115.0
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T1 2025",
+   "vlera": -0.1
   },
   {
    "seri": "ppi-2",
@@ -634,9 +474,29 @@
    "vlera": 8.8
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T4 2024",
+   "vlera": 115.1
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T4 2024",
+   "vlera": 0.2
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T4 2024",
    "vlera": 8.5
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T3 2024",
+   "vlera": 114.9
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T3 2024",
+   "vlera": 6.8
   },
   {
    "seri": "ppi-2",
@@ -644,9 +504,29 @@
    "vlera": 9.7
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T2 2024",
+   "vlera": 107.6
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T2 2024",
+   "vlera": 1.7
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T2 2024",
    "vlera": 0.9
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T1 2024",
+   "vlera": 105.7
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T1 2024",
+   "vlera": -0.4
   },
   {
    "seri": "ppi-2",
@@ -654,9 +534,29 @@
    "vlera": -0.9
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T4 2023",
+   "vlera": 106.1
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T4 2023",
+   "vlera": 1.4
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T4 2023",
    "vlera": 1.3
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T3 2023",
+   "vlera": 104.7
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T3 2023",
+   "vlera": -1.8
   },
   {
    "seri": "ppi-2",
@@ -664,9 +564,29 @@
    "vlera": -13.8
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T2 2023",
+   "vlera": 106.6
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T2 2023",
+   "vlera": -0.1
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T2 2023",
    "vlera": -2.3
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T1 2023",
+   "vlera": 106.7
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T1 2023",
+   "vlera": 1.8
   },
   {
    "seri": "ppi-2",
@@ -674,9 +594,29 @@
    "vlera": -1.6
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T4 2022",
+   "vlera": 104.8
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T4 2022",
+   "vlera": -13.7
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T4 2022",
    "vlera": 2.0
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T3 2022",
+   "vlera": 121.5
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T3 2022",
+   "vlera": 11.3
   },
   {
    "seri": "ppi-2",
@@ -684,9 +624,29 @@
    "vlera": 19.0
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T2 2022",
+   "vlera": 109.1
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T2 2022",
+   "vlera": 0.7
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T2 2022",
    "vlera": 11.6
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T1 2022",
+   "vlera": 108.4
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T1 2022",
+   "vlera": 5.5
   },
   {
    "seri": "ppi-2",
@@ -694,9 +654,29 @@
    "vlera": 11.3
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T4 2021",
+   "vlera": 102.8
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T4 2021",
+   "vlera": 0.7
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T4 2021",
    "vlera": 6.8
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T3 2021",
+   "vlera": 102.1
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T3 2021",
+   "vlera": 4.4
   },
   {
    "seri": "ppi-2",
@@ -704,9 +684,29 @@
    "vlera": 6.5
   },
   {
+   "seri": "ppi-0",
+   "periudha": "T2 2021",
+   "vlera": 97.8
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T2 2021",
+   "vlera": 0.4
+  },
+  {
    "seri": "ppi-2",
    "periudha": "T2 2021",
    "vlera": 3.4
+  },
+  {
+   "seri": "ppi-0",
+   "periudha": "T1 2021",
+   "vlera": 97.4
+  },
+  {
+   "seri": "ppi-1",
+   "periudha": "T1 2021",
+   "vlera": 1.2
   },
   {
    "seri": "ppi-2",
@@ -2127,6 +2127,1306 @@
    "seri": "cpi-vjetor",
    "periudha": "2003-05",
    "vlera": 0.3
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T3 2026",
+   "vlera": 4.12
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T2 2026",
+   "vlera": 4.02
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T1 2026",
+   "vlera": 4.71
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T4 2025",
+   "vlera": 4.57
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T3 2025",
+   "vlera": 3.99
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T2 2025",
+   "vlera": 4.89
+  },
+  {
+   "seri": "bpv-0",
+   "periudha": "T1 2025",
+   "vlera": 3.83
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2026",
+   "vlera": 4244.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2026",
+   "vlera": 3427.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2026",
+   "vlera": 2957.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2025",
+   "vlera": 3886.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2025",
+   "vlera": 3911.8
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2025",
+   "vlera": 3145.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2025",
+   "vlera": 2701.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2024",
+   "vlera": 3570.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2024",
+   "vlera": 3613.8
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2024",
+   "vlera": 2898.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2024",
+   "vlera": 2568.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2023",
+   "vlera": 3336.6
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2023",
+   "vlera": 3392.8
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2023",
+   "vlera": 2719.3
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2023",
+   "vlera": 2345.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2022",
+   "vlera": 3038.2
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2022",
+   "vlera": 3086.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2022",
+   "vlera": 2527.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2022",
+   "vlera": 2149.5
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2021",
+   "vlera": 2621.2
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2021",
+   "vlera": 2687.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2021",
+   "vlera": 2256.2
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2021",
+   "vlera": 1974.2
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2020",
+   "vlera": 2325.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2020",
+   "vlera": 2312.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2020",
+   "vlera": 1949.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2020",
+   "vlera": 1867.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2019",
+   "vlera": 2284.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2019",
+   "vlera": 2448.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2019",
+   "vlera": 2229.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2019",
+   "vlera": 1798.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2018",
+   "vlera": 2131.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2018",
+   "vlera": 2276.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2018",
+   "vlera": 2104.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2018",
+   "vlera": 1709.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2017",
+   "vlera": 2005.8
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2017",
+   "vlera": 2198.9
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2017",
+   "vlera": 2006.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2017",
+   "vlera": 1620.5
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2016",
+   "vlera": 1926.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2016",
+   "vlera": 2071.9
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2016",
+   "vlera": 1903.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2016",
+   "vlera": 1536.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2015",
+   "vlera": 1833.3
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2015",
+   "vlera": 1966.9
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2015",
+   "vlera": 1792.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2015",
+   "vlera": 1451.3
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2014",
+   "vlera": 1738.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2014",
+   "vlera": 1855.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2014",
+   "vlera": 1718.6
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2014",
+   "vlera": 1369.5
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2013",
+   "vlera": 1674.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2013",
+   "vlera": 1779.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2013",
+   "vlera": 1658.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2013",
+   "vlera": 1267.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2012",
+   "vlera": 1577.3
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2012",
+   "vlera": 1709.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2012",
+   "vlera": 1578.3
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2012",
+   "vlera": 1187.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2011",
+   "vlera": 1495.9
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2011",
+   "vlera": 1617.4
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2011",
+   "vlera": 1464.9
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2011",
+   "vlera": 1161.0
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T4 2010",
+   "vlera": 1388.7
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T3 2010",
+   "vlera": 1406.1
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T2 2010",
+   "vlera": 1370.5
+  },
+  {
+   "seri": "bpv-1",
+   "periudha": "T1 2010",
+   "vlera": 1032.1
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2026",
+   "vlera": 1016.2
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2026",
+   "vlera": 974.7
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2026",
+   "vlera": 841.8
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2025",
+   "vlera": 920.4
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2025",
+   "vlera": 927.2
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2025",
+   "vlera": 972.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2025",
+   "vlera": 687.9
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2024",
+   "vlera": 941.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2024",
+   "vlera": 818.7
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2024",
+   "vlera": 782.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2024",
+   "vlera": 679.7
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2023",
+   "vlera": 806.5
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2023",
+   "vlera": 723.9
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2023",
+   "vlera": 654.4
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2023",
+   "vlera": 675.8
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2022",
+   "vlera": 732.1
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2022",
+   "vlera": 697.5
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2022",
+   "vlera": 635.2
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2022",
+   "vlera": 557.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2021",
+   "vlera": 627.1
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2021",
+   "vlera": 673.9
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2021",
+   "vlera": 660.0
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2021",
+   "vlera": 523.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2020",
+   "vlera": 703.2
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2020",
+   "vlera": 512.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2020",
+   "vlera": 587.2
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2020",
+   "vlera": 402.4
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2019",
+   "vlera": 544.6
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2019",
+   "vlera": 600.7
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2019",
+   "vlera": 610.8
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2019",
+   "vlera": 464.8
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2018",
+   "vlera": 500.7
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2018",
+   "vlera": 635.9
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2018",
+   "vlera": 461.0
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2018",
+   "vlera": 408.5
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2017",
+   "vlera": 503.1
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T3 2017",
+   "vlera": 510.5
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T2 2017",
+   "vlera": 448.7
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T1 2017",
+   "vlera": 458.9
+  },
+  {
+   "seri": "qev-0",
+   "periudha": "T4 2016",
+   "vlera": 436.6
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2026",
+   "vlera": 845.2
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2026",
+   "vlera": 997.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2026",
+   "vlera": 792.0
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2025",
+   "vlera": 1170.8
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2025",
+   "vlera": 826.6
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2025",
+   "vlera": 784.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2025",
+   "vlera": 703.2
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2024",
+   "vlera": 1134.0
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2024",
+   "vlera": 774.8
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2024",
+   "vlera": 679.1
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2024",
+   "vlera": 601.6
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2023",
+   "vlera": 1062.2
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2023",
+   "vlera": 705.5
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2023",
+   "vlera": 645.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2023",
+   "vlera": 511.8
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2022",
+   "vlera": 966.5
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2022",
+   "vlera": 615.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2022",
+   "vlera": 581.7
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2022",
+   "vlera": 459.7
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2021",
+   "vlera": 822.6
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2021",
+   "vlera": 526.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2021",
+   "vlera": 505.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2021",
+   "vlera": 521.0
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2020",
+   "vlera": 817.1
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2020",
+   "vlera": 579.8
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2020",
+   "vlera": 534.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2020",
+   "vlera": 400.3
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2019",
+   "vlera": 744.8
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2019",
+   "vlera": 511.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2019",
+   "vlera": 493.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2019",
+   "vlera": 401.0
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2018",
+   "vlera": 648.2
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2018",
+   "vlera": 474.5
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2018",
+   "vlera": 441.8
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2018",
+   "vlera": 413.5
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2017",
+   "vlera": 587.3
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T3 2017",
+   "vlera": 441.9
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T2 2017",
+   "vlera": 439.0
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T1 2017",
+   "vlera": 368.0
+  },
+  {
+   "seri": "qev-1",
+   "periudha": "T4 2016",
+   "vlera": 596.4
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2026",
+   "vlera": 160.7
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2026",
+   "vlera": 6.1
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2026",
+   "vlera": 158.4
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2026",
+   "vlera": 4.4
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2026",
+   "vlera": 156.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2026",
+   "vlera": 4.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2025",
+   "vlera": 152.3
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2025",
+   "vlera": 3.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2025",
+   "vlera": 151.5
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2025",
+   "vlera": 3.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2025",
+   "vlera": 150.8
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2025",
+   "vlera": 4.0
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2025",
+   "vlera": 149.7
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2025",
+   "vlera": 6.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2024",
+   "vlera": 147.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2024",
+   "vlera": 4.4
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2024",
+   "vlera": 146.2
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2024",
+   "vlera": 4.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2024",
+   "vlera": 144.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2024",
+   "vlera": 3.9
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2024",
+   "vlera": 140.5
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2024",
+   "vlera": 0.7
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2023",
+   "vlera": 140.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2023",
+   "vlera": -0.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2023",
+   "vlera": 140.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2023",
+   "vlera": -1.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2023",
+   "vlera": 139.4
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2023",
+   "vlera": 1.0
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2023",
+   "vlera": 139.5
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2023",
+   "vlera": 3.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2022",
+   "vlera": 141.3
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2022",
+   "vlera": 16.7
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2022",
+   "vlera": 142.2
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2022",
+   "vlera": 19.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2022",
+   "vlera": 138.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2022",
+   "vlera": 19.8
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2022",
+   "vlera": 135.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2022",
+   "vlera": 24.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2021",
+   "vlera": 121.2
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2021",
+   "vlera": 16.0
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2021",
+   "vlera": 119.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2021",
+   "vlera": 15.2
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2021",
+   "vlera": 115.2
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2021",
+   "vlera": 12.1
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2021",
+   "vlera": 108.4
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2021",
+   "vlera": 5.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2020",
+   "vlera": 104.5
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2020",
+   "vlera": 1.1
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2020",
+   "vlera": 103.3
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2020",
+   "vlera": -0.4
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2020",
+   "vlera": 102.8
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2020",
+   "vlera": -1.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2020",
+   "vlera": 102.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2020",
+   "vlera": -0.2
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2019",
+   "vlera": 103.3
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2019",
+   "vlera": 0.0
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2019",
+   "vlera": 103.7
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2019",
+   "vlera": 0.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2019",
+   "vlera": 104.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2019",
+   "vlera": 1.4
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2019",
+   "vlera": 103.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2019",
+   "vlera": 2.0
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2018",
+   "vlera": 103.4
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2018",
+   "vlera": 1.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2018",
+   "vlera": 103.2
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2018",
+   "vlera": 2.0
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2018",
+   "vlera": 102.7
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2018",
+   "vlera": 2.1
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2018",
+   "vlera": 101.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2018",
+   "vlera": 0.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2017",
+   "vlera": 101.8
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2017",
+   "vlera": 2.7
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2017",
+   "vlera": 101.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2017",
+   "vlera": 2.2
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2017",
+   "vlera": 100.6
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2017",
+   "vlera": 1.9
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2017",
+   "vlera": 100.5
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2017",
+   "vlera": 0.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2016",
+   "vlera": 99.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2016",
+   "vlera": 0.1
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2016",
+   "vlera": 98.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2016",
+   "vlera": -1.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2016",
+   "vlera": 98.7
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2016",
+   "vlera": -1.7
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2016",
+   "vlera": 100.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2016",
+   "vlera": -0.1
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2015",
+   "vlera": 99.0
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2015",
+   "vlera": -0.9
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2015",
+   "vlera": 100.5
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2015",
+   "vlera": 0.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2015",
+   "vlera": 100.4
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2015",
+   "vlera": 0.5
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2015",
+   "vlera": 100.1
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2015",
+   "vlera": 0.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2014",
+   "vlera": 99.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T4 2014",
+   "vlera": 0.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2014",
+   "vlera": 99.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T3 2014",
+   "vlera": 0.2
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2014",
+   "vlera": 99.9
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T2 2014",
+   "vlera": 0.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2014",
+   "vlera": 99.8
+  },
+  {
+   "seri": "cci-2",
+   "periudha": "T1 2014",
+   "vlera": 0.3
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T4 2013",
+   "vlera": 99.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T3 2013",
+   "vlera": 99.7
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T2 2013",
+   "vlera": 99.6
+  },
+  {
+   "seri": "cci-0",
+   "periudha": "T1 2013",
+   "vlera": 99.5
   }
  ],
  "dokumente_te_reja": [],
