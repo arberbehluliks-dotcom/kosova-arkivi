@@ -214,6 +214,14 @@ def test_buxheti_i_komunave_mbyllet():
     assert abs(sum(b["y27"]["t"] for b in K.values()) - d["gjithsej27"]) <= 5 and sum(b["y27"]["st"] for b in K.values()) == 45955
     for n, b in K.items(): assert abs(sum(b["y27"]["k"]) - b["y27"]["t"]) <= 2, n
 
+def test_performanca_2025_perputhet_me_raportin():
+    """16 fusha, 38 komuna: mesatarja e vlerave të nxjerra nga grafikët = mesatarja e botuar nga MAPL (vlera që mungon llogaritet 0, si në raport)."""
+    import json, pathlib
+    d = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data" / "komunat-performanca-2025.json").read_text(encoding="utf-8")); K = d["komunat"]
+    assert len(K) == 38 and len(d["mesatarja"]) == 16
+    for f, m in d["mesatarja"].items(): assert abs(sum(v.get(f, 0) for v in K.values()) / 38 - m) <= .015, f
+    assert [(n, f) for n, v in K.items() for f in d["mesatarja"] if f not in v] == [("Leposaviq", "tra"), ("Leposaviq", "soc"), ("Leposaviq", "rru")]
+
 def test_njoftimet_pa_perkthime():
     import aktivitetet as A
     L = [{"url": "https://k.net/sr/news/a/"}, {"url": "https://k.net/en/news/a/"}, {"url": "https://k.net/news/a/"}, {"url": "https://k.net/en/news/b/"}]

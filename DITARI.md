@@ -312,3 +312,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 ### 22.12.2026 (48) — Shkrimi që nuk lexohej (raportuar nga pronari me foto, pamja e errët)
 - Karta e buxhetit të komunës (e ndrequr më c24eaf3). Pas raportimit u kontrolluan të gjitha 27 faqet në të dyja pamjet: u ndreqën butonat me shkrim të bardhë mbi bojëqielli (e errët), dy kartat e faqes së parë (e çelët), teksti «Pse jo një numër i saktë?», butoni «Më dërgo kodin e hyrjes».
 - `motor/test_prekjet.py` tani ndalon publikimin kur ndonjë shkrim ka kontrast të dobët në cilëndo faqe, ose kur përdoret një ngjyrë e papërcaktuar.
+
+### 22.12.2026 (49) — Paneli i komunës me fjalë dhe figura të thjeshta (kërkuar nga pronari me foto)
+- Hequr: «1 pikë në treguesit e arsimit, maksimumi 6» (të dhëna të vitit 2023). Vendosur: karta «Si po i kryen komuna punët e veta? · 2025» me 16 fusha (ikonë, shirit, vizë për mesataren e Kosovës, Mirë/Mesatar/Dobët; prekja tregon çfarë matet) dhe karta «A janë paratë në rregull?» (auditimi 2023–2025, gjetjet me fjalë të thjeshta, transparenca e buxhetit, granti).
+- Burimi: MAPL, Raporti i performancës 2025 (në arkiv), i nxjerrë nga grafikët me `motor/nxirr_performancen.py` → `data/komunat-performanca-2025.json`. Kontrolli: mesatarja e 38 komunave = mesatarja e botuar në të 16 fushat. Tri vlera të Leposaviqit mungojnë në raport.
+- U ndreq pohimi i gabuar «Nuk ka tregues të ndarë për mbeturina, ujë ose rrugë për komunë»: raporti 2025 i ka.
+- 0% shfaqet gri «Pa punë ose pa dëshmi», sepse MAPL jep 0 edhe kur të dhënat e komunës janë të pavlefshme (f. 14). Kufijtë e ngjyrave: tabela 3 e raportit.
+- Harta: shtresat Shkollat, Mjeku i familjes, Uji dhe mbeturinat, Rrugët (2025). «Pyete Kosovën» jep vlerën 2025 për temën.
+- Mbetet: kartat te faqja «Komuna ime» përdorin ende pikët e Grantit (puna e 2024).
