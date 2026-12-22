@@ -8,11 +8,14 @@ Skedarët:
   data/realizimi.json        -> var RZ    (statusi i secilit aktivitet, me burim)
   data/realizimi-matja.json  -> var RZM   (letër/terren dhe burimet e secilit vlerësim)
   data/aktivitetet-pkzh.json -> var PKZH  (aktivitetet e Planit Strategjik 2021-2025)
+  data/observations.json     -> var D     (shifrat më të reja ekonomike; shih shifrat_e_faqes.py)
   data/pohimet-partive.json  -> var KM    (pohimet e partive te pyetësori "Kush e thotë?")
 
 Faqja mbetet një skedar i vetëm (punon pa rrjet), por të dhënat ndryshohen te data/.
 """
 import json, re, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import shifrat_e_faqes
 
 R = pathlib.Path(__file__).resolve().parent.parent
 HTML = R / "site" / "index.html"
@@ -29,6 +32,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("BES", R / "data" / "besimi-2026.json", "json", "BES"),
     ("SKT", R / "data" / "skzh-treguesit-2030.json", "json", "SKT"),
     ("CHG", R / "data" / "changes.json", "json", "CHG"),
+    ("D", R / "data" / "observations.json", "shifrat", "D"),
 ]
 
 def ngarko_qellimet(dosja):
@@ -82,6 +86,8 @@ def main():
         m = blloku(s, shenja)
         if not m:
             print("MUNGON shenja", shenja); sys.exit(2)
+        if forma == "shifrat":
+            data = shifrat_e_faqes.ndreq(json.loads(m.group(1)[len("var D = "):-1]), data, json.loads((R / "data" / "series.json").read_text(encoding="utf-8")))
         new = ser(data, forma, name)
         if kontroll:
             if m.group(1) != new:

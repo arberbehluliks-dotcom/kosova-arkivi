@@ -2566,5 +2566,41 @@
   "kind": "korrigjim",
   "target": "Pyete Kosovën",
   "summary": "Rregulluar: «paga mesatare» (kthente pagën minimale), pyetjet për zyrtarët (kthenin aktivitete pa lidhje), pyetja për të drejtat e platformës, «undefined» te modulin e besimit; pyetjet për besimin tani përgjigjen drejtpërdrejt me burim. Karta e papunësisë përmend edhe 10.9% (T1–T3 2025, KE)."
+ },
+ {
+  "ts": "2026-12-22",
+  "kind": "seri e tërë",
+  "target": "bpv-0",
+  "summary": "7 periudha u shtuan ose u rishikuan nga burimi"
+ },
+ {
+  "ts": "2026-12-22",
+  "kind": "seri e tërë",
+  "target": "bpv-1",
+  "summary": "67 periudha u shtuan ose u rishikuan nga burimi"
+ },
+ {
+  "ts": "2026-12-22",
+  "kind": "seri e tërë",
+  "target": "qev-0",
+  "summary": "40 periudha u shtuan ose u rishikuan nga burimi"
+ },
+ {
+  "ts": "2026-12-22",
+  "kind": "seri e tërë",
+  "target": "qev-1",
+  "summary": "40 periudha u shtuan ose u rishikuan nga burimi"
+ },
+ {
+  "ts": "2026-12-22",
+  "kind": "seri e tërë",
+  "target": "cci-0",
+  "summary": "55 periudha u shtuan ose u rishikuan nga burimi"
+ },
+ {
+  "ts": "2026-12-22",
+  "kind": "seri e tërë",
+  "target": "cci-2",
+  "summary": "51 periudha u shtuan ose u rishikuan nga burimi"
  }
 ]

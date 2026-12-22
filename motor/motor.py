@@ -4,7 +4,7 @@ Motori i mbledhjes: burimet -> leximi -> nxjerrja -> krahasimi -> version i ri.
 Përdorim:  python3 motor.py --arkivi ../data --dalja ndryshime.json
 Kërkon rrjet të hapur dhe, për PDF, pdfplumber (pip install pdfplumber requests).
 Nuk shkruan asgjë në arkiv vetë: prodhon propozime që shqyrtohen para publikimit."""
-import argparse, os, io, json, re, datetime, hashlib, sys, time
+import argparse, os, io, json, re, datetime, hashlib, sys, time, itertools, collections
 import requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rezerva import merr_me_rezerve
@@ -79,26 +79,38 @@ def px_tabela(url, n_periudha=12):
     return {"meta": meta, "te_dhenat": r.json()}
 
 def px_periudha(k):
+    k = k.replace("/", "")
     m = re.match(r"(\d{4})(?:Q|TM)(\d)$", k)
     if m: return f"T{m.group(2)} {m.group(1)}"
     m = re.match(r"(\d{4})M(\d{2})$", k)
     if m: return f"{m.group(1)}-{m.group(2)}"
     return k
 
-def px_vlera(tab, harta):
-    """Kthen [(seri, periudha, vlera)] nga json-stat2 sipas hartës {var_kodi: {seri, mln}}."""
+def px_vlera(tab, harta, ndryshorja=None):
+    """Kthen [(seri, periudha, vlera)] nga json-stat2 sipas hartës {var_kodi: {seri, mln, nga}}.
+    Koha mund të jetë në një dimension (2026Q3) ose në dy (viti × tremujori); çdo dimension tjetër duhet të jetë ndryshorja.
+    `nga`: periudha e parë që merret (viti), kur tabela e burimit përzien seri të rishikuara me të vjetra."""
     t = tab["te_dhenat"]; ids = t["id"]; dims = t["dimension"]
-    vv = [i for i in ids if any(k in dims[i]["category"]["index"] for k in harta)][0]
-    tt = [i for i in ids if i != vv][0]
-    ix_v = list(dims[vv]["category"]["index"]); ix_t = list(dims[tt]["category"]["index"])
-    lab_t = dims[tt]["category"]["label"]; out = []
-    for a, kv in enumerate(ix_v):
+    kat = [dims[i]["category"] for i in ids]
+    iv = ids.index(ndryshorja) if ndryshorja else [n for n, c in enumerate(kat) if any(k in c["index"] for k in harta)][0]
+    kodet = [list(c["index"]) for c in kat]; out = []
+    def eti(n, k):
+        l = kat[n]["label"][k]
+        return l if l[:4].isdigit() or re.match(r"TM\d$", l) else k
+    for poz, komb in enumerate(itertools.product(*kodet)):
+        kv = komb[iv]
         if kv not in harta: continue
-        for b, kt in enumerate(ix_t):
-            val = t["value"][a * len(ix_t) + b] if ids.index(vv) < ids.index(tt) else t["value"][b * len(ix_v) + a]
-            if val is None: continue
-            if harta[kv].get("mln") and abs(val) > 5000: val = round(val / 1000, 1)
-            out.append((harta[kv]["seri"], px_periudha(lab_t[kt] if lab_t[kt][:4].isdigit() and "Q" in kt else kt), float(val)))
+        val = t["value"][poz]
+        if val is None: continue
+        koha = [eti(n, k) for n, k in enumerate(komb) if n != iv]
+        if len(koha) == 2:
+            viti = [x for x in koha if re.match(r"\d{4}$", x)]; tm = [x for x in koha if re.match(r"TM\d$", x)]
+            if not viti or not tm: continue   # p.sh. «Mesatarja vjetore»
+            koha = [viti[0] + tm[0]]
+        per = px_periudha(koha[0]); h = harta[kv]
+        if h.get("nga") and int(re.search(r"\d{4}", per).group(0)) < h["nga"]: continue
+        if h.get("mln") and abs(val) > 5000: val = round(val / 1000, 1)
+        out.append((h["seri"], per, float(val)))
     return out
 
 def numri(s): return float(s.replace(",", "."))
@@ -132,7 +144,7 @@ def main():
                 json.dump(tab, open(f"../debug/{b['id']}.json", "w", encoding="utf-8"), ensure_ascii=False)
                 if b.get("harta"):
                     pub = tab["te_dhenat"].get("updated", "")[:10] or None
-                    for seri, per, v in px_vlera(tab, b["harta"]):
+                    for seri, per, v in px_vlera(tab, b["harta"], b.get("ndryshorja")):
                         nd = krahaso(obs, seri, per, v, sot)
                         if nd is None: perputhen.append({"seri": seri, "periudha": per, "vlera": v}); continue
                         nd.update(burimi_emri=b["emri"], metodologjia=b["metodologjia"], publikuar=None, burimi=b["url"], hash="px-" + sot)
@@ -176,12 +188,15 @@ def apliko(dir_, obs, ndryshime, sot):
                 ser.append({"id": h["seri"], "sec": h["sec"], "t": h["t"], "unit": h["unit"], "src": [{"k": b["id"], "t": b["emri"], "u": b["url"]}], "note": "", "method": b["metodologjia"], "checked": sot}); ids.add(h["seri"])
     json.dump(ser, open(sf, "w", encoding="utf-8"), ensure_ascii=False)
     pending = [n for n in ndryshime if n["shqyrtim"]]
+    sa = collections.Counter(n["seri"] for n in ndryshime if not n["shqyrtim"])
     for n in ndryshime:
         if n["shqyrtim"]: continue
         obs.append({"id": f'{n["seri"]}__{n["periudha"]}__{n["seq"]}', "s": n["seri"], "p": n["periudha"], "v": n["e_reja"], "f": 0,
                     "pub": n.get("publikuar"), "src": [{"t": n["burimi_emri"], "u": n["burimi"]}], "method": n["metodologjia"],
                     "collected": sot, "seq": n["seq"], "note": "Mbledhur nga motori; hash i dokumentit " + n["hash"][:12]})
-        log.append({"ts": sot, "kind": n["lloji"], "target": n["seri"], "summary": f'{n["periudha"]}: {n["e_vjetra"]} -> {n["e_reja"]}'})
+        if sa[n["seri"]] <= 6: log.append({"ts": sot, "kind": n["lloji"], "target": n["seri"], "summary": f'{n["periudha"]}: {n["e_vjetra"]} -> {n["e_reja"]}'})
+    for k, nr in sa.items():   # seri e tërë njëherësh (tregues i ri ose rishikim nga burimi): një rresht i vetëm në regjistër
+        if nr > 6: log.append({"ts": sot, "kind": "seri e tërë", "target": k, "summary": f"{nr} periudha u shtuan ose u rishikuan nga burimi"})
     if pending: log.append({"ts": sot, "kind": "për shqyrtim", "target": "Motori", "summary": f"{len(pending)} ndryshime të mëdha presin miratim në pending.json"})
     json.dump(pending, open(f"{dir_}/pending.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(obs, open(f"{dir_}/observations.json", "w", encoding="utf-8"), ensure_ascii=False)

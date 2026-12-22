@@ -21,6 +21,8 @@ jobs:
       - name: Motori
         continue-on-error: true
         run: cd motor && python motor.py --arkivi ../data --dalja ../data/ndryshime.json --apliko 2>&1 | tee -a ../data/motor.log
+      - name: Shifrat e reja brenda faqes
+        run: python3 motor/ndertimi.py 2>&1 | tee -a data/motor.log
       - name: Ruaj rezultatin
         run: |
           git config user.name "motori"; git config user.email "motori@users.noreply.github.com"

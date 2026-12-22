@@ -188,6 +188,20 @@ def test_vendimet_e_qeverise_gjenden_nga_lista():
     assert [(x["mbledhja"], x["data"]) for x in r] == [(25, "2026-12-21")], r
 
 
+def test_px_dy_dimensione_kohe():
+    import motor
+    d = lambda l: {"category": {"index": {k: i for i, k in enumerate(l)}, "label": l}}
+    tab = {"te_dhenat": {"id": ["V", "Y", "P"], "dimension": {"V": d({"0": "Indeksi", "2": "Vjetor"}), "Y": d({"0": "2026", "1": "2024"}), "P": d({"0": "Mesatarja vjetore", "1": "TM3"})}, "value": [None, 160.7, 9, 151.5, None, 6.1, 9, 3.6]}}
+    r = motor.px_vlera(tab, {"2": {"seri": "cci-2", "nga": 2025}}, "V")
+    assert r == [("cci-2", "T3 2026", 6.1)], r
+
+def test_shifrat_e_faqes_ndjekin_muajin():
+    import shifrat_e_faqes as f
+    o = lambda p, v: {"s": "cpi", "p": p, "v": v, "f": 0, "collected": "2026-12-20", "seq": 1, "src": []}
+    D = {"tiles": [{"s": "cpi", "ik": "price", "title": "Inflacioni, tetor", "p": "2026-10", "v": 7.1}], "news": [], "x": {}}
+    t = f.ndreq(D, [o("2025-11", 5.3), o("2026-10", 7.1), o("2026-11", 5.9)], [{"id": "cpi", "t": "I", "unit": "%"}])["tiles"][0]
+    assert (t["title"], t["v"], t["prev"]["p"]) == ("Inflacioni, nëntor", 5.9, "2025-11"), t
+
 def test_njoftimet_pa_perkthime():
     import aktivitetet as A
     L = [{"url": "https://k.net/sr/news/a/"}, {"url": "https://k.net/en/news/a/"}, {"url": "https://k.net/news/a/"}, {"url": "https://k.net/en/news/b/"}]

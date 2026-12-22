@@ -24,8 +24,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
    - [ ] Hiq `noindex` (index.html, site/index.html, site/bilanci.html, site/arritjet.html; admin.html mbetet).
    - [ ] `robots.txt`: lë vetëm rregullat e komentit në krye.
    - [ ] Pas publikimit: kontrollo faqen live, pamjen e lidhjes së ndarë dhe të dhënat e strukturuara.
-2. **BPV TM3-2026 (ASK, 14.12.2026)** — lexo publikimin dhe përditëso rritjen ekonomike tremujore. Më 14.12 (22:40) nuk u arrit: faqja Releases ngarkohet me JS dhe tabelat PxWeb dalin nga kopje e vjetër (TM1/TM2). Provo nga Chrome ose kërko te askdata «Rritja reale e BPV-së … 2026/TM3».
-3. **Seritë e rishikuara të BPV-së (ASK, 18.12.2026)** — përditëso PBB, PBB/frymë, rritjen, borxhin/PBB, remitencat/PBB, deficitin/PBB dhe çdo përqindje ndaj PBB-së.
+2. [x] (22.12: 4.12%, nga ASKdata) **BPV TM3-2026 (ASK, 14.12.2026)** — lexo publikimin dhe përditëso rritjen ekonomike tremujore. Më 14.12 (22:40) nuk u arrit: faqja Releases ngarkohet me JS dhe tabelat PxWeb dalin nga kopje e vjetër (TM1/TM2). Provo nga Chrome ose kërko te askdata «Rritja reale e BPV-së … 2026/TM3».
+3. **Seritë e rishikuara të BPV-së (ASK, 18.12.2026)** — [22.12: PBB dhe rritja u përditësuan; mbeten PBB/frymë dhe përqindjet ndaj PBB-së, kur t'i botojnë ASK/BQK/IMF] — përditëso PBB, PBB/frymë, rritjen, borxhin/PBB, remitencat/PBB, deficitin/PBB dhe çdo përqindje ndaj PBB-së.
 4. **Anketa e Fuqisë Punëtore TM3-2026 (ASK, 23.12.2026)** — përditëso punësimin, papunësinë, pjesëmarrjen.
 5. [x] **Testi në telefon (400 px), shpejtësia, PWA** — 14.12: 5 faqet pa tejkalim horizontal, pa butona më të vegjël se 24 px, ngarkim ~2.5–3 s lokalisht, pa gabime JS; manifesti dhe sw.js (v136) në rregull. Mbetet testi në një telefon të vërtetë (pronari). Shënim i vogël: ikonat kanë `purpose: "any maskable"` bashkë; më mirë dy ikona të ndara.
 6. **PKZH: 7 shuma të fshehura** (MAPL 1.2.1, MMPHI 2.2.1, MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1, ZKM 3.3.3, MPJD 2.4.1) — lexim manual i PDF-së.
@@ -40,6 +40,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 15. **Lidhje burimesh me 404/500 (Roja, 17.12):** amkmk.rks-gov.net (raporti ZKA 2023 MKRS), epi.yale.edu/measure/2024/EPI, vetevendosje.org (zotimet 2025-2029), pdk.info (programi 2026) dhe një kopje e PDK-së, taxsummaries.pwc.com, internationalbudget.org. Për secilën: gjej adresën e re në faqen e institucionit ose lidhe me kopjen te `arkivi/`. Lista e përditësuar është te njoftimi «⚠️ Roja» në GitHub.
 
 ## Presin vendimin e pronarit
+
+- **PBB për frymë te zotimi «mbi €10,000» (22.12):** ASK e rishikoi PBB-në (2024: €10.35 → €12.65 mld; 2025: €13.64 mld). Me popullsinë e ASK-së (1,582,322) kjo jep rreth €8,620 për 2025 (llogaritje jona), pra rreth 86% e synimit dhe jo 65%. Kartat e zotimit NUK u prekën (vendimi i 22.12 për vlerësimet).
 
 - Data e re e lansimit publik.
 - Adresa e emailit për kontakt dhe korrigjime (e detyrueshme për App Store dhe Google Play; `kontrollo_dyqanet.py` e paralajmëron).
@@ -272,3 +274,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Roboti i merr vetë PDF-të e vendimeve, projektligjeve dhe strategjive nga lista zyrtare e Kryeministrisë; Roja jep alarm kur një mbledhje është arkivuar, por mungon në faqe.
 - Arkivi: kufiri i GitHub-it 2 GB (nuk publikohet te Pages), kufiri i Supabase 950 MB; dokumentet mbi të ruhen në GitHub dhe Internet Archive. Pagesa për Supabase nuk është më urgjente.
 - Njoftimet mbahen në një gjuhë (shqipja e para).
+
+### 22.12.2026 (43) — të dhënat ekonomike nga burimi, çdo ditë
+- Proces i ri «Të dhënat ekonomike» (`ekonomia.yml`, 04:20 UTC, ~8 min), i ndarë nga leximi i institucioneve. Lexon ASKdata, BQK, vendimet; i fut shifrat vetë edhe brenda faqes (`motor/shifrat_e_faqes.py`, blloku `D`).
+- Seri të reja: bpv-0 (rritja, nga 2025), bpv-1 (PBB nominale nga 2010), qev-0/qev-1 (të hyrat/shpenzimet qeveritare), cci-0/cci-2 (kostoja e ndërtimit).
+- PBB e rishikuar: shuma e tremujorëve të tabelës BPV_CurrentT05; rritja vjetore = shuma me çmime të vitit paraprak / shuma nominale e vitit para. Metoda u provua me serinë e vjetër (2023: 4.1%, 2024: 4.6% = zyrtare). KUJDES: `gdp09_1.px` i mban vitet 2021–2024 ende sipas serisë së vjetër; rritja tremujore nuk llogaritet me këtë metodë, merret siç e jep ASK.
+- U rregullua: titulli «Inflacioni, tetor» rrinte i ngrirë edhe kur shifra ishte e nëntorit.
+- Roja: një dështim i vetëm leximi nuk është më alarm (vetëm nga dita e dytë).
+- Mbetet: Anketa e Fuqisë Punëtore (ASK e ka paralajmëruar për 23.12); tabelat pxt-afp-* lexohen çdo ditë, por ende pa lidhje me seritë punesimi-*. Tabelat vjetore të BPV-së (gdp09–gdp14) janë ende të tetorit 2025.
