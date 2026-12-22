@@ -20,7 +20,8 @@
    "data": "2026-12-18",
    "mbledhja": 23,
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Shtuar te vendimet e Qeverisë më 22.12.2026."
   },
   {
    "id": "qeveria",
@@ -31,7 +32,8 @@
    "data": "2026-12-20",
    "mbledhja": 24,
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Shtuar te vendimet e Qeverisë më 22.12.2026."
   },
   {
    "id": "qeveria",
@@ -42,7 +44,8 @@
    "data": "2026-12-21",
    "mbledhja": 25,
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Shtuar te vendimet e Qeverisë më 22.12.2026."
   },
   {
    "id": "k-drenas",

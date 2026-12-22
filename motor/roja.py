@@ -63,7 +63,10 @@ def main():
         try:
             if (tani.date() - datetime.fromisoformat(v["kontrolluar"]).date()).days <= 30: njohura[v["url"]] = v
         except Exception: pass
-    vertet = [x for x in pr if isinstance(x.get("kodi"), int) and x["url"] not in njohura]
+    ruajtur = {u for u, d in ((lexo("arkivi/dokumentet/indeksi.json") or {}).get("dokumentet") or {}).items() if isinstance(d, dict) and d.get("statusi") == "ruajtur"}
+    kemi = [x for x in pr if isinstance(x.get("kodi"), int) and x["url"] in ruajtur and x["url"] not in njohura]
+    if kemi: info.append(f"{len(kemi)} dokumente nuk u hapën te burimi në kontrollin e fundit, por kopja jonë është e ruajtur")
+    vertet = [x for x in pr if isinstance(x.get("kodi"), int) and x["url"] not in njohura and x["url"] not in ruajtur]
     tnjohura = [x for x in pr if x["url"] in njohura]
     if tnjohura:
         info.append(f"{len(tnjohura)} lidhje të njohura (kontrolluar me shfletues, shih data/lidhjet-verifikuara.json): " +

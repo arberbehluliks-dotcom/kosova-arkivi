@@ -188,6 +188,12 @@ def test_vendimet_e_qeverise_gjenden_nga_lista():
     assert [(x["mbledhja"], x["data"]) for x in r] == [(25, "2026-12-21")], r
 
 
+def test_njoftimet_pa_perkthime():
+    import aktivitetet as A
+    L = [{"url": "https://k.net/sr/news/a/"}, {"url": "https://k.net/en/news/a/"}, {"url": "https://k.net/news/a/"}, {"url": "https://k.net/en/news/b/"}]
+    assert [x["url"] for x in A.pa_perkthime(L)] == ["https://k.net/news/a/", "https://k.net/en/news/b/"]
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

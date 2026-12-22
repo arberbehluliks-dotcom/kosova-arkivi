@@ -266,3 +266,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Statuset e realizimit, mënyra e vlerësimit dhe etiketat («Realizuar», «Pa të dhëna» etj.) mbeten siç janë derisa pronari të thotë ndryshe. Asnjë seancë dhe asnjë detyrë e planifikuar nuk i ndryshon.
 - Pezull, pa u zbatuar: tabela e provës vendimtare sipas llojit të aktivitetit, ndarja «U krye» / «Dha rezultat», riemërtimi i «Pa të dhëna» dhe propozimet e statusit te `data/levizjet.json`.
 - Parimi i pronarit: realizimi nuk varet nga numri i burimeve; kërkohet shumë kujdes, sepse çështja është shumë e ndjeshme.
+
+### 22.12.2026 (42) Vendimet e Qeverisë 23–25 dhe automatizimi i tyre
+- Shtuar mbledhjet 23, 24 dhe 25 (18–21.12.2026) në faqe; shumat u kontrolluan me totalet e PDF-ve (Aneksi B i vendimit 03/23 u lexua vizualisht: veteranët 6.887.783 €).
+- Roboti i merr vetë PDF-të e vendimeve, projektligjeve dhe strategjive nga lista zyrtare e Kryeministrisë; Roja jep alarm kur një mbledhje është arkivuar, por mungon në faqe.
+- Arkivi: kufiri i GitHub-it 2 GB (nuk publikohet te Pages), kufiri i Supabase 950 MB; dokumentet mbi të ruhen në GitHub dhe Internet Archive. Pagesa për Supabase nuk është më urgjente.
+- Njoftimet mbahen në një gjuhë (shqipja e para).

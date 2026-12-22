@@ -221,6 +221,15 @@ def burimi_baze(b, merr_fn=merr, merr_js_fn=merr_js):
             gabime.append("html %s: %s" % (lp, getattr(e, "code", "") or type(e).__name__))
     return b["id"], None, gabime
 
+def pa_perkthime(lista):
+    """I njëjti njoftim në shqip, anglisht dhe serbisht (…/en/news/x, …/sr/news/x): mbahet shqipja, përndryshe anglishtja."""
+    rendi = lambda u: 1 if "/en/" in u else 2 if "/sr/" in u else 0
+    m = {}
+    for a in lista:
+        k = re.sub(r"/(en|sr)/", "/", a["url"]).rstrip("/")
+        if k not in m or rendi(a["url"]) < rendi(m[k]["url"]): m[k] = a
+    return list(m.values())
+
 def main(merr_fn=merr, hyrja=None, dalja=None):
     hyrja = hyrja or R / "data" / "burime-aktivitetet.json"
     dalja = dalja or R / "data"
@@ -248,6 +257,7 @@ def main(merr_fn=merr, hyrja=None, dalja=None):
                 continue
             ekz.setdefault(u, {"id": id_, "emri": nga[id_]["emri"], "lloji": nga[id_]["lloji"], "ministria": nga[id_].get("ministria"), "titulli": t, "url": u, "data": (d or datetime.now(timezone.utc)).date().isoformat()})
     lista = [a for a in ekz.values() if a["data"] >= kufiri.date().isoformat()]
+    lista = pa_perkthime(lista)
     lista.sort(key=lambda a: a["data"], reverse=True)
     pf.write_text(json.dumps({"azhurnuar": raport["data"], "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.", "aktivitetet": lista}, ensure_ascii=False, indent=1), encoding="utf-8")
     (Path(dalja) / "aktivitetet-raport.json").write_text(json.dumps(raport, ensure_ascii=False, indent=1), encoding="utf-8")
