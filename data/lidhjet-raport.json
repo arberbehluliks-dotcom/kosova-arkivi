@@ -1,6 +1,6 @@
 {
  "data": "2026-12-22",
- "kontrolluar": 682,
+ "kontrolluar": 680,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -16,15 +16,6 @@
    "kodi": 500,
    "ku": [
     "data/lidhjet-verifikuara.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf",
-   "kodi": 502,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/msh.json",
     "site/index.html"
    ]
   },
@@ -60,6 +51,30 @@
    "kodi": "UnicodeEncodeError",
    "ku": [
     "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/12/10-Vendim-Per-rialokimin-dhe-transferimin-e-mjeteve-buxhetore-ne-kategorine-e-shpenzimeve-kapitale-per-vitin-fiskal-2026.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/dokumente-te-reja.json"
+   ]
+  },
+  {
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-shtesa.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/dokumente-te-reja.json"
+   ]
+  },
+  {
+   "url": "https://lipjan.rks-gov.net/wp-content/uploads/2026/12/Raporti-Tetor-2026-Buxhet-dhe-Financa.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/dokumente-te-reja.json"
    ]
   },
   {
@@ -283,6 +298,18 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
    "kodi": 429,
    "ku": [
@@ -301,6 +328,16 @@
   {
    "url": "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf",
    "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
    "ku": [
     "data/arkivi-shtese.json",
     "data/dokumentet-burimore.json",

@@ -407,16 +407,6 @@
    "lexuar": false
   },
   {
-   "id": "k-gjakove",
-   "institucioni": "Komuna e Gjakovë",
-   "titulli": "Mbledhja 11 – Pika 3 – Raporti i Kryetarit mbi gjendjen ekonomiko-financiare dhe Zbatimi i Planeve Investuese në Komunën e Gjakovës për vitin 2026.",
-   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/12/Mbledhja-11-Pika-3-Raporti-i-Kryetarit-mbi-gjendjen-ekonomiko-financiare-dhe-Zbatimi-i-Planeve-Investuese-ne-Komunen-e-Gjakoves-per-vitin-2026.pdf",
-   "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-3-raporti-i-kryetarit-mbi-gjendjen-ekonomiko-financiare-dhe-zbatimi-i-planeve-investuese-ne-komunen-e-gjakoves-per-vitin-2026/",
-   "data": "2026-12-13",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
    "id": "k-podujeve",
    "institucioni": "Komuna e Podujevë",
    "titulli": "Raporti mujor i të hyrave dhe shpenzimeve – muaji nëntor 2026",
@@ -433,6 +423,26 @@
    "url": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026.xlsx",
    "faqja": "https://gjilan.rks-gov.net/raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026/",
    "data": "2026-12-10",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-haniielezit",
+   "institucioni": "Komuna e Hani i Elezit",
+   "titulli": "11. Raporti i të hyrave dhe shpenzimeve të muajit nëntor 2026",
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/11.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-nentor-2026.xlsx",
+   "faqja": "https://haniielezit.rks-gov.net/11-raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-nentor-2026/",
+   "data": "2026-12-08",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-haniielezit",
+   "institucioni": "Komuna e Hani i Elezit",
+   "titulli": "4.2 Financimi i investimeve kapitale 2027-2029",
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/4.2-Financimi-i-investimeve-kapitale-2027-2029-ALB.pdf",
+   "faqja": "https://haniielezit.rks-gov.net/4-2-financimi-i-investimeve-kapitale-2027-2029/",
+   "data": "2026-12-04",
    "gjetur": "2026-12-22",
    "lexuar": false
   },
@@ -457,12 +467,32 @@
    "lexuar": false
   },
   {
-   "id": "k-gjakove",
-   "institucioni": "Komuna e Gjakovë",
-   "titulli": "Mbledhja 11 – Pika 8 – Raporti vjetor- Monitorimi dhe Zbatimi i Planit per Integritet Komuna e Gjakoves 2026",
-   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/12/Mbledhja-11-Pika-8-Raporti-vjetor-Monitorimi-dhe-Zbatimi-i-Planit-per-Integritet-Komuna-e-Gjakoves-2026.pdf",
-   "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-8-raporti-vjetor-monitorimi-dhe-zbatimi-i-planit-per-integritet-komuna-e-gjakoves-2026/",
-   "data": "2026-12-13",
+   "id": "k-prizren",
+   "institucioni": "Komuna e Prizren",
+   "titulli": "Raporti per Projekt-Planin e Punes se Ekipit Komunal per te Drejtat e Femijes 2027-2029 – PDF-SCAN",
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Raporti-per-Projekt-Planin-e-Punes-se-Ekipit-Komunal-per-te-Drejtat-e-Femijes-2027-2029-PDF-SCAN_redacted.pdf",
+   "faqja": "https://prizren.rks-gov.net/raporti-per-projekt-planin-e-punes-se-ekipit-komunal-per-te-drejtat-e-femijes-2027-2029-pdf-scan/",
+   "data": "2026-12-11",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-prizren",
+   "institucioni": "Komuna e Prizren",
+   "titulli": "Raporti per Projekt-Planin e Punes se Ekipit Komunal per te Drejtat e Femijes 2027-2029",
+   "url": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Raporti-per-Projekt-Planin-e-Punes-se-Ekipit-Komunal-per-te-Drejtat-e-Femijes-2027-2029-1.docx",
+   "faqja": "https://prizren.rks-gov.net/raporti-per-projekt-planin-e-punes-se-ekipit-komunal-per-te-drejtat-e-femijes-2027-2029/",
+   "data": "2026-12-10",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-haniielezit",
+   "institucioni": "Komuna e Hani i Elezit",
+   "titulli": "Buxheti 2027-2029",
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Buxheti-2027-2029.docx",
+   "faqja": "https://haniielezit.rks-gov.net/buxheti-2027-2029/",
+   "data": "2026-12-04",
    "gjetur": "2026-12-22",
    "lexuar": false
   },
@@ -497,16 +527,6 @@
    "lexuar": false
   },
   {
-   "id": "k-gjakove",
-   "institucioni": "Komuna e Gjakovë",
-   "titulli": "Mbledhja 11 – Pika 5 – Raport i punës së Këshillit Komunal për Siguri në Bashkësi, për vitin 2026",
-   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/12/Mbledhja-11-Pika-5-Raport-i-punes-se-Keshillit-Komunal-per-Siguri-ne-Bashkesi-per-vitin-2026.docx",
-   "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-5-raport-i-punes-se-keshillit-komunal-per-siguri-ne-bashkesi-per-vitin-2026/",
-   "data": "2026-12-13",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
    "id": "mashti",
    "institucioni": "MASHTI",
    "titulli": "IZVEŠTAJ O MONITORINGU ZA SPROVOĐENJE STRATEGIJE OBRAZOVANJA (2022-2026) ZA 2025 GODINU",
@@ -522,6 +542,36 @@
    "titulli": "Izveštaj o sprovođenju Programa za regionalni razvojza 2024. godinu",
    "url": "https://mzhr.rks-gov.net/wp-content/uploads/2026/11/Izvestaj-o-sprovodenju-Programa-za-regionalni-razvojza-2024.-godinu.pdf",
    "faqja": "https://mzhr.rks-gov.net/sr/izvestaj-o-sprovodenju-programa-za-regionalni-razvojza-2024-godinu/",
+   "data": "2026-12-08",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-prishtine",
+   "institucioni": "Komuna e Prishtinë",
+   "titulli": "Raportet e punës – Drejtoria e Financave",
+   "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/12/Drejtoria-e-Fnancave-nentor-2026.pdf",
+   "faqja": "https://prishtina.rks-gov.net/raportet-e-punes-drejtoria-e-financave/",
+   "data": "2026-12-08",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-prishtine",
+   "institucioni": "Komuna e Prishtinë",
+   "titulli": "Raportet e punës – Drejtoria e Financave",
+   "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/11/Drejtoria-e-Fnancave-tetor-2026.pdf",
+   "faqja": "https://prishtina.rks-gov.net/raportet-e-punes-drejtoria-e-financave/",
+   "data": "2026-12-08",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-prishtine",
+   "institucioni": "Komuna e Prishtinë",
+   "titulli": "Raportet e punës – Drejtoria e Financave",
+   "url": "https://prishtina.rks-gov.net/wp-content/uploads/2026/10/Drejtoria-e-financave-shtator-2026.pdf",
+   "faqja": "https://prishtina.rks-gov.net/raportet-e-punes-drejtoria-e-financave/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
    "lexuar": false
@@ -605,56 +655,6 @@
    "data": "2026-11-26",
    "gjetur": "2026-12-22",
    "lexuar": false
-  },
-  {
-   "id": "k-mamushe",
-   "institucioni": "Komuna e Mamushë",
-   "titulli": "Raporti i vjetor punes JANAR-DHJETOR 2022",
-   "url": "https://mamushe.rks-gov.net/wp-content/uploads/2026/11/SSRM-calisma-Raporu-2022.pdf",
-   "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2022/",
-   "data": "2026-11-25",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
-   "id": "k-mamushe",
-   "institucioni": "Komuna e Mamushë",
-   "titulli": "Raporti i vjetor punes JANAR-DHJETOR 2023",
-   "url": "https://mamushe.rks-gov.net/wp-content/uploads/2026/11/2023-Yili-SSRM-Faliyet-Raporu-1-1.docx",
-   "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2023/",
-   "data": "2026-11-25",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
-   "id": "k-mamushe",
-   "institucioni": "Komuna e Mamushë",
-   "titulli": "Raporti i vjetor punes JANAR-DHJETOR 2024",
-   "url": "https://mamushe.rks-gov.net/wp-content/uploads/2026/11/2024-Yili-SSRM-Faliyet-Raporu-2.docx",
-   "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2024/",
-   "data": "2026-11-25",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
-   "id": "k-mamushe",
-   "institucioni": "Komuna e Mamushë",
-   "titulli": "Raporti i vjetor punes JANAR-DHJETOR 2025",
-   "url": "https://mamushe.rks-gov.net/wp-content/uploads/2026/11/2025-Yili-SSRM-Faliyet-Raporu-2.docx",
-   "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2025-3/",
-   "data": "2026-11-25",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
-   "id": "k-obiliq",
-   "institucioni": "Komuna e Obiliq",
-   "titulli": "E-TECH_Airly_Raport_Final",
-   "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/11/E-TECH_Airly_Raport_Final.pdf",
-   "faqja": "https://obiliq.rks-gov.net/e-tech_airly_raport_final/",
-   "data": "2026-11-25",
-   "gjetur": "2026-12-22",
-   "lexuar": false
   }
  ],
  "pa_sitemap": {
@@ -668,8 +668,8 @@
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
   "mkrs": "sitemap: bosh",
+  "k-dragash": "sitemap: URLError",
   "k-ferizaj": "sitemap: 404",
-  "k-prizren": "sitemap: URLError",
-  "k-skenderaj": "sitemap: URLError"
+  "k-gjakove": "sitemap: URLError"
  }
 }
