@@ -14,6 +14,7 @@ res = [
   run("Testet e motorit", ["python3", "test_motor.py"], cwd=R / "motor", ok=lambda r: r.returncode == 0 and all(l.startswith("OK") or not l.strip() for l in r.stdout.splitlines())),
   run("Gatishmëria për dyqanet", ["python3", "motor/kontrollo_dyqanet.py"], ok=lambda r: "Gati për dyqanet" in r.stdout),
   run("«Pyete Kosovën» (regresion + pyetje të arta)", ["python3", "motor/test_pyete.py"]),
+  run("Prekja e një komune i hap të dhënat e saj", ["python3", "motor/test_prekjet.py"]),
   run("Kërkimi në dokumente", ["python3", "motor/test_kerkimi.py"]),
 ]
 print("\nTË GJITHA KALUAN" if all(res) else "\nKA GABIME: mos bëj commit"); sys.exit(0 if all(res) else 1)

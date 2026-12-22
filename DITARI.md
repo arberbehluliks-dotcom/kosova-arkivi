@@ -297,3 +297,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Pa raport 2026 të përdorshëm: Graçanicë, Junik (ka vetëm 2025), Kllokot, Leposaviq, Mamushë, Mitrovicë e Veriut (vetëm TM1), Novobërdë, Prishtinë (vetëm mujor), Ranillug (vetëm vendimi), Shtërpcë, Viti (skedar i paqartë), Zubin Potok, Zveçan.
 - Shtime: investimet nuk u veçuan (tabela e skanuar sipas programeve); u përdor vetëm totali.
 - Faqet që kthejnë 127.0.0.1 për disa kërkime mbrohen vetë; nuk anashkalohen.
+
+### 22.12.2026 (46) — prekja e një komune (raportuar nga pronari me foto)
+- Lista «Të gjitha komunat në këtë shtresë» dhe pikat e hartës nuk e çonin ekranin te paneli i komunës (lista rivizatohej para se të kontrollohej vendi i prekjes). Rregulluar me `komShow()`; shtuar «← Kthehu te lista» dhe të gjitha aktivitetet e planit të komunës, jo vetëm 6.
+- Karta e buxhetit kishte sfond të bardhë në pamjen e errët (token i paqenë `--card`). Rregulluar te të gjitha vendet.
+- Test i ri në portë: `motor/test_prekjet.py` (4 vende × 2 komuna, paneli i të 38 komunave, kontrasti në të dy pamjet).

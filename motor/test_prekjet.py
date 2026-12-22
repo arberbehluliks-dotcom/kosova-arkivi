@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Rregulli i pronarit: kudo që preket një komunë, në ekran duhet të dalin menjëherë të dhënat e saj.
+Raportuar më 22.12.2026: prekja te «Të gjitha komunat në këtë shtresë» dukej sikur s'bënte asgjë (paneli ndryshonte jashtë ekranit)."""
+import pathlib, sys
+from playwright.sync_api import sync_playwright
+R = pathlib.Path(__file__).resolve().parent.parent
+SHIH = """() => { const p = document.querySelector('#mpanel'), h = p && p.querySelector('h3'); if (!h || !h.offsetParent) return null;
+  const r = h.getBoundingClientRect(); return [h.innerText.trim(), Math.round(r.top), innerHeight, p.innerText.includes('Sa para ka komuna')]; }"""
+RASTET = [("lista e hartës", "map", '#mlist button[data-k="{}"]'), ("pika në hartë", "map", '#mapsvg g[data-k="{}"]'), ("lista e buxhetit", "bux", '#kbxbox [data-kgo="{}"]'), ("kartat e komunave", "kom", '#komcards [data-kgo="{}"]')]
+
+KONTRAST = """s => { const c = x => { const m = x.match(/[\\d.]+/g).map(Number); return m.length < 4 ? [...m, 1] : m; }, L = m => { const f = m.slice(0, 3).map(v => (v /= 255) <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4)); return .2126 * f[0] + .7152 * f[1] + .0722 * f[2]; };
+  const out = []; document.querySelectorAll(s + ' *').forEach(e => { if (!e.offsetParent || ![...e.childNodes].some(n => n.nodeType === 3 && /[a-z0-9]/i.test(n.textContent))) return;
+    let b = e, bg = null; while (b) { const q = c(getComputedStyle(b).backgroundColor); if (q[3] > .9) { bg = q; break; } b = b.parentElement; } if (!bg) return;
+    const st = getComputedStyle(e), a = L(c(st.color)), z = L(bg), k = (Math.max(a, z) + .05) / (Math.min(a, z) + .05), madh = parseFloat(st.fontSize) >= 24 || (parseFloat(st.fontSize) >= 18.6 && st.fontWeight >= 700);
+    if (k < (madh ? 3 : 4.5)) out.push(k.toFixed(1) + ' «' + e.textContent.trim().slice(0, 40) + '»'); }); return out; }"""
+
+def main():
+    gab = []
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={"width": 390, "height": 800}, has_touch=True)
+        pg.goto("file://" + str(R / "site" / "index.html")); pg.wait_for_timeout(1500)
+        for emri, mode, sel in RASTET:
+            for k in ("Pejë", "Zveçan"):
+                pg.evaluate("m => goMode(m)", mode); pg.wait_for_timeout(400)
+                pg.evaluate("s => { const e = document.querySelector(s); e.scrollIntoView({block: 'center'}); e.dispatchEvent(new MouseEvent('click', {bubbles: true})); }", sel.format(k)); pg.wait_for_timeout(1400)
+                r = pg.evaluate(SHIH)
+                if not r or r[0] != k or not (0 <= r[1] < r[2] * .5) or not r[3]: gab.append(f"{emri}, {k}: {r}")
+        n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); return !document.querySelector('#mpanel').innerText.includes('Sa para ka komuna'); })")
+        if n: gab.append("pa të dhëna në panel: " + ", ".join(n))
+        # Pamja e errët dhe e çelët: teksti i kartës së komunës dhe i listës së buxhetit duhet të lexohet (kontrast ≥ 4.5 për tekstin, ≥ 3 për titujt e mëdhenj)
+        for tema in ("dark", "light"):
+            pg.emulate_media(color_scheme=tema); pg.evaluate("() => { goMode('map'); MAPSEL = 'Pejë'; drawMap(); }"); pg.wait_for_timeout(300)
+            keq = pg.evaluate(KONTRAST, "#mpanel"); pg.evaluate("goMode('bux')"); pg.wait_for_timeout(300); keq += pg.evaluate(KONTRAST, "#kbxbox")
+            if keq: gab.append(f"kontrast i dobët ({tema}): " + "; ".join(keq[:5]))
+        b.close()
+    for g in gab: print("GABIM:", g)
+    print(f"{len(RASTET) * 2} prekje; {len(gab)} gabime"); return 1 if gab else 0
+if __name__ == "__main__": sys.exit(main())
