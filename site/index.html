@@ -6111,7 +6111,38 @@ calc();
       var hay = norm(x.t + " " + x.s), n = 0; pst.forEach(function (s) { if (hay.indexOf(s) >= 0) n++; }); return [x, n];
     }).filter(function (p) { return kn ? (!pst.length || p[1] > 0) : (p[1] >= Math.max(1, Math.ceil(pst.length * 0.6)) && (pst.length <= 2 || p[1] >= 2)); }).sort(function (a, b) { return b[1] - a[1]; }).map(function (p) { return p[0]; });
   }
-  function answer(q) { return answerCore(q, null); }
+  /* Emrat e komunave brenda një titulli (me lakim): që përgjigjja për një komunë të mos sjellë projekte të një komune tjetër */
+  var KPAT = null;
+  function komNe(t) {
+    if (!KPAT) KPAT = Object.keys(MAPLL).map(function (n) {
+      var sp = { "Viti": "Viti(së|në)", "Shtime": "Shtim[eë]", "Klinë": "Klin(ë|a|ës|ën)", "Pejë": "Pej(ë|a|ës|ën)", "Junik": "Junik(u|un|ut)?", "Mitrovicë e Jugut": "Mitrovic[a-zë]*", "Mitrovicë e Veriut": "Mitrovic[a-zë]* (e|së|të) Veriut" }[n];
+      return [n, new RegExp("(^|[^A-Za-zËÇëç])" + (sp || n.replace(/[ëe]$/, "") + "[a-zë]{0,3}") + "(?![a-zëç])")];
+    });
+    return KPAT.filter(function (x) { return x[1].test(t); }).map(function (x) { return x[0]; });
+  }
+  function lev(a, b) { var p = [], i, j; for (j = 0; j <= b.length; j++) p[j] = j; for (i = 1; i <= a.length; i++) { var q = [i]; for (j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; } return p[b.length]; }
+  /* Gabim shkrimi në emrin e komunës («Peishtines» -> Prishtinë), vetëm kur fjala nuk njihet ndryshe */
+  var VOC = null;
+  function komFix(q) {
+    var qn = norm(q); if (komFind(qn)) return null;
+    if (!VOC) VOC = " " + norm(PKZH.map(function (x) { return x[1] + " " + x[2]; }).join(" ") + " " + (KPV.rreshtat || []).map(function (x) { return x.t; }).join(" ") + " " + IDX.map(function (x) { return x.title; }).join(" "));
+    var best = null;
+    qn.replace(/[^a-z\s]/g, " ").split(/\s+/).forEach(function (w) {
+      if (w.length < 6 || VOC.indexOf(" " + w.slice(0, 6)) >= 0 || /^(shtep|shter|vesht|drenazh|granic|graban|popuj|podrum|pishin|gjigan|korenic|kaznic|gradan)/.test(w)) return;   // fjalë të zakonshme që u ngjajnë emrave të komunave
+      Object.keys(MAPLL).forEach(function (n) {
+        var nn = norm(n).split(" ")[0]; if (nn.length < 6 || n === "Shtime" || /^Fush/.test(n) || nn[0] !== w[0] || Math.abs(w.length - nn.length) > 3) return;
+        var d = Math.min(lev(w.slice(0, nn.length - 1), nn), lev(w.slice(0, nn.length), nn), lev(w.slice(0, nn.length + 1), nn));
+        if (d <= (nn.length >= 8 ? 2 : 1) && (!best || d < best[0])) best = [d, n, w];
+      });
+    });
+    return best ? { n: best[1].split(" ")[0] === "Mitrovicë" ? "Mitrovicë" : best[1], w: best[2] } : null;
+  }
+  var KNX = "";
+  function answer(q) {
+    var f = komFix(q); if (!f) return answerCore(q, null);
+    var q2 = norm(q).replace(f.w, f.n), h = answerCore(q2, null);
+    return '<span class="assrc">E kuptova si: ' + esc(f.n) + '</span>' + h;
+  }
   function answerCore(q, tkOv) {
     lastPk = "";
     var qn = norm(q), tk = tkOv || toks(q), out = [], i;
@@ -6158,15 +6189,16 @@ calc();
       }
       if (kh.length) kb = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës dhe buxhetin e komunës 2026 kemi " + kh.length + (kh.length === 1 ? " aktivitet" : " aktivitete") + (kq.length ? " për këtë temë" : "") + ":</b><br>" + kh.slice(0, 4).map(kpvItem).join("<br><br>") + "<br>";
       else if (kq.length) {
-        var gen = answerCore(q, kq);
+        KNX = kn; var gen; try { gen = answerCore(q, kq); } finally { KNX = ""; }
         // Karta kombëtare lejohet vetëm nëse është aktivitet i planit 2021–2025 (jo kartë e përgjithshme që përputhet rastësisht me një fjalë të titullit).
         if (gen.indexOf("Nuk kam të dhëna") !== 0 && gen.indexOf("Në planin e punës 2021–2025 ka") >= 0) {
           lastPk = "";
-          return "<b>" + esc(kn) + "</b><br>Në planin e punës të komunës nuk gjetëm aktivitet për këtë temë. Më poshtë është ajo që kemi në planet kombëtare për temën (nuk është specifike për " + esc(kn) + "):<br><br>" + gen + "<br>" + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
+          var pkN = PKZH.some(function (x) { return gen.indexOf(esc(x[1])) >= 0 && komNe(x[1]).some(function (n) { return sameK(n, kn); }); });
+          return "<b>" + esc(kn) + "</b><br>" + (pkN ? "Në planin e komunës nuk e gjetëm. Këtë e ka plani i Qeverisë:" : "Në planin e punës të komunës nuk gjetëm aktivitet për këtë temë. Më poshtë është ajo që kemi në planet kombëtare për temën (nuk është specifike për " + esc(kn) + "):") + "<br><br>" + gen + "<br>" + go("Hap gjithçka për " + kn, 'data-kgo="' + esc(kn) + '"');
         }
       }
       if (kh.length && kq.length >= 2) {
-        answerCore(q, kq); var pe = lastPk; lastPk = "";   // lastPk = pjesa e aktiviteteve (planit kombëtar dhe komunave) që gjeti answerCore
+        KNX = kn; try { answerCore(q, kq); } finally { KNX = ""; } var pe = lastPk; lastPk = "";   // lastPk = pjesa e aktiviteteve (planit kombëtar dhe komunave) që gjeti answerCore
         var pi = pe.indexOf("<b>Në planin e punës 2021–2025 ka");
         if (pi >= 0) { var pj = pe.indexOf("<br><br><b>Në planet e komunave", pi); kb += "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>" + pe.slice(pi, pj > 0 ? pj : undefined).replace(/^<b>Në planin/, "<b>Edhe në planin kombëtar, në planin") + "<br>"; }
       }
@@ -6186,7 +6218,9 @@ calc();
       pkHits = pool.map(function (p) {
         var n = 0; pst.forEach(function (s) { if (p[1].indexOf(s) >= 0) n++; });
         return [p[0], n, rzUnk(rzOf(p[0][0])[0]) ? 0 : 1, p[1].indexOf(pst[lg]) >= 0];
-      }).filter(function (x) { return x[3] && (x[1] >= need || tk.length <= 2); }).sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
+      }).filter(function (x) { return x[3] && (x[1] >= need || tk.length <= 2); }).filter(function (x) {
+        if (!KNX) return true; var m = komNe(x[0][1]); x[4] = m.some(function (n) { return sameK(n, KNX); }) ? 1 : 0; return !m.length || x[4];
+      }).sort(function (a, b) { return (b[4] || 0) - (a[4] || 0) || b[1] - a[1] || b[2] - a[2]; });
       if (pkHits.length) {
         var shown = pkHits.slice(0, 4);
         pkExtra = "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'><b>Në planin e punës 2021–2025 ka " + pkHits.length + (pkHits.length === 1 ? " aktivitet" : " aktivitete") + " për këtë temë:</b><br>" + shown.map(function (x) {
@@ -6197,7 +6231,7 @@ calc();
         }).join("<br><br>") + (pkHits.length > shown.length ? "<br><br>" : "") + go("Shih të gjitha aktivitetet (" + pkHits.length + ")", 'data-gos="' + esc(tk.join(" ")) + '"');
       }
     }
-    var kg = tk.length ? kpvFind(null, tk) : [];
+    var kg = tk.length && !KNX ? kpvFind(null, tk) : [];
     if (kg.length) pkExtra += (pkExtra ? "<br><br>" : "<hr style='border:0;border-top:1px solid var(--line);margin:10px 0'>") + "<b>Në planet e komunave 2026:</b><br>" + kg.slice(0, 3).map(kpvItem).join("<br><br>");
     if (!pkHits.length && kg.length) pkHits = kg;
     lastPk = pkExtra;

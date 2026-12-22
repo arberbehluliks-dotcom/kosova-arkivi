@@ -21,17 +21,23 @@ def main():
         bare = {}
         for t in TEMAT:
             a0 = pg.evaluate(JS, t)
-            m = re.search(r"•\s*([^\n]{12,60})", a0)
-            bare[t] = m.group(1).strip()[:30] if (m and not a0.startswith("Nuk kam të dhëna")) else None
+            # Vetëm plani kombëtar dhe vetëm titujt që nuk përmendin një komunë: deri më 22.12.2026 këtu merrej titulli i parë,
+            # edhe kur ishte projekt i një komune tjetër, dhe testi e kërkonte gabimin (p.sh. «Rruga e Mamushë» → rrugët e Mitrovicës).
+            komb = a0.split("Në planet e komunave")[0] if "Në planin e punës 2021–2025 ka" in a0 else ""
+            tit = [x.strip()[:30] for x in re.findall(r"•\s*([^\n]{12,})", komb)]
+            full = [x.strip() for x in re.findall(r"•\s*([^\n]{12,})", komb)]
+            bare[t] = [x for x, f in zip(tit, full) if not any(k.split()[0][:5].lower() in f.lower() for k in koms)]
+        assert sum(1 for t in TEMAT if bare[t]) >= 3, "testi i temave kombëtare nuk po kontrollon asgjë"
         for k in koms:
             for t in TEMAT:
                 q = f"{t.capitalize()} e {k}"; n += 1
                 a = pg.evaluate(JS, q)
-                if bare[t] and bare[t] not in a and not re.search(r"kemi \d+ aktivitet[e]? për këtë temë", a):
+                if bare[t] and not any(x in a for x in bare[t]) and not re.search(r"kemi \d+ aktivitet[e]? për këtë temë", a):
                     gabime.append((q, "tema ka të dhëna kombëtare por përgjigja i humbi (u kthye vetëm komuna)"))
                 if re.search(r"kemi \d+ aktivitet[e]?:", a) and "për këtë temë" not in a and "kombëtare" not in a:
                     gabime.append((q, "karta e komunës pa lidhje me temën"))
                 if not a.strip(): gabime.append((q, "përgjigje bosh"))
+                if "Në planet e komunave 2026" in a: gabime.append((q, "përgjigjja për një komunë sjell projekte të komunave të tjera"))   # raportuar 22.12.2026: «unaza e prishtines» → Dragash
                 if "Rruga drejt BE-së" in a: gabime.append((q, "karta «Rruga drejt BE-së» e përputhur rastësisht me fjalën «rruga» (pyetja nuk është për BE)"))
             a = pg.evaluate(JS, k)
             if k.lower()[:5] not in a.lower(): gabime.append((k, "pyetja vetëm me emrin nuk e hap komunën"))

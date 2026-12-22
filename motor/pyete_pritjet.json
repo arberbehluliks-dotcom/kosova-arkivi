@@ -312,5 +312,85 @@
    "undefined",
    "NaN"
   ]
+ },
+ {
+  "q": "unaza e prishtines",
+  "ka": [
+   "Unazës së Jashtme të Prishtinës"
+  ],
+  "nuk": [
+   "Dragash",
+   "nuk është specifike për Prishtinë"
+  ]
+ },
+ {
+  "q": "Unaza e peishtines",
+  "ka": [
+   "E kuptova si: Prishtinë"
+  ],
+  "nuk": [
+   "Dragash"
+  ]
+ },
+ {
+  "q": "unaza e gjakoves",
+  "ka": [
+   "Gjakovë"
+  ],
+  "nuk": [
+   "Dragash",
+   "Unazës së Jashtme të Prishtinës"
+  ]
+ },
+ {
+  "q": "Sa buxhet ka Prizeni?",
+  "ka": [
+   "€75,0 mln"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "shtimi i pagave",
+  "ka": [],
+  "nuk": [
+   "E kuptova si"
+  ]
+ },
+ {
+  "q": "drenazhi i rrugëve",
+  "ka": [],
+  "nuk": [
+   "E kuptova si"
+  ]
+ },
+ {
+  "q": "vështrim i përgjithshëm",
+  "ka": [],
+  "nuk": [
+   "E kuptova si"
+  ]
+ },
+ {
+  "q": "pishinë për fëmijë",
+  "ka": [],
+  "nuk": [
+   "E kuptova si"
+  ]
+ },
+ {
+  "q": "të drejtat e popujve",
+  "ka": [],
+  "nuk": [
+   "E kuptova si"
+  ]
+ },
+ {
+  "q": "ndërtimi i shtëpive",
+  "ka": [],
+  "nuk": [
+   "E kuptova si"
+  ]
  }
 ]

@@ -302,3 +302,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Lista «Të gjitha komunat në këtë shtresë» dhe pikat e hartës nuk e çonin ekranin te paneli i komunës (lista rivizatohej para se të kontrollohej vendi i prekjes). Rregulluar me `komShow()`; shtuar «← Kthehu te lista» dhe të gjitha aktivitetet e planit të komunës, jo vetëm 6.
 - Karta e buxhetit kishte sfond të bardhë në pamjen e errët (token i paqenë `--card`). Rregulluar te të gjitha vendet.
 - Test i ri në portë: `motor/test_prekjet.py` (4 vende × 2 komuna, paneli i të 38 komunave, kontrasti në të dy pamjet).
+
+### 22.12.2026 (47) — «Pyete Kosovën»: vetëm komuna që u pyet (raportuar nga pronari me foto)
+- «unaza e prishtines» sillte edhe Dragashin. Tani, kur pyetja ka komunë: projektet e komunave të tjera nuk shfaqen (as nga planet e komunave, as nga plani kombëtar kur titulli përmend komunë tjetër); kur projekti kombëtar është për atë komunë, thuhet qartë «Në planin e komunës nuk e gjetëm. Këtë e ka plani i Qeverisë».
+- Gabimet e shkrimit në emrin e komunës njihen («Peishtines», «Prizeni», «Ferizja») dhe tregohen: «E kuptova si: …».
+- Kontroll i ri për 38 komuna × 8 tema te `motor/test_pyete.py`.
+- Testi i vjetër e mbante vetë gabimin (kërkonte projekte të një komune tjetër si «të dhëna kombëtare»); tani kërkon vetëm aktivitete të planit kombëtar që nuk përmendin komunë.
