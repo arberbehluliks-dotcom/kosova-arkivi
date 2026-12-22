@@ -47,6 +47,16 @@ def main():
             for hapi in range(4):          # faqja e aktit -> faqja e dokumentit -> skedari
                 if not radha: break
                 u, t = radha.pop(0)
+                (R / "debug" / f"gzk-{k}-{hapi}.html").write_text(re.sub(r'value="[^"]{400,}"', 'value="…"', t), encoding="utf-8")
+                # butonat me figurë (p.sh. ikona e PDF-së) dhe korniza e dokumentit
+                for n in dict.fromkeys(re.findall(r'<input[^>]+type="(?:image|submit)"[^>]*name="([^"]*MainContent[^"]+)"', t) + re.findall(r'<input[^>]+name="([^"]*MainContent[^"]+)"[^>]*type="(?:image|submit)"', t)):
+                    r = s.post(u, data={**fushat(t), "__EVENTTARGET": "", "__EVENTARGUMENT": "", n + ".x": "5", n + ".y": "5", n: ""}, timeout=240)
+                    x = ruaj(k, r, len(e["skedaret"]) + 1); e["hapat"].append(f"input {n} -> {r.status_code} {r.headers.get('Content-Type', '')} {len(r.content)}")
+                    if x: e["skedaret"].append(x)
+                for l in dict.fromkeys(re.findall(r'<(?:iframe|embed|object)[^>]+(?:src|data)="([^"]+)"', t, re.I)):
+                    l = requests.compat.urljoin(u, html.unescape(l)); r = s.get(l, timeout=240); x = ruaj(k, r, len(e["skedaret"]) + 1)
+                    e["hapat"].append(f"kornizë {l[:160]} -> {r.status_code} {r.headers.get('Content-Type', '')} {len(r.content)}")
+                    if x: e["skedaret"].append(x)
                 for teksti, obj in butonat(t)[:6]:
                     r = s.post(u, data={**fushat(t), "__EVENTTARGET": obj, "__EVENTARGUMENT": ""}, timeout=240)
                     x = ruaj(k, r, len(e["skedaret"]) + 1)
