@@ -462,5 +462,37 @@
   "frekuenca": "ditore",
   "nxjerrjet": [],
   "metodologjia": "ASK, Anketa e Fuqisë Punëtore, treguesit vjetorë (PxWeb)"
+ },
+ {
+  "id": "kuvendi-ligjet",
+  "emri": "Kuvendi, projektligjet dhe ligjet",
+  "url": "https://www.kuvendikosoves.org/shq/projektligjet-dhe-ligjet/",
+  "lloji": "html",
+  "frekuenca": "ditore",
+  "nxjerrjet": []
+ },
+ {
+  "id": "kuvendi-ligjet-2",
+  "emri": "Kuvendi, projektligjet dhe ligjet (adresa e dytë)",
+  "url": "https://www.assembly-kosova.org/shq/projektligjet-dhe-ligjet/",
+  "lloji": "html",
+  "frekuenca": "ditore",
+  "nxjerrjet": []
+ },
+ {
+  "id": "gzk-buxheti-2026",
+  "emri": "Gazeta Zyrtare, Ligji 10/L-001 për Buxhetin 2026",
+  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682",
+  "lloji": "html",
+  "frekuenca": "ditore",
+  "nxjerrjet": []
+ },
+ {
+  "id": "gzk-buxheti-2026-rishikimi",
+  "emri": "Gazeta Zyrtare, Ligji 11/L-013, rishikimi i Buxhetit 2026",
+  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=126341",
+  "lloji": "html",
+  "frekuenca": "ditore",
+  "nxjerrjet": []
  }
 ]

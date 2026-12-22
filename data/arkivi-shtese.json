@@ -2,6 +2,26 @@
  "pershkrim": "Dokumente që duhen arkivuar patjetër, edhe kur nuk përmenden diku tjetër në të dhëna. Programet e partive: pasi faqet e partive mund t'i heqin, kopja jonë është prova e zotimeve publike.",
  "dokumentet": [
   {
+   "grupi": "buxheti-i-shtetit",
+   "titulli": "MFPT, Qarkorja Buxhetore 2026/01 (grantet për komunat)",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2025/05/Qarkorja-Buxhetore-2026-01.pdf"
+  },
+  {
+   "grupi": "buxheti-i-shtetit",
+   "titulli": "Instituti GAP, Projektbuxheti 2026: analizë e të hyrave dhe shpenzimeve",
+   "url": "https://www.institutigap.org/documents/8457_projektbuxheti_2026.pdf"
+  },
+  {
+   "grupi": "buxheti-i-shtetit",
+   "titulli": "Projektligji 11/L-028 për Buxhetin 2027, teksti dhe tabelat (anglisht)",
+   "url": "https://www.assembly-kosova.org/Uploads/Data/Documents/Draftlaw-table_vyYsbpbDDz.pdf"
+  },
+  {
+   "grupi": "buxheti-i-shtetit",
+   "titulli": "Projektligji 11/L-028 për Buxhetin 2027, teksti dhe tabelat (serbisht)",
+   "url": "https://www.kuvendikosoves.org/Uploads/Data/Documents/Tabele_6xc486ruXE.pdf"
+  },
+  {
    "grupi": "programet-e-partive",
    "titulli": "AAK, Programi Zgjedhor 2026-2029",
    "url": "https://cdnc.heyzine.com/files/uploaded/v3/ca936ed5450348262d5fdc4e959a33c618400298.pdf"
