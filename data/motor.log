@@ -9,8 +9,10 @@ OK test_rezerva_internet_archive
 OK test_komunat_e_veprimtarive_kane_panel
 OK test_lexuesi_i_artikujve_te_ministrive
 OK test_zbulimi_i_dokumenteve
+OK test_pagesa_e_ministrise_nuk_eshte_perfundim
+OK test_levizjet_lidhen_me_objektiva_qe_ekzistojne
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 52 | pa feed: 2 | aktivitete: 830
-dokumente të reja: 25 | presin për nesër: 35 | që nga 2026-11-19 | pa sitemap: 14 nga 54
-lidhje unike: 626
-kontrolluar 626 | të prishura 11 | të bllokuara 28
+burime me feed: 53 | pa feed: 1 | aktivitete: 827
+dokumente të reja: 25 | presin për nesër: 18 | që nga 2026-11-20 | pa sitemap: 13 nga 54
+lidhje unike: 682
+kontrolluar 682 | të prishura 11 | të bllokuara 31

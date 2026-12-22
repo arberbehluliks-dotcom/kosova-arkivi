@@ -1,6 +1,6 @@
 {
- "data": "2026-12-21",
- "kontrolluar": 626,
+ "data": "2026-12-22",
+ "kontrolluar": 682,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -20,10 +20,11 @@
    ]
   },
   {
-   "url": "https://www.trade.gov/country-commercial-guides/kosovo-investment-climate-statement",
-   "kodi": 503,
+   "url": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf",
+   "kodi": 502,
    "ku": [
-    "data/qellimet/mint.json",
+    "data/dokumentet-seed.json",
+    "data/qellimet/msh.json",
     "site/index.html"
    ]
   },
@@ -46,7 +47,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": "URLError",
+   "kodi": 404,
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
@@ -282,6 +283,14 @@
    ]
   },
   {
+   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx",
    "kodi": 403,
    "ku": [
@@ -297,6 +306,20 @@
     "data/dokumentet-burimore.json",
     "data/dokumentet-seed.json",
     "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
    ]
   },
   {

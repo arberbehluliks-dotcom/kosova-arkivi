@@ -1,5 +1,5 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "ok": [
   "qeveria",
   "mapl",
@@ -8,6 +8,7 @@
   "md",
   "mint",
   "msh",
+  "mfpt",
   "mpb",
   "mm",
   "mmphi",
@@ -55,22 +56,9 @@
   "k-zvecan"
  ],
  "pa_feed": [
-  "mfpt",
   "mkrs"
  ],
  "pse": {
-  "mfpt": [
-   "artikuj /: TimeoutError",
-   "/feed/: 2",
-   "/rss.xml: 2",
-   "/?feed=rss2: 2",
-   "autodiscovery: pa lidhje feed",
-   "wp-json: JSONDecodeError",
-   "html /lajmet/: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]",
-   "html /lajmet-2/: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]",
-   "html /news/: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]",
-   "html /: pa lajme me datë [6923 bajt, 0 lidhje /news/, 0 data; <!doctype html><html lang=\"en\" dir=\"ltr\"><head><meta charset=\"utf-8\"/><base href=\"/\"><link rel=\"shortcut icon\" href=\"/favicon.ico\"/><title>Ministria e Financave</title><meta property=\"og:site_name\" co]"
-  ],
   "mkrs": [
    "/feed/: 7",
    "/rss.xml: 7",
@@ -91,6 +79,7 @@
   "md": "2026-03-13",
   "mint": "2026-12-21",
   "msh": "2026-10-08",
+  "mfpt": "2026-12-09",
   "mpb": "2026-12-18",
   "mm": "2026-12-18",
   "mmphi": "2026-11-02",
@@ -121,7 +110,7 @@
   "k-mitroviceeveriut": "2026-12-18",
   "k-novoberde": "2015-05-18",
   "k-obiliq": "2026-12-16",
-  "k-partesh": "2026-12-21",
+  "k-partesh": "2026-05-12",
   "k-peje": "2026-12-21",
   "k-podujeve": "2026-12-18",
   "k-prishtine": "2026-12-18",
