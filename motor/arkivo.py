@@ -36,6 +36,7 @@ def gjej_urlt(data_dir):
 
     def shto(u, grupi, titulli=""):
         u = u.strip().replace("&amp;", "&")
+        if re.match(r"https://(chhmoyqhhcvqudaewnjw\.supabase\.co|arberbehluliks-dotcom\.github\.io)/", u): return  # kopjet tona nuk riarkivohen
         if u and u not in parë:
             parë.add(u)
             dalja.append({"url": u, "grupi": grupi, "titulli": titulli})

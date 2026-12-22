@@ -30,6 +30,7 @@ def cilesore(t):
     return shk / len(pa) >= 0.6 and len(fjale) >= 25
 
 def main():
+    kopje = json.loads((R / "arkivi" / "dokumentet" / "kopja-publike.json").read_text(encoding="utf-8")); kopje = kopje.get("kopjet", kopje)
     if OUT.exists(): shutil.rmtree(OUT)
     (OUT / "i").mkdir(parents=True); (OUT / "p").mkdir()
     dok, dokid, pas, post = [], {}, [], {}
@@ -37,7 +38,7 @@ def main():
         if not cilesore(t): continue
         if url not in dokid:
             dokid[url] = len(dok)
-            dok.append([v.get("titulli") or url, url, v.get("grupi") or "", v.get("skedari") or ""])
+            dok.append([v.get("titulli") or url, url, v.get("grupi") or "", (v.get("skedari") or "") if (kopje.get(v.get("skedari")) or {}).get("url") else ""])
         pid = len(pas); pas.append([dokid[url], nr, t])
         for r in rrenjat(t): post.setdefault(r, []).append(pid)
     for k in range(0, len(pas), NGA):

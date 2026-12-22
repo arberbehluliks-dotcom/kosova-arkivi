@@ -254,3 +254,10 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Njoftimet dhe lëvizjet ende NUK shfaqen në faqe: hapi tjetër është paraqitja «Lëvizje e re» te aktiviteti dhe te komuna.
 - Leximi ditor: rregullat te `docs/LEXIMI-DITOR.md`. PSO-ja në faqe është plani 2021–2025, ndaj lidhja bëhet edhe me zotimet 2026–2030.
 - Për t'u lexuar të parat: Rahovec (raporti vjetor i kryetarit, dhjetor 2026), Drenas (lista e investimeve kapitale 2027–2029), Prizren (projekt-raporti 2026), Graçanicë (vendimi 52/2026).
+
+### 21–22.12.2026 (40) Punë nate: Rahovec, Drenas, Prizren, «Lëvizje e re»
+- KPV 717 → 824: Rahovec +30, Drenas +42, Prizren +36, një dublikatë e hequr te Rahoveci. Statuse të korrigjuara: 28 «Realizuar» → «Pa të dhëna» (pagesë ministrie ≠ përfundim); Ballkoni panoramik → «Në proces»; Petrova Kulla 4 → «Vonuar».
+- «Lëvizje e re» 🔔 te aktivitetet e planit, projektligjet dhe komunat: faqja lexon `data/levizjet.json` vetë, pa rindërtim; vetëm «e qartë», 60 ditët e fundit. 7 lëvizje të para, 6 të shfaqura.
+- Kërkimi: kopja e arkivit hapet nga Supabase (jo më nga Pages) dhe vetëm kur kopja ekziston. Parakusht i kryer për kalimin e Pages te «GitHub Actions» (vendim i pronarit). 15 dokumente ende pa kopje në Supabase (shërbimi 503); roboti i riprovon.
+- Presin miratimin e pronarit: propozimet e statusit te `data/levizjet.json` (Bair, Hajrullah Zymi → «Në proces»; Qendra e Kulturës në Mitrovicë, Rogova → «Në përgatitje»; Ligji për Inovacion → miratuar në lexim të dytë).
+- Në radhë: Rahovec, plani 2026 dhe KAB i Drenasit; të skanuarat (Shtime, Prizren EkoRegjioni, Mitrovicë rialokimi); 77 dokumentet e tjera të gjetura nga roboti.

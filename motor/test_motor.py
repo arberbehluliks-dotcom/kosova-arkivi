@@ -157,6 +157,30 @@ def test_zbulimi_i_dokumenteve():
     assert [x["url"] for x in r] == [f"{U}{v}/12/Raporti.pdf"] and r[0]["lexuar"] is False and len(s) == 2, r
 
 
+def test_pagesa_e_ministrise_nuk_eshte_perfundim():
+    """Gabim i 21.12.2026: 28 projekte dilnin «Realizuar» vetëm sepse MZHR/MAPL kishte paguar pjesën e vet (te Rahoveci kontrata ishte 67,7%)."""
+    import json
+    k = json.load(open(os.path.join(_rrenja(), "data", "komunat-plani-veprimit.json"), encoding="utf-8"))["rreshtat"]
+    keq = [x["k"] + ": " + x["t"] for x in k if x["rs"] == "Realizuar" and ("MZHR" in x["bl"] or "MAPL" in x["bl"])]
+    assert not keq, keq[:5]
+
+
+def test_levizjet_lidhen_me_objektiva_qe_ekzistojne():
+    """data/levizjet.json shkruhet çdo natë pa njeri: çdo lëvizje duhet të ketë burim zyrtar dhe objektiv që gjendet te të dhënat."""
+    import json, re
+    d = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    kpv = {(x["k"], x["t"]) for x in d("komunat-plani-veprimit.json")["rreshtat"]}
+    pk = d("aktivitetet-pkzh.json"); pk = {str(x[0]) for x in (pk if isinstance(pk, list) else list(pk.values())[0])}
+    prl = {str(x["n"]) for x in d("projektligjet-2026-2028.json")}; zot = {x[0] for x in d("zotimet26.json")["rows"]}
+    for x in d("levizjet.json")["levizjet"]:
+        ku = x["titulli_objektivit"]
+        assert re.match(r"\d{4}-\d\d-\d\d$", x["data"]) and x["cka_ndodhi"] and x["siguria"] in ("e qartë", "e mundshme"), ku
+        assert re.match(r"https://([a-z0-9-]+\.)*(rks-gov\.net|mfa-ks\.net)/", x["url"]), "burim jo zyrtar: " + x["url"]
+        ok = {"komune": (x["kodi"], ku) in kpv, "plan": x["kodi"] in pk, "projektligj": x["kodi"] in prl, "zotim": x["kodi"] in zot}
+        assert ok.get(x["lloji"]), "objektiv i panjohur: %s %s %s" % (x["lloji"], x["kodi"], ku)
+        assert len(x.get("citimi") or "") < 160, "citim i gjatë: " + ku
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

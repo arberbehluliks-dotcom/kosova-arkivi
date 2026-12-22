@@ -67,3 +67,4 @@ Kolonat: dokumente të arkivuara (origjinale) · prej tyre vetëm OCR i paverifi
 - Prizren: +36 dhe 6 të përditësuar nga projekt-raporti janar–dhjetor 2026 (97 f.). Te arsimi, «pl/sp» janë buxheti dhe pagesat e vitit 2026, jo të gjithë kontratës.
 - Graçanicë, vendimi 52/2026: vetëm një transfer prej 6.131,33 € nga këndet e lojërave te ura në Preoc; pa rresht.
 - PËR KONTROLL: rreshtat «Realizuar» nga raporti i MZHR (Masa 1) tregojnë pagesën e ministrisë, jo përfundimin e projektit; të krahasohen me kontratat e komunave si te Rahoveci.
+- 28 rreshta nga raportet e MZHR dhe MAPL kaluan nga «Realizuar» në «Pa të dhëna»: pagesa e pjesës së ministrisë nuk provon përfundimin (gabim i gjetur 21.12.2026; test në `motor/test_motor.py`).

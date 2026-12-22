@@ -6,6 +6,8 @@ Qëllimi: të lidhen njoftimet dhe dokumentet e reja me premtimet, aktivitetet e
 **Objektivat e lidhjes:** `data/aktivitetet-pkzh.json` (plani 2021–2025), `data/zotimet26.json` (zotimet 2026–2030), `data/projektligjet-2026-2028.json`, `data/komunat-plani-veprimit.json` (projektet komunale).
 **Dalja:** `data/levizjet.json`: `{"kontrolluar": "VVVV-MM-DD", "njoftime_te_pare": [url…], "levizjet": [{data, institucioni, lloji: "plan|zotim|projektligj|komune", kodi, titulli_objektivit, cka_ndodhi (një fjali), citimi (më pak se 15 fjalë), url, siguria: "e qartë|e mundshme", propozim_statusi: null ose tekst, miratuar: false}]}`
 
+`kodi` sipas llojit: komune = emri i komunës si te `k` (dhe `titulli_objektivit` = `t` fjalë për fjalë); plan = kodi, p.sh. `ME 1.2.6`; projektligj = `n`; zotim = titulli i zotimit. `cka_ndodhi` shkruhet shqip, një fjali për qytetarin. Faqja i shfaq vetë lëvizjet «e qartë» të 60 ditëve të fundit; «e mundshme» nuk shfaqet. `test_motor.py` refuzon lidhjet me objektiva që nuk ekzistojnë.
+
 ## Rregullat
 1. Lidhje vetëm kur njoftimi flet për të njëjtin objekt (i njëjti projekt, ligj, vend). Temë e ngjashme nuk mjafton. Dyshim = «e mundshme» ose asgjë.
 2. Njoftimi i institucionit NUK është provë realizimi. Statusi nuk ndryshohet kurrë vetë; shkruhet vetëm `propozim_statusi` dhe pret miratimin e pronarit. «Realizuar» kërkon dëshmi të pavarur.
