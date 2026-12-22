@@ -329,7 +329,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Wed, 23 Dec 2026 08:23:12 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Wed, 23 Dec 2026 08:40:05 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1139,7 +1139,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Wed, 23 
             				 
 			           
          
-            Lista e kandidatëve të cilët kanë kaluar testin me shkrim për pozitën Komisioner për Gjuhët / Zyra e Kryeministrit të Kosovës         
+            Vendimet e mbledhjes së 23-të të Qeverisë         
          
             18/12/2026         
      
@@ -1153,7 +1153,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Wed, 23 
             				 
 			           
          
-            Vendimet e mbledhjes së 23-të të Qeverisë         
+            Lista e kandidatëve të cilët kanë kaluar testin me shkrim për pozitën Komisioner për Gjuhët / Zyra e Kryeministrit të Kosovës         
          
             18/12/2026         
      
@@ -1969,12 +1969,12 @@ Vendim i mbledhjes së 25-të i Qeverisë
 Vendimet e mbledhjes së 24-të të Qeverisë         
          
             20/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-24-t-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Lista e kandidatëve të cilët kanë kaluar testin me shkrim për pozitën Komisioner për Gjuhët / Zyra e Kryeministrit të Kosovës         
-         
-            18/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Lista-e-kandidateve-te-cilet-kane-kaluar-testin-me-shkrim-per-poziten-Komisioner-per-Gjuhet-Zyra-e-Kryeministrit-te-Kosoves-me-numer-te-references-RN00020541.pdf
 Vendimet e mbledhjes së 23-të të Qeverisë         
          
             18/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-23-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
+Lista e kandidatëve të cilët kanë kaluar testin me shkrim për pozitën Komisioner për Gjuhët / Zyra e Kryeministrit të Kosovës         
+         
+            18/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Lista-e-kandidateve-te-cilet-kane-kaluar-testin-me-shkrim-per-poziten-Komisioner-per-Gjuhet-Zyra-e-Kryeministrit-te-Kosoves-me-numer-te-references-RN00020541.pdf
 Vendimet e mbledhjes së 22-të të Qeverisë         
          
             16/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
