@@ -13,7 +13,7 @@
   "s": "sipas sektorëve (shih sektoret)",
   "p": "banorë",
   "kl": "klauzola e investimeve, shtesë",
-  "sh": "shpenzuar 2026: m muaji, t gjithsej, k investime, b buxheti aktual i investimeve",
+  "sh": "shpenzuar 2026: m muaji, t gjithsej, k investime, b buxheti aktual i investimeve, gj pjesa e investimeve që shkoi për vendime gjyqësore",
   "y27": "buxheti 2027: t gjithsej, st punonjës, k kategoritë, g grante, v të hyra vetanake, h huamarrje"
  },
  "sektoret": [
@@ -95,6 +95,14 @@
     "g": 13526883,
     "v": 1042140,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 12471690.04,
+    "k": 3030708.18,
+    "b": 3472444.68,
+    "u": "https://decan.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-financiar-Janar-Shtator-2026-1.docx",
+    "gj": 2631630.99
    }
   },
   "Dragash": {
@@ -184,6 +192,14 @@
     "g": 22286965,
     "v": 2333877,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 17414002.26,
+    "k": 3914871.28,
+    "b": 7767307.12,
+    "u": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/11/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026.docx",
+    "gj": 487044.01
    }
   },
   "Ferizaj": {
@@ -225,6 +241,13 @@
     "g": 47396466,
     "v": 8705863,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 46778106.77,
+    "k": 13726984.33,
+    "b": 15663714.0,
+    "u": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/10/Raporti-Financiar-Janar-Shtator-2026.pdf"
    }
   },
   "Fushë Kosovë": {
@@ -500,6 +523,13 @@
     "g": 15939381,
     "v": 2216367,
     "h": 0
+   },
+   "sh": {
+    "m": 10,
+    "t": 15243917.82,
+    "k": 3672221.12,
+    "b": null,
+    "u": "https://istog.rks-gov.net/wp-content/uploads/2026/11/Raporti-mujor-i-Pranimeve-dhe-Shpenzimeve-Buxhetore-TETOR-2026.xlsx"
    }
   },
   "Junik": {
@@ -582,6 +612,13 @@
     "g": 14170994,
     "v": 1158214,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 13111896.25,
+    "k": 1088485.49,
+    "b": 2201071.78,
+    "u": "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-2026.xlsx"
    }
   },
   "Kaçanik": {
@@ -614,7 +651,8 @@
     "t": 6497336.17,
     "k": 956678.34,
     "b": 3207311,
-    "u": "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.word_.docx"
+    "u": "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.word_.docx",
+    "gj": 503519.73
    },
    "y27": {
     "t": 14060883,
@@ -671,6 +709,13 @@
     "g": 15140663,
     "v": 1704854,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 14226271.44,
+    "k": 3465992.45,
+    "b": null,
+    "u": "https://kline.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-menaxhimit-financiar-janar-shtator-2026.pdf"
    }
   },
   "Kllokot": {
@@ -931,6 +976,14 @@
     "g": 30132486,
     "v": 3912644,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 20520198.87,
+    "k": 1873594.93,
+    "b": 7837945.3,
+    "u": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-JANAR-SHTATOR-2026-Kuvend.pdf",
+    "gj": 554142.07
    }
   },
   "Mitrovicë e Veriut": {
@@ -1054,6 +1107,14 @@
     "g": 15422546,
     "v": 1609024,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 12774620.98,
+    "k": 4784359.8,
+    "b": 6033745.82,
+    "u": "https://obiliq.rks-gov.net/wp-content/uploads/2026/10/Raporti-Financiar-i-shpenzimeve-Janar-Shtator-2026-PDF.pdf",
+    "gj": 586935.29
    }
   },
   "Partesh": {
@@ -1282,6 +1343,14 @@
     "g": 65586235,
     "v": 11532705,
     "h": 2000000
+   },
+   "sh": {
+    "m": 10,
+    "t": 68337793.17,
+    "k": 21919417.58,
+    "b": 24080390.23,
+    "u": "https://prizren.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-Shpenzimeve-sipas-Kategorive-Janar-Tetor-2026.pdf",
+    "gj": 16467573.39
    }
   },
   "Rahovec": {
@@ -1412,6 +1481,13 @@
     "g": 11053752,
     "v": 874714,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 8878021.81,
+    "k": null,
+    "b": null,
+    "u": "https://shtime.rks-gov.net/wp-content/uploads/2026/10/Raporti-Financiar-i-Komunes-per-periudhen-9-mujore-Janar-Shtator-2026.pdf"
    }
   },
   "Shtërpcë": {
@@ -1494,6 +1570,14 @@
     "g": 19023975,
     "v": 1790818,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 16275640.64,
+    "k": 2182852.6,
+    "b": null,
+    "u": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/11/Raporti-JANAR-SHTATOR-2026-WORD.docx",
+    "n": "Raporti e shkruan shumën e investimeve si «218,2852.60»; totali mbyllet me 2,182,852.60 €."
    }
   },
   "Suharekë": {
@@ -1535,6 +1619,14 @@
     "g": 21330670,
     "v": 3046297,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 17718715.9,
+    "k": 3060083.88,
+    "b": 6345052.56,
+    "u": "https://suhareke.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026-SUJAREKE.pdf",
+    "gj": 781512.31
    }
   },
   "Viti": {
@@ -1617,6 +1709,15 @@
     "g": 27731331,
     "v": 3952154,
     "h": 0
+   },
+   "sh": {
+    "m": 9,
+    "t": 27145693.22,
+    "k": 5509295.37,
+    "b": 5621622.24,
+    "u": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026-Excel.xls",
+    "gj": 4335205.15,
+    "n": "Tabela e projekteve në të njëjtin raport jep 5,712,521.16 € për investimet; përdoret shuma që mbyllet me totalin."
    }
   },
   "Zubin Potok": {

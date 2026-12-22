@@ -289,3 +289,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Shpenzimi 2026 i lexuar për 12 komuna (raportet e tyre). Gjakovë: gabim shtypi në raport (6,644,662 → 6,544,662, sipas totalit dhe 57.99%). Prishtina jep vetëm muajin, nuk u përdor. Mungojnë 26 komuna.
 - Kapitalet 2025: +Kamenicë, +Fushë Kosovë, +Gjilan (vetëm shpenzimi).
 - Mbetet: Ligji 11/L-028 (Buxheti 2027, miratuar 17.12.2026): kur të dalë në Gazetën Zyrtare, shto ActID te `data/gzk-aktet.json`, nxirr Tabelën 4.1 dhe shto krahasimin 2026→2027.
+
+### 22.12.2026 (45) — Chrome: buxheti 2027 dhe shpenzimet e komunave
+- Kuvendi (Chrome): tabelat e Ligjit 11/L-028 u lexuan; 907,937,515 € për 38 komunat (+4.6%), krahasimi 2026→2027 në kartë dhe në listë. Pas botimit në Gazetën Zyrtare: krahaso (amendamentet).
+- `motor/kerko_raportet.py` (i ri, të hënave me arkivo.yml): gjen raportet financiare me kërkimin e vetë faqes së komunës; hera e parë: rreth 170 raporte.
+- Shpenzimi 2026: nga 12 në 25 komuna. Fusha `gj` = pjesa e investimeve që shkoi për vendime gjyqësore (Prizren 75%, Deçan 87%, Vushtrri 79%…). Vetëm kur raporti e jep.
+- Pa raport 2026 të përdorshëm: Graçanicë, Junik (ka vetëm 2025), Kllokot, Leposaviq, Mamushë, Mitrovicë e Veriut (vetëm TM1), Novobërdë, Prishtinë (vetëm mujor), Ranillug (vetëm vendimi), Shtërpcë, Viti (skedar i paqartë), Zubin Potok, Zveçan.
+- Shtime: investimet nuk u veçuan (tabela e skanuar sipas programeve); u përdor vetëm totali.
+- Faqet që kthejnë 127.0.0.1 për disa kërkime mbrohen vetë; nuk anashkalohen.

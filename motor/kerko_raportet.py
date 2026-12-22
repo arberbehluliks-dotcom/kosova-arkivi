@@ -10,7 +10,7 @@ import requests
 R = pathlib.Path(__file__).resolve().parent.parent
 VITI = datetime.date.today().year if datetime.date.today().month > 2 else datetime.date.today().year - 1
 KOKA = {"User-Agent": "MonitoriPlanit/1.0 (+https://arberbehluliks-dotcom.github.io/kosova-arkivi/)"}
-PYETJET = [f"raport financiar {VITI}", f"raporti i shpenzimeve {VITI}", f"raporti janar shtator {VITI}", f"finansijski izveštaj {VITI}"]
+PYETJET = [f"raport financiar {VITI}", f"raporti i shpenzimeve {VITI}", f"raporti janar shtator {VITI}"]
 DOK = re.compile(r"\.(pdf|docx?|xlsx?)$", re.I)
 PO = re.compile(r"rapor|shpenz|financ|finans|izve[sš]|izvj|budz|buxhet", re.I)
 JO = re.compile(r"konkurs|njoftim-per-kontrat|audit|gjinor|integritet|zhurm|prokurim|tender|dhun|arsim|shendet|barazi|degjim|pzhk|harta|kab-|korniz", re.I)
