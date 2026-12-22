@@ -6,6 +6,7 @@ import argparse, hashlib, json, os, sys, time, datetime
 import requests
 BAZA = "https://chhmoyqhhcvqudaewnjw.supabase.co"
 FN = BAZA + "/functions/v1/arkivi-ngarko"
+MAX_KOPJE = 950 * 1000 * 1000   # plani falas i Supabase mban rreth 1 GB; mbi këtë dokumenti mbetet në GitHub dhe Internet Archive
 PUB = BAZA + "/storage/v1/object/public/arkivi/"
 
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -21,6 +22,7 @@ def main():
         r = s.post(FN + "?veprim=sinkro", timeout=60); print("sinkro", r.status_code, r.text[:120])
     except Exception as e: print("sinkro dështoi", e)
     today = datetime.date.today().isoformat(); ok = bad = 0
+    perdorur = sum(v.get("bajte", 0) for v in idx.values() if (kop.get(v.get("skedari")) or {}).get("verifikuar"))
     radhazi = 0  # dështime radhazi të shërbimit (5xx/afat): pas 3 shtyhet pjesa tjetër për ekzekutimin e ardhshëm
     for url, v in idx.items():
         f = v.get("skedari")
@@ -30,6 +32,8 @@ def main():
         h = v.get("sha256") or sha(open(loc, "rb").read())
         k = kop.get(f, {})
         if k.get("sha256") == h and k.get("verifikuar"): ok += 1; continue
+        if perdorur + os.path.getsize(loc) > MAX_KOPJE:
+            kop[f] = {"burimi": url, "sha256": h, "pret_hapesire": today, "wayback": k.get("wayback", "")}; continue
         if radhazi >= 3:
             kop[f] = {**k, "gabim": "shtyrë: shërbimi i ngarkimit nuk përgjigjet (3 dështime radhazi)", "provuar": today, "gabim_qe_nga": k.get("gabim_qe_nga") or today}; bad += 1; continue
         try:
@@ -41,7 +45,7 @@ def main():
             d = s.get(PUB + f, timeout=300)
             if d.status_code != 200 or sha(d.content) != h: raise RuntimeError(f"verifikimi dështoi {d.status_code}")
             kop[f] = {"url": PUB + f, "sha256": h, "verifikuar": today, "burimi": url, "wayback": k.get("wayback", "")}
-            ok += 1; radhazi = 0
+            ok += 1; radhazi = 0; perdorur += len(b)
         except Exception as e:
             bad += 1; kop[f] = {**k, "gabim": str(e)[:160], "provuar": today, "gabim_qe_nga": k.get("gabim_qe_nga") or today}; print("GABIM", f, e)
             radhazi = radhazi + 1 if (" 5" in str(e)[:14] or "Timeout" in type(e).__name__ or "timed out" in str(e)) else 0

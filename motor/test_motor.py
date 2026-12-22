@@ -181,6 +181,13 @@ def test_levizjet_lidhen_me_objektiva_qe_ekzistojne():
         assert len(x.get("citimi") or "") < 160, "citim i gjatë: " + ku
 
 
+def test_vendimet_e_qeverise_gjenden_nga_lista():
+    import zbulo_dokumente as Z
+    l = "Vendim i mbledhjes së 25-të i Qeverisë\n   \n   21/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/V25.pdf\nLista e kandidatëve për pozitën X\n  18/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/L.pdf\nVendimet e mbledhjes së 2-të të Qeverisë\n 01/02/2020 => https://kryeministri.rks-gov.net/wp-content/uploads/2020/02/V2.pdf\n"
+    r = Z.qeveria(l, "2026-12-01")
+    assert [(x["mbledhja"], x["data"]) for x in r] == [(25, "2026-12-21")], r
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

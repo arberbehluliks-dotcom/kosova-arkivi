@@ -18,7 +18,7 @@ from rezerva import kopja_ia, eshte_gabim_rrjeti
 
 EXT = r"(?:pdf|docx?|xlsx?|pptx?)"
 MAX_FILE = 40 * 1024 * 1024        # mbi 40 MB: shënohet "tepër i madh"
-MAX_ARKIVI = 950 * 1000 * 1000     # kufiri i gjithë arkivit: GitHub Pages dhe plani falas i Supabase pranojnë rreth 1 GB secili
+MAX_ARKIVI = 2000 * 1000 * 1000    # kufiri i arkivit në GitHub (nuk publikohet te Pages, shih _config.yml; GitHub këshillon depo nën 5 GB)
 MAX_RUN = 300 * 1024 * 1024        # sa shkarkohet në një ekzekutim
 MAGIC = {
     "pdf": [b"%PDF"], "doc": [b"\xd0\xcf\x11\xe0"], "xls": [b"\xd0\xcf\x11\xe0"], "ppt": [b"\xd0\xcf\x11\xe0"],

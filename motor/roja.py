@@ -97,6 +97,8 @@ def main():
     def vjeter(v):  # dështimi i parë i një dokumenti të ri zakonisht rregullohet në ekzekutimin pasues
         try: return (tani.date() - datetime.fromisoformat(v.get("gabim_qe_nga") or v.get("provuar")).date()).days >= 2
         except Exception: return True
+    ph = sum(1 for v in kp.values() if isinstance(v, dict) and v.get("pret_hapesire"))
+    if ph: info.append(f"{ph} dokumente ruhen vetëm në GitHub dhe Internet Archive: hapësira falas e Supabase është mbushur")
     pa = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim") and vjeter(v)]
     ri = [f for f, v in kp.items() if isinstance(v, dict) and v.get("gabim") and not vjeter(v)]
     if ri: info.append(f"Kopja publike: {len(ri)} dokumente të reja presin ngarkimin (riprovohen në ekzekutimin e ardhshëm)")
@@ -116,6 +118,13 @@ def main():
     kuf = (tani - timedelta(days=45)).date().isoformat()
     hesht = [f"{emri(i)} ({d})" for i, d in sorted((ar.get("i_fundit") or {}).items(), key=lambda t: t[1]) if d < kuf and i in bur]
     if hesht: info.append(f"{len(hesht)} institucione pa njoftim të ri mbi 45 ditë (njoftimi i fundit): " + ", ".join(hesht[:15]))
+
+    # 4c. Mbledhjet e Qeverisë që janë arkivuar, por ende nuk janë te lista e vendimeve në faqe.
+    try:
+        vd = lexo("data/vendimet.json")["rows"]; nr0, d0 = vd[0][0], datetime.strptime(vd[0][1], "%d.%m.%Y").date().isoformat()
+        mb = [d for d in (lexo("data/dokumente-te-reja.json") or {}).get("dokumentet", []) if d.get("mbledhja") and d["data"] >= d0 and d["mbledhja"] != nr0 and not d.get("lexuar")]
+        if mb: probleme.append("Vendime të Qeverisë që presin të shtohen në faqe: " + ", ".join(f"mbledhja {d['mbledhja']} ({d['data']})" for d in mb))
+    except Exception as e: info.append("Kontrolli i mbledhjeve të Qeverisë nuk u bë: " + type(e).__name__)
 
     # 5. Kontrolli i faqes live.
     kl = (R / "data" / "kontrolli-live.md")

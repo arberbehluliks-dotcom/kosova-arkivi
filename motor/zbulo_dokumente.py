@@ -12,7 +12,7 @@ from aktivitetet import merr, pastro
 
 R = Path(__file__).resolve().parent.parent
 PO = re.compile(r"raport|izvestaj|izvješ|извешта|buxhet|budzet|budžet|буџет|korniz|okvir|оквир|\bkab\b|pasqyrat?-financ|finansij|plani?-(i-)?(punes|vjetor|veprim)|plan-rada|invest|kapital|tabela-4|realizim|performanc", re.I)
-JO = re.compile(r"konkurs|njoftim-per-pun|oglas|ftes|poziv|zapisnik|procesverbal|debat|degjim|rasprav|statut|vnm|ndikimit-ne-mjedis|deklarat|rekrutim|kandidat|intervist|gjobe|njoftim-publik|njoftim-me|konsult|komsult|rregullor|pravilnik|vleresimet-perfundimtare|asistent|menaxher-kontrat|qasje-ne-dok|statistikor|subvencion|lejeve?-", re.I)
+JO = re.compile(r"konkurs|njoftim-per-pun|oglas|ftes|poziv|zapisnik|procesverbal|debat|degjim|rasprav|statut|vnm|ndikimit-ne-mjedis|deklarat|rekrutim|kandidat|intervist|gjobe|njoftim-publik|njoftim-me|konsult|komsult|rregullor|pravilnik|vleresimet-perfundimtare|asistent|menaxher-kontrat|qasje-ne-dok|statistikor|subvencion|lejeve?-|formular|nenshkrimin-e-kontrat|dezinfekt|deratiz|kontrat\w*.{0,4}furnizim|korrje|poziten|punesim-i-te", re.I)
 SITEMAP = re.compile(r"/(post|page|news|lajme|document|dokument|alldocuments|raport)[a-z_-]*?-?sitemap\d*\.xml", re.I)
 MAX_FAQE, MAX_BURIM, MAX_DITE = 12, 6, 25   # kufij që depoja të mos fryhet dhe faqet zyrtare të mos ngarkohen
 
@@ -21,13 +21,14 @@ VLERA = [(re.compile(x, re.I), n) for x, n in (
 def vlera(d):
     """Dokumentet që mbajnë projekte dhe shpenzime dalin para vendimeve formale, sepse vendi në arkiv është i kufizuar."""
     t = (d["titulli"] + " " + urllib.parse.unquote(d["url"].split("/")[-1])).replace("_", "-")
+    if d.get("mbledhja"): return 20
     return sum(n for r, n in VLERA if r.search(t)) - (3 if re.search(r"vendim|odluka", t, re.I) else 0)
 
 def pa_dyfishe(l):
     """I njëjti dokument në Word/Excel dhe PDF: mbahet versioni i lexueshëm nga makina."""
     ren, m = {"xlsx": 0, "docx": 1, "xls": 2, "doc": 3, "pdf": 4}, {}
     for d in l:
-        k = (d["id"], re.sub(r"\W+", "", re.sub(r"\((word|pdf|excel)\)|\b(word|pdf|excel)\b", "", d["titulli"].lower())))
+        k = (d["id"], d.get("mbledhja"), re.sub(r"\W+", "", re.sub(r"\((word|pdf|excel)\)|\b(word|pdf|excel)\b", "", d["titulli"].lower())))
         e = lambda x: ren.get(x["url"].rsplit(".", 1)[-1].lower(), 9)
         m.setdefault(k, []).append(d)
     out = []
@@ -74,6 +75,26 @@ def burimi(b, qe_nga, merr_fn=merr):
             pare.add(url); out.append({"id": b["id"], "institucioni": b["emri"], "titulli": titulli, "url": url, "faqja": f, "data": d})
     return b["id"], out[:MAX_BURIM], None
 
+QPO = re.compile(r"vendim\w* i?e? ?mbledhjes|projektligj|projekt ?kod|strategji|koncept.?dokument|ex.?post|raport|program|plan\w* (i|e) (veprimit|punes)", re.I)
+def qeveria(tekst_i_listes, qe_nga):
+    """Dokumentet e reja nga lista zyrtare e Kryeministrisë, siç e lexon motor.py te debug/kryeministri-vendime.txt (titulli, pastaj «DD/MM/VVVV => adresa»)."""
+    out, titulli = [], ""
+    for l in tekst_i_listes.splitlines():
+        m = re.match(r"\s*(\d\d)/(\d\d)/(20\d\d) => (https://kryeministri\.rks-gov\.net/\S+\.(?:pdf|docx?))\s*$", l)
+        if not m:
+            if l.strip(): titulli = html.unescape(l.strip())
+            continue
+        d = f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+        n = norm0(titulli)
+        if d < qe_nga or not QPO.search(n) or JO.search(n): continue
+        x = {"id": "qeveria", "institucioni": "Qeveria / Kryeministria", "titulli": titulli[:180], "url": m.group(4), "faqja": "https://kryeministri.rks-gov.net/dokumente/", "data": d}
+        nr = re.search(r"mbledhjes se (\d+)", n)
+        if nr: x["mbledhja"] = int(nr.group(1))
+        out.append(x)
+    return out
+
+def norm0(t): return t.lower().replace("ë", "e").replace("ç", "c").replace("–", "-")
+
 def main(merr_fn=merr, data=None, dite=None):
     D = Path(data or R / "data"); pr, ps = D / "dokumente-te-reja.json", D / "arkivi-shtese.json"
     reg = json.loads(pr.read_text(encoding="utf-8")) if pr.exists() else {"shenim": "Dokumente të gjetura vetë nga roboti; «lexuar» bëhet true vetëm pasi dokumenti të lexohet dhe shifrat të kontrollohen.", "dokumentet": []}
@@ -82,6 +103,8 @@ def main(merr_fn=merr, data=None, dite=None):
     fundit = date.fromisoformat(reg["kontrolluar"]) if reg.get("kontrolluar") else sot - timedelta(days=30)
     qe_nga = (sot - timedelta(days=dite) if dite else min(fundit - timedelta(days=2), sot)).isoformat()
     with ThreadPoolExecutor(6) as ex: res = list(ex.map(lambda b: burimi(b, qe_nga, merr_fn), bur))
+    kl = D.parent / "debug" / "kryeministri-vendime.txt"
+    if kl.exists(): res.append(("qeveria-dokumente", qeveria(kl.read_text(encoding="utf-8", errors="ignore"), qe_nga), None))
     njohur = {d["url"] for d in sht["dokumentet"]} | {d["url"] for d in reg["dokumentet"]}
     ix = R / "arkivi" / "dokumentet" / "indeksi.json"
     if ix.exists(): njohur |= set(json.loads(ix.read_text(encoding="utf-8")).get("dokumentet", {}))
