@@ -308,3 +308,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Gabimet e shkrimit në emrin e komunës njihen («Peishtines», «Prizeni», «Ferizja») dhe tregohen: «E kuptova si: …».
 - Kontroll i ri për 38 komuna × 8 tema te `motor/test_pyete.py`.
 - Testi i vjetër e mbante vetë gabimin (kërkonte projekte të një komune tjetër si «të dhëna kombëtare»); tani kërkon vetëm aktivitete të planit kombëtar që nuk përmendin komunë.
+
+### 22.12.2026 (48) — Shkrimi që nuk lexohej (raportuar nga pronari me foto, pamja e errët)
+- Karta e buxhetit të komunës (e ndrequr më c24eaf3). Pas raportimit u kontrolluan të gjitha 27 faqet në të dyja pamjet: u ndreqën butonat me shkrim të bardhë mbi bojëqielli (e errët), dy kartat e faqes së parë (e çelët), teksti «Pse jo një numër i saktë?», butoni «Më dërgo kodin e hyrjes».
+- `motor/test_prekjet.py` tani ndalon publikimin kur ndonjë shkrim ka kontrast të dobët në cilëndo faqe, ose kur përdoret një ngjyrë e papërcaktuar.

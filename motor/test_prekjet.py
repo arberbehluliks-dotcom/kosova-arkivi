@@ -1,21 +1,27 @@
 #!/usr/bin/env python3
 """Rregulli i pronarit: kudo që preket një komunë, në ekran duhet të dalin menjëherë të dhënat e saj.
 Raportuar më 22.12.2026: prekja te «Të gjitha komunat në këtë shtresë» dukej sikur s'bënte asgjë (paneli ndryshonte jashtë ekranit)."""
-import pathlib, sys
+import pathlib, re, sys
 from playwright.sync_api import sync_playwright
 R = pathlib.Path(__file__).resolve().parent.parent
 SHIH = """() => { const p = document.querySelector('#mpanel'), h = p && p.querySelector('h3'); if (!h || !h.offsetParent) return null;
   const r = h.getBoundingClientRect(); return [h.innerText.trim(), Math.round(r.top), innerHeight, p.innerText.includes('Sa para ka komuna')]; }"""
 RASTET = [("lista e hartës", "map", '#mlist button[data-k="{}"]'), ("pika në hartë", "map", '#mapsvg g[data-k="{}"]'), ("lista e buxhetit", "bux", '#kbxbox [data-kgo="{}"]'), ("kartat e komunave", "kom", '#komcards [data-kgo="{}"]')]
 
-KONTRAST = """s => { const c = x => { const m = x.match(/[\\d.]+/g).map(Number); return m.length < 4 ? [...m, 1] : m; }, L = m => { const f = m.slice(0, 3).map(v => (v /= 255) <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4)); return .2126 * f[0] + .7152 * f[1] + .0722 * f[2]; };
+KONTRAST = """s => { const c = x => { let m = x.match(/[\\d.]+/g).map(Number); if (/^color\\(srgb/.test(x)) m = m.map((v, i) => i < 3 ? v * 255 : v); return m.length < 4 ? [...m, 1] : m; }, L = m => { const f = m.slice(0, 3).map(v => (v /= 255) <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4)); return .2126 * f[0] + .7152 * f[1] + .0722 * f[2]; };
   const out = []; document.querySelectorAll(s + ' *').forEach(e => { if (!e.offsetParent || ![...e.childNodes].some(n => n.nodeType === 3 && /[a-z0-9]/i.test(n.textContent))) return;
-    let b = e, bg = null; while (b) { const q = c(getComputedStyle(b).backgroundColor); if (q[3] > .9) { bg = q; break; } b = b.parentElement; } if (!bg) return;
-    const st = getComputedStyle(e), a = L(c(st.color)), z = L(bg), k = (Math.max(a, z) + .05) / (Math.min(a, z) + .05), madh = parseFloat(st.fontSize) >= 24 || (parseFloat(st.fontSize) >= 18.6 && st.fontWeight >= 700);
+    let b = e, bg = null, gr = null; while (b) { const q = c(getComputedStyle(b).backgroundColor); const gi = getComputedStyle(b).backgroundImage; if (/linear-gradient/.test(gi)) { gr = (gi.match(/rgba?\\([^)]*\\)/g) || []).map(c).filter(v => v[3] > .9); if (gr.length) { bg = gr[0]; break; } } if (q[3] > .9) { bg = q; break; } b = b.parentElement; } if (!bg) return;
+    const st = getComputedStyle(e), a = L(c(st.color)), k = Math.min(...(gr && gr.length ? gr : [bg]).map(v => { const z = L(v); return (Math.max(a, z) + .05) / (Math.min(a, z) + .05); })), madh = parseFloat(st.fontSize) >= 24 || (parseFloat(st.fontSize) >= 18.6 && st.fontWeight >= 700);
     if (k < (madh ? 3 : 4.5)) out.push(k.toFixed(1) + ' «' + e.textContent.trim().slice(0, 40) + '»'); }); return out; }"""
+
+FAQET = "home min plan pas kom eu eco rank p30 chain map zot qual sdg about prio krah mat skzh bes acc priv friend ark bux yrs".split()
 
 def main():
     gab = []
+    # Ngjyra që përdoren por nuk janë përcaktuar (kështu u bë e bardhë karta e buxhetit në pamjen e errët, 22.12.2026)
+    s = (R / "site" / "index.html").read_text(encoding="utf8")
+    pa = set(re.findall(r"var\((--[\w-]+)", s)) - set(re.findall(r"(--[\w-]+)\s*:", s)) - set(re.findall(r"setProperty\([\"'](--[\w-]+)", s))
+    if pa: gab.append("ngjyra të papërcaktuara: " + ", ".join(sorted(pa)))
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={"width": 390, "height": 800}, has_touch=True)
         pg.goto("file://" + str(R / "site" / "index.html")); pg.wait_for_timeout(1500)
@@ -32,6 +38,10 @@ def main():
             pg.emulate_media(color_scheme=tema); pg.evaluate("() => { goMode('map'); MAPSEL = 'Pejë'; drawMap(); }"); pg.wait_for_timeout(300)
             keq = pg.evaluate(KONTRAST, "#mpanel"); pg.evaluate("goMode('bux')"); pg.wait_for_timeout(300); keq += pg.evaluate(KONTRAST, "#kbxbox")
             if keq: gab.append(f"kontrast i dobët ({tema}): " + "; ".join(keq[:5]))
+            for m in FAQET:   # çdo faqe, me të gjitha pjesët e hapura
+                pg.evaluate("m => goMode(m)", m); pg.wait_for_timeout(250); pg.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
+                keq = sorted(set(pg.evaluate(KONTRAST, "body")), key=lambda x: float(x.split()[0]))
+                if keq: gab.append(f"kontrast i dobët ({tema}, faqja {m}, {len(keq)}): " + "; ".join(keq[:4]))
         b.close()
     for g in gab: print("GABIM:", g)
     print(f"{len(RASTET) * 2} prekje; {len(gab)} gabime"); return 1 if gab else 0
