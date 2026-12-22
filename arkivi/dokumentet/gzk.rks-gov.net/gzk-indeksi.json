@@ -3,18 +3,75 @@
   "titulli": "Ligji nr. 10/L-001 mbi ndarjet buxhetore për Buxhetin e Republikës së Kosovës për vitin 2026",
   "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682",
   "provuar": "2026-12-22",
-  "skedaret": [],
+  "skedaret": [
+   {
+    "skedari": "gzk.rks-gov.net/akt-117682-1.pdf",
+    "bajte": 4785393,
+    "sha256": "daf92d592b6be3677d7ab1954901897a6d6aff09613fa3937e3efaa1cf637b9d",
+    "emri": "inline; filename=LIGJI_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIK?S_S?_KOSOV?S_P?R_VITIN_2026.pdf"
+   },
+   {
+    "skedari": "gzk.rks-gov.net/akt-117682-2.pdf",
+    "bajte": 429041,
+    "sha256": "69302b7ff9202b9c7ee4383a944716738a950e0b37e4ad5f977140973e1e2bf3",
+    "emri": "inline; filename=LIGJI_NR._11_L-013_PËR_NDRYSHIMIN_DHE_PLOTËSIMIN_E_LIGJIT_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIKËS_SË_KOSOVËS_PËR_VITIN_2026.pdf"
+   },
+   {
+    "skedari": "gzk.rks-gov.net/akt-117682-3.pdf",
+    "bajte": 15752887,
+    "sha256": "67f8e67cd1967f9698de8fa802205fb6e79b5f95b3762820c3971fb32b13f83a",
+    "emri": "inline; filename=UDHËZIM_ADMINISTRATIV_(MBPZHR)_-_NR._02_2026_PËR_PAGESA_DIREKTE_NË_BUJQËSI.pdf"
+   },
+   {
+    "skedari": "gzk.rks-gov.net/akt-117682-4.pdf",
+    "bajte": 4785393,
+    "sha256": "daf92d592b6be3677d7ab1954901897a6d6aff09613fa3937e3efaa1cf637b9d",
+    "emri": "inline; filename=LIGJI_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIK?S_S?_KOSOV?S_P?R_VITIN_2026.pdf"
+   }
+  ],
   "hapat": [
-   "ctl00$MainContent$rAktet$ctl00$lblAn [LIGJI NR. 10/L-001 MBI NDARJET BUXHETORE PËR BUXHETIN E REPU] -> 200 https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=117682 text/html; charset=utf-8 10149"
+   "input ctl00$MainContent$rAktet$ctl00$imgDownload -> 200 application/pdf 4785393",
+   "input ctl00$MainContent$rAktet$ctl00$ingView -> 200 text/html; charset=utf-8 10149",
+   "input ctl00$MainContent$rActRelated$ctl00$imgrDownload -> 200 application/pdf 429041",
+   "input ctl00$MainContent$rActRelated$ctl00$ingrView -> 200 text/html; charset=utf-8 10333",
+   "input ctl00$MainContent$rSubNormAct$ctl00$imgSNDownload -> 200 application/pdf 15752887",
+   "ctl00$MainContent$rAktet$ctl00$lblAn [LIGJI NR. 10/L-001 MBI NDARJET BUXHETORE PËR BUXHETIN E REPU] -> 200 https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=117682 text/html; charset=utf-8 10149",
+   "input ctl00$MainContent$btnSearch -> 200 text/html; charset=utf-8 270956",
+   "input ctl00$MainContent$imgPDF -> 200 application/pdf 4785393"
   ]
  },
  "126341": {
   "titulli": "Ligji nr. 11/L-013 për ndryshimin e Ligjit nr. 10/L-001 (rishikimi i Buxhetit 2026)",
   "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=126341",
   "provuar": "2026-12-22",
-  "skedaret": [],
+  "skedaret": [
+   {
+    "skedari": "gzk.rks-gov.net/akt-126341-1.pdf",
+    "bajte": 429041,
+    "sha256": "69302b7ff9202b9c7ee4383a944716738a950e0b37e4ad5f977140973e1e2bf3",
+    "emri": "inline; filename=LIGJI_NR._11_L-013_PËR_NDRYSHIMIN_DHE_PLOTËSIMIN_E_LIGJIT_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIKËS_SË_KOSOVËS_PËR_VITIN_2026.pdf"
+   },
+   {
+    "skedari": "gzk.rks-gov.net/akt-126341-2.pdf",
+    "bajte": 4785393,
+    "sha256": "daf92d592b6be3677d7ab1954901897a6d6aff09613fa3937e3efaa1cf637b9d",
+    "emri": "inline; filename=LIGJI_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIK?S_S?_KOSOV?S_P?R_VITIN_2026.pdf"
+   },
+   {
+    "skedari": "gzk.rks-gov.net/akt-126341-3.pdf",
+    "bajte": 429041,
+    "sha256": "69302b7ff9202b9c7ee4383a944716738a950e0b37e4ad5f977140973e1e2bf3",
+    "emri": "inline; filename=LIGJI_NR._11_L-013_PËR_NDRYSHIMIN_DHE_PLOTËSIMIN_E_LIGJIT_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIKËS_SË_KOSOVËS_PËR_VITIN_2026.pdf"
+   }
+  ],
   "hapat": [
-   "ctl00$MainContent$rAktet$ctl00$lblAn [LIGJI NR. 11/L-013 PËR NDRYSHIMIN DHE PLOTËSIMIN E LIGJIT NR] -> 200 https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=126341 text/html; charset=utf-8 10333"
+   "input ctl00$MainContent$rAktet$ctl00$imgDownload -> 200 application/pdf 429041",
+   "input ctl00$MainContent$rAktet$ctl00$ingView -> 200 text/html; charset=utf-8 10333",
+   "input ctl00$MainContent$rNActRelated$ctl00$imgNDownload -> 200 application/pdf 4785393",
+   "input ctl00$MainContent$rNActRelated$ctl00$ingNView -> 200 text/html; charset=utf-8 10149",
+   "ctl00$MainContent$rAktet$ctl00$lblAn [LIGJI NR. 11/L-013 PËR NDRYSHIMIN DHE PLOTËSIMIN E LIGJIT NR] -> 200 https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=126341 text/html; charset=utf-8 10333",
+   "input ctl00$MainContent$btnSearch -> 200 text/html; charset=utf-8 270956",
+   "input ctl00$MainContent$imgPDF -> 200 application/pdf 429041"
   ]
  }
 }
