@@ -261,3 +261,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Kërkimi: kopja e arkivit hapet nga Supabase (jo më nga Pages) dhe vetëm kur kopja ekziston. Parakusht i kryer për kalimin e Pages te «GitHub Actions» (vendim i pronarit). 15 dokumente ende pa kopje në Supabase (shërbimi 503); roboti i riprovon.
 - Presin miratimin e pronarit: propozimet e statusit te `data/levizjet.json` (Bair, Hajrullah Zymi → «Në proces»; Qendra e Kulturës në Mitrovicë, Rogova → «Në përgatitje»; Ligji për Inovacion → miratuar në lexim të dytë).
 - Në radhë: Rahovec, plani 2026 dhe KAB i Drenasit; të skanuarat (Shtime, Prizren EkoRegjioni, Mitrovicë rialokimi); 77 dokumentet e tjera të gjetura nga roboti.
+
+### 22.12.2026 (41) VENDIM I PRONARIT: vlerësimi i realizimit nuk preket për momentin
+- Statuset e realizimit, mënyra e vlerësimit dhe etiketat («Realizuar», «Pa të dhëna» etj.) mbeten siç janë derisa pronari të thotë ndryshe. Asnjë seancë dhe asnjë detyrë e planifikuar nuk i ndryshon.
+- Pezull, pa u zbatuar: tabela e provës vendimtare sipas llojit të aktivitetit, ndarja «U krye» / «Dha rezultat», riemërtimi i «Pa të dhëna» dhe propozimet e statusit te `data/levizjet.json`.
+- Parimi i pronarit: realizimi nuk varet nga numri i burimeve; kërkohet shumë kujdes, sepse çështja është shumë e ndjeshme.
