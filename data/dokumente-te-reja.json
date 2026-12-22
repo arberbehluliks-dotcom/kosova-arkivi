@@ -9,7 +9,8 @@
    "faqja": "https://kryeministri.rks-gov.net/dokumente/",
    "data": "2026-12-09",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 22.12.2026 (teksti shqip, 34 faqe). Sistemi i lejeve, monitorimit dhe raportimit për gazrat serrë; miratuar nga Qeveria me vendimin 02/17, 08.12.2026. Nuk gjendet në listën e projektligjeve 2026–2028. Për t'u kontrolluar: gjobat 10,000–30,000 € (neni 5)."
   },
   {
    "id": "qeveria",
@@ -87,7 +88,8 @@
    "faqja": "https://rahovec.rks-gov.net/plani-i-punes-i-kryetarit-2026-5/",
    "data": "2026-12-18",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 22.12.2026. Titulli thotë 2026, por përmbajtja është kryesisht plani për 2027. Tri lëvizje te data/levizjet.json. Për t'u kontrolluar: 4,799,633.54 € obligime nga përmbarimet dhe kontratat kolektive («Sfidat kryesore»)."
   },
   {
    "id": "k-drenas",
@@ -97,7 +99,8 @@
    "faqja": "https://gllogoc.rks-gov.net/memorandumi-shpjegues-per-planifikimin-e-buxhetit-per-vitin-2027-dhe-projeksionet-2028-2029-word/",
    "data": "2026-12-21",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 22.12.2026. Dëgjimet buxhetore të 28.8.2026; pa projekte konkrete. Për t'u kontrolluar: totali 2027 është 24,620,842 €, por grantet dhe të hyrat vetanake të tabelës japin 24,390,842 € (dallim 230,000 €)."
   },
   {
    "id": "k-prizren",
@@ -117,7 +120,8 @@
    "faqja": "https://gllogoc.rks-gov.net/draft-korniza-afatmesme-buxhetore-2027-2029-word/",
    "data": "2026-12-16",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 22.12.2026 (teksti; tabelat 5–7 dhe lista e projekteve kapitale nuk janë në tekst). Për t'u kontrolluar: buxheti 2027 24,390,842 €, investimet kapitale rreth 27%."
   },
   {
    "id": "k-prizren",
