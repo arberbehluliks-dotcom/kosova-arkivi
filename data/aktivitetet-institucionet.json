@@ -129,6 +129,33 @@
    "data": "2026-12-22"
   },
   {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Formalization of the MPMS Review Process  Formalization of the MPMS Review Process On February 12, 2026, the Minister of the Ministry of Local Government Administration (MLGA)...",
+   "url": "https://mapl.rks-gov.net/en/news/formalization-of-the-mpms-review-process/",
+   "data": "2026-12-22"
+  },
+  {
+   "id": "k-istog",
+   "emri": "Komuna e Istog",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Wi-Fi falas në Parkun e Qytetit në Istog  Komuna e Istogut njofton qytetarët se është realizuar dhe është vënë në funksion shërbimi i internetit Wi-Fi falas në Parkun...",
+   "url": "https://istog.rks-gov.net/news/wi-fi-falas-ne-parkun-e-qytetit-ne-istog/",
+   "data": "2026-12-22"
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "emri": "Komuna e Mitrovicë e Jugut",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kryetari Faton Peci shpalos punën e ekzekutivit për vitin 2026  Në sallën e mbledhjeve të Kuvendit Komunal, kryetari i Komunës së Mitrovicës, Faton Peci, në prani të drejtorëve komunalë, ka...",
+   "url": "https://mitroviceejugut.rks-gov.net/news/kryetari-faton-peci-shpalos-punen-e-ekzekutivit-per-vitin-2026/",
+   "data": "2026-12-22"
+  },
+  {
    "id": "k-malisheve",
    "emri": "Komuna e Malishevë",
    "lloji": "komune",

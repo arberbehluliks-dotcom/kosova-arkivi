@@ -984,7 +984,7 @@
   }
  ],
  "pa_sitemap": {
-  "mbpzhr": "sitemap: 500",
+  "mbpzhr": "sitemap: TimeoutError",
   "msh": "sitemap: 404",
   "mfpt": "sitemap: bosh",
   "mpb": "sitemap: 404",
@@ -992,14 +992,25 @@
   "mmphi": "sitemap: 404",
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
-  "mpjd": "sitemap: 415",
   "mkrs": "sitemap: bosh",
-  "k-ferizaj": "sitemap: 404",
+  "k-dragash": "sitemap: TimeoutError",
+  "k-ferizaj": "sitemap: TimeoutError",
+  "k-gjakove": "sitemap: TimeoutError",
+  "k-gjilan": "sitemap: TimeoutError",
   "k-haniielezit": "sitemap: URLError",
-  "k-malisheve": "sitemap: URLError",
+  "k-kacanik": "sitemap: TimeoutError",
+  "k-kamenice": "sitemap: URLError",
+  "k-kllokot": "sitemap: TimeoutError",
+  "k-malisheve": "sitemap: TimeoutError",
   "k-mamushe": "sitemap: TimeoutError",
+  "k-partesh": "sitemap: TimeoutError",
   "k-prizren": "sitemap: TimeoutError",
-  "k-rahovec": "sitemap: TimeoutError"
+  "k-ranillug": "sitemap: TimeoutError",
+  "k-rahovec": "sitemap: TimeoutError",
+  "k-shterpce": "sitemap: TimeoutError",
+  "k-shtime": "sitemap: TimeoutError",
+  "k-suhareke": "sitemap: TimeoutError",
+  "k-viti": "sitemap: TimeoutError"
  },
  "kontrolluar": "2026-12-22"
 }
