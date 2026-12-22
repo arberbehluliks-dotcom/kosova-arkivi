@@ -265,5 +265,42 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Sa buxhet ka komuna e Pejës?",
+  "ka": [
+   "€42,0 mln"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa para ka Skenderaj në buxhet?",
+  "ka": [
+   "€20,2 mln"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Buxheti i Drenasit",
+  "ka": [
+   "€23,7 mln"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa para ka secila komunë në buxhetin e shtetit?",
+  "ka": [
+   "€867,6 milionë"
+  ],
+  "nuk": [
+   "undefined"
+  ]
  }
 ]

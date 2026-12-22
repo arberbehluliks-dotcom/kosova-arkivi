@@ -41,7 +41,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ## Presin vendimin e pronarit
 
-- **PBB për frymë te zotimi «mbi €10,000» (22.12):** ASK e rishikoi PBB-në (2024: €10.35 → €12.65 mld; 2025: €13.64 mld). Me popullsinë e ASK-së (1,582,322) kjo jep rreth €8,620 për 2025 (llogaritje jona), pra rreth 86% e synimit dhe jo 65%. Kartat e zotimit NUK u prekën (vendimi i 22.12 për vlerësimet).
+- **PBB për frymë te zotimi «mbi €10,000» (22.12):** ASK e rishikoi PBB-në (2024: €10.35 → €12.65 mld; 2025: €13.64 mld). Me popullsinë e ASK-së (1,582,322) kjo jep rreth €8,620 për 2025 (llogaritje jona), pra rreth 86% e synimit dhe jo 65%. Kartat e zotimit NUK u prekën. **Pronari (22.12, 08:54): «Njëherë mos ndrysho asgjë»: mbetet €6,459 / 65%, pa shënim, deri me urdhër.** Kujdes: ASK llogariti €6,459 me 1,602,515 banorë; me këtë numër 2025 del €8,514 (85%).
 
 - Data e re e lansimit publik.
 - Adresa e emailit për kontakt dhe korrigjime (e detyrueshme për App Store dhe Google Play; `kontrollo_dyqanet.py` e paralajmëron).
@@ -282,3 +282,10 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - U rregullua: titulli «Inflacioni, tetor» rrinte i ngrirë edhe kur shifra ishte e nëntorit.
 - Roja: një dështim i vetëm leximi nuk është më alarm (vetëm nga dita e dytë).
 - Mbetet: Anketa e Fuqisë Punëtore (ASK e ka paralajmëruar për 23.12); tabelat pxt-afp-* lexohen çdo ditë, por ende pa lidhje me seritë punesimi-*. Tabelat vjetore të BPV-së (gdp09–gdp14) janë ende të tetorit 2025.
+
+### 22.12.2026 (44) — sa para ka secila komunë (kërkesë e pronarit)
+- Ligji 10/L-001 (Buxheti 2026, 728 f.) dhe rishikimi 11/L-013 u morën nga Gazeta Zyrtare (`motor/arkivo_gzk.py`, aktet te `data/gzk-aktet.json`; ekzekutohet me arkivo.yml). Kuvendi refuzon robotët (403): nuk anashkalohet.
+- `data/komunat-buxheti-2026.json` (blloku KBX): 38 komuna, Tabela 4.1: kategoritë, burimet, 9 sektorë, punonjësit, banorët; mbyllet me ligjin (test). Klauzola e investimeve: Prishtinë 1,953,100; Prizren 1,400,000. Rishikimi i nëntorit nuk i ndryshon komunat.
+- Shpenzimi 2026 i lexuar për 12 komuna (raportet e tyre). Gjakovë: gabim shtypi në raport (6,644,662 → 6,544,662, sipas totalit dhe 57.99%). Prishtina jep vetëm muajin, nuk u përdor. Mungojnë 26 komuna.
+- Kapitalet 2025: +Kamenicë, +Fushë Kosovë, +Gjilan (vetëm shpenzimi).
+- Mbetet: Ligji 11/L-028 (Buxheti 2027, miratuar 17.12.2026): kur të dalë në Gazetën Zyrtare, shto ActID te `data/gzk-aktet.json`, nxirr Tabelën 4.1 dhe shto krahasimin 2026→2027.

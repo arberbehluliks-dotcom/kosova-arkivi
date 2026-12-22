@@ -57,6 +57,30 @@
    "pct_raportuar": null,
    "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/02/RAPORT-I-SHPENZIMEVE-202320242025.pdf",
    "shenim": "Raporti jep vetëm shpenzimin; buxheti final për kapitalet nuk është i dukshëm, prandaj nuk llogaritet përqindja"
+  },
+  "Kamenicë": {
+   "buxheti_final": 2963032.92,
+   "shpenzuar": 2668033.33,
+   "pct": 90.0,
+   "pct_raportuar": 90.04,
+   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/04/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip.docx",
+   "shenim": ""
+  },
+  "Fushë Kosovë": {
+   "buxheti_final": 8798722.8,
+   "shpenzuar": 6706365.61,
+   "pct": 76.2,
+   "pct_raportuar": null,
+   "burimi": "https://fushekosove.rks-gov.net/wp-content/uploads/2026/05/Informata-Financiare-Janar-Dhjetor-2025-1_11zon.pdf",
+   "shenim": "Kundrejt mjeteve të alokuara raporti jep 83.96%"
+  },
+  "Gjilan": {
+   "buxheti_final": null,
+   "shpenzuar": 7178819.15,
+   "pct": null,
+   "pct_raportuar": null,
+   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026.xlsx",
+   "shenim": "Raporti mujor jep vetëm shpenzimin, jo buxhetin e investimeve"
   }
  }
 }

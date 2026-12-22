@@ -33,6 +33,8 @@ SPEC = [  # (shenja, skedari, forma)
     ("SKT", R / "data" / "skzh-treguesit-2030.json", "json", "SKT"),
     ("CHG", R / "data" / "changes.json", "json", "CHG"),
     ("D", R / "data" / "observations.json", "shifrat", "D"),
+    ("KBX", R / "data" / "komunat-buxheti-2026.json", "json", "KBX"),
+    ("KAP", R / "data" / "komunat-kapitale-2025.json", "kap", "MAPKAP"),
 ]
 
 def ngarko_qellimet(dosja):
@@ -86,6 +88,8 @@ def main():
         m = blloku(s, shenja)
         if not m:
             print("MUNGON shenja", shenja); sys.exit(2)
+        if forma == "kap":
+            data = {k: {"b": v["buxheti_final"], "s": v["shpenzuar"], "p": v["pct_raportuar"] or v["pct"], "u": v["burimi"], "n": v["shenim"]} for k, v in data["rreshtat"].items()}
         if forma == "shifrat":
             data = shifrat_e_faqes.ndreq(json.loads(m.group(1)[len("var D = "):-1]), data, json.loads((R / "data" / "series.json").read_text(encoding="utf-8")))
         new = ser(data, forma, name)

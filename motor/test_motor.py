@@ -202,6 +202,16 @@ def test_shifrat_e_faqes_ndjekin_muajin():
     t = f.ndreq(D, [o("2025-11", 5.3), o("2026-10", 7.1), o("2026-11", 5.9)], [{"id": "cpi", "t": "I", "unit": "%"}])["tiles"][0]
     assert (t["title"], t["v"], t["prev"]["p"]) == ("Inflacioni, nëntor", 5.9, "2025-11"), t
 
+def test_buxheti_i_komunave_mbyllet():
+    """Shumat e Tabelës 4.1 të Ligjit 10/L-001: çdo komunë mbyllet sipas kategorive, burimeve dhe sektorëve; gjithsej = ligji (pa bilancin 181,295 €)."""
+    import json, pathlib
+    d = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data" / "komunat-buxheti-2026.json").read_text(encoding="utf-8")); K = d["komunat"]
+    assert len(K) == 38
+    for n, b in K.items():
+        assert abs(sum(b["k"]) - b["t"]) <= 2 and abs(sum(b["s"]) - b["t"]) <= 4 and abs(b["g"] + b["v"] - b["t"]) <= 46902, n
+    assert abs(sum(b["t"] + b.get("kl", 0) for b in K.values()) + 181295 - d["gjithsej"]) <= 5
+    assert sum(b["p"] for b in K.values()) == 1602515
+
 def test_njoftimet_pa_perkthime():
     import aktivitetet as A
     L = [{"url": "https://k.net/sr/news/a/"}, {"url": "https://k.net/en/news/a/"}, {"url": "https://k.net/news/a/"}, {"url": "https://k.net/en/news/b/"}]
