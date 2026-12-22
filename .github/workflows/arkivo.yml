@@ -5,7 +5,7 @@ on:
   schedule: [{cron: "30 3 * * *"}]   # çdo ditë 03:30 UTC (pas përfundimit të arkivimit fillestar nuk bën asgjë)
   workflow_dispatch: {}
   push:
-    paths: ["data/arkivi-shtese.json", "data/gzk-aktet.json", "motor/arkivo_gzk.py", "motor/arkivo.py", "motor/arkivo_kopje.py", ".github/workflows/arkivo.yml"]
+    paths: ["data/arkivi-shtese.json", "data/gzk-aktet.json", "motor/arkivo_gzk.py", "motor/kerko_raportet.py", "motor/arkivo.py", "motor/arkivo_kopje.py", ".github/workflows/arkivo.yml"]
 permissions: {contents: write}
 concurrency: {group: arkivo, cancel-in-progress: false}
 jobs:
@@ -21,6 +21,12 @@ jobs:
       - name: Instalo pdftotext
         continue-on-error: true
         run: command -v pdftotext >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - name: Raportet financiare të komunave (të hënën, ose me ndryshim kodi)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then exit 0; fi
+          python3 motor/kerko_raportet.py
       - name: Arkivo
         continue-on-error: true
         run: python3 motor/arkivo.py --data data --arkivi arkivi/dokumentet
@@ -36,7 +42,7 @@ jobs:
         continue-on-error: true
         run: |
           git config user.name "arkivi"; git config user.email "arkivi@users.noreply.github.com"
-          git add -A arkivi/dokumentet debug
+          git add -A arkivi/dokumentet debug data
           git diff --cached --quiet && exit 0
           git commit -qm "Arkivi i dokumenteve $(date -I)"
           for i in 1 2 3 4; do
