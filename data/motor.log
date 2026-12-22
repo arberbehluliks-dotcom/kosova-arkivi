@@ -12,8 +12,9 @@ OK test_zbulimi_i_dokumenteve
 OK test_pagesa_e_ministrise_nuk_eshte_perfundim
 OK test_levizjet_lidhen_me_objektiva_qe_ekzistojne
 OK test_vendimet_e_qeverise_gjenden_nga_lista
+OK test_njoftimet_pa_perkthime
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
-burime me feed: 52 | pa feed: 2 | aktivitete: 842
-dokumente të reja: 25 | presin për nesër: 11 | që nga 2026-11-20 | pa sitemap: 11 nga 54
+burime me feed: 52 | pa feed: 2 | aktivitete: 822
+dokumente të reja: 25 | presin për nesër: 7 | që nga 2026-11-20 | pa sitemap: 11 nga 54
 lidhje unike: 724
-kontrolluar 724 | të prishura 16 | të bllokuara 27
+kontrolluar 724 | të prishura 16 | të bllokuara 26

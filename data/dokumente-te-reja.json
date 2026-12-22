@@ -773,16 +773,6 @@
    "lexuar": false
   },
   {
-   "id": "k-obiliq",
-   "institucioni": "Komuna e Obiliq",
-   "titulli": "E-TECH_Airly_Raport_Final",
-   "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/11/E-TECH_Airly_Raport_Final.pdf",
-   "faqja": "https://obiliq.rks-gov.net/e-tech_airly_raport_final/",
-   "data": "2026-11-25",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
    "id": "qeveria",
    "institucioni": "Qeveria / Kryeministria",
    "titulli": "Izveštaj o ex-post evaluaciji Zakona br. 08/L-177 o Institutu za zločine počinjene tokom rata na Kosovu",
@@ -863,16 +853,6 @@
    "lexuar": false
   },
   {
-   "id": "k-obiliq",
-   "institucioni": "Komuna e Obiliq",
-   "titulli": "PLANI I VEPRIMIT PËR TRANSPARENCË KOMUNALE 2026-2030",
-   "url": "https://obiliq.rks-gov.net/wp-content/uploads/2026/11/PLANI-I-VEPRIMIT-PER-TRANSPARENCE-KOMUNALE.pdf",
-   "faqja": "https://obiliq.rks-gov.net/plani-i-veprimit-per-transparence-komunale-2026-2030/",
-   "data": "2026-12-02",
-   "gjetur": "2026-12-22",
-   "lexuar": false
-  },
-  {
    "id": "k-kamenice",
    "institucioni": "Komuna e Kamenicë",
    "titulli": "Plan Veprimi për organizimin e zgjedhjeve në Bashkësitë Lokale",
@@ -898,6 +878,26 @@
    "titulli": "Tabela 4.1 2027-2029",
    "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Tabela-4.1-2027-2029-per-publikim.pdf",
    "faqja": "https://haniielezit.rks-gov.net/tabela-4-1-2027-2029/",
+   "data": "2026-12-04",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-haniielezit",
+   "institucioni": "Komuna e Hani i Elezit",
+   "titulli": "Tabela 4.3 2027-2029",
+   "url": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Tabela-4.3-2027-2029-per-publikim.pdf",
+   "faqja": "https://haniielezit.rks-gov.net/tabela-4-3-2027-2029/",
+   "data": "2026-12-04",
+   "gjetur": "2026-12-22",
+   "lexuar": false
+  },
+  {
+   "id": "k-podujeve",
+   "institucioni": "Komuna e Podujevë",
+   "titulli": "ODLUKUO USVAJANJU PROJEKTA BUDŽETA OPŠTINE PODUJEVO ZA 2027. GODINU IBUDŽETSKIH PROJEKCIJA 2028-2029",
+   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/12/2.Odlluka-2.pdf",
+   "faqja": "https://podujeve.rks-gov.net/sr/odlukuo-usvajanju-projekta-budzeta-opstine-podujevo-za-2027-godinu-ibudzetskih-projekcija-2028-2029/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
    "lexuar": false

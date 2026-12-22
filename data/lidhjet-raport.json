@@ -50,7 +50,7 @@
   },
   {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
-   "kodi": 404,
+   "kodi": "URLError",
    "ku": [
     "data/burimet.json",
     "data/lidhjet-verifikuara.json",
