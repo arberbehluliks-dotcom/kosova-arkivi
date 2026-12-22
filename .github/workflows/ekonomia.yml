@@ -1,0 +1,38 @@
+name: Të dhënat ekonomike
+# ASK, BQK dhe lista e vendimeve të Qeverisë: shifrat e reja shtohen vetë; ndryshimet e mëdha presin te data/pending.json.
+on:
+  schedule: [{cron: "20 4 * * *"}]
+  workflow_dispatch: {}
+  push:
+    paths: ["motor/motor.py", "motor/burimet.json", "motor/rezerva.py", ".github/workflows/ekonomia.yml"]
+permissions: {contents: write}
+concurrency: {group: ekonomia, cancel-in-progress: false}
+jobs:
+  motor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests==2.34.2 pdfplumber==0.11.10
+      - name: Prova pa rrjet
+        run: cd motor && python test_motor.py 2>&1 | tee ../data/motor.log
+      - name: Motori
+        continue-on-error: true
+        run: cd motor && python motor.py --arkivi ../data --dalja ../data/ndryshime.json --apliko 2>&1 | tee -a ../data/motor.log
+      - name: Ruaj rezultatin
+        run: |
+          git config user.name "motori"; git config user.email "motori@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Të dhënat ekonomike $(date -I)"
+          # Skedarët e prodhuar nga motori (p.sh. motor.log) mund të përplasen me ndryshime të njëkohshme: në konflikt fiton rezultati i ri i motorit; riprovo deri 4 herë.
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            if git rebase -q -X theirs "origin/$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "Ruajtja dështoi pas 4 provash; rezultati do të rigjenerohet në ekzekutimin tjetër." >&2
+          exit 0

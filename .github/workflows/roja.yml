@@ -5,7 +5,7 @@ name: Roja e platformës
 on:
   schedule: [{cron: "47 6 * * *"}]
   workflow_run:
-    workflows: ["Përditëso të dhënat", "Arkivo dokumentet", "Kontrolli javor i faqes live"]
+    workflows: ["Përditëso të dhënat", "Të dhënat ekonomike", "Arkivo dokumentet", "Kontrolli javor i faqes live"]
     types: [completed]
   workflow_dispatch: {}
 permissions: {contents: read, actions: read, issues: write}

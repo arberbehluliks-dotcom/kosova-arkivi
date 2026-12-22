@@ -4,7 +4,7 @@ Motori i mbledhjes: burimet -> leximi -> nxjerrja -> krahasimi -> version i ri.
 Përdorim:  python3 motor.py --arkivi ../data --dalja ndryshime.json
 Kërkon rrjet të hapur dhe, për PDF, pdfplumber (pip install pdfplumber requests).
 Nuk shkruan asgjë në arkiv vetë: prodhon propozime që shqyrtohen para publikimit."""
-import argparse, os, io, json, re, datetime, hashlib, sys
+import argparse, os, io, json, re, datetime, hashlib, sys, time
 import requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rezerva import merr_me_rezerve
@@ -49,16 +49,22 @@ def zbulo(b, sot, head=None):
         except Exception: pass
     return gjetur
 
-def px_katalog(baza, rruga="", thellesia=3, kufiri=[300]):
-    """Kalon pemën e PxWeb (API zyrtare e ASK) dhe kthen tabelat: [{rruga, id, titulli}]."""
-    if kufiri[0] <= 0: return []
+def px_katalog(baza, rruga="", thellesia=3, kufiri=None, vetem=None):
+    """Kalon pemën e PxWeb (API zyrtare e ASK) dhe kthen tabelat: [{rruga, id, titulli}].
+    `vetem`: shprehje për dosjet e nivelit të parë. Dosjet që nuk u hapën (thellësia ose kufiri) kthehen me "dosje": true, që mungesa të shihet."""
+    kufiri = kufiri if kufiri is not None else [300]
+    if kufiri[0] <= 0: return [{"rruga": rruga, "id": rruga.split("/")[-1], "titulli": "(kufiri i kërkesave)", "dosje": True}]
     kufiri[0] -= 1
+    if vetem: time.sleep(0.4)
     r = requests.get(baza + rruga, timeout=60, headers={"User-Agent": "MonitoriPlanit/1.0"}); r.raise_for_status()
     out = []
     for n in r.json():
         p = (rruga + "/" if rruga else "") + n["id"]
         if n["type"] == "t": out.append({"rruga": p, "id": n["id"], "titulli": n["text"], "perditesuar": n.get("updated")})
-        elif n["type"] == "l" and thellesia > 1: out += px_katalog(baza, p, thellesia - 1, kufiri)
+        elif n["type"] == "l":
+            if vetem and not rruga and not re.search(vetem, n["id"] + " " + n["text"], re.I): continue
+            if thellesia > 1: out += px_katalog(baza, p, thellesia - 1, kufiri, vetem)
+            else: out.append({"rruga": p, "id": n["id"], "titulli": n["text"], "dosje": True})
     return out
 
 def px_tabela(url, n_periudha=12):
@@ -135,7 +141,7 @@ def main():
             continue
         if b.get("lloji") == "px":
             try:
-                kat = px_katalog(b["url"]); os.makedirs("../debug", exist_ok=True)
+                kat = px_katalog(b["url"], thellesia=b.get("thellesia", 3), vetem=b.get("vetem")); os.makedirs("../debug", exist_ok=True)
                 json.dump(kat, open(f"../debug/{b['id']}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             except Exception as e: gabime.append({"burimi": b["id"], "gabim": str(e)})
             continue

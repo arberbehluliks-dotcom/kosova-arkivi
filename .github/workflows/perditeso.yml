@@ -3,7 +3,7 @@ on:
   schedule: [{cron: "0 5 * * *"}]   # çdo ditë në 05:00 UTC (lidhjet vetëm të hënën)
   workflow_dispatch: {}
   push:
-    paths: ["motor/**", ".github/workflows/**"]
+    paths: ["motor/aktivitetet.py", "motor/zbulo_dokumente.py", "motor/kontrollo_lidhjet.py", "data/burime-aktivitetet.json", ".github/workflows/perditeso.yml"]
 permissions: {contents: write}
 concurrency: {group: motor, cancel-in-progress: false}
 jobs:
@@ -15,27 +15,24 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install requests==2.34.2 pdfplumber==0.11.10
       - name: Prova pa rrjet
-        run: cd motor && python test_motor.py 2>&1 | tee ../data/motor.log
-      - name: Motori
-        continue-on-error: true
-        run: cd motor && python motor.py --arkivi ../data --dalja ../data/ndryshime.json --apliko 2>&1 | tee -a ../data/motor.log
+        run: cd motor && python test_motor.py 2>&1 | tee ../data/institucionet.log
       - name: Shfletuesi për faqet me JavaScript (Ministria e Financave)
         timeout-minutes: 6
         continue-on-error: true
         run: pip install -q playwright==1.63.0 && python -m playwright install --with-deps chromium
       - name: Aktivitetet e institucioneve (faqet zyrtare)
         continue-on-error: true
-        run: python3 motor/aktivitetet.py 2>&1 | tee -a data/motor.log
+        run: python3 motor/aktivitetet.py 2>&1 | tee -a data/institucionet.log
       - name: Dokumentet e reja (sitemap-et zyrtare)
         id: zbulo
         timeout-minutes: 20
         continue-on-error: true
-        run: python3 motor/zbulo_dokumente.py 2>&1 | tee -a data/motor.log
+        run: python3 motor/zbulo_dokumente.py 2>&1 | tee -a data/institucionet.log
       - name: Kontrolli i lidhjeve të burimeve
         continue-on-error: true
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then echo "lidhjet: kontrollohen të hënën" | tee -a data/motor.log; exit 0; fi
-          python3 motor/kontrollo_lidhjet.py 2>&1 | tee -a data/motor.log
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ "$(date -u +%u)" != "1" ]; then echo "lidhjet: kontrollohen të hënën" | tee -a data/institucionet.log; exit 0; fi
+          python3 motor/kontrollo_lidhjet.py 2>&1 | tee -a data/institucionet.log
       - name: Ruaj rezultatin
         run: |
           git config user.name "motori"; git config user.email "motori@users.noreply.github.com"

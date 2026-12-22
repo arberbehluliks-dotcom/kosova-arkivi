@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: ["site/**", "data/**", "index.html", "robots.txt", "sitemap.xml", "LICENSE", ".github/scripts/publiko.mjs", ".github/workflows/publiko.yml"]
   workflow_run:
-    workflows: ["Përditëso të dhënat"]
+    workflows: ["Përditëso të dhënat", "Të dhënat ekonomike"]
     types: [completed]
   workflow_dispatch: {}
 permissions: {contents: read, pages: write, id-token: write}

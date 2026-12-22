@@ -10,7 +10,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 # Sa ditë pa ekzekutim pranohen për workflow-t me orar (emri në GitHub -> ditë).
-AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 2,
+AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 2, "Të dhënat ekonomike": 2,
          "Kontrolli javor i faqes live": 8, "Kopja rezervë jashtë GitHub-it": 8}
 # Gabime rrjeti (jo HTTP): serverët e GitHub nuk arrijnë faqen — zakonisht bllokim gjeografik, jo lidhje e prishur.
 RRJETI = {"URLError", "TimeoutError", "pa pergjigje", "ConnectionResetError", "RemoteDisconnected"}
@@ -47,6 +47,8 @@ def main():
     # 2. Motori: gabimet që continue-on-error i fsheh.
     log = (R / "data" / "motor.log").read_text(encoding="utf-8", errors="ignore") if (R / "data" / "motor.log").exists() else ""
     if "Traceback" in log: probleme.append("Motori ka një gabim programi (Traceback) te `data/motor.log`")
+    il = R / "data" / "institucionet.log"
+    if il.exists() and "Traceback" in il.read_text(encoding="utf-8", errors="ignore"): probleme.append("Leximi i institucioneve ka një gabim programi (Traceback) te `data/institucionet.log`")
     nd = lexo("data/ndryshime.json") or {}
     g = nd.get("gabime", [])
     if g:
@@ -113,8 +115,11 @@ def main():
     emri = lambda i: bur.get(i, {}).get("emri", i)
     pal = [i for i in ar.get("pa_feed", []) if i in bur]
     njohur = [i for i in pal if "rikonstruktim" in bur[i].get("statusi", "")]
-    mins = [i for i in pal if bur[i]["lloji"] != "komune" and i not in njohur]
-    kom = [i for i in pal if bur[i]["lloji"] == "komune"]
+    dje = (tani - timedelta(days=1)).date().isoformat()
+    sot_vetem = [i for i in pal if (ar.get("deshtime") or {}).get(i, "") > dje and i not in njohur]
+    mins = [i for i in pal if bur[i]["lloji"] != "komune" and i not in njohur and i not in sot_vetem]
+    if sot_vetem: info.append("Nuk u lexuan sot (provohen sërish nesër): " + ", ".join(emri(i) for i in sot_vetem))
+    kom = [i for i in pal if bur[i]["lloji"] == "komune" and i not in sot_vetem]
     if mins: probleme.append("Njoftimet nuk lexohen nga: " + ", ".join(emri(i) for i in mins))
     if njohur: info.append("Faqja zyrtare në rikonstruktim (provohet çdo ditë): " + ", ".join(emri(i) for i in njohur))
     if kom: info.append("Komuna pa njoftime të lexueshme: " + ", ".join(emri(i) for i in kom))

@@ -158,6 +158,16 @@
   "nxjerrjet": []
  },
  {
+  "id": "ask-katalog-thelle",
+  "emri": "ASK, llogaritë kombëtare dhe tregu i punës (PxWeb)",
+  "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/",
+  "lloji": "px",
+  "frekuenca": "ditore",
+  "thellesia": 6,
+  "vetem": "national|llogari|labou?r|pun[eë]s|govern|financ|qeveri",
+  "nxjerrjet": []
+ },
+ {
   "id": "pxt-qarkullimi",
   "emri": "ASK, Qarkullimi i mallrave në tregtinë e jashtme (PxWeb)",
   "url": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/External%20trade/Monthly%20indicators/08_qarkullimi.px",

@@ -245,10 +245,14 @@ def main(merr_fn=merr, hyrja=None, dalja=None):
     nga = {b["id"]: b for b in bur}
     raport = {"data": datetime.now(timezone.utc).date().isoformat(), "ok": [], "pa_feed": []}
     raport["pse"] = {}
+    try: para = json.loads((Path(dalja) / "aktivitetet-raport.json").read_text(encoding="utf-8"))
+    except Exception: para = {}
+    pd = para.get("deshtime", {})   # {id: data e dështimit të parë radhazi}: një dështim i vetëm rrjeti nuk është problem
+    raport["deshtime"] = {}
     raport["i_fundit"] = {}   # data e njoftimit më të ri që ka vetë faqja: zbulon burime që «punojnë» por heshtin
     for id_, items, rruga in res:
         if items is None:
-            raport["pa_feed"].append(id_); raport["pse"][id_] = rruga; continue
+            raport["pa_feed"].append(id_); raport["deshtime"][id_] = pd.get(id_, raport["data"]); raport["pse"][id_] = rruga; continue
         raport["ok"].append(id_)
         datat = [d for _, _, d in items if d]
         if datat: raport["i_fundit"][id_] = max(datat).date().isoformat()
