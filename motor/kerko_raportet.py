@@ -24,7 +24,7 @@ def lidhjet(h, baza):
         yield urljoin(baza, html.unescape(m.group(1)).split("?")[0].split("#")[0]), html.unescape(re.sub(r"<[^>]+>|\s+", " ", m.group(2))).strip()
 
 def komuna(b):
-    baza = b["url"].rstrip("/") + "/"; dok, post, gab = {}, {}, []
+    baza = b["baza"].rstrip("/") + "/"; dok, post, gab = {}, {}, []
     for q in PYETJET:
         try: h = merr(f"{baza}?s={quote(q)}")
         except Exception as e: gab.append(str(e)[:120]); continue
