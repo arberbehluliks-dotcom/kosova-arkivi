@@ -3430,5 +3430,14 @@
   }
  ],
  "dokumente_te_reja": [],
- "gabime": []
+ "gabime": [
+  {
+   "burimi": "kuvendi-ligjet",
+   "gabim": "403 Client Error: Forbidden for url: https://www.kuvendikosoves.org/shq/projektligjet-dhe-ligjet/"
+  },
+  {
+   "burimi": "kuvendi-ligjet-2",
+   "gabim": "403 Client Error: Forbidden for url: https://www.assembly-kosova.org/shq/projektligjet-dhe-ligjet/"
+  }
+ ]
 }
