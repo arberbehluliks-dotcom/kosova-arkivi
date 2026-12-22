@@ -1,0 +1,548 @@
+[
+{
+"rruga": "National and government accounts/National accounts/Quarterly national accounts/BPV_CurrentT02_AL.px",
+"id": "BPV_CurrentT02_AL.px",
+"titulli": "Bruto produkti vendor sipas aktiviteteve ekonomike me çmime aktuale, në baza tremujore, 2010TM1-2026TM3",
+"perditesuar": "2026-12-21T14:11:37"
+},
+{
+"rruga": "National and government accounts/National accounts/Quarterly national accounts/BPV_CurrentT05_AL.px",
+"id": "BPV_CurrentT05_AL.px",
+"titulli": "BPV tremujore sipas metodës së shpenzimeve me çmime aktuale, 2010TM1-2026TM3",
+"perditesuar": "2026-12-21T14:16:24"
+},
+{
+"rruga": "National and government accounts/National accounts/Quarterly national accounts/BPV_PYPT03_AL.px",
+"id": "BPV_PYPT03_AL.px",
+"titulli": "Bruto produkti vendor sipas aktiviteteve ekonomike me çmime të vitit paraprak, në baza tremujore, 2011TM1-2026TM3",
+"perditesuar": "2026-12-21T14:15:23"
+},
+{
+"rruga": "National and government accounts/National accounts/Quarterly national accounts/BPV_PYPT06_AL.px",
+"id": "BPV_PYPT06_AL.px",
+"titulli": "Bruto produkti vendor sipas metodës së shpenzimeve, me çmime të vitit paraprak",
+"perditesuar": "2026-12-21T14:21:04"
+},
+{
+"rruga": "National and government accounts/National accounts/Quarterly national accounts/gdp09_1.px",
+"id": "gdp09_1.px",
+"titulli": "Rritja reale e BPV-së, 2021/TM1 - 2026/TM1",
+"perditesuar": "2026-12-18T13:44:26"
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts/gdp09.px",
+"id": "gdp09.px",
+"titulli": "Bruto produkti vendor sipas aktiviteteve ekonomike me çmime aktuale, 2008 - 2024",
+"perditesuar": "2025-10-07T14:48:44"
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts/gdp10.px",
+"id": "gdp10.px",
+"titulli": "Struktura e Bruto produkti vendor sipas aktiviteteve ekonomike, 2008 - 2024",
+"perditesuar": "2025-10-07T14:48:56"
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts/gdp11.px",
+"id": "gdp11.px",
+"titulli": "Bruto produkti vendor sipas aktiviteteve ekonomike me çmime konstante, 2008 - 2024",
+"perditesuar": "2025-10-07T14:49:14"
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts/gdp12.px",
+"id": "gdp12.px",
+"titulli": "Bruto Produkti Vendor sipas qasjes së shpenzimeve me çmime konstante, 2008 - 2024",
+"perditesuar": "2025-10-07T14:49:30"
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts/gdp13.px",
+"id": "gdp13.px",
+"titulli": "Bruto Produkti Vendor sipas qasjes së shpenzimeve me çmime aktuale, 2008 - 2024",
+"perditesuar": "2025-10-07T14:49:44"
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts/gdp14.px",
+"id": "gdp14.px",
+"titulli": "Struktura e bruto produktit sipas qasjes së shpenzimeve, 2008 - 2024",
+"perditesuar": "2025-10-07T14:49:57"
+},
+{
+"rruga": "National and government accounts/Government accounts/Quarterly government accounts/kga01.px",
+"id": "kga01.px",
+"titulli": "Struktura e të hyrave të Qeverisë së Përgjithshme në baza tremujore,bazuar ne  ESA2010, në milion Euro, 2016TM4 - 2026TM3",
+"perditesuar": "2026-12-07T10:35:42"
+},
+{
+"rruga": "National and government accounts/Government accounts/Quarterly government accounts/kga02.px",
+"id": "kga02.px",
+"titulli": "Shpenzimet Qeveria e Përgjithshme ne baza tremujore, bazuar ne  ESA2010, në milion Euro, 2016TM4 - 2026TM3",
+"perditesuar": "2026-12-07T10:38:18"
+},
+{
+"rruga": "National and government accounts/Government accounts/Quarterly government accounts/kga03.px",
+"id": "kga03.px",
+"titulli": "Shpenzimet Qeveritare ne baza tremujore, ne baze te COFOG, në milion Euro, 2016TM4  - 2026TM3",
+"perditesuar": "2026-12-07T10:39:46"
+},
+{
+"rruga": "National and government accounts/Government accounts/Annual government accounts/gdp01.px",
+"id": "gdp01.px",
+"titulli": "Struktura e të Hyrave të Qeverisë së Përgjithshme bazuar ne  ESA2010, 2015 - 2025",
+"perditesuar": "2026-05-05T11:13:47"
+},
+{
+"rruga": "National and government accounts/Government accounts/Annual government accounts/gdp02.px",
+"id": "gdp02.px",
+"titulli": "Shpenzimet Qeveria e Përgjithshme bazuar ne  ESA2010, 2015 - 2025",
+"perditesuar": "2026-05-05T11:14:03"
+},
+{
+"rruga": "National and government accounts/Government accounts/Annual government accounts/gdp03.px",
+"id": "gdp03.px",
+"titulli": "Shpenzimet Qeveritare ne baze te COFOG, 2015 - 2025",
+"perditesuar": "2026-05-05T11:14:13"
+},
+{
+"rruga": "National and government accounts/Government accounts/Annual government accounts/gdp04.px",
+"id": "gdp04.px",
+"titulli": "Treguesit kryesor pensional të Kosovës, 2004 - 2025",
+"perditesuar": "2026-05-05T11:14:29"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab1.px",
+"id": "tab1.px",
+"titulli": "Popullsia sipas gjinisë dhe grup-moshës, 2016TM1 - 2024TM4",
+"perditesuar": "2025-05-27T15:09:45"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab10.px",
+"id": "tab10.px",
+"titulli": "Punësimi i paqëndrueshëm sipas nivelit të arsimimit dhe gjinisë, grup mosha 15-64 në përqindje (%), 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:04:00"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab11.px",
+"id": "tab11.px",
+"titulli": "Punësimi sipas aktiviteteve dhe gjinisë (në mijëra), mosha 15 e më shumë, 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:04:09"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab12.px",
+"id": "tab12.px",
+"titulli": "Pjesëmarrja e punësimit sipas aktiviteteve dhe gjinisë në përqindje (%), mosha 15 e më shumë, 2016 - TM1  - 2024 - TM4",
+"perditesuar": "2025-05-27T15:04:13"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab13.px",
+"id": "tab13.px",
+"titulli": "Punësimi sipas profesioneve dhe gjinisë, mosha 15 e më shumë, 2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:04:17"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab14.px",
+"id": "tab14.px",
+"titulli": "Arsyeja e të punuarit orar të pjesshëm sipas gjinisë në përqindje (%), grupmosha 15-64,  2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:04:21"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab15.px",
+"id": "tab15.px",
+"titulli": "Punësimi sipas orëve të punës në javë sipas gjinisë, grup mosha 15-64, 2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:04:25"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab16.px",
+"id": "tab16.px",
+"titulli": "Numri mesatar i orëve të punës në javë sipas llojit të punëdhënësit dhe gjinisë, 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:04:43"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab17.px",
+"id": "tab17.px",
+"titulli": "Modelet e punësimit sipas gjinisë në përqindje (%), grup mosha 15-64,tab a, 2012 - TM1  - 2024 - TM4",
+"perditesuar": "2025-05-27T15:05:24"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab18.px",
+"id": "tab18.px",
+"titulli": "Modelet e punësimit sipas gjinisë në përqindje (%), grup mosha 15-64, tab b, 2012 - TM1  - 2024 - TM4",
+"perditesuar": "2025-05-27T15:05:48"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab19.px",
+"id": "tab19.px",
+"titulli": "Paga mujore neto sipas niveleve për punonjësit sipas gjinisë, grup mosha 15-64 (%), 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:05:56"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab2.px",
+"id": "tab2.px",
+"titulli": "Indikatorët kryesorë të tregut të punës në mijra, 2016/TM1  - 2024/TM4",
+"perditesuar": "2025-05-27T15:09:17"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab20.px",
+"id": "tab20.px",
+"titulli": "Papunësia dhe shkalla e papunësisë sipas gjinisë, grup mosha 15-64, 2016/TM1 - 2024/TM4",
+"perditesuar": "2026-12-08T09:37:53"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab21.px",
+"id": "tab21.px",
+"titulli": "Papunësia dhe shkalla e papunësisë sipas gjinisë dhe grup-moshës, 2016/TM1 - 2024/TM4",
+"perditesuar": "2025-05-27T15:06:28"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab22.px",
+"id": "tab22.px",
+"titulli": "Papunësia dhe shkalla e papunësisë sipas nivelit arsimor dhe gjinisë, grup mosha 15-64, 2016 - TM1 - 2024 - TM4",
+"perditesuar": "2025-05-27T15:06:53"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab23.px",
+"id": "tab23.px",
+"titulli": "Pjesëmarrja e të rinjve të papunë në papunësinë e përgjithshme dhe pjesëmarrja e papunësisë tek të rinjtë sipas gjinisë, grup mosha 15 - 64, 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:07:01"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab24.px",
+"id": "tab24.px",
+"titulli": "Shkalla e papunësisë së të rinjëve në raport me të rriturit, sipas gjinisë, 2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:07:09"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab25.px",
+"id": "tab25.px",
+"titulli": "Kohëzgjatja e papunësisë për më shumë se një vit në papunësinë e përgjithshme sipas gjinisë dhe grup moshës në përqindje  (%), 2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:07:16"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab26.px",
+"id": "tab26.px",
+"titulli": "Fuqia punëtore dhe shkalla e pjesëmarrjes në fuqinë punëtore sipas gjinisë dhe grup moshës, 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:07:28"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab27.px",
+"id": "tab27.px",
+"titulli": "Popullsia ekonomikisht jo aktive dhe shkalla e popullsisë ekonomikisht jo aktive si pjesë e popullsisë në moshë pune sipas gjinisë, grupmosha 15 - 64, 2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:07:40"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab28.px",
+"id": "tab28.px",
+"titulli": "Të rinj që nuk janë të punësuar, nuk ndjekin shkollimin ose trajnime (NEET) sipas gjinisë, grupmosha 15 - 24, 2016 - TM1 - 2024 - TM4",
+"perditesuar": "2025-05-27T15:07:53"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab29.px",
+"id": "tab29.px",
+"titulli": "Shkallët e varësisë demografike, 2016 - TM1  - 2024 - TM4",
+"perditesuar": "2025-05-27T15:08:01"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab3.px",
+"id": "tab3.px",
+"titulli": "Indikatorët kryesorë të tregut të punës (%), 2016/TM1  - 2024/TM4",
+"perditesuar": "2025-05-27T15:10:47"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab30.px",
+"id": "tab30.px",
+"titulli": "Shkallët e varësisë ekonomike, 2016 - TM1 - 2024 - TM4",
+"perditesuar": "2025-05-27T15:08:11"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab31.px",
+"id": "tab31.px",
+"titulli": "Saktësia e vlerësimeve tremujore në bazë të AFP-së, në nivel vendi në përqindje (%), grupmosha 15 - 64, 2016 - TM1 - 2024 - TM4",
+"perditesuar": "2025-05-27T15:08:25"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab4.px",
+"id": "tab4.px",
+"titulli": "Të punësuar dhe raporti punësim ndaj popullsisë - shkalla e punësimit, sipas gjinisë dhe grupmoshës, 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:03:43"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab5.px",
+"id": "tab5.px",
+"titulli": "Të punësuar dhe raporti punësim ndaj popullsisë - shkalla e punësimit sipas nivelit arsimor dhe gjinisë, grup mosha 15 - 64, 2016 - TM1  -  2024 - TM4",
+"perditesuar": "2025-05-27T15:02:25"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab6.px",
+"id": "tab6.px",
+"titulli": "Niveli më i lartë arsimor sipas llojit të punëdhënësit për punonjësit,  të grupmoshës 15-64 në përqindje (%), 2016 - TM1 - 2024 - TM4",
+"perditesuar": "2025-05-27T15:02:39"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab7.px",
+"id": "tab7.px",
+"titulli": "Statusi i punësimit sipas gjinisë, grup mosha 15-64, 2016 - TM1  - 2024 - TM4",
+"perditesuar": "2025-05-27T15:03:33"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab8.px",
+"id": "tab8.px",
+"titulli": "Punësimi i paqëndrueshëm sipas gjinisë, grup mosha 15-64, 2016 - TM1 - 2024 - TM4",
+"perditesuar": "2025-05-27T15:03:50"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market/tab9.px",
+"id": "tab9.px",
+"titulli": "Punësimi i paqëndrueshëm sipas profesionit dhe gjinisë, grup mosha 15-64 në përqindje (%), 2016 - TM1 -  2024 - TM4",
+"perditesuar": "2025-05-27T15:03:55"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab0.px",
+"id": "tab0.px",
+"titulli": "Popullsia sipas gjinisë dhe grup moshës, 2012 - 2024",
+"perditesuar": "2025-05-29T09:50:20"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab1.px",
+"id": "tab1.px",
+"titulli": "Indikatorët kryesorë të tregut të punës (NË MIJËRA), 2012 - 2024",
+"perditesuar": "2025-05-29T09:50:32"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab10.px",
+"id": "tab10.px",
+"titulli": "Pjesëmarrja e punësimit sipas aktiviteteve dhe gjinisë në përqindje (%), mosha 15 e më shumë, 2012 - 2024",
+"perditesuar": "2025-05-29T09:52:31"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab11.px",
+"id": "tab11.px",
+"titulli": "Punësimi sipas profesioneve dhe gjinisë, mosha 15 e më shumë, 2012 - 2024",
+"perditesuar": "2025-05-29T09:52:44"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab12.px",
+"id": "tab12.px",
+"titulli": "Arsyeja e të punuarit orar të pjesshëm sipas gjinisë në përqindje (%), grupmosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:52:56"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab13.px",
+"id": "tab13.px",
+"titulli": "Punësimi sipas orëve të punës në javë sipas gjinisë, grup mosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:53:07"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab14.px",
+"id": "tab14.px",
+"titulli": "Numri mesatar i orëve të punës në javë sipas llojit të punëdhënësit dhe gjinisë, 2012 - 2024",
+"perditesuar": "2025-05-29T09:53:23"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab15.px",
+"id": "tab15.px",
+"titulli": "Modelet e punësimit sipas gjinisë në përqindje (%), grup mosha 15-64, tab a, 2012 - 2024",
+"perditesuar": "2025-05-29T09:53:35"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab16.px",
+"id": "tab16.px",
+"titulli": "Modelet e punësimit sipas gjinisë në përqindje (%), grup mosha 15-64, tab b, 2012 - 2024",
+"perditesuar": "2025-05-29T09:54:01"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab17.px",
+"id": "tab17.px",
+"titulli": "Paga mujore neto sipas niveleve për punonjësit sipas gjinisë, grup mosha 15-64 (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:54:13"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab18.px",
+"id": "tab18.px",
+"titulli": "Papunësia dhe shkalla e papunësisë sipas gjinisë, grup mosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T10:39:17"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab19.px",
+"id": "tab19.px",
+"titulli": "Papunësia dhe shkalla e papunësisë sipas gjinisë dhe grup moshës, 2012 - 2024",
+"perditesuar": "2025-05-29T09:54:44"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab1b.px",
+"id": "tab1b.px",
+"titulli": "Indikatorët kryesorë të tregut të punës (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:50:42"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab2.px",
+"id": "tab2.px",
+"titulli": "Të punësuar dhe raporti punësim ndaj popullsisë - shkalla e punësimit, sipas gjinisë dhe grupmoshës 2012 - 2024",
+"perditesuar": "2025-05-29T09:50:54"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab20.px",
+"id": "tab20.px",
+"titulli": "Papunësia dhe shkalla e papunësisë sipas nivelit arsimor dhe gjinisë, grup mosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:54:55"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab21.px",
+"id": "tab21.px",
+"titulli": "Pjesëmarrja e të rinjve të papunë në papunësinë e përgjithshme dhe pjesëmarrja e papunësisë tek të rinjtë sipas gjinisë, grup mosha 15 - 64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:55:06"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab22.px",
+"id": "tab22.px",
+"titulli": "Shkalla e papunësisë së të rinjëve në raport me të rriturit, sipas gjinisë, 2012 - 2024",
+"perditesuar": "2025-05-29T09:55:18"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab23.px",
+"id": "tab23.px",
+"titulli": "Kohëzgjatja e papunësisë për më shumë se një vit në papunësinë e përgjithshme sipas gjinisë dhe grup moshës në përqindje  (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:55:29"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab24.px",
+"id": "tab24.px",
+"titulli": "Fuqia punëtore dhe shkalla e pjesëmarrjes në fuqinë punëtore sipas gjinisë dhe grup moshës, 2012 - 2024",
+"perditesuar": "2025-05-29T09:55:44"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab25.px",
+"id": "tab25.px",
+"titulli": "Popullsia ekonomikisht jo aktive dhe shkalla e popullsisë ekonomikisht jo aktive si pjesë e popullsisë në moshë pune sipas gjinisë, grupmosha 15 - 64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:55:56"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab26.px",
+"id": "tab26.px",
+"titulli": "Të rinj që nuk janë të punësuar, nuk ndjekin shkollimin ose trajnime (NEET) sipas gjinisë, grupmosha 15 - 24, 2012 - 2024",
+"perditesuar": "2025-05-29T09:56:08"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab27.px",
+"id": "tab27.px",
+"titulli": "Shkallët e varësisë demografike në përqindje (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:56:19"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab28.px",
+"id": "tab28.px",
+"titulli": "Shkallët e varësisë ekonomike në përqindje (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:56:30"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab29.px",
+"id": "tab29.px",
+"titulli": "Saktësia e vlerësimeve vjetore në bazë të AFP-së, në nivel vendi në përqindje (%), grupmosha 15 - 64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:56:46"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab3.px",
+"id": "tab3.px",
+"titulli": "Të punësuarit dhe raporti punësimit ndaj popullsisë - shkalla e punësimit sipas nivelit arsimor dhe gjinië, grup mosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:51:04"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab4.px",
+"id": "tab4.px",
+"titulli": "Niveli më i lartë arsimor sipas llojit të punëdhënësit për punonjësit, të grupmoshës 15-64 në përqindje (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:51:20"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab5.px",
+"id": "tab5.px",
+"titulli": "Statusi i punësimit sipas gjinisë, grup mosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:51:32"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab6.px",
+"id": "tab6.px",
+"titulli": "Punësimi i paqëndrueshëm sipas gjinisë, grup mosha 15-64, 2012 - 2024",
+"perditesuar": "2025-05-29T09:51:42"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab7.px",
+"id": "tab7.px",
+"titulli": "Punësimi i paqëndrueshëm sipas profesionit dhe gjinisë, grup mosha 15-64 në përqindje (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:51:55"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab8.px",
+"id": "tab8.px",
+"titulli": "Punësimi i paqëndrueshëm sipas nivelit të arsimimit dhe gjinisë, grup mosha 15 - 64 në përqindje (%), 2012 - 2024",
+"perditesuar": "2025-05-29T09:52:05"
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market/tab9.px",
+"id": "tab9.px",
+"titulli": "Punësimi sipas aktiviteteve dhe gjinisë (në mijëra), mosha 15 e më shumë, 2012 - 2024",
+"perditesuar": "2025-05-29T09:52:18"
+},
+{
+"rruga": "Labour market/Niveli i Pagave/tab01.px",
+"id": "tab01.px",
+"titulli": "Paga mesatare në Kosovë (bruto/neto), 2012-2024 (€)",
+"perditesuar": "2026-06-01T09:45:45"
+},
+{
+"rruga": "Labour market/Niveli i Pagave/tab02.px",
+"id": "tab02.px",
+"titulli": "Raporti i pagës minimale me pagën mesatare bruto dhe neto në Kosovë, 2020 - 2024",
+"perditesuar": "2026-06-01T09:32:46"
+},
+{
+"rruga": "Labour market/Niveli i Pagave/tab02_01.px",
+"id": "tab02_01.px",
+"titulli": "Raporti i pagës minimale me pagën mesatare bruto dhe neto në Kosovë, 2025",
+"perditesuar": "2026-06-01T09:32:41"
+},
+{
+"rruga": "Labour market/Niveli i Pagave/tab03.px",
+"id": "tab03.px",
+"titulli": "Paga mesatare (në Euro) sipas aktiviteteve ekonomike në Kosovë, 2020 - 2025",
+"perditesuar": "2026-06-01T09:32:27"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Monthly Administrative Statistics of the Labor Market/1.page primare.px",
+"id": "1.page primare.px",
+"titulli": "Të punësuar me pagë primare sipas gjinisë dhe grup moshës, 2021M01 - 2023M11",
+"perditesuar": "2024-01-09T08:52:27"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Monthly Administrative Statistics of the Labor Market/2.page sekondare.px",
+"id": "2.page sekondare.px",
+"titulli": "Të punësuar me pagë sekondare sipas gjinisë dhe grup moshës, 2021M01 - 2023M11",
+"perditesuar": "2024-01-09T08:55:01"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Monthly Administrative Statistics of the Labor Market/3.punesimi sipas aktiviteteve.px",
+"id": "3.punesimi sipas aktiviteteve.px",
+"titulli": "Punësimi sipas aktiviteteve dhe gjinisë (në mijëra), mosha 15 e më shumë, 2023M01 - 2023M11",
+"perditesuar": "2024-01-09T08:57:38"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Monthly Administrative Statistics of the Labor Market/4.punekerkuesit e regjistruar.px",
+"id": "4.punekerkuesit e regjistruar.px",
+"titulli": "Punëkërkuesit e Regjistruar sipas grup moshës, 2023M02 - 2023M11",
+"perditesuar": "2024-01-09T08:59:22"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Annual Administrative Statistics of the Labor Market/pune03_1.px",
+"id": "pune03_1.px",
+"titulli": "Totali i te punesuarve sipas grup moshës dhe gjinisë,me pagë primare, 2021 - 2022",
+"perditesuar": "2024-02-09T09:44:10"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Annual Administrative Statistics of the Labor Market/pune03_2.px",
+"id": "pune03_2.px",
+"titulli": "Totali i te punesuarve sipas grup moshës dhe gjinisë,me pagë sekondare, 2021 - 2022",
+"perditesuar": "2024-02-09T09:44:25"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Annual Administrative Statistics of the Labor Market/pune04.px",
+"id": "pune04.px",
+"titulli": "Punësimi sipas aktiviteteve dhe gjinisë (në mijëra), mosha 15 e më shumë, 2021 - 2022",
+"perditesuar": "2024-02-09T09:44:47"
+}
+]

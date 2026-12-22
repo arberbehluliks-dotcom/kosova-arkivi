@@ -168,6 +168,54 @@
 "perditesuar": "2023-07-14T15:05:49"
 },
 {
+"rruga": "MICS/MICS 6/Jetoni në një mjedis të sigurt dhe të pastër",
+"id": "Jetoni në një mjedis të sigurt dhe të pastër",
+"titulli": "Jetoni në një mjedis të sigurt dhe të pastër",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Mbijetesa",
+"id": "Mbijetesa",
+"titulli": "Mbijetesa",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Mbrojtja nga dhuna dhe shfrytëzimi",
+"id": "Mbrojtja nga dhuna dhe shfrytëzimi",
+"titulli": "Mbrojtja nga dhuna dhe shfrytëzimi",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Mbulimi i mostrës dhe karakteristikave të respodentëve",
+"id": "Mbulimi i mostrës dhe karakteristikave të respodentëve",
+"titulli": "Mbulimi i mostrës dhe karakteristikave të respodentëve",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Mundësi të barabarta në jetë",
+"id": "Mundësi të barabarta në jetë",
+"titulli": "Mundësi të barabarta në jetë",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Të mësuarit",
+"id": "Të mësuarit",
+"titulli": "Të mësuarit",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Zhvillimi - Shëndeti riprodhues dhe shëndeti i nënës",
+"id": "Zhvillimi - Shëndeti riprodhues dhe shëndeti i nënës",
+"titulli": "Zhvillimi - Shëndeti riprodhues dhe shëndeti i nënës",
+"dosje": true
+},
+{
+"rruga": "MICS/MICS 6/Zhvillimi - Shëndeti, ushqyeshmëria dhe zhvillimi i fëmijëve",
+"id": "Zhvillimi - Shëndeti, ushqyeshmëria dhe zhvillimi i fëmijëve",
+"titulli": "Zhvillimi - Shëndeti, ushqyeshmëria dhe zhvillimi i fëmijëve",
+"dosje": true
+},
+{
 "rruga": "Education/15 Higher Education/Tab01 AL.px",
 "id": "Tab01 AL.px",
 "titulli": "Studentët e regjistruar për herë të parë në nivelin Bachelor sipas fushave të studimit në Universitete Publike dhe Kolegje Private,2021/2022 - 2024/2025",
@@ -684,6 +732,60 @@
 "perditesuar": "2020-10-13T13:59:27"
 },
 {
+"rruga": "Education/11 Statistics for university education/09 Kosovo Academy for Public Safety",
+"id": "09 Kosovo Academy for Public Safety",
+"titulli": "Akademia e Kosovës për Siguri Publike",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/08 Faculty of Islamic Studies",
+"id": "08 Faculty of Islamic Studies",
+"titulli": "Fakulteti i studimeve islame",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/05 Universiteti i Gjakoves",
+"id": "05 Universiteti i Gjakoves",
+"titulli": "Universiteit i Gjakovës ",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/07 University of Ferizaj",
+"id": "07 University of Ferizaj",
+"titulli": "Universiteti i Ferizaj",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/04  University of Gjilan",
+"id": "04  University of Gjilan",
+"titulli": "Universiteti i Gjilanit",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/06 University of Mitrovica",
+"id": "06 University of Mitrovica",
+"titulli": "Universiteti i Mitrovicës",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/03 University of Peja",
+"id": "03 University of Peja",
+"titulli": "Universiteti i Pejës",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/01 University of Prishtina",
+"id": "01 University of Prishtina",
+"titulli": "Universiteti i Prishtinës  ",
+"dosje": true
+},
+{
+"rruga": "Education/11 Statistics for university education/02 University of Prizren",
+"id": "02 University of Prizren",
+"titulli": "Universiteti i Prizrenit",
+"dosje": true
+},
+{
 "rruga": "Education/14 Public Universities/10edu.px",
 "id": "10edu.px",
 "titulli": "Numri i stafit akademik dhe administrativ sipas gjinisë, 2018/19-2023/24",
@@ -942,6 +1044,18 @@
 "perditesuar": "2026-07-06T15:10:44"
 },
 {
+"rruga": "Agriculture/Agriculture Price and Price Index/Indeksi i Çmimeve tè Inputeve dhe Çmimet në Bujqësi",
+"id": "Indeksi i Çmimeve tè Inputeve dhe Çmimet në Bujqësi",
+"titulli": "Indeksi i Çmimeve të Inputeve dhe Çmimet në Bujqësi",
+"dosje": true
+},
+{
+"rruga": "Agriculture/Agriculture Price and Price Index/Indeksi i Çmimeve të Prodhimit dhe Çmimet në Bujqësi",
+"id": "Indeksi i Çmimeve të Prodhimit dhe Çmimet në Bujqësi",
+"titulli": "Indeksi i Çmimeve të Prodhimeve dhe Çmimet në Bujqësi",
+"dosje": true
+},
+{
 "rruga": "Agriculture/Economic Accounts for Agriculture/eaa02.px",
 "id": "eaa02.px",
 "titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime aktuale, milion euro, 2005-2022 , 2015=100",
@@ -990,6 +1104,42 @@
 "perditesuar": "2026-08-31T10:59:31"
 },
 {
+"rruga": "Agriculture/Agriculture census 2014/3 Livestock",
+"id": "3 Livestock",
+"titulli": "Blegtoria",
+"dosje": true
+},
+{
+"rruga": "Agriculture/Agriculture census 2014/4 Agricultural labour force",
+"id": "4 Agricultural labour force",
+"titulli": "Fuqia punëtore në bujqësi",
+"dosje": true
+},
+{
+"rruga": "Agriculture/Agriculture census 2014/5 Agricultural machinery equipment and buildings",
+"id": "5 Agricultural machinery equipment and buildings",
+"titulli": "Makinat, pajisjet dhe objektet bujqësore",
+"dosje": true
+},
+{
+"rruga": "Agriculture/Agriculture census 2014/6 Orchards",
+"id": "6 Orchards",
+"titulli": "Pemëtaria",
+"dosje": true
+},
+{
+"rruga": "Agriculture/Agriculture census 2014/2 Land Use",
+"id": "2 Land Use",
+"titulli": "Shfrytëzimi i tokës",
+"dosje": true
+},
+{
+"rruga": "Agriculture/Agriculture census 2014/1 Key indicators",
+"id": "1 Key indicators",
+"titulli": "Treguesit kryesorë",
+"dosje": true
+},
+{
 "rruga": "Prices/Import Price Index/indvjetor.px",
 "id": "indvjetor.px",
 "titulli": "Indeksat mesatar sipas sektoreve për vitet 2006-2012 (2008=100)",
@@ -1000,6 +1150,24 @@
 "id": "IPI01_01.px",
 "titulli": "Ndryshimet e indeksit te çmimeve të importit (2010 = 100), 2006TM1 - 2026TM3",
 "perditesuar": "2026-12-15T13:44:38"
+},
+{
+"rruga": "Prices/Import Price Index/not avalaible othet tables in this format",
+"id": "not avalaible othet tables in this format",
+"titulli": "not avalaible othet tables in this format",
+"dosje": true
+},
+{
+"rruga": "Prices/Consumer Price Index/Monthly indicators",
+"id": "Monthly indicators",
+"titulli": "Treguesit mujorë",
+"dosje": true
+},
+{
+"rruga": "Prices/Consumer Price Index/Annual indicators",
+"id": "Annual indicators",
+"titulli": "Treguesit vjetorë",
+"dosje": true
 },
 {
 "rruga": "Prices/Producer Price Index/PPI01.px",
@@ -1770,6 +1938,30 @@
 "perditesuar": "2017-10-30T13:18:13"
 },
 {
+"rruga": "National and government accounts/National accounts/Quarterly national accounts",
+"id": "Quarterly national accounts",
+"titulli": "Treguesit 3 mujorë",
+"dosje": true
+},
+{
+"rruga": "National and government accounts/National accounts/Annual national accounts",
+"id": "Annual national accounts",
+"titulli": "Treguesit vjetorë",
+"dosje": true
+},
+{
+"rruga": "National and government accounts/Government accounts/Quarterly government accounts",
+"id": "Quarterly government accounts",
+"titulli": "Treguesit 3 mujorë",
+"dosje": true
+},
+{
+"rruga": "National and government accounts/Government accounts/Annual government accounts",
+"id": "Annual government accounts",
+"titulli": "Treguesit vjetorë",
+"dosje": true
+},
+{
 "rruga": "Environment/Llogaritë e Emetimeve në Ajër/tab01.px",
 "id": "tab01.px",
 "titulli": "Llogaritë e Emetimeve nga Ndotësit e Ajrit (sipas llojeve të industrisë), CO2,CH4, N2O dhe CO2 bio, (Gg), 2021",
@@ -1792,6 +1984,24 @@
 "id": "tab03.px",
 "titulli": "Emetimet e gazrave serrë (sipas sektorëve NACE), CO2, CH4, N20, dhe CO2 bio, Gg, 2020",
 "perditesuar": "2026-09-28T12:12:55"
+},
+{
+"rruga": "Environment/Mbeturinat/Anketa e Mbeturinave Industriale",
+"id": "Anketa e Mbeturinave Industriale",
+"titulli": "Anketa e Mbeturinave Industriale",
+"dosje": true
+},
+{
+"rruga": "Environment/Mbeturinat/Anketa e Mbeturinave Komunale",
+"id": "Anketa e Mbeturinave Komunale",
+"titulli": "Anketa e Mbeturinave Komunale",
+"dosje": true
+},
+{
+"rruga": "Environment/Mbeturinat/Anketa e Mbeturinave të Trajtuara",
+"id": "Anketa e Mbeturinave të Trajtuara",
+"titulli": "Anketa e Mbeturinave të Trajtuara",
+"dosje": true
 },
 {
 "rruga": "Environment/Taksat Mjedisore/tab01.px",
@@ -1926,10 +2136,34 @@
 "perditesuar": "2026-03-16T11:21:47"
 },
 {
+"rruga": "Population/Marriages and divorces/Marriages",
+"id": "Marriages",
+"titulli": "Kurorëzimet",
+"dosje": true
+},
+{
+"rruga": "Population/Marriages and divorces/Divorces",
+"id": "Divorces",
+"titulli": "Shkurorëzimet",
+"dosje": true
+},
+{
 "rruga": "Population/Births and deaths/birthsDeathsHistory.px",
 "id": "birthsDeathsHistory.px",
 "titulli": "Lindjet dhe vdekjet, Kosovë, 1948 - 2023",
 "perditesuar": "2025-05-14T14:01:38"
+},
+{
+"rruga": "Population/Births and deaths/Births",
+"id": "Births",
+"titulli": "Lindjet sipas komunave",
+"dosje": true
+},
+{
+"rruga": "Population/Births and deaths/Mortality",
+"id": "Mortality",
+"titulli": "Vdekjet sipas komunave",
+"dosje": true
 },
 {
 "rruga": "Population/Migration/tab01.px",
@@ -2146,6 +2380,24 @@
 "id": "tab16.px",
 "titulli": "Vdekjet e dhunshme, 2018-2019",
 "perditesuar": "2021-03-15T10:05:20"
+},
+{
+"rruga": "Population/Estimate, projection and structure of population/Population projection",
+"id": "Population projection",
+"titulli": "Parashikimi i Popullsisë",
+"dosje": true
+},
+{
+"rruga": "Population/Estimate, projection and structure of population/Population Structure",
+"id": "Population Structure",
+"titulli": "Struktura e Popullsisë, 1948-2011",
+"dosje": true
+},
+{
+"rruga": "Population/Estimate, projection and structure of population/Population estimate",
+"id": "Population estimate",
+"titulli": "Vlerësimi i Popullsisë",
+"dosje": true
 },
 {
 "rruga": "PRODCOM/Newprodcom1.px",
@@ -3090,6 +3342,234 @@
 "perditesuar": "2026-02-27T13:13:05"
 },
 {
+"rruga": "Census population/6_Sipas vendbanimeve/1 Popullsia e komunës së Deçanit sipas vendbanimit",
+"id": "1 Popullsia e komunës së Deçanit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Deçanit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/5 Popullsia e komunës së Dragashit sipas vendbanimit",
+"id": "5 Popullsia e komunës së Dragashit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Dragashit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/25 Popullsia e komunës së Ferizajit sipas vendbanimit",
+"id": "25 Popullsia e komunës së Ferizajit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Ferizajit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/9 Popullsia e komunës së Fushë Kosovës sipas vendbanimit",
+"id": "9 Popullsia e komunës së Fushë Kosovës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Fushë Kosovës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/2 Popullsia e komunës së Gjakovës sipas vendbanimit",
+"id": "2 Popullsia e komunës së Gjakovës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Gjakovës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/4 Popullsia e komunës së Gjilanit sipas vendbanimit",
+"id": "4 Popullsia e komunës së Gjilanit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Gjilanit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/3 Popullsia e komunës së Gllogocit sipas vendbanimit",
+"id": "3 Popullsia e komunës së Gllogocit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Gllogocit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/34 Popullsia e komunës së Graçanicës sipas vendbanimit",
+"id": "34 Popullsia e komunës së Graçanicës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Graçanicës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/33 Popullsia e komunës së Hanit të Elezit sipas vendbanimit",
+"id": "33 Popullsia e komunës së Hanit të Elezit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Hanit të Elezit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/6 Popullsia e komunës së Istogut sipas vendbanimit",
+"id": "6 Popullsia e komunës së Istogut sipas vendbanimit",
+"titulli": "Popullsia e komunës së Istogut sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/31 Popullsia e komunës së Junikut sipas vendbanimit",
+"id": "31 Popullsia e komunës së Junikut sipas vendbanimit",
+"titulli": "Popullsia e komunës së Junikut sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/7 Popullsia e komunës së Kaçanikut sipas vendbanimit",
+"id": "7 Popullsia e komunës së Kaçanikut sipas vendbanimit",
+"titulli": "Popullsia e komunës së Kaçanikut sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/10 Popullsia e komunës së Kamenicës sipas vendbanimit",
+"id": "10 Popullsia e komunës së Kamenicës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Kamenicës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/8 Popullsia e komunës së Klinës sipas vendbanimit",
+"id": "8 Popullsia e komunës së Klinës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Klinës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/37 Popullsia e komunës së Kllokotit sipas vendbanimit",
+"id": "37 Popullsia e komunës së Kllokotit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Kllokotit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/12 Popullsia e komunës së Leposaviqit sipas vendbanimit",
+"id": "12 Popullsia e komunës së Leposaviqit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Leposaviqit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/13 Popullsia e komunës së Lipjanit sipas vendbanimit",
+"id": "13 Popullsia e komunës së Lipjanit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Lipjanit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/30 Popullsia e komunës së Malishevës sipas vendbanimit",
+"id": "30 Popullsia e komunës së Malishevës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Malishevës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/32 Popullsia e komunës së Mamushës sipas vendbanimit",
+"id": "32 Popullsia e komunës së Mamushës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Mamushës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/11 Popullsia e komunës së Mitrovicës sipas vendbanimit",
+"id": "11 Popullsia e komunës së Mitrovicës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Mitrovicës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/38 Popullsia e komunës së Mitrovicës së Veriut sipas vendbanimit",
+"id": "38 Popullsia e komunës së Mitrovicës së Veriut sipas vendbanimit",
+"titulli": "Popullsia e komunës së Mitrovicës Veriore sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/14 Popullsia e komunës së Novobërdës sipas vendbanimit",
+"id": "14 Popullsia e komunës së Novobërdës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Novobërdës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/15 Popullsia e komunës së Obiliqit sipas vendbanimit",
+"id": "15 Popullsia e komunës së Obiliqit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Obiliqit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/36 Popullsia e komunës së Parteshit sipas vendbanimit",
+"id": "36 Popullsia e komunës së Parteshit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Parteshit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/17 Popullsia e komunës së Pejës sipas vendbanimit",
+"id": "17 Popullsia e komunës së Pejës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Pejës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/18 Popullsia e komunës së Podujevës sipas vendbanimit",
+"id": "18 Popullsia e komunës së Podujevës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Podujevës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/19 Popullsia e komunës së Prishtinës sipas vendbanimit",
+"id": "19 Popullsia e komunës së Prishtinës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Prishtinës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/20 Popullsia e komunës së Prizrenit sipas vendbanimit",
+"id": "20 Popullsia e komunës së Prizrenit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Prizrenit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/16 Popullsia e komunës së Rahovecit sipas vendbanimit",
+"id": "16 Popullsia e komunës së Rahovecit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Rahovecit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/35 Popullsia e komunës së Ranillugut sipas vendbanimit",
+"id": "35 Popullsia e komunës së Ranillugut sipas vendbanimit",
+"titulli": "Popullsia e komunës së Ranillugut sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/23 Popullsia e komunës së Shtërpës sipas vendbanimit",
+"id": "23 Popullsia e komunës së Shtërpës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Shtërpcës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/22 Popullsia e komunës së Shtimes sipas vendbanimit",
+"id": "22 Popullsia e komunës së Shtimes sipas vendbanimit",
+"titulli": "Popullsia e komunës së Shtimes sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/21 Popullsia e komunës së Skënderajit sipas vendbanimit",
+"id": "21 Popullsia e komunës së Skënderajit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Skënderajit sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/24 Popullsia e komunës së Suharekës sipas vendbanimit",
+"id": "24 Popullsia e komunës së Suharekës sipas vendbanimit",
+"titulli": "Popullsia e komunës së Suharekës sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/26 Popullsia e komunës së Vitisë sipas vendbanimit",
+"id": "26 Popullsia e komunës së Vitisë sipas vendbanimit",
+"titulli": "Popullsia e komunës së Vitisë sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/27 Popullsia e komunës së Vushtrrisë sipas vendbanimit",
+"id": "27 Popullsia e komunës së Vushtrrisë sipas vendbanimit",
+"titulli": "Popullsia e komunës së Vushtrrisë sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/28 Popullsia e komunës së Zubin Potokut sipas vendbanimit",
+"id": "28 Popullsia e komunës së Zubin Potokut sipas vendbanimit",
+"titulli": "Popullsia e komunës së Zubin Potokut sipas vendbanimit",
+"dosje": true
+},
+{
+"rruga": "Census population/6_Sipas vendbanimeve/29 Popullsia e komunës së Zveçanit sipas vendbanimit",
+"id": "29 Popullsia e komunës së Zveçanit sipas vendbanimit",
+"titulli": "Popullsia e komunës së Zveçanit sipas vendbanimit",
+"dosje": true
+},
+{
 "rruga": "Census population/Disability status/census2024_100.px",
 "id": "census2024_100.px",
 "titulli": "Popullsia rezidente me vështirësi afatgjate, 2024",
@@ -3280,6 +3760,96 @@
 "id": "tab_5.16.px",
 "titulli": "Popullsia sipas burimit kryesor të jetesës, gjinisë dhe komunës 2011",
 "perditesuar": "2016-07-11T16:30:25"
+},
+{
+"rruga": "Health and Welfare/Welfare/Quarterly social welfare",
+"id": "Quarterly social welfare",
+"titulli": "Mirëqenia Sociale 3 mujore",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Welfare/Social welfare monthly",
+"id": "Social welfare monthly",
+"titulli": "Mirëqenia Sociale Mujore",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Welfare/Social welfare",
+"id": "Social welfare",
+"titulli": "Mirëqenia Sociale Vjetore",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Buxheti i Shëndetësisë",
+"id": "Buxheti i Shëndetësisë",
+"titulli": "Buxheti i Shëndetësisë",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Institutet Paraklinike",
+"id": "Institutet Paraklinike",
+"titulli": "Institutet Paraklinike",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Klinikat e QKUK-së",
+"id": "Klinikat e QKUK-së",
+"titulli": "Klinikat e QKUK-së",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Numri i të punësuarve në qendrat e mjekësisë familjare në Kosovë",
+"id": "Numri i të punësuarve në qendrat e mjekësisë familjare në Kosovë",
+"titulli": "Numri i të punësuarve në qendrat e mjekësisë familjare në Kosovë",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Spitalet e përgjithshme",
+"id": "Spitalet e përgjithshme",
+"titulli": "Spitalet e përgjithshme",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Të prekurit me COVID-19",
+"id": "Të prekurit me COVID-19",
+"titulli": "Të prekurit me COVID-19",
+"dosje": true
+},
+{
+"rruga": "Health and Welfare/Health/Të punësuarit në shëndetësin e Kosovës",
+"id": "Të punësuarit në shëndetësin e Kosovës",
+"titulli": "Të punësuarit në shëndetësin e Kosovës",
+"dosje": true
+},
+{
+"rruga": "Short-term statistics/Short-term Industry Statistics/Statistikat Afatshkurtëra të Industrisë vjetore",
+"id": "Statistikat Afatshkurtëra të Industrisë vjetore",
+"titulli": "Statistikat Afatshkurtëra të Industrisë vjetore",
+"dosje": true
+},
+{
+"rruga": "Short-term statistics/Short-term Industry Statistics/Statistikat Afatshkurtëra të Industrisë mujore",
+"id": "Statistikat Afatshkurtëra të Industrisë mujore",
+"titulli": "Statistikat Afatshkurtra të Industrisë mujore",
+"dosje": true
+},
+{
+"rruga": "Short-term statistics/Short-term Services Statistics/Statistikat Afatshkurtëra të Shërbimeve mujore",
+"id": "Statistikat Afatshkurtëra të Shërbimeve mujore",
+"titulli": "Statistikat Afatshkurtëra të Shërbimeve mujore",
+"dosje": true
+},
+{
+"rruga": "Short-term statistics/Short-term Retail Trade Statistics/Statistikat Afatshkurtëra të Tregtisë me Pakicë mujore",
+"id": "Statistikat Afatshkurtëra të Tregtisë me Pakicë mujore",
+"titulli": "Statistikat Afatshkurtëra të Tregtisë me Pakicë mujore",
+"dosje": true
+},
+{
+"rruga": "Short-term statistics/Short-term Retail Trade Statistics/Statistikat Afatshkurtëra të Tregtisë me Pakicë vjetore",
+"id": "Statistikat Afatshkurtëra të Tregtisë me Pakicë vjetore",
+"titulli": "Statistikat Afatshkurtëra të Tregtisë me Pakicë vjetore",
+"dosje": true
 },
 {
 "rruga": "Structural business statistics/asn01.px",
@@ -3804,6 +4374,18 @@
 "perditesuar": "2026-05-29T15:25:13"
 },
 {
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Quarterly labour market",
+"id": "Quarterly labour market",
+"titulli": "Treguesit 3 mujorë",
+"dosje": true
+},
+{
+"rruga": "Labour market/Anketa e Fuqisë Punëtore/Annual labour market",
+"id": "Annual labour market",
+"titulli": "Treguesit vjetorë",
+"dosje": true
+},
+{
 "rruga": "Labour market/Niveli i Pagave/tab01.px",
 "id": "tab01.px",
 "titulli": "Paga mesatare në Kosovë (bruto/neto), 2012-2024 (€)",
@@ -3826,6 +4408,18 @@
 "id": "tab03.px",
 "titulli": "Paga mesatare (në Euro) sipas aktiviteteve ekonomike në Kosovë, 2020 - 2025",
 "perditesuar": "2026-06-01T09:32:27"
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Monthly Administrative Statistics of the Labor Market",
+"id": "Monthly Administrative Statistics of the Labor Market",
+"titulli": "Treguesit mujor",
+"dosje": true
+},
+{
+"rruga": "Labour market/Statistikat Administrative të Tregut Punës/Annual Administrative Statistics of the Labor Market",
+"id": "Annual Administrative Statistics of the Labor Market",
+"titulli": "Treguesit vjetorë",
+"dosje": true
 },
 {
 "rruga": "UNDP/Democratic and Economic index/pp_d_index.px",
