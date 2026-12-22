@@ -1,0 +1,313 @@
+
+11 Paga dhe Shtesa
+13 Mallra dhe Shërbime
+14 Shpenzime komunale
+20 Subvencione dhe Transfere
+30 Investime kapitale / Pasuritë jofinanciare
+Gjithsej
+Kodi dhe emri i programit buxhetor
+16328 Administrata
+17528 Buxheti
+18028 Shërbime Publike - Infrastruktura Rrugore
+47028 Bujqësia
+66445 Planifikimi Urbanizmi Inspekcioni
+74700 Shërbimet e Kujdesit Primar Shëndetësor
+92750 Arsimi Parafillor Çerdhet
+Përshkrimi
+40110
+50001
+50008
+50009
+50012
+50013
+50014
+50016
+50017
+50019
+50024
+50025
+50026
+50032
+50045
+50104
+50405
+50408
+50409
+50460
+50504
+Nr.
+Kodi dhe kategoria ekonomike
+Stafi
+Paga dhe Shtesa (€)
+Mallra dhe Shërbime (€)
+Shpenzime komunale (€)
+Subvencione dhe Transfere (€)
+Investime kapitale (€)
+Gjithsej (€)
+Struktura (%)
+16028 Zyra e Kryetarit
+16528 Çështje Gjinore
+16928 Zyra e Kuvendit Komunal
+18432 Zjarrfikësit Inspektimet
+19640 Zyra Lokale e Komuniteteve
+48028 Planifikimi dhe Zhvillimi Ekonomik
+73037 Administrata (Sh)
+75636 Sherbimet Sociale
+85028 Shërbimet Kulturore
+92140 Administrata (A)
+93810 Arsimi Fillor
+95010 Arsimi i Mesem
+Kodi ekonomik / përshkrimi
+Struktura në (%) sipas kategorive të shpenzimeve
+13310 - interneti
+13320 - telefonia mobile
+13330 - shërbimet postare
+13440 - shërbimet këshilldhënëse dhe profesionale
+13445 - shërbimet e veçanta - konsulentë dhe kontraktorë individual
+13460 - shërbimet kontraktuese të tjera
+13475 - sigurimi fizik i objekteve publike
+13480 - shpenzimet e anëtarësimit
+13610 - furnizimet për zyrë
+13620 - furnizimi me ushqim dhe pije (jo dreka zyrtare)
+13630 - furnizimet mjekësore
+13640 - furnizimet e pastrimit
+13760 - drutë dhe prodhimet e drurit për ngrohje
+13780 - derivatet për automjete, gjeneratorë dhe makineri
+13950 - regjistrimi i automjeteve
+13951 - sigurimi i automjeteve
+14010 - mirëmbajtja dhe riparimi i automjeteve
+14023 - mirëmbajtja e ndërtesave arsimore
+14027 - mirëmbajtja e objekteve kulturore
+14032 - mirëmbajtja e rrugëve lokale
+14050 - mirëmbajtja e mobiljeve dhe pajisjeve
+14060 - mirëmbajtja rutinore
+14130 - qiraja për pajisje
+14310 - kompensimi i përfaqësimit brenda vendit
+14410 - vendimet gjyqësore
+13450 - shërbimet e shtypjes/ printimit
+13430 - shërbimet e ndryshme shëndetësore
+Struktura në (%) sipas programeve buxhetore
+13210 - energjia elektrike
+13220 - shërbimet e ujësjellësit dhe kanalizimit
+13230 - mbeturinat
+13250 - telefonia fikse
+21200 - subvencionet për entitetet jopublike
+22202 - transferet për përfitues individual tjerë
+22298 - pagesat për shërbimet e varrimit
+30 Rezerva
+13470 - shërbimet teknike
+13501 - mobiljet
+Realizimi përballë Buxhetit aktual  2026 (€)
+Buxheti 2026 (€)
+Emërtimi i të hyrave vetanake
+Planifikimi 2026 (€)
+Realizimi (%)
+Të Hyrat Vetanake (I+II)
+1. Tatimi në pronë - Gjithsej 
+Tatimi në tokë (parcelat)
+Tatimi në pronë (objektet)
+2. Taksat komunale - Gjithsej 
+Licencat dhe lejet
+Certifikatat dhe dokumentet zyrtare
+Taksat e pajisjeve motorike
+Lejet për ndërtesa
+Taksat tjera komunale
+3. Ngarkesat komunale  - Gjithsej 
+Ngarkesat rregullatore
+Të hyrat nga qiraja
+Bashkë-pagesat për arsim
+Bashkë-pagesat për shëndetësi
+Ngarkesat tjera komunale
+4. Të hyrat tjera  - Gjithsej 
+Të hyrat tjera
+I. Të Hyrat Direkte (1+2+3+4)
+5. Policia e Kosovës (gjobat në trafik)
+6. Gjykatat (gjobat)
+7. Agjencioni i Pyjeve (taksat)
+II. Të Hyrat Indirekte (5+6+7)
+Programi buxhetor
+Kodi
+Taksa për certifikatë të lindjes
+Taksa për certifikatë të kurorëzimit
+Taksa për certifikatë të vdekjes
+Taksa për certifikata të tjera
+Taksa për verifikimin e dokumenteve të ndryshme
+Taksa për shtetësi
+Tatimi në pronë
+Taksa për regjistrim të automjeteve
+Taksa të tjera administrative
+Taksa për parkim publik, kamping dhe rekreacion
+Gjobat nga inspektorati
+Shfrytëzimi i pronës publike
+50407
+Qiraja nga vendosja e objekteve tregtare
+Taksa për ndërrim të destinimit të pronës
+50424
+Taksa për leje ndërtimi
+Taksa për legalizimin e objekteve
+Taksa për certifikatë të pronësisë dhe kopje plani
+Taksa për leje mjedisore
+Qiraja nga prona publike
+Taksa për regjistrim të pengut
+Matja e tokës në terren
+Taksa për certifikatë mjekësore
+Participimet
+16328 - Administrata 
+17528 - Buxheti 
+18028 - Shërbime Publike - Infrastruktura Rrugore 
+47028 - Bujqësia 
+66445 - Planifikimi Urbanizmi Inspekcioni 
+74700 - Shërbimet e Kujdesit Primar Shëndetësor 
+92140 - Administrata 
+92750 - Arsimi Parafillor / Çerdhet 
+Pranimet nga tarifat për vendimet gjyqësore/përmbarimore
+Të Hyrat Vetanake
+Shpenzimet për vendime gjyqësore (€)
+16328 ADMINISTRATA
+17528 BUXHETI 
+18028 SHËRBIME PUBLIKE - INFRASTRUKTURA RRUGORE 
+47028 BUJQËSIA 
+48028 PLANIFIKIMI DHE ZHVILLIMI EKONOMIK 
+66445 PLANIFIKIMI URBANIZMI INSPEKCIONI 
+74700 SHËRBIMET E KUJDESIT PRIMAR SHËNDETËSOR 
+75636 SHËRBIMET SOCIALE 
+85028 SHËRBIMET KULTURORE 
+93810 ARSIMI FILLOR 
+95010 ARSIMI I MESËM 
+1. Granti i Përgjithshëm
+2. Granti specifik për Arsim parauniversitar
+3. Granti specifik për Shëndetësi primare
+4. Të Hyrat Vetanake
+5. Të Hyrat Vetanake nga viti i kaluar
+I. Gjithsej GRANTI QEVERITAR (GQ= 1+2+3)
+II. Gjithsej TË HYRA VETANAKE (THV= 4+5)
+6. Participimet
+7. Donacionet
+III. Gjithsej PARTICIPIME dhe DONACIONE (GPD= 6+7)
+Gjithsej (I+II+III)
+Shitja e pasurisë publike
+Buxheti aktual 2026 (€)
+13504 - pajisjet e tjera të teknol.informative dhe të komunikimit
+13509 - pajisjet e tjera
+14450 - pagesat - gjobat ndërinstitucionale
+14040 - mirëmbajtja e teknologjisë informative dhe të komunikimit
+14022 - mirëmbajtja e ndërtesave administrative dhe afariste
+14024 - mirëmbajtja e ndërtesave shëndetësore
+14026 - mirëmbajtja e objekteve sportive
+13143 - shpenzimet e tjera për udhëtimet zyrtare jashtë vendit
+13660 - akomodimi për mikpritje të delegacioneve të jashtme
+13810 - avancë (paradhënia) për para të imëta
+50015
+14415 - pagesat për tarifa - vendimet gjyqësore/përmbarimore
+13140 - transporti për udhëtime zyrtare jashtë vendit
+13410 - shërbimet e arsimit dhe trajnimit
+Tabela 5. Plani i ndarjeve buxhetore të shpenzimeve totale të komunës për vitin 2026
+Kodi/ Programi Buxhetor dhe Kodi/ Emri i Projektit Kapital
+
+Gjithsej (€)
+20869 RREGULLIMI I HAPËSIRËS SË JASHTME TË OBJEKTIT KOMUNAL
+50993 NDËRTIMI I ANEKSIT TË OBJEKTIT TË ADMINISTRATËS KOMUNALE
+52636 RREGULLIMI I SISTEMIT TË NGROHJES QENDRORE TË OBJEKTIT TË ADMINISTRATËS KOMUNALE
+86245 MJETET PËR BASHKËFINANCIM PROJEKTEVE
+20868 NDËRTIMI DHE ASFALTIMI I RRUGËS "QEMAJL GURI"
+51628 NDËRTIMI DHE ASFALTIMI I PJESËS SË MBETUR TË RRUGËS ISMAIL RAKA, SEGMENTI PREJ SHTËPISË SË KULTURËS DERI TE XHAMIA E DËSHMORËVE
+52699 NDËRTIMI I FABRIKËS PËR TRAJTIMIN E UJIT TË PIJES NË SEPETIN
+52705 NDËRTIMI I TROTUARIT NË RRUGËN REGJIONALE AHMET KAÇIKU, SEGMENTI RESTAURANT NATYRA - FUSHË E PAJTIMIT
+52820 NDËRTIMI DHE RREGULLIMI I HAPËSIRAVE PUBLIKE
+52879 NDËRTIMI I KANALIZIMEVE FEKALE DHE ATMOSFERIKE NË LOKALITETET KAÇANIK, DUBRAVË, KAÇANIK I VJETËR, IVAJË, SHTRAZË DHE DOGANAJ
+54389 ASFALTIMI I RRUGËS "HAMËZ JASHARI" SEGMENTI SILKAPOR - RAKAJ
+56182 RREGULLIMI DHE ASFALTIMI I RRUGËS RUNJEVË - STAGOVËI VJETËR
+56184 REHABILITIMI DHE ASFALTIMI I RRUGËS BOB - DOGANAJ
+56185 NDËRTIMI I TROTUARIT, SHTEGUT PËR ÇIKLIZËM DHE REHABILITIMI I RRUGËS "ADEM JASHARI" STAGOVË
+56339 NDËRTIMI DHE RREGULLIMI I RRJETEVE TË UJËSJELLËSVE NË KAÇANIK DHE VATAJ TË EPËRME - DUBRAVË
+20872 NDËRTIMI I KANALEVE TË UJITJES NË FSHATRAT VATAJ - REKË - NIKAJ
+20874 NDËRTIMI I RRUGËVE FUSHORE NË BEGRACË
+20875 NGRITJA E INFRASTRUKTURËS SË TURIZMIT PËRGJATË LUMIT LEPENCI DHE NË GRYKËN E KAÇANIKUT
+56172 NDËRTIMI I KIOSKAVE PËR BIZNESE NË BULEVARD, NË SHESHIN E QYTETIT DHE NË PIKA TJERA TURISTIKE
+53279 NDËRTIMI I URAVE MBI LUMIN NERODIME DHE LEPENC
+55167 RREGULLIMI DHE ASFALTIMI I RRUGËVE NË PJESËN URBANE 
+55169 RREGULLIMI DHE ASFALTIMI I RRUGËVE NË PJESËN RURALE 
+56201 NDËRTIMI I KOLEKTORIT PËRGJATË LUMIT LEPENC DHE NERODIME
+56235 NDËRTIMI I MUREVE MBROJTËSE NË RRUGËN HAMËZ JASHARI - MEJDI DALLOSHI - SHABAN DHE ISEN ELEZI
+56237 ZGJERIMI I RRUGËS GRYKA E KAÇANIKUTI VJETËR
+56350 NDËRTIMI I SHTRETËRVE TË LUMENJVE DHE PËRROJAVE
+20878 FURNIZIMI ME APARATURA LABORATORIKE BIOKIMIKE PËR QMF DOGANAJ
+20880 RIKONSTRUIMI I OBORRIT NË QKMF KAÇANIK
+54429 NDËRTIMI I DEPOS DHE GARAZHËS NË QKMF
+56258 RENOVIMI I OBJEKTIT TË QKMF-ES
+52979 NDËRTIMI I OBJEKTIT TË QPS-ËS NË KAÇANIK
+20882 NDËRTIMI DHE RREGULLIMI I TERENEVE SPORTIVE NË KOVAQEC DHE STAGOVË
+45087 RREGULLIMI I VARREZAVE TË DËSHMORËVE DHE VETERANËVE TË UÇK-SË
+00040 EKZEKUTIMI I VENDIMEVE GJYQËSORE (NENI 40 LMFPP)
+53269 NDËRTIMI I SALLËS SË EDUKATËS FIZIKE NË SHFMU "KADRI ZEKA"
+56205 VENDOSJA E PANELEVE DIELLORE NË OBJEKTET SHKOLLORE
+56220 DIGJITALIZIMI I SHFMU "EMIN DURAKU" KAÇANIK
+56223 DIGJITALIZIMI I SHFMU-VE
+56225 DIGJITALIZIMI I SHML-VE
+56227 VENDOSJA E PANELEVE DIELLORE NË IAAP - FERIZ GURI DHE VËLLEZËRIT ÇAKA
+Kodi/ Programi Buxhetor dhe Emri i Përfituesit
+
+16028 ZYRA E KRYETARIT
+18028 SHËRBIME PUBLIKE - INFRASTRUKTURA RRUGORE
+Bashkësia Islame e Kosovës - Dega në Kaçanik / shërbimet e varrimit
+75636 SHERBIMET SOCIALE 
+SHPAK HK - HANDIKOS KAÇANIK
+85028 SHËRBIMET KULTURORE
+KVK FEMRAT
+KLUBI BASKETBOLLISTIK LEPENCI
+KFFBBK (Bazeli 2015 Femrat)
+SHKA TINGUJT E VENDLINDJES
+SHOQ.E PESHK.SPOR.REKREA.TROFTA LEPENCIT
+NGO CAMP OF MURAL ARTISTS
+SHBA KAÇANIKU 2015
+QK KAÇANIKU
+92140 ADMINISTRATA
+Transporti i nxënësve (përfshirë edhe fëmijët me nevoja të veçanta)
+93810 ARSIMI FILLOR
+95010 ARSIMI I MESEM
+Org. e Veteran. të Luftës së Ushtrisë Çlirimtare të Kosovës - Dega në Kaçanik 
+KLUBI I TAEKWONDO KAÇANIKU 2000
+Shoq. e Pedagogëve të Kulturës Fizike dhe Sportit Shkollor KAÇANIK
+KLUBI I MUNDJES KAÇANIKU
+MOTOKROSS KAÇANIKU
+KB KAÇANIKU M
+KLUBI I MOTOÇIKLIZMIT ENDURO KAÇANIKU
+KLUBI I VOLEJBOLLIT KAÇANIKU
+SHKA GRYKA E KAÇANIKUT
+FONDACIONI BONEVET KAÇANIK
+KF LEPENCI KAÇANIK
+QENDRA PER MBROJ. E GRAVE FEMIJVE SHTËPIA IME FERIZAJ
+Tabela 7. Përmbledhja e shpenzimeve për Mallra dhe Shërbime - Janar - Qershor 2026
+Tabela 8. Përmbledhja e shpenzimeve për Shpenzime komunale - Janar - Qershor 2026
+Organizata për Mbrojtjen e Mjedisit GJETHI
+Janar - Qershor 2026 (€)
+Janar - Qershor 2025 (€)
+Dallimi  2026/2025 (€)
+Realizimi                    Janar - Qershor 2026 (€)
+Realizimi                    Janar - Qershor 2025 (€)
+Shpenzimet Janar - Qershor 2026 (€)
+Shpenzimet Janar - Qershor 2025 (€)
+Varianca ndaj buxhetit (€)= Buxheti aktual 2026- Shpenzimet Janar - Qershor 2026
+Buxheti aktual 2026 - Shpenzimet Janar - Qershor 2026 (€)
+Dallimi Shpenzimet Janar - Qershor 2026/2025 (€)
+Dallimi Shpenzimet Janar - Qershor 2026/2025 (%)
+Ekzekutimi (%)= Shpenzimet       Janar - Qershor 2026/ Buxheti final 2026
+Dallimi 2026/2025 (€)
+Gjithsej            Janar - Qershor 2025 (€)
+Dallimi              Janar - Qershor 2026/2025 (€)
+Gjithsej                Janar - Qershor 2026 (€)
+Gjithsej        2026 (€)
+Gjithsej 2025 (€)
+Varianca ndaj buxhetit (€)= Buxheti aktual 2026 - Shpenzimet 2026
+Shpenzimet 2026 (€)
+Ekzekutimi (%)= Shpenzimet 2026/ Buxheti aktual 2026
+Ndihma momentale për persona me gjendje të rëndë ekonomike dhe gjendje të rëndë shëndetësore
+Mbështetja e nënave lehona (109 ), ndihma momentale për persona me gjendje të rëndë ekonomike dhe gjendje të rëndë shëndetësore
+Tabela 11. Investime kapitale / Pasuritë jofinanciare - Periudha 01.01.2026 - 30.06.2026
+Tabela 1. Përmbledhje e raportimit - Periudha 01.01.2026 - 30.06.2026
+Tabela 6. Shpenzimet sipas programeve buxhetore - Periudha 01.01.2026 - 30.06.2026
+Tabela 9. Përmbledhja e shpenzimeve për Subvencione dhe Transfere - Periudha 01.01.2026 - 30.06.2026
+Tabela 10. Detaje - Subvencione dhe Transfere - Periudha 01.01.2026 - 30.06.2026
+Tabela 2. Raporti i të hyrave vetanake - Periudha 01.01.2026 - 30.06.2026
+Tabela 3. Inkasimet sipas programeve buxhetore (SIMFK) - Periudha 01.01.2026 - 30.06.2026
+Tabela 4. Shpenzimet sipas kategorive ekonomike - Periudha 01.01.2026 - 30.06.2026
