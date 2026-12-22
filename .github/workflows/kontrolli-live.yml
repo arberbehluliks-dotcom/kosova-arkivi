@@ -27,6 +27,9 @@ jobs:
           chk "Konfigurimi i cloud-it" "$B/site/cloud-config.js" "MPCLOUD"
           chk "Politika e privatësisë" "$B/site/privatesia.html" ""
           chk "Manifesti i aplikacionit" "$B/site/manifest.webmanifest" "" 
+          chk "Lëvizjet e reja (të dhënat)" "$B/data/levizjet.json" "levizjet"
+          chk "Kërkimi në dokumente" "$B/site/kerkimi/meta.json" "dok"
+          chk "Dokument nga arkivi (Supabase)" "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ammk-rks.net/Raport-per-gjendjen-e-ajrit-2025-45c11603.pdf" "%PDF"
           URL=$(grep -o 'url: "[^"]*"' site/cloud-config.js | head -1 | cut -d'"' -f2)
           KEY=$(grep -o 'key: "[^"]*"' site/cloud-config.js | head -1 | cut -d'"' -f2)
           code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$URL/rest/v1/dokumentet?select=url&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" || echo 000)
