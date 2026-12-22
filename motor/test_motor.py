@@ -211,6 +211,8 @@ def test_buxheti_i_komunave_mbyllet():
         assert abs(sum(b["k"]) - b["t"]) <= 2 and abs(sum(b["s"]) - b["t"]) <= 4 and abs(b["g"] + b["v"] - b["t"]) <= 46902, n
     assert abs(sum(b["t"] + b.get("kl", 0) for b in K.values()) + 181295 - d["gjithsej"]) <= 5
     assert sum(b["p"] for b in K.values()) == 1602515
+    assert abs(sum(b["y27"]["t"] for b in K.values()) - d["gjithsej27"]) <= 5 and sum(b["y27"]["st"] for b in K.values()) == 45955
+    for n, b in K.items(): assert abs(sum(b["y27"]["k"]) - b["y27"]["t"]) <= 2, n
 
 def test_njoftimet_pa_perkthime():
     import aktivitetet as A
