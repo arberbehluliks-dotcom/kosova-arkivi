@@ -1,0 +1,2 @@
+# GitHub Pages: publikohen vetëm faqja dhe të dhënat. Arkivi (rreth 1 GB) lexohet nga Supabase; pa këtë publikimi kalon kufirin 1 GB.
+exclude: [arkivi, motor, debug, docs, supabase, CLAUDE.md, DITARI.md, README.md]
