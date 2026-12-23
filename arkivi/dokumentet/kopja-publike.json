@@ -3,7 +3,7 @@
   "burimi": "https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "a2b74fd51fe9a060634634b8034acd2e5cde25c9a1e2bfa9b472f6a8a8b5da3a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260811120749/https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf"
  },
  "amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf": {
   "burimi": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
@@ -295,6 +295,12 @@
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261221110207/https://decan.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-Kryetari.pdf"
  },
+ "documents1.worldbank.org/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8-176eae1c.pdf": {
+  "burimi": "https://documents1.worldbank.org/curated/en/099041824104539871/pdf/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "67eb1c81f627d47eedf81686dc17d3aa522eeb5c239a0a7a71e693c977027402",
+  "wayback": ""
+ },
  "documents1.worldbank.org/P1813201033cf70518d3b117cd10a7f41d-5d45a00f.pdf": {
   "burimi": "https://documents1.worldbank.org/curated/en/099062524135521211/pdf/P1813201033cf70518d3b117cd10a7f41d.pdf",
   "sha256": "c21ae6b87690257c21b53c8f659f61351da42fdc4511f5c7b10b9f3ff1fa1fae",
@@ -402,7 +408,7 @@
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/06/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy-1.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "5d2a097ced7478d0863fc67130a65c16c7781535189cb131ceec54be4e6f6768",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230427/https://ferizaj.rks-gov.net/wp-content/uploads/2026/06/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy-1.xlsx"
  },
  "ferizaj.rks-gov.net/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy-3a8adc7f.xlsx": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/06/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy.xlsx",
@@ -851,8 +857,7 @@
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/10/Raporti-mujor-per-pranime-dhe-shpenzime-shtator-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "503999cc588dd73a73526b9baeb0d6e3b36b86be870316d7335d56acc708929a",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": "https://web.archive.org/web/20261223222046/https://gjilan.rks-gov.net/wp-content/uploads/2026/10/Raporti-mujor-per-pranime-dhe-shpenzime-shtator-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-tetor-2026-b7387d67.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/11/Raporti-mujor-per-pranime-dhe-shpenzime-tetor-2026.xlsx",
@@ -1014,8 +1019,7 @@
   "sha256": "fddfa96e961497cac3a7a511b0d667c310cc146e275c6153beb240ccd708c531",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/Izvestaj-o-budzetskim-raspravama-2026-7d3467ab.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": "https://web.archive.org/web/20261223222325/https://gracanica.rks-gov.net/wp-content/uploads/2026/11/Izvestaj-o-budzetskim-raspravama-2026.pdf"
  },
  "gracanica.rks-gov.net/Tab-1.-ops.-budz.-2026-Srpski-2-40fade59.xls": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/11/Tab-1.-ops.-budz.-2026-Srpski-2.xls",
@@ -1059,7 +1063,7 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/06/05.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Maj-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "014feddaef23c48d51c81ba670c96f523da4ef47eeabebda3eefb6c1323a7cb6",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230541/https://haniielezit.rks-gov.net/wp-content/uploads/2026/06/05.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Maj-2026.xlsx"
  },
  "haniielezit.rks-gov.net/07.-Raporti-i-punes-dhe-aktiviteteve-korrik-2026-a670026c.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/09/07.-Raporti-i-punes-dhe-aktiviteteve-korrik-2026.pdf",
@@ -1107,8 +1111,7 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/09.-Raporti-i-punes-dhe-aktiviteteve-te-muajit-shtator-2026.docx",
   "pret_hapesire": "2026-12-23",
   "sha256": "6c693c18b7e3efb9af70c0a549c5542b57eb9e0a2a3b7b74a1107eb5e6da4f89",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": "https://web.archive.org/web/20261223223048/https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/09.-Raporti-i-punes-dhe-aktiviteteve-te-muajit-shtator-2026.docx"
  },
  "haniielezit.rks-gov.net/09.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-shtator-2026-9d94dc61.xlsx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/09.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-shtator-2026.xlsx",
@@ -1139,7 +1142,7 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/03/2.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-shkurt-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "1bc40f21b2d44b0e84dc87555c33ac2bf2acd4579ba664590ac5a92da22aaafc",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230624/https://haniielezit.rks-gov.net/wp-content/uploads/2026/03/2.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-shkurt-2026.xlsx"
  },
  "haniielezit.rks-gov.net/3.-Raporti-i-puneve-dhe-aktiviteve-te-muajit-mars-2026-963b561f.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/3.-Raporti-i-puneve-dhe-aktiviteve-te-muajit-mars-2026.pdf",
@@ -1151,13 +1154,13 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/3.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Mars-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "d62863c39e78aaab65d651a4dad201b6e792667b48413d1d14f7baea12a76f9f",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230645/https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/3.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Mars-2026.xlsx"
  },
  "haniielezit.rks-gov.net/4.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Prill-2026-56d39ca9.xlsx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/4.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Prill-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "49f23316ecf9b3e987c2f68c2e10332fec5dc7e7cdfa5506204a5275ecda52f5",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230712/https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/4.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Prill-2026.xlsx"
  },
  "haniielezit.rks-gov.net/4.2-Financimi-i-investimeve-kapitale-2027-2029-ALB-435e8227.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/4.2-Financimi-i-investimeve-kapitale-2027-2029-ALB.pdf",
@@ -1170,131 +1173,131 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Buxheti-2027-2029.docx",
   "pret_hapesire": "2026-12-23",
   "sha256": "07e1dd34478dbef139abe3046b572ef5b98cd36e1ea46fcede097d2dd68b13ee",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230734/https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Buxheti-2027-2029.docx"
  },
  "haniielezit.rks-gov.net/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026-3480f648.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf",
   "sha256": "717ac035f6f5ec17075cb5908acc7b14fe0bb9b688436aac0456bf2b38ca1e5d",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026-3480f648.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261127110433/https://haniielezit.rks-gov.net/wp-content/uploads/2026/02/PLANI-I-PUNES-SE-KRYETARIT-TE-KOMUNES-PER-VITIN-2026.pdf"
  },
  "haniielezit.rks-gov.net/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem-d71e335c.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf",
   "sha256": "6167142fa34ef8475d6ff0d2c49052c91f0194c70c3d242e0c4ce71e1a4b3977",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem-d71e335c.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261205182240/https://haniielezit.rks-gov.net/wp-content/uploads/2026/01/Plani-i-Punes-2026-Drejtoria-per-Zhvillim-Ekonomik-dhe-Turizem.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-dhjetor-2025-per-publikim-1-13663a6a.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-janar-dhjetor-2025-per-publikim-1.pdf",
   "sha256": "689899d438f069fe47a952dd6bccc046ff79ce1a0072b51e1ce8d13263ca87ed",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Raporti-financiar-janar-dhjetor-2025-per-publikim-1-13663a6a.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230852/https://haniielezit.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-janar-dhjetor-2025-per-publikim-1.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-2c4b927f.xlsx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "945a9e89dba4ce73291b0497426c5c39841ede9dd988d57d623aa2ae906be189",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230921/https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026.xlsx"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-c90b7c8f.docx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026.docx",
   "sha256": "2c3ac4fb52810683f47c47dce7d691023dd81e6b6f59e36b702a783c6ad0f490",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-c90b7c8f.docx",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223230943/https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026.docx"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-per-publikim-0e6b2d97.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf",
   "sha256": "3a5d5f524a8c419a0f9b35e9bbc927d4702b6757cc2dc63a9fbb4fa415c5d1de",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Raporti-financiar-janar-qershor-2026-per-publikim-0e6b2d97.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231012/https://haniielezit.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-per-publikim.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-shtator-2026-per-publikim-570f2231.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-janar-shtator-2026-per-publikim.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "31ce3207f9456c5bd36c1e303bfbdd7eae6162b2c6aa14573c739a616f97840e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231104/https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-janar-shtator-2026-per-publikim.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-shtator-2026-per-publikim-ba8166a5.docx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-janar-shtator-2026-per-publikim.docx",
   "pret_hapesire": "2026-12-23",
   "sha256": "e0750cc9696824dafcc525c3a6e090459657a0a681cf24042ec04f75661d5b59",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231131/https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-janar-shtator-2026-per-publikim.docx"
  },
  "haniielezit.rks-gov.net/Raporti-financiar-janar-shtator-2026-publikim-21336818.xlsx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-janar-shtator-2026-publikim.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "affea6ccda8737b37aa24880685696a60c60db57aa8599401cc99743d06cff2a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231201/https://haniielezit.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-janar-shtator-2026-publikim.xlsx"
  },
  "haniielezit.rks-gov.net/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane--9befd8da.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane-pe.pdf",
   "sha256": "edece1fb26c79178597a2efe2242a77998a05d3fc43de87cc1f5835672bb8f73",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane--9befd8da.pdf",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231228/https://haniielezit.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane-pe.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-i-punes-dhe-aktiviteteve-janar-qershor-2026-12d06d8f.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-dhe-aktiviteteve-janar-qershor-2026.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "4b4dbc5b65b5c74a8d85d19a314a20f443d81fd42db8cd2e0529f500a1fe40bd",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231256/https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-dhe-aktiviteteve-janar-qershor-2026.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-i-punes-dhe-aktiviteteve-janar-qershor-2026-DBF-1dd6da9b.docx": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-dhe-aktiviteteve-janar-qershor-2026-DBF-.docx",
   "pret_hapesire": "2026-12-23",
   "sha256": "a553cfd67a0254a161b7abe62e4e8093b63b43c90b6176767d58020d20eece11",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231325/https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-punes-dhe-aktiviteteve-janar-qershor-2026-DBF-.docx"
  },
  "haniielezit.rks-gov.net/Raporti-i-punes-dhe-aktiviteteve-te-muajit-Prill-2026-9f689a50.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-punes-dhe-aktiviteteve-te-muajit-Prill-2026.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "6078cfb6c2bcffdd761672cb2d96ac9ea4d88c7dea398d6b8f2979f87f28ef8a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260811171506/https://haniielezit.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-punes-dhe-aktiviteteve-te-muajit-Prill-2026.pdf"
  },
  "haniielezit.rks-gov.net/Raporti-i-punes-dhe-aktiviteteve-tetor-2026-a6ac5fd7.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-punes-dhe-aktiviteteve-tetor-2026.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "90cfaadd11a8fc5e68431eb4d6a2ad7dc78729ad978c9d178f2bd7dc8e8439ae",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231409/https://haniielezit.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-punes-dhe-aktiviteteve-tetor-2026.pdf"
  },
  "haniielezit.rks-gov.net/Tabela-4.1-2027-2029-per-publikim-48c7b810.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Tabela-4.1-2027-2029-per-publikim.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "88a50078c7f8ba450616208f110f4f9df364850c0827ea04446fe2ad3f1fdd45",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231431/https://haniielezit.rks-gov.net/wp-content/uploads/2026/12/Tabela-4.1-2027-2029-per-publikim.pdf"
  },
  "haniielezit.rks-gov.net/Tabela-4.2-2026-2028-049a0beb.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2025/12/Tabela-4.2-2026-2028.pdf",
   "sha256": "404c29ac1dd0003395eb71f7febdb5660b97a81b6cfbffcec3a4ca6aeb70f5b2",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/haniielezit.rks-gov.net/Tabela-4.2-2026-2028-049a0beb.pdf",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231452/https://haniielezit.rks-gov.net/wp-content/uploads/2025/12/Tabela-4.2-2026-2028.pdf"
  },
  "hdr.undp.org/HDR25_Statistical_Annex_HDI_Table-f85b2972.pdf": {
   "burimi": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
   "sha256": "09ffbaa180e09a50b99503c55af14682a6331cb8e775d94a59639d8fc0883382",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/hdr.undp.org/HDR25_Statistical_Annex_HDI_Table-f85b2972.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261213044517/https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf"
  },
  "istog.rks-gov.net/BUXHETI-2027-2029-e31f3f66.xlsx": {
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/11/BUXHETI-2027-2029.xlsx",
   "sha256": "9bf43eb14a0095278e8fee10e440fa28d1a8694371c005905193824d56ddc85e",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/istog.rks-gov.net/BUXHETI-2027-2029-e31f3f66.xlsx",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231602/https://istog.rks-gov.net/wp-content/uploads/2026/11/BUXHETI-2027-2029.xlsx"
  },
  "istog.rks-gov.net/Njoftim-6-mujori-i-pare-i-raportit-te-punes-se-kryetarit-2026-7497815a.pdf": {
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/12/Njoftim-6-mujori-i-pare-i-raportit-te-punes-se-kryetarit-2026.pdf",
   "sha256": "0784789835a7caefb7d68e26c723b7ff998a36beaa5ede6520eb33d1a4a5b730",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/istog.rks-gov.net/Njoftim-6-mujori-i-pare-i-raportit-te-punes-se-kryetarit-2026-7497815a.pdf",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223231623/https://istog.rks-gov.net/wp-content/uploads/2026/12/Njoftim-6-mujori-i-pare-i-raportit-te-punes-se-kryetarit-2026.pdf"
  },
  "istog.rks-gov.net/Njoftim-Raporti-i-Planit-te-Veprimit-per-Barazi-6ba097d7.pdf": {
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/12/Njoftim-Raporti-i-Planit-te-Veprimit-per-Barazi.pdf",
@@ -2443,6 +2446,12 @@
   "sha256": "f80f756207ad4a2bcba2636623e77365b95563b0ee819c8b426c615387564a32",
   "wayback": ""
  },
+ "mash.rks-gov.net/QM-Udhezuesi-per-aplikues-2026-542b793b.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/07/QM-Udhezuesi-per-aplikues-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "aa5a4afd3c51a399016c6d2735c9461794c660246bc7a208c57f22cf3e7816af",
+  "wayback": ""
+ },
  "mash.rks-gov.net/Raport-vjetor-statistikor-me-tregues-arsimore-2024-2025-1-70812255.pdf": {
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2025/12/Raport-vjetor-statistikor-me-tregues-arsimore-2024-2025-1.pdf",
   "pret_hapesire": "2026-12-23",
@@ -2644,6 +2653,48 @@
   "sha256": "5ea633cfcc7e49fe0f974d2574cad2bfdac8cfa6cbd6e7f79570710ebeabd122",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceeveriut.rks-gov.net/Raporti-i-Punes-Janar-Qershor-2025-02f4291a.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-2b965c53.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=Plani51929733.7359.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-3021b1ca.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=Rapor43426769.6408.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-999ea2c7.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=Publi52100964.48.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-a6caffde.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=Kosov41051093.5132.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-c1913d55.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=Rapor53888604.1245.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-d758c102.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=STRAT56292449.6279.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-fa603a19.pdf": {
+  "burimi": "https://msh.rks-gov.net/Documents/DownloadDocument?fileName=Rapor53663729.561.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "50c4fbfa5eee361c6788c7dbd69cbd22603093a9e57b26ccebefcf03e32a15e3",
   "wayback": ""
  },
  "mzhr.rks-gov.net/5836FABD-8298-4C0B-A1D9-90D0D254CBA9-1913f2ec.pdf": {
@@ -2883,6 +2934,12 @@
   "sha256": "a42c6a99343f7bb5761ae488aee8a39229ac62badbad30dd72659263eeb00f80",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/omik.osce.org/Property-Rights-Monitor-2021-2025_final-clean-c0c60e6d.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "omk-rks.org/Raport-i-punes-per-vitin-2024-c5e44c00.pdf": {
+  "burimi": "https://omk-rks.org/wp-content/uploads/Raport-i-punes-per-vitin-2024.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "9df24c3fa2d6eb09c5ce0b8095b4f96ab896ce46291fbab99575233eca47d06f",
   "wayback": ""
  },
  "partesh.rks-gov.net/Fin.9-mesecni-izv-c26bbbdb.pdf": {
@@ -3665,16 +3722,46 @@
   "sha256": "87a281d7333d011f81ee40d0f39ce9bcb2e977bbd1235e1a48c88761eb5631be",
   "wayback": ""
  },
+ "rahovec.rks-gov.net/Raporti-i-shpenzimeve-Shtator-2026-SCAN-12361382.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-shpenzimeve-Shtator-2026-SCAN.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "be171f3b1eb50da0f10f22db966b51455456cfb2fc8a872d7f3e4bf2b4e9663e",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-i-shpenzimeve-Shtator-2026-ca483053.xlsx": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-shpenzimeve-Shtator-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "58856cda71da3e1ee6c1bf42d667d8007bede20e7d01232976755dc80d704bc1",
+  "wayback": ""
+ },
  "rahovec.rks-gov.net/Raporti-i-shpenzimeve-Tetor-2026-5f46121b.xlsx": {
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-shpenzimeve-Tetor-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "8cd1196525ac2e418faaaf34873be22e6657b446815ba29a525edec0c3a6e3bd",
   "wayback": ""
  },
+ "rahovec.rks-gov.net/Raporti-i-shpenzimeve-Tetor-2026-PDF-f8e3bdcb.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-shpenzimeve-Tetor-2026-PDF.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "77a15bd886243d610b2c2fc21293d9ae6793fa86b2f5217c8a86e9ad16e3ec64",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-i-shpenzimeve-Tetor-2026-SCAN-1ed330e4.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-shpenzimeve-Tetor-2026-SCAN.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "a01f239c70b97a9d3df81aa4710f27fb7ea3850fde51a51ab967b21954ddaec6",
+  "wayback": ""
+ },
  "rahovec.rks-gov.net/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Nentor-2026-d2ad5a17.xlsx": {
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Nentor-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "e97a56d5cf502dc5af5102ce663357a0a7aa0b8312415ed1e77c884cf466965a",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Shtator-2026-f57788a9.xlsx": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Shtator-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "5f093e311bccc2b82eeacf262f854c6bac632c9f2efcd9f92a5f70f683436185",
   "wayback": ""
  },
  "rahovec.rks-gov.net/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Tetor-2026-6f152c1f.xlsx": {
@@ -3720,6 +3807,12 @@
   "burimi": "https://rm.coe.int/mid-term-monitoring-report-2022-2024-on-the-implementation-of-the-stra/1680b58e77",
   "pret_hapesire": "2026-12-23",
   "sha256": "ea4242c612356c7bd74870ce6acd4bb8dc89d8ee998babff8bf9815cb8172d0b",
+  "wayback": ""
+ },
+ "shskukadmin.rks-gov.net/Raporti-i-punes-2024-janar-dhjetor-SHSKUK-i-aprovuar-1-ebf3272a.pdf": {
+  "burimi": "https://shskukadmin.rks-gov.net/Medias/Raporti%20i%20punes%202024%20janar%20dhjetor%20SHSKUK%20i%20aprovuar%20(1).pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "27d0346cbec4cc8d030025f3afa33294a90f7003e2d517fa140e2cd495b90f57",
   "wayback": ""
  },
  "shterpce.rks-gov.net/01-020-08-5529-26-Vendimi-i-PZHK-7ccb5962.pdf": {
@@ -4385,6 +4478,12 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "zka-rks.org/2024_a6343707-6451-4040-a744-6447d7b8dd56-625545e3.pdf": {
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2024_a6343707-6451-4040-a744-6447d7b8dd56.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "abcd564899a8a3d917809e6b5cabde3bf027a40484bcb0142e1144aac6b9ef23",
+  "wayback": ""
+ },
  "zka-rks.org/2024_c3f06ae0-1b77-44f8-b854-15454b2550ed-df3bad83.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2024_c3f06ae0-1b77-44f8-b854-15454b2550ed.pdf",
   "sha256": "971544354a6161df8605cb22c21c0f005e1a7bff691fba3c6958cf9f05061343",
@@ -4419,6 +4518,12 @@
   "sha256": "c2ea9ef13b1bd9b6eccfe95eaa1b34011959c46c69d7ade206236ad4cf225128",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03-5a315aea.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "zka-rks.org/2025_e17c7bbb-f705-45ba-93b6-14a2684f5390-aae4628c.pdf": {
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2025_e17c7bbb-f705-45ba-93b6-14a2684f5390.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "ab9060b709daf9fd6b7fcddf384597c053c3209993ced2bfaa23dcdc28092e87",
   "wayback": ""
  },
  "zka-rks.org/2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b-9036d818.pdf": {
