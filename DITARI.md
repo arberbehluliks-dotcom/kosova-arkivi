@@ -364,4 +364,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Aplikacioni (MPAPP):** pa çmime dhe pa porosi; kontrollohet nga `kontrollo_dyqanet.py` dhe `test_raporti.py`.
 - **Kufizim:** ministritë kanë pak aktivitete të vlerësuara (p.sh. MASHTI 6 nga 42, MKRS 3 nga 139). Qytetari e sheh këtë para porosisë. Për ta shitur raportin e ministrive duhet hulumtuar pjesa tjetër.
 - **Presin pronarin:** çmimet dhe udhëzimi i pagesës (te `admin.html`), mënyra e pagesës (transfer ose kartelë), domeni dhe shërbimi i emailit (pa të kodet e hyrjes nuk u shkojnë qytetarëve), kushtet e shitjes dhe kthimit të parave nga juristi.
-- **Për t'u pastruar:** përdoruesi testues `prove-raporti@example.com` te Supabase (pa qasje aktive); fshirja kërkon konfirmimin e pronarit.
+- **U pastrua (23.12.2026):** përdoruesi testues u fshi me konfirmimin e pronarit; baza ka 0 përdorues, 0 qasje, 0 porosi.
