@@ -78,7 +78,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/vendim-per-rialokimin-dhe-transferimin-e-mjeteve-buxhetore-ne-kategorine-e-shpenzimeve-kapitale-per-vitin-fiskal-2026/",
    "data": "2026-12-18",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Rialokim 723.936,26 € në investime për rrugët në Koprivë dhe «Cen Stantergu»."
   },
   {
    "id": "k-rahovec",
@@ -110,7 +111,8 @@
    "faqja": "https://prizren.rks-gov.net/rapori-i-auditorit-te-pavarur-dhe-pasqyrat-financiare-per-vitin-2025/",
    "data": "2026-12-21",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Auditor i pavarur, 2025: opinion i pakualifikuar me theksim; llogaritë e arkëtueshme 3.343.905 € (2024: 2.642.617 €)."
   },
   {
    "id": "k-drenas",
@@ -152,7 +154,8 @@
    "faqja": "https://shtime.rks-gov.net/raport-i-vecante-per-monitorimin-e-realizimit-te-kontratave-dhe-permbushjes-se-qellimit-te-dhenies-ne-shfrytezim-te-pronave-te-paluajtshme-komunale/",
    "data": "2026-12-17",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. 25 përfitues të pronës komunale: 23 vazhdojnë, 1 me rishikim, 1 propozohet të ndërpritet; rreth 450 punëtorë."
   },
   {
    "id": "k-rahovec",
@@ -195,7 +198,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/vendim-miratimi-i-planit-te-veprimit-per-zbatimin-e-rekomandimeve-te-dhena-ne-raportin-e-auditimit-nga-zka-per-vitin-2025/",
    "data": "2026-12-18",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vendim për miratimin e planit të veprimit pas auditimit 2025; vetë plani nuk është në skedar."
   },
   {
    "id": "k-drenas",
@@ -205,7 +209,8 @@
    "faqja": "https://gllogoc.rks-gov.net/vendim-per-transfer-te-ndarjeve-buxhetore-brenda-kategorise-paga-dhe-shtesa/",
    "data": "2026-12-17",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Transfer 112.092,58 € brenda pagave; komuna shënon se mungojnë edhe 129.000 € për dhjetorin."
   },
   {
    "id": "mzhr",
@@ -226,7 +231,8 @@
    "faqja": "https://istog.rks-gov.net/njoftimi-6-mujori-i-pare-i-raportit-te-punes-se-kryetarit-2026/",
    "data": "2026-12-01",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm njoftim; raporti nuk është në skedar."
   },
   {
    "id": "mzhr",
@@ -237,7 +243,7 @@
    "data": "2026-12-09",
    "gjetur": "2026-12-21",
    "lexuar": false,
-   "shenim": "Ka tekst (rreth 29 mijë fjalë, kryesisht tabela për vitin 2024); pret lexim të plotë."
+   "shenim": "Pjesërisht i lexuar më 23.12.2026: përmbledhja, tabelat 1, 2, 7, 38–40 dhe përfundimet; Tabela 7 është në platformë. Mbeten tabelat sipas komunave."
   },
   {
    "id": "k-lipjan",
@@ -405,7 +411,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/raport-lidhur-me-zbatimin-e-planit-per-integritet-per-periudhen-janar-dhjetor-2026/",
    "data": "2026-12-02",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm vendim miratimi; raporti nuk është në skedar."
   },
   {
    "id": "k-istog",
@@ -415,7 +422,8 @@
    "faqja": "https://istog.rks-gov.net/njoftim-raporti-i-planit-te-veprimit-per-barazi/",
    "data": "2026-12-01",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm njoftim."
   },
   {
    "id": "k-kamenice",
@@ -425,7 +433,8 @@
    "faqja": "https://kamenice.rks-gov.net/buxheti-komunal-per-vitin-2027-dhe-parashikimet-per-vitet-2028-2029/",
    "data": "2026-11-24",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Buxheti 2027: 15.329.207 €, përputhet me tabelën e projektligjit në platformë."
   },
   {
    "id": "k-istog",
@@ -632,7 +641,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/raport-per-realizimin-e-projekteve-te-drejtorise-se-bujqesise-dhe-zhvillimit-rural/",
    "data": "2026-12-02",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm vendim miratimi; raporti nuk është në skedar."
   },
   {
    "id": "k-mitroviceejugut",
@@ -642,7 +652,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/raport-i-dap-se-per-ofrimin-e-sherbimeve-te-gjendjes-civile-per-periudhen-1-06-2026-deri-me-31-08-2026/",
    "data": "2026-12-02",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm vendim miratimi."
   },
   {
    "id": "mzhr",
@@ -662,7 +673,8 @@
    "faqja": "https://istog.rks-gov.net/njoftim-raporti-i-krm-ambienti/",
    "data": "2026-12-01",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm njoftim."
   },
   {
    "id": "k-obiliq",
@@ -693,7 +705,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/raport-financiar-janar-shtator-2026/",
    "data": "2026-12-02",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vetëm vendim miratimi; shifrat i kemi nga raporti i vetë komunës."
   },
   {
    "id": "k-gjakove",
@@ -814,7 +827,8 @@
    "faqja": "https://gracanica.rks-gov.net/sq/vendimi-nr-54-2026-kg-per-miratimin-e-raportit-nentemujor-financiar-per-vitin-2026/",
    "data": "2026-11-24",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Shpenzuar 9 muaj 2026: 6.666.093,46 €, investime 634.800,79 €. Shtuar te buxheti i komunës."
   },
   {
    "id": "k-gjilan",
@@ -884,7 +898,8 @@
    "faqja": "https://kamenice.rks-gov.net/plan-veprimi-per-organizimin-e-zgjedhjeve-ne-bashkesite-lokale/",
    "data": "2026-11-26",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Orari i tubimeve për zgjedhjet në bashkësitë lokale, 10–28.12.2026."
   },
   {
    "id": "k-gjakove",
@@ -914,7 +929,8 @@
    "faqja": "https://gjakova.rks-gov.net/document/vendim-nr-33889-formohet-grupi-punues-per-pergatitjen-e-planit-te-veprimit-dhe-per-monitorimin-e-implementimit-e-rekomandimeve-per-raportin-e-auditorit/",
    "data": "2026-12-10",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Grup punues për rekomandimet e auditimit 2025."
   },
   {
    "id": "k-podujeve",
@@ -924,7 +940,8 @@
    "faqja": "https://podujeve.rks-gov.net/sr/odlukuo-usvajanju-projekta-budzeta-opstine-podujevo-za-2027-godinu-ibudzetskih-projekcija-2028-2029/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Buxheti 2027: 35.849.049 €, përputhet me platformën."
   },
   {
    "id": "k-vushtrri",
@@ -934,7 +951,8 @@
    "faqja": "https://vushtrri.rks-gov.net/vendim-per-aprovimin-e-buxhetit-te-komunes-se-vushtrrise-per-vitin-2027-si-dhe-projeksionet-per-vitin-2028-2029/",
    "data": "2026-12-01",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Buxheti 2027: 31.683.485 €, përputhet me platformën."
   },
   {
    "id": "k-istog",
@@ -944,7 +962,8 @@
    "faqja": "https://istog.rks-gov.net/vendim-i-buxhetit/",
    "data": "2026-11-27",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Vendimi për buxhetin 2027–2029; tabelat janë në skedar tjetër."
   },
   {
    "id": "k-skenderaj",
@@ -954,7 +973,8 @@
    "faqja": "https://skenderaj.rks-gov.net/vendim-per-miratimin-e-raporteve-perfundimtare-te-demeve-per-muajt-korrik-gusht-dhe-tetor-2026/",
    "data": "2026-12-07",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Dëme nga fatkeqësitë, korrik, gusht dhe tetor 2026."
   },
   {
    "id": "k-viti",
@@ -974,7 +994,8 @@
    "faqja": "https://viti.rks-gov.net/vendim-per-dhenien-e-pelqimit-institucional-dhe-mbeshtetjen-komunale-per-zhvillimin-e-projektei-investues-ne-fushen-e-teknologjis/",
    "data": "2026-12-07",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Pëlqim parimor për një projekt privat në Sllatinë; nuk është leje ndërtimi dhe as premtim publik."
   },
   {
    "id": "k-podujeve",
@@ -984,7 +1005,8 @@
    "faqja": "https://podujeve.rks-gov.net/sr/odlukao-povecanju-budzeta-i-novom-kodu-2/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Kod i ri buxhetor: 60.450 € participim i bizneseve (subvencione)."
   },
   {
    "id": "k-podujeve",
@@ -994,7 +1016,8 @@
    "faqja": "https://podujeve.rks-gov.net/sr/4-odlukao-povecanju-budzeta-i-novom-kodu/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Kod i ri buxhetor: 12.690 € participim (blegtori/shpezëtari)."
   },
   {
    "id": "k-malisheve",
@@ -1004,7 +1027,8 @@
    "faqja": "https://malisheve.rks-gov.net/vendim-per-leje-ndertimore-al-invest/",
    "data": "2026-12-02",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Leje ndërtimi private; nuk përdoret në platformë."
   },
   {
    "id": "k-rahovec",
@@ -1024,7 +1048,8 @@
    "faqja": "https://gjilan.rks-gov.net/sr/odluku-o-finansijskoj-podrsci-za-hraniteljske-porodice/",
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Gjilan: mbështetje financiare komunale për familjet strehuese."
   },
   {
    "id": "mashti",
@@ -1034,7 +1059,8 @@
    "faqja": "https://mash.rks-gov.net/sr/alldocuments/godisnji-statisticki-izvestaj-sa-obrazovnim-indikatorima-2025-2026/",
    "data": "2026-12-23",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Shtuar te «Shkollat sot» (data/arsimi-2025-26.json)."
   },
   {
    "id": "k-rahovec",
@@ -1074,7 +1100,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-se-prokurimit-per-vitin-2027/",
    "data": "2026-12-23",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 23.12.2026. Plan i brendshëm i prokurimit 2027, pa projekte."
   },
   {
    "id": "k-skenderaj",

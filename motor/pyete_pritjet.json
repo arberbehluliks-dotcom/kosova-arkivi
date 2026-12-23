@@ -446,5 +446,81 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Sa nxënës e kaluan maturën?",
+  "ka": [
+   "71,3%",
+   "13.342",
+   "gusht"
+  ],
+  "nuk": [
+   "undefined",
+   "Nuk kam të dhëna"
+  ]
+ },
+ {
+  "q": "Sa fëmijë shkojnë në kopsht?",
+  "ka": [
+   "46,5%",
+   "43,4%"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa nxënës ka një klasë?",
+  "ka": [
+   "16,1"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa nxënës ka në Kosovë?",
+  "ka": [
+   "302.575"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Rezultatet e testit të klasës së nëntë",
+  "ka": [
+   "48,4 nga 100"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa nxënës e braktisin shkollën?",
+  "ka": [
+   "1,62%"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa ka shpenzuar Graçanica?",
+  "ka": [
+   "€6,7 mln"
+  ],
+  "nuk": [
+   "Nuk kemi gjetur raport"
+  ]
+ },
+ {
+  "q": "Sa shkolla u ndërtuan sipas planit?",
+  "ka": [],
+  "nuk": [
+   "302.575",
+   "16,1",
+   "undefined"
+  ]
  }
 ]

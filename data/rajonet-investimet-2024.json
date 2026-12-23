@@ -1,0 +1,100 @@
+{
+ "id": "rajonet-investimet-2024",
+ "viti": 2024,
+ "burimi": "MZHR, Analiza e investimeve kapitale sipas rajoneve zhvillimore për vitin 2024, Tabela 7 (f. 23)",
+ "url": "https://mzhr.rks-gov.net/wp-content/uploads/2026/02/5836FABD-8298-4C0B-A1D9-90D0D254CBA9.pdf",
+ "arkivi": "arkivi/dokumentet/mzhr.rks-gov.net/5836FABD-8298-4C0B-A1D9-90D0D254CBA9-1913f2ec.pdf",
+ "shenim": "Vetëm projektet e ministrive që raporti i lidh me një komunë: 134.592.641,58 € nga 352.579.954,88 €. Pjesa tjetër (autoudhë, rrugë nacionale, shpronësime, kazerma etj.) nuk ndahet sipas rajoneve. Ndarja e komunave është kontrolluar me popullsinë e raportit (përputhje e plotë).",
+ "gjithsej": 352579954.88,
+ "ndara": 134592641.58,
+ "mes": 83.99,
+ "rajonet": [
+  [
+   "Juglindje",
+   180583,
+   19754716.25,
+   [
+    "Ferizaj",
+    "Hani i Elezit",
+    "Kaçanik",
+    "Shtërpcë",
+    "Shtime"
+   ]
+  ],
+  [
+   "Perëndim",
+   174031,
+   18687836.71,
+   [
+    "Deçan",
+    "Istog",
+    "Klinë",
+    "Pejë"
+   ]
+  ],
+  [
+   "Qendër",
+   506814,
+   51872539.61,
+   [
+    "Drenas",
+    "Fushë Kosovë",
+    "Graçanicë",
+    "Lipjan",
+    "Obiliq",
+    "Podujevë",
+    "Prishtinë"
+   ]
+  ],
+  [
+   "Lindje",
+   154669,
+   10990118.78,
+   [
+    "Gjilan",
+    "Kamenicë",
+    "Kllokot",
+    "Novobërdë",
+    "Partesh",
+    "Ranillug",
+    "Viti"
+   ]
+  ],
+  [
+   "Jugperëndim",
+   168329,
+   10497842.3,
+   [
+    "Gjakovë",
+    "Junik",
+    "Malishevë",
+    "Rahovec"
+   ]
+  ],
+  [
+   "Veri",
+   190591,
+   10433878.97,
+   [
+    "Leposaviq",
+    "Mitrovicë e Jugut",
+    "Mitrovicë e Veriut",
+    "Skënderaj",
+    "Vushtrri",
+    "Zubin Potok",
+    "Zveçan"
+   ]
+  ],
+  [
+   "Jug",
+   227498,
+   12355708.96,
+   [
+    "Dragash",
+    "Mamushë",
+    "Prizren",
+    "Suharekë"
+   ]
+  ]
+ ]
+}

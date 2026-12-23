@@ -346,3 +346,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Teste:** `motor/test_njoftimet.py` (vektori RFC 8291, mburoja, ndez/provo/fik, service worker-i).
 - **Pas provës së pronarit (Android):** «Raporto gabim» mbërriti nga telefoni (raporti «Prove»); njoftimet nuk u ndezën (asnjë kërkesë te serveri). Karta tani del edhe pa asgjë të ndjekur, shpjegon lejen pezull dhe bllokimin në Android (v210).
 - **Mbetet:** prova në telefonin e pronarit; në aplikacionin vendas njoftimet duhen lidhur me FCM/APNs.
+
+### 23.12.2026 (53) — Shkollat sot, Graçanica, investimet sipas rajoneve
+- **Arsimi 2025/26** (`data/arsimi-2025-26.json`, blloku `ARS`): karta «🏫 Shkollat sot» te objektivi 4 («Jeta në Kosovë») dhe te Ministria e Arsimit; «Pyete Kosovën» përgjigjet për maturën, kopshtet, klasën e 9-të, braktisjen, nxënësit për klasë. Vlerat 2024/25 përputhen me Raportin e KE-së 2026. Shpenzimet ndaj PBB-së (4,1%) nuk shfaqen: PBB-ja u rishikua më 18.12.
+- **SKZH 2030:** 5 tregues arsimi morën vlerën «Tani» pranë synimit, pa gjykim realizimi.
+- **Graçanicë:** 9 muaj 2026 = 6.666.093,46 € (kategoritë mbyllen në cent). Pa shpenzime 2026 mbeten 11 komuna.
+- **Investimet e shtetit për banor sipas 7 rajoneve, 2024** (`data/rajonet-investimet-2024.json`, blloku `RJI`): te «Buxheti» dhe te paneli i secilës komunë. Ndarja e 38 komunave u vërtetua me popullsinë e raportit.
+- **Buxheti 2027** u kryqëzua me vendimet e Vushtrrisë, Kamenicës dhe Podujevës: përputhet.
+- Gabim i kapur nga porta: `IDX.push` pas llogaritjes së `r.h` e ndal kërkimin; hyrjet e reja vihen para rreshtit `IDX.forEach` të dytë.
+- **Mbeten 50 dokumente**, ndër to: tabelat sipas komunave te analiza e MZHR-së 2024, raporti i KRM Ekoregjioni 2025 (57 f., skanim), projektet 2027 të Istogut dhe Hanit të Elezit, tri vlerësimet ex-post, planet 2027 të Skënderajt.

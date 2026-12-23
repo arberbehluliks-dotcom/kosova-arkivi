@@ -791,7 +791,7 @@
   "sdg": "SDG 4, 5, 8, 10",
   "p": 35,
   "n": {
-   "v": "PISA 2025: nxënës me të paktën nivelin 2 — lexim 16%, matematikë 15%, shkencë 21% (mesatarja e OECD: 69%, 65%, 74%). Matematika më e ulët se në 2022; lexim e shkencë pothuajse njësoj. Pikët mesatare nuk i kemi lexuar ende, ndaj nuk e krahasojmë me bazën",
+   "v": "PISA 2025, pikët: lexim 340, matematikë 350, shkencë 357. Të paktën nivelin 2 e arrijnë 16%, 15% dhe 21% e nxënësve (mesatarja e OECD: 69%, 65%, 74%)",
    "bu": "OECD, PISA 2025, shënimi për Kosovën (8.9.2026)",
    "u": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/kosovo_7d284f95-en.html",
    "ver": "2026-12-07"
@@ -806,7 +806,13 @@
   "s26": "Fillor: 100%; i mesëm i ulët: 93%; i mesëm i lartë: 87% (njësoj për vajzat)",
   "s30": "Fillor: 100%; i mesëm i ulët: 97%; i mesëm i lartë: 92% (njësoj për vajzat)",
   "sdg": "SDG 4, 5, 8, 10",
-  "p": 35
+  "p": 35,
+  "n": {
+   "v": "2025/26: fillor 98.8%; i mesëm i ulët 94.6%; i mesëm i lartë 85.2% (vajzat: 101.1%, 95.6%, 89.8%). Llogaritur me popullsinë e regjistrimit 2024",
+   "bu": "MASHTI, Raporti statistikor 2025–2026",
+   "u": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf",
+   "ver": "2026-12-23"
+  }
  },
  {
   "k": "4",
@@ -828,7 +834,13 @@
   "s26": "Total: nën 1%; vajzat: nën 1%; romë, ashkali, egjiptianë: 6%",
   "s30": "Total: nën 1%; vajzat: nën 1%; romë, ashkali, egjiptianë: nën 4%",
   "sdg": "SDG 4, 5, 8, 10",
-  "p": 36
+  "p": 36,
+  "n": {
+   "v": "2025/26: 3.1% në klasat 1–9. Vlerësim i Ministrisë me metodë tjetër, ndaj nuk krahasohet drejtpërdrejt me nisjen",
+   "bu": "MASHTI, Raporti statistikor 2025–2026",
+   "u": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf",
+   "ver": "2026-12-23"
+  }
  },
  {
   "k": "4",
@@ -861,7 +873,13 @@
   "s26": "100%",
   "s30": "100%",
   "sdg": "SDG 4, 5, 8, 10",
-  "p": 36
+  "p": 36,
+  "n": {
+   "v": "2025/26: 93.8% e fëmijëve 5 vjeç (një vit më parë 87.1%)",
+   "bu": "MASHTI, Raporti statistikor 2025–2026",
+   "u": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf",
+   "ver": "2026-12-23"
+  }
  },
  {
   "k": "4.1",
@@ -916,7 +934,13 @@
   "s26": "I detyrueshëm: nën 0.1%; i mesëm i lartë: 0.4%",
   "s30": "I detyrueshëm: nën 0.1%; i mesëm i lartë: 0.8%",
   "sdg": "SDG 4, 5, 8, 10",
-  "p": 37
+  "p": 37,
+  "n": {
+   "v": "2025/26: fillor 0.04%; i mesëm i ulët 0.10%; i mesëm i lartë 1.62%",
+   "bu": "MASHTI, Raporti statistikor 2025–2026",
+   "u": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf",
+   "ver": "2026-12-23"
+  }
  },
  {
   "k": "4.2",
