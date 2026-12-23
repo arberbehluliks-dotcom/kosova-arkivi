@@ -1,21 +1,15 @@
 [
 {
-"rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc1.px",
-"id": "silc1.px",
-"titulli": "Numri mesatar i dhomave në shtëpi në zonat urbane dhe rurale, 2018 - 2024",
-"perditesuar": "2026-01-16T11:07:55"
+"rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc9.px",
+"id": "silc9.px",
+"titulli": "Pajisjet apo mjetet afatgjata në ekonomitë familjare, 2018 - 2024",
+"perditesuar": "2026-01-16T15:26:47"
 },
 {
 "rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc10.px",
 "id": "silc10.px",
 "titulli": "Përballueshmëria e ekonomive familjare për të mbajtur shtëpinë të ngrohtë në mënyrë adekuate, 2018 - 2024",
 "perditesuar": "2026-01-19T09:02:44"
-},
-{
-"rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc11.px",
-"id": "silc11.px",
-"titulli": "rra financiare për kthimin e kredive për ekonomitë familjare në Kosovë  2018 - 2024",
-"perditesuar": "2026-01-16T13:23:45"
 },
 {
 "rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc12.px",
@@ -42,6 +36,12 @@
 "perditesuar": "2026-01-19T10:26:05"
 },
 {
+"rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc1.px",
+"id": "silc1.px",
+"titulli": "Numri mesatar i dhomave në shtëpi në zonat urbane dhe rurale, 2018 - 2024",
+"perditesuar": "2026-01-16T11:07:55"
+},
+{
 "rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc2.px",
 "id": "silc2.px",
 "titulli": "Mesatarja e numrit të dhomave për anëtar në ekonomitë familjare në Kosovë, 2018 - 2024",
@@ -58,6 +58,12 @@
 "id": "silc4.px",
 "titulli": "Barra financiare që paraqesin shpenzimet për strehim dhe banim në ekonomitë familjare, 2018 - 2024",
 "perditesuar": "2026-01-16T11:51:08"
+},
+{
+"rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc11.px",
+"id": "silc11.px",
+"titulli": "rra financiare për kthimin e kredive për ekonomitë familjare në Kosovë  2018 - 2024",
+"perditesuar": "2026-01-16T13:23:45"
 },
 {
 "rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc5.px",
@@ -88,12 +94,6 @@
 "id": "silc8_1.px",
 "titulli": "Ekonomitë familjare të cilat mund të përballojnë një shpenzim te papritur prej 200, 2023 - 2024",
 "perditesuar": "2026-01-16T15:22:14"
-},
-{
-"rruga": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës/silc9.px",
-"id": "silc9.px",
-"titulli": "Pajisjet apo mjetet afatgjata në ekonomitë familjare, 2018 - 2024",
-"perditesuar": "2026-01-16T15:26:47"
 },
 {
 "rruga": "Household budget survey/2 Household consumption in Kosovo/hbs04.px",
@@ -522,6 +522,18 @@
 "perditesuar": "2024-06-12T10:29:19"
 },
 {
+"rruga": "Education/10 Serbs school/edu54.px",
+"id": "edu54.px",
+"titulli": "Numri i mësimdhënësve në arsimin fillor dhe të mesëm të ulët sipaspërkatësisë etnike, 2015-2018",
+"perditesuar": "2018-06-22T14:27:27"
+},
+{
+"rruga": "Education/10 Serbs school/edu53.px",
+"id": "edu53.px",
+"titulli": "Mësimdhënësit në arsimin fillor dhe të mesëm të ulët sipas niveleve, 2015-2018",
+"perditesuar": "2018-06-22T14:26:31"
+},
+{
 "rruga": "Education/10 Serbs school/edu43.px",
 "id": "edu43.px",
 "titulli": "Numri i fëmijëve në arsimin parashkollor, 2015-2018",
@@ -580,18 +592,6 @@
 "id": "edu52.px",
 "titulli": "Numri i nxënësve në arsimin fillor dhe të mesëm të ulët sipas përkatësisë etnike, 2015-2018",
 "perditesuar": "2018-06-22T14:24:59"
-},
-{
-"rruga": "Education/10 Serbs school/edu53.px",
-"id": "edu53.px",
-"titulli": "Mësimdhënësit në arsimin fillor dhe të mesëm të ulët sipas niveleve, 2015-2018",
-"perditesuar": "2018-06-22T14:26:31"
-},
-{
-"rruga": "Education/10 Serbs school/edu54.px",
-"id": "edu54.px",
-"titulli": "Numri i mësimdhënësve në arsimin fillor dhe të mesëm të ulët sipaspërkatësisë etnike, 2015-2018",
-"perditesuar": "2018-06-22T14:27:27"
 },
 {
 "rruga": "Education/10 Serbs school/edu55.px",
@@ -714,16 +714,16 @@
 "perditesuar": "2024-06-13T12:53:42"
 },
 {
-"rruga": "Education/13 Other statistics/Kosovo illiteracy Rates 1999-2009.px",
-"id": "Kosovo illiteracy Rates 1999-2009.px",
-"titulli": "Shkalla e analfabetizmit në Kosovë 1999-2009",
-"perditesuar": "2015-05-21T09:29:02"
-},
-{
 "rruga": "Education/13 Other statistics/Number of children, pupils and students in public and private education 2009-2012.px",
 "id": "Number of children, pupils and students in public and private education 2009-2012.px",
 "titulli": "Numri i fëmijëve, nxënësve dhe studentëve në arsimin publik dhe privat 2009-2012",
 "perditesuar": "2015-06-15T09:33:07"
+},
+{
+"rruga": "Education/13 Other statistics/Kosovo illiteracy Rates 1999-2009.px",
+"id": "Kosovo illiteracy Rates 1999-2009.px",
+"titulli": "Shkalla e analfabetizmit në Kosovë 1999-2009",
+"perditesuar": "2015-05-21T09:29:02"
 },
 {
 "rruga": "Education/13 Other statistics/Schools, classes, teachers, pupils in public upper secondary education 2012-2014.px",
@@ -876,10 +876,40 @@
 "perditesuar": "2026-07-06T10:44:48"
 },
 {
+"rruga": "Agriculture/Agricultural Household Survey/tab17derra.px",
+"id": "tab17derra.px",
+"titulli": "Numri i derrave sipas peshës dhe destinimit, 2016 - 2025",
+"perditesuar": "2026-07-06T15:07:35"
+},
+{
+"rruga": "Agriculture/Agricultural Household Survey/Crop Production 2005-2012.px",
+"id": "Crop Production 2005-2012.px",
+"titulli": "Prodhimtaria bimore 2005 - 2012",
+"perditesuar": "2026-07-06T13:37:43"
+},
+{
+"rruga": "Agriculture/Agricultural Household Survey/Nr. of agri. households and agricultural legal.px",
+"id": "Nr. of agri. households and agricultural legal.px",
+"titulli": "Numri i ekonomive bujqësore (ekonomitë familjare bujqësore dhe subjektet juridike bujqësore) sipas rajoneve",
+"perditesuar": "2026-07-06T13:43:47"
+},
+{
+"rruga": "Agriculture/Agricultural Household Survey/ahs01.px",
+"id": "ahs01.px",
+"titulli": "Shfrytëzimi total i tokës brenda sektorit të ekonomive bujqësore, 2005 - 2013",
+"perditesuar": "2026-07-06T13:37:32"
+},
+{
 "rruga": "Agriculture/Agricultural Household Survey/aeb03Perimet.px",
 "id": "aeb03Perimet.px",
 "titulli": "Perime në tokë të punueshme - ara, sipërfaqja, prodhimi në fushë të hapur, serra, 2016 - 2025",
 "perditesuar": "2026-07-06T10:46:41"
+},
+{
+"rruga": "Agriculture/Agricultural Household Survey/kulturat e dyta.px",
+"id": "kulturat e dyta.px",
+"titulli": "Sipërfaqja dhe prodhimi me kulturave të dyta (pas korrjes së parë), 2017 - 2025",
+"perditesuar": "2026-07-06T13:42:10"
 },
 {
 "rruga": "Agriculture/Agricultural Household Survey/aeb04Perimet.px",
@@ -954,22 +984,22 @@
 "perditesuar": "2026-07-06T13:37:17"
 },
 {
-"rruga": "Agriculture/Agricultural Household Survey/ahs01.px",
-"id": "ahs01.px",
-"titulli": "Shfrytëzimi total i tokës brenda sektorit të ekonomive bujqësore, 2005 - 2013",
-"perditesuar": "2026-07-06T13:37:32"
+"rruga": "Agriculture/Agricultural Household Survey/tab23.px",
+"id": "tab23.px",
+"titulli": "Sipërfaqja e shfrytëzuar e tokës bujqësore, në të cilën janë përdorur pesticidet, 2016 - 2025",
+"perditesuar": "2026-07-06T15:09:12"
 },
 {
-"rruga": "Agriculture/Agricultural Household Survey/Crop Production 2005-2012.px",
-"id": "Crop Production 2005-2012.px",
-"titulli": "Prodhimtaria bimore 2005 - 2012",
-"perditesuar": "2026-07-06T13:37:43"
+"rruga": "Agriculture/Agricultural Household Survey/tab24.px",
+"id": "tab24.px",
+"titulli": "Struktura e shpenzimeve në fermë, 2016 - 2025",
+"perditesuar": "2026-07-06T15:10:44"
 },
 {
-"rruga": "Agriculture/Agricultural Household Survey/kulturat e dyta.px",
-"id": "kulturat e dyta.px",
-"titulli": "Sipërfaqja dhe prodhimi me kulturave të dyta (pas korrjes së parë), 2017 - 2025",
-"perditesuar": "2026-07-06T13:42:10"
+"rruga": "Agriculture/Agricultural Household Survey/tab12kafshetetherruajashteEB.px",
+"id": "tab12kafshetetherruajashteEB.px",
+"titulli": "Kafshët e therura në EB dhe jashtë EB-së, 2019 - 2025",
+"perditesuar": "2026-07-06T15:05:40"
 },
 {
 "rruga": "Agriculture/Agricultural Household Survey/njethundraket.px",
@@ -978,22 +1008,10 @@
 "perditesuar": "2026-07-06T13:43:28"
 },
 {
-"rruga": "Agriculture/Agricultural Household Survey/Nr. of agri. households and agricultural legal.px",
-"id": "Nr. of agri. households and agricultural legal.px",
-"titulli": "Numri i ekonomive bujqësore (ekonomitë familjare bujqësore dhe subjektet juridike bujqësore) sipas rajoneve",
-"perditesuar": "2026-07-06T13:43:47"
-},
-{
 "rruga": "Agriculture/Agricultural Household Survey/numrigjedhe.px",
 "id": "numrigjedhe.px",
 "titulli": "Numri i gjedheve sipas grupmoshave, gjinisë dhe destinimit, 2019 - 2025",
 "perditesuar": "2026-07-06T13:50:29"
-},
-{
-"rruga": "Agriculture/Agricultural Household Survey/shfrytezimimishit.px",
-"id": "shfrytezimimishit.px",
-"titulli": "Prodhimi dhe shfrytëzimi i mishit dhe produkteve tjera blegtorale në EB, 2019 - 2025",
-"perditesuar": "2026-07-06T13:53:10"
 },
 {
 "rruga": "Agriculture/Agricultural Household Survey/tab10qumesht.px",
@@ -1014,34 +1032,16 @@
 "perditesuar": "2026-07-10T13:28:30"
 },
 {
-"rruga": "Agriculture/Agricultural Household Survey/tab12kafshetetherruajashteEB.px",
-"id": "tab12kafshetetherruajashteEB.px",
-"titulli": "Kafshët e therura në EB dhe jashtë EB-së, 2019 - 2025",
-"perditesuar": "2026-07-06T15:05:40"
-},
-{
-"rruga": "Agriculture/Agricultural Household Survey/tab17derra.px",
-"id": "tab17derra.px",
-"titulli": "Numri i derrave sipas peshës dhe destinimit, 2016 - 2025",
-"perditesuar": "2026-07-06T15:07:35"
-},
-{
 "rruga": "Agriculture/Agricultural Household Survey/tab1pminerale.px",
 "id": "tab1pminerale.px",
 "titulli": "Përdorimi i plehrave minerale në kulturat bujqësore, 2016 - 2025",
 "perditesuar": "2026-07-06T13:55:06"
 },
 {
-"rruga": "Agriculture/Agricultural Household Survey/tab23.px",
-"id": "tab23.px",
-"titulli": "Sipërfaqja e shfrytëzuar e tokës bujqësore, në të cilën janë përdorur pesticidet, 2016 - 2025",
-"perditesuar": "2026-07-06T15:09:12"
-},
-{
-"rruga": "Agriculture/Agricultural Household Survey/tab24.px",
-"id": "tab24.px",
-"titulli": "Struktura e shpenzimeve në fermë, 2016 - 2025",
-"perditesuar": "2026-07-06T15:10:44"
+"rruga": "Agriculture/Agricultural Household Survey/shfrytezimimishit.px",
+"id": "shfrytezimimishit.px",
+"titulli": "Prodhimi dhe shfrytëzimi i mishit dhe produkteve tjera blegtorale në EB, 2019 - 2025",
+"perditesuar": "2026-07-06T13:53:10"
 },
 {
 "rruga": "Agriculture/Agriculture Price and Price Index/Indeksi i Çmimeve tè Inputeve dhe Çmimet në Bujqësi",
@@ -1056,22 +1056,16 @@
 "dosje": true
 },
 {
-"rruga": "Agriculture/Economic Accounts for Agriculture/eaa02.px",
-"id": "eaa02.px",
-"titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime aktuale, milion euro, 2005-2022 , 2015=100",
-"perditesuar": "2024-09-09T09:31:43"
-},
-{
 "rruga": "Agriculture/Economic Accounts for Agriculture/eaa02=2020.px",
 "id": "eaa02=2020.px",
 "titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime aktuale, milion euro, 2020 - 2025, 2020=100",
 "perditesuar": "2026-08-31T10:58:10"
 },
 {
-"rruga": "Agriculture/Economic Accounts for Agriculture/eaa02b.px",
-"id": "eaa02b.px",
-"titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime aktuale, milion euro, 2005-2022, 2015=100",
-"perditesuar": "2024-09-09T09:32:00"
+"rruga": "Agriculture/Economic Accounts for Agriculture/eaa02.px",
+"id": "eaa02.px",
+"titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime aktuale, milion euro, 2005-2022 , 2015=100",
+"perditesuar": "2024-09-09T09:31:43"
 },
 {
 "rruga": "Agriculture/Economic Accounts for Agriculture/eaa02b=2020.px",
@@ -1080,10 +1074,10 @@
 "perditesuar": "2026-08-31T10:58:14"
 },
 {
-"rruga": "Agriculture/Economic Accounts for Agriculture/eaa03a.px",
-"id": "eaa03a.px",
-"titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime konstante, milion euro, 2005-2022, 2015=100",
-"perditesuar": "2024-09-09T09:32:18"
+"rruga": "Agriculture/Economic Accounts for Agriculture/eaa02b.px",
+"id": "eaa02b.px",
+"titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime aktuale, milion euro, 2005-2022, 2015=100",
+"perditesuar": "2024-09-09T09:32:00"
 },
 {
 "rruga": "Agriculture/Economic Accounts for Agriculture/eaa03a=2020.px",
@@ -1092,16 +1086,22 @@
 "perditesuar": "2026-08-31T10:58:19"
 },
 {
-"rruga": "Agriculture/Economic Accounts for Agriculture/eaa03b.px",
-"id": "eaa03b.px",
+"rruga": "Agriculture/Economic Accounts for Agriculture/eaa03a.px",
+"id": "eaa03a.px",
 "titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime konstante, milion euro, 2005-2022, 2015=100",
-"perditesuar": "2024-09-09T09:32:34"
+"perditesuar": "2024-09-09T09:32:18"
 },
 {
 "rruga": "Agriculture/Economic Accounts for Agriculture/eaa03b=2020.px",
 "id": "eaa03b=2020.px",
 "titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime konstante, milion euro, 2020 - 2025, 2020=100",
 "perditesuar": "2026-08-31T10:59:31"
+},
+{
+"rruga": "Agriculture/Economic Accounts for Agriculture/eaa03b.px",
+"id": "eaa03b.px",
+"titulli": "Llogaritë Ekonomike për Bujqësi - vlerat me çmime konstante, milion euro, 2005-2022, 2015=100",
+"perditesuar": "2024-09-09T09:32:34"
 },
 {
 "rruga": "Agriculture/Agriculture census 2014/3 Livestock",
@@ -1234,6 +1234,12 @@
 "id": "CCI04.px",
 "titulli": "Peshat, ndryshimet tremujore dhe vjetore sipas kategorive të Kostove, 2018",
 "perditesuar": "2026-12-15T13:38:22"
+},
+{
+"rruga": "Prices/Purchasing power parities/ppp_tab01.px",
+"id": "ppp_tab01.px",
+"titulli": "Indekset e nivelit të çmimeve për konsumin e ekonomive familjare: Kosova, vendet e BE-së dhe vende të tjera (BE27_2020=100), 2023-2025",
+"perditesuar": "2026-12-23T11:15:30"
 },
 {
 "rruga": "Justice/Jurisprudenca për Persona Madhorë/law01.px",
@@ -1428,22 +1434,58 @@
 "perditesuar": "2026-12-16T11:48:42"
 },
 {
-"rruga": "Energy/Yearly indicator/energy02.px",
-"id": "energy02.px",
-"titulli": "Treguesit e efiçencës së energjisë në sektorin e amvisërive",
-"perditesuar": "2025-07-29T10:07:42"
-},
-{
-"rruga": "Energy/Yearly indicator/energy03.px",
-"id": "energy03.px",
-"titulli": "Treguesit e efiçencës së energjisë në sektorin e industrisë",
-"perditesuar": "2025-07-29T10:07:47"
-},
-{
 "rruga": "Energy/Yearly indicator/tab1.px",
 "id": "tab1.px",
 "titulli": "Pasqyra e sasisë së energjisë së burimeve(produkteve) primare energjetike në dispozicion(ktoe), 2013 - 2024",
 "perditesuar": "2025-07-29T10:12:22"
+},
+{
+"rruga": "Energy/Yearly indicator/tab2.px",
+"id": "tab2.px",
+"titulli": "Pasqyra e sasisë së thëngjillit si burim primar në dispozicion (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T10:13:22"
+},
+{
+"rruga": "Energy/Yearly indicator/tab3.px",
+"id": "tab3.px",
+"titulli": "Pasqyra e sasisë së produkteve të naftës (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T10:14:33"
+},
+{
+"rruga": "Energy/Yearly indicator/tab4.px",
+"id": "tab4.px",
+"titulli": "Pasqyra e pjesëmarrjes së gjithë sektorëve në konsumin final energjetik (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T10:23:46"
+},
+{
+"rruga": "Energy/Yearly indicator/tab5.px",
+"id": "tab5.px",
+"titulli": "Konsumi final jo energjetik (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T11:13:24"
+},
+{
+"rruga": "Energy/Yearly indicator/tab6.px",
+"id": "tab6.px",
+"titulli": "Pasqyra e konsumit final të të gjitha burimeve të energjisë (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T11:16:56"
+},
+{
+"rruga": "Energy/Yearly indicator/tab7.px",
+"id": "tab7.px",
+"titulli": "Pasqyra e konsumit final të thëngjillit (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T11:22:23"
+},
+{
+"rruga": "Energy/Yearly indicator/tab8.px",
+"id": "tab8.px",
+"titulli": "Pasqyra e konsumit final të produkteve të naftës (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T11:32:35"
+},
+{
+"rruga": "Energy/Yearly indicator/tab9.px",
+"id": "tab9.px",
+"titulli": "Pasqyra e konsumit të energjisë elektrike (ktoe), 2012 - 2024",
+"perditesuar": "2025-07-29T13:56:39"
 },
 {
 "rruga": "Energy/Yearly indicator/tab10.px",
@@ -1506,12 +1548,6 @@
 "perditesuar": "2025-07-29T15:03:33"
 },
 {
-"rruga": "Energy/Yearly indicator/tab2.px",
-"id": "tab2.px",
-"titulli": "Pasqyra e sasisë së thëngjillit si burim primar në dispozicion (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T10:13:22"
-},
-{
 "rruga": "Energy/Yearly indicator/tab20.px",
 "id": "tab20.px",
 "titulli": "Pasqyra e konsumit e të gjitha llojeve të thëngjillit në sektorin e shërbimeve (ktoe), 2012 - 2024",
@@ -1566,46 +1602,16 @@
 "perditesuar": "2025-07-31T10:59:43"
 },
 {
-"rruga": "Energy/Yearly indicator/tab3.px",
-"id": "tab3.px",
-"titulli": "Pasqyra e sasisë së produkteve të naftës (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T10:14:33"
+"rruga": "Energy/Yearly indicator/energy02.px",
+"id": "energy02.px",
+"titulli": "Treguesit e efiçencës së energjisë në sektorin e amvisërive",
+"perditesuar": "2025-07-29T10:07:42"
 },
 {
-"rruga": "Energy/Yearly indicator/tab4.px",
-"id": "tab4.px",
-"titulli": "Pasqyra e pjesëmarrjes së gjithë sektorëve në konsumin final energjetik (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T10:23:46"
-},
-{
-"rruga": "Energy/Yearly indicator/tab5.px",
-"id": "tab5.px",
-"titulli": "Konsumi final jo energjetik (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T11:13:24"
-},
-{
-"rruga": "Energy/Yearly indicator/tab6.px",
-"id": "tab6.px",
-"titulli": "Pasqyra e konsumit final të të gjitha burimeve të energjisë (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T11:16:56"
-},
-{
-"rruga": "Energy/Yearly indicator/tab7.px",
-"id": "tab7.px",
-"titulli": "Pasqyra e konsumit final të thëngjillit (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T11:22:23"
-},
-{
-"rruga": "Energy/Yearly indicator/tab8.px",
-"id": "tab8.px",
-"titulli": "Pasqyra e konsumit final të produkteve të naftës (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T11:32:35"
-},
-{
-"rruga": "Energy/Yearly indicator/tab9.px",
-"id": "tab9.px",
-"titulli": "Pasqyra e konsumit të energjisë elektrike (ktoe), 2012 - 2024",
-"perditesuar": "2025-07-29T13:56:39"
+"rruga": "Energy/Yearly indicator/energy03.px",
+"id": "energy03.px",
+"titulli": "Treguesit e efiçencës së energjisë në sektorin e industrisë",
+"perditesuar": "2025-07-29T10:07:47"
 },
 {
 "rruga": "Tourism and hotels/Treguesit 3 Mujorë/ht01a.px",
@@ -1626,18 +1632,6 @@
 "perditesuar": "2021-03-08T11:17:47"
 },
 {
-"rruga": "Tourism and hotels/Treguesit 3 Mujorë/tab05.px",
-"id": "tab05.px",
-"titulli": "Numri i vizitorëve vendor dhe net-qëndrimet e tyre sipas  regjioneve, 2016-1  - 2020-4",
-"perditesuar": "2021-03-08T11:26:14"
-},
-{
-"rruga": "Tourism and hotels/Treguesit 3 Mujorë/tab06.px",
-"id": "tab06.px",
-"titulli": "Numri i vizitorëve të jashtëm  dhe netëqëndrimet e tyre nëpër regjionet e Kosovës, sipas tremujorëve, nga 2008-1 - 2020-4",
-"perditesuar": "2021-03-08T11:28:08"
-},
-{
 "rruga": "Tourism and hotels/Treguesit 3 Mujorë/tab07.px",
 "id": "tab07.px",
 "titulli": "Numri i vizitorëve vendor dhe të jashtëm, dhe netëqëndrimet e tyre nëpër regjionet e Kosovës, sipas tremujorëve 2016 -1 -  TM2 2020-4",
@@ -1648,6 +1642,18 @@
 "id": "tab41.px",
 "titulli": "Kapacitetet hoteliere në Kosovë sipas llojit të akomodimit, 2018-2020 TM4",
 "perditesuar": "2021-03-08T11:39:17"
+},
+{
+"rruga": "Tourism and hotels/Treguesit 3 Mujorë/tab05.px",
+"id": "tab05.px",
+"titulli": "Numri i vizitorëve vendor dhe net-qëndrimet e tyre sipas  regjioneve, 2016-1  - 2020-4",
+"perditesuar": "2021-03-08T11:26:14"
+},
+{
+"rruga": "Tourism and hotels/Treguesit 3 Mujorë/tab06.px",
+"id": "tab06.px",
+"titulli": "Numri i vizitorëve të jashtëm  dhe netëqëndrimet e tyre nëpër regjionet e Kosovës, sipas tremujorëve, nga 2008-1 - 2020-4",
+"perditesuar": "2021-03-08T11:28:08"
 },
 {
 "rruga": "Tourism and hotels/Treguesit mujorë/tab01.px",
@@ -1668,18 +1674,6 @@
 "perditesuar": "2026-12-10T09:40:51"
 },
 {
-"rruga": "Tourism and hotels/Treguesit vjetor/ht01.px",
-"id": "ht01.px",
-"titulli": "Kapacitetet hoteliere në Kosovë sipas llojit të akomodimit për vitin, 2018 - 2025",
-"perditesuar": "2026-06-12T13:04:36"
-},
-{
-"rruga": "Tourism and hotels/Treguesit vjetor/ht02.px",
-"id": "ht02.px",
-"titulli": "Kapacitetet hoteliere në Kosovë sipas regjionit për vitet, 2017 - 2025",
-"perditesuar": "2026-06-12T13:04:53"
-},
-{
 "rruga": "Tourism and hotels/Treguesit vjetor/ht03.px",
 "id": "ht03.px",
 "titulli": "Numri i vizitorëve dhe netëqëndrimet (vendor dhe të jashtëm) sipas regjioneve, 2008 - 2025",
@@ -1696,6 +1690,18 @@
 "id": "ht05.px",
 "titulli": "Numri i vizitorëve të jashtëm dhe netë qëndrimet sipas shteteve prej nga vijnë, 2008 - 2025",
 "perditesuar": "2026-06-12T13:05:36"
+},
+{
+"rruga": "Tourism and hotels/Treguesit vjetor/ht01.px",
+"id": "ht01.px",
+"titulli": "Kapacitetet hoteliere në Kosovë sipas llojit të akomodimit për vitin, 2018 - 2025",
+"perditesuar": "2026-06-12T13:04:36"
+},
+{
+"rruga": "Tourism and hotels/Treguesit vjetor/ht02.px",
+"id": "ht02.px",
+"titulli": "Kapacitetet hoteliere në Kosovë sipas regjionit për vitet, 2017 - 2025",
+"perditesuar": "2026-06-12T13:04:53"
 },
 {
 "rruga": "Investimet në Ndërrmarrje/inv01.px",
@@ -1726,12 +1732,6 @@
 "id": "inv05.px",
 "titulli": "Blerjet e reja, të importuara dhe investime në vijim, 2018 - 2025",
 "perditesuar": "2026-11-03T11:58:49"
-},
-{
-"rruga": "Investimet në Ndërrmarrje/inv06.px",
-"id": "inv06.px",
-"titulli": "Burimet e investimeve, 2018 - 2025",
-"perditesuar": "2026-11-03T11:59:02"
 },
 {
 "rruga": "Investimet në Ndërrmarrje/inv07.px",
@@ -1768,6 +1768,54 @@
 "id": "inv12.px",
 "titulli": "Investimet Publike, 2019 - 2025",
 "perditesuar": "2026-11-03T12:00:48"
+},
+{
+"rruga": "Investimet në Ndërrmarrje/inv06.px",
+"id": "inv06.px",
+"titulli": "Burimet e investimeve, 2018 - 2025",
+"perditesuar": "2026-11-03T11:59:02"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura01.px",
+"id": "cultura01.px",
+"titulli": "Numri i shfaqjeve, premierave dhe spektatorëve në Teatro 2022 - 2024",
+"perditesuar": "2025-10-21T13:12:01"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura02.px",
+"id": "cultura02.px",
+"titulli": "Numri i ekspozitave dhe vizitorë në Galeritë e Artit 2021 - 2024",
+"perditesuar": "2025-10-21T13:12:47"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura03.px",
+"id": "cultura03.px",
+"titulli": "Numri i filmave dhe shikuesve në Kinema 2021 - 2024",
+"perditesuar": "2025-10-21T13:14:33"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura05.px",
+"id": "cultura05.px",
+"titulli": "Punësimi në kulturë 2021 - 2024",
+"perditesuar": "2025-10-21T13:37:29"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura06.px",
+"id": "cultura06.px",
+"titulli": "Përdorimi i internetit për qëllime kulturore sipas gjinisë, (në %)  2022 - 2024",
+"perditesuar": "2025-10-21T13:41:40"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura07.px",
+"id": "cultura07.px",
+"titulli": "Përdorimi i internetit në kulturë për blerjet online sipas gjinisë 2023 - 2024",
+"perditesuar": "2025-10-21T13:43:28"
+},
+{
+"rruga": "Culture and sport/Culture Statistics/cultura08.px",
+"id": "cultura08.px",
+"titulli": "Përdorimi i internetit në kulturë për blerjet online sipas grupmoshës 2023",
+"perditesuar": "2025-10-21T13:44:00"
 },
 {
 "rruga": "Culture and sport/Culture Statistics/cult01.px",
@@ -1866,52 +1914,10 @@
 "perditesuar": "2022-10-17T14:46:34"
 },
 {
-"rruga": "Culture and sport/Culture Statistics/cultura01.px",
-"id": "cultura01.px",
-"titulli": "Numri i shfaqjeve, premierave dhe spektatorëve në Teatro 2022 - 2024",
-"perditesuar": "2025-10-21T13:12:01"
-},
-{
-"rruga": "Culture and sport/Culture Statistics/cultura02.px",
-"id": "cultura02.px",
-"titulli": "Numri i ekspozitave dhe vizitorë në Galeritë e Artit 2021 - 2024",
-"perditesuar": "2025-10-21T13:12:47"
-},
-{
-"rruga": "Culture and sport/Culture Statistics/cultura03.px",
-"id": "cultura03.px",
-"titulli": "Numri i filmave dhe shikuesve në Kinema 2021 - 2024",
-"perditesuar": "2025-10-21T13:14:33"
-},
-{
 "rruga": "Culture and sport/Culture Statistics/cultura04.px",
 "id": "cultura04.px",
 "titulli": "Përqindja e studentëve të regjistruar në fushat e kulturës ndaj totalit të studentëve të regjistruar (Bachelor dhe Master) sipas gjinisë 2021/2022 - 2024/2025",
 "perditesuar": "2025-10-21T13:36:34"
-},
-{
-"rruga": "Culture and sport/Culture Statistics/cultura05.px",
-"id": "cultura05.px",
-"titulli": "Punësimi në kulturë 2021 - 2024",
-"perditesuar": "2025-10-21T13:37:29"
-},
-{
-"rruga": "Culture and sport/Culture Statistics/cultura06.px",
-"id": "cultura06.px",
-"titulli": "Përdorimi i internetit për qëllime kulturore sipas gjinisë, (në %)  2022 - 2024",
-"perditesuar": "2025-10-21T13:41:40"
-},
-{
-"rruga": "Culture and sport/Culture Statistics/cultura07.px",
-"id": "cultura07.px",
-"titulli": "Përdorimi i internetit në kulturë për blerjet online sipas gjinisë 2023 - 2024",
-"perditesuar": "2025-10-21T13:43:28"
-},
-{
-"rruga": "Culture and sport/Culture Statistics/cultura08.px",
-"id": "cultura08.px",
-"titulli": "Përdorimi i internetit në kulturë për blerjet online sipas grupmoshës 2023",
-"perditesuar": "2025-10-21T13:44:00"
 },
 {
 "rruga": "Culture and sport/Culture Statistics/cultura09.px",
@@ -1926,16 +1932,16 @@
 "perditesuar": "2025-10-21T14:23:14"
 },
 {
-"rruga": "Culture and sport/Sport Statistics/sport01.px",
-"id": "sport01.px",
-"titulli": "Numri i klubeve,stërvitjeve,ndeshjeve,shikuesve dhe sportistëve, 2008-2013",
-"perditesuar": "2017-10-30T13:50:19"
-},
-{
 "rruga": "Culture and sport/Sport Statistics/sport02.px",
 "id": "sport02.px",
 "titulli": "Numri i trajnerëve të licencuar dhe të palicencuar, 2008-2013",
 "perditesuar": "2017-10-30T13:18:13"
+},
+{
+"rruga": "Culture and sport/Sport Statistics/sport01.px",
+"id": "sport01.px",
+"titulli": "Numri i klubeve,stërvitjeve,ndeshjeve,shikuesve dhe sportistëve, 2008-2013",
+"perditesuar": "2017-10-30T13:50:19"
 },
 {
 "rruga": "National and government accounts/National accounts/Quarterly national accounts",
@@ -1962,16 +1968,16 @@
 "dosje": true
 },
 {
-"rruga": "Environment/Llogaritë e Emetimeve në Ajër/tab01.px",
-"id": "tab01.px",
-"titulli": "Llogaritë e Emetimeve nga Ndotësit e Ajrit (sipas llojeve të industrisë), CO2,CH4, N2O dhe CO2 bio, (Gg), 2021",
-"perditesuar": "2026-09-28T12:12:09"
-},
-{
 "rruga": "Environment/Llogaritë e Emetimeve në Ajër/tab01_new.px",
 "id": "tab01_new.px",
 "titulli": "Llogaritë e Emetimeve nga Ndotësit e Ajrit (bazuar në konsumin e energjisë), (njësia Gg), 2022",
 "perditesuar": "2026-09-28T12:12:33"
+},
+{
+"rruga": "Environment/Llogaritë e Emetimeve në Ajër/tab01.px",
+"id": "tab01.px",
+"titulli": "Llogaritë e Emetimeve nga Ndotësit e Ajrit (sipas llojeve të industrisë), CO2,CH4, N2O dhe CO2 bio, (Gg), 2021",
+"perditesuar": "2026-09-28T12:12:09"
 },
 {
 "rruga": "Environment/Llogaritë e Emetimeve në Ajër/tab02.px",
@@ -2118,12 +2124,6 @@
 "perditesuar": "2026-03-16T11:21:29"
 },
 {
-"rruga": "Environment/Uji/tab27.px",
-"id": "tab27.px",
-"titulli": "Furnizimi më ujë nga Ibër Lepenci (njësia=106mł), 2010-2023",
-"perditesuar": "2026-03-16T11:21:34"
-},
-{
 "rruga": "Environment/Uji/tab28.px",
 "id": "tab28.px",
 "titulli": "Sasia e ujit të shfrytëzuar nga T.C. Kosova B dhe T.C. Kosova A (njësia=106mł), 2010-2023",
@@ -2134,6 +2134,12 @@
 "id": "tab29.px",
 "titulli": "Uji i shfrytëzuar nga Termocentralet Kosova A dhe B (njësia=106mł), 2010-2017",
 "perditesuar": "2026-03-16T11:21:47"
+},
+{
+"rruga": "Environment/Uji/tab27.px",
+"id": "tab27.px",
+"titulli": "Furnizimi më ujë nga Ibër Lepenci (njësia=106mł), 2010-2023",
+"perditesuar": "2026-03-16T11:21:34"
 },
 {
 "rruga": "Population/Marriages and divorces/Marriages",
@@ -2164,6 +2170,12 @@
 "id": "Mortality",
 "titulli": "Vdekjet sipas komunave",
 "dosje": true
+},
+{
+"rruga": "Population/Migration/test01.px",
+"id": "test01.px",
+"titulli": "Numri i emigrantëve, 2001-2011",
+"perditesuar": "2023-06-13T14:37:15"
 },
 {
 "rruga": "Population/Migration/tab01.px",
@@ -2280,22 +2292,10 @@
 "perditesuar": "2023-06-13T14:36:56"
 },
 {
-"rruga": "Population/Migration/test01.px",
-"id": "test01.px",
-"titulli": "Numri i emigrantëve, 2001-2011",
-"perditesuar": "2023-06-13T14:37:15"
-},
-{
 "rruga": "Population/Shkaqet e Vdekjeve/tab01.px",
 "id": "tab01.px",
 "titulli": "Vdekjet sipas gjinisë, 2017 - 2023",
 "perditesuar": "2026-12-11T12:17:01"
-},
-{
-"rruga": "Population/Shkaqet e Vdekjeve/tab017.px",
-"id": "tab017.px",
-"titulli": "Fatkeqësitë sipas vendit të ngjarjes, 2018-2019",
-"perditesuar": "2021-03-15T10:05:58"
 },
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab018.px",
@@ -2304,22 +2304,10 @@
 "perditesuar": "2021-03-15T10:06:35"
 },
 {
-"rruga": "Population/Shkaqet e Vdekjeve/tab019.px",
-"id": "tab019.px",
-"titulli": "Rangimi i 10 grupeve të shkaqeve të vdekjes sipas vendqëndrimit (komunës) në Kosovë,  2018 - 2021",
-"perditesuar": "2023-12-26T09:43:14"
-},
-{
 "rruga": "Population/Shkaqet e Vdekjeve/tab02.px",
 "id": "tab02.px",
 "titulli": "Vdekjeve e koduara dhe të pakoduara, 2018 - 2023",
 "perditesuar": "2026-12-11T12:20:02"
-},
-{
-"rruga": "Population/Shkaqet e Vdekjeve/tab020.px",
-"id": "tab020.px",
-"titulli": "Të vdekurit në Kosovë sipas klasifikimit të grupeve të sëmundjeve, 2014-2019",
-"perditesuar": "2023-12-26T10:14:17"
 },
 {
 "rruga": "Population/Shkaqet e Vdekjeve/tab03.px",
@@ -2380,6 +2368,24 @@
 "id": "tab16.px",
 "titulli": "Vdekjet e dhunshme, 2018-2019",
 "perditesuar": "2021-03-15T10:05:20"
+},
+{
+"rruga": "Population/Shkaqet e Vdekjeve/tab017.px",
+"id": "tab017.px",
+"titulli": "Fatkeqësitë sipas vendit të ngjarjes, 2018-2019",
+"perditesuar": "2021-03-15T10:05:58"
+},
+{
+"rruga": "Population/Shkaqet e Vdekjeve/tab019.px",
+"id": "tab019.px",
+"titulli": "Rangimi i 10 grupeve të shkaqeve të vdekjes sipas vendqëndrimit (komunës) në Kosovë,  2018 - 2021",
+"perditesuar": "2023-12-26T09:43:14"
+},
+{
+"rruga": "Population/Shkaqet e Vdekjeve/tab020.px",
+"id": "tab020.px",
+"titulli": "Të vdekurit në Kosovë sipas klasifikimit të grupeve të sëmundjeve, 2014-2019",
+"perditesuar": "2023-12-26T10:14:17"
 },
 {
 "rruga": "Population/Estimate, projection and structure of population/Population projection",
@@ -2448,34 +2454,10 @@
 "perditesuar": "2025-06-16T11:46:34"
 },
 {
-"rruga": "PRODCOM/prodcom1.px",
-"id": "prodcom1.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Ton), 2022",
-"perditesuar": "2025-06-16T09:33:29"
-},
-{
-"rruga": "PRODCOM/prodcom10.px",
-"id": "prodcom10.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Mwh), 2022",
-"perditesuar": "2025-06-16T09:41:33"
-},
-{
-"rruga": "PRODCOM/prodcom2.px",
-"id": "prodcom2.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Copë), 2022",
-"perditesuar": "2025-06-16T09:33:41"
-},
-{
-"rruga": "PRODCOM/prodcom3.px",
-"id": "prodcom3.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Kg), 2022",
-"perditesuar": "2025-06-16T09:34:23"
-},
-{
-"rruga": "PRODCOM/prodcom4.px",
-"id": "prodcom4.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Liter), 2022",
-"perditesuar": "2025-06-16T09:35:09"
+"rruga": "PRODCOM/prodcom6.px",
+"id": "prodcom6.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (m3), 2022",
+"perditesuar": "2025-06-16T09:36:58"
 },
 {
 "rruga": "PRODCOM/prodcom5.px",
@@ -2484,16 +2466,16 @@
 "perditesuar": "2025-06-16T09:36:10"
 },
 {
-"rruga": "PRODCOM/prodcom6.px",
-"id": "prodcom6.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (m3), 2022",
-"perditesuar": "2025-06-16T09:36:58"
-},
-{
 "rruga": "PRODCOM/prodcom7.px",
 "id": "prodcom7.px",
 "titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (m2), 2022",
 "perditesuar": "2025-06-16T09:37:38"
+},
+{
+"rruga": "PRODCOM/prodcom9.px",
+"id": "prodcom9.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (orë), 2022",
+"perditesuar": "2025-06-16T09:40:51"
 },
 {
 "rruga": "PRODCOM/prodcom8.px",
@@ -2502,10 +2484,34 @@
 "perditesuar": "2025-06-16T09:39:40"
 },
 {
-"rruga": "PRODCOM/prodcom9.px",
-"id": "prodcom9.px",
-"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (orë), 2022",
-"perditesuar": "2025-06-16T09:40:51"
+"rruga": "PRODCOM/prodcom10.px",
+"id": "prodcom10.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Mwh), 2022",
+"perditesuar": "2025-06-16T09:41:33"
+},
+{
+"rruga": "PRODCOM/prodcom1.px",
+"id": "prodcom1.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Ton), 2022",
+"perditesuar": "2025-06-16T09:33:29"
+},
+{
+"rruga": "PRODCOM/prodcom2.px",
+"id": "prodcom2.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Copë), 2022",
+"perditesuar": "2025-06-16T09:33:41"
+},
+{
+"rruga": "PRODCOM/prodcom4.px",
+"id": "prodcom4.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Liter), 2022",
+"perditesuar": "2025-06-16T09:35:09"
+},
+{
+"rruga": "PRODCOM/prodcom3.px",
+"id": "prodcom3.px",
+"titulli": "Prodhimi dhe shitja e produkteve kryesore industriale, në nivelin 6 shifror (Kg), 2022",
+"perditesuar": "2025-06-16T09:34:23"
 },
 {
 "rruga": "Statistical business register/Quarterly indicators/enterprises01.px",
@@ -2526,16 +2532,16 @@
 "perditesuar": "2024-01-30T10:03:57"
 },
 {
-"rruga": "Statistical business register/Quarterly indicators/tab02r.px",
-"id": "tab02r.px",
-"titulli": "Numri i ndërmarrjeve të regjistruara sipas seksioneve të aktiviteteve ekonomike, tipit dhe kategorisë së numrit të punësuarve, 2018 - 3 - 2023 - 4",
-"perditesuar": "2024-01-30T10:10:23"
-},
-{
 "rruga": "Statistical business register/Quarterly indicators/tab03r.px",
 "id": "tab03r.px",
 "titulli": "Numri i NVM-ve, 2018 - 3 - 2023 - 4",
 "perditesuar": "2024-01-30T10:13:07"
+},
+{
+"rruga": "Statistical business register/Quarterly indicators/tab02r.px",
+"id": "tab02r.px",
+"titulli": "Numri i ndërmarrjeve të regjistruara sipas seksioneve të aktiviteteve ekonomike, tipit dhe kategorisë së numrit të punësuarve, 2018 - 3 - 2023 - 4",
+"perditesuar": "2024-01-30T10:10:23"
 },
 {
 "rruga": "Statistical business register/Quarterly indicators/tab04r.px",
@@ -2814,16 +2820,22 @@
 "perditesuar": "2026-03-09T13:53:37"
 },
 {
-"rruga": "Census population/1_Demographic_Characteristics/census2021_00.px",
-"id": "census2021_00.px",
-"titulli": "Popullsia sipas gjinisë në Republikën e Kosovës 1921-2024",
-"perditesuar": "2025-02-19T11:34:18"
-},
-{
 "rruga": "Census population/1_Demographic_Characteristics/census2024_00.px",
 "id": "census2024_00.px",
 "titulli": "Numri i popullsisë sipas moshës së vetme, gjinisë dhe komunës, 2011 dhe 2024",
 "perditesuar": "2026-04-16T13:21:10"
+},
+{
+"rruga": "Census population/1_Demographic_Characteristics/census2024_03.px",
+"id": "census2024_03.px",
+"titulli": "Popullsia sipas gjinisë dhe grupmoshës dhe llojit te vendbanimit (urbane/rurale) për vitet 2011 dhe 2024",
+"perditesuar": "2025-02-28T11:50:18"
+},
+{
+"rruga": "Census population/1_Demographic_Characteristics/census2021_00.px",
+"id": "census2021_00.px",
+"titulli": "Popullsia sipas gjinisë në Republikën e Kosovës 1921-2024",
+"perditesuar": "2025-02-19T11:34:18"
 },
 {
 "rruga": "Census population/1_Demographic_Characteristics/census2024_01.px",
@@ -2838,22 +2850,10 @@
 "perditesuar": "2025-01-31T15:31:57"
 },
 {
-"rruga": "Census population/1_Demographic_Characteristics/census2024_03.px",
-"id": "census2024_03.px",
-"titulli": "Popullsia sipas gjinisë dhe grupmoshës dhe llojit te vendbanimit (urbane/rurale) për vitet 2011 dhe 2024",
-"perditesuar": "2025-02-28T11:50:18"
-},
-{
-"rruga": "Census population/1_Demographic_Characteristics/census2024_04.px",
-"id": "census2024_04.px",
-"titulli": "Popullsia sipas gjinisë dhe grupmoshës në nivel vendi dhe komune për vitet 2011 dhe 2024",
-"perditesuar": "2025-02-28T11:52:00"
-},
-{
-"rruga": "Census population/1_Demographic_Characteristics/census2024_05.px",
-"id": "census2024_05.px",
-"titulli": "Popullsia sipas përkatësisë etnike dhe gjinisë në nivel vendi dhe komune për vitet 2011 dhe 2024",
-"perditesuar": "2025-02-01T15:37:39"
+"rruga": "Census population/1_Demographic_Characteristics/census2024_11.px",
+"id": "census2024_11.px",
+"titulli": "Popullsia sipas grupmoshave, 1961- 2024",
+"perditesuar": "2025-02-28T11:57:06"
 },
 {
 "rruga": "Census population/1_Demographic_Characteristics/census2024_06.px",
@@ -2886,12 +2886,6 @@
 "perditesuar": "2025-01-31T15:43:48"
 },
 {
-"rruga": "Census population/1_Demographic_Characteristics/census2024_11.px",
-"id": "census2024_11.px",
-"titulli": "Popullsia sipas grupmoshave, 1961- 2024",
-"perditesuar": "2025-02-28T11:57:06"
-},
-{
 "rruga": "Census population/1_Demographic_Characteristics/census2024_12.px",
 "id": "census2024_12.px",
 "titulli": "Popullsia e Kosovës sipas etnicitetit në bazë të regjistrimeve 1948-2024",
@@ -2914,6 +2908,12 @@
 "id": "census2024_22.px",
 "titulli": "Popullsia sipas gjuhës amtare dhe gjinisë në nivel vendi dhe komune për vitet 2011 dhe 2024",
 "perditesuar": "2025-02-28T12:02:46"
+},
+{
+"rruga": "Census population/1_Demographic_Characteristics/census2024_04.px",
+"id": "census2024_04.px",
+"titulli": "Popullsia sipas gjinisë dhe grupmoshës në nivel vendi dhe komune për vitet 2011 dhe 2024",
+"perditesuar": "2025-02-28T11:52:00"
 },
 {
 "rruga": "Census population/1_Demographic_Characteristics/census2024_50.px",
@@ -2988,6 +2988,18 @@
 "perditesuar": "2025-06-11T10:33:27"
 },
 {
+"rruga": "Census population/1_Demographic_Characteristics/census2024_05.px",
+"id": "census2024_05.px",
+"titulli": "Popullsia sipas përkatësisë etnike dhe gjinisë në nivel vendi dhe komune për vitet 2011 dhe 2024",
+"perditesuar": "2025-02-01T15:37:39"
+},
+{
+"rruga": "Census population/1_Demographic_Characteristics/tab05census.px",
+"id": "tab05census.px",
+"titulli": "Popullsia sipas komunave gjinisë dhe grup-moshave, 2011 dhe 2024",
+"perditesuar": "2026-08-06T14:10:04"
+},
+{
 "rruga": "Census population/1_Demographic_Characteristics/tab01census.px",
 "id": "tab01census.px",
 "titulli": "Popullsia e Kosovës sipas regjistrimeve 1921 - 2024",
@@ -3010,12 +3022,6 @@
 "id": "tab04census.px",
 "titulli": "Popullsia sipas komunave gjinisë dhe grup-moshave 2024 (me vlerësim)",
 "perditesuar": "2026-12-17T13:20:48"
-},
-{
-"rruga": "Census population/1_Demographic_Characteristics/tab05census.px",
-"id": "tab05census.px",
-"titulli": "Popullsia sipas komunave gjinisë dhe grup-moshave, 2011 dhe 2024",
-"perditesuar": "2026-08-06T14:10:04"
 },
 {
 "rruga": "Census population/1_Demographic_Characteristics/tab06census.px",
@@ -3210,12 +3216,6 @@
 "perditesuar": "2025-02-18T15:26:25"
 },
 {
-"rruga": "Census population/5_Ndërtesat, banesat dhe ekonomitë familjare/estimationCensus1921_2024.px",
-"id": "estimationCensus1921_2024.px",
-"titulli": "Popullsia e Kosovës sipas regjistrimeve dhe vlerësimeve, 1921-2024",
-"perditesuar": "2025-07-17T15:49:50"
-},
-{
 "rruga": "Census population/5_Ndërtesat, banesat dhe ekonomitë familjare/tab01ncensus.px",
 "id": "tab01ncensus.px",
 "titulli": "Banesat sipas llojit, statusit të shfrytëzimit dhe tipit të vendbanimit nëpër Komuna 2024",
@@ -3316,6 +3316,12 @@
 "id": "tab17ncensus.px",
 "titulli": "Ndërtesat sipas vitit të ndërtimit dhe materialit të mureve të jashtme nëpër komuna 2024",
 "perditesuar": "2025-07-16T09:23:24"
+},
+{
+"rruga": "Census population/5_Ndërtesat, banesat dhe ekonomitë familjare/estimationCensus1921_2024.px",
+"id": "estimationCensus1921_2024.px",
+"titulli": "Popullsia e Kosovës sipas regjistrimeve dhe vlerësimeve, 1921-2024",
+"perditesuar": "2025-07-17T15:49:50"
 },
 {
 "rruga": "Census population/Qasja në ICT/tik01census.px",
@@ -3576,22 +3582,16 @@
 "perditesuar": "2025-02-05T12:26:56"
 },
 {
-"rruga": "Census population/Disability status/census2024_101.px",
-"id": "census2024_101.px",
-"titulli": "Pjesëmarrja e popullsisë me vështirësi (pak, shumë dhe nuk mundet fare) në raport me popullsinë totale, 2024",
-"perditesuar": "2025-02-05T14:16:53"
-},
-{
 "rruga": "Census population/Disability status/census2024_104.px",
 "id": "census2024_104.px",
 "titulli": "Popullsia me së paku një vështirësi afatgjate, sipas gjinisë dhe moshës 2011",
 "perditesuar": "2025-02-05T12:23:04"
 },
 {
-"rruga": "Census population/4_Labour market/3_census34.px",
-"id": "3_census34.px",
-"titulli": "Tregu i punës 2011-2024",
-"perditesuar": "2026-04-16T15:29:45"
+"rruga": "Census population/Disability status/census2024_101.px",
+"id": "census2024_101.px",
+"titulli": "Pjesëmarrja e popullsisë me vështirësi (pak, shumë dhe nuk mundet fare) në raport me popullsinë totale, 2024",
+"perditesuar": "2025-02-05T14:16:53"
 },
 {
 "rruga": "Census population/4_Labour market/census18.px",
@@ -3648,6 +3648,12 @@
 "perditesuar": "2016-04-01T11:40:13"
 },
 {
+"rruga": "Census population/4_Labour market/3_census34.px",
+"id": "3_census34.px",
+"titulli": "Tregu i punës 2011-2024",
+"perditesuar": "2026-04-16T15:29:45"
+},
+{
 "rruga": "Census population/4_Labour market/lc01ensus.px",
 "id": "lc01ensus.px",
 "titulli": "Popullsia sipas gjinisë dhe tipit të vendbanimit dhe popullsia në moshë pune 2024",
@@ -3702,22 +3708,28 @@
 "perditesuar": "2026-04-27T09:21:29"
 },
 {
-"rruga": "Census population/4_Labour market/lc11ensus.px",
-"id": "lc11ensus.px",
-"titulli": "Të punësuar sipas gjinisë dhe aktiviteteve ekonomike të ndara sipas divizionit – 4 shifror (15-64), 2024",
-"perditesuar": "2026-04-28T15:13:21"
-},
-{
 "rruga": "Census population/4_Labour market/lc12ensus.px",
 "id": "lc12ensus.px",
 "titulli": "Të punësuar sipas gjinisë, aktiviteteve ekonomike kryesore të ndara sipas sektorit dhe statusit të punësimit, 2024",
 "perditesuar": "2026-04-29T10:09:11"
 },
 {
+"rruga": "Census population/4_Labour market/lc11ensus.px",
+"id": "lc11ensus.px",
+"titulli": "Të punësuar sipas gjinisë dhe aktiviteteve ekonomike të ndara sipas divizionit – 4 shifror (15-64), 2024",
+"perditesuar": "2026-04-28T15:13:21"
+},
+{
 "rruga": "Census population/4_Labour market/lc13ensus.px",
 "id": "lc13ensus.px",
 "titulli": "Të punësuar sipas gjinisë, aktiviteteve ekonomike dhe statusit të punësimit sipas komunave (15-64), 2024",
 "perditesuar": "2026-05-05T13:49:11"
+},
+{
+"rruga": "Census population/4_Labour market/tab_5.12.px",
+"id": "tab_5.12.px",
+"titulli": "Të punësuarit sipas veprimtarisë kryesore, gjinisë dhe komunës 2011",
+"perditesuar": "2016-07-11T16:20:58"
 },
 {
 "rruga": "Census population/4_Labour market/tab_5.10.px",
@@ -3730,12 +3742,6 @@
 "id": "tab_5.11.px",
 "titulli": "Të punësuar sipas profesionit kryesor ,gjinisë dhe komunës 2011",
 "perditesuar": "2016-07-11T16:29:06"
-},
-{
-"rruga": "Census population/4_Labour market/tab_5.12.px",
-"id": "tab_5.12.px",
-"titulli": "Të punësuarit sipas veprimtarisë kryesore, gjinisë dhe komunës 2011",
-"perditesuar": "2016-07-11T16:20:58"
 },
 {
 "rruga": "Census population/4_Labour market/tab_5.13.px",
@@ -3972,22 +3978,16 @@
 "perditesuar": "2026-03-17T10:38:53"
 },
 {
-"rruga": "ICT/ICT in Households/TIK2point2.px",
-"id": "TIK2point2.px",
-"titulli": "Shpeshtësia e përdorimit të internetit nga individët në ekonomitë familjare gjatë 3 muajve të fundit në përqindje, 2017 - 2021",
-"perditesuar": "2026-03-17T10:39:01"
-},
-{
 "rruga": "ICT/ICT in Households/TIK2point2_1.px",
 "id": "TIK2point2_1.px",
 "titulli": "Shpeshtësia e përdorimit të internetit nga individët në ekonomitë familjare gjatë 3 muajve të fundit në përqindje, 2022 - 2025",
 "perditesuar": "2026-03-17T10:39:13"
 },
 {
-"rruga": "ICT/ICT in Households/TIK2point3.px",
-"id": "TIK2point3.px",
-"titulli": "Përdorimi i internetit disa herë gjatë dites në përqindje, 2018 - 2021",
-"perditesuar": "2026-03-17T10:39:18"
+"rruga": "ICT/ICT in Households/TIK2point2.px",
+"id": "TIK2point2.px",
+"titulli": "Shpeshtësia e përdorimit të internetit nga individët në ekonomitë familjare gjatë 3 muajve të fundit në përqindje, 2017 - 2021",
+"perditesuar": "2026-03-17T10:39:01"
 },
 {
 "rruga": "ICT/ICT in Households/TIK2point4.px",
@@ -3996,22 +3996,70 @@
 "perditesuar": "2026-03-17T10:39:22"
 },
 {
-"rruga": "ICT/ICT in Households/TIK3point1.px",
-"id": "TIK3point1.px",
-"titulli": "Përdorimi i internetit për qëllime private për shërbime publike, agjencitë qeveriare ose administrata, gjatë 12 muajve të fundit  në përqindje, 2017 - 2020",
-"perditesuar": "2026-03-17T10:39:26"
-},
-{
 "rruga": "ICT/ICT in Households/TIK3point1_1.px",
 "id": "TIK3point1_1.px",
 "titulli": "Përdorimi i internetit për qëllime private për shërbime publike, agjencitë qeveriare ose administrata,gjatë 12 muajve të fundit në përqindje, 2022",
 "perditesuar": "2026-03-17T10:39:31"
 },
 {
+"rruga": "ICT/ICT in Households/TIK3point1.px",
+"id": "TIK3point1.px",
+"titulli": "Përdorimi i internetit për qëllime private për shërbime publike, agjencitë qeveriare ose administrata, gjatë 12 muajve të fundit  në përqindje, 2017 - 2020",
+"perditesuar": "2026-03-17T10:39:26"
+},
+{
 "rruga": "ICT/ICT in Households/TIK4point1.px",
 "id": "TIK4point1.px",
 "titulli": "Blerja ose porosia e mallrave dhe shërbimeve në internet herën e fundit në përqindje, 2018 - 2025",
 "perditesuar": "2026-03-17T10:39:41"
+},
+{
+"rruga": "ICT/ICT in Households/TIK7point1.px",
+"id": "TIK7point1.px",
+"titulli": "Përdoruesit e internetit që shkarkuan/printuan ndonjë formular zyrtar nga një faqe interneti ose aplikacion i autoriteteve publike ose shërbimeve publike për qëllime private në 12 muajt e fundit,në përqindje, 2022 - 2025",
+"perditesuar": "2026-03-17T10:40:57"
+},
+{
+"rruga": "ICT/ICT in Households/TIK8point1.px",
+"id": "TIK8point1.px",
+"titulli": "Personat që përdoren pajisjet ose sistemet  të lidhura me internetin për qëllime private në 3 muajt e fundit, në përqindje, 2022",
+"perditesuar": "2026-03-17T10:41:02"
+},
+{
+"rruga": "ICT/ICT in Households/TIK9point1.px",
+"id": "TIK9point1.px",
+"titulli": "Pajisjet personale elektronike që u zëvendësuan ose nuk u përdorën më,në përqindje, 2022",
+"perditesuar": "2026-03-17T10:41:07"
+},
+{
+"rruga": "ICT/ICT in Households/TIK9point2.px",
+"id": "TIK9point2.px",
+"titulli": "Personat qe kane kryer  aktivitete mësimore në internet për qëllime arsimore profesionale ose private në 3 muajt e fundit, 2024 - 2025",
+"perditesuar": "2026-03-17T10:41:20"
+},
+{
+"rruga": "ICT/ICT in Households/TIK9point3.px",
+"id": "TIK9point3.px",
+"titulli": "Përdorimi i mjeteve gjeneruese të inteligjencës artificiale (IA) sipas qëllimit 2025",
+"perditesuar": "2026-03-17T10:41:31"
+},
+{
+"rruga": "ICT/ICT in Households/TIK9point4.px",
+"id": "TIK9point4.px",
+"titulli": "Përdorimi i mjeteve gjeneruese të inteligjencës artificiale (IA), 2025",
+"perditesuar": "2026-03-17T10:41:47"
+},
+{
+"rruga": "ICT/ICT in Households/TIK9point5.px",
+"id": "TIK9point5.px",
+"titulli": "Përdorimi i mjeteve gjeneruese të inteligjencës artificiale (IA) sipas qëllimit dhe grup-moshës, 2025",
+"perditesuar": "2026-03-17T10:41:57"
+},
+{
+"rruga": "ICT/ICT in Households/TIK2point3.px",
+"id": "TIK2point3.px",
+"titulli": "Përdorimi i internetit disa herë gjatë dites në përqindje, 2018 - 2021",
+"perditesuar": "2026-03-17T10:39:18"
 },
 {
 "rruga": "ICT/ICT in Households/TIK4point2.px",
@@ -4080,46 +4128,16 @@
 "perditesuar": "2026-03-17T10:40:41"
 },
 {
-"rruga": "ICT/ICT in Households/TIK7point1.px",
-"id": "TIK7point1.px",
-"titulli": "Përdoruesit e internetit që shkarkuan/printuan ndonjë formular zyrtar nga një faqe interneti ose aplikacion i autoriteteve publike ose shërbimeve publike për qëllime private në 12 muajt e fundit,në përqindje, 2022 - 2025",
-"perditesuar": "2026-03-17T10:40:57"
+"rruga": "ICT/ICT in Enterprise/tab07.px",
+"id": "tab07.px",
+"titulli": "Shpejtësia maksimale për shkarkim dokumentesh sipas madhësisë dhe aktivitetit ekonomik në përqindje, 2018-2021",
+"perditesuar": "2023-07-05T14:22:49"
 },
 {
-"rruga": "ICT/ICT in Households/TIK8point1.px",
-"id": "TIK8point1.px",
-"titulli": "Personat që përdoren pajisjet ose sistemet  të lidhura me internetin për qëllime private në 3 muajt e fundit, në përqindje, 2022",
-"perditesuar": "2026-03-17T10:41:02"
-},
-{
-"rruga": "ICT/ICT in Households/TIK9point1.px",
-"id": "TIK9point1.px",
-"titulli": "Pajisjet personale elektronike që u zëvendësuan ose nuk u përdorën më,në përqindje, 2022",
-"perditesuar": "2026-03-17T10:41:07"
-},
-{
-"rruga": "ICT/ICT in Households/TIK9point2.px",
-"id": "TIK9point2.px",
-"titulli": "Personat qe kane kryer  aktivitete mësimore në internet për qëllime arsimore profesionale ose private në 3 muajt e fundit, 2024 - 2025",
-"perditesuar": "2026-03-17T10:41:20"
-},
-{
-"rruga": "ICT/ICT in Households/TIK9point3.px",
-"id": "TIK9point3.px",
-"titulli": "Përdorimi i mjeteve gjeneruese të inteligjencës artificiale (IA) sipas qëllimit 2025",
-"perditesuar": "2026-03-17T10:41:31"
-},
-{
-"rruga": "ICT/ICT in Households/TIK9point4.px",
-"id": "TIK9point4.px",
-"titulli": "Përdorimi i mjeteve gjeneruese të inteligjencës artificiale (IA), 2025",
-"perditesuar": "2026-03-17T10:41:47"
-},
-{
-"rruga": "ICT/ICT in Households/TIK9point5.px",
-"id": "TIK9point5.px",
-"titulli": "Përdorimi i mjeteve gjeneruese të inteligjencës artificiale (IA) sipas qëllimit dhe grup-moshës, 2025",
-"perditesuar": "2026-03-17T10:41:57"
+"rruga": "ICT/ICT in Enterprise/tab08.px",
+"id": "tab08.px",
+"titulli": "Shkalla e funksionve të WEB faqes në ndërmarrje sipas madhësisë dhe aktivitetit ekonomik në përqindje, 2018-2021",
+"perditesuar": "2023-07-05T14:29:18"
 },
 {
 "rruga": "ICT/ICT in Enterprise/tab01.px",
@@ -4158,18 +4176,6 @@
 "perditesuar": "2023-09-20T11:18:26"
 },
 {
-"rruga": "ICT/ICT in Enterprise/tab07.px",
-"id": "tab07.px",
-"titulli": "Shpejtësia maksimale për shkarkim dokumentesh sipas madhësisë dhe aktivitetit ekonomik në përqindje, 2018-2021",
-"perditesuar": "2023-07-05T14:22:49"
-},
-{
-"rruga": "ICT/ICT in Enterprise/tab08.px",
-"id": "tab08.px",
-"titulli": "Shkalla e funksionve të WEB faqes në ndërmarrje sipas madhësisë dhe aktivitetit ekonomik në përqindje, 2018-2021",
-"perditesuar": "2023-07-05T14:29:18"
-},
-{
 "rruga": "Transport/Quarterly indicators/tr03.px",
 "id": "tr03.px",
 "titulli": "Kapaciteti hekurudhor, 2011 - 1 - 2022 - 4",
@@ -4206,16 +4212,16 @@
 "perditesuar": "2023-02-03T10:45:45"
 },
 {
-"rruga": "Transport/Monthly indicators/1.telefonia mobile.px",
-"id": "1.telefonia mobile.px",
-"titulli": "Përdoruesit e telefonisë mobile, 2022M01 - 2026M10",
-"perditesuar": "2026-12-17T09:31:14"
-},
-{
 "rruga": "Transport/Monthly indicators/2.telefonia fikse.px",
 "id": "2.telefonia fikse.px",
 "titulli": "Përdoruesit dhe trafiku i realizuar ne telefoninë fikse, 2022M01 - 2026M10",
 "perditesuar": "2026-12-17T09:31:29"
+},
+{
+"rruga": "Transport/Monthly indicators/1.telefonia mobile.px",
+"id": "1.telefonia mobile.px",
+"titulli": "Përdoruesit e telefonisë mobile, 2022M01 - 2026M10",
+"perditesuar": "2026-12-17T09:31:14"
 },
 {
 "rruga": "Transport/Monthly indicators/3.numri mesatar i udhetareve.px",
@@ -4278,22 +4284,10 @@
 "perditesuar": "2026-11-24T08:29:08"
 },
 {
-"rruga": "External trade/Monthly indicators/02_imp_bec.px",
-"id": "02_imp_bec.px",
-"titulli": "Importi sipas BEC Klasifikimit, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:10"
-},
-{
 "rruga": "External trade/Monthly indicators/03_exp_kap.px",
 "id": "03_exp_kap.px",
 "titulli": "Eksporti sipas kapitujve, 2010M1 - 2026M10",
 "perditesuar": "2026-11-24T08:29:21"
-},
-{
-"rruga": "External trade/Monthly indicators/04_imp_kap.px",
-"id": "04_imp_kap.px",
-"titulli": "Importi sipas kapitujve, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:23"
 },
 {
 "rruga": "External trade/Monthly indicators/05_exp_imp_seksionet.px",
@@ -4308,10 +4302,16 @@
 "perditesuar": "2026-11-24T08:30:37"
 },
 {
-"rruga": "External trade/Monthly indicators/07_imp_country.px",
-"id": "07_imp_country.px",
-"titulli": "Importi sipas vendeve të origjinës, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:53"
+"rruga": "External trade/Monthly indicators/02_imp_bec.px",
+"id": "02_imp_bec.px",
+"titulli": "Importi sipas BEC Klasifikimit, 2010M01 - 2026M10",
+"perditesuar": "2026-11-24T08:30:10"
+},
+{
+"rruga": "External trade/Monthly indicators/04_imp_kap.px",
+"id": "04_imp_kap.px",
+"titulli": "Importi sipas kapitujve, 2010M01 - 2026M10",
+"perditesuar": "2026-11-24T08:30:23"
 },
 {
 "rruga": "External trade/Monthly indicators/08_qarkullimi.px",
@@ -4324,6 +4324,18 @@
 "id": "09_qarkullimi_kumulativi.px",
 "titulli": "Qarkullimi i mallrave në tregtinë e jashtme (kumulativ), 2017M01 - 2026M10",
 "perditesuar": "2026-11-24T08:31:25"
+},
+{
+"rruga": "External trade/Monthly indicators/07_imp_country.px",
+"id": "07_imp_country.px",
+"titulli": "Importi sipas vendeve të origjinës, 2010M01 - 2026M10",
+"perditesuar": "2026-11-24T08:30:53"
+},
+{
+"rruga": "External trade/Yearly indicators/tab07.px",
+"id": "tab07.px",
+"titulli": "Importi 4 shifror , 2010 - 2025",
+"perditesuar": "2026-05-29T15:24:53"
 },
 {
 "rruga": "External trade/Yearly indicators/tab01.px",
@@ -4360,12 +4372,6 @@
 "id": "tab06.px",
 "titulli": "Eksporti 4 shifror HS, 2010 - 2025",
 "perditesuar": "2026-05-29T15:24:36"
-},
-{
-"rruga": "External trade/Yearly indicators/tab07.px",
-"id": "tab07.px",
-"titulli": "Importi 4 shifror , 2010 - 2025",
-"perditesuar": "2026-05-29T15:24:53"
 },
 {
 "rruga": "External trade/Yearly indicators/tab08.px",
@@ -4494,16 +4500,16 @@
 "perditesuar": "2025-02-25T13:21:27"
 },
 {
-"rruga": "UNDP/Sistemi Juridik/pp_Q10.px",
-"id": "pp_Q10.px",
-"titulli": "A e gëzojnë mediat në Kosovë lirinë e shprehjes, sipas gjinisë, 2011 - 2024",
-"perditesuar": "2025-02-24T11:25:22"
-},
-{
 "rruga": "UNDP/Sistemi Juridik/pp_Q10_1.px",
 "id": "pp_Q10_1.px",
 "titulli": "A e gëzojnë mediat në Kosovë lirinë e shprehjes, sipas përkatësisë etnike, 2011 - 2024",
 "perditesuar": "2025-02-24T11:26:47"
+},
+{
+"rruga": "UNDP/Sistemi Juridik/pp_Q10.px",
+"id": "pp_Q10.px",
+"titulli": "A e gëzojnë mediat në Kosovë lirinë e shprehjes, sipas gjinisë, 2011 - 2024",
+"perditesuar": "2025-02-24T11:25:22"
 },
 {
 "rruga": "UNDP/Sistemi Juridik/pp_Q11.px",
@@ -4596,12 +4602,6 @@
 "perditesuar": "2021-05-26T09:12:23"
 },
 {
-"rruga": "UNDP/Situata Ekonomike/pp_19.px",
-"id": "pp_19.px",
-"titulli": "Cilat janë pritjet tuaja në lidhje me të gjitha të ardhurat të familjes suaj gjashtë muaj nga tani, sipas etnicitetit, 2011 - 2024",
-"perditesuar": "2025-02-25T10:34:29"
-},
-{
 "rruga": "UNDP/Situata Ekonomike/pp_4.px",
 "id": "pp_4.px",
 "titulli": "Sa jeni të kënaqur me drejtimin ekonomik që Kosova po shkon aktualisht,sipas përkatësisë etnike, 2011 - 2024",
@@ -4636,6 +4636,12 @@
 "id": "pp_6_1.px",
 "titulli": "A do të bashkoheni në protestat publike që mund të organizohen për shkak të situatës aktuale ekonomike, sipas gjinisë, 2011 - 2024",
 "perditesuar": "2025-02-24T11:09:25"
+},
+{
+"rruga": "UNDP/Situata Ekonomike/pp_19.px",
+"id": "pp_19.px",
+"titulli": "Cilat janë pritjet tuaja në lidhje me të gjitha të ardhurat të familjes suaj gjashtë muaj nga tani, sipas etnicitetit, 2011 - 2024",
+"perditesuar": "2025-02-25T10:34:29"
 },
 {
 "rruga": "UNDP/Situata Ekonomike/pp_Q19_1.px",
@@ -4680,12 +4686,6 @@
 "perditesuar": "2025-02-24T10:41:38"
 },
 {
-"rruga": "UNDP/Situata Politike/pp_2.px",
-"id": "pp_2.px",
-"titulli": "Sipas mendimit tuaj, kush është më përgjegjësi për situatën aktuale politike në Kosovë,sipas përkatësisë etnike, 2011 - 2024",
-"perditesuar": "2025-02-24T10:48:10"
-},
-{
 "rruga": "UNDP/Situata Politike/pp_2_1.px",
 "id": "pp_2_1.px",
 "titulli": "Sipas mendimit tuaj, kush është më përgjegjësi për situatën aktuale politike në Kosovë,sipas gjinisë, 2011 - 2024",
@@ -4696,6 +4696,12 @@
 "id": "pp_3.px",
 "titulli": "A do të bashkoheshit në protestat publike nëse ato do të organizoheshin për shkak të situatës aktuale politike, sipas gjinisë, 2011 - 2024",
 "perditesuar": "2025-02-24T10:51:40"
+},
+{
+"rruga": "UNDP/Situata Politike/pp_2.px",
+"id": "pp_2.px",
+"titulli": "Sipas mendimit tuaj, kush është më përgjegjësi për situatën aktuale politike në Kosovë,sipas përkatësisë etnike, 2011 - 2024",
+"perditesuar": "2025-02-24T10:48:10"
 },
 {
 "rruga": "UNDP/Situata Politike/pp_3_1.px",
