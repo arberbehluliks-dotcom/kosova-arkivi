@@ -184,7 +184,8 @@
    "faqja": "https://istog.rks-gov.net/plani-i-veprimit-per-energji-te-qendrueshme-dhe-klime/",
    "data": "2026-12-18",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": false,
+   "shenim": "Ka tekst (rreth 48 mijë fjalë); pret lexim të plotë."
   },
   {
    "id": "k-mitroviceejugut",
@@ -235,7 +236,8 @@
    "faqja": "https://mzhr.rks-gov.net/analiza-e-investimeve-kapitale-sipas-rajoneve-zhvillimore-ne-kosove-2024/",
    "data": "2026-12-09",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": false,
+   "shenim": "Ka tekst (rreth 29 mijë fjalë, kryesisht tabela për vitin 2024); pret lexim të plotë."
   },
   {
    "id": "k-lipjan",
@@ -256,7 +258,8 @@
    "faqja": "https://vushtrri.rks-gov.net/tabela-4-2-financimi-i-investimeve-kapitale-komunale-per-vitin-2027-excel/",
    "data": "2026-12-01",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026 (xlsx me vlera dhe fletë të fshehura). Tri lëvizje te data/levizjet.json; shumë projekte të tjera përputhen me planin. Për t'u kontrolluar: investimet 2027 5.561.142 €; kategoritë mblidhen saktë."
   },
   {
    "id": "k-fushekosove",
@@ -298,7 +301,8 @@
    "faqja": "https://vushtrri.rks-gov.net/tabela-4-1-plani-i-ndarjeve-buxhetore-te-shpenzimeve-totale-te-komunes-per-vitin-2027-excel/",
    "data": "2026-12-01",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026 (xlsx me vlera). Për t'u kontrolluar: buxheti 2027 31.683.485 €; te shëndetësia totali 3.952.188,60 € nuk përfshin 199.600 € të hyra vetanake."
   },
   {
    "id": "k-vushtrri",
@@ -308,7 +312,8 @@
    "faqja": "https://vushtrri.rks-gov.net/tabela-4-3-plani-afatmesem-i-te-hyrave-totale-te-buxhetit-komunal-2027-2029-excel/",
    "data": "2026-12-01",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026 (xlsx). Për t'u kontrolluar: të hyrat vetanake 2027 3.952.154 €, 2028 4.087.871 €, 2029 4.310.537 €."
   },
   {
    "id": "k-decan",
@@ -318,7 +323,8 @@
    "faqja": "https://decan.rks-gov.net/raportet-planet-kksb/",
    "data": "2026-12-14",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: procesverbal i 28.07.2026 për sezonin e bashkatdhetarëve; pa projekte."
   },
   {
    "id": "k-decan",
@@ -328,7 +334,8 @@
    "faqja": "https://decan.rks-gov.net/raportet-planet-kksb/",
    "data": "2026-12-14",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: ftesë për takimin e III të KKSB-së, 24.07.2026; pa projekte."
   },
   {
    "id": "k-decan",
