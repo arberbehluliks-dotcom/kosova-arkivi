@@ -28,7 +28,7 @@ Kontrolli automatik: `python3 motor/kontrollo_dyqanet.py` (duhet të dalë pa ga
 ## 3. Veçoritë vendase për aplikacionin (që të kalojë rregullin 4.2 të Apple)
 
 Prioriteti 1 (para dorëzimit të parë):
-1. **Njoftime të personalizuara**: kur del një vendim i Qeverisë ose ndryshon statusi i një premtimi në temat/komunën e zgjedhur.
+1. ✅ (23.12.2026, në faqe; në aplikacionin vendas duhen lidhur me APNs/FCM) **Njoftime të personalizuara**: kur del një vendim i Qeverisë ose ndryshon statusi i një premtimi në temat/komunën e zgjedhur.
 2. ✅ (23.12.2026, në faqe) **Ndjek këtë premtim** ⭐: përdoruesi ruan premtime/komuna dhe ka listën e vet "Të ndjekurat", me ndryshimet që nga vizita e fundit.
 3. **Funksionim i plotë pa internet**: të dhënat ruhen në pajisje, me datën e përditësimit të fundit.
 4. **Widget në ekranin kryesor**: "Komuna ime" (realizimi në shirit) dhe "Premtimi i ditës".

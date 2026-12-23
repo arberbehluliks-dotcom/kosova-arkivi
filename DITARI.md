@@ -335,3 +335,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Anketa e Fuqisë Punëtore: ende e pabotuar te askdata (shih punet-e-hapura).
 - **Prishtinë, për herë të parë** (11 muaj): 134.264.937,27 €; investime 41.655.757,75 € nga 65.063.496,27 € (64%), prej tyre 17.909.320,28 € (43%) për vendime gjyqësore. Llogaritja: TM1 27.663.593,88 + TM2 45.015.910,79 + TM3 34.537.914,51 (raportet tremujore) + tetor 14.789.447,78 + nëntor 12.258.070,31 (raportet mujore). Kontroll i dytë: 11 tabelat mujore xlsx = 134.037.128,93 € (−0,17%, donacione dhe korrigjime). Roboti arkivoi 36 dokumente të Prishtinës.
 - Komuna pa shpenzime 2026: 12 (Graçanicë, Junik, Kllokot, Leposaviq, Mamushë, Mitrovicë e Veriut, Novobërdë, Ranillug, Shtërpcë, Viti, Zubin Potok, Zveçan).
+
+### 23.12.2026 (52) — Njoftimet në telefon (leja e pronarit: «Po, bëji njoftimet»)
+- **Si punon:** `motor/njoftimet.py` (workflow «Njoftimet», 08:10 UTC) krahason 595 gjëra me gjendjen e djeshme dhe shkruan `data/njoftimet.json`. Baza (pg_cron, 09:20/12:20/15:20/18:20 UTC) e lexon dhe dërgon një njoftim të vetëm për pajisje, vetëm për ato që ndjek.
+- **Çelësat:** çifti VAPID dhe çelësi i orarit u krijuan brenda bazës (`push_cfg`); nuk janë në depo e as në chat. Mos i lexo dhe mos i kopjo. Po të humbin, të gjitha pajisjet duhet t'i ndezin njoftimet sërish.
+- **Baza:** tabelat `push_cfg`, `push_pajisjet`, `push_derguar`, `push_log` (pa qasje nga jashtë); funksionet publike `push_celesi`, `push_regjistro`, `push_hiq`; Edge Function `njoftimet` (kodi te `supabase/functions/njoftimet`).
+- **Mburoja:** mbi 40 ndryshime njëherësh nuk dërgohen; hapet issue «⏸️ Njoftimet presin miratimin». Pastaj: workflow «Njoftimet» me `dergo` ose `hidhe`. Pas ndryshimit masiv të të dhënave (p.sh. raport i ri vjetor) ky është rasti normal.
+- Ndryshimet vetëm në tekstin shpjegues nuk njoftohen. Njoftimi i institucionit shënohet «Njoftim zyrtar», jo realizim.
+- **Privatësia:** `site/privatesia.html` dhe seksioni Privatësia u plotësuan. Adresat e pajisjeve nuk eksportohen kurrë në depo.
+- **Teste:** `motor/test_njoftimet.py` (vektori RFC 8291, mburoja, ndez/provo/fik, service worker-i).
+- **Mbetet:** prova në telefonin e pronarit; në aplikacionin vendas njoftimet duhen lidhur me FCM/APNs.

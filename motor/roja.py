@@ -10,7 +10,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 # Sa ditë pa ekzekutim pranohen për workflow-t me orar (emri në GitHub -> ditë).
-AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 2, "Të dhënat ekonomike": 2,
+AFATI = {"Mbaj bazën e të dhënave aktive": 2, "Arkivo dokumentet": 2, "Përditëso të dhënat": 2, "Të dhënat ekonomike": 2, "Njoftimet": 2,
          "Kontrolli javor i faqes live": 8, "Kopja rezervë jashtë GitHub-it": 8}
 # Gabime rrjeti (jo HTTP): serverët e GitHub nuk arrijnë faqen — zakonisht bllokim gjeografik, jo lidhje e prishur.
 RRJETI = {"URLError", "TimeoutError", "pa pergjigje", "ConnectionResetError", "RemoteDisconnected"}

@@ -1,0 +1,6609 @@
+{
+"fj:kmie-2026-09-25-a": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "1x8zvn6"
+},
+"k": {
+"Afati": "31.12.2026",
+"Gjendja": "Afati nuk ka mbaruar"
+},
+"n": null,
+"t": "Plani i Rritjes (BE)"
+},
+"fj:kmie-2026-09-25-b": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "167jbi7"
+},
+"k": {
+"Afati": "fund dhjetori 2026",
+"Gjendja": "Afati nuk ka mbaruar"
+},
+"n": null,
+"t": "Plani i Rritjes (BE)"
+},
+"fj:kmie-2026-09-25-c": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "1rnhscr"
+},
+"k": {
+"Afati": "java e 28.9–2.10.2026",
+"Gjendja": "Pjesërisht, me dëshmi"
+},
+"n": null,
+"t": "Plani i Rritjes (BE)"
+},
+"fj:kmie-2026-09-25-d": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "1r52ss5"
+},
+"k": {
+"Afati": "seanca e radhës e Kuvendit",
+"Gjendja": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani i Rritjes (BE)"
+},
+"fj:kuv-2026-04-02-a": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "m3v6nr"
+},
+"k": {
+"Afati": "«sa më shpejt» (pa datë)",
+"Gjendja": "Pa afat, pa të dhëna"
+},
+"n": null,
+"t": "Antikorrupsioni"
+},
+"fj:kuv-2026-04-02-b": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "pne51t"
+},
+"k": {
+"Afati": "«shumë shpejt» (pa datë)",
+"Gjendja": "Pa afat, pa të dhëna"
+},
+"n": null,
+"t": "Çmimet"
+},
+"fj:kuv-2026-04-02-c": {
+"d": "2026-12-23",
+"h": {
+"Çfarë dimë": "10cxtt9"
+},
+"k": {
+"Afati": "pa datë",
+"Gjendja": "Pa afat, pa të dhëna"
+},
+"n": null,
+"t": "Media"
+},
+"kom:Deçan": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€14,6 mln",
+"Projekte në plan": "8",
+"Shpenzuar 2026": "€12,5 mln në 9 muaj",
+"Shërbimet 2025": "14 nga 16 mirë"
+},
+"n": null,
+"t": "Deçan"
+},
+"kom:Dragash": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€13,3 mln",
+"Projekte në plan": "40",
+"Shpenzuar 2026": "€9,4 mln në 9 muaj",
+"Shërbimet 2025": "6 nga 16 mirë"
+},
+"n": null,
+"t": "Dragash"
+},
+"kom:Drenas": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€23,7 mln",
+"Projekte në plan": "50",
+"Shpenzuar 2026": "€17,4 mln në 9 muaj",
+"Shërbimet 2025": "13 nga 16 mirë"
+},
+"n": null,
+"t": "Drenas"
+},
+"kom:Ferizaj": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€53,1 mln",
+"Projekte në plan": "6",
+"Shpenzuar 2026": "€46,8 mln në 9 muaj",
+"Shërbimet 2025": "5 nga 16 mirë"
+},
+"n": null,
+"t": "Ferizaj"
+},
+"kom:Fushë Kosovë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€26,8 mln",
+"Projekte në plan": "63",
+"Shpenzuar 2026": "€15,4 mln në 9 muaj",
+"Shërbimet 2025": "6 nga 16 mirë"
+},
+"n": "2026-11-2463thnx",
+"t": "Fushë Kosovë"
+},
+"kom:Gjakovë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€42,4 mln",
+"Projekte në plan": "21",
+"Shpenzuar 2026": "€41,2 mln në 11 muaj",
+"Shërbimet 2025": "10 nga 16 mirë"
+},
+"n": "2026-12-181lq9k7m",
+"t": "Gjakovë"
+},
+"kom:Gjilan": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€41,9 mln",
+"Projekte në plan": "14",
+"Shpenzuar 2026": "€41,3 mln në 11 muaj",
+"Shërbimet 2025": "5 nga 16 mirë"
+},
+"n": null,
+"t": "Gjilan"
+},
+"kom:Graçanicë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€12,5 mln",
+"Shërbimet 2025": "1 nga 16 mirë"
+},
+"n": null,
+"t": "Graçanicë"
+},
+"kom:Hani i Elezit": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€4,2 mln",
+"Projekte në plan": "35",
+"Shpenzuar 2026": "€3,8 mln në 11 muaj",
+"Shërbimet 2025": "7 nga 16 mirë"
+},
+"n": null,
+"t": "Hani i Elezit"
+},
+"kom:Istog": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€16,7 mln",
+"Projekte në plan": "11",
+"Shpenzuar 2026": "€15,2 mln në 10 muaj",
+"Shërbimet 2025": "10 nga 16 mirë"
+},
+"n": null,
+"t": "Istog"
+},
+"kom:Junik": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "në rregull",
+"Buxheti 2026": "€2,5 mln",
+"Projekte në plan": "9",
+"Shërbimet 2025": "9 nga 16 mirë"
+},
+"n": null,
+"t": "Junik"
+},
+"kom:Kamenicë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€15,6 mln",
+"Projekte në plan": "83",
+"Shpenzuar 2026": "€13,1 mln në 9 muaj",
+"Shërbimet 2025": "4 nga 16 mirë"
+},
+"n": null,
+"t": "Kamenicë"
+},
+"kom:Kaçanik": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€13,4 mln",
+"Projekte në plan": "48",
+"Shpenzuar 2026": "€6,5 mln në 6 muaj",
+"Shërbimet 2025": "3 nga 16 mirë"
+},
+"n": null,
+"t": "Kaçanik"
+},
+"kom:Klinë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€16,3 mln",
+"Projekte në plan": "23",
+"Shpenzuar 2026": "€14,2 mln në 9 muaj",
+"Shërbimet 2025": "6 nga 16 mirë"
+},
+"n": null,
+"t": "Klinë"
+},
+"kom:Kllokot": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€1,9 mln",
+"Projekte në plan": "1",
+"Shërbimet 2025": "0 nga 16 mirë"
+},
+"n": null,
+"t": "Kllokot"
+},
+"kom:Leposaviq": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€6,2 mln",
+"Shërbimet 2025": "0 nga 16 mirë"
+},
+"n": null,
+"t": "Leposaviq"
+},
+"kom:Lipjan": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€27,8 mln",
+"Projekte në plan": "32",
+"Shpenzuar 2026": "€21,7 mln në 9 muaj",
+"Shërbimet 2025": "13 nga 16 mirë"
+},
+"n": null,
+"t": "Lipjan"
+},
+"kom:Malishevë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€22,1 mln",
+"Projekte në plan": "35",
+"Shpenzuar 2026": "€19,2 mln në 9 muaj",
+"Shërbimet 2025": "6 nga 16 mirë"
+},
+"n": null,
+"t": "Malishevë"
+},
+"kom:Mamushë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€3,5 mln",
+"Projekte në plan": "2",
+"Shërbimet 2025": "4 nga 16 mirë"
+},
+"n": null,
+"t": "Mamushë"
+},
+"kom:Mitrovicë e Jugut": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€32,4 mln",
+"Projekte në plan": "50",
+"Shpenzuar 2026": "€20,5 mln në 9 muaj",
+"Shërbimet 2025": "6 nga 16 mirë"
+},
+"n": "2026-12-11nqezmy",
+"t": "Mitrovicë e Jugut"
+},
+"kom:Mitrovicë e Veriut": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "në rregull",
+"Buxheti 2026": "€6,7 mln",
+"Projekte në plan": "15",
+"Shërbimet 2025": "2 nga 16 mirë"
+},
+"n": null,
+"t": "Mitrovicë e Veriut"
+},
+"kom:Novobërdë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€4,6 mln",
+"Projekte në plan": "3",
+"Shërbimet 2025": "1 nga 16 mirë"
+},
+"n": null,
+"t": "Novobërdë"
+},
+"kom:Obiliq": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€16,3 mln",
+"Projekte në plan": "11",
+"Shpenzuar 2026": "€12,8 mln në 9 muaj",
+"Shërbimet 2025": "8 nga 16 mirë"
+},
+"n": null,
+"t": "Obiliq"
+},
+"kom:Partesh": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€2,8 mln",
+"Projekte në plan": "2",
+"Shërbimet 2025": "0 nga 16 mirë"
+},
+"n": null,
+"t": "Partesh"
+},
+"kom:Pejë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€42,0 mln",
+"Projekte në plan": "8",
+"Shpenzuar 2026": "€33,9 mln në 10 muaj",
+"Shërbimet 2025": "1 nga 16 mirë"
+},
+"n": null,
+"t": "Pejë"
+},
+"kom:Podujevë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€34,8 mln",
+"Projekte në plan": "43",
+"Shpenzuar 2026": "€33,2 mln në 11 muaj",
+"Shërbimet 2025": "5 nga 16 mirë"
+},
+"n": null,
+"t": "Podujevë"
+},
+"kom:Prishtinë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€151,5 mln",
+"Projekte në plan": "15",
+"Shpenzuar 2026": "€134,3 mln në 11 muaj",
+"Shërbimet 2025": "1 nga 16 mirë"
+},
+"n": null,
+"t": "Prishtinë"
+},
+"kom:Prizren": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€75,0 mln",
+"Projekte në plan": "46",
+"Shpenzuar 2026": "€68,3 mln në 10 muaj",
+"Shërbimet 2025": "8 nga 16 mirë"
+},
+"n": null,
+"t": "Prizren"
+},
+"kom:Rahovec": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€21,5 mln",
+"Projekte në plan": "54",
+"Shpenzuar 2026": "€14,4 mln në 6 muaj",
+"Shërbimet 2025": "10 nga 16 mirë"
+},
+"n": "2026-12-18g7ejd2",
+"t": "Rahovec"
+},
+"kom:Ranillug": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "në rregull",
+"Buxheti 2026": "€2,7 mln",
+"Shërbimet 2025": "2 nga 16 mirë"
+},
+"n": null,
+"t": "Ranillug"
+},
+"kom:Shtime": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€11,4 mln",
+"Projekte në plan": "14",
+"Shpenzuar 2026": "€8,9 mln në 9 muaj",
+"Shërbimet 2025": "4 nga 16 mirë"
+},
+"n": null,
+"t": "Shtime"
+},
+"kom:Shtërpcë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "në rregull",
+"Buxheti 2026": "€7,7 mln",
+"Shërbimet 2025": "0 nga 16 mirë"
+},
+"n": null,
+"t": "Shtërpcë"
+},
+"kom:Skënderaj": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€20,2 mln",
+"Projekte në plan": "6",
+"Shpenzuar 2026": "€16,3 mln në 9 muaj",
+"Shërbimet 2025": "14 nga 16 mirë"
+},
+"n": null,
+"t": "Skënderaj"
+},
+"kom:Suharekë": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€23,8 mln",
+"Projekte në plan": "9",
+"Shpenzuar 2026": "€17,7 mln në 9 muaj",
+"Shërbimet 2025": "15 nga 16 mirë"
+},
+"n": null,
+"t": "Suharekë"
+},
+"kom:Viti": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€18,3 mln",
+"Projekte në plan": "5",
+"Shërbimet 2025": "4 nga 16 mirë"
+},
+"n": null,
+"t": "Viti"
+},
+"kom:Vushtrri": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€30,3 mln",
+"Projekte në plan": "61",
+"Shpenzuar 2026": "€27,1 mln në 9 muaj",
+"Shërbimet 2025": "11 nga 16 mirë"
+},
+"n": null,
+"t": "Vushtrri"
+},
+"kom:Zubin Potok": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€3,4 mln",
+"Projekte në plan": "1",
+"Shërbimet 2025": "0 nga 16 mirë"
+},
+"n": null,
+"t": "Zubin Potok"
+},
+"kom:Zveçan": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Auditimi 2025": "me gabime",
+"Buxheti 2026": "€3,3 mln",
+"Shërbimet 2025": "0 nga 16 mirë"
+},
+"n": null,
+"t": "Zveçan"
+},
+"pk:AKK 2.3.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plotësimi i projektit të sistemit të adresave"
+},
+"pk:AKK 2.3.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "dswnkb"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Projekti për patundshmëri dhe infrastrukturë gjeohapësinore"
+},
+"pk:DL 2.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekt Kodi i Procedurës Penale"
+},
+"pk:DL 2.10.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "ljm8na"
+},
+"k": {
+"Realizimi": "Në përgatitje"
+},
+"n": null,
+"t": "Projekt Kodi Civil"
+},
+"pk:DL 2.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projektligji për Deklarimin, Prejardhjen dhe Kontrollin e Pasurisë së Zyrtarëve të Lartë Publik"
+},
+"pk:DPTTIK 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1fu32op"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Shtrirja e infrastrukturës brezgjerë (internet) në zona të pambuluara"
+},
+"pk:DPTTIK 2.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1pknjr3"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Pilotimi i 5G në Kosovë"
+},
+"pk:DPTTIK 2.2.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i Strategjisë së re Digjitale të Kosovës 2021-2030"
+},
+"pk:DRAKD 4.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Blerja e lektyrave dhe librave bazë për mësimin plotësues në diasporë"
+},
+"pk:DRAKD 4.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Organizimi i manifestimit „Ditët e Diasporës në Kosovë“"
+},
+"pk:DZHR 2.5.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "mfrfd"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Lansimi dhe zbatimi i programit për zhvillim rajonal të balancuar (përkrahja e bizneseve)"
+},
+"pk:MAPL 1.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plotësimi i Ligjit për Vetëqeverisje Lokale"
+},
+"pk:MAPL 1.1.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Portali nacional për cilësinë e ajrit në Kosovë"
+},
+"pk:MAPL 1.1.16": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fushata vetëdijesuese për ndryshimet klimatike"
+},
+"pk:MAPL 1.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plotësimi i Ligjit për Zgjedhjet Lokale"
+},
+"pk:MAPL 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projektligji për menaxhimin e performancës komunale"
+},
+"pk:MAPL 1.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i fizibilitetit për vetëqeverisjen lokale"
+},
+"pk:MAPL 1.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Raporti final dhe programi afatmesëm i orientimeve"
+},
+"pk:MAPL 1.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi funksional i zyrave të komuniteteve"
+},
+"pk:MAPL 1.2.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përmirësimi i deponisë së Pejës dhe celulat"
+},
+"pk:MAPL 1.2.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zgjerimi i deponisë në Dragash dhe Gjilan"
+},
+"pk:MAPL 1.2.15": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qendrat e transferimit dhe riciklimit të mbeturinave"
+},
+"pk:MAPL 1.2.16": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekti për reduktimin e qeseve plastike"
+},
+"pk:MAPL 1.2.17": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konsolidimi i kompanive publike për mbeturina"
+},
+"pk:MAPL 1.2.18": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "36uzlg"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Sistemi i rikthimit të depozitës"
+},
+"pk:MAPL 1.2.19": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnime për kapacitetet e divizionit të mbeturinave"
+},
+"pk:MAPL 1.3.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i fizibilitetit për kapacitetet e akumulimit"
+},
+"pk:MAPL 1.3.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i fizibilitetit për hidrosistemin Kike-Kremenat"
+},
+"pk:MAPL 1.3.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Infrastruktura mbrojtëse përgjatë lumenjve urbanë"
+},
+"pk:MAPL 1.3.13": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Asistencë teknike dhe dizajni i projektit të Lepencit"
+},
+"pk:MAPL 1.3.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i vlerësimit të sigurisë së digave"
+},
+"pk:MAPL 1.3.15": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rehabilitimi i puseve për monitorimin e ujërave"
+},
+"pk:MAPL 1.3.18": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i gjendjes së ujërrjedhave"
+},
+"pk:MAPL 1.3.19": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Identifikimi dhe regjistrimi i pasurive ujore"
+},
+"pk:MAPL 1.3.20": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartat e rrezikut dhe rrezikshmërisë nga përmbytjet"
+},
+"pk:MAPL 1.3.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani i menaxhimit për Pellgun e Lumit Drini i Bardhë"
+},
+"pk:MAPL 1.3.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani për pellgjet lumore Ibri, Morava e Binçës, Lepenci"
+},
+"pk:MAPL 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjia për mbrojtjen e mjedisit 2021–2030"
+},
+"pk:MAPL 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i Programit Nacional për Grante 2022–2029"
+},
+"pk:MAPL 2.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Monitorimi periodik i PNZHL 2022–2029"
+},
+"pk:MAPL 2.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i termave të referencës"
+},
+"pk:MAPL 2.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Realizimi i studimit të efekteve të pandemisë"
+},
+"pk:MAPL 2.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Planet komunale emergjente për rimëkëmbje ekonomike"
+},
+"pk:MAPL 2.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konferenca e donatorëve dhe investitorëve"
+},
+"pk:MAPL 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbi 50 projekte të financuara në nivelin komunal"
+},
+"pk:MAPL 3.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Granti për komunat sipas performancës"
+},
+"pk:MAPL 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbi 125 projekte kapitale komunale"
+},
+"pk:MAPL 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1r2kdpb"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Plani Nacional i Veprimit për Qeverisje të Hapur"
+},
+"pk:MAPL 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "mp6vgi"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Anëtarësimi në Partneritetin për Qeverisje të Hapur"
+},
+"pk:MAPL 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Anëtarësimi i 10 komunave çdo vit"
+},
+"pk:MAPL 4.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i platformës shtetërore EKOMUNAT"
+},
+"pk:MAPL 4.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Departamenti për programim dhe monitorim i projekteve"
+},
+"pk:MASHTI 1.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "15aveio"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Ndërtimi i çerdheve të reja dhe adaptimi i hapësirave ekzistuese për edukimin në fëmijërinë e hershme"
+},
+"pk:MASHTI 1.11.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Digjitalizimi i të dhënave, proceseve dhe shërbimeve në funksion të cilësisë së arsimit"
+},
+"pk:MASHTI 1.11.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "8bdnml"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Shfrytëzimi efektiv i teknologjisë së informacionit dhe komunikimit në arsim"
+},
+"pk:MASHTI 1.11.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Materiale mësimore digjitale"
+},
+"pk:MASHTI 1.11.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kompetenca digjitale e palëve"
+},
+"pk:MASHTI 1.12.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programe formale dhe joformale për të rritur"
+},
+"pk:MASHTI 1.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ekipet vlerësuese për fëmijët me aftësi të kufizuara"
+},
+"pk:MASHTI 1.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "g416sk"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Sigurimi i asistentëve për nxënësit me aftësi të kufizuara"
+},
+"pk:MASHTI 1.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "13j23jc"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sigurimi i shujtave falas për të gjithë fëmijët e klasave 1-5"
+},
+"pk:MASHTI 1.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetje financiare për fëmijët rom, ashkali, egjiptian"
+},
+"pk:MASHTI 1.2.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetja e qendrave mësimore"
+},
+"pk:MASHTI 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shërbimi psikopedagogjik në IEAA"
+},
+"pk:MASHTI 1.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kushte higjieno-sanitare në institucionet arsimore"
+},
+"pk:MASHTI 1.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1fhbnsg"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Përmirësimi i infrastrukturës në institucionet e edukimit dhe arsimit (ndërtim shkollash)"
+},
+"pk:MASHTI 1.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kapaciteti i Inspektoratit të Arsimit"
+},
+"pk:MASHTI 1.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i jashtëm i institucioneve arsimore"
+},
+"pk:MASHTI 1.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi profesional i mësimdhënësve"
+},
+"pk:MASHTI 1.6.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e sistemit efektiv për licencimin dhe gradimin e mësimdhënësve"
+},
+"pk:MASHTI 1.6.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Biblioteka për mësimdhënësit në komuna"
+},
+"pk:MASHTI 1.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kapacitete për zbatimin e kurrikulës"
+},
+"pk:MASHTI 1.7.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aftësi lexim-shkrim dhe matematikë"
+},
+"pk:MASHTI 1.7.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Standardet e edukimit në fëmijërinë e hershme"
+},
+"pk:MASHTI 1.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Organizata për garat ndërkombëtare"
+},
+"pk:MASHTI 1.8.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Gara në nivel shkolle, komune dhe vendi"
+},
+"pk:MASHTI 1.8.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shpërblimi i fituesve të garave"
+},
+"pk:MASHTI 1.8.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekte për nxënës me dhunti"
+},
+"pk:MASHTI 1.9.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Analiza e rezultateve të testeve kombëtare"
+},
+"pk:MASHTI 2.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kurrikula bërthamë për AAP dhe trajnime"
+},
+"pk:MASHTI 2.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i kurrikulave të AAP"
+},
+"pk:MASHTI 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1nuicts"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Të mësuarit në vendin e punës (WBL)"
+},
+"pk:MASHTI 2.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pajisja e shkollave me punëtori dhe mjete për punë praktike (shkolla profesionale)"
+},
+"pk:MASHTI 3.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i rolit të agjencisë AAAPARr"
+},
+"pk:MASHTI 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përfshirja e stafit akademik nga mërgata"
+},
+"pk:MASHTI 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qasja në literaturë bashkëkohore për staf dhe studentë"
+},
+"pk:MASHTI 4.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përmirësimi i infrastrukturës akademike"
+},
+"pk:MASHTI 4.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Standardet ESG të sigurimit të cilësisë"
+},
+"pk:MASHTI 4.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kontroll anti-plagjiaturë në institucionet publike"
+},
+"pk:MASHTI 4.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mundësi praktike profesionale për 2,000 studentë/vit"
+},
+"pk:MASHTI 4.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Dhënia e bursave për studentë brenda dhe jashtë vendit"
+},
+"pk:MASHTI 5.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi i Fondit për Shkencë"
+},
+"pk:MASHTI 5.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Statusi i asociuar në Horizon Europe"
+},
+"pk:MASHTI 5.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fond për bashkëfinancim të projekteve ndërkombëtare"
+},
+"pk:MBPZHR 1.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjia dhe programi për bujqësi e zhvillim rural"
+},
+"pk:MBPZHR 1.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "r7f7oe"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Hartimi dhe zbatimi vjetor i Programit për Zhvillim Rural"
+},
+"pk:MBPZHR 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "epmrf2"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe zbatimi vjetor i Programit për Pagesat Direkte/Subvencione"
+},
+"pk:MBPZHR 1.1.32": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rrjeti i kontabilitetit në fermë (FADN)"
+},
+"pk:MBPZHR 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "met7ef"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Organizimi i tregut të përbashkët për produktet bujqësore (çmime minimale)"
+},
+"pk:MBPZHR 1.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shërbimet këshillimore dhe trajnimet për fermerët"
+},
+"pk:MBPZHR 1.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Funksionalizimi i Fondit për sigurime bujqësore"
+},
+"pk:MBPZHR 2.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programi për inventarizimin e tokave bujqësore"
+},
+"pk:MBPZHR 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjia për zhvillimin e sektorit të pylltarisë"
+},
+"pk:MBPZHR 2.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i fizibilitetit të projekteve të ujitjes sipas Master Planit për Ujitjen e Tokave Bujqësore"
+},
+"pk:MBPZHR 2.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rehabilitimi dhe zgjerimi i sistemeve të ujitjes"
+},
+"pk:MBPZHR 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i turizmit rural"
+},
+"pk:MBPZHR 3.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Grumbullimi dhe promovimi i prodhimeve jo-drusore"
+},
+"pk:MBPZHR 3.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i aktiviteteve artizanale"
+},
+"pk:MBPZHR 3.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i akuakulturës në zonat rurale"
+},
+"pk:MBPZHR 3.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rritja e shpezëve për vezë dhe mish"
+},
+"pk:MBPZHR 3.1.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përpunimi i prodhimeve në ekonomi familjare"
+},
+"pk:MBPZHR 3.1.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Prodhimi dhe marketingu i mjaltit"
+},
+"pk:MBPZHR 3.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjitë e zhvillimit lokal dhe zgjedhja e GLV-ve"
+},
+"pk:MBPZHR 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetja e GLV-ve dhe projekteve të tyre"
+},
+"pk:MBPZHR 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Skemat gjeografike për vera dhe kontrolli i cilësisë"
+},
+"pk:MBPZHR 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i sistemit të kontrollit në IBK"
+},
+"pk:MBPZHR 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi për menaxhimin e granteve dhe subvencioneve"
+},
+"pk:ME 1.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1fiosie"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Revitalizimi i TC Kosova B (B1 dhe B2): investim në uljen e ndotjes"
+},
+"pk:ME 1.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i përbashkët për interkoneksionin e gazit"
+},
+"pk:ME 1.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1bigtfi"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Master Plani për shpërndarjen e gazit natyror në Kosovë"
+},
+"pk:ME 1.2.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": "2026-12-09q7ze9w",
+"t": "Funksionalizimi i ngrohtores së qytetit në Gjakovë"
+},
+"pk:ME 1.2.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i fizibilitetit për sistemet e ngrohjes qendrore"
+},
+"pk:ME 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "xgi7d8"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Masat e efiçiencës së energjisë në institucionet publike qendrore"
+},
+"pk:ME 1.3.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "19rve7i"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Përkrahja financiare e masave të efiçiencës përmes Fondit të Kosovës për EE"
+},
+"pk:ME 1.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "9mxd64"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Programi për zbatimin e masave të efiçiencës së energjisë me komunat"
+},
+"pk:MFPT 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Skema për rikthimin në punë të personave që humbën vendin e punës gjatë pandemisë"
+},
+"pk:MFPT 2.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetje për të punësuarit e rinj për periudhën e rimëkëmbjes ekonomike"
+},
+"pk:MFPT 2.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "17qsa87"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Skema për punësimin e garantuar për të rinjtë"
+},
+"pk:MFPT 2.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "pbxkhj"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Masa aktive për punësimin e grave"
+},
+"pk:MFPT 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Skema për punësim të garantuar sezonal për familjet në ndihmë sociale"
+},
+"pk:MFPT 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1rrz6e"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Skema për shtesat e fëmijëve"
+},
+"pk:MFPT 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1rrz6e"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Skema për mbështetje për lehonat"
+},
+"pk:MFPT 4.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1i6echj"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Rishikimi i sistemit pensional në Kosovë"
+},
+"pk:MFPT 4.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1iym2l2"
+},
+"k": {
+"Realizimi": "Në përgatitje"
+},
+"n": null,
+"t": "Hartimi i Projektligjit për Ndihmat Sociale"
+},
+"pk:MFPT 5.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1ocme5i"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Rritja e numrit të inspektorëve të punës"
+},
+"pk:MFPT 5.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "12bttis"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Rritja e pagës minimale"
+},
+"pk:MINT 1.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Platforma digjitale për inspektime"
+},
+"pk:MINT 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i organizimit të njësive inspektuese"
+},
+"pk:MINT 1.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rritja e numrit të inspektorëve dhe trajnimi"
+},
+"pk:MINT 1.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Forcimi i kapaciteteve të KIESA-së"
+},
+"pk:MINT 1.4.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Data bazë e KIESA-s e ndërlidhur me regjistra"
+},
+"pk:MINT 1.4.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Dritare që ndërlidh zinxhirin furnizues të bizneseve"
+},
+"pk:MINT 1.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Grante për certifikimin e produkteve"
+},
+"pk:MINT 1.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahje për bizneset prodhuese me potencial eksporti"
+},
+"pk:MINT 1.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahje për gjetjen e tregjeve të eksportit"
+},
+"pk:MINT 1.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi dhe promovimi i brendit të turizmit"
+},
+"pk:MINT 1.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahja e turizmit rural përfshirë ndërtimin e bujtinave"
+},
+"pk:MINT 1.6.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rregullimi i infrastrukturës së resorteve turistike"
+},
+"pk:MINT 1.6.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i produkteve të reja turistike"
+},
+"pk:MINT 1.6.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i agroturizmit"
+},
+"pk:MINT 1.6.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rritja e kapaciteteve njerëzore në turizëm"
+},
+"pk:MINT 1.6.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Digjitalizimi i destinacionit turistik"
+},
+"pk:MINT 2.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahja e praktikës së studentëve tek bizneset"
+},
+"pk:MINT 2.1.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Finalizimi i parkut të teknologjisë informative"
+},
+"pk:MINT 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1kn5af4"
+},
+"k": {
+"Realizimi": "Në zbatim"
+},
+"n": null,
+"t": "Mbështetja e bizneseve fillestare (start-up) përfshirë projektet inovative"
+},
+"pk:MINT 2.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekte inovative të turizmit"
+},
+"pk:MINT 2.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahja e infrastrukturës drejt zonave ekonomike në bashkëpunim me komunat"
+},
+"pk:MINT 2.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rekrutimi i zyrtarëve për pronësi industriale"
+},
+"pk:MINT 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përfundimi i infrastrukturës së katër zonave ekonomike"
+},
+"pk:MINT 3.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtimi i zonave të reja industriale"
+},
+"pk:MINT 4.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Krijimi i laboratorëve të rinj"
+},
+"pk:MINT 4.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtimi i objektit të ri të metrologjisë"
+},
+"pk:MINT 4.3.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rekrutimi i zyrtarëve në Agjencinë e Metrologjisë"
+},
+"pk:MINT 5.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i zinxhirëve të vlerës për sektorët industrialë"
+},
+"pk:MINT 5.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ligji për rezervat e obligueshme të naftës"
+},
+"pk:MKRS 1.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i koncept-dokumenteve ligjore"
+},
+"pk:MKRS 1.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i projekt-ligjeve sipas BE-së"
+},
+"pk:MKRS 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kornizë ligjore sekondare për trashëgiminë"
+},
+"pk:MKRS 1.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Anëtarësimi në organizata ndërkombëtare"
+},
+"pk:MKRS 1.10.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kampe restaurimi për të rinj dhe mjeshtër"
+},
+"pk:MKRS 1.10.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shënimi i Ditëve Ndërkombëtare të Trashëgimisë"
+},
+"pk:MKRS 1.10.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kampanja vetëdijesimi për ligjin e trashëgimisë"
+},
+"pk:MKRS 1.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i Strategjisë Kombëtare 2017–2027"
+},
+"pk:MKRS 1.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhëzues për menaxhimin e aseteve"
+},
+"pk:MKRS 1.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Planet e menaxhimit për asetet"
+},
+"pk:MKRS 1.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Monitorim sistematik i monumenteve"
+},
+"pk:MKRS 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Formularët për mbrojtje të përhershme"
+},
+"pk:MKRS 1.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rregullimi i statusit të monumenteve të listuara"
+},
+"pk:MKRS 1.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Data bazë e trashëgimisë kulturore"
+},
+"pk:MKRS 1.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Program për masa emergjente/preventive"
+},
+"pk:MKRS 1.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fondi për ndërhyrje emergjente"
+},
+"pk:MKRS 1.4.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Lista prioritare e ndërhyrjeve kapitale"
+},
+"pk:MKRS 1.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1y9d356"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Restaurimi i plotë dhe revitalizimi i aseteve të trashëgimisë kulturore"
+},
+"pk:MKRS 1.4.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rikonstruimi i kishave dhe manastireve ortodokse"
+},
+"pk:MKRS 1.4.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhëzues për trashëgiminë në planet rregulluese"
+},
+"pk:MKRS 1.4.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Restaurimi i qendrave historike"
+},
+"pk:MKRS 1.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përditësimi i dokumentit për konservim të integruar"
+},
+"pk:MKRS 1.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zonat mbrojtëse të trashëgimisë në hartat zonale"
+},
+"pk:MKRS 1.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Njësi ndërinstitucionale për planifikim"
+},
+"pk:MKRS 1.5.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Promovimi i mbrojtjes së zonave të veçanta"
+},
+"pk:MKRS 1.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Data bazë shtetërore e trashëgimisë shpirtërore"
+},
+"pk:MKRS 1.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Njësi për dokumentimin e trashëgimisë shpirtërore"
+},
+"pk:MKRS 1.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Data bazë e objekteve të luajtshme në muze"
+},
+"pk:MKRS 1.7.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studim fizibiliteti për muzetë ekzistues"
+},
+"pk:MKRS 1.7.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i projekteve muzeale kombëtare dhe komunale"
+},
+"pk:MKRS 1.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ri-organizimi i skemës së institucioneve vartëse"
+},
+"pk:MKRS 1.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve të stafit të administratës"
+},
+"pk:MKRS 1.8.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetja financiare e institucioneve vartëse"
+},
+"pk:MKRS 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Akte ligjore për institucionet e kulturës"
+},
+"pk:MKRS 2.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetje financiare e qëndrueshme për institucionet"
+},
+"pk:MKRS 2.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mekanizma për të hyra vetanake"
+},
+"pk:MKRS 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Renovim emergjent i ndërtesave kombëtare"
+},
+"pk:MKRS 2.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Renovim i ndërtesave të tjera kombëtare"
+},
+"pk:MKRS 2.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi i institucioneve të reja kulturore"
+},
+"pk:MKRS 2.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Reformimi i legjislacionit për kulturën"
+},
+"pk:MKRS 2.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Dixhitalizimi i shërbimeve kulturore"
+},
+"pk:MKRS 2.2.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shqyrtimi i rregullores për subvencione"
+},
+"pk:MKRS 2.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programe të veçanta për bibliotekat"
+},
+"pk:MKRS 2.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetje për autorët dhe botuesit"
+},
+"pk:MKRS 2.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programe për nxitjen e lexueshmërisë"
+},
+"pk:MKRS 2.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Nxitja e botimit përmes ndryshimit të ligjit"
+},
+"pk:MKRS 2.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pjesëmarrja e nxënësve në ngjarje kulturore"
+},
+"pk:MKRS 2.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Bashkëpunimi për krijimtarinë artistike për të rinjtë"
+},
+"pk:MKRS 2.4.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kapacitete për dokumentim dhe menaxhim kulturor"
+},
+"pk:MKRS 2.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi i Fondit Kulturor"
+},
+"pk:MKRS 2.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Njohja ligjore e skenës së pavarur"
+},
+"pk:MKRS 2.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Regjistri i institucioneve dhe profesionistëve"
+},
+"pk:MKRS 2.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hapësira publike të pashfrytëzuara në hapësira kulturore"
+},
+"pk:MKRS 2.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Organizimi i ngjarjeve të mëdha (Manifesta)"
+},
+"pk:MKRS 2.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Promovimi ndërkombëtar i artit të Kosovës"
+},
+"pk:MKRS 2.7.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fuqizimi i qendrave kulturore në mërgatë"
+},
+"pk:MKRS 2.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zbatimi i tarifës së ritransmetimit"
+},
+"pk:MKRS 2.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Anëtarësimi në WIPO"
+},
+"pk:MKRS 2.8.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "zmm2zq"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Kornizë ligjore për të drejtën e autorit"
+},
+"pk:MKRS 2.8.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fuqizimi i kapaciteteve të institucioneve"
+},
+"pk:MKRS 2.8.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Edukimi dhe ngritja e vetëdijes për autorësinë"
+},
+"pk:MKRS 2.8.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ulja e piraterisë fizike dhe digjitale"
+},
+"pk:MKRS 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi i Fondit për Ndërmarrësit e Rinj"
+},
+"pk:MKRS 3.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Subvencionimi i pagave për të rinjtë në praktika pune"
+},
+"pk:MKRS 3.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Laboratorë TIA për teknologji dhe inovacion"
+},
+"pk:MKRS 3.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Bashkëpunimi rinor me sektorin e biznesit"
+},
+"pk:MKRS 3.10.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shqyrtimi i Strategjisë për Rininë 2019–2023"
+},
+"pk:MKRS 3.10.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe miratimi i strategjisë rinore"
+},
+"pk:MKRS 3.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Korpusi i Mërgatës së Kosovës"
+},
+"pk:MKRS 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Promovimi i vullnetarizmit përmes Kovo"
+},
+"pk:MKRS 3.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vullnetarizmi në aktivitetet mësimore"
+},
+"pk:MKRS 3.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qasja e të rinjve në programet e vullnetarizmit"
+},
+"pk:MKRS 3.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aktivitete të përbashkëta me rinjtë e mërgatës"
+},
+"pk:MKRS 3.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mekanizma financiare për rinjtë e mërgatës"
+},
+"pk:MKRS 3.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qasja në studime dhe hulumtime jashtë vendit"
+},
+"pk:MKRS 3.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Promovimi i trashëgimisë për rinjtë e mërgatës"
+},
+"pk:MKRS 3.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vetë-punësimi i grave të reja rurale"
+},
+"pk:MKRS 3.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qendra e rehabilitimit për të rinj"
+},
+"pk:MKRS 3.4.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vullnetarizmi për grupet e margjinalizuara"
+},
+"pk:MKRS 3.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programe verore për grupet e margjinalizuara"
+},
+"pk:MKRS 3.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fuqizimi i këshillave rinore"
+},
+"pk:MKRS 3.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Organizimi i National Youth Conversation"
+},
+"pk:MKRS 3.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Financimi i aktiviteteve dhe nismave rinore"
+},
+"pk:MKRS 3.5.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vendimmarrja me gjithëpërfshirje në shkolla"
+},
+"pk:MKRS 3.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pasqyra e çështjeve rinore përmes hulumtimeve"
+},
+"pk:MKRS 3.6.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programi Youth Media"
+},
+"pk:MKRS 3.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Renovimi dhe ndërtimi i qendrave rinore"
+},
+"pk:MKRS 3.7.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnimi i udhëheqësve të organizatave rinore"
+},
+"pk:MKRS 3.7.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përdorimi i objekteve shkollore në zona rurale"
+},
+"pk:MKRS 3.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Anëtarësimi në forume dhe organizata ndërkombëtare"
+},
+"pk:MKRS 3.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programet e shkëmbimit arsimor dhe kulturor"
+},
+"pk:MKRS 3.9.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Koncept-dokumenti për sektorin e rinisë"
+},
+"pk:MKRS 3.9.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i Ligjit për Rininë"
+},
+"pk:MKRS 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjia kombëtare për zhvillimin e sportit"
+},
+"pk:MKRS 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Politikat e diplomacisë sportive"
+},
+"pk:MKRS 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Koncept-dokumenti për sportin"
+},
+"pk:MKRS 4.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndryshimi i Ligjit për Sport"
+},
+"pk:MKRS 4.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kornizë ligjore sekondare për sportin"
+},
+"pk:MKRS 4.1.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Digjitalizimi i administratës sportive"
+},
+"pk:MKRS 4.10.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Bashkëpunimi publik-privat në sport"
+},
+"pk:MKRS 4.10.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Platformat e investimeve të përbashkëta publik-privat"
+},
+"pk:MKRS 4.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kodi i qeverisjes së mirë sportive"
+},
+"pk:MKRS 4.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mekanizmat për monitorimin e qeverisjes sportive"
+},
+"pk:MKRS 4.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programet për parimet e qeverisjes së mirë"
+},
+"pk:MKRS 4.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mekanizmat për mbikëqyrjen e veprimtarisë sportive"
+},
+"pk:MKRS 4.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "gumblq"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Agjencia Anti-Doping e Kosovës"
+},
+"pk:MKRS 4.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kurse dhe trajnime për administratorët sportivë"
+},
+"pk:MKRS 4.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kapacitete të administratorëve në konferenca ndërkombëtare"
+},
+"pk:MKRS 4.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve të mjekëve sportivë"
+},
+"pk:MKRS 4.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Platformat për pajisje në laboratorët e mjekësisë sportive"
+},
+"pk:MKRS 4.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Forcimi i edukimit fizik në sistemin arsimor"
+},
+"pk:MKRS 4.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Materiale udhëzuese për mësimdhënësit"
+},
+"pk:MKRS 4.5.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kapacitete për mësimdhënësit e edukimit fizik"
+},
+"pk:MKRS 4.5.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Instituti për kërkime shkencore në sport"
+},
+"pk:MKRS 4.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programet për aktivitetin fizik në komunitet"
+},
+"pk:MKRS 4.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Integrimi social përmes sportit për grupet e margjinalizuara"
+},
+"pk:MKRS 4.6.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Masovizimi i sportit për vajzat dhe gratë"
+},
+"pk:MKRS 4.6.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aktiviteti fizik për personat me nevoja të veçanta"
+},
+"pk:MKRS 4.6.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kampanjat për përfitimet e aktivitetit fizik"
+},
+"pk:MKRS 4.6.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Promovimi i vullnetarizmit në sport"
+},
+"pk:MKRS 4.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Identifikimi dhe zhvillimi i talentëve sportivë"
+},
+"pk:MKRS 4.7.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Bursat për sportistë"
+},
+"pk:MKRS 4.7.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Platformat pas karrierës për sportistët"
+},
+"pk:MKRS 4.7.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kriteret për prioritizimin e organizatave sportive"
+},
+"pk:MKRS 4.7.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahja e organizatave sportive"
+},
+"pk:MKRS 4.7.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i vazhdueshëm i trajnerëve"
+},
+"pk:MKRS 4.7.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahja e garave ndërkombëtare"
+},
+"pk:MKRS 4.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi dhe përmirësimi i infrastrukturës ekzistuese sportive"
+},
+"pk:MKRS 4.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekte të reja infrastrukturore sportive"
+},
+"pk:MKRS 4.8.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Monitorimi i infrastrukturës sportive"
+},
+"pk:MKRS 4.8.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Adaptimi i infrastrukturës për personat me nevoja"
+},
+"pk:MKRS 4.8.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnimi i stafit për mirëmbajtjen e infrastrukturës"
+},
+"pk:MKRS 4.8.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemet dhe pajisjet teknologjike sportive"
+},
+"pk:MKRS 4.9.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qasja në hapësirat sportive të shkollave"
+},
+"pk:MKRS 4.9.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vetëdijesimi për ruajtjen e hapësirave sportive"
+},
+"pk:MKRS 5.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programi zhvillimor i turizmit kulturor dhe sportiv"
+},
+"pk:MKRS 5.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i master planeve multi-sektoriale për zonat me interes të veçantë (turizëm)"
+},
+"pk:MKRS 5.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Revitalizimi i monumenteve të restauruara"
+},
+"pk:MKRS 5.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programet për kapacitetet e komunitetit me interes"
+},
+"pk:MM 2.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pajisje dhe armatim modern sipas standardeve NATO"
+},
+"pk:MM 2.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtim dhe mirëmbajtje objektesh sipas standardeve NATO"
+},
+"pk:MMK 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i Ligjit për Personat e Zhvendosur"
+},
+"pk:MMK 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekte për kthim, riintegrim dhe stabilizim të komuniteteve"
+},
+"pk:MMK 2.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Furnizim me material ndërtimor për stabilizim dhe zhvillim"
+},
+"pk:MMK 2.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Program i BE-së për të ardhura në komunitetet pakicë"
+},
+"pk:MMK 2.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndarja e pakove të harmonizuara të ndihmës"
+},
+"pk:MMK 3.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahja për kthim në rindërtimin dhe rinovimin e shtëpive"
+},
+"pk:MMK 3.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbyllja e qendrave kolektive në tri komuna"
+},
+"pk:MMK 3.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi i menaxhimit të informacionit për të zhvendosurit"
+},
+"pk:MMK 3.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekte infrastrukturore në bashkëpunim ndërmjet nivelit qendror dhe lokal"
+},
+"pk:MMPHI 2.1.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnime për stafin e Institutit për Mbrojtjen e Natyrës"
+},
+"pk:MMPHI 2.1.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnime për stafin e Institutit Hidro-Meteorologjik"
+},
+"pk:MMPHI 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Bazë hapësinore e të dhënave dhe platforma SPAK"
+},
+"pk:MMPHI 2.3.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aerofotografim i territorit për administrimin e tokave"
+},
+"pk:MMPHI 2.3.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ridizajnim i gjeoportalit dhe azhurnim i të dhënave të pronave"
+},
+"pk:MMPHI 2.3.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plotësimi i projektit të sistemit të adresave"
+},
+"pk:MMPHI 2.3.13": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aplikacion për menaxhimin e të dhënave të shpronësimit"
+},
+"pk:MMPHI 2.3.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekti për patundshmëri dhe infrastrukturë gjeohapësinore"
+},
+"pk:MMPHI 2.4.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i gjendjes ekzistuese të banimit"
+},
+"pk:MMPHI 2.4.13": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "avoh68"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sigurimi i banimit të përballueshëm për 4000 familje, përmes programit 120x120 dhe 150x150"
+},
+"pk:MMPHI 2.4.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pesë shtëpi për të moshuarit me përkujdesje"
+},
+"pk:MMPHI 2.4.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përkrahje administrative dhe financiare për odat"
+},
+"pk:MMPHI 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1t67z5j"
+},
+"k": {
+"Realizimi": "Vonuar"
+},
+"n": null,
+"t": "Ndërtimi i segmentit të autostradës Besi-Merdare (28.6 km)"
+},
+"pk:MMPHI 3.1.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1qx8yu7"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtimi i Unazës së Jashtme të Prishtinës"
+},
+"pk:MMPHI 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "3c1ceq"
+},
+"k": {
+"Realizimi": "Vonuar"
+},
+"n": null,
+"t": "Rehabilitimi dhe modernizimi i fazës së parë për linjën e 10-të hekurudhore (Fushë Kosovë - Hani i Elezit)"
+},
+"pk:MMPHI 3.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Normalizimi i kontrollit të hapësirës ajrore të Republikës së Kosovës"
+},
+"pk:MMPHI 3.4.19": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "123ufoq"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Mirëmbajtja e rrugëve nacionale, rajonale dhe autoudhëve të Kosovës"
+},
+"pk:MMPHI 3.4.20": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1okl1ud"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Mirëmbajtja dhe sinjalizimi i rrugëve nacionale dhe rajonale"
+},
+"pk:MMPHI 4.1.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ueb-aplikacion për sistemin informativ mjedisor"
+},
+"pk:MMPHI 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi i gjurmimit të lejeve"
+},
+"pk:MMPHI 4.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aplikacionet elektronike për lejet"
+},
+"pk:MMPHI 4.1.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Dy qendra informimi në parqet kombëtare"
+},
+"pk:MPB 1.1.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përditësimi i sistemit automatik për armë (IBIS)"
+},
+"pk:MPB 1.1.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përditësimi i sistemit për kode gjenetike (CODIS)"
+},
+"pk:MPB 1.1.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ri-akreditimi i laboratorëve sipas ISO17025"
+},
+"pk:MPB 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Monitorimi dhe vlerësimi i strategjive sektoriale"
+},
+"pk:MPB 1.12.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Harmonizimi i politikave me integrimin e të huajve"
+},
+"pk:MPB 2.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pajisje për identifikim të dyfishtë dhe enkriptim"
+},
+"pk:MPB 2.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pajisje rrjeti dhe softuer për siguri komunikimesh"
+},
+"pk:MPB 2.3.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vazhdimësia e shërbimeve digjitale në emergjenca"
+},
+"pk:MPB 2.3.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i sigurisë kibernetike të rrjetit shtetëror"
+},
+"pk:MPB 2.3.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i sigurisë kibernetike të sistemeve softuerike"
+},
+"pk:MPB 2.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve profesionale të burimeve njerëzore"
+},
+"pk:MPB 2.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Arkiva elektronike me skanim dokumentesh"
+},
+"pk:MPB 2.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Skanimi i kartotekave të ish-RSFJ"
+},
+"pk:MPB 2.4.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi për lidhjen e qytetarit me adresë"
+},
+"pk:MPB 2.4.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi RFID për pajisjen e automjeteve"
+},
+"pk:MPB 2.4.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi i menaxhimit të radhës në QPD dhe QRA"
+},
+"pk:MPB 2.4.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtime dhe renovime të objekteve të ARC-së"
+},
+"pk:MPB 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnimi i nëpunësve civilë sipas planit"
+},
+"pk:MPB 3.15.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1mmhczm"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Lansimi i platformës eKosova"
+},
+"pk:MPB 3.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Segmentimi i pjesshëm i rrjetit kompjuterik shtetëror"
+},
+"pk:MPB 3.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1e7j0tp"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Module të Platformës së Interoperabilitetit"
+},
+"pk:MPB 3.9.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtimi dhe funksionalizimi i qendrës së dytë të të dhënave shtetërore"
+},
+"pk:MPB 4.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kapacitete për njësitë e zjarrëfikjes dhe shpëtimit"
+},
+"pk:MPB 4.3.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi i radiokomunikimit për AME"
+},
+"pk:MPB 4.3.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi i njësisë së zjarrfikjes dhe shpëtimit për autostrada"
+},
+"pk:MPB 4.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programi i trajnimit për etikën"
+},
+"pk:MPJD 1.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Formimi i grupit punues për draftimin e projektligjit"
+},
+"pk:MPJD 1.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Procesi i hartimit të akteve nënligjore"
+},
+"pk:MPJD 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Formimi i grupit punues për hartimin e PLPSH"
+},
+"pk:MPJD 1.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Grupi punues për vlerësimin ex-post të PLPSH"
+},
+"pk:MPJD 1.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Harmonizimi i rregullores së funksionimit të AD-së"
+},
+"pk:MPJD 1.7.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani i punës së Akademisë Diplomatike"
+},
+"pk:MPJD 1.7.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i aftësive profesionale të shërbimit të jashtëm"
+},
+"pk:MPJD 1.7.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ristrukturimi i Bordit të Akademisë"
+},
+"pk:MPJD 1.7.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Publikime në politikën e jashtme dhe diplomaci"
+},
+"pk:MPJD 1.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Auditimi i rekrutimeve"
+},
+"pk:MPJD 1.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Verifikimi i pozitave dhe gradave"
+},
+"pk:MPJD 1.9.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rifunksionalizimi dhe instalimi i SIVK-ut në MDK"
+},
+"pk:MPJD 1.9.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përditësimi i SIVK-ut dhe pajisjeve teknike"
+},
+"pk:MPJD 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Krijimi i komisioneve të përbashkëta për marrëveshje"
+},
+"pk:MPJD 2.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Forume ekonomike në Kosovë dhe diasporë"
+},
+"pk:MPJD 2.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Komunikime për formalizimin e partneriteteve"
+},
+"pk:MPJD 2.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Komunikime për formalizimin e partneriteteve strategjike"
+},
+"pk:MPJD 2.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konsulta politike, ekonomike dhe kulturore me rajonin"
+},
+"pk:MPJD 2.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Marrëveshje për marrëdhënie diplomatike me shtete të tjera"
+},
+"pk:MPJD 2.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Marrëveshje në fusha me interes të përbashkët"
+},
+"pk:MPJD 2.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategji lobimi për njohje nga shtete jo-njohëse"
+},
+"pk:MPJD 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konsultime të rregullta me vendet me interes strategjik"
+},
+"pk:MPJD 3.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Bashkëpunimi me NATO dhe Partneriteti për Paqe"
+},
+"pk:MPJD 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pjesëmarrja e FSK-së në misione dhe marrëveshjet SOFA"
+},
+"pk:MPJD 3.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përfaqësimi në selinë e NATO-s dhe atashe ushtarakë"
+},
+"pk:MPJD 3.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Thellimi i bashkëpunimit me organizata ndërkombëtare"
+},
+"pk:MPJD 3.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përditësimi i listës së organizatave dhe dosjeve"
+},
+"pk:MPJD 3.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime të grupit punues për Kapitullin 31 të MSA-së"
+},
+"pk:MPJD 3.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konsulta politike me shtetet anëtare të BE-së"
+},
+"pk:MPJD 3.4.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "bcxoqi"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Takime për përmbylljen e liberalizimit të vizave"
+},
+"pk:MPJD 3.4.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Marrëdhënie diplomatike dhe ambasada në Poloni"
+},
+"pk:MPJD 3.4.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime me drejtorë të MPJ-ve të rajonit"
+},
+"pk:MPJD 3.4.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime me pesë shtetet jo-njohëse të BE-së"
+},
+"pk:MPJD 3.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Iniciimi i anëtarësimit në organizata rajonale"
+},
+"pk:MPJD 3.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pjesëmarrje aktive në organizata dhe iniciativa rajonale"
+},
+"pk:MPJD 3.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përcjellja e zbatimit të marrëveshjeve"
+},
+"pk:MPJD 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vizita të bizneseve të diasporës në Kosovë"
+},
+"pk:MPJD 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pjesëmarrje në aktivitete të rrjeteve të biznesit diasporës"
+},
+"pk:MPJD 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Analizë e ndikimit të remitencave nga diaspora"
+},
+"pk:MPJD 4.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Forume ekonomike për tërheqjen e investimeve të diasporës"
+},
+"pk:MPJD 4.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Panaire me prodhuesit vendorë dhe diasporën"
+},
+"pk:MPJD 4.1.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime B2B me bizneset e diasporës"
+},
+"pk:MPJD 4.1.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sesione informuese për investitorët nga diaspora"
+},
+"pk:MPJD 4.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime me ekspert nga diaspora"
+},
+"pk:MPJD 4.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Data bazë me ekspertë nga diaspora"
+},
+"pk:MPJD 4.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi i shoqatave të juristëve në diasporë"
+},
+"pk:MPJD 4.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Libra dhe materiale për mësimin plotësues në diasporë"
+},
+"pk:MPJD 4.3.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Mbështetje për shoqatat e mësuesve në diasporë"
+},
+"pk:MPJD 4.3.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sensibilizimi për mësimin plotësues përmes materialeve"
+},
+"pk:MPJD 4.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ekskursione mësimore për nxënës nga diaspora"
+},
+"pk:MPJD 4.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Shkolla verore për nxënës nga diaspora"
+},
+"pk:MPJD 4.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kuize të diturisë në diasporë"
+},
+"pk:MPJD 4.3.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pilot-projekti Ta njohim Atdheun"
+},
+"pk:MPJD 4.3.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Festivale me fëmijë nga diaspora"
+},
+"pk:MPJD 4.3.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Seminare për mësuesit në diasporë"
+},
+"pk:MPJD 4.3.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime sensibilizuese me mësues, prindër dhe shoqata"
+},
+"pk:MPJD 4.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Manifestimi Ditët e Diasporës në Kosovë"
+},
+"pk:MPJD 4.4.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Manifestimi Ditët e Kulturës Shqiptare në Diasporë"
+},
+"pk:MPJD 4.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aktivitete kulturore në diasporë për Pavarësinë"
+},
+"pk:MPJD 4.4.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Aktivitete sportive në diasporë dhe Kosovë"
+},
+"pk:MPJD 4.4.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Krijimi i rrjeteve të studentëve dhe të rinjve"
+},
+"pk:MPJD 4.4.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Takime të drejtpërdrejta me shoqata dhe profesionistë"
+},
+"pk:MPJD 4.4.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Themelimi dhe funksionalizimi i Këshillit të Diasporës"
+},
+"pk:MPJD 5.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sesione informuese për tërheqjen e investitorëve të huaj"
+},
+"pk:MPJD 5.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Promovimi dhe nxitja e eksportit të produkteve"
+},
+"pk:MPJD 5.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Koordinim për pjesëmarrje në panaire ndërkombëtare"
+},
+"pk:MPJD 5.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pjesëmarrja e RKS në EXPO Dubai 2020"
+},
+"pk:MPJD 5.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Marrëveshje ekonomike dhe komisione të përbashkëta"
+},
+"pk:MPJD 5.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Komisione të përbashkëta bilaterale ekonomike"
+},
+"pk:MPJD 5.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Koncept dokument për diplomacinë publike"
+},
+"pk:MPJD 5.5.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Krijimi i Departamentit për Diplomaci Publike"
+},
+"pk:MPJD 5.5.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjia për diplomacinë publike"
+},
+"pk:MPJD 5.5.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konferenca me gazetarë dhe opinion-bërës ndërkombëtarë"
+},
+"pk:MSH 1.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sigurimi i vaksinave kundër COVID-19"
+},
+"pk:MSH 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Testimi dhe gjurmimi për COVID-19"
+},
+"pk:MSH 1.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Pajisje personale mbrojtëse"
+},
+"pk:MSH 1.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sigurimi dhe mirëmbajtja e pajisjeve"
+},
+"pk:MSH 1.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnimi i personelit shëndetësor"
+},
+"pk:MSH 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zbatimi i Planit të Veprimit për shëndet mendor"
+},
+"pk:MSH 1.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i Programit për shëndet mendor"
+},
+"pk:MSH 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studimi i fizibilitetit për kujdes paliativ"
+},
+"pk:MSH 2.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vizitat shtëpiake për kujdes paliativ në KPSh"
+},
+"pk:MSH 2.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Riorganizimi i shërbimeve paliative në KDSh"
+},
+"pk:MSH 2.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndërtimi i institucioneve specifike për kujdes paliativ (Hospice)"
+},
+"pk:MSH 2.2.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndryshimi i Udhëzimit Administrativ për SISh"
+},
+"pk:MSH 2.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndryshimi i Ligjit për Shëndetësi"
+},
+"pk:MSH 2.2.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndryshimi i Ligjit për pajisje dhe produkte medicinale"
+},
+"pk:MSH 2.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ndryshimi i Ligjit për kontroll të sëmundjeve"
+},
+"pk:MSH 2.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ligji për shëndet riprodhues dhe fertilizim"
+},
+"pk:MSH 2.2.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ligji për rregullimin e çmimit të barnave"
+},
+"pk:MSH 2.2.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ligji për inspektime shëndetësore"
+},
+"pk:MSH 2.2.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ligji për transplantim të organeve"
+},
+"pk:MSH 2.2.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe zbatimi i akteve nënligjore"
+},
+"pk:MSH 2.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rekrutimi i 30 inspektorëve shëndetësorë dhe farmaceutikë"
+},
+"pk:MSH 2.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ristrukturimi i inspektimeve në shëndetësi"
+},
+"pk:MSH 2.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Analiza dhe fizibiliteti për SISh"
+},
+"pk:MSH 2.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zbatimi i SISh në institucionet shëndetësore"
+},
+"pk:MSH 2.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Protokolle për zbatim të SISh"
+},
+"pk:MSH 2.4.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve njerëzore për SISh"
+},
+"pk:MSH 2.4.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i sistemit për imazheri radiologjike (PACS)"
+},
+"pk:MSH 2.4.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sistemi i laboratorëve (LIS)"
+},
+"pk:MSH 2.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani për Burime Njerëzore në shëndetësi"
+},
+"pk:MSH 2.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zbatimi i rekomandimeve nga studimet e fizibilitetit (WBIF, JICA)"
+},
+"pk:MSH 2.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i zbatimit të SSSh 2017-2021"
+},
+"pk:MSH 2.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "hvwqky"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Hartimi i Strategjisë Sektoriale të Shëndetësisë 2022-2032"
+},
+"pk:MSH 3.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Standarde për sigurim të cilësisë"
+},
+"pk:MSH 3.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhërrëfyes dhe protokolle klinike"
+},
+"pk:MSH 3.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "457h2w"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Rritja e shkallës së vaksinimit të fëmijëve sipas kalendarit të rregullt"
+},
+"pk:MSH 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fushata vetëdijësuese për vaksinim"
+},
+"pk:MSH 3.3.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vetëdijesimi i popullatës për shërbimet në KPSh"
+},
+"pk:MSH 3.3.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sigurimi dhe mirëmbajtja e infrastrukturës në institucionet e kujdesit primar shëndetësor"
+},
+"pk:MSH 3.3.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "u4ibb7"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Sigurimi i barnave dhe produkteve medicinale"
+},
+"pk:MSH 3.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani për shkëmbimin e profesionistëve shëndetësorë"
+},
+"pk:MSH 3.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani i Veprimit për sëmundjet ngjitëse"
+},
+"pk:MSH 3.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programe për sëmundjet kronike jo-ngjitëse"
+},
+"pk:MSH 3.7.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Anëtarësim në organizata rajonale shëndetësore"
+},
+"pk:MSH 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "qdqvyq"
+},
+"k": {
+"Realizimi": "Realizuar"
+},
+"n": null,
+"t": "Ndryshimi i Ligjit për Sigurim Shëndetësor"
+},
+"pk:MSH 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhëzim për lirim nga premiumet dhe bashkëpagesat"
+},
+"pk:MSH 4.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhëzim për skemën e barnave jashtëspitalore"
+},
+"pk:MSH 4.1.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhëzim për kontraktim të barnatoreve"
+},
+"pk:MSH 4.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Udhëzim për trajtim jashtë institucioneve"
+},
+"pk:MSH 4.1.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rekrutimi i burimeve njerëzore"
+},
+"pk:MSH 4.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rregullorja për sistematizimin e vendeve të punës"
+},
+"pk:MSH 4.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Lista dhe çmimorja e shërbimeve shëndetësore"
+},
+"pk:PKZH 1.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Inicimi dhe operacionalizimi i procesit të vetingut"
+},
+"pk:PKZH 1.3.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studim fizibiliteti për vendet e mundshme të akumulimit të ujërave"
+},
+"pk:PKZH 1.3.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Studim fizibiliteti për hidrosistemin Kikë-Kremenatë-Gjyrishec (projekti FLOWS)"
+},
+"pk:PKZH 1.3.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rehabilitimi dhe ndërtimi i infrastrukturës mbrojtëse përgjatë lumenjve në zonat urbane"
+},
+"pk:PKZH 1.3.13": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1jxfcv1"
+},
+"k": {
+"Realizimi": "Në përgatitje"
+},
+"n": null,
+"t": "Asistencë teknike, VNMS dhe dizajn paraprak për fazën e parë të projektit Lepenc (diga e Firajës)"
+},
+"pk:PKZH 1.3.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1erhgc7"
+},
+"k": {
+"Realizimi": "Ka auditim"
+},
+"n": null,
+"t": "Studim i sigurisë së digave ekzistuese"
+},
+"pk:PKZH 1.3.20": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i hartave të rrezikut nga përmbytjet"
+},
+"pk:PKZH 4.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Lidhja e MM për aviacion me Maqedoninë, Malin e Zi, SHBA, Izraelin"
+},
+"pk:PKZH 4.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Lidhja e MM për hekurudha me Anglinë dhe Gjermaninë"
+},
+"pk:PKZH 5.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1iheoh"
+},
+"k": {
+"Realizimi": "Pjesërisht"
+},
+"n": null,
+"t": "Përfundimi i Strategjisë dhe Planit të Veprimit për Mbrojtje nga Dhuna në Familje"
+},
+"pk:ShKK 2.7.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve për stafin e shërbimit korrektues"
+},
+"pk:ZKM 1.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vendosja e tipeve dhe hierarkisë së dokumenteve strategjike"
+},
+"pk:ZKM 1.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe miratimi i Strategjisë Kombëtare për Zhvillim"
+},
+"pk:ZKM 1.1.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Definimi i sektorëve të politikave për procesin e buxhetimit"
+},
+"pk:ZKM 1.1.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe miratimi i kalendarit të integruar të planifikimit"
+},
+"pk:ZKM 1.1.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i moduleve të trajnimit për planifikim strategjik"
+},
+"pk:ZKM 1.1.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Organizimi i trajnimeve për planifikim strategjik"
+},
+"pk:ZKM 1.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i manualit për planifikimin e dokumenteve strategjike"
+},
+"pk:ZKM 1.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe miratimi i Programit Kombëtar për MSA 2021-2025"
+},
+"pk:ZKM 1.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rishikimi i Programit Kombëtar për Zbatimin e MSA-së"
+},
+"pk:ZKM 1.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe miratimi i Planit të Veprimit ERA II"
+},
+"pk:ZKM 2.3.10": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Avancimi i faqes web të Gazetës Zyrtare"
+},
+"pk:ZKM 2.3.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përmirësimi i qasjes në Regjistrin Qendror për Leje dhe Licenca"
+},
+"pk:ZKM 2.3.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Kryerja e gijotinës së akteve nënligjore"
+},
+"pk:ZKM 2.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përmirësimi i platformës në internet për konsultimet publike"
+},
+"pk:ZKM 3.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve për vlerësimin e ndikimit gjinor"
+},
+"pk:ZKM 3.2.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i koncept dokumentit për buxhetimin gjinor"
+},
+"pk:ZKM 3.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve për trajtimin e dhunës në familje"
+},
+"pk:ZKM 3.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve të mekanizmave për barazi gjinore"
+},
+"pk:ZKM 3.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Model i kostos ekonomike për strehimoret e dhunës në familje"
+},
+"pk:ZKM 3.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Subvencionimi i OJQ-ve dhe iniciativave për fuqizimin e gruas"
+},
+"pk:ZKM 3.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Masa afirmative për regjistrimin e pronës së përbashkët"
+},
+"pk:ZKM 3.4.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Realizimi i fushatave vetëdijësuese për barazinë gjinore"
+},
+"pk:ZKM 3.4.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hulumtime specifike në fushën e barazisë gjinore"
+},
+"pk:ZKM 3.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Programi dhe plani i veprimit për të drejtat e njeriut"
+},
+"pk:ZKM 3.5.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Funksionalizimi i grupit koordinues ndërministror për të drejtat e njeriut"
+},
+"pk:ZKM 3.5.6": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve për të drejtat e njeriut për zyrtarët"
+},
+"pk:ZKM 3.5.7": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zhvillimi i kornizës me indikatorë për ligjin anti-diskriminim"
+},
+"pk:ZKM 3.6.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnime për mekanizmat institucionalë kundër diskriminimit"
+},
+"pk:ZKM 3.6.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fushata dhe hulumtime në fushën e mbrojtjes nga diskriminimi"
+},
+"pk:ZKM 3.6.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi i strategjisë për komunitetet rom, ashkali dhe egjiptian"
+},
+"pk:ZKM 3.8.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ofrimi i shërbimeve në gjuhën e shenjave përmes interpretëve"
+},
+"pk:ZKM 3.8.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Funksionalizimi i Këshillit për personat me aftësi të kufizuara"
+},
+"pk:ZKM 3.8.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani i veprimit për të drejtat e PAK 2021-2023"
+},
+"pk:ZKM 3.9.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Akte nënligjore që dalin nga ligji për mbrojtjen e fëmijëve"
+},
+"pk:ZKM 4.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Miratimi i Strategjisë së Sigurisë së Kosovës"
+},
+"pk:ZKM 4.1.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përgatitja e fjalorit të terminologjisë së sigurisë"
+},
+"pk:ZKM 4.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve të hetuesve të KHAIAS-it"
+},
+"pk:ZKM 4.4.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plotësimi i standardeve dhe lobimi për anëtarësim"
+},
+"pk:ZKM 4.4.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sigurimi i ekspertizave profesionale të sigurisë"
+},
+"pk:ZKM 4.5.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Blerja e pajisjeve profesionale dhe uniformave"
+},
+"pk:ZKM 4.6.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Lidhja e memorandumeve për aviacion me vende të ndryshme"
+},
+"pk:ZKM 5.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Hartimi dhe aprovimi i programit të komunikimit"
+},
+"pk:ZKM 5.2.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Publikimi i OP-eds dhe artikujve tematik ndërkombëtarë"
+},
+"pk:ZKM 5.2.4": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Sesione informuese me redaktorë dhe gazetarë"
+},
+"pk:ZKM 5.2.5": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fushata informuese tematike për vetëdijen e publikut"
+},
+"pk:ZKM 5.3.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnimi i trajnerëve për komunikim me publikun"
+},
+"pk:ZKM 5.3.2": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnime për zyrtarët e komunikimit për praktika efektive"
+},
+"pk:ZKM 5.3.3": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Ngritja e kapaciteteve për diplomacinë digjitale"
+},
+"pk:ZKM 5.4.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Organizimi i debateve për projektligje dhe dokumente strategjike"
+},
+"zot:PBB për frymë mbi €10,000": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Gjendja": "Larg synimit",
+"Sot": "Larg: rreth 65% e synimit"
+},
+"n": null,
+"t": "PBB për frymë mbi €10,000"
+},
+"zot:Paga mesatare publike mbi €1,000": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Gjendja": "Në proces",
+"Sot": "84% e synimit"
+},
+"n": null,
+"t": "Paga mesatare publike mbi €1,000"
+},
+"zot:Paga minimale €500": {
+"d": "2026-12-23",
+"h": {},
+"k": {
+"Gjendja": "Arritur",
+"Sot": "€500 bruto nga korriku 2026"
+},
+"n": null,
+"t": "Paga minimale €500"
+}
+}
