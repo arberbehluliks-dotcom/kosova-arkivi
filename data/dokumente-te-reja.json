@@ -274,7 +274,8 @@
    "faqja": "https://peja.rks-gov.net/raporti-mujor-i-pranimeve-dhe-shpenzimeve-buxhetore-muaji-tetor-2026/",
    "data": "2026-11-23",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar: totali dhe investimet janë futur te buxheti i komunës."
   },
   {
    "id": "k-lipjan",
@@ -284,7 +285,8 @@
    "faqja": "https://lipjan.rks-gov.net/raportet-periodike-2/",
    "data": "2026-11-19",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar: totali dhe investimet janë futur te buxheti i komunës."
   },
   {
    "id": "k-vushtrri",
@@ -475,7 +477,8 @@
    "faqja": "https://gjilan.rks-gov.net/raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026/",
    "data": "2026-12-10",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar: totali dhe investimet janë futur te buxheti i komunës."
   },
   {
    "id": "k-haniielezit",
@@ -485,7 +488,8 @@
    "faqja": "https://haniielezit.rks-gov.net/11-raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-nentor-2026/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar: totali dhe investimet janë futur te buxheti i komunës."
   },
   {
    "id": "k-haniielezit",
@@ -665,7 +669,8 @@
    "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-3-raporti-i-kryetarit-mbi-gjendjen-ekonomiko-financiare-dhe-zbatimi-i-planeve-investuese-ne-komunen-e-gjakoves-per-vitin-2026/",
    "data": "2026-12-13",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026 (i skanuar, f. 2–3 me sy): buxheti final 46.275.707,13 €, shpenzuar 41.227.117,44 €, investime 12.340.320,06 € nga 14.977.674,57 €; kategoritë mblidhen saktë. Periudha janar–nëntor sipas tabelës së të hyrave. Tekst dhe tabelë japin plan investiv paksa të ndryshëm (14.900.117,88 €); përdorur tabela. Projektet f. 4–32 nuk janë futur (statuset nuk preken)."
   },
   {
    "id": "k-mitroviceejugut",
