@@ -213,6 +213,10 @@ def test_buxheti_i_komunave_mbyllet():
     assert sum(b["p"] for b in K.values()) == 1602515
     assert abs(sum(b["y27"]["t"] for b in K.values()) - d["gjithsej27"]) <= 5 and sum(b["y27"]["st"] for b in K.values()) == 45955
     for n, b in K.items(): assert abs(sum(b["y27"]["k"]) - b["y27"]["t"]) <= 2, n
+    for n, b in K.items():   # shpenzimi 2026: brenda kufijve të arsyeshëm dhe investimet brenda totalit
+        h = b.get("sh")
+        if not h: continue
+        assert 1 <= h["m"] <= 12 and (h["t"] is None or .2 * h["m"] / 12 < h["t"] / b["t"] < 1.25) and (h["k"] or 0) >= 0 and (h["t"] is None or (h["k"] or 0) < h["t"]) and (h.get("gj") or 0) <= (h["k"] or 0) + .01, n
 
 def test_performanca_2025_perputhet_me_raportin():
     """16 fusha, 38 komuna: mesatarja e vlerave të nxjerra nga grafikët = mesatarja e botuar nga MAPL (vlera që mungon llogaritet 0, si në raport)."""

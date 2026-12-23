@@ -214,7 +214,8 @@
    "faqja": "https://mzhr.rks-gov.net/sr/izvestaj-o-sprovodenju-mera-1-finansijska-podrska-opstinama-u-kapitalnim-ulaganjima-za-2025-godinu/",
    "data": "2026-11-27",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: version serbisht i raportit që e kemi shqip; 30 projektet janë te planet e komunave."
   },
   {
    "id": "k-istog",
@@ -244,7 +245,8 @@
    "faqja": "https://lipjan.rks-gov.net/tetor-2026-drejtorati-per-buxhet-dhe-financa/",
    "data": "2026-12-01",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: raport mujor; të hyrat vetanake janar–tetor 3.545.033,98 € (105,25% e planit). Shpenzimi jepet vetëm për muajin, pa total vjetor."
   },
   {
    "id": "k-vushtrri",
@@ -509,7 +511,8 @@
    "faqja": "https://podujeve.rks-gov.net/raporti-financiar-janar-shtator-2026/",
    "data": "2026-12-03",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Zëvendësuar nga raporti i nëntorit; shuma 9-mujore përputhet."
   },
   {
    "id": "k-podujeve",
@@ -579,7 +582,8 @@
    "faqja": "https://prishtina.rks-gov.net/raportet-e-punes-drejtoria-e-financave/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: futur te shpenzimet e Prishtinës 2026 (11 muaj)."
   },
   {
    "id": "k-prishtine",
@@ -589,7 +593,8 @@
    "faqja": "https://prishtina.rks-gov.net/raportet-e-punes-drejtoria-e-financave/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: futur te shpenzimet e Prishtinës 2026 (11 muaj)."
   },
   {
    "id": "k-prishtine",
@@ -599,7 +604,8 @@
    "faqja": "https://prishtina.rks-gov.net/raportet-e-punes-drejtoria-e-financave/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: futur te shpenzimet e Prishtinës 2026 (11 muaj)."
   },
   {
    "id": "k-suhareke",

@@ -328,3 +328,10 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Shtuar: ikona të veçanta «maskable», shkurtorja «Të ndjekurat», `#m-acc` nga manifesti dhe privatësia tani hapet (më parë injorohej), «Drenas» te letrat e administratorit, shënimi se dërgimi i raporteve me email ende nuk ka nisur.
 - Testi i ri: `motor/test_ndiq.py` (në portë).
 - **Mbetet:** njoftimet në telefon (Web Push: duhet lejimi i pronarit për krijimin e çiftit të çelësave VAPID dhe një tabelë për pajisjet); emaili (duhet domeni dhe shërbimi i dërgimit); paketimi Android/iOS (duhet domeni dhe llogaritë e OJQ-së).
+
+### 23.12.2026 (51) — Shpenzimet e komunave me raportet më të reja
+- **Podujevë** 11 muaj: 33.198.630,60 € (investime 7.842.135,74 €); pjesa janar–shtator përputhet në cent me raportin 9-mujor. **Gjakovë** 11 muaj: 41.227.117,44 € (investime 12.340.320,06 € nga 14.977.674,57 €), lexuar me sy nga raporti i skanuar, kategoritë mbyllen. **Dragash** 9 muaj: 9.389.546,10 € (investime 2.124.618,86 € nga 4.232.062,98 €).
+- Roboti merr tani çdo raport mujor të Prishtinës nga faqet e saj (jo vetëm tre të fundit).
+- Anketa e Fuqisë Punëtore: ende e pabotuar te askdata (shih punet-e-hapura).
+- **Prishtinë, për herë të parë** (11 muaj): 134.264.937,27 €; investime 41.655.757,75 € nga 65.063.496,27 € (64%), prej tyre 17.909.320,28 € (43%) për vendime gjyqësore. Llogaritja: TM1 27.663.593,88 + TM2 45.015.910,79 + TM3 34.537.914,51 (raportet tremujore) + tetor 14.789.447,78 + nëntor 12.258.070,31 (raportet mujore). Kontroll i dytë: 11 tabelat mujore xlsx = 134.037.128,93 € (−0,17%, donacione dhe korrigjime). Roboti arkivoi 36 dokumente të Prishtinës.
+- Komuna pa shpenzime 2026: 12 (Graçanicë, Junik, Kllokot, Leposaviq, Mamushë, Mitrovicë e Veriut, Novobërdë, Ranillug, Shtërpcë, Viti, Zubin Potok, Zveçan).
