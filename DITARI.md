@@ -374,3 +374,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Çka NUK bën:** nuk prek statuset e realizimit (vendimi i pronarit 22.12) dhe nuk fut shifra në faqe; shifrat e miratuara te `data/draftet-dokumente.json` futen në seancë. Dokumentet pa tekst (17 skanime) mbeten për OCR/lexim.
 - **Pret pronarin:** sekreti `ANTHROPIC_API_KEY` te GitHub (Settings › Secrets and variables › Actions). Pa të workflow nuk bën asgjë dhe nuk dështon. Kosto e vlerësuar: nën 1 cent për dokument.
 - **Rrezik:** thirrja e vërtetë e API-së nuk u provua nga kjo seancë (pa çelës); shiko ekzekutimin e parë pas vendosjes së sekretit.
+
+### 23.12.2026 (56) — Ministritë: Arsimi u shqyrtua i tëri (kërkesa e pronarit: «Po shqyrto ministrit»)
+- **Rregulli:** statuset ekzistuese dhe metoda nuk preken (vendimi 22.12); shtohen vetëm aktivitetet e pashqyrtuara të PKZH-së.
+- **U bë:** 36 aktivitete të MASHTI-t te `data/realizimi.json` + `realizimi-matja.json` (tani 42/42). Kryesorja: vetëm 7 licenca të avancuara nga 6,000 të premtuara; 121 vlerësime shkollash nga 400; ekipet vlerësuese pa përbërje të plotë në 3 komunat e audituara.
+- **Dokumentet e lexuara:** Vlerësimi i ZKM-së për Strategjinë e Arsimit 2022–2023 (111 f., vetëvlerësim me % për çdo veprim), Plani Institucional i MASH 2026–2028, raporti i monitorimit 2025, KE 2025 e 2026, ETF 2025, auditimet e ZKA-së (2024, 2025, nxënësit me nevoja të veçanta), raporti i progresit ZKM/KiE, AKA 2025. 9 dokumente të reja në arkiv.
+- **Kontrolli i pavarur:** rishikues i veçantë gjeti gabime në 12 tekste (mes tyre një pohim i gabuar për PISA-n dhe faqe të gabuara të KE 2025) dhe 7 statuse të diskutueshme; u rregulluan para publikimit.
+- **Zbulim për metodën:** treguesit e PKZH-së janë në kolonën e djathtë të planit (`pdftotext -layout`), një për çdo grup x.y; pa ta vlerësimi nuk ka bazë.
+- **Në vazhdim, Shëndetësia (47 të pashqyrtuara):** 14 dokumente u futën për arkivim (raportet vjetore të MSH 2022–2024, SISh, SHSKUK, FSSH, ZKA). Baza e gatshme: KE 2025 f. kap. 28, KE 2026 f. 79–80, Riinvest prill 2026, Programi i projektligjeve 2026–2028 (ligjet e shëndetësisë ende projektligje).
+- **Radha pas Shëndetësisë:** MAPL 38, MINT 28, MPB 24, MBPZHR 20, MMPHI 16, ZKM 49, MPJD 72, MKRS 136, pastaj të voglat.

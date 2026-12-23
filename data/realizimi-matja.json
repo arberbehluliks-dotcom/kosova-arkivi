@@ -1,6 +1,6 @@
 {
  "_shpjegim": "Për çdo aktivitet të vlerësuar te realizimi.json: lloji (letër = dokument, ligj, takim, studim; terren = ndërtim, shërbim, para te qytetari, institucion që punon) dhe burimet e cituara në vlerësim. Klasifikimi bëhet me dorë nga titulli i aktivitetit në PKZH. Numërohen vetëm burimet që vërtet e mbështetin vlerësimin: faqet e pahapura, titujt e dokumenteve të palexuara dhe burimet që \"nuk e përmendin\" nuk numërohen. Kontrolluar nga rishikues i pavarur më 16.12.2026.",
- "perditesuar": "2026-12-16",
+ "perditesuar": "2026-12-23",
  "aktivitetet": {
   "MKRS 4.2.5": {
    "lloji": "terren",
@@ -311,6 +311,254 @@
    "lloji": "terren",
    "burimet": [
     "KE 2025"
+   ]
+  },
+  "MASHTI 1.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2026"
+   ]
+  },
+  "MASHTI 1.2.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2025"
+   ]
+  },
+  "MASHTI 1.2.6": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "Qeveria 2025"
+   ]
+  },
+  "MASHTI 1.3.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "ZKA 2026"
+   ]
+  },
+  "MASHTI 1.3.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "ZKA 2025"
+   ]
+  },
+  "MASHTI 1.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 1.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MASH 2026",
+    "Qeveria 2024"
+   ]
+  },
+  "MASHTI 1.6.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2025",
+    "KE 2026",
+    "Qeveria 2024",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 1.6.4": {
+   "lloji": "terren",
+   "burimet": [
+    "MASH 2026",
+    "Qeveria 2024",
+    "KE 2025"
+   ]
+  },
+  "MASHTI 1.6.6": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024"
+   ]
+  },
+  "MASHTI 1.7.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "KE 2026"
+   ]
+  },
+  "MASHTI 1.7.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "Qeveria 2024"
+   ]
+  },
+  "MASHTI 1.7.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 1.8.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024"
+   ]
+  },
+  "MASHTI 1.8.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024"
+   ]
+  },
+  "MASHTI 1.8.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024"
+   ]
+  },
+  "MASHTI 1.8.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 1.9.3": {
+   "lloji": "letër",
+   "burimet": [
+    "ETF 2025",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 1.11.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MASH 2026",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 1.11.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MASH 2026",
+    "KE 2025",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 1.11.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "KE 2025",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 1.12.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "MASH 2026",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 2.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "MASH 2026",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 2.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 2.2.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 3.4.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026"
+   ]
+  },
+  "MASHTI 4.1.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "MASH 2026",
+    "MPJD 2025"
+   ]
+  },
+  "MASHTI 4.1.3": {
+   "lloji": "terren",
+   "burimet": []
+  },
+  "MASHTI 4.1.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2026",
+    "ZKA 2026"
+   ]
+  },
+  "MASHTI 4.1.5": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2025",
+    "ETF 2025"
+   ]
+  },
+  "MASHTI 4.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024",
+    "Erasmus+ 2025"
+   ]
+  },
+  "MASHTI 4.3.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 4.3.3": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2025",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 5.1.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "MASH 2026"
+   ]
+  },
+  "MASHTI 5.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Komisioni Evropian",
+    "Gazeta Zyrtare e BE-së 2022",
+    "KE 2026"
+   ]
+  },
+  "MASHTI 5.2.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2024"
    ]
   }
  }
