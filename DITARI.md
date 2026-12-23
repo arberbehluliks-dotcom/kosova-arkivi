@@ -320,3 +320,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - 0% shfaqet gri «Pa punë ose pa dëshmi», sepse MAPL jep 0 edhe kur të dhënat e komunës janë të pavlefshme (f. 14). Kufijtë e ngjyrave: tabela 3 e raportit.
 - Harta: shtresat Shkollat, Mjeku i familjes, Uji dhe mbeturinat, Rrugët (2025). «Pyete Kosovën» jep vlerën 2025 për temën.
 - Mbetet: kartat te faqja «Komuna ime» përdorin ende pikët e Grantit (puna e 2024).
+
+### 23.12.2026 (50) — «Të ndjekurat», «Raporto gabim», «Komuna ime» 2025
+- **Të ndjekurat** (`goMode('fav')`): butoni «☆ Ndiq» te komuna (paneli), aktivitetet e PKZH, premtimet 2026–2030 dhe fjalët publike. Lista dhe gjendja e fundit ruhen vetëm në pajisje (`mp-fw`); ndryshimi = krahasimi i gjendjes së ruajtur me të dhënat e sotme. Punon pa internet dhe pa llogari. Kreu tregon numrin e ndryshimeve.
+- **Raporto gabim**: formë te kartat dhe në fund të çdo faqeje. Supabase: tabela `gabimet` (RLS, pa qasje direkte), `raporto_gabim` (kufi 200 në ditë; heq emailet dhe telefonat), `get_gabimet`/`set_gabim` me çelësin e administratorit. Pa internet pret në telefon. Lista: `admin.html` → «Gabimet e raportuara». Fshihen pas 12 muajsh. Privatësia u përditësua. Teksti nuk eksportohet kurrë në depo.
+- **Komuna ime**: kartat, renditja dhe harta e kreut përdorin 16 fushat 2025 (MAPL) në vend të pikëve të grantit për 2024.
+- Shtuar: ikona të veçanta «maskable», shkurtorja «Të ndjekurat», `#m-acc` nga manifesti dhe privatësia tani hapet (më parë injorohej), «Drenas» te letrat e administratorit, shënimi se dërgimi i raporteve me email ende nuk ka nisur.
+- Testi i ri: `motor/test_ndiq.py` (në portë).
+- **Mbetet:** njoftimet në telefon (Web Push: duhet lejimi i pronarit për krijimin e çiftit të çelësave VAPID dhe një tabelë për pajisjet); emaili (duhet domeni dhe shërbimi i dërgimit); paketimi Android/iOS (duhet domeni dhe llogaritë e OJQ-së).

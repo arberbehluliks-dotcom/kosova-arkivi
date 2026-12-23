@@ -14,7 +14,7 @@ KONTRAST = """s => { const c = x => { let m = x.match(/[\\d.]+/g).map(Number); i
     const st = getComputedStyle(e), a = L(c(st.color)), k = Math.min(...(gr && gr.length ? gr : [bg]).map(v => { const z = L(v); return (Math.max(a, z) + .05) / (Math.min(a, z) + .05); })), madh = parseFloat(st.fontSize) >= 24 || (parseFloat(st.fontSize) >= 18.6 && st.fontWeight >= 700);
     if (k < (madh ? 3 : 4.5)) out.push(k.toFixed(1) + ' «' + e.textContent.trim().slice(0, 40) + '»'); }); return out; }"""
 
-FAQET = "home min plan pas kom eu eco rank p30 chain map zot qual sdg about prio krah mat skzh bes acc priv friend ark bux yrs".split()
+FAQET = "home min plan pas kom eu eco rank p30 chain map zot qual sdg about prio krah mat skzh bes fav acc priv friend ark bux yrs".split()
 
 def main():
     gab = []

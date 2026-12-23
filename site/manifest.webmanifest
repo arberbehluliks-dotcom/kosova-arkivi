@@ -21,16 +21,41 @@
    "src": "ikona/ikona-192.png",
    "sizes": "192x192",
    "type": "image/png",
-   "purpose": "any maskable"
+   "purpose": "any"
   },
   {
    "src": "ikona/ikona-512.png",
    "sizes": "512x512",
    "type": "image/png",
-   "purpose": "any maskable"
+   "purpose": "any"
+  },
+  {
+   "src": "ikona/ikona-mask-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "ikona/ikona-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
   }
  ],
  "shortcuts": [
+  {
+   "name": "Të ndjekurat",
+   "short_name": "Ndjek",
+   "description": "Çfarë ndryshoi te premtimet dhe komunat e tua",
+   "url": "./#m-fav",
+   "icons": [
+    {
+     "src": "ikona/ikona-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
   {
    "name": "Qeveria",
    "short_name": "Qeveria",
