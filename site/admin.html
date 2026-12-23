@@ -23,7 +23,7 @@ textarea{min-height:260px;line-height:1.45;resize:vertical}.g2{display:grid;grid
 .sp{display:flex;align-items:flex-end;gap:2px;height:90px;border-bottom:1px solid var(--line)}.sp i{flex:1;background:var(--brand);border-radius:3px 3px 0 0;min-height:2px}
 #evd button{min-height:36px;padding:4px 12px;font-size:13px}
 </style></head><body><main>
-<div><h1>Pasqyra për administratorin</h1><p>Çfarë po zgjedhin qytetarët që e kanë ndarë përgjigjen anonimisht. Vetëm numëratorë, asnjë të dhënë individuale. Faqja nuk shfaqet te qytetarët.</p></div>
+<div><h1>Pasqyra për administratorin</h1><p>Statistikat janë vetëm numëratorë anonimë. Emailet shfaqen vetëm te «Përdoruesit dhe raportet me pagesë». Faqja nuk shfaqet te qytetarët.</p></div>
 <div class="c" id="letra"><h2>Letra për institucionet</h2><p>Zgjidh institucionin dhe llojin e kërkesës. Teksti mbushet vetë dhe mund ta ndryshosh para se ta dërgosh.</p>
  <div class="g2" style="margin-top:8px">
   <label>Lloji i marrësit<select id="lt"><option value="k">Komunë</option><option value="m">Ministri ose Kryeministria</option><option value="x">Tjetër institucion</option></select></label>
@@ -42,6 +42,23 @@ textarea{min-height:260px;line-height:1.45;resize:vertical}.g2{display:grid;grid
  <h2 style="margin-top:14px">Regjistri i letrave të dërguara</h2><div id="llog"><p>Ende asnjë.</p></div></div>
 <div class="c" id="login"><h2>Çelësi i administratorit</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="k" type="password" autocomplete="off" placeholder="Fjalëkalimi" style="flex:1 1 200px"><button id="go" type="button">Hap</button></div><p id="msg"></p><div class="row"><button type="button" id="pam" class="sec"></button></div><p style="font-size:12px">Vlen vetëm për këtë shfletues. Bëje një herë në çdo pajisje që përdor, që vizitat e tua të mos përzihen me ato të qytetarëve.</p></div>
 <div id="out" hidden>
+ <div class="c" id="perd"><h2>👤 Përdoruesit dhe raportet me pagesë</h2><p id="perk"></p>
+  <h2 style="margin-top:14px">Porositë e reja</h2><div id="perp"></div>
+  <h2 style="margin-top:14px">Jep qasje pas pagesës</h2>
+  <div class="g2"><label>Emaili i blerësit<input id="qe" type="email" autocomplete="off"></label>
+   <label>Lloji<select id="ql"><option value="raport">Një raport</option><option value="abonim">Abonim (të gjitha)</option></select></label>
+   <label id="qkl">Institucioni<select id="qk"></select></label>
+   <label>Sa muaj<select id="qm"><option>1</option><option>3</option><option>6</option><option selected>12</option></select></label>
+   <label>Shuma e paguar, € (opsionale)<input id="qs" inputmode="decimal"></label>
+   <label>Shënim, p.sh. numri i faturës (opsionale)<input id="qn" maxlength="200"></label></div>
+  <div class="row"><button type="button" id="qgo">Jep qasjen</button></div><p id="qmsg" role="status"></p>
+  <h2 style="margin-top:14px">Qasjet e dhëna</h2><div id="perq"></div>
+  <h2 style="margin-top:14px">Çmimet që sheh qytetari</h2>
+  <div class="g2"><label>Një raport<input id="c1" maxlength="60" placeholder="p.sh. €5"></label><label>Abonim<input id="c2" maxlength="60" placeholder="p.sh. €30 në vit"></label></div>
+  <label style="margin-top:8px">Udhëzimi për pagesën (e sheh vetëm kush ka porositur)<textarea id="c3" maxlength="400" style="min-height:90px" placeholder="p.sh. Paguaj me transfer bankar në llogarinë e OJQ-së dhe shkruaj emailin te përshkrimi."></textarea></label>
+  <div class="row"><button type="button" id="cgo">Ruaj çmimet</button></div><p id="cmsg" role="status"></p>
+  <h2 style="margin-top:14px">Të regjistruarit</h2><div id="perl"></div>
+ </div>
  <div class="c" id="ev"><h2>Vizitat dhe klikimet</h2><p>Numëratorë ditorë: pa IP, pa cookies, pa identifikim të vizitorit. Qytetarët nuk i shohin.</p>
   <div class="row" id="evd"><button type="button" class="sec" data-d="7">7 ditë</button><button type="button" data-d="30">30 ditë</button><button type="button" class="sec" data-d="90">90 ditë</button></div>
   <div class="kp" id="evk"></div>
@@ -150,12 +167,36 @@ function csv(t){var L=SETS.filter(function(r){return r.lloji===t});if(!L.length)
  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+out],{type:"text/csv"}));a.download=(t==="prio"?"prioritetet":"pohimet-e-partive")+"-paketat.csv";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);$("setm").textContent=""}
 $("csvp").onclick=function(){csv("prio")};$("csvk").onclick=function(){csv("km")};
 function loadEv(){return Promise.all([evrpc(EVK,EVD).then(drawEv),krrpc(EVK,EVD).then(drawKr).catch(function(){})])}
+/* ---- Përdoruesit, porositë dhe qasjet ---- */
+var PMIN={msh:"Ministria e Shëndetësisë",mashti:"Ministria e Arsimit",md:"Ministria e Drejtësisë",mfpt:"Ministria e Financave",mmphi:"Ministria e Mjedisit dhe Infrastrukturës",mpb:"Ministria e Punëve të Brendshme",mpjd:"Ministria e Punëve të Jashtme",me:"Ministria e Ekonomisë",mint:"Ministria e Industrisë dhe Tregtisë",mbpzhr:"Ministria e Bujqësisë",mkrs:"Ministria e Kulturës, Rinisë dhe Sportit",mapl:"Ministria e Pushtetit Lokal",mm:"Ministria e Mbrojtjes",mzhr:"Ministria e Zhvillimit Rajonal",mkk:"Ministria për Komunitete dhe Kthim",zkm:"Zyra e Kryeministrit"};
+var PKOM="Deçan,Dragash,Drenas,Ferizaj,Fushë Kosovë,Gjakovë,Gjilan,Graçanicë,Hani i Elezit,Istog,Junik,Kaçanik,Kamenicë,Klinë,Kllokot,Leposaviq,Lipjan,Malishevë,Mamushë,Mitrovicë e Jugut,Mitrovicë e Veriut,Novobërdë,Obiliq,Partesh,Pejë,Podujevë,Prishtinë,Prizren,Rahovec,Ranillug,Shtërpcë,Shtime,Skënderaj,Suharekë,Viti,Vushtrri,Zubin Potok,Zveçan".split(",");
+var PT={plan:"realizimi i planit",para:"paratë",sherb:"shërbimet",audit:"auditori",rajon:"rajoni",lajme:"njoftimet",pyetje:"pyetjet",letra:"letra",qell:"qëllimet",ligje:"projektligjet"},PF={rru:"rrugët",ars:"shkollat",shn:"shëndetësia",uje:"uji",ene:"energjia",mje:"mjedisi",kul:"kultura dhe sporti",buj:"bujqësia",hap:"hapësirat publike",soc:"ndihma sociale",tje:"të tjera"},PG={ok:"të realizuara",prog:"në punë",bad:"me vonesa",no:"pa dëshmi"};
+function pem(k){return !k?"":k.indexOf("min:")===0?(PMIN[k.slice(4)]||k):"Komuna "+k}
+function pdt(d){return d?String(d).split("-").reverse().join("."):"–"}
+function pls(t,m){return String(t||"").split(",").filter(Boolean).map(function(x){return m[x]||x}).join(", ")}
+function prpc(fn,b){b.kk=EVK;return fetch(U.url.replace(/\/$/,"")+"/rest/v1/rpc/"+fn,{method:"POST",headers:{apikey:U.key,Authorization:"Bearer "+U.key,"Content-Type":"application/json"},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+$("qk").innerHTML='<optgroup label="Komunat">'+PKOM.map(function(k){return "<option>"+esc(k)+"</option>"}).join("")+'</optgroup><optgroup label="Ministritë">'+Object.keys(PMIN).map(function(k){return '<option value="min:'+k+'">'+esc(PMIN[k])+"</option>"}).join("")+"</optgroup>";
+$("ql").onchange=function(){$("qkl").hidden=this.value==="abonim"};
+function loadPerd(){return prpc("get_perdoruesit",{}).then(function(d){if(!d)throw 0;
+  $("perk").textContent=d.gjithsej+(d.gjithsej===1?" i regjistruar":" të regjistruar")+" · "+d.kerkesat.length+" porosi të reja · "+d.qasjet.length+" qasje të dhëna";
+  $("perp").innerHTML=d.kerkesat.length?d.kerkesat.map(function(r){var p=r.p||{},x=[["Temat",pls(p.t,PT)],["Fushat",pls(p.f,PF)],["Projektet",pls(p.g,PG)],["Fjala",p.q],["Kërkesa shtesë",p.x]].filter(function(y){return y[1]});return '<div class="gb" style="border-top:1px solid var(--line);padding:10px 0"><b>'+esc(r.e)+"</b> · "+pdt(r.d)+"<br>"+(r.l==="abonim"?"⭐ Abonim":"📄 "+esc(pem(r.k)))+x.map(function(y){return "<br><small>"+y[0]+": "+esc(y[1])+"</small>"}).join("")+'<div class="row"><button type="button" data-pj="'+r.id+'" data-e="'+esc(r.e)+'" data-l="'+r.l+'" data-k="'+esc(r.k||"")+'">Plotëso qasjen</button><button type="button" class="sec" data-pm="'+r.id+'">Mbylle porosinë</button></div></div>'}).join(""):"<p>Asnjë porosi e re.</p>";
+  $("perq").innerHTML=d.qasjet.length?d.qasjet.map(function(q){return '<div style="border-top:1px solid var(--line);padding:10px 0"><b>'+esc(q.e)+"</b><br>"+(q.l==="abonim"?"⭐ Abonim":"📄 "+esc(pem(q.k)))+" · "+pdt(q.nga)+" deri "+pdt(q.deri)+(q.sh?" · €"+esc(String(q.sh)):"")+(q.n?"<br><small>"+esc(q.n)+"</small>":"")+'<div class="row"><button type="button" class="sec" data-ph="'+q.id+'">Hiqe qasjen</button></div></div>'}).join(""):"<p>Ende asnjë.</p>";
+  $("perl").innerHTML=d.perdoruesit.length?d.perdoruesit.map(function(u){return "<p>"+esc(u.e)+" · që nga "+pdt(u.d)+" · hyrja e fundit "+pdt(u.h)+"</p>"}).join(""):"<p>Ende asnjë.</p>";
+  $("c1").value=d.oferta.cmimi_raport||"";$("c2").value=d.oferta.cmimi_abonim||"";$("c3").value=d.oferta.udhezimi||"";
+ }).catch(function(){$("perk").textContent="Përdoruesit nuk u ngarkuan."})}
+$("qgo").onclick=function(){var s=$("qs").value.trim().replace(",",".");if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($("qe").value.trim())){$("qmsg").textContent="Shkruaj një email të saktë.";return}if(s&&!/^\d+(\.\d{1,2})?$/.test(s)){$("qmsg").textContent="Shuma nuk është e saktë.";return}
+ var b=this;b.disabled=true;prpc("jep_qasje",{p:{e:$("qe").value,l:$("ql").value,k:$("qk").value,m:$("qm").value,sh:s,n:$("qn").value}}).then(function(ok){b.disabled=false;$("qmsg").textContent=ok?"✓ Qasja u dha.":"Nuk u dha. Provo përsëri.";if(ok){$("qe").value=$("qs").value=$("qn").value="";loadPerd()}}).catch(function(){b.disabled=false;$("qmsg").textContent="Nuk u dha. Kontrollo të dhënat."})};
+$("cgo").onclick=function(){prpc("set_oferta",{p:{cmimi_raport:$("c1").value,cmimi_abonim:$("c2").value,udhezimi:$("c3").value}}).then(function(ok){$("cmsg").textContent=ok?"✓ U ruajt.":"Nuk u ruajt."}).catch(function(){$("cmsg").textContent="Nuk u ruajt."})};
+$("perd").onclick=function(e){var b=e.target.closest("[data-pj],[data-pm],[data-ph]");if(!b)return;
+ if(b.dataset.pj){$("qe").value=b.dataset.e;$("ql").value=b.dataset.l;$("ql").onchange();if(b.dataset.k)$("qk").value=b.dataset.k;$("qm").value=b.dataset.l==="abonim"?"12":"1";$("qmsg").textContent="Plotësoje shumën dhe shtyp «Jep qasjen» pasi të konfirmohet pagesa.";$("qe").scrollIntoView({block:"center"});return}
+ if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent=b.dataset.ph?"Konfirmo: hiqe qasjen":"Konfirmo: mbylle";return}
+ (b.dataset.ph?prpc("hiq_qasje",{qid:+b.dataset.ph}):prpc("mbyll_kerkesen",{rid:+b.dataset.pm})).then(loadPerd).catch(function(){b.textContent="Nuk u krye"})};
 $("evd").onclick=function(e){var b=e.target.closest("[data-d]");if(!b)return;EVD=+b.dataset.d;[].forEach.call($("evd").children,function(x){x.className=x===b?"":"sec"});loadEv().catch(function(){})};
 $("go").onclick=function(){
   if(!U.url||!U.key){$("msg").textContent="Konfigurimi (cloud-config.js) është ende bosh.";return}
   var k=$("k").value;$("msg").textContent="Duke ngarkuar…";
   EVK=k;Promise.all([rpc("get_prio",k),rpc("get_km",k),evrpc(k,EVD)]).then(function(r){
-    if(!r[0].length&&!r[1].length&&!r[2].length)throw 0;drawEv(r[2]);loadGab().catch(function(){$("gabk").textContent="Raportet nuk u ngarkuan."});krrpc(k,EVD).then(drawKr).catch(function(){});setsrpc(k).then(drawSets).catch(function(){}); /* përgjigje boshe = çelës i gabuar ose shumë përpjekje */
+    if(!r[0].length&&!r[1].length&&!r[2].length)throw 0;drawEv(r[2]);loadPerd();loadGab().catch(function(){$("gabk").textContent="Raportet nuk u ngarkuan."});krrpc(k,EVD).then(drawKr).catch(function(){});setsrpc(k).then(drawSets).catch(function(){}); /* përgjigje boshe = çelës i gabuar ose shumë përpjekje */
     var gp=group(r[0],"fusha","w"),gk=group(r[1],"ceshtja","pergjigjja"),mx=function(g){return Object.keys(g).reduce(function(m,k){return Math.max(m,Object.keys(g[k]).reduce(function(s,o){return s+g[k][o]},0))},0)};
     $("np").textContent=mx(gp)+" përgjigje gjithsej";$("nk").textContent=mx(gk)+" përgjigje gjithsej";
     $("prio").innerHTML=bars(gp,[2,1,0],["var(--ok)","var(--mid)","var(--no)"],function(k){return NAMES[k]||k},2);

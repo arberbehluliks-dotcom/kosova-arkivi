@@ -14,6 +14,6 @@ Platforma do të publikohet si aplikacion në App Store dhe Google Play. Çdo pu
 
 1. Lexo `docs/DYQANET.md` para çdo ndryshimi që prek pamjen, llogaritë, pagesat, të dhënat personale ose lidhjet e jashtme.
 2. Ekzekuto `python3 motor/kontrollo_dyqanet.py` para çdo commit-i. Nuk publikohet nëse ka gabime.
-3. Mos shto: lidhje pagese/dhurimi të dukshme në aplikacion (`MPAPP`), hyrje me Google/Facebook, gjurmues ose reklama të palëve të treta, përmbajtje të kufizuar pas llogarisë, ose pretendime lidhjeje me Qeverinë.
+3. Mos shto: lidhje pagese/dhurimi të dukshme në aplikacion (`MPAPP`), hyrje me Google/Facebook, gjurmues ose reklama të palëve të treta, përmbajtje të kufizuar pas llogarisë (përjashtim, vendim i pronarit 23.12.2026: vetëm «Raporti i detajuar» sipas porosisë është me pagesë; çdo gjë tjetër mbetet falas; në aplikacion nuk shfaqen çmime as porosi), ose pretendime lidhjeje me Qeverinë.
 4. Çdo të dhënë e re personale që mblidhet shtohet te `site/privatesia.html` dhe te seksioni Privatësia në `site/index.html`.
 5. Çdo veçori e re vlerësohet edhe si veçori e mundshme vendase (pika 3 te `docs/DYQANET.md`).

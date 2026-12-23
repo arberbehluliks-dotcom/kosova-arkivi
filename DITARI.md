@@ -355,3 +355,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Buxheti 2027** u kryqëzua me vendimet e Vushtrrisë, Kamenicës dhe Podujevës: përputhet.
 - Gabim i kapur nga porta: `IDX.push` pas llogaritjes së `r.h` e ndal kërkimin; hyrjet e reja vihen para rreshtit `IDX.forEach` të dytë.
 - **Mbeten 50 dokumente**, ndër to: tabelat sipas komunave te analiza e MZHR-së 2024, raporti i KRM Ekoregjioni 2025 (57 f., skanim), projektet 2027 të Istogut dhe Hanit të Elezit, tri vlerësimet ex-post, planet 2027 të Skënderajt.
+
+### 23.12.2026 (54) — Raporti i detajuar sipas porosisë dhe përdoruesit (vendim i pronarit)
+- **Vendimi:** raporti i detajuar është vetëm me pagesë (një raport ose abonim); përdoruesi zgjedh vetë komunën ose ministrinë, temat, fushat, gjendjet, fjalën dhe kërkesën shtesë. Çdo gjë tjetër në platformë mbetet falas. Shembulli falas: Kaçaniku.
+- **Llojet e përdoruesve:** vizitor, përdorues falas (email + kod), blerës i një raporti (një institucion), abonent (të gjitha), administrator (`admin.html`).
+- **Baza:** tabelat `qasjet`, `qasje_kerkesat`, `raport_cfg` (pa qasje nga jashtë); funksionet `llogaria_ime`, `porosit_raportin`, `raport_oferta`, dhe për administratorin `get_perdoruesit`, `jep_qasje`, `hiq_qasje`, `mbyll_kerkesen`, `set_oferta`. Qasja lidhet me emailin e verifikuar.
+- **Serveri:** Edge Function `raporti`. Kodi i raportit ruhet vetëm te Supabase, jo në depo (kërkesa e pronarit për mbrojtje nga kopjimi); merret me `get_edge_function`. Përdor statuset ekzistuese, pa vlerësim të ri. «Ende të pashqyrtuara nga ne» ndahen nga «Pa dëshmi publike».
+- **Aplikacioni (MPAPP):** pa çmime dhe pa porosi; kontrollohet nga `kontrollo_dyqanet.py` dhe `test_raporti.py`.
+- **Kufizim:** ministritë kanë pak aktivitete të vlerësuara (p.sh. MASHTI 6 nga 42, MKRS 3 nga 139). Qytetari e sheh këtë para porosisë. Për ta shitur raportin e ministrive duhet hulumtuar pjesa tjetër.
+- **Presin pronarin:** çmimet dhe udhëzimi i pagesës (te `admin.html`), mënyra e pagesës (transfer ose kartelë), domeni dhe shërbimi i emailit (pa të kodet e hyrjes nuk u shkojnë qytetarëve), kushtet e shitjes dhe kthimit të parave nga juristi.
+- **Për t'u pastruar:** përdoruesi testues `prove-raporti@example.com` te Supabase (pa qasje aktive); fshirja kërkon konfirmimin e pronarit.

@@ -49,6 +49,9 @@ if not re.search(r"function drawFriend\(\)\s*\{[\s\S]{0,200}if \(MPAPP\)", idx):
 if idx.find("var MPAPP") > idx.find("function drawFriend"):
     gabime.append("index.html: MPAPP duhet të përcaktohet para drawFriend().")
 
+if not re.search(r"function drawRap\(\)\s*\{[\s\S]{0,260}if \(MPAPP &&", idx) or "else if (!MPAPP) h += '<div class=\"rapp\">'" not in idx:
+    gabime.append("index.html: çmimet dhe porosia e raportit duhet të fshihen kur MPAPP është aktiv.")
+
 # 4. Pa gjurmues/reklama/hyrje sociale
 for pat, emri in [(r"googletagmanager|google-analytics|gtag\(", "Google Analytics"), (r"connect\.facebook\.net|fbq\(", "Facebook Pixel"),
                   (r"adsbygoogle|doubleclick", "reklama"), (r"signInWithOAuth|accounts\.google\.com/gsi", "hyrje me Google/Facebook")]:

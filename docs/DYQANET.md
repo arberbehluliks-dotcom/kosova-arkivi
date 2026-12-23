@@ -16,7 +16,8 @@ Kontrolli automatik: `python3 motor/kontrollo_dyqanet.py` (duhet të dalë pa ga
 | Privatësia | Të dy | Faqe publike `site/privatesia.html` (privatësia, kushtet, fshirja). Fshirja e llogarisë brenda aplikacionit (Raporti im). |
 | Llogari pa fshirje (5.1.1 v) | Të dy | Butoni "Fshij llogarinë dhe të dhënat" duhet të mbetet gjithmonë. |
 | Hyrje me Google/Facebook | Apple (4.8) | Nuk e shtojmë. Nëse shtohet ndonjëherë, duhet edhe "Sign in with Apple". |
-| Llogari e detyrueshme | Apple (5.1.1) | Platforma përdoret plotësisht pa llogari. Mos e kufizo përmbajtjen pas llogarisë. |
+| Llogari e detyrueshme | Apple (5.1.1) | Platforma përdoret plotësisht pa llogari. Vetëm «Raporti i detajuar» sipas porosisë kërkon llogari dhe pagesë (vendim i pronarit, 23.12.2026). |
+| Shitje e përmbajtjes digjitale (3.1.1) | Të dy | Në aplikacion (`MPAPP`) nuk ka çmim, buton porosie as lidhje pagese. Kush e ka blerë në shfletues, e hap raportin pasi të hyjë. Para dorëzimit në Apple vendoset nëse shtohet blerja brenda aplikacionit (rregulli 3.1.3 b). |
 
 ## 2. Llogaritë e zhvilluesit (para dorëzimit)
 
