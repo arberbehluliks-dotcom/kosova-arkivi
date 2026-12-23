@@ -985,10 +985,110 @@
    "data": "2026-12-02",
    "gjetur": "2026-12-22",
    "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raport takimi i dyte publik i kryetarit",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raport-takimi-i-dyte-publik-i-kryetarit.pdf",
+   "faqja": "https://rahovec.rks-gov.net/raport-takimi-i-dyte-publik-i-kryetarit/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-gjilan",
+   "institucioni": "Komuna e Gjilan",
+   "titulli": "Odluku o finansijskoj podrsci za hraniteljske porodice",
+   "url": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Odluku-o-finansijskoj-podrsci-za-hraniteljske-porodice.pdf",
+   "faqja": "https://gjilan.rks-gov.net/sr/odluku-o-finansijskoj-podrsci-za-hraniteljske-porodice/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "mashti",
+   "institucioni": "MASHTI",
+   "titulli": "Godišnji statistički izveštaj sa obrazovnim indikatorima 2025-2026",
+   "url": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf",
+   "faqja": "https://mash.rks-gov.net/sr/alldocuments/godisnji-statisticki-izvestaj-sa-obrazovnim-indikatorima-2025-2026/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raport i takimit te dyte publik",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raport-i-takimit-te-dyte-publik.docx",
+   "faqja": "https://rahovec.rks-gov.net/raport-i-takimit-te-dyte-publik/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Plani i Punës së Ekzekutivit për vitin 2027",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-se-Ekzekutivit-2027_compressed-1.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-se-ekzekutivit-per-vitin-2027/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Plani i Punës i Drejtorisë për Shërbime Publike për vitin 2027",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/2373_261223092929_001.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-sherbime-publike-per-vitin-2027/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Plani i Punës i Drejtorisë së Prokurimit për vitin 2027",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/2374_261223093659_001.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-se-prokurimit-per-vitin-2027/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Plani i Punës i Drejtorisë për Shëndetësi dhe Mirëqenie Sociale për vitin 2027",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-DSHMS-2026.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-shendetesi-dhe-mireqenie-sociale-per-vitin-2027/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Plani i Punës i Drejtorisë për Bujqësi, Pylltari dhe Zhvillim Rural për vitin 2027",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-DBPZHR-2027.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-bujqesi-pylltari-dhe-zhvillim-rural-per-vitin-2027/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-23",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Plani i Punës i Drejtorisë për Kulturë, Rini dhe Sport për vitin 2027",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/DKRS-Plani-i-punes.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-kulture-rini-dhe-sport-per-vitin-2027/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-23",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
-  "mbpzhr": "sitemap: TimeoutError",
+  "mbpzhr": "sitemap: 404",
   "msh": "sitemap: 404",
   "mfpt": "sitemap: bosh",
   "mpb": "sitemap: 404",
@@ -997,24 +1097,10 @@
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
   "mkrs": "sitemap: bosh",
-  "k-dragash": "sitemap: TimeoutError",
-  "k-ferizaj": "sitemap: TimeoutError",
-  "k-gjakove": "sitemap: TimeoutError",
-  "k-gjilan": "sitemap: TimeoutError",
-  "k-haniielezit": "sitemap: URLError",
-  "k-kacanik": "sitemap: TimeoutError",
+  "k-drenas": "sitemap: URLError",
+  "k-ferizaj": "sitemap: 404",
   "k-kamenice": "sitemap: URLError",
-  "k-kllokot": "sitemap: TimeoutError",
-  "k-malisheve": "sitemap: TimeoutError",
-  "k-mamushe": "sitemap: TimeoutError",
-  "k-partesh": "sitemap: TimeoutError",
-  "k-prizren": "sitemap: TimeoutError",
-  "k-ranillug": "sitemap: TimeoutError",
-  "k-rahovec": "sitemap: TimeoutError",
-  "k-shterpce": "sitemap: TimeoutError",
-  "k-shtime": "sitemap: TimeoutError",
-  "k-suhareke": "sitemap: TimeoutError",
-  "k-viti": "sitemap: TimeoutError"
+  "k-suhareke": "sitemap: URLError"
  },
- "kontrolluar": "2026-12-22"
+ "kontrolluar": "2026-12-23"
 }
