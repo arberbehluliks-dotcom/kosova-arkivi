@@ -344,4 +344,5 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Ndryshimet vetëm në tekstin shpjegues nuk njoftohen. Njoftimi i institucionit shënohet «Njoftim zyrtar», jo realizim.
 - **Privatësia:** `site/privatesia.html` dhe seksioni Privatësia u plotësuan. Adresat e pajisjeve nuk eksportohen kurrë në depo.
 - **Teste:** `motor/test_njoftimet.py` (vektori RFC 8291, mburoja, ndez/provo/fik, service worker-i).
+- **Pas provës së pronarit (Android):** «Raporto gabim» mbërriti nga telefoni (raporti «Prove»); njoftimet nuk u ndezën (asnjë kërkesë te serveri). Karta tani del edhe pa asgjë të ndjekur, shpjegon lejen pezull dhe bllokimin në Android (v210).
 - **Mbetet:** prova në telefonin e pronarit; në aplikacionin vendas njoftimet duhen lidhur me FCM/APNs.

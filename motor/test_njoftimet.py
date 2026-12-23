@@ -36,7 +36,7 @@ def main():
             c = b.new_context(viewport={"width": 390, "height": 800}, service_workers="block"); pg = c.new_page(); pg.on("pageerror", lambda e: er.append(str(e))); c.route("https://chhmoyqhhcvqudaewnjw.supabase.co/**", rr)
             if stub: pg.add_init_script(f"({STUB})()")
             pg.goto(BAZA + "/site/index.html"); pg.wait_for_timeout(1500); pg.evaluate("goMode('fav')"); return pg
-        pg = e_re(); prit(pg.locator(".njc").count() == 0, "karta del para se të ndiqet diçka"); pg.select_option("#fwkom", "Kaçanik"); pg.wait_for_timeout(200)
+        pg = e_re(); prit("Së pari zgjidh" in pg.inner_text(".njc") and pg.locator(".njs").count() == 0, "pa asgjë të ndjekur karta nuk e udhëzon qytetarin"); pg.select_option("#fwkom", "Kaçanik"); pg.wait_for_timeout(200)
         prit(not th, "u dërgua diçka te serveri para se të ndizen njoftimet"); prit("ne nuk e shohim" in pg.inner_text("#favbody"), "shënimi i privatësisë")
         pg.click('[data-nj="ndez"]'); pg.wait_for_timeout(600); em = [x[0] for x in th]
         prit(em == ["push_celesi", "push_regjistro", "njoftimet"], f"radha e ndezjes: {em}"); prit(pg.evaluate("window.__k") == 65, "çelësi publik nuk është 65 bajtë")
@@ -48,6 +48,8 @@ def main():
         prit(th and th[-1][0] == "push_hiq", "lista bosh nuk e fshiu pajisjen"); pg.select_option("#fwkom", "Pejë"); pg.wait_for_timeout(300); prit(th[-1][0] == "push_regjistro", "pas listës bosh nuk u regjistrua sërish"); th.clear()
         pg.click('[data-nj="fik"]'); pg.wait_for_timeout(400); prit([x[0] for x in th] == ["push_hiq"] and pg.evaluate("window.__s === null && !njOn()"), "fikja nuk e fshiu pajisjen")
         th.clear(); pg.evaluate("window.__do = 'denied'"); pg.click('[data-nj="ndez"]'); pg.wait_for_timeout(300); prit(not th and "bllokuara" in pg.inner_text(".njc") and not pg.evaluate("njOn()"), "leja e refuzuar")
+        pg = e_re(); pg.select_option("#fwkom", "Kaçanik"); pg.evaluate("() => { Notification.requestPermission = () => new Promise(r => { window.__l = r; }); }"); th.clear(); pg.click('[data-nj="ndez"]'); pg.wait_for_timeout(6300)
+        prit("pret lejen" in pg.inner_text(".njm") and pg.locator(".njs:disabled").count() == 0, "leja pezull e bllokon butonin pa shpjegim"); pg.evaluate("window.__p = 'granted'; window.__l('granted')"); pg.wait_for_timeout(500); prit(pg.evaluate("njOn()") and "U ndezën" in pg.inner_text(".njm"), "leja e vonuar nuk i ndezi")
         # Service worker-i i vërtetë: njoftimi i dorëzuar nga shfletuesi shfaqet, edhe kur mesazhi është i prishur
         c = b.new_context(); c.grant_permissions(["notifications"], origin=BAZA); c.route("https://chhmoyqhhcvqudaewnjw.supabase.co/**", rr); pg = c.new_page(); ids = []; cd = c.new_cdp_session(pg); cd.on("ServiceWorker.workerRegistrationUpdated", lambda e: ids.extend(x["registrationId"] for x in e["registrations"])); cd.send("ServiceWorker.enable")
         pg.goto(BAZA + "/site/index.html"); pg.evaluate("navigator.serviceWorker.ready.then(() => 1)"); pg.wait_for_timeout(800)
