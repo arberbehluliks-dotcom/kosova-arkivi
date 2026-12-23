@@ -464,7 +464,8 @@
    "faqja": "https://podujeve.rks-gov.net/raporti-mujor-i-te-hyrave-dhe-shpenzimeve-muaji-nentor-2026/",
    "data": "2026-12-15",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: pagesat janar–nëntor 33.198.630,60 €, investime 7.842.135,74 €; janar–shtator përputhet me raportin 9-mujor. Futur te buxheti i komunës."
   },
   {
    "id": "k-gjilan",
@@ -734,7 +735,8 @@
    "faqja": "https://dragash.rks-gov.net/vendim-per-miratimin-e-raportit-financiar-janar-shtator-2026/",
    "data": "2026-12-02",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 23.12.2026: shpenzuar janar–shtator 9.389.546,10 €, investime 2.124.618,86 € nga 4.232.062,98 €; pesë kategoritë mblidhen saktë. Futur te buxheti i komunës."
   },
   {
    "id": "k-mamushe",

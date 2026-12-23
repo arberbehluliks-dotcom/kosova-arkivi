@@ -11,6 +11,8 @@ R = pathlib.Path(__file__).resolve().parent.parent
 VITI = datetime.date.today().year if datetime.date.today().month > 2 else datetime.date.today().year - 1
 KOKA = {"User-Agent": "MonitoriPlanit/1.0 (+https://arberbehluliks-dotcom.github.io/kosova-arkivi/)"}
 PYETJET = [f"raport financiar {VITI}", f"raporti i shpenzimeve {VITI}", f"raporti janar shtator {VITI}"]
+# Faqet ku komuna i mban vetë të gjithë raportet e vitit; prej tyre merret çdo dokument i vitit, pa filtrin e emrit
+FAQE = {"k-prishtine": ["raportet-e-punes-drejtoria-e-financave/", "shpenzimet-sipas-muajve/", "raportet-financiare/"]}
 DOK = re.compile(r"\.(pdf|docx?|xlsx?)$", re.I)
 PO = re.compile(r"rapor|shpenz|financ|finans|izve[sš]|izvj|budz|buxhet", re.I)
 JO = re.compile(r"konkurs|njoftim-per-kontrat|audit|gjinor|integritet|zhurm|prokurim|tender|dhun|arsim|shendet|barazi|degjim|pzhk|harta|kab-|korniz", re.I)
@@ -39,7 +41,12 @@ def komuna(b):
                 if DOK.search(u): dok[u] = t
         except Exception as e: gab.append(str(e)[:120])
         time.sleep(.4)
+    fikse = {}
+    for f in FAQE.get(b["id"], []):
+        try: fikse.update({u: t or f for u, t in lidhjet(merr(baza + f), baza + f) if DOK.search(u) and f"/{VITI}/" in u and not JO.search(u.split("/")[-1])})
+        except Exception as e: gab.append(f"{f}: {e}"[:120])
     mire = {u: t for u, t in dok.items() if f"/{VITI}/" in u and PO.search(u.split("/")[-1] + " " + t) and not JO.search(u.split("/")[-1])}
+    mire = {**fikse, **mire}
     return b["id"], {"emri": b["emri"], "postime": len(post), "dokumente": mire, "gabime": gab[:3]}
 
 def main():
@@ -49,7 +56,7 @@ def main():
     with ThreadPoolExecutor(6) as ex: rez = dict(ex.map(komuna, bur))
     p = R / "data" / "arkivi-shtese.json"; sh = json.loads(p.read_text(encoding="utf-8")); ka = {x["url"] for x in sh["dokumentet"]}; reja = 0
     for k, v in rez.items():
-        for u, t in list(v["dokumente"].items())[:12]:
+        for u, t in list(v["dokumente"].items())[:12 if k not in FAQE else 60]:
             if u in ka: continue
             sh["dokumentet"].append({"grupi": "raportet-financiare-komunat", "titulli": f"{v['emri']}: {t}"[:200], "url": u}); ka.add(u); reja += 1
     p.write_text(json.dumps(sh, ensure_ascii=False, indent=1), encoding="utf-8")
