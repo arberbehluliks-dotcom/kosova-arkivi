@@ -231,6 +231,29 @@ def test_njoftimet_pa_perkthime():
     L = [{"url": "https://k.net/sr/news/a/"}, {"url": "https://k.net/en/news/a/"}, {"url": "https://k.net/news/a/"}, {"url": "https://k.net/en/news/b/"}]
     assert [x["url"] for x in A.pa_perkthime(L)] == ["https://k.net/news/a/", "https://k.net/en/news/b/"]
 
+def test_draftet_e_ai_mbajne_vetem_te_verifikueshmen():
+    import draft_dokumente as Dr, pathlib, tempfile
+    tekst = "[faqja 3]\nBuxheti për investime kapitale në vitin 2026 është 1,250,000 € sipas tabelës 4."
+    kand = [{"id": "MF 1.1.1", "titulli": "Investimet kapitale", "tema": ""}]
+    p = {"permbledhja": "Buxheti.", "shifrat": [
+        {"vlera": "1,250,000 €", "pershkrimi": "investime", "citimi": "investime kapitale në vitin 2026 është 1,250,000 €", "faqja": 3},
+        {"vlera": "9,999 €", "pershkrimi": "e shpikur", "citimi": "shuma e shpikur 9,999 €", "faqja": 3}],
+        "aktivitetet": [{"id": "MF 1.1.1", "pse": "po"}, {"id": "XX 9.9.9", "pse": "jo"}]}
+    v = Dr.verifiko(p, tekst, kand)
+    assert [s["vlera"] for s in v["shifrat"]] == ["1,250,000 €"] and v["hequr"] == 1
+    assert [a["id"] for a in v["aktivitetet"]] == ["MF 1.1.1"]
+    # miratimi: vetëm kutitë e shënuara, dokumenti bëhet i lexuar
+    d = pathlib.Path(tempfile.mkdtemp()); u1, u2 = "https://a.net/1.pdf", "https://a.net/2.pdf"
+    Dr.shkruaj(d / "dokumente-te-reja.json", {"dokumentet": [{"url": u1, "lexuar": False}, {"url": u2, "lexuar": False}]})
+    Dr.shkruaj(d / "draftet-dokumente.json", {"draftet": [dict(celesi=Dr.celesi(u), url=u, permbledhja="P.", gjendja="pret-miratimin") for u in (u1, u2)]})
+    trupi = f"- [x] Mirato · `{Dr.celesi(u1)}` — A\n- [ ] Mirato · `{Dr.celesi(u2)}` — B"
+    import contextlib, io; os.environ.pop("ANTHROPIC_API_KEY", None)
+    with contextlib.redirect_stdout(io.StringIO()): Dr.mirato(trupi, d); k = Dr.krijo(d, d)
+    r = json.loads((d / "dokumente-te-reja.json").read_text())["dokumentet"]
+    assert [x["lexuar"] for x in r] == [True, False]
+    assert [x["gjendja"] for x in json.loads((d / "draftet-dokumente.json").read_text())["draftet"]] == ["miratuar", "pret-miratimin"]
+    assert k == 0   # pa çelës API: asnjë dështim
+
 
 if __name__ == "__main__":
     for n, f in list(globals().items()):

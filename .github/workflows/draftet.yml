@@ -1,0 +1,63 @@
+name: Draftet e AI-së për dokumentet e reja
+# Çdo ditë: AI lexon dokumentet e reja të arkivuara dhe përgatit draftin (përmbledhja, shifrat me citim e faqe, aktivitetet e lidhura).
+# Draftet dalin në një njoftim (issue) me kuti; pronari shënon kutinë nga telefoni dhe miratimi ruhet vetë.
+# Asnjë status realizimi nuk preket. Pa sekretin ANTHROPIC_API_KEY nuk bën asgjë. Ky workflow nuk dështon kurrë.
+on:
+  schedule: [{cron: "5 6 * * *"}]
+  workflow_dispatch: {}
+  issues:
+    types: [edited]
+permissions: {contents: write, issues: write}
+concurrency: {group: draftet, cancel-in-progress: false}
+jobs:
+  krijo:
+    if: github.event_name != 'issues'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Draftet
+        env: {ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}"}
+        run: python3 motor/draft_dokumente.py krijo || true
+      - name: Ruaj dhe njofto
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          [ -f /tmp/draftet.md ] || exit 0
+          git config user.name "motori"; git config user.email "motori@users.noreply.github.com"
+          git add data/draftet-dokumente.json
+          git diff --cached --quiet || git commit -q -m "Draftet e AI-së $(date -I)"
+          for i in 1 2 3 4; do
+            git fetch -q origin main
+            if git rebase -q -X theirs origin/main && git push -q origin HEAD:main; then break; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i * 5))
+          done
+          gh label create draftet --color FFD500 --description "Drafte të AI-së që presin miratimin" 2>/dev/null || true
+          gh issue create --title "📝 Drafte të AI-së presin miratimin ($(date +%d.%m.%Y))" --label draftet --body-file /tmp/draftet.md || true
+          exit 0
+  mirato:
+    if: github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'draftet') && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: Miratimi
+        env: {TRUPI: "${{ github.event.issue.body }}"}
+        run: |
+          printf '%s' "$TRUPI" > /tmp/trupi.md
+          python3 motor/draft_dokumente.py mirato /tmp/trupi.md || true
+      - name: Ruaj
+        env: {GH_TOKEN: "${{ github.token }}", NR: "${{ github.event.issue.number }}"}
+        run: |
+          git config user.name "motori"; git config user.email "motori@users.noreply.github.com"
+          git add data/draftet-dokumente.json data/dokumente-te-reja.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Miratim i drafteve (njoftimi #$NR)"
+          for i in 1 2 3 4; do
+            git fetch -q origin main
+            if git rebase -q -X theirs origin/main && git push -q origin HEAD:main; then break; fi
+            git rebase --abort 2>/dev/null || true; sleep $((i * 5))
+          done
+          grep -q -- "- \[ \] Mirato" /tmp/trupi.md 2>/dev/null || gh issue close "$NR" --comment "✅ Të gjitha draftet u miratuan." || true
+          exit 0

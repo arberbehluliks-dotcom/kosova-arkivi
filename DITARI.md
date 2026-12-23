@@ -43,6 +43,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 - **PBB për frymë te zotimi «mbi €10,000» (22.12):** ASK e rishikoi PBB-në (2024: €10.35 → €12.65 mld; 2025: €13.64 mld). Me popullsinë e ASK-së (1,582,322) kjo jep rreth €8,620 për 2025 (llogaritje jona), pra rreth 86% e synimit dhe jo 65%. Kartat e zotimit NUK u prekën. **Pronari (22.12, 08:54): «Njëherë mos ndrysho asgjë»: mbetet €6,459 / 65%, pa shënim, deri me urdhër.** Kujdes: ASK llogariti €6,459 me 1,602,515 banorë; me këtë numër 2025 del €8,514 (85%).
 
+- Sekreti `ANTHROPIC_API_KEY` te GitHub Actions për draftet e AI-së (23.12).
 - Data e re e lansimit publik.
 - Adresa e emailit për kontakt dhe korrigjime (e detyrueshme për App Store dhe Google Play; `kontrollo_dyqanet.py` e paralajmëron).
 - Domeni (nëse ndryshon adresa, shih `docs/AFATET.md`).
@@ -365,3 +366,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kufizim:** ministritë kanë pak aktivitete të vlerësuara (p.sh. MASHTI 6 nga 42, MKRS 3 nga 139). Qytetari e sheh këtë para porosisë. Për ta shitur raportin e ministrive duhet hulumtuar pjesa tjetër.
 - **Presin pronarin:** çmimet dhe udhëzimi i pagesës (te `admin.html`), mënyra e pagesës (transfer ose kartelë), domeni dhe shërbimi i emailit (pa të kodet e hyrjes nuk u shkojnë qytetarëve), kushtet e shitjes dhe kthimit të parave nga juristi.
 - **U pastrua (23.12.2026):** përdoruesi testues u fshi me konfirmimin e pronarit; baza ka 0 përdorues, 0 qasje, 0 porosi.
+
+### 23.12.2026 (55) — Draftet e AI-së për dokumentet e reja (kërkesa e pronarit: platforma të punojë vetë)
+- **Çka u ndërtua:** `motor/draft_dokumente.py` + `.github/workflows/draftet.yml`. Çdo ditë në 06:05 UTC, AI (Claude Haiku 5.5, `AI_MODEL` e ndryshon) lexon deri në 10 dokumente të palexuara që kanë tekst në arkiv dhe përgatit: përmbledhjen, shifrat me citim e faqe, aktivitetet e lidhura (PKZH për ministritë, plani i veprimit për komunat).
+- **Kontrolli automatik:** shifra mbahet vetëm kur citimi gjendet fjalë për fjalë në dokument dhe e përmban vlerën; aktiviteti vetëm kur ID ekziston te kandidatët. Testi: `test_draftet_e_ai_mbajne_vetem_te_verifikueshmen`.
+- **Miratimi me një prekje:** draftet dalin në një issue me etiketën `draftet`. Pronari shënon kutinë (edhe nga GitHub në telefon) → workflow e shënon draftin «miratuar» dhe dokumentin «lexuar» me përmbledhjen. Vetëm redaktimet e pronarit pranohen. Kur shënohen të gjitha, issue mbyllet.
+- **Çka NUK bën:** nuk prek statuset e realizimit (vendimi i pronarit 22.12) dhe nuk fut shifra në faqe; shifrat e miratuara te `data/draftet-dokumente.json` futen në seancë. Dokumentet pa tekst (17 skanime) mbeten për OCR/lexim.
+- **Pret pronarin:** sekreti `ANTHROPIC_API_KEY` te GitHub (Settings › Secrets and variables › Actions). Pa të workflow nuk bën asgjë dhe nuk dështon. Kosto e vlerësuar: nën 1 cent për dokument.
+- **Rrezik:** thirrja e vërtetë e API-së nuk u provua nga kjo seancë (pa çelës); shiko ekzekutimin e parë pas vendosjes së sekretit.
