@@ -410,6 +410,12 @@
   "sha256": "0b1debf02134782089f46ab9a0c1a3e4930c2fe53f93cc89e055e2407f957dd1",
   "wayback": "https://web.archive.org/web/20261222095822/https://ferizaj.rks-gov.net/wp-content/uploads/2026/09/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy.xlsx"
  },
+ "ferizaj.rks-gov.net/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy-bd831e23.xlsx": {
+  "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/12/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-Copy.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "d9b0ef6f6a9a3b75366ef707f83ee72483c934e95366b60d5806cb6850aa08c2",
+  "wayback": ""
+ },
  "ferizaj.rks-gov.net/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025-ae108b0b.xlsx": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/10/Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2025.xlsx",
   "pret_hapesire": "2026-12-23",
@@ -743,6 +749,12 @@
   "sha256": "1304598373a280342f285afe5185162a4316f20862fdba6ef47a4385c52fc2fc",
   "wayback": "https://web.archive.org/web/20261223104511/https://gjilan.rks-gov.net/wp-content/uploads/2026/11/DZHE-Raporti-punes-janar-shtator-2026.pdf"
  },
+ "gjilan.rks-gov.net/Odluku-o-finansijskoj-podrsci-za-hraniteljske-porodice-6fe1af83.pdf": {
+  "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Odluku-o-finansijskoj-podrsci-za-hraniteljske-porodice.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "7f0672e24a12e92c81cb3a8a1eb874fa9769d7ca77509255db028f6c130ddeb3",
+  "wayback": ""
+ },
  "gjilan.rks-gov.net/Plani-i-punes-2027-DZHE-38edad1f.pdf": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-2027-DZHE.pdf",
   "pret_hapesire": "2026-12-23",
@@ -766,189 +778,190 @@
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/08/Raporti-mujor-per-Pranime-dhe-Shpenzime-Korrik-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "a8f7205d6f45c24f731e63c3153ca8c6dcdad61bf3c485cb2a623884f6afb4d5",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130410/https://gjilan.rks-gov.net/wp-content/uploads/2026/08/Raporti-mujor-per-Pranime-dhe-Shpenzime-Korrik-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-Pranime-dhe-Shpenzime-Mars-2026-efa75b87.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/04/Raporti-mujor-per-Pranime-dhe-Shpenzime-Mars-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "d17c2072a37d0b24115ac8e2e036984446168daee70a60c02719ec4212601831",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260616134247/https://gjilan.rks-gov.net/wp-content/uploads/2026/04/Raporti-mujor-per-Pranime-dhe-Shpenzime-Mars-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-Janar-2026-b4e245cd.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/02/Raporti-mujor-per-pranime-dhe-shpenzime-Janar-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "64c6f14ee65cec3ec75957634b1f95ea2efe9bfefe42c0a1a3f8f98d8c83fe20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130521/https://gjilan.rks-gov.net/wp-content/uploads/2026/02/Raporti-mujor-per-pranime-dhe-shpenzime-Janar-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-dhjetor-2025-2e2a78c5.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/02/Raporti-mujor-per-pranime-dhe-shpenzime-dhjetor-2025.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "cc23f6eb9cc79b1b790d445bd2e74ccbf19e939dfda3ba90d7451d4df82634e4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130539/https://gjilan.rks-gov.net/wp-content/uploads/2026/02/Raporti-mujor-per-pranime-dhe-shpenzime-dhjetor-2025.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-gusht-2026-717efe9e.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/09/Raporti-mujor-per-pranime-dhe-shpenzime-gusht-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "c8439b814d7703d22a826a17a936c177713be737217c50967b80139b20bffc99",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130600/https://gjilan.rks-gov.net/wp-content/uploads/2026/09/Raporti-mujor-per-pranime-dhe-shpenzime-gusht-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-maj-2026-df7acff2.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/06/Raporti-mujor-per-pranime-dhe-shpenzime-maj-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "b227f55349403261ae317e2ba6e4dd7c6ba95abd0a38173725235333fbfa6de7",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130622/https://gjilan.rks-gov.net/wp-content/uploads/2026/06/Raporti-mujor-per-pranime-dhe-shpenzime-maj-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026-43dbecf4.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026.xlsx",
   "sha256": "740c7cba2e17afcf2caa7305a2ff3b56a885a6850da4788f26fb138c0c875eb7",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026-43dbecf4.xlsx",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130644/https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-prill-2026-7a53943e.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/05/Raporti-mujor-per-pranime-dhe-shpenzime-prill-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "51a3b507d511bc470e8361bb7113c972d61deb37c24239db5782687dd044d672",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130705/https://gjilan.rks-gov.net/wp-content/uploads/2026/05/Raporti-mujor-per-pranime-dhe-shpenzime-prill-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-qershor-2026-939664e1.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/07/Raporti-mujor-per-pranime-dhe-shpenzime-qershor-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "957ba7f03de549c81395894f0e8f2aadcb0e75e4fa1fc8e20f8b66c8cb881a58",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130727/https://gjilan.rks-gov.net/wp-content/uploads/2026/07/Raporti-mujor-per-pranime-dhe-shpenzime-qershor-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-shkurt-2026-6d211b6b.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/03/Raporti-mujor-per-pranime-dhe-shpenzime-shkurt-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "d7a4f7fa386320025bb2bbd1ea738a37e2c7b517696370b95257bb3f3b1dc211",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260616134242/https://gjilan.rks-gov.net/wp-content/uploads/2026/03/Raporti-mujor-per-pranime-dhe-shpenzime-shkurt-2026.xlsx"
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-shtator-2026-9b6fbd77.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/10/Raporti-mujor-per-pranime-dhe-shpenzime-shtator-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "503999cc588dd73a73526b9baeb0d6e3b36b86be870316d7335d56acc708929a",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "gjilan.rks-gov.net/Raporti-mujor-per-pranime-dhe-shpenzime-tetor-2026-b7387d67.xlsx": {
   "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/11/Raporti-mujor-per-pranime-dhe-shpenzime-tetor-2026.xlsx",
   "pret_hapesire": "2026-12-23",
   "sha256": "5028e3908e10fcbe60e245b1944d1fddb1e79362d5fe976b29f4e426a6df4876",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130832/https://gjilan.rks-gov.net/wp-content/uploads/2026/11/Raporti-mujor-per-pranime-dhe-shpenzime-tetor-2026.xlsx"
  },
  "gllogoc.rks-gov.net/KAB-i-2027-2029-f3ed670f.docx": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/KAB-i-2027-2029.docx",
   "sha256": "939504f952c0c05811417f961b0011b08f4ad8201f0c871b772e3787d0041385",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/KAB-i-2027-2029-f3ed670f.docx",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130855/https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/KAB-i-2027-2029.docx"
  },
  "gllogoc.rks-gov.net/LISTA-E-PROJEKTEVE-KAPITALE-PER-VITIN-2027-2029-ba703c42.xlsx": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/LISTA-E-PROJEKTEVE-KAPITALE-PER-VITIN-2027-2029.xlsx",
   "sha256": "f558a3788e98d53e49a9fb5b18d5126c868745a1ab0b8f7d4b14fc1becab462a",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/LISTA-E-PROJEKTEVE-KAPITALE-PER-VITIN-2027-2029-ba703c42.xlsx",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130916/https://gllogoc.rks-gov.net/wp-content/uploads/2026/06/LISTA-E-PROJEKTEVE-KAPITALE-PER-VITIN-2027-2029.xlsx"
  },
  "gllogoc.rks-gov.net/Memorandumi-shpjegues-per-buxhetin-2027-2029-1-0a438308.docx": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Memorandumi-shpjegues-per-buxhetin-2027-2029-1.docx",
   "sha256": "163ec1d031c01802624cbe15dc5c0067fb7a36b28ec7b128611bf3e207c59d77",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/Memorandumi-shpjegues-per-buxhetin-2027-2029-1-0a438308.docx",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130937/https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Memorandumi-shpjegues-per-buxhetin-2027-2029-1.docx"
  },
  "gllogoc.rks-gov.net/PLANI-I-PUNES-PER-VITIN-2026-FINAL-1-49031019.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2025/12/PLANI-I-PUNES-PER-VITIN-2026-FINAL-1.pdf",
   "sha256": "9f05cbd53bc818926e1df4246b46c0d27a75b1b4002ab02fe0b71540615ada95",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/PLANI-I-PUNES-PER-VITIN-2026-FINAL-1-49031019.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223130958/https://gllogoc.rks-gov.net/wp-content/uploads/2025/12/PLANI-I-PUNES-PER-VITIN-2026-FINAL-1.pdf"
  },
  "gllogoc.rks-gov.net/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1-0cc4269e.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf",
   "sha256": "74abd30b7142b59e75e03aa5d8dd558cbab32c851f43ba86aee2b06e6e2656af",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1-0cc4269e.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261127110420/https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Plani-Komunal-per-Transportin-Lokal-ne-komunen-e-Gllogocit-2026-2031-1.pdf"
  },
  "gllogoc.rks-gov.net/RAPORTI-FINANCIAR-JANAR-QERSHOR-FINAL-2026-002-i-fundit-50cb449b.docx": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/RAPORTI-FINANCIAR-JANAR-QERSHOR-FINAL-2026-002-i-fundit.docx",
   "pret_hapesire": "2026-12-23",
   "sha256": "6459038ef1022ec5203b656ca1c9341bf3a9362ea0bc7bb111d1d5a8f0d648c0",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131053/https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/RAPORTI-FINANCIAR-JANAR-QERSHOR-FINAL-2026-002-i-fundit.docx"
  },
  "gllogoc.rks-gov.net/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026-3533f386.docx": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/11/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026.docx",
   "pret_hapesire": "2026-12-23",
   "sha256": "2ceb91d6f32dd282457b5709d613b3b59e327fe030c842dae98d271014364859",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131114/https://gllogoc.rks-gov.net/wp-content/uploads/2026/11/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026.docx"
  },
  "gllogoc.rks-gov.net/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026-670d2727.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf",
   "sha256": "be42b03d20d165f117a6bc22ba8c24428df7b78e0b9a959e490e05576b90fa26",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026-670d2727.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131149/https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf"
  },
  "gllogoc.rks-gov.net/Raporti-Financiar-Janar-Qershor-2026-bbc40813.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Qershor-2026.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "61fdd4020513e4f3548ed6edfdea96c7cedce81050d669d195e49dfce3ae7690",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131211/https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Qershor-2026.pdf"
  },
  "gllogoc.rks-gov.net/Raporti-financiar-Janar-Shtator-2026-f006df18.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar-Janar-Shtator-2026.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "54ad83226fbf3c835042a1d30e48f0715e86f1c3d282e4bb0157b5aea4ac3597",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131244/https://gllogoc.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar-Janar-Shtator-2026.pdf"
  },
  "gllogoc.rks-gov.net/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-4a69dd68.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-shtesa.pdf",
   "sha256": "79fefcb876585a6a084eafe03e0c8969ed10728eea75d788f0f7d32a4afdb646",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gllogoc.rks-gov.net/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-4a69dd68.pdf",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131311/https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Vendimi-per-transfer-te-ndarejeve-buxhetore-brenda-kategorise-paga-dhe-shtesa.pdf"
  },
  "gracanica.rks-gov.net/06-2026-2025-b2bbfd27.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/03/06-2026-2025.pdf",
   "sha256": "89c9062a000b3baccae49dc5a0a01110a83bd5c3ed9a0e7ec8533e74fd94f83d",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/06-2026-2025-b2bbfd27.pdf",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131336/https://gracanica.rks-gov.net/wp-content/uploads/2026/03/06-2026-2025.pdf"
  },
  "gracanica.rks-gov.net/2.-.41-2026-01.01.2026.-30.06.2026-7a95766d.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/09/2.-.41-2026-01.01.2026.-30.06.2026.pdf",
   "sha256": "486009d59e2c2d66f1c498b4bce1e53712bc83d7ec498064f3c1e7279374cb8c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/2.-.41-2026-01.01.2026.-30.06.2026-7a95766d.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131358/https://gracanica.rks-gov.net/wp-content/uploads/2026/09/2.-.41-2026-01.01.2026.-30.06.2026.pdf"
  },
  "gracanica.rks-gov.net/2.-.48-2026-2027-2029-2041c45b.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/11/2.-.48-2026-2027-2029.pdf",
   "sha256": "04df456cf3c3a8d4995c4c62c5cb0dd8a4e4b8b648a7ca599b5bbf8912e1bbde",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/2.-.48-2026-2027-2029-2041c45b.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131419/https://gracanica.rks-gov.net/wp-content/uploads/2026/11/2.-.48-2026-2027-2029.pdf"
  },
  "gracanica.rks-gov.net/2.-.52-2026-e22f6c96.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/10/2.-.52-2026-.pdf",
   "sha256": "90d93dbd01ade568ca989534e7807de905981822a9ba95531253737b01054d4a",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/2.-.52-2026-e22f6c96.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131440/https://gracanica.rks-gov.net/wp-content/uploads/2026/10/2.-.52-2026-.pdf"
  },
  "gracanica.rks-gov.net/2.-.54-2026-2026.-ef51695a.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/11/2.-.54-2026-2026.-.pdf",
   "sha256": "d1d6862309abf2849f533a8bfc3dc30396273738f3c09ec5a1726edee4010340",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/2.-.54-2026-2026.-ef51695a.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131502/https://gracanica.rks-gov.net/wp-content/uploads/2026/11/2.-.54-2026-2026.-.pdf"
  },
  "gracanica.rks-gov.net/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMU-e411624e.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf",
   "sha256": "7898fcff2fee0f3f17ad4c95da4681dda8811314aef1329e5269af6bdadb631b",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/gracanica.rks-gov.net/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMU-e411624e.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261223131524/https://gracanica.rks-gov.net/wp-content/uploads/2025/12/2.-VENDIMI-NR.54-2025-KG-PER-MIRATIMIN-E-RAPORTIT-TE-KRYETARES-SE-KOMUNES-SE-GRACANICES-PER-PERIUDHEN-QERSHOR-NENTOR-2025-2025.-.pdf"
  },
  "gracanica.rks-gov.net/2.-Vendimi-nr.54-2026-KG-per-miratimin-e-Raportit-nentemujor-financiar-a83838bf.pdf": {
   "burimi": "https://gracanica.rks-gov.net/wp-content/uploads/2026/11/2.-Vendimi-nr.54-2026-KG-per-miratimin-e-Raportit-nentemujor-financiar-per-vitin-2026.pdf",
@@ -2388,6 +2401,12 @@
   "verifikuar": "2026-12-22",
   "wayback": ""
  },
+ "mash.rks-gov.net/Statisticki-izvestaj-2025-26-SR-Web-2-01453dd0.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "1196fb6b22859ae0c4dbc66f32e85c75beab841952dbc0790379b3e471713e1b",
+  "wayback": ""
+ },
  "mbpzhr.rks-gov.net/Raporti_i_Gjelber_2023al-3aa98a37.pdf": {
   "burimi": "https://mbpzhr.rks-gov.net/wp-content/uploads/2025/10/Raporti_i_Gjelber_2023al.pdf",
   "sha256": "09ad5bbcde820a0a68397def382cc2219918fa426a75eb9b12bb3f8cda5ae669",
@@ -2987,6 +3006,72 @@
   "verifikuar": "2026-12-22",
   "wayback": ""
  },
+ "prishtina.rks-gov.net/01-Drejtoria-e-financave-janar-2026-003-5f9a82db.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/02/01-Drejtoria-e-financave-janar-2026-003.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "5086efecabc8ac64a162e5557a93dbbfa445074c67cf317f58647b6a50644ce5",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/03-Drejtoria-e-financave-mars-2026-aa1ce11c.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/04/03-Drejtoria-e-financave-mars-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "61715842e7462c9829a77b7b9a64a0345ce2bcbc03de33eb7898000f40404439",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/04-Drejtoria-e-financave-prill-2026-15193844.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/05/04-Drejtoria-e-financave-prill-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "0e7042f5df7db0af0e8497051d0586945d95fd2e5bb9c8b187748e404183d420",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/05-Drejtoria-e-financave-maj-2026-db94c1c5.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/06/05-Drejtoria-e-financave-maj-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "c8426a4b9545e6e20be67c9f822dc66e445468a23b8f8469615237e076916d67",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/07.-Drejtoria-e-financave-korrik-2026-b2684505.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/08/07.-Drejtoria-e-financave-korrik-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "bb8cc3d16ef5e05b6f8644142eee3449c17f3b9884f4fd9985b82c54dd48903c",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/1.Raporti-financiar-buxhetor-i-Komunes-se-Prishtines-janar-mars-2026-T-d0e4f336.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/04/1.Raporti-financiar-buxhetor-i-Komunes-se-Prishtines-janar-mars-2026-TM-1-L.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "ff1d6217d7616179d6a0fc38d4aeb71cfc6224b52721e6b4e20c473755f1ed16",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/11-Drejtoria-e-financave-nentori-2025-1190030d.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/01/11-Drejtoria-e-financave-nentori-2025.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "4772b09adaa649e1c2ad5a6f36d522f8a9113cadeb8d84b75e0900a0d924ba6f",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/12-Drejtoria-e-financave-dhjetori-2025-bd9676aa.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/01/12-Drejtoria-e-financave-dhjetori-2025.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "5c97b1dfbf0e81c9428e388c79c79d084e4d5177be5c757bda5a0bef15405328",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/1shkurt-2026-d94d3b76.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/1shkurt-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "f0c0840061cec805bd62f593983db7803953ec9d70fa42f54d215fa70bd1c61b",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/8.-Drejtoria-e-financave-gusht-2026-09e75eb6.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/09/8.-Drejtoria-e-financave-gusht-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "58fd2a79f7de1c51e1b74dee58b01d41dd1f9f7ff591c3e4d9bf08525b0de0b1",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Dhjetor_2025-6fbc5cd2.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/01/Dhjetor_2025.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "9e3351a3d7d4e3d7bc9f6030e60cf0d3dddd31cd8f1e49e8220bc7839ceada1d",
+  "wayback": ""
+ },
  "prishtina.rks-gov.net/Drejtoria-e-Fnancave-nentor-2026-f006672d.pdf": {
   "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/12/Drejtoria-e-Fnancave-nentor-2026.pdf",
   "pret_hapesire": "2026-12-23",
@@ -2997,6 +3082,18 @@
   "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/11/Drejtoria-e-Fnancave-tetor-2026.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "010f61a5ac4c20636407bb2b5bf508514f0c65e727e5b8da791ffac1d7750396",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Drejtoria-e-financave-qershor-2026-f62e0499.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/07/Drejtoria-e-financave-qershor-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "86ae8737920626a74cadaf5ed43b3161bfa736e9800ce1dcdf242f580f55504f",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Drejtoria-e-financave-shkurt-2026-e9376f54.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Drejtoria-e-financave-shkurt-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "ae45fe40e89a4d9c01958279a1e6bfd4a0fbb7624e1e20d041ae3fbcf42f0158",
   "wayback": ""
  },
  "prishtina.rks-gov.net/Drejtoria-e-financave-shtator-2026-9167274e.pdf": {
@@ -3012,11 +3109,125 @@
   "verifikuar": "2026-12-16",
   "wayback": ""
  },
+ "prishtina.rks-gov.net/Nentor-2026-8eba9f74.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/12/Nentor-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "e77e1ec37e3cfd7be894b3e73faa1145b59cf847c42fc6329af9e83b34db1b8a",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Nentor_2025-a8222917.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/01/Nentor_2025.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "39302a2e53f85304032d2fa01967f05c2d706877b8aec4a31c0e265157e8ad9d",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-Korrik-Shtator-2026-28fd3b3f.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-Buxhetor-Korrik-Shtator-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "7d9b092626e470d25ec7ba6b095db323b3c0fea0ba633d2f774b9718dba71a96",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-Korrik-Shtator-2026-ed1d9f51.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-Buxhetor-Korrik-Shtator-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "cddd579ef605ace4288d44e3d8f8d76ecf458f32cef9fba40d5e719f3329d6ac",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-Tetor-Dhjetor-2025-c692b46b.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-Tetor-Dhjetor-2025.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "6031496ee221a43b446b86de739fd6cda53c48590edea9abfc0613618265d5b9",
+  "wayback": ""
+ },
  "prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Jan-8a82afb5.pdf": {
   "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/03/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Janar-31-Dhjetor-2025.pdf",
   "sha256": "72c8ff79e088ec9c6b2241cabffd34d3f76ee65c1b3353a4c60ce4e70034fc8b",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/prishtina.rks-gov.net/Raporti-Financiar-Buxhetor-i-Komunes-se-Prishtines-per-periudhen-1-Jan-8a82afb5.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Raporti-financiar-buxhetor-i-Komunes-se-Prishtines-prill-qershor-2026--d22078e7.pdf": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/07/Raporti-financiar-buxhetor-i-Komunes-se-Prishtines-prill-qershor-2026-TM-2-L-16.07.2026-pdf.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "3fb66f65b2f69daf3a3a1edc09ab36dad10adf47a783fca495185636754234b3",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Shtator_2025-0d6e43bd.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/01/Shtator_2025.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "4253c21da628ee8efde7b57af1ac881f1fa19e509352b92fc599b619a7659a30",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/Tetor_2025-ba36cd84.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/01/Tetor_2025.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "56ff47da29a25888cc3cbdbc9da858759f8fe7a4f3ac1445670eb1ae0caa03e8",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/gusht-2026-7db78d2d.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/09/gusht-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "4c389afee0842541a4a1a075dad14d27f833a05760fa7419115b69173a66a8f0",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/janar-2026-82dd0a02.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/02/janar-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "a4d43ed92f23785327ae14686e8119a15b3cd830ac42e0cc41de7826520cc079",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/korrik-2026-c219ba50.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/08/korrik-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "52073eee0e81f3e42a36b97c8ed7f4022ba660361de1750693ab11ce650d7224",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/maj-2026-6a998ca3.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/06/maj-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "3e6a75c26a7047879b4b8eca2bd68437680a6214070354e20bc14540358313f1",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/mars-2026-f4694fcb.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/04/mars-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "68094d06ad0a87f246ce7edb2d2e0cde19fb4eef762da356157414ab62c318e8",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/prill-2026-450cc5e9.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/05/prill-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "e67a6b4423b3d28db9aaeb2eae8a0086e6ef29a83c235a4e3906a106be57d087",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/qershor-2026-2ef61512.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/07/qershor-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "b69058c1a036c3d7cf05f19d195a7406701660ab6ffc70c8ef86aeda255dfaa9",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/raporti_financiar_buxhetor_-_prill_-_qershor_2026-6125b763.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/07/raporti_financiar_buxhetor_-_prill_-_qershor_2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "458c6d0c5b0994e00ffc3e2561b3a9f30d3ea0a9584be82271cbf04c257b1558",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/raporti_financiar_tm1_2026-e55bfcbd.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/04/raporti_financiar_tm1_2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "cb27b199f4c1e1d9fe188770cc36518f1f25960a3c1dbcfbace90c0f737ad5c4",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/shtator-2026-e8132d86.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/10/shtator-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "f0a242ac9cf142f5888a6acdfef86025e7799c32f998bc382aee64d471807853",
+  "wayback": ""
+ },
+ "prishtina.rks-gov.net/tetor-2026-a77b8908.xlsx": {
+  "burimi": "https://prishtina.rks-gov.net/wp-content/uploads/2026/11/tetor-2026.xlsx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "8a2a4ab2f4ecf860a86dd988e27d26b5f416dfed8439ed7d04cea7db418a5c0d",
   "wayback": ""
  },
  "prizren.rks-gov.net/Plani-i-Punes-per-vitin-2026_compressed-cf43e817.pdf": {
@@ -3231,6 +3442,18 @@
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2025/05/Qarkorja-Buxhetore-2026-01.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "39244771627fb93e31f8edec6eb8bb368bec57035aea282dda933978ea25ba65",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raport-i-takimit-te-dyte-publik-771b162f.docx": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raport-i-takimit-te-dyte-publik.docx",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "842d783dbbff2b8881365b0c80ff495048ce8e3e68b026c1934553b2792b77c7",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raport-takimi-i-dyte-publik-i-kryetarit-0490c839.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raport-takimi-i-dyte-publik-i-kryetarit.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "00ebf5a0be40ac80b98f2bc5c15b189efcd2d3afe5e8c37b1e4179b8e71a510a",
   "wayback": ""
  },
  "rahovec.rks-gov.net/Raporti-6-mujor-i-punes-Janar-Qershor-2026-3bb1c6c1.docx": {
@@ -3490,10 +3713,46 @@
   "sha256": "96ecf16e42fdf9aa1cbaf60da1977986568dea1f4bf73cd30515fdd0e6f81dac",
   "wayback": ""
  },
+ "skenderaj.rks-gov.net/2373_261223092929_001-6e1ba267.pdf": {
+  "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/2373_261223092929_001.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "e757bd5dfe9b249990db91e12d1bacb4cf7ddeccd3a6e3094a2852c3e9e22436",
+  "wayback": ""
+ },
+ "skenderaj.rks-gov.net/2374_261223093659_001-5c8d1174.pdf": {
+  "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/2374_261223093659_001.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "dac14bf11a44e25399b71f91bba487b8be3140c376da52bcea83fa4c1e001349",
+  "wayback": ""
+ },
  "skenderaj.rks-gov.net/3.-Vendim-per-miratimin-e-raporteve-perfundimtare-te-demeve-per-muajt--65671063.pdf": {
   "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/3.-Vendim-per-miratimin-e-raporteve-perfundimtare-te-demeve-per-muajt-korrik-Gusht-dhe-Tetor-2026-2.pdf",
   "pret_hapesire": "2026-12-23",
   "sha256": "d536c613ce95d1d4e768f21dc19b1ff65a0af6a45ae0dc16e75f237b1e54b596",
+  "wayback": ""
+ },
+ "skenderaj.rks-gov.net/DKRS-Plani-i-punes-e3b2d8d4.pdf": {
+  "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/DKRS-Plani-i-punes.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "08d99bc129e4d04d10741b727c21624a3fb937a6c3129f85fae244ae4b89517e",
+  "wayback": ""
+ },
+ "skenderaj.rks-gov.net/Plani-i-Punes-DSHMS-2026-95efb7ec.pdf": {
+  "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-DSHMS-2026.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "1cbd0a9134d6dffa16f19cddc13577e3e3a9549b146937856293f2d7d80289bd",
+  "wayback": ""
+ },
+ "skenderaj.rks-gov.net/Plani-i-Punes-se-Ekzekutivit-2027_compressed-1-4e05a3e1.pdf": {
+  "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-se-Ekzekutivit-2027_compressed-1.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "f30ddad7a1d763f8aac4b347bc45ea5e85a4077355042fbda1994af4cc81e614",
+  "wayback": ""
+ },
+ "skenderaj.rks-gov.net/Plani-i-punes-DBPZHR-2027-2f967b66.pdf": {
+  "burimi": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-DBPZHR-2027.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "edaf9ad03148f79d86d9c298a27c6964708baaa57204916c5e954f489c4fca8a",
   "wayback": ""
  },
  "skenderaj.rks-gov.net/Plani-i-punes-se-Ekzekutivit-per-vitin-2026-2535a8e3.pdf": {
@@ -3711,6 +3970,12 @@
   "burimi": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-Janar-Mars-2026-Excel.xls",
   "pret_hapesire": "2026-12-23",
   "sha256": "8e7489e5781832ba9f845231792ee064ff40ddd4674a16eeb95974d13d17a94e",
+  "wayback": ""
+ },
+ "vushtrri.rks-gov.net/Raporti-financiar-Janar-Mars-2026-SCAN-79af37fc.pdf": {
+  "burimi": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-Janar-Mars-2026-SCAN.pdf",
+  "pret_hapesire": "2026-12-23",
+  "sha256": "9a13f1891aa697122f1a2fbba1c80badfd9ea7995b24b2c0496b8e23c1b5832a",
   "wayback": ""
  },
  "vushtrri.rks-gov.net/Raporti-financiar-Janar-Qershor-2026-Excel-3a3ff0d3.xls": {
