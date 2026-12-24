@@ -45,7 +45,7 @@ def main():
         (OUT / "p" / f"{k // NGA}.json").write_text(json.dumps(pas[k:k + NGA], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     kova = [dict() for _ in range(KOVA)]
     for r, L in post.items():
-        if len(L) > 3000: continue  # fjalë shumë të zakonshme: nuk ndihmojnë në kërkim
+        if len(L) > max(3000, len(pas) // 10): continue  # fjalë shumë të zakonshme (mbi 10% e pasazheve); kufiri rritet me arkivin (24.12.2026: «politika» doli nga indeksi kur kaloi 3000)
         d, prev = [], 0
         for x in L: d.append(x - prev); prev = x
         kova[zlib.crc32(r.encode()) % KOVA][r] = d

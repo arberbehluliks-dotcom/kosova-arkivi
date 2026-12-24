@@ -1,6 +1,8 @@
 # Punët e hapura (4.12.2026, para ngrirjes më 8.12)
 
-## Aktivitetet PKZH (547)
+## Aktivitetet PKZH (536 nga rreth 1,550)
+- **24.12.2026: lista jonë mbulon rreth një të tretën e planit.** Numërimi i kodeve në PDF (100 faqe me aktivitete) jep rreth 1,550; ne kemi 536. Pas shqyrtimit të ministrive, nxirren edhe aktivitetet që mungojnë (p.sh. MAPL 1.2.2, 2.1.1–2.1.3, 2.2.2, 3.3.x, 3.4.x, 4.3.1–4.3.3).
+- **Me Chrome:** hap airqualitykosova.rks-gov.net (MMPHI 1.1.14). Më 24.12.2026 adresa ridrejtoi te cons.rks-gov.net; nëse punon, përditëso tekstin; nëse jo, shqyrto «Me mangësi».
 - 540 kanë shumën e barabartë me totalin e rreshtit në PDF (kolona e fundit, ose shuma e viteve kur nuk ka total). 7 kanë shumën të fshehur (flag "a" te data/aktivitetet-pkzh.json): PKZH 1.3.10, MSH 2.6.1, MKRS 1.5.1, MAPL 1.2.1, MAPL 1.2.16, MMPHI 2.2.1, MINT 1.4.2 — kontrollo me dorë me PDF-në.
 - Rreshti MAPL 1.2.3 u hoq (kod i pasaktë). Titujt janë përmbledhje, jo teksti zyrtar.
 

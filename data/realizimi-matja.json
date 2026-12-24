@@ -884,6 +884,253 @@
    "burimet": [
     "MSH 2026"
    ]
+  },
+  "MAPL 1.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2021",
+    "MAPL 2026"
+   ]
+  },
+  "MAPL 1.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022",
+    "KQZ"
+   ]
+  },
+  "MAPL 1.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MAPL 1.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2021"
+   ]
+  },
+  "MAPL 1.1.5": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022"
+   ]
+  },
+  "MAPL 1.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022",
+    "MAPL 2025"
+   ]
+  },
+  "MAPL 2.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2023",
+    "MAPL 2026"
+   ]
+  },
+  "MAPL 2.2.3": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2026"
+   ]
+  },
+  "MAPL 2.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022",
+    "UN-Habitat 2022"
+   ]
+  },
+  "MAPL 2.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022",
+    "UN-Habitat 2022"
+   ]
+  },
+  "MAPL 2.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022"
+   ]
+  },
+  "MAPL 2.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2022"
+   ]
+  },
+  "MAPL 3.1.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MAPL 2022",
+    "MAPL 2024",
+    "MAPL 2025",
+    "MAPL 2026"
+   ]
+  },
+  "MAPL 3.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MAPL 2026",
+    "ZKA 2023",
+    "MAPL 2022"
+   ]
+  },
+  "MAPL 3.2.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MAPL 2022",
+    "MAPL 2024",
+    "MAPL 2025",
+    "MAPL 2026",
+    "ZKA 2023"
+   ]
+  },
+  "MAPL 4.1.3": {
+   "lloji": "terren",
+   "burimet": [
+    "OGP 2026"
+   ]
+  },
+  "MAPL 4.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MAPL 2022",
+    "MAPL 2025",
+    "Qeveria 2023"
+   ]
+  },
+  "MAPL 4.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL 2025",
+    "MAPL 2026"
+   ]
+  },
+  "MMPHI 1.1.14": {
+   "lloji": "terren",
+   "burimet": [
+    "MCC 2026"
+   ]
+  },
+  "MMPHI 1.1.16": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "AMMK 2025"
+   ]
+  },
+  "MMPHI 1.2.11": {
+   "lloji": "terren",
+   "burimet": [
+    "Komuna e Pejës 2025",
+    "Buxheti 2026"
+   ]
+  },
+  "MMPHI 1.2.12": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023",
+    "KfW 2026"
+   ]
+  },
+  "MMPHI 1.2.15": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023",
+    "Komuna e Pejës 2025"
+   ]
+  },
+  "MMPHI 1.2.16": {
+   "lloji": "terren",
+   "burimet": [
+    "AMMK 2025"
+   ]
+  },
+  "MMPHI 1.2.17": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023",
+    "KE 2025",
+    "AMMK 2025"
+   ]
+  },
+  "MMPHI 1.2.19": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023"
+   ]
+  },
+  "MMPHI 1.3.8": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2024",
+    "KE 2026"
+   ]
+  },
+  "MMPHI 1.3.9": {
+   "lloji": "letër",
+   "burimet": [
+    "MMPHI 2026",
+    "KE 2026"
+   ]
+  },
+  "PKZH 1.3.10": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023",
+    "Qeveria 2025"
+   ]
+  },
+  "PKZH 1.3.11": {
+   "lloji": "letër",
+   "burimet": [
+    "Banka Botërore 2025"
+   ]
+  },
+  "PKZH 1.3.12": {
+   "lloji": "terren",
+   "burimet": [
+    "MMPHI 2026",
+    "AMMK 2025"
+   ]
+  },
+  "MMPHI 1.3.15": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023",
+    "AMMK 2025"
+   ]
+  },
+  "MMPHI 1.3.18": {
+   "lloji": "letër",
+   "burimet": [
+    "AMMK 2026"
+   ]
+  },
+  "MMPHI 1.3.19": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026"
+   ]
+  },
+  "PKZH 1.3.20": {
+   "lloji": "letër",
+   "burimet": [
+    "WBIF 2025",
+    "GLPS 2025"
+   ]
+  },
+  "MMPHI 2.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria 2026"
+   ]
   }
  }
 }

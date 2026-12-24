@@ -382,7 +382,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kontrolli i pavarur:** rishikues i veçantë gjeti gabime në 12 tekste (mes tyre një pohim i gabuar për PISA-n dhe faqe të gabuara të KE 2025) dhe 7 statuse të diskutueshme; u rregulluan para publikimit.
 - **Zbulim për metodën:** treguesit e PKZH-së janë në kolonën e djathtë të planit (`pdftotext -layout`), një për çdo grup x.y; pa ta vlerësimi nuk ka bazë.
 - **Në vazhdim, Shëndetësia (47 të pashqyrtuara):** 14 dokumente u futën për arkivim (raportet vjetore të MSH 2022–2024, SISh, SHSKUK, FSSH, ZKA). Baza e gatshme: KE 2025 f. kap. 28, KE 2026 f. 79–80, Riinvest prill 2026, Programi i projektligjeve 2026–2028 (ligjet e shëndetësisë ende projektligje).
-- **Radha pas Shëndetësisë:** MAPL 38, MINT 28, MPB 24, MBPZHR 20, MMPHI 16, ZKM 49, MPJD 72, MKRS 136, pastaj të voglat.
+- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); mbeten MINT 28, MPB 24, MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
 
 ### 24.12.2026 (57) — Shëndetësia u shqyrtua e tëra; gabim i arkivit i rregulluar
 - **U bë:** 47 aktivitete të MSH-së te `data/realizimi.json` + `realizimi-matja.json` (tani të gjitha). Të reja: Vonuar 21, Pjesërisht 9, Realizuar 7, Në zbatim 4, Me mangësi 3, Pa të dhëna 2, Pretendim 1. Statuset e vjetra nuk u prekën.
@@ -394,3 +394,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Njoftimet:** 47 ndryshime kalojnë kufirin 40, prandaj njoftimi pret miratim (issue «Njoftimet presin miratimin»: `dergo` ose `hidhe`).
 - **Radha:** MAPL 38, MINT 28, MPB 24, MBPZHR 20, MMPHI 16, ZKM 49, MPJD 72, MKRS 136, pastaj të voglat.
 - **«Pyete Kosovën»:** titulli i aktivitetit tani peshon më shumë se përshkrimi dhe togfjalëshi njihet («sigurimi shëndetësor» → ligji për sigurimin, jo vaksinat e COVID-it). Testi i temave kombëtare lexonte edhe shpjegimin; tani lexon vetëm titullin.
+
+### 24.12.2026 (58) — Pushteti Lokal dhe uji/mbeturinat; dy gabime të planit të rregulluara
+- **Gabim i dokumentit të Qeverisë:** faqja 68 e planit mban titullin «MAPL» mbi tabelën e Ministrisë së Mjedisit. 15 aktivitete kaluan nga MAPL te MMPHI (statusi i 1.2.18 nuk u prek); ndjekësit barten vetë te kodi i ri (`data/kodet-e-ndryshuara.json`).
+- **Dyfishe:** 11 aktivitete ishin regjistruar dy herë; u hoqën vetëm rreshtat pa vlerësim. Lista: 536. Test i ri: `test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte`.
+- **Pohim i pasaktë në faqe:** «të gjitha aktivitetet e planit» → «536 nga rreth 1,550».
+- **U shqyrtuan 36:** MAPL 18, MMPHI 14, ARPL (PKZH) 4: Pjesërisht 12, Vonuar 9, Realizuar 8, Pa të dhëna 5, Në zbatim 1, Pretendim 1.
+- **Rishikuesi i pavarur** gjeti raportin e MAPL-së për 2022, që nuk e kishim: ai ndryshoi 5 përfundime (studimi i pandemisë ekziston; E-Komunat u hap në 2022, jo 2024; Gjakova është në OGP). Mësim: para «Pa të dhëna» kontrollo raportet vjetore të ministrisë për ÇDO vit 2021–2025.
+- **Pa u verifikuar nga ne drejtpërdrejt** (i lexoi rishikuesi në ueb): AMMK «Degradimi i lumenjve» (HTTP 403 për robotin), MCC, OGP Gjakova, KfW/GTAI, UN-Habitat. Portali i ajrit kërkon kontroll me Chrome.
