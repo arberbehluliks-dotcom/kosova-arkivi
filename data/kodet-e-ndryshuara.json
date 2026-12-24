@@ -1,5 +1,5 @@
 {
- "_shpjegim": "Kode të ndryshuara më 24.12.2026. ministria_gabim: faqja 68 e planit të Qeverisë mban gabimisht titullin MAPL mbi tabelën e Ministrisë së Mjedisit (f. 68–76). dyfish: i njëjti aktivitet ishte regjistruar dy herë.",
+ "_shpjegim": "Kode të ndryshuara më 24.12.2026. ministria_gabim: faqja 68 e planit të Qeverisë mban gabimisht titullin MAPL mbi tabelën e Ministrisë së Mjedisit (f. 68–76). dyfish: i njëjti aktivitet ishte regjistruar dy herë. kodi_gabim: aktiviteti i Zhvillimit Rajonal (f. 99 e planit) mbante gabimisht kodin e Ministrisë së Industrisë. Kur aktiviteti i vërtetë MINT 2.4.1 (trajnimi për pronësi industriale, f. 88) të shtohet në listë, hiqe këtë rresht.",
  "ministria_gabim": {
   "MAPL 1.1.14": "MMPHI 1.1.14",
   "MAPL 1.1.16": "MMPHI 1.1.16",
@@ -29,5 +29,8 @@
   "MPJD 4.3.1": "DRAKD 4.3.1",
   "MMPHI 2.3.14": "AKK 2.3.14",
   "MMPHI 2.3.12": "AKK 2.3.12"
+ },
+ "kodi_gabim": {
+  "MINT 2.4.1": "DZHR 2.4.1"
  }
 }

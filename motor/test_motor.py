@@ -273,8 +273,9 @@ def test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte():
     D = pathlib.Path(__file__).resolve().parent.parent / "data"; d = lambda n: json.loads((D / n).read_text(encoding="utf-8"))
     pk, k = d("aktivitetet-pkzh.json"), d("kodet-e-ndryshuara.json"); kode = [x[0] for x in pk]
     assert len(kode) == len(set(kode))
-    for m in ("ministria_gabim", "dyfish"):
+    for m in ("ministria_gabim", "dyfish", "kodi_gabim"):
         for v, r in k[m].items(): assert v not in kode and r in kode, (v, r)
+    gab = [x[0] for x in pk if x[0].startswith("MINT") and x[2].startswith("DZHR")]; assert not gab, gab
     keq = [x[0] for x in pk if x[0].startswith("MAPL") and "mjedis" in x[3]]; assert not keq, keq
     fj = lambda t: {w[:5] for w in re.findall(r"\w+", t.lower()) if len(w) > 3}
     for i, x in enumerate(pk):
