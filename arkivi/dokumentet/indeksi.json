@@ -18,7 +18,7 @@
   "https://aak-ks.com/wp-content/uploads/2025/01/KosovaFituese_compressed-WEB.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-23",
+   "provuar": "2026-12-24",
    "grupi": "programet-e-partive",
    "titulli": "AAK, Programi Zgjedhor 2025-2029 (Kosova Fituese)"
   },
@@ -1025,21 +1025,21 @@
   "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-23",
+   "provuar": "2026-12-24",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://www.energy-community.org/dam/jcr:6b71aefe-c1a4-472f-8593-128e8b8c2c5d/IR2024_Kosovo.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-23",
+   "provuar": "2026-12-24",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
   "https://sigmaweb.org/publications/Public-administration-in-Kosovo-2024.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 403",
-   "provuar": "2026-12-23",
+   "provuar": "2026-12-24",
    "grupi": "dokumentet-seed",
    "titulli": ""
   },
@@ -9653,20 +9653,6 @@
    "tekst_i_lexueshem": true,
    "versione": []
   },
-  "https://fssh.rks-gov.net/desk/inc/media/7A135CED-AB1C-4522-B53B-7256CDE509A3.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
-   "provuar": "2026-12-23",
-   "grupi": "realizimi-shendetesia",
-   "titulli": "FSSH, raport (1)"
-  },
-  "https://fssh.rks-gov.net/desk/inc/media/A2E6BFD6-946E-4EE9-B269-8D89D5818C8F.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
-   "provuar": "2026-12-23",
-   "grupi": "realizimi-shendetesia",
-   "titulli": "FSSH, raport (2)"
-  },
   "https://documents1.worldbank.org/curated/en/099041824104539871/pdf/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8.pdf": {
    "statusi": "ruajtur",
    "skedari": "documents1.worldbank.org/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8-176eae1c.pdf",
@@ -9806,17 +9792,143 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": false,
    "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2024/11/07-Strategjia-Sektoriale-e-Shendetesise-ALB-01.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/07-Strategjia-Sektoriale-e-Shendetesise-ALB-01-8e263bdc.pdf",
+   "teksti": "kryeministri.rks-gov.net/07-Strategjia-Sektoriale-e-Shendetesise-ALB-01-8e263bdc.txt",
+   "bajte": 2210465,
+   "sha256": "a383063d4ef611f36222a096dfd44e32551daeddd1c50a33045da56d75a1dfe4",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "Strategjia Sektoriale e Shëndetësisë 2025-2030",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2024/11/07-Plani-i-Veprimit-i-Shendetesise-ALB-111.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/07-Plani-i-Veprimit-i-Shendetesise-ALB-111-b4555a99.pdf",
+   "teksti": "kryeministri.rks-gov.net/07-Plani-i-Veprimit-i-Shendetesise-ALB-111-b4555a99.txt",
+   "bajte": 617067,
+   "sha256": "9131c6a2d91650e347f4d6c6c44e3b358520efb9ced1003aa8969cebd0e3e317",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "Plani i Veprimit i Shëndetësisë 2025-2027",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ikshpk.rks-gov.net/wp-content/uploads/2026/02/Raporti-vjetor-2025-IKSHPK-versioni-final-PDF.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ikshpk.rks-gov.net/Raporti-vjetor-2025-IKSHPK-versioni-final-PDF-907bcfcf.pdf",
+   "teksti": "ikshpk.rks-gov.net/Raporti-vjetor-2025-IKSHPK-versioni-final-PDF-907bcfcf.txt",
+   "bajte": 532836,
+   "sha256": "1cf8e72bcb43708169ba4c8b6fa5838106e408acdf46105ed01ac381609333dd",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "IKSHPK, Raporti vjetor 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ikshpk.rks-gov.net/wp-content/uploads/2026/03/Raporti-vjetor-i-vaksinimit-2025-12.02.2026-final.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ikshpk.rks-gov.net/Raporti-vjetor-i-vaksinimit-2025-12.02.2026-final-822afd82.pdf",
+   "teksti": "ikshpk.rks-gov.net/Raporti-vjetor-i-vaksinimit-2025-12.02.2026-final-822afd82.txt",
+   "bajte": 288932,
+   "sha256": "986e9bbe5bae071326b9f904a6c9698074f723c781e91646956b9c6d3357ed95",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "IKSHPK, Raporti vjetor i vaksinimit 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ikshpk.rks-gov.net/wp-content/uploads/2026/03/01.04.2026_Buletini-vjetor-2025_final-1-1b.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ikshpk.rks-gov.net/01.04.2026_Buletini-vjetor-2025_final-1-1b-4ff72293.pdf",
+   "teksti": "ikshpk.rks-gov.net/01.04.2026_Buletini-vjetor-2025_final-1-1b-4ff72293.txt",
+   "bajte": 2310811,
+   "sha256": "a1d178a62c008af3da85ec5770e43d1e410ac2b471e709da41dcde8bb24dd775",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "IKSHPK, Buletini vjetor i sëmundjeve ngjitëse 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ikshpk.rks-gov.net/wp-content/uploads/2026/04/RH-word-per-vitin-2024-.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ikshpk.rks-gov.net/RH-word-per-vitin-2024-1d4dbcc0.pdf",
+   "teksti": "ikshpk.rks-gov.net/RH-word-per-vitin-2024-1d4dbcc0.txt",
+   "bajte": 1345587,
+   "sha256": "6656ab04dac44fb4a04488c33f53a4e5ca23fe040337aca4662f38bc9da8c5f6",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "IKSHPK, Resurset humane në shëndetësi 2024",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://fssh.rks-gov.net/wp-content/uploads/2025/07/7a135ced-ab1c-4522-b53b-7256cde509a3.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fssh.rks-gov.net/7a135ced-ab1c-4522-b53b-7256cde509a3-9c38494e.pdf",
+   "teksti": "fssh.rks-gov.net/7a135ced-ab1c-4522-b53b-7256cde509a3-9c38494e.txt",
+   "bajte": 1053052,
+   "sha256": "13df583429c2a8d35f80fec29fbddbc93e83eb1b3f8861f693741d0fe82b63e3",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "FSSH, Raporti vjetor i punës 2024",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://fssh.rks-gov.net/wp-content/uploads/2025/07/4769ae05-0b1d-45cd-b1af-ff45243e4b58.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "fssh.rks-gov.net/4769ae05-0b1d-45cd-b1af-ff45243e4b58-ba797c4b.pdf",
+   "teksti": "fssh.rks-gov.net/4769ae05-0b1d-45cd-b1af-ff45243e4b58-ba797c4b.txt",
+   "bajte": 550756,
+   "sha256": "8ef3a6f97aa1c504edce137c88c8580a713bb72606041715b22b51723b9a113f",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "FSSH, Plani i punës 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://zka-rks.org/cms/ReportFiles/2024_1510f5bc-1719-410c-94ac-bba8a8e268c0.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2024_1510f5bc-1719-410c-94ac-bba8a8e268c0-958a493e.pdf",
+   "teksti": "zka-rks.org/2024_1510f5bc-1719-410c-94ac-bba8a8e268c0-958a493e.txt",
+   "bajte": 3044805,
+   "sha256": "1e076c725691c0103adb6a18c0de13cc8655256de38ed320523c3220f929b92a",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-shendetesia",
+   "titulli": "ZKA, Listat e pritjes dhe shërbimet spitalore (gusht 2024)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
- "azhurnuar": "2026-12-23",
+ "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 704,
-  "dështuar": 6,
+  "ruajtur": 706,
+  "dështuar": 4,
   "tepër i madh": 0,
   "jo-dokument": 0,
   "pret hapësirë": 0,
-  "bajte": 1372079733,
+  "bajte": 1383090514,
   "kufiri": 2000000000,
-  "total_urla": 693
+  "total_urla": 694
  }
 }
