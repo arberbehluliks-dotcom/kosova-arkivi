@@ -301,6 +301,12 @@
   "sha256": "67eb1c81f627d47eedf81686dc17d3aa522eeb5c239a0a7a71e693c977027402",
   "wayback": "https://web.archive.org/web/20261224054344/https://documents1.worldbank.org/curated/en/099041824104539871/pdf/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8.pdf"
  },
+ "documents1.worldbank.org/P169150-a5ffae99-672a-4320-9818-e5ece759a4b1-8fb318f3.pdf": {
+  "burimi": "https://documents1.worldbank.org/curated/en/099082825121093027/pdf/P169150-a5ffae99-672a-4320-9818-e5ece759a4b1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "9962cf614813f36ad468792933e57db6869484a06e145d7b4eea5b24ef282f5b",
+  "wayback": ""
+ },
  "documents1.worldbank.org/P1813201033cf70518d3b117cd10a7f41d-5d45a00f.pdf": {
   "burimi": "https://documents1.worldbank.org/curated/en/099062524135521211/pdf/P1813201033cf70518d3b117cd10a7f41d.pdf",
   "sha256": "c21ae6b87690257c21b53c8f659f61351da42fdc4511f5c7b10b9f3ff1fa1fae",
@@ -565,13 +571,13 @@
   "burimi": "https://fssh.rks-gov.net/wp-content/uploads/2025/07/4769ae05-0b1d-45cd-b1af-ff45243e4b58.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "8ef3a6f97aa1c504edce137c88c8580a713bb72606041715b22b51723b9a113f",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072003/https://fssh.rks-gov.net/wp-content/uploads/2025/07/4769ae05-0b1d-45cd-b1af-ff45243e4b58.pdf"
  },
  "fssh.rks-gov.net/7a135ced-ab1c-4522-b53b-7256cde509a3-9c38494e.pdf": {
   "burimi": "https://fssh.rks-gov.net/wp-content/uploads/2025/07/7a135ced-ab1c-4522-b53b-7256cde509a3.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "13df583429c2a8d35f80fec29fbddbc93e83eb1b3f8861f693741d0fe82b63e3",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072029/https://fssh.rks-gov.net/wp-content/uploads/2025/07/7a135ced-ab1c-4522-b53b-7256cde509a3.pdf"
  },
  "fssh.rks-gov.net/LAW_NO._10_L-028_ON_COMPULSORY_HEALTHCARE_INSURANCE-6ea75ad9.pdf": {
   "burimi": "https://fssh.rks-gov.net/wp-content/uploads/2026/06/LAW_NO._10_L-028_ON_COMPULSORY_HEALTHCARE_INSURANCE.pdf",
@@ -1301,24 +1307,36 @@
   "burimi": "https://ikshpk.rks-gov.net/wp-content/uploads/2026/03/01.04.2026_Buletini-vjetor-2025_final-1-1b.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "a1d178a62c008af3da85ec5770e43d1e410ac2b471e709da41dcde8bb24dd775",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072119/https://ikshpk.rks-gov.net/wp-content/uploads/2026/03/01.04.2026_Buletini-vjetor-2025_final-1-1b.pdf"
  },
  "ikshpk.rks-gov.net/RH-word-per-vitin-2024-1d4dbcc0.pdf": {
   "burimi": "https://ikshpk.rks-gov.net/wp-content/uploads/2026/04/RH-word-per-vitin-2024-.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "6656ab04dac44fb4a04488c33f53a4e5ca23fe040337aca4662f38bc9da8c5f6",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072217/https://ikshpk.rks-gov.net/wp-content/uploads/2026/04/RH-word-per-vitin-2024-.pdf"
  },
  "ikshpk.rks-gov.net/Raporti-vjetor-2025-IKSHPK-versioni-final-PDF-907bcfcf.pdf": {
   "burimi": "https://ikshpk.rks-gov.net/wp-content/uploads/2026/02/Raporti-vjetor-2025-IKSHPK-versioni-final-PDF.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "1cf8e72bcb43708169ba4c8b6fa5838106e408acdf46105ed01ac381609333dd",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072313/https://ikshpk.rks-gov.net/wp-content/uploads/2026/02/Raporti-vjetor-2025-IKSHPK-versioni-final-PDF.pdf"
  },
  "ikshpk.rks-gov.net/Raporti-vjetor-i-vaksinimit-2025-12.02.2026-final-822afd82.pdf": {
   "burimi": "https://ikshpk.rks-gov.net/wp-content/uploads/2026/03/Raporti-vjetor-i-vaksinimit-2025-12.02.2026-final.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "986e9bbe5bae071326b9f904a6c9698074f723c781e91646956b9c6d3357ed95",
+  "wayback": "https://web.archive.org/web/20261224072337/https://ikshpk.rks-gov.net/wp-content/uploads/2026/03/Raporti-vjetor-i-vaksinimit-2025-12.02.2026-final.pdf"
+ },
+ "integrimievropian.rks-gov.net/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-3f65bd78.docx": {
+  "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-of-Flood-Protection-Infrastructure-in-Kosovos-Four-River-Basins-SQ-1.docx",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "99b016397a16a08fa6111f61120baab7011c429da8a6166a0ba3e155c5237d75",
+  "wayback": ""
+ },
+ "integrimievropian.rks-gov.net/PIF-7_Construction-of-Iber-Lepenc-Canal-and-water-reservour-of-Firaja--5ddf3d90.docx": {
+  "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-7_Construction-of-Iber-Lepenc-Canal-and-water-reservour-of-Firaja-and-Shtime-SQ-1.docx",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2344f1b949d1cc8f8f3b3b49e8193ea92b44a32185d726d2990cd32e7e0af761",
   "wayback": ""
  },
  "istog.rks-gov.net/BUXHETI-2027-2029-e31f3f66.xlsx": {
@@ -1513,146 +1531,146 @@
   "burimi": "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Qershor-2025.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "8a253b1818dc6c832640b1b8e7ca877860e45b8f825469411aed312d5ccf1d12",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072402/https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Qershor-2025.pdf"
  },
  "junik.rks-gov.net/Raporti-periodik-i-buxhetit-Janar-Shtator-2025-1746a768.pdf": {
   "burimi": "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Shtator-2025.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "3694e1e83124f0d245704c9d84d8d039aa97494b69111f4e12764d52b994ffca",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072430/https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Shtator-2025.pdf"
  },
  "kacanik.rks-gov.net/17874-26-KK-Dorezimi-i-Raportit-Gjashtemujor-Financiar-per-periudhen-0-68847486.pdf": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/17874-26-KK-Dorezimi-i-Raportit-Gjashtemujor-Financiar-per-periudhen-01.01.2026-30.06.2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "5c8a7c962a91cf4aedd27976ad8cabb98e4fcfdd6119c0304916216587a139bd",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072458/https://kacanik.rks-gov.net/wp-content/uploads/2026/07/17874-26-KK-Dorezimi-i-Raportit-Gjashtemujor-Financiar-per-periudhen-01.01.2026-30.06.2026.pdf"
  },
  "kacanik.rks-gov.net/2026-TM1-10faf8e9.xlsx": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/2026-TM1.xlsx",
   "pret_hapesire": "2026-12-24",
   "sha256": "a481d3f131f9a9a06e1e907ac22efc32132798166794ed5dd4c2cf736f7a6678",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072526/https://kacanik.rks-gov.net/wp-content/uploads/2026/05/2026-TM1.xlsx"
  },
  "kacanik.rks-gov.net/27763-26-KK-Dorezimi-i-Raportit-Nentemujor-Financiar-per-periudhen-01.-0d1de169.pdf": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/10/27763-26-KK-Dorezimi-i-Raportit-Nentemujor-Financiar-per-periudhen-01.01.2026-–-30.09.2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "040aa33459b5eb34644ce468b7c120240952424bb810b66a6fabcc6582177474",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072548/https://kacanik.rks-gov.net/wp-content/uploads/2026/10/27763-26-KK-Dorezimi-i-Raportit-Nentemujor-Financiar-per-periudhen-01.01.2026-%E2%80%93-30.09.2026.pdf"
  },
  "kacanik.rks-gov.net/8999-26-KK-Dorezimi-i-Raportit-Tremujor-Financiar-per-periudhen-01.01.-7c8bfcfe.pdf": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/8999-26-KK-Dorezimi-i-Raportit-Tremujor-Financiar-per-periudhen-01.01.2026-–-31.03.2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "f52a278be8036fa5cbec72eae3de3e97a9a34567a3a6fb5e735a4518b53563bb",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072617/https://kacanik.rks-gov.net/wp-content/uploads/2026/05/8999-26-KK-Dorezimi-i-Raportit-Tremujor-Financiar-per-periudhen-01.01.2026-%E2%80%93-31.03.2026.pdf"
  },
  "kacanik.rks-gov.net/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL-673851ef.pdf": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf",
   "sha256": "d3627b4c3795f3f694e94e36e32eb382dee2b1640d1b7b9d2bfe532cbc04d572",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kacanik.rks-gov.net/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL-673851ef.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261204003207/https://kacanik.rks-gov.net/wp-content/uploads/2026/04/Draft-Startegjia-e-Kacanikut_05-03.03.2026_FINAL.pdf"
  },
  "kacanik.rks-gov.net/Raporti-financiar-cac8bd22.pdf": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "7388c014144b7b5f35fb8eb9762fbcc3b6b0094ce0581d7f600282412eed3037",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072719/https://kacanik.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar.pdf"
  },
  "kacanik.rks-gov.net/Raporti-i-Ekzekutivit-2025-bcdc2294.pdf": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Ekzekutivit-2025.pdf",
   "sha256": "dbb688d51631813f6ea6681d449c8fbcaf027426818d473ae15313b0959ae1d2",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kacanik.rks-gov.net/Raporti-i-Ekzekutivit-2025-bcdc2294.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072801/https://kacanik.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Ekzekutivit-2025.pdf"
  },
  "kacanik.rks-gov.net/TM1-2026-542114d3.docx": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/TM1-2026.docx",
   "pret_hapesire": "2026-12-24",
   "sha256": "668e7a63778abd5c181cdc14ce1ed56828c92ee60dc3b5166ab832bf805f99f8",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072916/https://kacanik.rks-gov.net/wp-content/uploads/2026/05/TM1-2026.docx"
  },
  "kacanik.rks-gov.net/TM2-2026-Raport-financiar.excel_-1c9c5098.xlsx": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.excel_.xlsx",
   "pret_hapesire": "2026-12-24",
   "sha256": "159904bdfd0da1e6cc13b62e586eb43c90967072e5fa7544c516152c47d5d29c",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072938/https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.excel_.xlsx"
  },
  "kacanik.rks-gov.net/TM2-2026-Raport-financiar.word_-a293994d.docx": {
   "burimi": "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.word_.docx",
   "sha256": "4a481b557e5c1e83a51228633e7ee325ee6d00b56b6cb74ff0a50dcf6a9ec749",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kacanik.rks-gov.net/TM2-2026-Raport-financiar.word_-a293994d.docx",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224072959/https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.word_.docx"
  },
  "kamenice.rks-gov.net/01-28533-Buxheti-2027-2029-2-cb9a1c50.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/01-28533-Buxheti-2027-2029-2.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "f234f4295bba02d8c43b6cbf165dd8bb622344b6d4d711a3c67fefcb7700c0bc",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261222052557/https://kamenice.rks-gov.net/wp-content/uploads/2026/11/01-28533-Buxheti-2027-2029-2.pdf"
  },
  "kamenice.rks-gov.net/02-30268-TM3-Korrik-Shtator-2d4befcd.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/10/02-30268-TM3-Korrik-Shtator.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "33db202840f6f9272b2891f3be592e84e240c8a1faf1729f32dfbd3c56fe7ac6",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073121/https://kamenice.rks-gov.net/wp-content/uploads/2026/10/02-30268-TM3-Korrik-Shtator.pdf"
  },
  "kamenice.rks-gov.net/35049-3f8998ea.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/35049.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "26ecf1d944ebd5af994f512d0752d57378b551861f998344dcd70acadde33bf4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073151/https://kamenice.rks-gov.net/wp-content/uploads/2026/11/35049.pdf"
  },
  "kamenice.rks-gov.net/8164-PPE-2026-ad63027b.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf",
   "sha256": "e3713352f937f0c19d0326a40e65a954dac2b1ce1e125116041b5d395cd52d72",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kamenice.rks-gov.net/8164-PPE-2026-ad63027b.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073213/https://kamenice.rks-gov.net/wp-content/uploads/2026/03/8164-PPE-2026.pdf"
  },
  "kamenice.rks-gov.net/Janar-Mars-2026-1642c740.docx": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/05/Janar-Mars-2026.docx",
   "sha256": "4abd573b52e68ebf0c1e89dc2319773d2dfdd0a1b661e4c53fb29ee682b5846e",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kamenice.rks-gov.net/Janar-Mars-2026-1642c740.docx",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073245/https://kamenice.rks-gov.net/wp-content/uploads/2026/05/Janar-Mars-2026.docx"
  },
  "kamenice.rks-gov.net/KOMUNA-E-KAMENICES-TM-2-2026-2-cc23cbe8.docx": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/KOMUNA-E-KAMENICES-TM-2-2026-2.docx",
   "pret_hapesire": "2026-12-24",
   "sha256": "f508ed6f3176fe6bffa12137b6a28b9e7aeae46bdff7206a9010bed08bd86667",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073339/https://kamenice.rks-gov.net/wp-content/uploads/2026/07/KOMUNA-E-KAMENICES-TM-2-2026-2.docx"
  },
  "kamenice.rks-gov.net/PDF-scan-f86228b1.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/10/PDF-scan.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "b9cfaf6ca9fcf147398a31c6b3d7c301b5127fe7a11c7309f5c9dc8be00da5b4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073428/https://kamenice.rks-gov.net/wp-content/uploads/2026/10/PDF-scan.pdf"
  },
  "kamenice.rks-gov.net/RAPORTI-I-KRYETARIT-723bcb11.pdf": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf",
   "sha256": "cd1749c964297d64a55d1aea458da56f812b02f3feb76ff402a9fb3bab7d945c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kamenice.rks-gov.net/RAPORTI-I-KRYETARIT-723bcb11.pdf",
   "verifikuar": "2026-12-15",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073455/https://kamenice.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-I-KRYETARIT.pdf"
  },
  "kamenice.rks-gov.net/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip-bfbc5451.docx": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/04/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip.docx",
   "sha256": "b66d25f7b26fe76fcdb3e7cd55ceafd270c96ef216838e732158824a65101a03",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kamenice.rks-gov.net/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip-bfbc5451.docx",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073615/https://kamenice.rks-gov.net/wp-content/uploads/2026/04/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip.docx"
  },
  "kamenice.rks-gov.net/TM3-2026-1265ec54.xlsx": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-2026.xlsx",
   "pret_hapesire": "2026-12-24",
   "sha256": "120218ad287ac7f7d7691243be7bbd158063ffd3bb4338413b04b82bb6a16b6c",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073713/https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-2026.xlsx"
  },
  "kamenice.rks-gov.net/TM3-WORD-b31be7b1.docx": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-WORD.docx",
   "pret_hapesire": "2026-12-24",
   "sha256": "d3f25b4b0ad6e364b240ed673bc02882d4ba10803a533a966b2efd86d479d480",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224073755/https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-WORD.docx"
  },
  "kamenice.rks-gov.net/Tetor-Dhjetor-2025-6794c683.docx": {
   "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/02/Tetor-Dhjetor-2025.docx",
@@ -2406,6 +2424,12 @@
   "verifikuar": "2026-12-17",
   "wayback": ""
  },
+ "mapl.rks-gov.net/PROGRAMI-NACIONAL-PER-ZHVILLIM-EKONOMIK-LOKAL-2030-1-3b43a21f.pdf": {
+  "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2023/10/PROGRAMI-NACIONAL-PER-ZHVILLIM-EKONOMIK-LOKAL-2030-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "d660cc0cf78dddb24d1782503868a5d29ee46121d4011e0f2239c3b06a09e334",
+  "wayback": ""
+ },
  "mapl.rks-gov.net/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG-b7a5c788.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf",
   "sha256": "158e29da34cc5adc3c5969975f2061584706663194ffe14ed8409b2076a71e6c",
@@ -2455,11 +2479,23 @@
   "verifikuar": "2026-12-17",
   "wayback": ""
  },
+ "mapl.rks-gov.net/Raporti-i-punes-se-Ministrise-se-Administrimit-te-Pushtetit-Lokal-Jana-cec4d45f.pdf": {
+  "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2025/09/Raporti-i-punes-se-Ministrise-se-Administrimit-te-Pushtetit-Lokal-Janar-Dhjetor-2024.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "57e7154103f727ef8a6cc2fa407af2917b47d10ca41ab9d7926e3ab498b0b380",
+  "wayback": ""
+ },
  "mapl.rks-gov.net/Raporti-permbledhes-2024_Shqip-3c79de8f.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2025/12/Raporti-permbledhes-2024_Shqip.pdf",
   "sha256": "ed8e9505ea08e1f6dc24f31f955385fe7d44b74fa4e23329a7d3dd5f9341ba7d",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mapl.rks-gov.net/Raporti-permbledhes-2024_Shqip-3c79de8f.pdf",
   "verifikuar": "2026-12-19",
+  "wayback": ""
+ },
+ "mapl.rks-gov.net/STUDIMI-GJITHEPERFSHIRES-I-SISTEMIT-TE-VETQEVERISJES-LOKALE-NE-KOSOVE-e9c0a893.pdf": {
+  "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2022/01/STUDIMI-GJITHEPERFSHIRES-I-SISTEMIT-TE-VETQEVERISJES-LOKALE-NE-KOSOVE.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "48dc9cd1dde018b2fca0f6c5d7cf452470d4d6204db798639e93bc919aab1706",
   "wayback": ""
  },
  "mapl.rks-gov.net/SUMMARY-REPORT-OF-PROJECTS-IMPLEMENTED-BY-MLGA-IN-COOPERATION-WITH-MUN-65e417bf.pdf": {
@@ -2701,6 +2737,12 @@
   "sha256": "5ea633cfcc7e49fe0f974d2574cad2bfdac8cfa6cbd6e7f79570710ebeabd122",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceeveriut.rks-gov.net/Raporti-i-Punes-Janar-Qershor-2025-02f4291a.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "mmphi.rks-gov.net/2024_8aaaa230-750b-444e-9e9d-8434da2a3893-9317e31a.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2024_8aaaa230-750b-444e-9e9d-8434da2a3893.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "88abbda76c45cac2791fbcf35174669f1b71a1a7d16d4bc54130400d9cf22b5c",
   "wayback": ""
  },
  "msh.rks-gov.net/DownloadDocument-12-7dd2d382.pdf": {
@@ -3037,6 +3079,12 @@
   "verifikuar": "2026-12-09",
   "wayback": "",
   "wayback_gabim": 200
+ },
+ "peja.rks-gov.net/Materiali-per-seancen-e-Kuvendit-te-Komunes-se-Pejes-dt.-29.09.2025-5c3e9396.pdf": {
+  "burimi": "https://peja.rks-gov.net/wp-content/uploads/2025/09/Materiali-per-seancen-e-Kuvendit-te-Komunes-se-Pejes-dt.-29.09.2025.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "f4ba849c0d0205b4df24f02e446be1aaf1514df3f98cda807c568fe11b8bd7da",
+  "wayback": ""
  },
  "peja.rks-gov.net/Plani-i-Punes-2025-affb76fe.pdf": {
   "burimi": "https://peja.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf",
@@ -3828,6 +3876,24 @@
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Tetor-2026.xlsx",
   "pret_hapesire": "2026-12-24",
   "sha256": "d1f4a9935cd93a2e998b52b9ed8d452b9c9aa67ae7d588cf17a4f697f73cfc0d",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-janar-shtator-2026-a4dc6adc.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-janar-shtator-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ecd3e0f54c6b41f9529ddb92d4db6c5e302d428fd4c4a28a8a46fffbf5c6e161",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-nentemujor-Janar-Shtator-2026-DKA-e4fb06e9.docx": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-nentemujor-Janar-Shtator-2026-DKA.docx",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "712557afecc346d4967d2be3ad8b0e801b30b875bf5a1c55dac7884d7fdf4b5a",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-nentemujor-Janar-Shtator-2026-d1736543.docx": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-nentemujor-Janar-Shtator-2026.docx",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "fb6df674f7e27a6d4908dc6867a95cc32d59b64eddc5f63ccb749678673a1602",
   "wayback": ""
  },
  "rahovec.rks-gov.net/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026-a3b63849.docx": {
