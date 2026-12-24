@@ -485,3 +485,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Lidhje:** disa faqe të vjetra te masht.rks-gov.net tani çojnë te ballina e ministrisë; Roja t'i kontrollojë.
 - **Për t'u ndjekur:** Ligji për Arsimin e Lartë dhe Ligji për tekstet shkollore ishin parashikuar për 30.11.2026; miratim nuk gjetëm.
 - **Radha:** MSH (22; f. 48–49 të lexuara, provat në nisje), pastaj blloqet e tjera në grupe rreth 45. Mbeten 984 rreshta.
+- **Porta ra pas mesnate:** kontrolli i datave krahasonte me orën UTC të GitHub-it. Tani përdor orën e Kosovës; testi: `test_data_sipas_ores_se_kosoves`.

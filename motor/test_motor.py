@@ -298,6 +298,13 @@ def test_afatet_e_planit_sipas_titujve_te_ministrise():
     assert m["2.3.7"] == ("2021T4", "2023T4", 3) and m["2.3.6"][2] == 3, m  # shenjat e ZKM 2.3.7 i shkonin rreshtit sipër
 
 
+def test_data_sipas_ores_se_kosoves():
+    # 25.12.2026: porta në GitHub (UTC) ra pas mesnate, sepse e quante «të ardhme» datën e sotme të Kosovës.
+    from datetime import datetime, timezone
+    import kontrollo_te_dhenat as k
+    assert k.sot_kosove(datetime(2026, 12, 24, 23, 27, tzinfo=timezone.utc)) == "2026-12-25"
+    assert k.sot_kosove(datetime(2026, 12, 24, 22, 30, tzinfo=timezone.utc)) == "2026-12-24"
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

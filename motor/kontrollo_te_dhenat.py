@@ -18,6 +18,13 @@ R = Path(__file__).resolve().parent.parent
 FAQET = ["index.html", "arritjet.html", "bilanci.html", "privatesia.html", "mbeshtetja.html"]
 GABIME, PARALAJMERIME = [], []
 
+def sot_kosove(tani=None):
+    """Data sipas orës së Kosovës (jo UTC)."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    return (tani or datetime.now(timezone.utc)).astimezone(ZoneInfo("Europe/Belgrade")).date().isoformat()
+
+
 def gabim(m): GABIME.append(m)
 def kujdes(m): PARALAJMERIME.append(m)
 
@@ -117,7 +124,7 @@ def k7_workflow():
         except Exception as e: gabim(f"Workflow me YAML të prishur: {fp.name} — {str(e)[:150]}")
 
 def k8_datat():
-    sot = date.today().isoformat()
+    sot = sot_kosove()  # GitHub punon në UTC: pas mesnate në Kosovë atje është ende dje
     for fp in sorted((R / "data").rglob("*.json")):
         t = fp.read_text(encoding="utf-8", errors="ignore")
         for m in re.finditer(r'"(gjetur|verifikuar|perditesuar|data_kontrollit)"\s*:\s*"(\d{4}-\d{2}-\d{2})"', t):
