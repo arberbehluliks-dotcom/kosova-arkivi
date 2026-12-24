@@ -382,7 +382,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kontrolli i pavarur:** rishikues i veçantë gjeti gabime në 12 tekste (mes tyre një pohim i gabuar për PISA-n dhe faqe të gabuara të KE 2025) dhe 7 statuse të diskutueshme; u rregulluan para publikimit.
 - **Zbulim për metodën:** treguesit e PKZH-së janë në kolonën e djathtë të planit (`pdftotext -layout`), një për çdo grup x.y; pa ta vlerësimi nuk ka bazë.
 - **Në vazhdim, Shëndetësia (47 të pashqyrtuara):** 14 dokumente u futën për arkivim (raportet vjetore të MSH 2022–2024, SISh, SHSKUK, FSSH, ZKA). Baza e gatshme: KE 2025 f. kap. 28, KE 2026 f. 79–80, Riinvest prill 2026, Programi i projektligjeve 2026–2028 (ligjet e shëndetësisë ende projektligje).
-- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); MINT ✅ (59); MPB ✅ (60); mbeten MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
+- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); MINT ✅ (59); MPB ✅ (60); MBPZHR ✅ (61); mbeten MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
 
 ### 24.12.2026 (57) — Shëndetësia u shqyrtua e tëra; gabim i arkivit i rregulluar
 - **U bë:** 47 aktivitete të MSH-së te `data/realizimi.json` + `realizimi-matja.json` (tani të gjitha). Të reja: Vonuar 21, Pjesërisht 9, Realizuar 7, Në zbatim 4, Me mangësi 3, Pa të dhëna 2, Pretendim 1. Statuset e vjetra nuk u prekën.
@@ -418,3 +418,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **MPB 4.3.4:** shuma €1,313,000 u konfirmua në PDF (f. 47) dhe tani shfaqet.
 - **Pa u verifikuar:** planet dhe raportet e performancës së AME-së 2025/2026 (ame.rks-gov.net ridrejton), raportet vjetore të IKAP-it 2021–2023, raportet e ARC-së dhe ASHI-së. Buxhetet 2023–2025 nuk i kemi: rrugët e shpenzimit janë nxjerrë nga totalet 2021/2022/2026.
 - **Radha:** MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat. Për afatet përdor vetëm `motor/afatet_planit.py`.
+
+### 24.12.2026 (61) — Bujqësia (MBPZHR)
+- **U bë:** 20 aktivitete u vlerësuan: 7 Vonuar, 7 Pjesërisht, 4 Realizuar (1.1.1 strategjia dhe programi, 2.2.1 strategjia e pylltarisë, 2.3.2 ujitja, 3.1.7 mjalti), 2 Në zbatim (3.1.5 shpezët, 3.1.6 përpunimi). 1.1.2, 1.1.3 dhe 1.3.1 nuk u prekën. Dokumentet: grupi `realizimi-bujqesia`.
+- **Rishikuesi i pavarur** solli prova që drafti nuk i kishte: FADN 2024 te rishikimi i SKZH 2030 (1.1.32: Vonuar → Pjesërisht); ZKA 2022, f. 78, dy sisteme për inventarin e tokës që nuk përdoreshin (2.1.5, 4.1.2); strategjia e pylltarisë u miratua brenda afatit (Raporti i Gjelbër 2025, f. 76).
+- **Mospajtim me rishikuesin:** 1.3.2 (këshillimet) ai e propozoi «Realizuar»; mbeti «Pjesërisht», sepse treguesi kërkon fermerë të këshilluar DHE të trajnuar, shifrat i jep vetëm ministria dhe raportet 2023 e 2024 kanë shifra krejt të njëjta (6,535; 2,175; 4,891).
+- **Pa u gjetur:** Raporti i Gjelbër 2022 (HTTP 404 te mbpzhr-ks.net) dhe 2024; ndarja e 50 kontratave të Masës 7 (programi 2023) sipas fushave, që mund të ndryshojë 3.1.3–3.1.6; vendimi i plotë i Qeverisë për strategjinë 2022–2028; akreditimi i laboratorëve të IBK-së (dak.rks-gov.net nuk u hap). PPSE 2024 u arkivua pa tekst; studimi i SWG RRD nuk u shkarkua.
+- **Kujdes:** GIZ (korrik 2026) tregon vetëm përzgjedhjen e fituesve, jo kontratat. Kur të lidhen kontratat, rishiko 3.1.5 dhe 3.1.6.
+- **Radha:** MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.

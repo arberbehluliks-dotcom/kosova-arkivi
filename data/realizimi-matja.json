@@ -1518,6 +1518,165 @@
     "ReSPA 2025",
     "MPB 2025"
    ]
+  },
+  "MBPZHR 1.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "MBPZHR 2025 (Raporti i Gjelbër)",
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MBPZHR 1.1.32": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "Qeveria 2026 (rishikimi i SKZH)",
+    "KE 2026"
+   ]
+  },
+  "MBPZHR 1.3.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "MBPZHR 2024 (raporti i monitorimit)"
+   ]
+  },
+  "MBPZHR 1.3.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2025 (Raporti i Gjelbër)",
+    "MBPZHR 2024 (raporti i monitorimit)"
+   ]
+  },
+  "MBPZHR 2.1.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023",
+    "Buxheti 2026",
+    "ZKA 2022"
+   ]
+  },
+  "MBPZHR 2.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MBPZHR 2025 (Raporti i Gjelbër)",
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "KE 2026"
+   ]
+  },
+  "MBPZHR 2.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "Banka Botërore 2023"
+   ]
+  },
+  "MBPZHR 2.3.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "Banka Botërore 2023",
+    "IRIS 2026"
+   ]
+  },
+  "MBPZHR 3.1.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.1.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.1.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.1.4": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.1.5": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.1.6": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.1.7": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "GIZ 2026"
+   ]
+  },
+  "MBPZHR 3.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2025 (Raporti i Gjelbër)"
+   ]
+  },
+  "MBPZHR 3.2.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Raporti i Gjelbër)",
+    "MBPZHR 2025 (Raporti i Gjelbër)",
+    "MBPZHR 2024 (raporti i monitorimit)"
+   ]
+  },
+  "MBPZHR 4.1.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (Vreshtaria)",
+    "KE 2026"
+   ]
+  },
+  "MBPZHR 4.1.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023 (raporti i monitorimit)",
+    "MBPZHR 2024 (raporti i monitorimit)",
+    "ZKA 2022"
+   ]
+  },
+  "MBPZHR 4.1.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2025 (programi digjital)",
+    "ZKA 2021",
+    "Qeveria 2023",
+    "MBPZHR 2024 (raporti i monitorimit)"
+   ]
   }
  }
 }
