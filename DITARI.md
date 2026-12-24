@@ -474,3 +474,5 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Testi i raportit** (`motor/test_raporti.py`) tani e simulon vetë gjendjen «pa shqyrtuar», sepse asnjë ministri nuk ka më aktivitete të tilla.
 - **Kërkimet në ueb:** buxheti prej 100 u shpenzua.
 - **Radha:** faqja ka 536 nga rreth 1,550 aktivitetet e planit; mbeten rreth 1,000 për t'u nxjerrë nga PDF-ja, pastaj për vlerësim.
+- **Alarm i rremë, i rregulluar:** kur një commit i ri e ndërpret «Portën e cilësisë», roboti hapte issue «nuk kaloi» (issue 16). Tani kontrolli i ndërprerë nuk quhet dështim (`porta.yml`).
+- **Hapësira e arkivit:** ishte 1,911 nga 2,000 MB, pra dokumentet e reja së shpejti nuk do të ruheshin. Kufiri u ngrit në 3,000 MB (GitHub këshillon nën 5 GB; depoja tani është rreth 1.8 GB). Zgjidhje afatgjatë: ruajtje e jashtme, kur pronari të ketë buxhet.

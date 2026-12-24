@@ -32,7 +32,7 @@ jobs:
           set -o pipefail
           python3 motor/kontrollo_gjithcka.py 2>&1 | tee /tmp/porta.txt
       - name: Njoftimi
-        if: always() && github.event_name != 'pull_request'
+        if: ${{ !cancelled() && steps.k.outcome != 'cancelled' && github.event_name != 'pull_request' }}  # kontrolli i ndërprerë nga një commit më i ri nuk është dështim (24.12.2026)
         env:
           GH_TOKEN: ${{ github.token }}
           GJENDJA: ${{ steps.k.outcome }}
