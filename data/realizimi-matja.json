@@ -1338,6 +1338,186 @@
     "KE 2026",
     "KE 2025"
    ]
+  },
+  "MPB 1.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2022",
+    "MPB 2026",
+    "MPB 2025"
+   ]
+  },
+  "MPB 1.1.10": {
+   "lloji": "terren",
+   "burimet": [
+    "AKF 2024",
+    "AKF 2025"
+   ]
+  },
+  "MPB 1.1.11": {
+   "lloji": "terren",
+   "burimet": [
+    "AKF 2024",
+    "AKF 2025"
+   ]
+  },
+  "MPB 1.1.12": {
+   "lloji": "letër",
+   "burimet": [
+    "AKF 2024",
+    "AKF 2025"
+   ]
+  },
+  "MPB 1.12.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2022",
+    "MPB 2024"
+   ]
+  },
+  "MPB 2.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2022",
+    "ZKA 2025"
+   ]
+  },
+  "MPB 2.3.4": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2023",
+    "Banka Botërore 2025"
+   ]
+  },
+  "MPB 2.3.5": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2025",
+    "ZKA 2026"
+   ]
+  },
+  "MPB 2.3.7": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2023"
+   ]
+  },
+  "MPB 2.3.8": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2023",
+    "ZKA 2025"
+   ]
+  },
+  "MPB 2.4.1": {
+   "lloji": "letër",
+   "burimet": [
+    "ZKA 2023",
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MPB 2.4.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2022",
+    "Buxheti 2026",
+    "MPB 2023"
+   ]
+  },
+  "MPB 2.4.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2022",
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MPB 2.4.5": {
+   "lloji": "terren",
+   "burimet": [
+    "AKK 2025",
+    "MPB 2025"
+   ]
+  },
+  "MPB 2.4.6": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2022",
+    "Buxheti 2026",
+    "MPB 2023"
+   ]
+  },
+  "MPB 2.4.7": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2026"
+   ]
+  },
+  "MPB 2.4.9": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MPB 3.1.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2025",
+    "MPB 2025 (burimet njerëzore)",
+    "KE 2026"
+   ]
+  },
+  "MPB 3.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MPB 3.9.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2026",
+    "ZKA 2025",
+    "ZKA 2023",
+    "Banka Botërore 2025"
+   ]
+  },
+  "MPB 4.3.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2022",
+    "Buxheti 2026",
+    "KE 2026"
+   ]
+  },
+  "MPB 4.3.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MPB 4.3.6": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MPB 4.5.1": {
+   "lloji": "letër",
+   "burimet": [
+    "ReSPA 2025",
+    "MPB 2025"
+   ]
   }
  }
 }

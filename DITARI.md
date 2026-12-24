@@ -28,7 +28,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 3. **Seritë e rishikuara të BPV-së (ASK, 18.12.2026)** — [22.12: PBB dhe rritja u përditësuan; mbeten PBB/frymë dhe përqindjet ndaj PBB-së, kur t'i botojnë ASK/BQK/IMF] — përditëso PBB, PBB/frymë, rritjen, borxhin/PBB, remitencat/PBB, deficitin/PBB dhe çdo përqindje ndaj PBB-së.
 4. **Anketa e Fuqisë Punëtore TM3-2026 (ASK, 23.12.2026)** — përditëso punësimin, papunësinë, pjesëmarrjen.
 5. [x] **Testi në telefon (400 px), shpejtësia, PWA** — 14.12: 5 faqet pa tejkalim horizontal, pa butona më të vegjël se 24 px, ngarkim ~2.5–3 s lokalisht, pa gabime JS; manifesti dhe sw.js (v136) në rregull. Mbetet testi në një telefon të vërtetë (pronari). Shënim i vogël: ikonat kanë `purpose: "any maskable"` bashkë; më mirë dy ikona të ndara.
-6. **PKZH: 7 shuma të fshehura** (MAPL 1.2.1, MMPHI 2.2.1, MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1, ZKM 3.3.3, MPJD 2.4.1) — lexim manual i PDF-së.
+6. **PKZH: 6 shuma të fshehura** (MAPL 1.2.1, MMPHI 2.2.1, MASHTI 1.11.4, MAPL 3.2.1, ZKM 3.3.3, MPJD 2.4.1) — lexim manual i PDF-së.
 7. **Shifrat nga OCR** (Kaçanik, Viti, Vushtrri, Skenderaj) — krahasim me PDF-në origjinale, pastaj publikim (`data/ocr-pa-verifikuar.md`).
 8. **Komunat pa raport vjetor** dhe investimet kapitale 2025 në Word/docx — shih `data/punet-e-hapura.md`.
 9. **PKZH, dallimet në numërim** te objektivat 6, 8 dhe 11 — kontrollo faqet e PDF-së.
@@ -382,7 +382,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kontrolli i pavarur:** rishikues i veçantë gjeti gabime në 12 tekste (mes tyre një pohim i gabuar për PISA-n dhe faqe të gabuara të KE 2025) dhe 7 statuse të diskutueshme; u rregulluan para publikimit.
 - **Zbulim për metodën:** treguesit e PKZH-së janë në kolonën e djathtë të planit (`pdftotext -layout`), një për çdo grup x.y; pa ta vlerësimi nuk ka bazë.
 - **Në vazhdim, Shëndetësia (47 të pashqyrtuara):** 14 dokumente u futën për arkivim (raportet vjetore të MSH 2022–2024, SISh, SHSKUK, FSSH, ZKA). Baza e gatshme: KE 2025 f. kap. 28, KE 2026 f. 79–80, Riinvest prill 2026, Programi i projektligjeve 2026–2028 (ligjet e shëndetësisë ende projektligje).
-- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); MINT ✅ (59); mbeten MPB 24, MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
+- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); MINT ✅ (59); MPB ✅ (60); mbeten MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
 
 ### 24.12.2026 (57) — Shëndetësia u shqyrtua e tëra; gabim i arkivit i rregulluar
 - **U bë:** 47 aktivitete të MSH-së te `data/realizimi.json` + `realizimi-matja.json` (tani të gjitha). Të reja: Vonuar 21, Pjesërisht 9, Realizuar 7, Në zbatim 4, Me mangësi 3, Pa të dhëna 2, Pretendim 1. Statuset e vjetra nuk u prekën.
@@ -409,3 +409,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Rishikuesi i pavarur** ndryshoi 3 statuse dhe 14 tekste (p.sh. vendet e punës në buxhet nuk janë njerëz të punësuar; raporti i turizmit 2025 mungonte në arkiv). Statusi i 1.6.4 u bë «Pjesërisht» pas leximit të atij raporti.
 - **Mësim:** mint.rks-gov.net ridrejton te minti.rks-gov.net; dokumentet e vjetra kërkohen te minti.rks-gov.net/wp-content/uploads/2026/05/ (të njëjtat emra UUID).
 - **Pa u verifikuar në origjinal:** faqja e AMK-së për laboratorin e parapaketimeve (nuk u hap; u lexua vetëm teksti nga kërkimi), raporti i përgjithshëm i inspektimeve 2025 (Google Drive, inspektorati.rks-gov.net/raportet-vjetore/), raportet vjetore të KIESA-s 2021–2023 dhe 2025, datat e katër studimeve të zinxhirit të vlerës.
+
+### 24.12.2026 (60) — Punët e Brendshme (MPB)
+- **U bë:** 24 aktivitete u vlerësuan: 8 Vonuar, 7 Pa të dhëna, 6 Pjesërisht, 3 Realizuar (Evofinder, akreditimi i forenzikës, adresa zyrtare). 3.15.1 dhe 3.6.1 nuk u prekën. 21 dokumente të reja në arkiv (grupi `realizimi-punet-e-brendshme`).
+- **Gabim i kapur para publikimit:** vegla e afateve përdorte kolonat e MINT-it; te MPB-ja jepte një tremujor më vonë (15 tekste me afat të gabuar). Tani `motor/afatet_planit.py` i merr titujt nga vetë ministria, me test. U rikontrolluan afatet në tekstet e publikuara të MASHTI-t, MSH-së, MAPL-së, MMPHI-së dhe MINT-it (rreth 65): të gjitha përputhen.
+- **Rishikuesi i pavarur** kërkoi ndryshim në 23 nga 24 tekste. Më të rëndësishmet: vlerësimi i strategjisë kundër krimit të organizuar ekziston (77%); 831,478 janë regjistrime për anëtarë të familjes, jo persona me deklarim; katër kontratat e sigurisë te ZKA 2023, f. 39.
+- **MPB 2.4.7 (radha)** mbeti «Pa të dhëna»: tenderi i shtatorit 2026 u pa vetëm te kopja në utender.eu; njoftimi zyrtar te e-prokurimi pret Chrome.
+- **MPB 4.3.4:** shuma €1,313,000 u konfirmua në PDF (f. 47) dhe tani shfaqet.
+- **Pa u verifikuar:** planet dhe raportet e performancës së AME-së 2025/2026 (ame.rks-gov.net ridrejton), raportet vjetore të IKAP-it 2021–2023, raportet e ARC-së dhe ASHI-së. Buxhetet 2023–2025 nuk i kemi: rrugët e shpenzimit janë nxjerrë nga totalet 2021/2022/2026.
+- **Radha:** MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat. Për afatet përdor vetëm `motor/afatet_planit.py`.

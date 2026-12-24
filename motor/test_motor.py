@@ -284,6 +284,16 @@ def test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte():
                 a, b = fj(x[1]), fj(y[1]); assert len(a & b) < .75 * max(1, min(len(a), len(b))), ("dyfish", x[0], y[0])
 
 
+def test_afatet_e_planit_sipas_titujve_te_ministrise():
+    """Gabim i 24.12.2026: kolona fikse e tremujorëve jepte te MPB-ja afate një tremujor më vonë se plani."""
+    import shutil, afatet_planit as a
+    if not shutil.which("pdftotext"): return
+    m = {k: (x, y) for _, k, x, y, _ in a.afatet(42, 42)}
+    assert m["2.3.3"] == ("2021T4", "2021T4") and m["2.4.1"][1] == "2022T2" and m["2.4.5"] == ("2022T1", "2022T4"), m
+    m = {k: (x, y) for _, k, x, y, _ in a.afatet(88, 88)}
+    assert m, "faqja 88 (MINT) pa afate"
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
