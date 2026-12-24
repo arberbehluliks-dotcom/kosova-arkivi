@@ -426,3 +426,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa u gjetur:** Raporti i Gjelbër 2022 (HTTP 404 te mbpzhr-ks.net) dhe 2024; ndarja e 50 kontratave të Masës 7 (programi 2023) sipas fushave, që mund të ndryshojë 3.1.3–3.1.6; vendimi i plotë i Qeverisë për strategjinë 2022–2028; akreditimi i laboratorëve të IBK-së (dak.rks-gov.net nuk u hap). PPSE 2024 u arkivua pa tekst; studimi i SWG RRD nuk u shkarkua.
 - **Kujdes:** GIZ (korrik 2026) tregon vetëm përzgjedhjen e fituesve, jo kontratat. Kur të lidhen kontratat, rishiko 3.1.5 dhe 3.1.6.
 - **Radha:** MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
+
+### 24.12.2026 (62) — Mjedisi dhe planifikimi hapësinor (MMPHI)
+- **U bë:** 14 aktivitetet e fundit u vlerësuan: 5 Pjesërisht (2.3.11 gjeoportali, 2.4.9 odat, 2.4.14 shtëpitë për të moshuar, 3.3.3 rrugët ajrore, 4.1.9 qendrat e parqeve), 4 Pa të dhëna (2.1.8, 2.1.9, 2.4.11, 4.1.3), 3 Vonuar (2.2.1 SPAK, 2.3.13 shpronësimet, 4.1.4 e-lejet), 2 Realizuar (2.3.10 aerofotografimi, 4.1.10 uebaplikacionet mjedisore). Statuset ekzistuese nuk u prekën. Dokumentet: grupi `realizimi-mjedisi-2`.
+- **Rishikuesi i pavarur** ndryshoi 2 statuse: 2.4.11 (studimi i shkurtit 2022 është treguesi i 2.4.10, pra numërohej dy herë) dhe 4.1.9. Solli edhe vendimin 03/23 të 18.12.2026 (Aneksi A, f. 7): kursime €100,000 te E-Lejet, €200,000 te baza e planifikimit, rreth €47 mijë te qendrat e parqeve (shifra 47,484 lexohet me mjegull). U kontrollua në imazhin e faqes.
+- **Mësim:** para çdo vlerësimi me buxhetin 2026 kontrollo edhe vendimin 03/23 (kursimet) — p.sh. aty janë edhe banimi social €550,000 dhe kadastri €245,000.
+- **Të lexuara vetëm në ueb (roboti merr HTTP 403 nga AMMK):** raporti i natyrës 2018–2021, plani i menaxhimit Bjeshkët e Nemuna 2024–2033, lajmi 807. Memorandumet e odave: OARK është PDF i skanuar, OIRK 2025/2026 nuk u hapën; shumat u panë vetëm te mediat, prandaj nuk u shkruan.
+- **Kërkuar e pa gjetur:** numri i të trajnuarve të IKMN-së dhe IHMK-së, studimi për 5 shtëpitë, raporti kombëtar i banimit, sistemi i gjurmimit të lejeve, gjendja e SESH-it dhe SPAK-ut pas mesit të 2023.
+- **Pret pronarin:** teksti i MMPHI 2.4.13 thotë se ligji për banim social «nuk është ende ligj», por Ligji 10/L-022 u botua në Gazetën Zyrtare nr. 8, 8.5.2026. Nuk u prek pa lejen e tij.
+- **Radha:** ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.

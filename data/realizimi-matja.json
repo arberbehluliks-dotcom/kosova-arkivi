@@ -1677,6 +1677,110 @@
     "Qeveria 2023",
     "MBPZHR 2024 (raporti i monitorimit)"
    ]
+  },
+  "MMPHI 2.1.8": {
+   "lloji": "letër",
+   "burimet": [
+    "AMMK 2022 (raporti i natyrës)",
+    "AMMK 2024"
+   ]
+  },
+  "MMPHI 2.1.9": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "Qeveria 2026 (vlerësimi i ligjit)"
+   ]
+  },
+  "MMPHI 2.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "Qeveria, plani 2025–2027",
+    "Buxheti 2026",
+    "Qeveria, vendimi 03/23 (dhjetor 2026)"
+   ]
+  },
+  "MMPHI 2.3.10": {
+   "lloji": "terren",
+   "burimet": [
+    "AKK 2025"
+   ]
+  },
+  "MMPHI 2.3.11": {
+   "lloji": "terren",
+   "burimet": [
+    "AKK 2025",
+    "KE 2026"
+   ]
+  },
+  "MMPHI 2.3.13": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2021",
+    "ZKA 2022",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MMPHI 2.4.9": {
+   "lloji": "letër",
+   "burimet": [
+    "Ligji 08/L-012",
+    "OIRK 2026",
+    "OARK 2026"
+   ]
+  },
+  "MMPHI 2.4.11": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (strategjia për komunitetet)",
+    "OSBE 2024"
+   ]
+  },
+  "MMPHI 2.4.14": {
+   "lloji": "terren",
+   "burimet": [
+    "Prizreni 2026",
+    "Buxheti 2026"
+   ]
+  },
+  "MMPHI 3.3.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "KE 2026",
+    "NATO 2024"
+   ]
+  },
+  "MMPHI 4.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "MAPL (studimi i vetëqeverisjes)",
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MMPHI 4.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Buxheti 2026",
+    "Qeveria, plani 2025–2027",
+    "Qeveria, vendimi 03/23 (dhjetor 2026)"
+   ]
+  },
+  "MMPHI 4.1.9": {
+   "lloji": "letër",
+   "burimet": [
+    "AMMK 2024 (plani i parkut)",
+    "Buxheti 2026",
+    "Qeveria, vendimi 03/23 (dhjetor 2026)"
+   ]
+  },
+  "MMPHI 4.1.10": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "AMMK 2025 (raporti i mbeturinave)"
+   ]
   }
  }
 }
