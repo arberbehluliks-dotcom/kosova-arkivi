@@ -513,6 +513,12 @@
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261221110550/https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
  },
+ "erc.undp.org/22550-a17711e0.pdf": {
+  "burimi": "https://erc.undp.org/evaluation/documents/download/22550",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "d8654f1b314a1dbe8fa9931c4af799cb93b578b06ceebe81e50b0ea75b4e774d",
+  "wayback": ""
+ },
  "extranet.who.int/IAR-COVID-19-Kosovo-5-8-Oct-2021-2e8ac16e.pdf": {
   "burimi": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf",
   "sha256": "fce74babca144d68cf9093afa2d54f289e7a01fc206289ac2cc62f5af1166ca5",
@@ -1215,7 +1221,7 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026.xlsx",
   "pret_hapesire": "2026-12-24",
   "sha256": "c896cec61568eeea7608d816281f15c68bbcbf1973a29e93728df90269081ea9",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224182824/https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026.xlsx"
  },
  "haniielezit.rks-gov.net/07.-Raporti-i-punes-dhe-aktiviteteve-korrik-2026-a670026c.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/09/07.-Raporti-i-punes-dhe-aktiviteteve-korrik-2026.pdf",
@@ -2088,10 +2094,28 @@
   "sha256": "bb67e190dae4a67574251b47b97ef20c0397b2b59475982f232ac78883b6e281",
   "wayback": "https://web.archive.org/web/20261224093630/https://kryeministri.rks-gov.net/wp-content/uploads/2024/10/Koncept-Dokumenti-per-Fushen-e-Metrologjise.pdf"
  },
+ "kryeministri.rks-gov.net/Koncept-Dokumenti-per-Rinine-44a9a8b2.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/12/Koncept-Dokumenti-per-Rinine.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ae876b795cd3995916708750dd0f799aa1514bd54843c851aff61689e0c7ba6b",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Koncept-Dokumenti-per-Sport-33eea0a1.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/12/Koncept-Dokumenti-per-Sport.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2a9360f1a85943590829da09c9b23b1b35c5ef37fe323b66800ec0cc7cffb334",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Kosovo-2024-Report-9781a1d9.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/12/Kosovo-2024-Report.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "b943dc5fb1572dd6612288c507df0302219d46071efe0baab77eb61f104dc5d7",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/MKRS-Koncept-Dokumenti-per-Art-dhe-Kulture-07e3adb4.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/08/MKRS-Koncept-Dokumenti-per-Art-dhe-Kulture.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "74707f695bf88e063ad665658adf621aad882dcf0ac7e139f48e971788a14efe",
   "wayback": ""
  },
  "kryeministri.rks-gov.net/Matrica-1.-Formati-i-Raportimit-mbi-zbatimin-e-Programit-per-Mbrojtjen-0e60b2a4.pdf": {
@@ -2158,6 +2182,12 @@
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224081759/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Pojektligji-per-Arsimin-dhe-Aftesimin-Profesional-.pdf"
  },
+ "kryeministri.rks-gov.net/Programi-Legjislativ-per-Vitin-2023-1.2.2023-16f5fb89.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/02/Programi-Legjislativ-per-Vitin-2023-1.2.2023.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "3c993084459609308f13c85289a8c10236980587ab5a1ddcd0b073993e983551",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Programi-Legjislativ-per-vitin-2024-15-korrik-7a34435d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Programi-Legjislativ-per-vitin-2024-15-korrik.pdf",
   "pret_hapesire": "2026-12-24",
@@ -2210,6 +2240,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Projektligji-per-Energjine-654efee1.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261224083748/https://kryeministri.rks-gov.net/wp-content/uploads/2026/04/Projektligji-per-Energjine.pdf"
+ },
+ "kryeministri.rks-gov.net/Projektligji-per-Ispektoratin-Qendror-te-Trashegimise-Kulturore-c113dc06.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/Projektligji-per-Ispektoratin-Qendror-te-Trashegimise-Kulturore.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "d8adcb52e28afc8cb297b0a4284ce495c21bce7d4ee8a167095198534c6bd89d",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Ve-1dbd7a85.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2021/12/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Vete-7.pdf",
@@ -2521,6 +2557,12 @@
   "verifikuar": "2026-12-17",
   "wayback": "https://web.archive.org/web/20261224090227/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
+ "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-223-te-Qeverise-1-d64b4b2f.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/10/Vendimet-e-mbledhjes-se-223-te-Qeverise-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "accc45a7d9b4cc963ededdea44b8365bca959832a597b8aca6fe800e69a93d78",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-23-te-te-Qeverise-se-Republikes-se-Kosoves-f7727b4f.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-23-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "pret_hapesire": "2026-12-24",
@@ -2819,6 +2861,12 @@
   "pret_hapesire": "2026-12-24",
   "sha256": "2e96db58ff56c1638a21a4e01db93dc8cd56c44099b57b26a9bd6a58c8d6d5f4",
   "wayback": "https://web.archive.org/web/20261224101338/https://mamushe.rks-gov.net/wp-content/uploads/2026/11/SSRM-calisma-Raporu-2022.pdf"
+ },
+ "manifesta14.org/Manifesta-14-Public-Survey-89dbdb1d.pdf": {
+  "burimi": "https://manifesta14.org/wp-content/uploads/2023/06/Manifesta-14-Public-Survey.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "b8db3b0ba85eddfeac8ae716cc9277f8aef492c51a02d306f1373cee657b7f32",
+  "wayback": ""
  },
  "mapl.rks-gov.net/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period--cd7cdba2.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/03/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf",
