@@ -23,7 +23,7 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf",
   "verifikuar": "2026-12-17",
   "wayback": "",
-  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+  "wayback_gabim": 520
  },
  "ammk-rks.net/Raport-per-gjendjen-e-ajrit-2025-45c11603.pdf": {
   "burimi": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
@@ -644,6 +644,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/ferizaj.rks-gov.net/Raporti-i-punAs-2025-FINAL-2-e74b0c66.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261221110953/https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-punAs-2025-FINAL-2.pdf"
+ },
+ "forumiekonomikigrave.com/6abf7279eb5de852786163-dacf1117.pdf": {
+  "burimi": "https://forumiekonomikigrave.com/storage/app/uploads/public/6ab/f72/79e/6abf7279eb5de852786163.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ce667f68fb9ca92eff6d5d00e1d015cd20d42a1b26c6d520ab1687dc0a54485a",
+  "wayback": ""
  },
  "fssh.rks-gov.net/4769ae05-0b1d-45cd-b1af-ff45243e4b58-ba797c4b.pdf": {
   "burimi": "https://fssh.rks-gov.net/wp-content/uploads/2025/07/4769ae05-0b1d-45cd-b1af-ff45243e4b58.pdf",
@@ -2136,6 +2142,18 @@
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224084159/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Raporti-per-Vleresimin-Ex-Post-te-Ligjit-Nr.-08.-L-177-per-Institutin-e-Krimeve-te-Kryera-Gjate-Luftes-ne-Kosove.pdf"
  },
+ "kryeministri.rks-gov.net/Raporti-vjetor-Strategjia-per-avancimin-e-te-drejtave-te-komuniteteve--96ede195.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/Raporti-vjetor-Strategjia-per-avancimin-e-te-drejtave-te-komuniteteve-rom-dhe-ashkali.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "732f815fdbc4d9141065ebcbf931a2acecc0eb52e43fb1fdf23fbf78a6a36253",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Report-on-the-implementation-of-the-Strategy-for-the-advancement-of-th-a043c30e.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/08/Report-on-the-implementation-of-the-Strategy-for-the-advancement-of-the-rights-of-roma-and-ashkali-communities.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7d3d82308291fff7eed093f2e40247ca3c626b10c124205789414afc4da4e47b",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/STRATEGJIA-2022-2028-FINAL-ENG-Web-Noprint-final-PDF-251bbe2e.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/01/STRATEGJIA-2022-2028-FINAL-ENG-Web-Noprint-final-PDF.pdf",
   "pret_hapesire": "2026-12-24",
@@ -3016,6 +3034,24 @@
   "sha256": "88abbda76c45cac2791fbcf35174669f1b71a1a7d16d4bc54130400d9cf22b5c",
   "wayback": "https://web.archive.org/web/20240802023001/https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2024_8aaaa230-750b-444e-9e9d-8434da2a3893.pdf"
  },
+ "mmphi.rks-gov.net/2026_aa59c42e-652d-4741-b0f9-7fd2a43d752d-e76de945.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_aa59c42e-652d-4741-b0f9-7fd2a43d752d.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "dc245e04a9fcba6f4ba8aa911b20740485f632f5e8f0d1f2829b92ab979381a8",
+  "wayback": ""
+ },
+ "mmphi.rks-gov.net/2026_e7ad8728-cbad-4f15-9411-62dbbc2bb616-52af8114.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/AnnouncementFiles/2026_e7ad8728-cbad-4f15-9411-62dbbc2bb616.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7dee39cc9bf0727c93e9b60ecc8807936efc362ea1bcf7b13193e998cfe5b9f5",
+  "wayback": ""
+ },
+ "mmphi.rks-gov.net/Plani-Hap-sinor-PK-Bjeshk-t-e-Nemuna-0d37fc31.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/mmphifolder/OtherDocuments/Plani%20Hap%C3%ABsinor%20PK%20Bjeshk%C3%ABt%20e%20Nemuna.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ed50998e5986812ae8db9702c39f27c3daec69d2a639ae508f7a8f768a9fc3f0",
+  "wayback": ""
+ },
  "mpb.rks-gov.net/Plani-i-veprimit-te-Strategjise-per-Migrim-36a55e66.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/3851/Plani%20i%20veprimit%20te%20Strategjise%20per%20Migrim.pdf",
   "pret_hapesire": "2026-12-24",
@@ -3260,6 +3296,12 @@
   "verifikuar": "2026-12-19",
   "wayback": "https://web.archive.org/web/20261224125510/https://novoberde.rks-gov.net/wp-content/uploads/2025/07/tro.-april-jun-alb.pdf"
  },
+ "oark-ks.org/LIGJI_NR._08_L-012____PER_ODAT_E_ARKITEKTEVE_DHE_INXHINIEREVE_NE_FUSHE-ef5ab73f.pdf": {
+  "burimi": "https://oark-ks.org/wp-content/uploads/2026/03/LIGJI_NR._08_L-012____PER_ODAT_E_ARKITEKTEVE_DHE_INXHINIEREVE_NE_FUSHEN_E_NDERTIMIT.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "07a07d8aa457da5271e81a0d6de073dfa3a56f6defd39b547726e409924ff848",
+  "wayback": ""
+ },
  "obiliq.rks-gov.net/3.-Raporti-financiar-i-shpenzimeve-per-janar-Shtator-2026-b50b926e.pdf": {
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/10/3.-Raporti-financiar-i-shpenzimeve-per-janar-Shtator-2026.pdf",
   "pret_hapesire": "2026-12-24",
@@ -3347,6 +3389,18 @@
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-shpenzimeve-Janar-Qershor-2026-PDF.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "91a4c44bfa4da48480a8863df11cfca44ddb4cafc63e033d19ba968a8481eda5",
+  "wayback": ""
+ },
+ "oik-rks.org/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM--1ac0c9a0.pdf": {
+  "burimi": "https://oik-rks.org/wp-content/uploads/2025/06/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM-2024_compressed.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "db1ce9e483dcad05ef5a29511f1d0d8b501276454e1d4b89cbb07dd6281a4859",
+  "wayback": ""
+ },
+ "omik.osce.org/568465_0-fd1812b3.pdf": {
+  "burimi": "https://omik.osce.org/sites/default/files/f/documents/1/8/568465_0.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "29112c87e78409d03c1d3c8f2f9bde84f77bc17ffab592ad6e70d436470fb5f4",
   "wayback": ""
  },
  "omik.osce.org/Info_Sheet_CCs_2025_ENG_clean-57b183e5.pdf": {
@@ -4606,6 +4660,12 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "unhabitat-kosovo.org/ASSESSMENT-OF-THE-GIS-SITUATION-29e211ea.pdf": {
+  "burimi": "https://unhabitat-kosovo.org/wp-content/uploads/2020/05/ASSESSMENT-OF-THE-GIS-SITUATION.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c86771e7a49c984f800cad0d40f3696b750ada39bbe4322fac5441ed75dfde94",
+  "wayback": ""
+ },
  "viti.rks-gov.net/54.dt_.-26.10.2026-Vendim-per-dhenien-e-pelqimit-institucional-dhe-mbe-0fb1cfc2.pdf": {
   "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/12/54.dt_.-26.10.2026-Vendim-per-dhenien-e-pelqimit-institucional-dhe-mbeshtetjen-komunale-per-zhvillimin-e-projektei-investues-ne-fushen-e-teknologjis.pdf",
   "pret_hapesire": "2026-12-24",
@@ -5071,6 +5131,12 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "zka-rks.org/2025_7174168f-b1b6-4972-a4aa-816d1d094cea-5d00a542.pdf": {
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2025_7174168f-b1b6-4972-a4aa-816d1d094cea.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "3c6ee7171bebc0856424c518ab526aa4370e0049fb96b87aa8f2f4a6c27c50bf",
+  "wayback": ""
+ },
  "zka-rks.org/2025_87b8f245-0d1a-4966-bb0c-535ba481e957-aa987066.pdf": {
   "burimi": "https://zka-rks.org/cms/ReportFiles/2025_87b8f245-0d1a-4966-bb0c-535ba481e957.pdf",
   "sha256": "9cfed6f62b3eabbe498d08ca0f623a796ce5614d0b76d0259d7a22ea8e5cd70e",
@@ -5171,6 +5237,12 @@
   "burimi": "https://zka-rks.org/cms/uploads/2023/08/Raporti-Vjetor-i-Auditimit-2022-shqip.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "1eb4ea545639125a695246134e703748ba829cdacbc570407681cecb1088e4df",
+  "wayback": ""
+ },
+ "zka-rks.org/RaportiAuditimit_MMPHI_2021_Shqip-291873ad.pdf": {
+  "burimi": "https://zka-rks.org/cms/uploads/2022/06/RaportiAuditimit_MMPHI_2021_Shqip.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "0b4e405aa17ca59a28b7f7ce417c15142cda63b404cf9909bb306cbb1c89531a",
   "wayback": ""
  },
  "zka-rks.org/Raporti_Audititmit_ASHI-shqip-4dd15bdc.pdf": {
