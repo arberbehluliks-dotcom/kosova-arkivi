@@ -12,7 +12,9 @@
     "https://decan.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-financiar-TM1-Prill-2026-2.docx": "Raporti Financiar – Janar – Mars /2026",
     "https://decan.rks-gov.net/wp-content/uploads/2026/02/Raporti-i-Shpenzimeve-per-periudhen-Janar-Dhjetor-2025.pdf": "Raporti i Shpenzimeve / Janar – Dhjetor / 2025"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-dragash": {
    "emri": "Komuna e Dragash",
@@ -28,7 +30,9 @@
     "https://dragash.rks-gov.net/wp-content/uploads/2026/01/Raporti-shpenzimeveTetor-Dhjetor-TM4-2025.docx": "Raporti-ShpenzimeveTetor-Dhjetor-TM4-2025",
     "https://dragash.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-realizimit-te-buxhetit-janar-qershor-2025.docx": "Raporti i Shpenzimeve Janar-Shtator 2025"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-drenas": {
    "emri": "Komuna e Drenas",
@@ -73,7 +77,7 @@
   },
   "k-gjakove": {
    "emri": "Komuna e Gjakovë",
-   "postime": 1,
+   "postime": 3,
    "dokumente": {
     "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Shtator-2026.xlsx": "Raportet mujore",
     "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Gusht-2026.xlsx": "Raportet mujore",
@@ -83,15 +87,15 @@
     "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Prill-2026.xlsx": "Raportet mujore",
     "https://gjakova.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Shpenzimeve-dhe-te-Hyrave-Mars-2026.xlsx": "Raportet mujore",
     "https://gjakova.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Shpenzimeve-dhe-te-Hyrave-Shkurt-2026.xlsx": "Raportet mujore",
-    "https://gjakova.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Shpenzimeve-dhe-te-Hyrave-Janar-2026.xlsx": "Raportet mujore"
+    "https://gjakova.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Shpenzimeve-dhe-te-Hyrave-Janar-2026.xlsx": "Raportet mujore",
+    "https://gjakova.rks-gov.net/wp-content/uploads/2026/12/Mbledhja-11-Pika-3-Raporti-i-Kryetarit-mbi-gjendjen-ekonomiko-financiare-dhe-Zbatimi-i-Planeve-Investuese-ne-Komunen-e-Gjakoves-per-vitin-2026.pdf": "Mbledhja 11 – Pika 3 – Raporti i Kryetarit mbi gjendjen ekonomiko-financiare dhe Zbatimi i Planeve Investuese në Komunën e Gjakovës për vitin 2026.",
+    "https://gjakova.rks-gov.net/wp-content/uploads/2026/07/F18-Formular-i-raportit-financiar-te-projektit-ZKKK-2026.xls": "F18-Formular-i-raportit-financiar-te-projektit-ZKKK 2026"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-gjilan": {
    "emri": "Komuna e Gjilan",
-   "postime": 2,
+   "postime": 3,
    "dokumente": {
     "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026.xlsx": "Raportet Mujore",
     "https://gjilan.rks-gov.net/wp-content/uploads/2026/11/Raporti-mujor-per-pranime-dhe-shpenzime-tetor-2026.xlsx": "Raportet Mujore",
@@ -105,11 +109,10 @@
     "https://gjilan.rks-gov.net/wp-content/uploads/2026/03/Raporti-mujor-per-pranime-dhe-shpenzime-shkurt-2026.xlsx": "Raportet Mujore",
     "https://gjilan.rks-gov.net/wp-content/uploads/2026/02/Raporti-mujor-per-pranime-dhe-shpenzime-Janar-2026.xlsx": "Raportet Mujore",
     "https://gjilan.rks-gov.net/wp-content/uploads/2026/02/Raporti-mujor-per-pranime-dhe-shpenzime-dhjetor-2025.xlsx": "Raportet Mujore",
-    "https://gjilan.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar-janar-shtator-2026-2.doc": "Raporti financiar janar-shtator 2026"
+    "https://gjilan.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar-janar-shtator-2026-2.doc": "Raporti financiar janar-shtator 2026",
+    "https://gjilan.rks-gov.net/wp-content/uploads/2026/11/DZHE-Raporti-punes-janar-shtator-2026.pdf": "DZHE – Raporti punës janar – shtator 2026"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-gracanice": {
    "emri": "Komuna e Graçanicë",
@@ -187,22 +190,16 @@
     "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Qershor-2025.pdf": "Raporti financiar TM 2 Janar – Qershor",
     "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Mars-2025-final.pdf": "Raporti financiar TM 1 Janar – Mars"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-kacanik": {
    "emri": "Komuna e Kaçanik",
-   "postime": 8,
-   "dokumente": {
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/11/Raporti-financiar.pdf": "Raporti nëntëmujor financiar 2026, për periudhën 01.01.2026- 30.09.2026",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/10/27763-26-KK-Dorezimi-i-Raportit-Nentemujor-Financiar-per-periudhen-01.01.2026-–-30.09.2026.pdf": "RAPORTI NËNTËMUJOR FINANCIAR2026",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.excel_.xlsx": "RAPORTI GJASHTËMUJOR FINANCIAR – 2026 Për periudhën 01 Janar 2026 – 30 Qershor 2026 (Excel)",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/TM2-2026-Raport-financiar.word_.docx": "RAPORTI GJASHTËMUJOR FINANCIAR – 2026 Për periudhën 01 Janar 2026 – 30 Qershor 2026 (Word)",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/07/17874-26-KK-Dorezimi-i-Raportit-Gjashtemujor-Financiar-per-periudhen-01.01.2026-30.06.2026.pdf": "17874-26-KK- Dorëzimi i Raportit Gjashtëmujor Financiar për periudhën 01.01.2026 – 30.06.2026 (pdf)",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/2026-TM1.xlsx": "RAPORTI TREMUJOR FINANCIAR TM1 2026 Janar-Mars 2026 – excel",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/TM1-2026.docx": "RAPORTI TREMUJOR FINANCIAR TM1 2026 Janar-Mars 2026 – word",
-    "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/8999-26-KK-Dorezimi-i-Raportit-Tremujor-Financiar-per-periudhen-01.01.2026-–-31.03.2026.pdf": "RAPORTI TREMUJOR FINANCIAR TM1 2026 Janar-Mars 2026"
-   },
+   "postime": 0,
+   "dokumente": {},
    "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne",
     "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
    ]
   },
@@ -229,7 +226,9 @@
     "https://kline.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-janar-mars-2026-TABELAT-NE-EXCEL.xlsx": "RAPORT I MENAXHIMIT FINANCIAR I KOMUNËS SË KLINËS PËR PERIUDHËN JANAR-MARS 2026-EXCEL",
     "https://kline.rks-gov.net/wp-content/uploads/2026/04/Raport-financiar-janar-mars-2026.docx": "RAPORT I MENAXHIMIT FINANCIAR I KOMUNËS SË KLINËS PËR PERIUDHËN JANAR-MARS 2026-WORD"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-kllokot": {
    "emri": "Komuna e Kllokot",
@@ -241,9 +240,7 @@
    "emri": "Komuna e Leposaviq",
    "postime": 0,
    "dokumente": {},
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-lipjan": {
    "emri": "Komuna e Lipjan",
@@ -290,9 +287,7 @@
     "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiar-Janar-dhjetor-2025.pdf": "Raporti Financiare Janar-Dhjetor 2025",
     "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiare-Janar-Dhjetor-2025-14.01.2025.docx": "Raporti Financiare Janar-Dhjetor 2025 14.01.2025"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-novoberde": {
    "emri": "Komuna e Novobërdë",
@@ -415,9 +410,7 @@
     "https://prizren.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-Shpenzimeve-sipas-Kategorive-Tetor-2026.pdf": "Raporti i Shpenzimeve sipas Kategorive – Tetor – 2026",
     "https://prizren.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-Shpenzimeve-sipas-Drejtorive-Janar-Tetor-2026.pdf": "Raporti i Shpenzimeve sipas Drejtorive – Janar – Tetor – 2026"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-ranillug": {
    "emri": "Komuna e Ranillug",
@@ -428,27 +421,34 @@
     "https://ranillug.rks-gov.net/wp-content/uploads/2026/05/Vendim-per-raportin-financiar-per-periudhen-janar-mars-te-vitit-2026.pdf": "Vendim për raportin financiar për periudhën janar – mars të vitit 2026",
     "https://ranillug.rks-gov.net/wp-content/uploads/2026/02/Vendim-per-raportin-financiar-per-periudhen-janar-dhjetor-2025.pdf": "Vendim për raportin financiar për periudhën janar – dhjetor 2025."
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-rahovec": {
    "emri": "Komuna e Rahovec",
-   "postime": 0,
-   "dokumente": {},
-   "gabime": [
-    "HTTPSConnectionPool(host='rahovec.rks-gov.net', port=443): Read timed out. (read timeout=40)",
-    "HTTPSConnectionPool(host='rahovec.rks-gov.net', port=443): Read timed out. (read timeout=40)",
-    "HTTPSConnectionPool(host='rahovec.rks-gov.net', port=443): Read timed out. (read timeout=40)"
-   ]
+   "postime": 27,
+   "dokumente": {
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-obligimeve-financiare-deri-me-date-30.11.2026.pdf": "Raporti i obligimeve financiare deri me date 30.11.2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-obligimeve-Financiare-deri-me-date-30.11.2026.xlsx": "Raporti i obligimeve Financiare deri me date 30.11.2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-obligimeve-Financiare-deri-me-date-31.10.2026.xlsx": "Raporti i obligimeve Financiare deri me date 31.10.2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-obligimeve-financiare-deri-me-date-31.10.2026.pdf": "Raporti i obligimeve financiare deri me date 31.10.2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026.pdf": "Raporti financiar Janar-Shtator 2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026.docx": "Raporti financiar Janar-Shtator 2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026-PDF.pdf": "Raporti financiar Janar-Shtator 2026 PDF",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026-PDF-SCAN.pdf": "Raporti financiar Janar-Shtator 2026 SCAN",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/09/Raporti-i-obligimeve-financiare-deri-me-date-31.08.2026.pdf": "Raporti i obligimeve financiare deri me date 31.08.2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Nentor-2026.xlsx": "Raporti-i-shpenzimeve-dhe-të-hyrave-per-Muajin-Nentor-2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-Nentor-2026.xlsx": "Raporti i shpenzimeve Nentor 2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-Nentor-2026-PDF.pdf": "Raporti i shpenzimeve Nentor 2026 PDF",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-shpenzimeve-dhe-te-hyrave-per-Muajin-Tetor-2026.xlsx": "Raporti-i-shpenzimeve-dhe-të-hyrave-per-Muajin-Tetor-2026",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/11/Raporti-i-shpenzimeve-Tetor-2026.xlsx": "Raporti i shpenzimeve Tetor 2026"
+   },
+   "gabime": []
   },
   "k-shterpce": {
    "emri": "Komuna e Shtërpcë",
    "postime": 0,
    "dokumente": {},
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-shtime": {
    "emri": "Komuna e Shtime",
@@ -473,9 +473,7 @@
     "https://skenderaj.rks-gov.net/wp-content/uploads/2026/08/Raporti-6-mujor-financiar.pdf": "Raporti Financiar Janar-Qershor 2026 (PDF)",
     "https://skenderaj.rks-gov.net/wp-content/uploads/2026/06/Raporti-Janar-Mars-2026.docx": "Raporti Financiar Janar-Mars 2026 (word)"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-suhareke": {
    "emri": "Komuna e Suharekë",
@@ -484,7 +482,9 @@
     "https://suhareke.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-I-ADMINISTRIMIT-TE-BUXHETIT-JANAR-SHTATOR-2026-SUHAREKE.docx": "RAPORTI FINANCIAR I ADMINISTRIMIT TE BUXHETIT JANAR-SHTATOR 2026-SUHAREKE",
     "https://suhareke.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026-SUJAREKE.pdf": "RAPORTI FINANCIAR JANAR-SHTATOR 2026-SUHAREKE"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-viti": {
    "emri": "Komuna e Viti",

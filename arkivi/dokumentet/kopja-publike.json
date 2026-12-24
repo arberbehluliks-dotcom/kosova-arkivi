@@ -39,6 +39,12 @@
   "verifikuar": "2026-12-17",
   "wayback": "https://web.archive.org/web/20261217210628/https://arberbehluliks-dotcom.github.io/kosova-arkivi/arkivi/dokumentet/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf"
  },
+ "arsimi.gov.al/Materialet-e-Seminarit-XVII-mbarekombetar-me-mesuesit-e-gjuhes-shqipe--1f0c51dc.pdf": {
+  "burimi": "https://arsimi.gov.al/wp-content/uploads/2025/06/Materialet-e-Seminarit-XVII-mbarekombetar-me-mesuesit-e-gjuhes-shqipe-dhe-te-kultures-shqiptare-ne-diaspore-e-ne-mergate-Prishtine-2024.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2e0b4115d219ee7b9f70db910a404c0ae65106c240c504b283a3089d0e797252",
+  "wayback": ""
+ },
  "askapi.rks-gov.net/085719f6-0ef0-4365-afa7-9a02c8d10cf5-b5ca5604.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
   "sha256": "d6f86b302dd50d377c08c7f48d4bf6295286848cf0754f3b8ad87661e7270fb9",
@@ -485,8 +491,7 @@
   "burimi": "https://enlargement.ec.europa.eu/system/files/2022-10/Kosovo%20Report%202022.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "990635a1a06095e51b55918c39ec5ca17cf11ed8aebe16207d0099c5c3675274",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": "https://web.archive.org/web/20261224161633/https://enlargement.ec.europa.eu/system/files/2022-10/Kosovo%20Report%202022.pdf"
  },
  "enlargement.ec.europa.eu/bcf83e7a-40d0-46f9-b76d-899c3c001936_en-1fc7f5ce.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/bcf83e7a-40d0-46f9-b76d-899c3c001936_en",
@@ -2141,12 +2146,24 @@
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224081759/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Pojektligji-per-Arsimin-dhe-Aftesimin-Profesional-.pdf"
  },
+ "kryeministri.rks-gov.net/Programi-Legjislativ-per-vitin-2024-15-korrik-7a34435d.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Programi-Legjislativ-per-vitin-2024-15-korrik.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "47393dd67f42cf607f7932d61bfa540e2493e056618fc2effa651f8b2c2c3ff1",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Programi-i-Projekligjeve-per-vitet-2026-2028-f5561bf9.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Programi-i-Projekligjeve-per-vitet-2026-2028.pdf",
   "sha256": "49955c5e9f2daf11c5985684ddbf1d239bf2f01ea67884175b14acdbb17c506a",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Programi-i-Projekligjeve-per-vitet-2026-2028-f5561bf9.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261209164215/https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Programi-i-Projekligjeve-per-vitet-2026-2028.pdf"
+ },
+ "kryeministri.rks-gov.net/Programi-i-Projekligjeve-te-Qeverise-per-vitin-2025-2027-1-93e39bf1.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/02/Programi-i-Projekligjeve-te-Qeverise-per-vitin-2025-2027-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ede0bdb685ed911e63249a374a3fe493e29fb42ba1e4041beb484bb2876eb816",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Programi-i-Qeverise-se-Kosoves-2021-2025-84ab867a.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Programi-i-Qeverise-se-Kosoves-2021-2025.pdf",
@@ -3042,6 +3059,36 @@
   "sha256": "2e94ce6a4fe886cf83a9fd0794de1f43cce9d69c02dd959541342173bd425ca1",
   "wayback": ""
  },
+ "mfa-ks.net/Njoftim_zgjatje_afati_per_aplikim_Thirrje_Publike_CDF_2024-6d6e717e.pdf": {
+  "burimi": "https://mfa-ks.net/wp-content/uploads/2024/05/Njoftim_zgjatje_afati_per_aplikim_Thirrje_Publike_CDF_2024-.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ae8321e2de86c599e954c4e6d2a24ffa4967229d5d74c2e409f590ee10230cd0",
+  "wayback": ""
+ },
+ "mfa-ks.net/RREGULLOREZKM-NR.01-2022-PE-R-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIM-e7426f64.pdf": {
+  "burimi": "https://mfa-ks.net/wp-content/uploads/2022/08/RREGULLOREZKM-NR.01-2022-PE%CC%88R-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNE%CC%88S-NE-MINISTRINE-E-PUNEVE-TE-JASHTME-DHE-DIASPORES.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7ef227a3e986d93a11530df105f57ba63174dbfd1a2e6cee1c81b9aa9077def3",
+  "wayback": ""
+ },
+ "mfa-ks.net/THIRRJA-PUBLIKE-FINALE_Diaspora-1992a676.pdf": {
+  "burimi": "https://mfa-ks.net/wp-content/uploads/2024/05/THIRRJA-PUBLIKE-FINALE_Diaspora.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "014caf2b8ecd08bfb719987bbed3add6e4095303d6e20efa25ad5d94abda2407",
+  "wayback": ""
+ },
+ "mfa-ks.net/Thirrje-per-aplikim-per-Programin-per-Diplomaci-Qytetare-fc8debc0.pdf": {
+  "burimi": "https://mfa-ks.net/wp-content/uploads/2023/08/Thirrje-per-aplikim-per-Programin-per-Diplomaci-Qytetare.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "6e6a4bf75b820cf4dc6a0e2985210a92139684c3c098a09653e1a4f47a60bf8b",
+  "wayback": ""
+ },
+ "mfa-ks.net/Thirrje_Projekt_Propozime_OJQ-MPJD_DDP_240524-e377d0aa.pdf": {
+  "burimi": "https://mfa-ks.net/wp-content/uploads/2024/05/Thirrje_Projekt_Propozime_OJQ-MPJD_DDP_240524.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "8ec22d272556e42b4eaf3a323a38ddb5c20373b4a3cc1fb27d66dd2a71c30295",
+  "wayback": ""
+ },
  "minti.rks-gov.net/86492200-DF43-4948-95DB-F97EB18C47E3-b6ac484e.pdf": {
   "burimi": "https://minti.rks-gov.net/wp-content/uploads/2026/05/86492200-DF43-4948-95DB-F97EB18C47E3.pdf",
   "sha256": "1137f4b6755a055f47ec0428647ec4abcfae09a4418819e1fd6f18aa56e3220e",
@@ -3578,6 +3625,12 @@
   "burimi": "https://oik-rks.org/wp-content/uploads/2025/12/organized-2.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "586eaa7fbcbe14181e802a4bbfea3e16ebef87b117cf9bdd07f80748c8f1c810",
+  "wayback": ""
+ },
+ "ojqfinancime.rks-gov.net/RaportiVjetor_per_financim_2023SQ-e47d8438.pdf": {
+  "burimi": "https://ojqfinancime.rks-gov.net/wp-content/uploads/2024/06/RaportiVjetor_per_financim_2023SQ.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "69808388861a8f0a85212dba9a134d74ea3e6bbf0d3b3924af16ff9db6e1d537",
   "wayback": ""
  },
  "omik.osce.org/568465_0-fd1812b3.pdf": {
@@ -4238,6 +4291,12 @@
   "sha256": "3f0f6bff5e4968aadcfcfd739a335c82c1cbbe448ebbaefbf6e2a1cd6facfa2c",
   "wayback": ""
  },
+ "qkss.org/A_discussion_of_Kosovo-NATO_-1-193e4e4e.pdf": {
+  "burimi": "https://qkss.org/images/uploads/files/A_discussion_of_Kosovo-NATO_(1).pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2ffdce68c40479190f0d32a08293f1dc90490a64394ac5249a2c711e9adfe2eb",
+  "wayback": ""
+ },
  "qkss.org/Assessing_Kosovos_Defence_Sector_Transformation_ALB-ab9e7d1e.pdf": {
   "burimi": "https://qkss.org/images/uploads/files/Assessing_Kosovos_Defence_Sector_Transformation_ALB.pdf",
   "sha256": "613df64dbc0729456458bc866cec9eb2f2fef9390478a418c04c29e0042e6783",
@@ -4250,6 +4309,18 @@
   "sha256": "343e611ea204233c13255bf1ff3a970dc501246ebc8578f1a9256045f5b11421",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/qkss.org/FES-Barometri_Kosovar_i_Sigurise_2026-PR-ALB_PRINT-9e49a648.pdf",
   "verifikuar": "2026-12-16",
+  "wayback": ""
+ },
+ "qkss.org/Final_How_to_advance_Kosovo-NATO_relations-a7eba3f1.pdf": {
+  "burimi": "https://qkss.org/images/uploads/files/Final_How_to_advance_Kosovo-NATO_relations.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "25bfb21cc8312cc9e5b25decc8885a6aa5a6ad9fffb56c40531bd64f29dedd37",
+  "wayback": ""
+ },
+ "qkss.org/Kosovo_Foreign_and_Security_Challenges_and_PrioritiesAL-d519b9ac.pdf": {
+  "burimi": "https://qkss.org/images/uploads/files/Kosovo_Foreign_and_Security_Challenges_and_PrioritiesAL.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "5978a5b90368a62339d8e508238560be9b311a4dadf13541ba8c0155126e7d82",
   "wayback": ""
  },
  "rahovec.rks-gov.net/DKRS-Raporti-janar-shtator-2026-913ff258.pdf": {
@@ -5129,6 +5200,12 @@
   "sha256": "deaf1457966c39a0e44732dd8c238946dc8b5fb59ac772d0893d5392ddc41797",
   "wayback": ""
  },
+ "www.icmpd.org/ECONDIAS_Comparative-report_FINAL-0dbe06d8.pdf": {
+  "burimi": "https://www.icmpd.org/file/download/59589/file/ECONDIAS_Comparative-report_FINAL.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "bcf8b4aa0190af7e53f4a21b69d1ad6e56a448bc947283a26a653d2c1aa4706f",
+  "wayback": ""
+ },
  "www.ifc.org/kosovo-private-sector-diagnostic-summary-en-cba190b9.pdf": {
   "burimi": "https://www.ifc.org/content/dam/ifc/doc/2026/kosovo-private-sector-diagnostic-summary-en.pdf",
   "sha256": "12abc00e89bd08ef8cff41ee47abe15fc49dc90c0dc9f1609658330c6be01548",
@@ -5156,6 +5233,12 @@
   "sha256": "9906d7f226576939594f970243a3140fa91dd6c75e23525b115a17f4cefa5954",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.institutigap.org/67812_Strategjia-komb-tare-p-r-zhvillim-d13e6f87.pdf",
   "verifikuar": "2026-12-14",
+  "wayback": ""
+ },
+ "www.institutigap.org/79608_Fuqizimi-i-kapaciteteve-t-komunave-p-r-angazhimin-e-diaspor-s-3ddfa38a.pdf": {
+  "burimi": "https://www.institutigap.org/documents/79608_Fuqizimi%20i%20kapaciteteve%20t%C3%AB%20komunave%20p%C3%ABr%20angazhimin%20e%20diaspor%C3%ABs.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "11a8890fcb8692705007bd94a7a1953fdc118ac775635d37ea197de202f8d493",
   "wayback": ""
  },
  "www.institutigap.org/83097_Pagaminimale-15d0efe3.pdf": {
@@ -5456,6 +5539,12 @@
   "burimi": "https://zka-rks.org/cms/uploads/2023/06/RaportiAuditimit_MMPHI_2022_Shqip.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "bc12e1959c2e8f27b62801518673af458297fc8956fa0cd0f87c46c3180eea13",
+  "wayback": ""
+ },
+ "zka-rks.org/RaportiAuditimit_MPJD_2022_Shqip-1f6badd4.pdf": {
+  "burimi": "https://zka-rks.org/cms/uploads/2023/06/RaportiAuditimit_MPJD_2022_Shqip.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "31e84392a42121a1e3eba205cc5a5b358c5f2a0b470362803654120795eccf6e",
   "wayback": ""
  },
  "zka-rks.org/Raporti_Audititmit_ASHI-shqip-4dd15bdc.pdf": {
