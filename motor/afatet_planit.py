@@ -15,7 +15,7 @@ def kolonat(f):
         if len(q) == 19: return q
         f -= 1
     raise SystemExit("nuk u gjet titulli i tremujorëve")
-def afatet(f1, f2):
+def afatet_pa_vija(f1, f2):
     """[(faqja, kodi, tremujori i parë, tremujori i fundit, sa shenja)]"""
     dalja = []
     for f in range(f1, f2 + 1):
@@ -30,6 +30,24 @@ def afatet(f1, f2):
             q = sorted(min(range(19), key=lambda j: abs(xs[j] - (w[0] + w[2]) / 2)) for w in W if w[4] == "1" and lart <= (w[1] + w[3]) / 2 < posht and xs[0] - 8 <= (w[0] + w[2]) / 2 <= xs[-1] + 8)
             if q: dalja.append((f, k[4].rstrip("."), VITET[q[0]], VITET[q[-1]], len(q)))
     return dalja
+def afatet(f1, f2):
+    """Rreshti i çdo kodi merret nga vijat e tabelës në PDF (24.12.2026: pa to, shenjat e ZKM 2.3.7 i shkonin rreshtit sipër).
+    Pa pdfplumber kthehet te mënyra e vjetër; kodet pa shenja shfaqen me ⚠."""
+    try: import pdfplumber
+    except ImportError: return afatet_pa_vija(f1, f2)
+    dalja = []
+    with pdfplumber.open(PDF) as pdf:
+        for f in range(f1, f2 + 1):
+            pg = pdf.pages[f - 1]; W = fjalet(f); xs = kolonat(f)
+            H = [(e["top"], e["x0"], e["x1"]) for e in pg.edges if e["orientation"] == "h"]
+            K = [w for w in W if re.fullmatch(r"\d\.\d{1,2}\.\d{1,2}\.?", w[4]) and w[2] < xs[0]]
+            for k in sorted(K, key=lambda w: w[1]):
+                cx, cy = (k[0] + k[2]) / 2, (k[1] + k[3]) / 2
+                v = [t for t, a, b in H if a - 1 <= cx <= b + 1]
+                lart = max((t for t in v if t <= cy + 1), default=0); posht = min((t for t in v if t > cy + 1), default=float(pg.height))
+                q = sorted(min(range(19), key=lambda j: abs(xs[j] - (w[0] + w[2]) / 2)) for w in W if w[4] == "1" and lart - 0.5 <= (w[1] + w[3]) / 2 < posht and xs[0] - 8 <= (w[0] + w[2]) / 2 <= xs[-1] + 8)
+                if q: dalja.append((f, k[4].rstrip("."), VITET[q[0]], VITET[q[-1]], len(q)))
+    return dalja
 if __name__ == "__main__":
     a, b = int(sys.argv[1]), int(sys.argv[2]); pr = sys.argv[3] + " " if len(sys.argv) > 3 else ""
     D = afatet(a, b)
@@ -39,4 +57,4 @@ if __name__ == "__main__":
     for f in range(a, b + 1):
         x0 = kolonat(f)[0]
         for w in sorted((w for w in fjalet(f) if re.fullmatch(r"\d\.\d{1,2}\.\d{1,2}\.?", w[4]) and w[2] < x0), key=lambda w: w[1]):
-            if (f, w[4].rstrip(".")) not in gjetur: print(f"f. {f} | {pr}{w[4].rstrip('.')} | ⚠ PA SHENJA: shih imazhin e faqes (edhe rreshtin sipër)")
+            if (f, w[4].rstrip(".")) not in gjetur: print(f"f. {f} | {pr}{w[4].rstrip('.')} | ⚠ PA SHENJA: shih imazhin e faqes")

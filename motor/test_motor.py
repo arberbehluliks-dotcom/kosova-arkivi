@@ -292,6 +292,10 @@ def test_afatet_e_planit_sipas_titujve_te_ministrise():
     assert m["2.3.3"] == ("2021T4", "2021T4") and m["2.4.1"][1] == "2022T2" and m["2.4.5"] == ("2022T1", "2022T4"), m
     m = {k: (x, y) for _, k, x, y, _ in a.afatet(88, 88)}
     assert m, "faqja 88 (MINT) pa afate"
+    try: import pdfplumber
+    except ImportError: return
+    m = {k: (x, y, n) for _, k, x, y, n in a.afatet(4, 4)}
+    assert m["2.3.7"] == ("2021T4", "2023T4", 3) and m["2.3.6"][2] == 3, m  # shenjat e ZKM 2.3.7 i shkonin rreshtit sipër
 
 
 if __name__ == "__main__":
