@@ -476,3 +476,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Radha:** faqja ka 536 nga rreth 1,550 aktivitetet e planit; mbeten rreth 1,000 për t'u nxjerrë nga PDF-ja, pastaj për vlerësim.
 - **Alarm i rremë, i rregulluar:** kur një commit i ri e ndërpret «Portën e cilësisë», roboti hapte issue «nuk kaloi» (issue 16). Tani kontrolli i ndërprerë nuk quhet dështim (`porta.yml`).
 - **Hapësira e arkivit:** ishte 1,911 nga 2,000 MB, pra dokumentet e reja së shpejti nuk do të ruheshin. Kufiri u ngrit në 3,000 MB (GitHub këshillon nën 5 GB; depoja tani është rreth 1.8 GB). Zgjidhje afatgjatë: ruajtje e jashtme, kur pronari të ketë buxhet.
+
+### 25.12.2026 (67) — Arsimi (MASHTI): 59 aktivitete që mungonin
+- **Lista e punës:** `data/plani-mungon.json` ka 1,043 rreshta të planit 2021–2025 që nuk ishin në faqe (kodi, titulli, afati, faqja). Është skedar pune, nuk shfaqet në faqe. Mostra e kontrolluar në imazh: f. 48–53.
+- **MASHTI:** u shtuan 59 aktivitete me vlerësim: Pjesërisht 23, Vonuar 12, Pa të dhëna 11, Realizuar 8, Me mangësi 3, Në zbatim 2. Faqja ka tani 595. Vlerësimet e mëparshme nuk u prekën. Versioni: monitori-v228.
+- **Rishikuesi i pavarur** ndryshoi 7 statuse dhe 15 tekste. Mësimet: (1) te Vlerësimi i Strategjisë së Arsimit kolona «Produkti» është synimi, jo rezultati («800 mësimdhënës» ishte cak); vetëm kolona e fundit tregon progresin. (2) «Vlera bazë» te Plani Institucional është gjendja, jo plani. (3) «Nuk gjetëm vlerësim të pavarur» shkruhet vetëm pasi të lexohet edhe ETF-ja.
+- **Arkivi:** 10 nga 12 dokumentet e reja u ruajtën. Nuk u ruajtën Plani i Institutit Pedagogjik (ipkmasht.rks-gov.net) dhe programi MASHTI/ASCAP; të dy u lexuan në ueb. Provo me Chrome.
+- **Lidhje:** disa faqe të vjetra te masht.rks-gov.net tani çojnë te ballina e ministrisë; Roja t'i kontrollojë.
+- **Për t'u ndjekur:** Ligji për Arsimin e Lartë dhe Ligji për tekstet shkollore ishin parashikuar për 30.11.2026; miratim nuk gjetëm.
+- **Radha:** MSH (22; f. 48–49 të lexuara, provat në nisje), pastaj blloqet e tjera në grupe rreth 45. Mbeten 984 rreshta.
