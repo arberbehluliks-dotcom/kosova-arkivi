@@ -257,7 +257,7 @@
   "burimi": "https://civikos.net/wp-content/uploads/2024/03/Raporti-i-vleresimit-te-Strategjise_Alb.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "0d87073ca6672926320eb4cf9742d23281b1c3a9b7e03c944b0714b94dd358b6",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20240812122649/https://civikos.net/wp-content/uploads/2024/03/Raporti-i-vleresimit-te-Strategjise_Alb.pdf"
  },
  "decan.rks-gov.net/Document-1-ec157162.pdf": {
   "burimi": "https://decan.rks-gov.net/wp-content/uploads/2026/07/Document-1.pdf",
@@ -472,19 +472,21 @@
   "burimi": "https://ecmikosova.org/wp-content/uploads/2023/11/1.-TMPC_ALB.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "d09d8639fd8074fe5fac969326a19e0b7423d7dc5939746c978c7a081760703d",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224154113/https://ecmikosova.org/wp-content/uploads/2023/11/1.-TMPC_ALB.pdf"
  },
  "enlargement.ec.europa.eu/760aacca-4e88-4667-8792-3ed08cdd65c3_en-726f15e9.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/760aacca-4e88-4667-8792-3ed08cdd65c3_en?filename=SWD_2023_692+Kosovo+report_0.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "913351d9bf2bb2bc5a134a8a3764c2494fb8cb5d6f44f7a12320dec31105b307",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "enlargement.ec.europa.eu/Kosovo-Report-2022-11c4ff2f.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/system/files/2022-10/Kosovo%20Report%202022.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "990635a1a06095e51b55918c39ec5ca17cf11ed8aebe16207d0099c5c3675274",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "enlargement.ec.europa.eu/bcf83e7a-40d0-46f9-b76d-899c3c001936_en-1fc7f5ce.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/bcf83e7a-40d0-46f9-b76d-899c3c001936_en",
@@ -496,7 +498,8 @@
   "burimi": "https://enlargement.ec.europa.eu/document/download/ec34a067-8477-4adc-a123-054b7d62abc4_en?filename=Kosovo+2021+report.PDF",
   "pret_hapesire": "2026-12-24",
   "sha256": "7859db5dbd45791bace9b715d2e84805a8d76289f8ed0212309a538c0f1f5efc",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "enlargement.ec.europa.eu/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en-add6a290.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf",
@@ -2012,6 +2015,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/1.-ALB_ENG_SRB_Projektligji-IPA-2026-2027-a1076032.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261224081444/https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/1.-ALB_ENG_SRB_Projektligji-IPA-2026-2027.pdf"
+ },
+ "kryeministri.rks-gov.net/2-Strategjia-e-Sigurise-e-Kosoves-ENG-8cc2c2ea.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/10/2-Strategjia-e-Sigurise-e-Kosoves-ENG.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "5aa189be09694329ad3db6103fe150a166358c3386185608c1e71aa2d1b600bd",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/2.-Drafti-i-Projektligjit-per-Sherbimin-e-Jashtem-te-Republikes-se-Kos-38c6b48b.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Drafti-i-Projektligjit-per-Sherbimin-e-Jashtem-te-Republikes-se-Kosoves.pdf",
@@ -5231,6 +5240,12 @@
   "sha256": "63683c950a9578b9a66522b1675298332d49a9a813179e468e78bf3ab51decc5",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.riinvestinstitute.org/Forumi_Ekonomik_2025_-_eng_final1763564698-cbbb486f.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.riinvestinstitute.org/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504-58e017cb.pdf": {
+  "burimi": "https://www.riinvestinstitute.org/uploads/files/2023/January/13/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "b144e8f0cacbff669863ead1aae18611da33f9df8fbcea8481998cdd2e4a95f0",
   "wayback": ""
  },
  "www.sipri.org/20210106_mof-ksv_finance_law_2021-b7a39d11.pdf": {

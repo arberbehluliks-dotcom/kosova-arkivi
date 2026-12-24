@@ -12050,17 +12050,45 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://www.riinvestinstitute.org/uploads/files/2023/January/13/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.riinvestinstitute.org/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504-58e017cb.pdf",
+   "teksti": "www.riinvestinstitute.org/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504-58e017cb.txt",
+   "bajte": 445646,
+   "sha256": "b144e8f0cacbff669863ead1aae18611da33f9df8fbcea8481998cdd2e4a95f0",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-zkm",
+   "titulli": "Riinvest për ABGJ, Vendimmarrja e grave në sektorin publik dhe privat (dhjetor 2022)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2022/10/2-Strategjia-e-Sigurise-e-Kosoves-ENG.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/2-Strategjia-e-Sigurise-e-Kosoves-ENG-8cc2c2ea.pdf",
+   "teksti": "kryeministri.rks-gov.net/2-Strategjia-e-Sigurise-e-Kosoves-ENG-8cc2c2ea.txt",
+   "bajte": 506451,
+   "sha256": "5aa189be09694329ad3db6103fe150a166358c3386185608c1e71aa2d1b600bd",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-zkm",
+   "titulli": "Strategjia e Sigurisë së Kosovës 2022–2027 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 848,
+  "ruajtur": 850,
   "dështuar": 14,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1771255028,
+  "bajte": 1772207125,
   "kufiri": 2000000000,
-  "total_urla": 843
+  "total_urla": 844
  }
 }
