@@ -2000,6 +2000,12 @@
   "sha256": "bba1717ef03df607edb6f88c4d34b0c1a45b8d574cc2d71cb24d06ee4005cfb3",
   "wayback": ""
  },
+ "kryeministri.rks-gov.net/04-Plani-i-Veprimit-te-Strategjise-per-Arsim-2022-2026-ALB-WEB-1-7781d8e2.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/01/04-Plani-i-Veprimit-te-Strategjise-per-Arsim-2022-2026-ALB-WEB-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "96fb80749f2af453dd48244a7c47644187ed98d7e3da063e540b5c417965e849",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030-2dd36410.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/06032023-Strategjia-dhe-Plani-Kombetare-per-Zhvillim-2030.pdf",
   "sha256": "1d39d4d2a90370d2eaddfef288b1b7fdaf6dd9a765b836a413f23ad91ee8814e",
@@ -2405,6 +2411,12 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/08/STRATEGJIA-PER-BUJQESI-DHE-ZHVILLIM-RURAL-RAPORTI-2023.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "6003490fb1422d09da48aeb55750c35cc1980ef4bb00a45210d10da269e1c14c",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Strategja-e-Arsimit-2022-2026-Alb-Web-c028f29d.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/01/Strategja-e-Arsimit-2022-2026-Alb-Web.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "28096b6ae8a51e299c67d7eefa348c0c1b77fbf5f8b10f9a862a5ab8e531b796",
   "wayback": ""
  },
  "kryeministri.rks-gov.net/Strategjia-e-Turizmit-2024-2030-1-66e243a5.pdf": {
@@ -3048,6 +3060,12 @@
   "sha256": "8f616ae79e2d131a10aaa375b52a2a5a3df4af645a8e6bcae0e9c0842d862fc3",
   "wayback": "https://web.archive.org/web/20260906031304/https://mash.rks-gov.net/wp-content/uploads/2025/10/Konkursi-per-Bursat-Bachelor-jashte-vendit-2025.pdf"
  },
+ "mash.rks-gov.net/LIGJI_NR.10_L-029_PER_PROVIMIN_E_MATURES_SHTETERORE-301c4e55.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/05/LIGJI_NR.10_L-029_PER_PROVIMIN_E_MATURES_SHTETERORE.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2cb6f25741ff849131ccb705089e06aac731d5f85f8adcad9752e886d6d86dc1",
+  "wayback": ""
+ },
  "mash.rks-gov.net/Plani-Institucional-2026-2028-MASh-5492b52b.pdf": {
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/03/Plani-Institucional-2026-2028-MASh.pdf",
   "pret_hapesire": "2026-12-24",
@@ -3059,6 +3077,12 @@
   "pret_hapesire": "2026-12-24",
   "sha256": "aa5a4afd3c51a399016c6d2735c9461794c660246bc7a208c57f22cf3e7816af",
   "wayback": "https://web.archive.org/web/20260906033010/https://mash.rks-gov.net/wp-content/uploads/2026/07/QM-Udhezuesi-per-aplikues-2026.pdf"
+ },
+ "mash.rks-gov.net/RREGULLORE-ZKM-Nr.09-2024-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIM-2327e39f.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2024/09/RREGULLORE-ZKM-Nr.09-2024-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-NE-MINISTRINE-E-ARSIMIT-SHKENCES-TEKNOLOGJISE-DHE-I-.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "8d8e3c5a8e35d737379568273dca2dd88e0acccc933068480a1255a61c853a09",
+  "wayback": ""
  },
  "mash.rks-gov.net/Raport-vjetor-statistikor-me-tregues-arsimore-2024-2025-1-70812255.pdf": {
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2025/12/Raport-vjetor-statistikor-me-tregues-arsimore-2024-2025-1.pdf",
@@ -3098,11 +3122,41 @@
   "sha256": "1196fb6b22859ae0c4dbc66f32e85c75beab841952dbc0790379b3e471713e1b",
   "wayback": "https://web.archive.org/web/20261224105440/https://mash.rks-gov.net/wp-content/uploads/2026/12/Statisticki-izvestaj-2025-26-SR-Web-2.pdf"
  },
+ "mash.rks-gov.net/Udhezim-Administrativ-me-nr-02-2026-Per-inicimin-e-procedures-Disiplin-07517128.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/10/Udhezim-Administrativ-me-nr-02-2026-Per-inicimin-e-procedures-Disiplinore-ndaj-personit-fizik-te-punesuar-ne-IEdukativo-Arsimore-dhe-Aftesuese.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "65af37400adea639fed77b8768bc4eab15ce2b859d90bbd0f0c5def471bf1961",
+  "wayback": ""
+ },
+ "mash.rks-gov.net/Udhezim-Administrativ-me-nr-04-Per-Gara-Nderkombetare-rotated_compress-636f1692.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2022/06/Udhezim-Administrativ-me-nr-04-Per-Gara-Nderkombetare-rotated_compressed-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7316f4f4533a4c0b2bf9ca17a3defe56142307da313f1ba1fa26ec523c4afa3c",
+  "wayback": ""
+ },
+ "mash.rks-gov.net/Udhezimi-Administrativ-nr-05-per-normativin-mbi-kuadrin-profesional-te-3ce42ecc.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/01/Udhezimi-Administrativ-nr-05-per-normativin-mbi-kuadrin-profesional-te-arsimit-te-pergjithsem-rotated_1-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "5161082d9d0d420a6cd111d0a5da51994138247e6cd0ec0104f8b7f0e3bc2c47",
+  "wayback": ""
+ },
  "mash.rks-gov.net/Udhezuesi-per-aplikuesit-Mbeshtetje-financiare-per-projektet-e-OJQ-ve--87e13a94.pdf": {
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/07/Udhezuesi-per-aplikuesit-Mbeshtetje-financiare-per-projektet-e-OJQ-ve-qe-perkrahin-dhe-promovojne-femijet-nxenesit-me-aftesi-te-jashtezakonshme-talente-dhe-dhunti.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "db512fd8e895c08ce1305f07d5965f956b0067c84a329e0e51d585a3c3b27b0d",
   "wayback": "https://web.archive.org/web/20260904144053/https://mash.rks-gov.net/wp-content/uploads/2026/07/Udhezuesi-per-aplikuesit-Mbeshtetje-financiare-per-projektet-e-OJQ-ve-qe-perkrahin-dhe-promovojne-femijet-nxenesit-me-aftesi-te-jashtezakonshme-talente-dhe-dhunti.pdf"
+ },
+ "mash.rks-gov.net/ua-mashti-nr-01-2022-per-ndryshimin-dhe-plotesimin-e-ua-mashti-nr-05-r-3e8579e8.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2022/05/ua-mashti-nr-01-2022-per-ndryshimin-dhe-plotesimin-e-ua-mashti-nr-05-rotated_1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "98c09fecd1371dbe43e8075ffcd86b5e262243ac72b5ec6d0d0af33191fbdc42",
+  "wayback": ""
+ },
+ "mash.rks-gov.net/ua-pagesa-converted-396d37ee.pdf": {
+  "burimi": "https://mash.rks-gov.net/wp-content/uploads/2022/05/ua-pagesa-converted.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "4ef3e63fe17a649210e3e58e47b483bf41cc07110a9b12e679008e637812e678",
+  "wayback": ""
  },
  "mbpzhr.rks-gov.net/ALB_Digital-Agriculture-Programme-ae84f872.pdf": {
   "burimi": "https://mbpzhr.rks-gov.net/wp-content/uploads/2025/08/ALB_Digital-Agriculture-Programme.pdf",
@@ -5394,6 +5448,12 @@
   "sha256": "262a57ef694af4ff323fb60d55976f010fe223f8550e0438b7faa5515c7a3884",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.etf.europa.eu/Country-Fiche-2025_Kosovo_EN_web-abf696d7.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.etf.europa.eu/WBL-Kosovo-Report_Final-for-publishing_Jan-2025-8049ce75.pdf": {
+  "burimi": "https://www.etf.europa.eu/sites/default/files/2025-03/WBL%20Kosovo%20Report_Final%20for%20publishing_Jan%202025.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7737bd6c48708fc57f8046225d79bd4e4f7de8360c741bd09cd6b0fc76be6f6f",
   "wayback": ""
  },
  "www.gfdrr.org/TAFF25_Project-Fiche_Kosovo_Final-16ed5d86.pdf": {
