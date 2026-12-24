@@ -1390,8 +1390,7 @@
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-FINANCIAR-TM2-2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "ac4f7aaa4a3bacee80c50d104ff01fd2f8fcf4b8cc66979167f1d9fafcd0358c",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": "https://web.archive.org/web/20261224054911/https://istog.rks-gov.net/wp-content/uploads/2026/07/RAPORTI-FINANCIAR-TM2-2026.pdf"
  },
  "istog.rks-gov.net/RAPORTI-FINANCIAR-TM3-2026-1301539f.pdf": {
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-TM3-2026.pdf",
@@ -2702,6 +2701,60 @@
   "sha256": "5ea633cfcc7e49fe0f974d2574cad2bfdac8cfa6cbd6e7f79570710ebeabd122",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceeveriut.rks-gov.net/Raporti-i-Punes-Janar-Qershor-2025-02f4291a.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-12-7dd2d382.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/07/DownloadDocument-12.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "3d365b3c97e306b140cb1111772c088e7f9f9fa3872e2d5b610ab47d2943d12a",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-24-eff40e2a.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/05/DownloadDocument-24.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "a27cec9f9624098c550b146d47de8791c7c0ada2101dc586c9a8ece6d5f46759",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-43-5e6c7669.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2025/11/DownloadDocument-43.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "9ec1cf322310158f85e4539680f8603f67224834bb1e0f0b9338858a19e5c317",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-47-2d2e8aef.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/08/DownloadDocument-47.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "0f1a867e765ee57531c57946f5e8845335e90ffedeef38964b82a52bd1f4538d",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-48-34622545.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/08/DownloadDocument-48.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "05f2e03690aa92791ff8c2008a6f366d776c46b7f11b0b27b42668329aec2fe6",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/DownloadDocument-8-d3d84a63.xlsx": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/04/DownloadDocument-8.xlsx",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c94a2663737b85f0c21437a7b844219d7a8c9a2d92536ba1beecb475077b0d70",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/Ligji56016234.1138-1-8daf85f8.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2023/08/Ligji56016234.1138-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "584366e939c8735f10ef9fb800d564f4e22f7a3ca0493667ed64c57cc2d49616",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/Ligji56148251.7623-1-58f996a9.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2023/08/Ligji56148251.7623-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "48254acf92ddaf831b7bcd843407f687327ec69b85c23d3a610ff27f1f757c2a",
+  "wayback": ""
+ },
+ "msh.rks-gov.net/Protokolli-Klinik-Trajtimi-i-semundjes-se-sheqerit-tip-2-me-antidiabet-d18c54c6.pdf": {
+  "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/10/Protokolli-Klinik-Trajtimi-i-semundjes-se-sheqerit-tip-2-me-antidiabetike-oral-te-te-rriturit.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "71a422abe05e729d791c3b2c71fe09764e79b213bd1bcc8af2eac3436ebcb5ac",
   "wayback": ""
  },
  "mzhr.rks-gov.net/5836FABD-8298-4C0B-A1D9-90D0D254CBA9-1913f2ec.pdf": {
