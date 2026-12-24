@@ -351,7 +351,8 @@
    "faqja": "https://decan.rks-gov.net/raportet-planet-kksb/",
    "data": "2026-12-14",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 24.12.2026: vetëm ftesë për një mbledhje; asnjë lidhje."
   },
   {
    "id": "k-suhareke",
@@ -391,7 +392,8 @@
    "faqja": "https://kryeministri.rks-gov.net/sr/uredba-kp-19-2026-o-unutrasnjoj-organizaciji-i-sistematizaciju-radnih-radnih-mesta-u-ministarstvu-finansija/",
    "data": "2026-12-02",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 24.12.2026: organizimi i brendshëm i Ministrisë së Financave; asnjë lidhje."
   },
   {
    "id": "k-mamushe",
@@ -444,7 +446,8 @@
    "faqja": "https://istog.rks-gov.net/buxheti-2027-2029/",
    "data": "2026-11-23",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 24.12.2026: tabela e projekteve kapitale; 4 lidhje te lëvizjet."
   },
   {
    "id": "k-viti",
@@ -464,7 +467,8 @@
    "faqja": "https://mapl.rks-gov.net/raport-i-verifikimit-paraprak-per-poziten-vozites-5/",
    "data": "2026-12-11",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 24.12.2026: procedurë punësimi; asnjë lidhje."
   },
   {
    "id": "mashti",
@@ -474,7 +478,8 @@
    "faqja": "https://mash.rks-gov.net/alldocuments/raporti-i-monitorimit-per-zbatimin-e-strategjise-se-arsimit-2022-2026-per-vitin-2025/",
    "data": "2026-12-10",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 24.12.2026: teksti i plotë, 46 faqe; 2 lidhje te lëvizjet. Është versioni i përmbledhur."
   },
   {
    "id": "k-podujeve",

@@ -1,6 +1,6 @@
 {
  "shenim": "Njoftime zyrtare të lidhura me një premtim, aktivitet, projektligj ose projekt konkret. Nuk e ndryshojnë statusin; propozimet presin miratimin.",
- "kontrolluar": "2026-12-23",
+ "kontrolluar": "2026-12-24",
  "njoftime_te_pare": [
   "https://malisheve.rks-gov.net/news/njoftim-per-mbledhjen-e-ix-nente-te-rregullt-te-kuvendit-te-komunes-se-malisheves-per-v/",
   "https://skenderaj.rks-gov.net/news/mirenjohje-per-veteranet-e-uck-se-dhe-gazetaret-e-luftes-ne-nderim-te-festave-te-nentorit/",
@@ -233,7 +233,37 @@
   "https://kryeministri.rks-gov.net/en/news/mbledhja-e-22-te-e-qeverise-se-republikes-se-kosoves-2/",
   "https://skenderaj.rks-gov.net/news/jane-peruruar-hapesirat-e-renovuara-te-ip-nena-zahide/",
   "https://minti.rks-gov.net/en/news/minister-kusari-lila-attended-the-2nd-meeting-of-the-industrial-development-council/",
-  "https://prishtina.rks-gov.net/ndertimi-i-qendres-per-pune-sociale-pune-shtese-dhe-te-pa-parapara-616-26-157-525/"
+  "https://prishtina.rks-gov.net/ndertimi-i-qendres-per-pune-sociale-pune-shtese-dhe-te-pa-parapara-616-26-157-525/",
+  "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-mori-pjese-ne-ceremonine-permbyllese-te-shenimit-te-80-vjetorit-te-teatrit-kombetar-te-kosoves/",
+  "https://minti.rks-gov.net/en/news/prices-of-petroleum-products-for-the-date-24-12-2026/",
+  "https://gjakova.rks-gov.net/zgjerimi-i-linjes-se-ndricimit-publik-ne-komunen-e-gjakoves-inline-engineering-23-12-2026/",
+  "https://mitroviceejugut.rks-gov.net/news/mbahet-akademi-perkujtimore-ne-vigjilje-te-30-vjetorit-te-renies-se-heroit-kombetar-mehe-uka/",
+  "https://suhareke.rks-gov.net/news/komisioni-per-riatdhesim-dhe-riintegrim-mbajti-takimin-e-radhes/",
+  "https://mapl.rks-gov.net/en/news/deputy-minister-agon-batusha-participated-in-the-iv-conference-of-the-regional-economic-forum-dukagjini-ref-d/",
+  "https://minti.rks-gov.net/en/news/prices-of-petroleum-products-for-the-date-23-12-2026/",
+  "https://gjakova.rks-gov.net/rezultati-i-testit-me-shkrim-pozita-zyrtar-per-sherbime-sociale-3/",
+  "https://gjakova.rks-gov.net/rezultati-i-testit-me-shkrim-pozita-zyrtar-i-larte-per-menaxhimin-e-kontratave-dhe-zhvillim-te-projekteve-2/",
+  "https://gjakova.rks-gov.net/rezultati-i-testit-me-shkrim-pozita-zyrtar-i-larte-per-leje-ndertimore-2/",
+  "https://gjakova.rks-gov.net/rezultati-i-testit-me-shkrim-pozita-zyrtar-per-mbeshtetje-ligjore-3/",
+  "https://gjakova.rks-gov.net/rezultati-i-testit-me-shkrim-pozita-zyrtar-i-larte-per-mbeshtetje-ligjore-2/",
+  "https://gjakova.rks-gov.net/rezultati-i-testit-me-shkrim-pozita-inspektor-i-ndertimit-3/",
+  "https://gracanica.rks-gov.net/sq/news/u-mbajt-mbledhja-e-kk-te-gracanices-11/",
+  "https://gracanica.rks-gov.net/news/odrzana-sednica-so-gracanica-7/",
+  "https://lipjan.rks-gov.net/news/u-mbajt-mbledhja-e-12-te-me-radhe-e-kuvendit-te-komunes-se-lipjanit/",
+  "https://malisheve.rks-gov.net/news/me-zemer-prane-cdo-femije/",
+  "https://peja.rks-gov.net/news/kryetari-muhaxheri-priti-ne-takim-zevendeskryeministrin-damka/",
+  "https://peja.rks-gov.net/news/u-mbajt-konsultimi-publik-per-draft-rregulloren-e-subvencioneve-dhe-transfereve/",
+  "https://prishtina.rks-gov.net/news/njoftim-per-publikun-mbledhja-e-jashtezakonshme-e-kuvendit-te-kryeqytetit-25/",
+  "https://prishtina.rks-gov.net/sr/news/obavestenje-za-javnost-vanredna-sednica-skupstine-glavnog-grada-15/",
+  "https://junik.rks-gov.net/golden-hour-at-gjeravica-5/",
+  "https://junik.rks-gov.net/advancing-sustainable-waste-management-in-junik/",
+  "https://skenderaj.rks-gov.net/news/njoftim-publik-dzhenit/",
+  "https://skenderaj.rks-gov.net/news/eshte-mbajtur-mbledhja-e-radhes-e-komitetit-per-politike-dhe-financa-4/",
+  "https://skenderaj.rks-gov.net/news/njoftim-duma/",
+  "https://kryeministri.rks-gov.net/sr/news/perfundon-restaurimi-i-shtepise-se-qehajve-ne-peje/",
+  "https://prishtina.rks-gov.net/sr/news/opstina-pristina-organizuje-opstu-javnu-raspravu-10/",
+  "https://prishtina.rks-gov.net/sr/news/obavestenje-za-javnost-deveta-sednica-skupstine-glavnog-grada/",
+  "https://prishtina.rks-gov.net/sr/news/obavestenje-za-javnost-vanredna-sednica-skupstine-glavnog-grada-14/"
  ],
  "levizjet": [
   {"data": "2026-12-11", "institucioni": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë", "lloji": "projektligj", "kodi": "154", "titulli_objektivit": "Projektligji për Inovacion dhe Ndërmarrësi", "cka_ndodhi": "Kuvendi e miratoi projektligjin në lexim të dytë.", "citimi": "", "url": "https://minti.rks-gov.net/en/news/the-assembly-approves-the-draft-law-on-innovation-and-entrepreneurship-in-second-reading/", "siguria": "e qartë", "propozim_statusi": "Miratuar në Kuvend; pret publikimin në Gazetën Zyrtare", "miratuar": false},
@@ -256,6 +286,13 @@
   {"data": "2026-12-01", "institucioni": "Komuna e Vushtrrisë", "lloji": "komune", "kodi": "Vushtrri", "titulli_objektivit": "Shtëpia e komunitetit për persona të moshuar -Vushtrri", "cka_ndodhi": "Projekti është në tabelën e investimeve të komunës për vitet 2027–2029.", "citimi": "Ndërtimi i shtëpisë të komunitetit për të moshuar", "url": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/10/Tabela-4.2-Financimi-i-Investimeve-Kapitale-Komunale-per-vitin-2027-Excel.xlsx", "siguria": "e qartë", "propozim_statusi": null, "miratuar": false},
   {"data": "2026-12-22", "institucioni": "Komuna e Gjakovës", "lloji": "komune", "kodi": "Gjakovë", "titulli_objektivit": "Asfaltimi i rrugëve Nënë Tereza, Enver Gjergjeku, Skënderbeu, Ganimete Tërbeshi", "cka_ndodhi": "Komuna publikoi një njoftim për asfaltimin e rrugës «Ganimete Tërbeshi»; lloji i njoftimit nuk u verifikua.", "citimi": "Ndërtimi-asfaltimi i rrugës Ganimete Terbeshi", "url": "https://gjakova.rks-gov.net/ndertimi-asfaltimi-i-rruges-ganimete-terbeshi-3/", "siguria": "e mundshme", "propozim_statusi": null, "miratuar": false},
   {"data": "2026-12-21", "institucioni": "Komuna e Fushë Kosovës", "lloji": "komune", "kodi": "Fushë Kosovë", "titulli_objektivit": "Ndërtimi dhe riparimi i trotuareve nëpër vendbanime (kodi 55891)", "cka_ndodhi": "Komuna njoftoi se trotuari në Graboc të Poshtëm është drejt përfundimit.", "citimi": "Është drejt përfundimit projekti për ndërtimin e trotuarit në Graboc të Poshtëm", "url": "https://fushekosove.rks-gov.net/news/eshte-drejt-perfundimit-rregullimi-i-trotuareve-ne-graboc-te-poshtem/", "siguria": "e mundshme", "propozim_statusi": null, "miratuar": false},
-  {"data": "2026-12-18", "institucioni": "Komuna e Podujevës", "lloji": "komune", "kodi": "Podujevë", "titulli_objektivit": "Blerja e autoambulancës", "cka_ndodhi": "Komuna pranoi një autoambulancë si donacion nga Ministria e Shëndetësisë; plani flet për blerje.", "citimi": "Komuna e Podujevës sot ka pranuar një autoambulancë nga Ministria e Shëndetësisë", "url": "https://podujeve.rks-gov.net/news/komuna-e-podujeves-pranon-donacion-nje-autoambulance-nga-ministria-e-shendetesise/", "siguria": "e mundshme", "propozim_statusi": null, "miratuar": false}
+  {"data": "2026-12-18", "institucioni": "Komuna e Podujevës", "lloji": "komune", "kodi": "Podujevë", "titulli_objektivit": "Blerja e autoambulancës", "cka_ndodhi": "Komuna pranoi një autoambulancë si donacion nga Ministria e Shëndetësisë; plani flet për blerje.", "citimi": "Komuna e Podujevës sot ka pranuar një autoambulancë nga Ministria e Shëndetësisë", "url": "https://podujeve.rks-gov.net/news/komuna-e-podujeves-pranon-donacion-nje-autoambulance-nga-ministria-e-shendetesise/", "siguria": "e mundshme", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-12-10", "institucioni": "Ministria e Arsimit dhe Shkencës", "lloji": "plan", "kodi": "MASHTI 1.2.3", "titulli_objektivit": "Sigurimi i shujtave falas për të gjithë fëmijët e klasave 1-5", "cka_ndodhi": "Raporti i vetë ministrisë për vitin 2025 thotë se për shujtat falas u shpenzua vetëm një pjesë e vogël e parave të planifikuara.", "citimi": "nga mosrealizimi i veprimit 2.4.10 për sigurimin e shujtave falas për nxënësit", "url": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-monitorimit-2025-_-shqip-FINAL.pdf", "siguria": "e qartë", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-12-10", "institucioni": "Ministria e Arsimit dhe Shkencës", "lloji": "plan", "kodi": "MASHTI 1.2.2", "titulli_objektivit": "Sigurimi i asistentëve për nxënësit me aftësi të kufizuara", "cka_ndodhi": "Raporti i vetë ministrisë për vitin 2025 thotë se paratë e planifikuara për punësimin e asistentëve u shpenzuan vetëm pjesërisht.", "citimi": "punësimin e asistentëve për nxënës me nevoja të veçanta", "url": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-monitorimit-2025-_-shqip-FINAL.pdf", "siguria": "e qartë", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-11-23", "institucioni": "Komuna e Istogut", "lloji": "komune", "kodi": "Istog", "titulli_objektivit": "Ndërtimi i rrugës «Liridona» në Dubravë", "cka_ndodhi": "Komuna e ka rrugën edhe në listën e projekteve të buxhetit 2027–2029.", "citimi": "Ndërtimi i rrugës \"Liridona\", në Dubravë", "url": "https://istog.rks-gov.net/wp-content/uploads/2026/11/BUXHETI-2027-2029.xlsx", "siguria": "e qartë", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-11-23", "institucioni": "Komuna e Istogut", "lloji": "komune", "kodi": "Istog", "titulli_objektivit": "Rregullimi i shtratit të lumit të Istogut", "cka_ndodhi": "Komuna e ka fazën e dytë të rregullimit të lumit në listën e projekteve të buxhetit 2027–2029.", "citimi": "Rregullimi i shtratit të lumit të Istogut, prej burimit te ujit", "url": "https://istog.rks-gov.net/wp-content/uploads/2026/11/BUXHETI-2027-2029.xlsx", "siguria": "e qartë", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-11-23", "institucioni": "Komuna e Istogut", "lloji": "komune", "kodi": "Istog", "titulli_objektivit": "Ndërtimi i Shtëpisë së Kulturës dhe Parkut në Vrellë", "cka_ndodhi": "Komuna e ka projektin edhe në listën e buxhetit 2027–2029.", "citimi": "Ndërtimi i Shtëpisë së Kulturës dhe Parkut në Vrellë", "url": "https://istog.rks-gov.net/wp-content/uploads/2026/11/BUXHETI-2027-2029.xlsx", "siguria": "e qartë", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-11-23", "institucioni": "Komuna e Istogut", "lloji": "komune", "kodi": "Istog", "titulli_objektivit": "Ndërtimi i trotuarit në Bajicë, Kashicë dhe Saradran", "cka_ndodhi": "Buxheti 2027–2029 përmban fazën e dytë të trotuarit; nuk dihet a është vazhdim i projektit të vitit 2026.", "citimi": "Ndertimi i trotuarit ne Bajicë, Kashic dhe Saradran faza 2", "url": "https://istog.rks-gov.net/wp-content/uploads/2026/11/BUXHETI-2027-2029.xlsx", "siguria": "e mundshme", "propozim_statusi": null, "miratuar": false},
+  {"data": "2026-12-24", "institucioni": "Komuna e Gjakovës", "lloji": "komune", "kodi": "Gjakovë", "titulli_objektivit": "Zgjerimi i linjës së ndriçimit publik", "cka_ndodhi": "Komuna publikoi një dokument për zgjerimin e ndriçimit publik; lloji i dokumentit nuk u verifikua.", "citimi": "Zgjerimi i linjës së ndriçimit publik në Komunen e Gjakovës", "url": "https://gjakova.rks-gov.net/zgjerimi-i-linjes-se-ndricimit-publik-ne-komunen-e-gjakoves-inline-engineering-23-12-2026/", "siguria": "e mundshme", "propozim_statusi": null, "miratuar": false}
  ]
 }
