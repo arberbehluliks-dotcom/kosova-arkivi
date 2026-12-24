@@ -1131,6 +1131,213 @@
     "KE 2026",
     "Qeveria 2026"
    ]
+  },
+  "MINT 1.1.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Banka Botërore 2024",
+    "Qeveria 2023",
+    "Qeveria 2025",
+    "KE 2026"
+   ]
+  },
+  "MINT 1.1.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Banka Botërore 2024",
+    "Qeveria 2025"
+   ]
+  },
+  "MINT 1.1.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2026",
+    "Qeveria 2026",
+    "KE 2026"
+   ]
+  },
+  "MINT 1.4.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Buxheti 2021",
+    "Buxheti 2026"
+   ]
+  },
+  "MINT 1.4.7": {
+   "lloji": "letër",
+   "burimet": [
+    "KIESA 2024",
+    "MINT 2025"
+   ]
+  },
+  "MINT 1.4.8": {
+   "lloji": "letër",
+   "burimet": [
+    "KIESA 2024",
+    "MINT 2025"
+   ]
+  },
+  "MINT 1.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Banka Botërore 2024",
+    "KIESA 2024"
+   ]
+  },
+  "MINT 1.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Banka Botërore 2024",
+    "KIESA 2024",
+    "ZKA 2023"
+   ]
+  },
+  "MINT 1.5.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023",
+    "KIESA 2024",
+    "Banka Botërore 2024"
+   ]
+  },
+  "MINT 1.6.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MINT 2025",
+    "Qeveria 2025"
+   ]
+  },
+  "MINT 1.6.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023",
+    "MBPZHR 2025",
+    "Qeveria 2023"
+   ]
+  },
+  "MINT 1.6.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MINT 2025",
+    "Qeveria 2026"
+   ]
+  },
+  "MINT 1.6.4": {
+   "lloji": "terren",
+   "burimet": [
+    "MINT 2025",
+    "Qeveria 2023"
+   ]
+  },
+  "MINT 1.6.6": {
+   "lloji": "terren",
+   "burimet": [
+    "MBPZHR 2023"
+   ]
+  },
+  "MINT 1.6.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2022",
+    "Buxheti 2026",
+    "Qeveria 2025"
+   ]
+  },
+  "MINT 1.6.8": {
+   "lloji": "terren",
+   "burimet": [
+    "MINT 2025"
+   ]
+  },
+  "MINT 2.1.5": {
+   "lloji": "terren",
+   "burimet": [
+    "KIESA 2024",
+    "Qeveria 2025"
+   ]
+  },
+  "MINT 2.1.6": {
+   "lloji": "terren",
+   "burimet": [
+    "GIZ 2026",
+    "Banka Botërore 2026",
+    "Qeveria 2026"
+   ]
+  },
+  "MINT 2.2.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023",
+    "KIESA 2024"
+   ]
+  },
+  "MINT 2.4.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Buxheti 2021",
+    "Buxheti 2026",
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MINT 3.1.1": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2023",
+    "MINTI 2026",
+    "Qeveria 2026"
+   ]
+  },
+  "MINT 3.1.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KIESA 2024",
+    "MINTI 2026",
+    "Qeveria 2026"
+   ]
+  },
+  "MINT 4.3.1": {
+   "lloji": "terren",
+   "burimet": [
+    "AMK 2026",
+    "Qeveria 2026",
+    "Buxheti 2026"
+   ]
+  },
+  "MINT 4.3.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Buxheti 2022",
+    "Buxheti 2026"
+   ]
+  },
+  "MINT 4.3.8": {
+   "lloji": "letër",
+   "burimet": [
+    "Buxheti 2022",
+    "Buxheti 2026",
+    "Qeveria 2023",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MINT 2022",
+    "MINT/GIZ 2023"
+   ]
+  },
+  "MINT 5.2.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2024",
+    "Qeveria 2026",
+    "KE 2026",
+    "KE 2025"
+   ]
   }
  }
 }

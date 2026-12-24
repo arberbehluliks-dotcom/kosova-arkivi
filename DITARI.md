@@ -382,7 +382,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kontrolli i pavarur:** rishikues i veçantë gjeti gabime në 12 tekste (mes tyre një pohim i gabuar për PISA-n dhe faqe të gabuara të KE 2025) dhe 7 statuse të diskutueshme; u rregulluan para publikimit.
 - **Zbulim për metodën:** treguesit e PKZH-së janë në kolonën e djathtë të planit (`pdftotext -layout`), një për çdo grup x.y; pa ta vlerësimi nuk ka bazë.
 - **Në vazhdim, Shëndetësia (47 të pashqyrtuara):** 14 dokumente u futën për arkivim (raportet vjetore të MSH 2022–2024, SISh, SHSKUK, FSSH, ZKA). Baza e gatshme: KE 2025 f. kap. 28, KE 2026 f. 79–80, Riinvest prill 2026, Programi i projektligjeve 2026–2028 (ligjet e shëndetësisë ende projektligje).
-- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); mbeten MINT 28, MPB 24, MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
+- **Radha pas Shëndetësisë:** MAPL ✅ dhe 18 të Mjedisit ✅ (58); MINT ✅ (59); mbeten MPB 24, MBPZHR 20, MMPHI 14, ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
 
 ### 24.12.2026 (57) — Shëndetësia u shqyrtua e tëra; gabim i arkivit i rregulluar
 - **U bë:** 47 aktivitete të MSH-së te `data/realizimi.json` + `realizimi-matja.json` (tani të gjitha). Të reja: Vonuar 21, Pjesërisht 9, Realizuar 7, Në zbatim 4, Me mangësi 3, Pa të dhëna 2, Pretendim 1. Statuset e vjetra nuk u prekën.
@@ -402,3 +402,10 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **U shqyrtuan 36:** MAPL 18, MMPHI 14, ARPL (PKZH) 4: Pjesërisht 12, Vonuar 9, Realizuar 8, Pa të dhëna 5, Në zbatim 1, Pretendim 1.
 - **Rishikuesi i pavarur** gjeti raportin e MAPL-së për 2022, që nuk e kishim: ai ndryshoi 5 përfundime (studimi i pandemisë ekziston; E-Komunat u hap në 2022, jo 2024; Gjakova është në OGP). Mësim: para «Pa të dhëna» kontrollo raportet vjetore të ministrisë për ÇDO vit 2021–2025.
 - **Pa u verifikuar nga ne drejtpërdrejt** (i lexoi rishikuesi në ueb): AMMK «Degradimi i lumenjve» (HTTP 403 për robotin), MCC, OGP Gjakova, KfW/GTAI, UN-Habitat. Portali i ajrit kërkon kontroll me Chrome.
+
+### 24.12.2026 (59) — Industria, tregtia dhe turizmi (MINT)
+- **U bë:** 27 aktivitete të MINT-it u vlerësuan: 10 Pjesërisht, 9 Vonuar, 5 Pa të dhëna, 3 Realizuar. Statuset ekzistuese nuk u prekën. Burimet kryesore: raporti përfundimtar i Bankës Botërore (CERP, 2024), raporti vjetor i KIESA-s 2024, studimi i parqeve industriale 2026, auditimi i ZKA-së 2023, raporti i turizmit janar–qershor 2025, KE 2025/2026, buxhetet 2021, 2022, 2026.
+- **Gabim i rregulluar:** «MINT 2.4.1» ishte në të vërtetë DZHR 2.4.1 (plani, f. 99). U shtua `kodi_gabim` te `data/kodet-e-ndryshuara.json`, me test. Kur të shtohet aktiviteti i vërtetë MINT 2.4.1 (f. 88), ai rresht duhet hequr.
+- **Rishikuesi i pavarur** ndryshoi 3 statuse dhe 14 tekste (p.sh. vendet e punës në buxhet nuk janë njerëz të punësuar; raporti i turizmit 2025 mungonte në arkiv). Statusi i 1.6.4 u bë «Pjesërisht» pas leximit të atij raporti.
+- **Mësim:** mint.rks-gov.net ridrejton te minti.rks-gov.net; dokumentet e vjetra kërkohen te minti.rks-gov.net/wp-content/uploads/2026/05/ (të njëjtat emra UUID).
+- **Pa u verifikuar në origjinal:** faqja e AMK-së për laboratorin e parapaketimeve (nuk u hap; u lexua vetëm teksti nga kërkimi), raporti i përgjithshëm i inspektimeve 2025 (Google Drive, inspektorati.rks-gov.net/raportet-vjetore/), raportet vjetore të KIESA-s 2021–2023 dhe 2025, datat e katër studimeve të zinxhirit të vlerës.
