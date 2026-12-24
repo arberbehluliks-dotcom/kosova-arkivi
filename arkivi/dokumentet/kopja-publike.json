@@ -43,7 +43,7 @@
   "burimi": "https://arsimi.gov.al/wp-content/uploads/2025/06/Materialet-e-Seminarit-XVII-mbarekombetar-me-mesuesit-e-gjuhes-shqipe-dhe-te-kultures-shqiptare-ne-diaspore-e-ne-mergate-Prishtine-2024.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "2e0b4115d219ee7b9f70db910a404c0ae65106c240c504b283a3089d0e797252",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224163207/https://arsimi.gov.al/wp-content/uploads/2025/06/Materialet-e-Seminarit-XVII-mbarekombetar-me-mesuesit-e-gjuhes-shqipe-dhe-te-kultures-shqiptare-ne-diaspore-e-ne-mergate-Prishtine-2024.pdf"
  },
  "askapi.rks-gov.net/085719f6-0ef0-4365-afa7-9a02c8d10cf5-b5ca5604.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/085719f6-0ef0-4365-afa7-9a02c8d10cf5.pdf",
@@ -2112,6 +2112,12 @@
   "sha256": "dacf1566b5dfe3001027049f5f8eb37f118c22555850cb5691857af36c4d97b8",
   "wayback": ""
  },
+ "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-RATIFIKIMIN-E-MARREVESHJES-PER-STATUSIN-E-FORCAVE-NE--acead871.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/PROJEKTLIGJI-PER-RATIFIKIMIN-E-MARREVESHJES-PER-STATUSIN-E-FORCAVE-NE-MES-TE-REPUBLIKES-SE-KOSOVES-DHE-SHTETIT-TE-KUVAJTIT1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "edacb06939eaa0f3628e838c2ff50ee67ef3723d9bda8b2316cdbe1d8ed93e3d",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES-e07deee6.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/11/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES.pdf",
   "pret_hapesire": "2026-12-24",
@@ -2219,6 +2225,12 @@
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224083942/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Projektligji-per-R.M.-Permiresimi-i-Kujdesit-Shendetesor-Sekondar-dhe-Terciar.pdf"
  },
+ "kryeministri.rks-gov.net/Projektligjit-per-Ratifikimin-e-Marreveshjes-ndermjet-Ministrise-se-Mb-7e9d97c8.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/12/Projektligjit-per-Ratifikimin-e-Marreveshjes-ndermjet-Ministrise-se-Mbr-3.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "16fc41b69d2df538881a2d8cf89c3d2b8aee59df8610d669092149a6d7e3a621",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/RAPORTI-PER-KONSULTIME-2023-3-pdf-67ede341.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/03/RAPORTI-PER-KONSULTIME-2023-3-pdf.pdf",
   "pret_hapesire": "2026-12-24",
@@ -2304,6 +2316,12 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/06/Rregullore-QRK-Nr.-17-2024-e-Punes-se-Qeverise-se-Republikes-se-Kosoves.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "c2ee62ee69d0459e2bb7f097e2b4b7c30fef39fce6a708b62aec786cdc84fcf9",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Rregullore-per-Atashe-te-Mbrojtjes-ddb10116.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/11/Rregullore-per-Atashe-te-Mbrojtjes.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "6a75f04c5dc047a7626b01898ea6db198dc735ed455ff5c841d62ea866e82996",
   "wayback": ""
  },
  "kryeministri.rks-gov.net/SDPAK-2025-2030-Zyrtar-Anglisht-054686b0.pdf": {
@@ -2464,6 +2482,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves-13d73954.pdf",
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224090124/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
+ },
+ "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-208-te-Qeverise-1-compressed-0c3604b6.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/06/Vendimet-e-mbledhjes-se-208-te-Qeverise-1-compressed.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "383ceae689218b73af75ace0ca04f908fe946dd1393a35e67152126a4d120266",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves-1343a06d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
@@ -3262,6 +3286,30 @@
   "burimi": "https://mmphi.rks-gov.net/mmphifolder/OtherDocuments/Plani%20Hap%C3%ABsinor%20PK%20Bjeshk%C3%ABt%20e%20Nemuna.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "ed50998e5986812ae8db9702c39f27c3daec69d2a639ae508f7a8f768a9fc3f0",
+  "wayback": ""
+ },
+ "mod.rks-gov.net/7A98B69D-65C1-4580-8153-650EC218D69E-89219c88.pdf": {
+  "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/7A98B69D-65C1-4580-8153-650EC218D69E.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "a088a67c2a7131c53ad5221f7c623b10f46b001d8b38d29d2a43ac01a623c826",
+  "wayback": ""
+ },
+ "mod.rks-gov.net/Annual-Report-2025-418b99de.pdf": {
+  "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/07/Annual-Report-2025.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "94417fa0ec6de5c0f3cd035281644a7d34da8764aa6e226fd7a34d9929e4ac4d",
+  "wayback": ""
+ },
+ "mod.rks-gov.net/Newsletter-June-2026-1f8b7655.pdf": {
+  "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/07/Newsletter-June-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "de41f1e04b694d4f41b0ad91d849aa7bc548464f29fff444e932dec058b8fba4",
+  "wayback": ""
+ },
+ "mod.rks-gov.net/Newsletter-May-2026-e00d3e61.pdf": {
+  "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/07/Newsletter-May-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "e33a761502204a9d0d9e60d5e5e3744b90662bef05aa5485261bfafd6967e87d",
   "wayback": ""
  },
  "mpb.rks-gov.net/Plani-i-veprimit-te-Strategjise-per-Migrim-36a55e66.pdf": {
