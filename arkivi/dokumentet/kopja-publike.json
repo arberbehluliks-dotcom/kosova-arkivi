@@ -484,8 +484,7 @@
   "burimi": "https://enlargement.ec.europa.eu/document/download/760aacca-4e88-4667-8792-3ed08cdd65c3_en?filename=SWD_2023_692+Kosovo+report_0.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "913351d9bf2bb2bc5a134a8a3764c2494fb8cb5d6f44f7a12320dec31105b307",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": "https://web.archive.org/web/20261224182755/https://enlargement.ec.europa.eu/document/download/760aacca-4e88-4667-8792-3ed08cdd65c3_en?filename=SWD_2023_692+Kosovo+report_0.pdf"
  },
  "enlargement.ec.europa.eu/Kosovo-Report-2022-11c4ff2f.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/system/files/2022-10/Kosovo%20Report%202022.pdf",
@@ -517,7 +516,7 @@
   "burimi": "https://erc.undp.org/evaluation/documents/download/22550",
   "pret_hapesire": "2026-12-24",
   "sha256": "d8654f1b314a1dbe8fa9931c4af799cb93b578b06ceebe81e50b0ea75b4e774d",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224185306/https://erc.undp.org/evaluation/documents/download/22550"
  },
  "extranet.who.int/IAR-COVID-19-Kosovo-5-8-Oct-2021-2e8ac16e.pdf": {
   "burimi": "https://extranet.who.int/sph/sites/default/files/document-library/document/IAR%20COVID-19%20Kosovo%20%285-8%20Oct%202021%29.pdf",
@@ -2214,6 +2213,12 @@
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261209164112/https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Programi-i-Qeverise-se-Kosoves-2021-2025.pdf"
  },
+ "kryeministri.rks-gov.net/Programi-per-Reforma-ne-Ekonomi-2022-24-11488b6b.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Programi-per-Reforma-ne-Ekonomi-2022-24.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "98ae0a365b229e71fa4a01e8bf42bc53285960c825b274601861571f996dcf51",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Projekt-Kodi-Civil-per-Qeveri-b4c5ed28.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projekt-Kodi-Civil-per-Qeveri.pdf",
   "sha256": "12c72d1c3f4de5e7dcee5001553bce2ed38ca5808bc324de6d31c20f4ad4642c",
@@ -3159,6 +3164,12 @@
   "burimi": "https://mfa-ks.net/wp-content/uploads/2022/08/RREGULLOREZKM-NR.01-2022-PE%CC%88R-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNE%CC%88S-NE-MINISTRINE-E-PUNEVE-TE-JASHTME-DHE-DIASPORES.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "7ef227a3e986d93a11530df105f57ba63174dbfd1a2e6cee1c81b9aa9077def3",
+  "wayback": ""
+ },
+ "mfa-ks.net/Rezultatet-preliminare-te-OJQ-ve-qe-KUALIFIKOHEN-per-mbeshtetje-financ-aa618acc.pdf": {
+  "burimi": "https://mfa-ks.net/wp-content/uploads/2024/07/Rezultatet-preliminare-te-OJQ-ve-qe-KUALIFIKOHEN-per-mbeshtetje-financiare.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "0ab058075c0beb9aca68dca86b486e734c00473bb778de3dcf497af148d3113d",
   "wayback": ""
  },
  "mfa-ks.net/THIRRJA-PUBLIKE-FINALE_Diaspora-1992a676.pdf": {
@@ -5088,6 +5099,18 @@
   "sha256": "c86771e7a49c984f800cad0d40f3696b750ada39bbe4322fac5441ed75dfde94",
   "wayback": ""
  },
+ "unmik.unmissions.org/s_2024_741-en-3bf5afca.pdf": {
+  "burimi": "https://unmik.unmissions.org/sites/default/files/s_2024_741-en.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "43e35262e68db9cf5f177cb9029634913ddda5d5d1d528d5157c3b0b0e4fe6e8",
+  "wayback": ""
+ },
+ "unmik.unmissions.org/s_2025_200-en-b5fa7fbf.pdf": {
+  "burimi": "https://unmik.unmissions.org/sites/default/files/s_2025_200-en.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "439ae295ff377fbf6a47a36edf4a5956846f804789cb5f1d17cce0a406e06d2d",
+  "wayback": ""
+ },
  "viti.rks-gov.net/54.dt_.-26.10.2026-Vendim-per-dhenien-e-pelqimit-institucional-dhe-mbe-0fb1cfc2.pdf": {
   "burimi": "https://viti.rks-gov.net/wp-content/uploads/2026/12/54.dt_.-26.10.2026-Vendim-per-dhenien-e-pelqimit-institucional-dhe-mbeshtetjen-komunale-per-zhvillimin-e-projektei-investues-ne-fushen-e-teknologjis.pdf",
   "pret_hapesire": "2026-12-24",
@@ -5267,6 +5290,18 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "www.atk-ks.org/PakojaeRingjalljesEkonomike-70040c05.pdf": {
+  "burimi": "https://www.atk-ks.org/wp-content/uploads/2021/08/PakojaeRingjalljesEkonomike.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "39f6e52a8d46a2c8576818652b9126ab27220194221e31b603a76eb48fa094cd",
+  "wayback": ""
+ },
+ "www.atk-ks.org/Raporti-i-Punes-Janar-Dhjetor-2021-7e0517d3.pdf": {
+  "burimi": "https://www.atk-ks.org/wp-content/uploads/2022/07/Raporti-i-Punes-Janar-Dhjetor-2021.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "0877e655571e2734f341d145cf2b8854c86fd74883657f596eac61f32cfd73e0",
+  "wayback": ""
+ },
  "www.deloitte.com/dttl-tax-kosovohighlights-2026-564de1d8.pdf": {
   "burimi": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-kosovohighlights-2026.pdf",
   "sha256": "3f6018525c7109f95993502161a50b561e88210bc5f64f4bb295233faa382d06",
@@ -5300,6 +5335,12 @@
   "sha256": "879c371e8d27e345c4909ebac7956e51a5729b65817ac30c0f41ba29725f79f3",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.economicsandpeace.org/Global-Peace-Index-2026-Report-d98f5649.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.eeas.europa.eu/Report_Evaluation-EU-support-to-social-protection_2019-23-230d3681.pdf": {
+  "burimi": "https://www.eeas.europa.eu/sites/default/files/documents/2024/Report_Evaluation%20EU%20support%20to%20social%20protection_2019-23.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "66d952a9cd36dea33a0e8e1d8b1716a170ba65293ad5d34e689bdde22c0fdb2f",
   "wayback": ""
  },
  "www.ero-ks.org/Annual-Report-2021-1ca5a597.pdf": {
@@ -5552,6 +5593,12 @@
   "burimi": "https://zka-rks.org/cms/ReportFiles/2024_1510f5bc-1719-410c-94ac-bba8a8e268c0.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "1e076c725691c0103adb6a18c0de13cc8655256de38ed320523c3220f929b92a",
+  "wayback": ""
+ },
+ "zka-rks.org/2024_24e084aa-f75c-4c23-9828-fd8dea53fe6b-448be70c.pdf": {
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2024_24e084aa-f75c-4c23-9828-fd8dea53fe6b.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c9c3fca8a09d84282888017cac996e674ea8166cb484c8b6c7f11bc9ec9744c9",
   "wayback": ""
  },
  "zka-rks.org/2024_6b6840dc-8460-4c6d-857c-76294930b86f-73c87db9.pdf": {
