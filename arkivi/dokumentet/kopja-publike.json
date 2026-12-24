@@ -4654,6 +4654,18 @@
   "verifikuar": "2026-12-15",
   "wayback": ""
  },
+ "rahovec.rks-gov.net/Raporti-i-punes-Janar-Shtator-2026-PDF-91098029.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-punes-Janar-Shtator-2026-PDF.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "6254ee064aea8898c6628004d8c0576d243b7713088b6bbe34edaf72021de8b8",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/Raporti-i-punes-Janar-Shtator-2026-PDF-SCAN-f2970b7c.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-punes-Janar-Shtator-2026-PDF-SCAN.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2e17031415f33d88fc2f5c4be10a5ca57a455f7f41ba5851895e97f6117f6039",
+  "wayback": ""
+ },
  "rahovec.rks-gov.net/Raporti-i-shpenzimeve-Nentor-2026-PDF-df37441d.pdf": {
   "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-Nentor-2026-PDF.pdf",
   "pret_hapesire": "2026-12-24",
@@ -4743,6 +4755,12 @@
   "sha256": "9fea4a6c3e9d5f4612cc03ffeaf064be4009beffa8bb5fa93d42d9383050055f",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/rahovec.rks-gov.net/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026-a3b63849.docx",
   "verifikuar": "2026-12-22",
+  "wayback": ""
+ },
+ "rahovec.rks-gov.net/rAPORTI-JANAR-SHTATOR-ZKKK-40e0ccc4.pdf": {
+  "burimi": "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/rAPORTI-JANAR-SHTATOR-ZKKK.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "44e6c8d7aef3cf6720b1b4f320a935f35a2e3b89af4fbc137723dee609fe89cf",
   "wayback": ""
  },
  "ranillug.rks-gov.net/Vendim-per-raportin-financiar-per-periudhen-janar-dhjetor-2025-419c69a5.pdf": {

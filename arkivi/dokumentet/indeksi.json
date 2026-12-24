@@ -12932,17 +12932,59 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/rAPORTI-JANAR-SHTATOR-ZKKK.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/rAPORTI-JANAR-SHTATOR-ZKKK-40e0ccc4.pdf",
+   "teksti": "",
+   "bajte": 4146030,
+   "sha256": "44e6c8d7aef3cf6720b1b4f320a935f35a2e3b89af4fbc137723dee609fe89cf",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-financiare-komunat",
+   "titulli": "Komuna e Rahovec: RAPORTI JANAR SHTATOR ZKKK",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-punes-Janar-Shtator-2026-PDF-SCAN.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/Raporti-i-punes-Janar-Shtator-2026-PDF-SCAN-f2970b7c.pdf",
+   "teksti": "",
+   "bajte": 837423,
+   "sha256": "2e17031415f33d88fc2f5c4be10a5ca57a455f7f41ba5851895e97f6117f6039",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-financiare-komunat",
+   "titulli": "Komuna e Rahovec: Raporti i punës Janar-Shtator 2026 PDF SCAN",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-punes-Janar-Shtator-2026-PDF.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/Raporti-i-punes-Janar-Shtator-2026-PDF-91098029.pdf",
+   "teksti": "rahovec.rks-gov.net/Raporti-i-punes-Janar-Shtator-2026-PDF-91098029.txt",
+   "bajte": 196697,
+   "sha256": "6254ee064aea8898c6628004d8c0576d243b7713088b6bbe34edaf72021de8b8",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-financiare-komunat",
+   "titulli": "Komuna e Rahovec: Raporti i punës Janar-Shtator 2026 PDF",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 901,
+  "ruajtur": 904,
   "dështuar": 34,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1911261958,
-  "kufiri": 2000000000,
-  "total_urla": 915
+  "bajte": 1916442108,
+  "kufiri": 3000000000,
+  "total_urla": 920
  }
 }
