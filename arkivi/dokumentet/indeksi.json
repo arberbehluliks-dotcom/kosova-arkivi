@@ -10681,17 +10681,59 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://minti.rks-gov.net/wp-content/uploads/2026/05/914BD32F-3445-4BB2-A7DD-F53E1B74E1FE.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "minti.rks-gov.net/914BD32F-3445-4BB2-A7DD-F53E1B74E1FE-06adcc8d.pdf",
+   "teksti": "minti.rks-gov.net/914BD32F-3445-4BB2-A7DD-F53E1B74E1FE-06adcc8d.txt",
+   "bajte": 498990,
+   "sha256": "1946dab1ad8f28a0de8cc085de72126abf43673934a4d6bdea5bb0449067bd39",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-industria",
+   "titulli": "MINTI, Raporti gjashtëmujor 2025 për zbatimin e Strategjisë së Turizmit",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.giz.de/sites/default/files/media/els-document/2026-01/itp-newsletter-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.giz.de/itp-newsletter-2026-1e7f82dd.pdf",
+   "teksti": "www.giz.de/itp-newsletter-2026-1e7f82dd.txt",
+   "bajte": 10387453,
+   "sha256": "deaf1457966c39a0e44732dd8c238946dc8b5fb59ac772d0893d5392ddc41797",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-industria",
+   "titulli": "GIZ, Buletini i Parkut të Inovacionit dhe Trajnimit në Prizren (janar 2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://documents1.worldbank.org/curated/en/099021926120513130/pdf/P506792-9a9da708-54d5-4400-8fee-b5b1a86c553e.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "documents1.worldbank.org/P506792-9a9da708-54d5-4400-8fee-b5b1a86c553e-a269e560.pdf",
+   "teksti": "documents1.worldbank.org/P506792-9a9da708-54d5-4400-8fee-b5b1a86c553e-a269e560.txt",
+   "bajte": 1178985,
+   "sha256": "d4fcd06ad13991e832607b27f22ffb22d7aabc7201ca5d5731ab3159937fdbbf",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-industria",
+   "titulli": "Banka Botërore, dokumenti P506792 për aftësitë dhe parkun në Prizren (2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 755,
+  "ruajtur": 758,
   "dështuar": 7,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1530738720,
+  "bajte": 1542804148,
   "kufiri": 2000000000,
-  "total_urla": 743
+  "total_urla": 746
  }
 }

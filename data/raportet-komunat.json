@@ -16,17 +16,15 @@
   },
   "k-dragash": {
    "emri": "Komuna e Dragash",
-   "postime": 10,
+   "postime": 8,
    "dokumente": {
-    "https://dragash.rks-gov.net/wp-content/uploads/2026/12/22.-Vendim-per-realizimin-e-buxhetit-Janar-Shtator-2026.pdf": "Vendim për miratimin e Raportit Financiar Janar-Shtator 2026",
-    "https://dragash.rks-gov.net/wp-content/uploads/2026/04/2.-Vendim-raporti-financiar-tetor-dhjetor-2025-shqip.pdf": "Vendim për miratimin e Raportit Financiar Tetor-Dhjetor 2025",
-    "https://dragash.rks-gov.net/wp-content/uploads/2026/04/1.-Vendim-Raporti-financiar-janar-dhjetor-2025-shqip.pdf": "Vendim për miratimn e Raportit Vjetor Financiar Janar-Dhjetor 2025",
     "https://dragash.rks-gov.net/wp-content/uploads/2026/10/Raporti-shpenzimeve-Janar-Shtator-2026.pdf": "Raporti-shpenzimeve-Janar-Shtator-2026",
     "https://dragash.rks-gov.net/wp-content/uploads/2026/10/Raporti-shpenzimeve-Janar-Shtator-2026.docx": "Raporti shpenzimeve Janar Shtator 2026",
     "https://dragash.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-shpenzimeve-Janar-Mars-2026.pdf": "Raporti i shpenzimeve Janar-Mars 2026",
     "https://dragash.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-shpenzimeveJanar-Mars-2026-1.docx": "Raporti i shpenzimeve Janar-Mars 2026",
     "https://dragash.rks-gov.net/wp-content/uploads/2026/01/Raporti-shpenzimeveTetor-Dhjetor-TM4-2025.docx": "Raporti-ShpenzimeveTetor-Dhjetor-TM4-2025",
-    "https://dragash.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-realizimit-te-buxhetit-janar-qershor-2025.docx": "Raporti i Shpenzimeve Janar-Shtator 2025"
+    "https://dragash.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-realizimit-te-buxhetit-janar-qershor-2025.docx": "Raporti i Shpenzimeve Janar-Shtator 2025",
+    "https://dragash.rks-gov.net/wp-content/uploads/2026/12/22.-Vendim-per-realizimin-e-buxhetit-Janar-Shtator-2026.pdf": "Vendim për miratimin e Raportit Financiar Janar-Shtator 2026"
    },
    "gabime": [
     "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
@@ -41,7 +39,9 @@
     "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/RAPORTI-FINANCIAR-JANAR-QERSHOR-FINAL-2026-002-i-fundit.docx": "Raporti financiar Janar – Qershor 2026 (word)",
     "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Qershor-2026.pdf": "Raporti financiar Janar – Qershor 2026 (pdf)"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-ferizaj": {
    "emri": "Komuna e Ferizaj",
@@ -207,28 +207,21 @@
   },
   "k-kamenice": {
    "emri": "Komuna e Kamenicë",
-   "postime": 5,
-   "dokumente": {
-    "https://kamenice.rks-gov.net/wp-content/uploads/2026/10/PDF-scan.pdf": "Raporti tre mujor financiar Korrik-Shtator 2026/PDF Scan",
-    "https://kamenice.rks-gov.net/wp-content/uploads/2026/10/02-30268-TM3-Korrik-Shtator.pdf": "Raporti tre mujor financiar Korrik-Shtator 2026/PDF",
-    "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-2026.xlsx": "Raporti tre mujor financiar Korrik-Shtator 2026/Excel",
-    "https://kamenice.rks-gov.net/wp-content/uploads/2026/11/TM3-WORD.docx": "Raporti tre mujor financiar Korrik-Shtator 2026/Word",
-    "https://kamenice.rks-gov.net/wp-content/uploads/2026/07/KOMUNA-E-KAMENICES-TM-2-2026-2.docx": "Raporti tre mujor financiar Prill-Qershor 2026/Word"
-   },
-   "gabime": []
+   "postime": 0,
+   "dokumente": {},
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-kline": {
    "emri": "Komuna e Klinë",
-   "postime": 6,
+   "postime": 1,
    "dokumente": {
-    "https://kline.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-menaxhimit-financiar-janar-shtator-2026.pdf": "Raporti i menaxhimit financiar janar-shtator 2026",
-    "https://kline.rks-gov.net/wp-content/uploads/2026/08/Raport-financiar-janar-qershor-2026.docx": "Raport Financiar Janar – Qershor -2026 WORD",
-    "https://kline.rks-gov.net/wp-content/uploads/2026/08/Raporti-financiar-janar-qershor-2026-TABELAT-NE-EXCEL-2-1.xlsx": "Raporti Financiar Janar-Qershor 2026 – EXCEL",
-    "https://kline.rks-gov.net/wp-content/uploads/2026/08/Raport-i-menaxhimit-financiar-janar-qershor-2026_.pdf": "Raport i Menaxhimit Financiar Janar – Qershor 2026",
-    "https://kline.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-janar-mars-2026-TABELAT-NE-EXCEL.xlsx": "RAPORT I MENAXHIMIT FINANCIAR I KOMUNËS SË KLINËS PËR PERIUDHËN JANAR-MARS 2026-EXCEL",
-    "https://kline.rks-gov.net/wp-content/uploads/2026/04/Raport-financiar-janar-mars-2026.docx": "RAPORT I MENAXHIMIT FINANCIAR I KOMUNËS SË KLINËS PËR PERIUDHËN JANAR-MARS 2026-WORD"
+    "https://kline.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-menaxhimit-financiar-janar-shtator-2026.pdf": "Raporti i menaxhimit financiar janar-shtator 2026"
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-kllokot": {
    "emri": "Komuna e Kllokot",
@@ -316,10 +309,7 @@
    "emri": "Komuna e Partesh",
    "postime": 0,
    "dokumente": {},
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne",
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-peje": {
    "emri": "Komuna e Pejë",
@@ -426,7 +416,9 @@
     "https://ranillug.rks-gov.net/wp-content/uploads/2026/05/Vendim-per-raportin-financiar-per-periudhen-janar-mars-te-vitit-2026.pdf": "Vendim për raportin financiar për periudhën janar – mars të vitit 2026",
     "https://ranillug.rks-gov.net/wp-content/uploads/2026/02/Vendim-per-raportin-financiar-per-periudhen-janar-dhjetor-2025.pdf": "Vendim për raportin financiar për periudhën janar – dhjetor 2025."
    },
-   "gabime": []
+   "gabime": [
+    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
+   ]
   },
   "k-rahovec": {
    "emri": "Komuna e Rahovec",
@@ -487,9 +479,7 @@
     "https://suhareke.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-I-ADMINISTRIMIT-TE-BUXHETIT-JANAR-SHTATOR-2026-SUHAREKE.docx": "RAPORTI FINANCIAR I ADMINISTRIMIT TE BUXHETIT JANAR-SHTATOR 2026-SUHAREKE",
     "https://suhareke.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026-SUJAREKE.pdf": "RAPORTI FINANCIAR JANAR-SHTATOR 2026-SUHAREKE"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-viti": {
    "emri": "Komuna e Viti",
@@ -499,7 +489,7 @@
   },
   "k-vushtrri": {
    "emri": "Komuna e Vushtrri",
-   "postime": 7,
+   "postime": 12,
    "dokumente": {
     "https://vushtrri.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026-Excel.xls": "Raporti financiar Janar-Shtator 2026 (Excel)",
     "https://vushtrri.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026-Scan.pdf": "Raporti financiar Janar-Shtator 2026 (Scan)",
@@ -508,17 +498,13 @@
     "https://vushtrri.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-Janar-Mars-2026-Excel.xls": "Raporti financiar Janar-Mars 2026 (Excel)",
     "https://vushtrri.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-Janar-Mars-2026-SCAN.pdf": "Raporti financiar Janar-Mars 2026 (SCAN)"
    },
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-zubinpotok": {
    "emri": "Komuna e Zubin Potok",
    "postime": 0,
    "dokumente": {},
-   "gabime": [
-    "HTTPConnectionPool(host='127.0.0.1', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne"
-   ]
+   "gabime": []
   },
   "k-zvecan": {
    "emri": "Komuna e Zveçan",
