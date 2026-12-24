@@ -1692,6 +1692,42 @@
   "verifikuar": "2026-12-15",
   "wayback": "https://web.archive.org/web/20261224080612/https://kamenice.rks-gov.net/wp-content/uploads/2026/07/ilovepdf_merged-16_compressed.pdf"
  },
+ "kiesa.rks-gov.net/039C60AB-EE74-4CDE-8E49-7EDD70B5B0CA-6b15f816.pdf": {
+  "burimi": "https://kiesa.rks-gov.net/desk/inc/media/039C60AB-EE74-4CDE-8E49-7EDD70B5B0CA.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "d7605a39fb07a6d9c104605a85bd5dccfe250cf1f0d147549f44c767991c1c9b",
+  "wayback": ""
+ },
+ "kiesa.rks-gov.net/2A2C7E8F-E684-4867-8043-EA8452F21601-53e13056.pdf": {
+  "burimi": "https://kiesa.rks-gov.net/desk/inc/media/2A2C7E8F-E684-4867-8043-EA8452F21601.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "b03447a5d7f0f14d8155e2833b95ef4efe4afd0970afc7f3d0b5194a4d80f3e4",
+  "wayback": ""
+ },
+ "kiesa.rks-gov.net/2E391042-3D82-4155-B028-19B9289D587E-37847a14.pdf": {
+  "burimi": "https://kiesa.rks-gov.net/desk/inc/media/2E391042-3D82-4155-B028-19B9289D587E.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c993ee2e0ed93e44068c8d505c74d35ca4ae9fd2793f7611a31af7824eb771be",
+  "wayback": ""
+ },
+ "kiesa.rks-gov.net/797E6171-635E-4D63-8BEA-35018D76A09A-56a1e6fe.pdf": {
+  "burimi": "https://kiesa.rks-gov.net/desk/inc/media/797E6171-635E-4D63-8BEA-35018D76A09A.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c19658e92569deb15464f14658c66226a66176aa91e110e31e70e9ba0a5c3466",
+  "wayback": ""
+ },
+ "kiesa.rks-gov.net/8B38124D-657F-43CF-ACAB-B9991AD1BFA0-fe27816b.pdf": {
+  "burimi": "https://kiesa.rks-gov.net/desk/inc/media/8B38124D-657F-43CF-ACAB-B9991AD1BFA0.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "a3388a5928304469c077ddfdbd9ef3fa646e25df68a2c8733504b18dacfd19fd",
+  "wayback": ""
+ },
+ "kiesa.rks-gov.net/E80CC423-8850-4A7C-8BAC-9E727BA13174-9fc08e78.pdf": {
+  "burimi": "https://kiesa.rks-gov.net/desk/inc/media/E80CC423-8850-4A7C-8BAC-9E727BA13174.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "1cd3dd52a759f12ab1979f74bf509babb373f7a8f3dd851dbc9870d332e3ccf2",
+  "wayback": ""
+ },
  "kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.pdf": {
   "burimi": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
   "sha256": "ef33819ec4f7cf7682ba7014df382f67195623d1482d3e347b699764d9533444",
@@ -1809,6 +1845,12 @@
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224081506/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/2.-Drafti-i-Projektligjit-per-Sherbimin-e-Jashtem-te-Republikes-se-Kosoves.pdf"
  },
+ "kryeministri.rks-gov.net/Action-Plan-2024-2026-d7af67dd.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Action-Plan-2024-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "b8e4d6e589818d3dae50c54dd6d3fec62cc0430597ba24e24610b3b19f7ead3d",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Izvestaj-ex-post-procene-Zakona-br.-06L-035-o-hidrometeoroloskim-aktiv-5eeda21d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Izvestaj-ex–post-procene-Zakona-br.-06L-035-o-hidrometeoroloskim-aktivnostima.pdf",
   "pret_hapesire": "2026-12-24",
@@ -1826,6 +1868,24 @@
   "pret_hapesire": "2026-12-24",
   "sha256": "662a084a8e1fadfc251c1d9142235cf1832f9a4fb8c55375bb406b6b43e63e21",
   "wayback": "https://web.archive.org/web/20261224081612/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Izvestaj-o-naknadnoj-evaluaciji-Zakona-br.-08.L-177-o-Institutu-za-zlocine-pocinjene-tokom-rata-na-Kosovu.pdf"
+ },
+ "kryeministri.rks-gov.net/Koncept-Document-per-fushen-e-mbikqyrjes-se-tregut-90341f08.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/08/Koncept-Document-per-fushen-e-mbikqyrjes-se-tregut.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "aeb9692f5f1b7a827f9486fb0617ab2cf2de8af6ffdfc25711c620fc69e4234e",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Koncept-Dokumenti-per-Fushen-e-Metrologjise-a0323e4d.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/10/Koncept-Dokumenti-per-Fushen-e-Metrologjise.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "bb67e190dae4a67574251b47b97ef20c0397b2b59475982f232ac78883b6e281",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES-e07deee6.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/11/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c361039f4133d2f22afd9d6cb178bf5aafba31871bfe4212e8634d1c5bd076b4",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Plani-Kombetar-per-Zvillim-2025-2027-f270678b.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/02/Plani-Kombetar-per-Zvillim-2025-2027.pdf",
@@ -1916,6 +1976,18 @@
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224083942/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Projektligji-per-R.M.-Permiresimi-i-Kujdesit-Shendetesor-Sekondar-dhe-Terciar.pdf"
  },
+ "kryeministri.rks-gov.net/RREGULLORE-ZKM-NR.-162026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIM-ce860e73.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR.-162026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-AGJENCISE-SE-METROLOGJISE-SE-KOSOVES1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "833f9585894a0a2f9fd93b62566c98484de00db5214d2e13ad1aac7773ca8fb0",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/RREGULLORE-ZKM-NR.12.2026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES--4a0906fa.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/RREGULLORE-ZKM-NR.12.2026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-ZKM-NR.-06.2026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-N.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "dc35cad8dc0fe2a663bf39590bad04a736520e680ecba4c100904e5ee06cc9d5",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hi-4e6df7a7.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hidrometeorologjike.pdf",
   "pret_hapesire": "2026-12-24",
@@ -1948,6 +2020,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Raporti-per-Vleresimin-Ex-Post-te-Ligjit-Nr.-08.-L-177-per-Institutin--45c31700.pdf",
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224084159/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Raporti-per-Vleresimin-Ex-Post-te-Ligjit-Nr.-08.-L-177-per-Institutin-e-Krimeve-te-Kryera-Gjate-Luftes-ne-Kosove.pdf"
+ },
+ "kryeministri.rks-gov.net/Strategjia-e-Turizmit-2024-2030-1-66e243a5.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Strategjia-e-Turizmit-2024-2030-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "b81cea0d447bd372ce5b02aff2c8cca5de343bfd2854645e0fc600b277d3c795",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Strategjia_dhe_Plani_SHQ-8d7e1db1.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia_dhe_Plani_SHQ.pdf",
@@ -2036,204 +2114,201 @@
   "sha256": "1db74d1d54af59c09d0002af655ec818e23c7fd632b7624cec12fda8b8d286a6",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-16-te-te-Qeverise-se-Republikes-se-Kosoves-8bdb51d1.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": "https://web.archive.org/web/20261224084944/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-16-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves-eccfaa3d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "sha256": "b838f918528cf69ae656d6e98d47fd43ba7b5c5de7e05f04a9d039380d171baa",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves-eccfaa3d.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224085909/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-17-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1-2a967122.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1.pdf",
   "sha256": "494382f5c239ed7db24049189d41764ae3e6cdd65424d3d331b92955cf86f896",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1-2a967122.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224085935/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-18-te-te-Qeverise-se-Republikes-se-Kosoves-1.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed-51004d46.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/05/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed.pdf",
   "sha256": "e348719d52da4a443e49118a310a5afcb57169f62539664af7a728b900738ca7",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed-51004d46.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260607080503/https://kryeministri.rks-gov.net/wp-content/uploads/2026/05/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-compressed.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves-13d73954.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "sha256": "29bd8cb96463b03d1ed95c1786fba3aa01ad590fc3ee3764e7cbd847c8fff848",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves-13d73954.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090124/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves-1343a06d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "sha256": "7436bd2b5121c95cc3e7e33f851c35d6353ebe19682bded3831feaada7814278",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves-1343a06d.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090152/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-21-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves-2187e863.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "sha256": "814e4d349b0ee31cf7a6e83cf5bb04f16f5c8405a298e6796115746cdc0b9f2e",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves-2187e863.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090227/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-23-te-te-Qeverise-se-Republikes-se-Kosoves-f7727b4f.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-23-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "9814077235494e4f9e680e07fefa3f9204275691923dfe597259350d26991d53",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090303/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-23-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-24-t-te-Qeverise-se-Republikes-se-Kosoves-42a141d1.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-24-t-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "c02f59e6978c992ed1621fb7448bb36565ca3c6ca39e5f43b26fdaaae8a9b58e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090335/https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-24-t-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-24-te-te-Qeverise-5f0c8506.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-24-te-te-Qeverise.pdf",
   "sha256": "ea54928f8179288908b1a053e6c75dd04e321cf569113ba98270c588be9d0e9a",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-24-te-te-Qeverise-5f0c8506.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090428/https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-24-te-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-25-te-te-Qeverise-b0bec90f.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-25-te-te-Qeverise.pdf",
   "sha256": "3b9dc16b171f048efd23dd3ba358c3882ae2b281e38437ef47deee5bf0d3cab8",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-25-te-te-Qeverise-b0bec90f.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090456/https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-25-te-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-26-te-te-Qeverise-9e99b328.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-26-te-te-Qeverise.pdf",
   "sha256": "89fcd752a925a7b25b61e8208972641bc8acc5736500fc7dbf71812d9b1ccab3",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-26-te-te-Qeverise-9e99b328.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090538/https://kryeministri.rks-gov.net/wp-content/uploads/2026/06/Vendimet-e-mbledhjes-se-26-te-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-942d4c85.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/07/Vendimet-e-mbledhjes-se-27-te-te-Qeverise.pdf",
   "sha256": "98bea6d643bd79c7583a5075fa5571ac55e2e57a15c7c410448fba3ca5bfa44b",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-942d4c85.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260819204727/https://kryeministri.rks-gov.net/wp-content/uploads/2026/07/Vendimet-e-mbledhjes-se-27-te-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-277-te-te-Qeverise-df81ddc9.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/11/Vendimet-e-mbledhjes-se-277-te-te-Qeverise.pdf",
   "sha256": "ea538a82694183f9513c7005cacaf65dabe07dd88501ec75940a78e925d5daf2",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-277-te-te-Qeverise-df81ddc9.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260608024949/https://kryeministri.rks-gov.net/wp-content/uploads/2025/11/Vendimet-e-mbledhjes-se-277-te-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-280-te-te-Qeverise_-49392711.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/12/Vendimet-e-mbledhjes-se-280-te-te-Qeverise_.pdf",
   "sha256": "d44b24dea0d2704662f94c3f42eba9d8bb1ea3573867501e4e650c867386bf71",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-280-te-te-Qeverise_-49392711.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260608024922/https://kryeministri.rks-gov.net/wp-content/uploads/2025/12/Vendimet-e-mbledhjes-se-280-te-te-Qeverise_.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-285-te-Qeverise-68040742.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/01/Vendimet-e-mbledhjes-se-285-te-Qeverise.pdf",
   "sha256": "3c698997263a7d18d6a19c6a173e9affd1497910bd862ddbf2804ec827cbea91",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-285-te-Qeverise-68040742.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090837/https://kryeministri.rks-gov.net/wp-content/uploads/2026/01/Vendimet-e-mbledhjes-se-285-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-3-te-te-Qeverise-compressed-b0335dbe.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/09/Vendimet-e-mbledhjes-se-3-te-te-Qeverise-compressed.pdf",
   "sha256": "49632802651e9804b737cc902bdeb520d7598cfdbd20ce735e27e79348b40a37",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-3-te-te-Qeverise-compressed-b0335dbe.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090859/https://kryeministri.rks-gov.net/wp-content/uploads/2026/09/Vendimet-e-mbledhjes-se-3-te-te-Qeverise-compressed.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-33-te-te-Qeverise-c0ca6855.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/Vendimet-e-mbledhjes-se-33-te-te-Qeverise.pdf",
   "sha256": "40e6b53a1b3993cf695a94491d1260079ea9ff455a7bf830d3f4f27151197f28",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-33-te-te-Qeverise-c0ca6855.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224090948/https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/Vendimet-e-mbledhjes-se-33-te-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-9-te-te-Qeverise-se-Republikes-se-Kosoves-4e4fb5e1.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-9-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
   "sha256": "e60b0c8f0947a2507a3adcf897ee994f7e9cbb94bf7393f90820993a770dd2d2",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-9-te-te-Qeverise-se-Republikes-se-Kosoves-4e4fb5e1.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224091030/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-9-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-dyte-2-te-Qeverise-e69add19.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Vendimet-e-mbledhjes-se-dyte-2-te-Qeverise.pdf",
   "sha256": "66b326398e19f8638f06530bafd62ef99652295455f6db86760793bbff83ab13",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-dyte-2-te-Qeverise-e69add19.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260608024119/https://kryeministri.rks-gov.net/wp-content/uploads/2026/02/Vendimet-e-mbledhjes-se-dyte-2-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-katert-4-te-Qeverise-765a9007.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/03/Vendimet-e-mbledhjes-se-katert-4-te-Qeverise.pdf",
   "sha256": "09941ed8e158d95752421118920ac82fd9f8313d1c5d0ef342aa68c3fc0dc74c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-katert-4-te-Qeverise-765a9007.pdf",
   "verifikuar": "2026-12-17",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224091126/https://kryeministri.rks-gov.net/wp-content/uploads/2026/03/Vendimet-e-mbledhjes-se-katert-4-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise-4fc51b1e.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/03/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise.pdf",
   "sha256": "e15113a3bb8213ee702364807486ebf9aa7256076863d35243f99c953de06b0e",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise-4fc51b1e.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261205070818/https://kryeministri.rks-gov.net/wp-content/uploads/2026/03/Vendimet-e-mbledhjes-se-shtate-7-te-Qeverise.pdf"
  },
  "kryeministri.rks-gov.net/Vendimi_dhe_Koncept-dokumenti_shqip-37bedc75.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimi_dhe_Koncept-dokumenti_shqip-.pdf",
   "sha256": "3e53c9e9d6daff326ee62bef5d73397868dcae4720752bddcc9ad1bbb498c2cc",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimi_dhe_Koncept-dokumenti_shqip-37bedc75.pdf",
   "verifikuar": "2026-12-16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224091229/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimi_dhe_Koncept-dokumenti_shqip-.pdf"
  },
  "legalpoliticalstudies.org/GLPS-Reform-Agenda-Update-Kosovo-March-2026-2db24397.pdf": {
   "burimi": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf",
   "sha256": "f72c041fe724d9a2e9a9d9b988febde89d0975b8e371fb852195d1a81e4dca97",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/legalpoliticalstudies.org/GLPS-Reform-Agenda-Update-Kosovo-March-2026-2db24397.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261127062051/https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf"
  },
  "legalpoliticalstudies.org/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave-e1e25e69.pdf": {
   "burimi": "https://legalpoliticalstudies.org/wp-content/uploads/2026/07/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf",
   "sha256": "da1f4340b6f99214486b4dcbeca631cb0ac3b7368cfc2a5e83ea5bf02ecd59c9",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/legalpoliticalstudies.org/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave-e1e25e69.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224091337/https://legalpoliticalstudies.org/wp-content/uploads/2026/07/WeBER-GLPS-Monitorimi-Zhvillimi-dhe-Koordinimi-i-Politikave.pdf"
  },
  "legalpoliticalstudies.org/eu_reform_barometershkurt_2025-23aa10ee.pdf": {
   "burimi": "https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf",
   "sha256": "d785835573a0ea91a4fa2b2c843e58f232a567baee5f801551361d196eca9345",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/legalpoliticalstudies.org/eu_reform_barometershkurt_2025-23aa10ee.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261202190828/https://legalpoliticalstudies.org/wp-content/uploads/2025/03/eu_reform_barometershkurt_2025.pdf"
  },
  "levizjafol.org/86-Programi-i-Qeversie-ALB04-1aa3eabd.pdf": {
   "burimi": "https://levizjafol.org/wp-content/uploads/2025/02/86-Programi-i-Qeversie-ALB04.pdf",
   "sha256": "eaf2e80d5f6f4331e6ae41c460a05a09d5ba4fc5f727e48ae1ad33e9a82f7633",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/levizjafol.org/86-Programi-i-Qeversie-ALB04-1aa3eabd.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261205001418/https://levizjafol.org/wp-content/uploads/2025/02/86-Programi-i-Qeversie-ALB04.pdf"
  },
  "levizjafol.org/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjeto-29d4a4e6.pdf": {
   "burimi": "https://levizjafol.org/wp-content/uploads/2025/02/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf",
   "sha256": "0a3823aac402774048a2df8d5a05dc55dd2ae1416787a4e9decaef088c7a7737",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/levizjafol.org/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjeto-29d4a4e6.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 200
+  "wayback": "https://web.archive.org/web/20261209163705/https://levizjafol.org/wp-content/uploads/2025/02/Plani-Strategjik-dhe-Operacional-i-Qeverise-per-periudhen-janar-dhjetor-2024_fin.pdf"
  },
  "lidhjademokratike.eu/113_ZOTIMET_LDK_BOOKLET-60304b1a.pdf": {
   "burimi": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
   "sha256": "4e406da9488a2dfd58f4a7b1b1c9c7b44bc240149df816b27e4e845cdcc63a71",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lidhjademokratike.eu/113_ZOTIMET_LDK_BOOKLET-60304b1a.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261224091510/https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf"
  },
  "lidhjademokratike.eu/Programi_Botimi-i-trete-5d8e6ffa.pdf": {
   "burimi": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
@@ -4772,6 +4847,18 @@
   "sha256": "3e2474add17bb137af2be327e013f63bf877093914ba316d40db621841c867ae",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2026_fa09dc4b-84f9-4f84-8bee-bc8d16f38013-cb1a616c.pdf",
   "verifikuar": "2026-12-17",
+  "wayback": ""
+ },
+ "zka-rks.org/Raporti-Vjetor-i-Auditimit-2022-shqip-3a952d40.pdf": {
+  "burimi": "https://zka-rks.org/cms/uploads/2023/08/Raporti-Vjetor-i-Auditimit-2022-shqip.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "1eb4ea545639125a695246134e703748ba829cdacbc570407681cecb1088e4df",
+  "wayback": ""
+ },
+ "zka-rks.org/Raporti_Audititmit_MINT_KIESA-shqip-62f14569.pdf": {
+  "burimi": "https://zka-rks.org/cms/uploads/2023/05/Raporti_Audititmit_MINT_KIESA-shqip.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "eb32f6381240a49aac68f3c19647bfda564cfaf43148ae70c5702eb79d21f93f",
   "wayback": ""
  },
  "zubinpotok.rks-gov.net/DRAFT-Statuti-i-Komunes-se-Zubin-Potokut-ANGLISHT-2c97b704.pdf": {
