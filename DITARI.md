@@ -455,3 +455,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kërkuar e pa gjetur:** rregullorja, planet, bordi dhe botimet e Akademisë Diplomatike, auditimi i punësimeve dhe i gradave, strategjitë e lobimit, analizat e remitencave të ministrisë, baza e ekspertëve, shoqatat e juristëve, kuizet, udhërrëfyesi i kalave, festivalet me fëmijë, Këshilli i Diasporës, strategjia për diplomaci publike. Auditimet e ZKA-së për MPJD-në 2023–2025 nuk dalin në kërkim (menuja «Institucioni» te zka-rks.org pret Chrome).
 - **Kërkimi sipas domenit** (`allowed_domains`: mfa-ks.net, arkivi.mfa-ks.net) dha shumë më tepër se kërkimi i përgjithshëm.
 - **Radha:** MKRS 136, pastaj të voglat (MMK 9, MFPT 3, ME 3, MM, PKZH, DL, DRAKD nga 2, ShKK, DZHR, DPTTIK, AKK nga 1).
+
+### 24.12.2026 (65) — Kultura, Rinia dhe Sporti (MKRS)
+- **U bë:** 136 aktivitete u vlerësuan: 54 Pjesërisht, 37 Pa të dhëna, 29 Realizuar, 14 Vonuar, 2 Pretendim (3.x/4.x). Statuset ekzistuese nuk u prekën. Dokumentet: grupi `realizimi-mkrs` dhe buxheti 2021, vjetari i ASK-së 2023, SHSKUK 2024.
+- **Dy rishikues të pavarur** kërkuan ndryshim në 62 nga 136 tekste dhe në 9 statuse. Çdo vërejtje u kontrollua në burim para se të pranohej. Statuset: 1.3.3, 2.5.2 dhe 3.1.4 u bënë Realizuar; 1.5.1, 3.2.4, 3.4.1, 3.4.4 dhe 4.8.4 Pa të dhëna; 4.4.2 Vonuar.
+- **Mësim 1:** kolona «Baza» e planit 2025–2027 NUK ka vit. Mos shkruaj «në vitin 2025 ishin…»; shkruaj «plani niset nga…». Disa vlera janë marrë nga plani 2023–2025.
+- **Mësim 2:** raporti i Qeverisë për gjysmën e parë të vitit 2023 lexohet nga Excel-i (`arkivi/dokumentet/ngarkuar/230725_…TM1_TM2_2023.xlsx`, fleta «PKZH e vleresuar »), jo nga .txt: në tekst përgjigjja ndahet nga rreshti i vet dhe del te aktiviteti i gabuar.
+- **Mësim 3:** shuma «shpenzuar deri 2025» në buxhet mblidhet që nga nisja e projektit (p.sh. 2009 ose 2012); krahaso me buxhetin 2021 para se ta quash punë të këtij plani.
+- **Vetëm nga titujt e kërkimit (mkrs-ks.org kthen HTTP 403):** 1.2.1, 1.7.2, 1.4.6, 1.5.2, 2.3.1, 2.3.2, 3.3.3, 4.1.5. Kontrolloji me Chrome.
+- **Kërkuar e pa gjetur:** plani i ri për konservimin e integruar, kinematë, fondi i skenës së pavarur, numri i lexuesve pas 2021, kodi i qeverisjes së mirë në sport, qendra e rehabilitimit për të rinj, stadiumet e përshtatura për personat me aftësi të kufizuara.
+- **Radha:** të voglat (28): MMK 9, MFPT 3, ME 3, MM, PKZH, DL, DRAKD nga 2, ShKK, DZHR, DPTTIK, AKK nga 1.
