@@ -3,13 +3,13 @@
   "burimi": "https://akf.rks-gov.net/wp-content/uploads/2025/05/RaportiVjetor2024.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "93098725836615fc5bab549868d351b0d066c58ab88aace63cf13e537e656b2f",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224113949/https://akf.rks-gov.net/wp-content/uploads/2025/05/RaportiVjetor2024.pdf"
  },
  "akk.rks-gov.net/raport-vjetor-akk-2025-25032026-057a3997.pdf": {
   "burimi": "https://akk.rks-gov.net/storage/app/media/raport-vjetor-akk-2025-25032026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "a78e6df127bbdd8cb323d7dd86ba7ae3bd9a506e34e66365680904c72b68ae01",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114018/https://akk.rks-gov.net/storage/app/media/raport-vjetor-akk-2025-25032026.pdf"
  },
  "akreditimi.rks-gov.net/Annual_Work_Report_-of_-KSHC_AKA-2025-c53c4979.pdf": {
   "burimi": "https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf",
@@ -317,7 +317,7 @@
   "burimi": "https://documents1.worldbank.org/curated/en/099210503012324781/pdf/BOSIB-e4cfd3f7-211f-4dbe-b414-71a122ff138c.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "23af3c1898a64565cedf6f04444d194a1783ba1ae41674b9f430593fa4be559a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114152/https://documents1.worldbank.org/curated/en/099210503012324781/pdf/BOSIB-e4cfd3f7-211f-4dbe-b414-71a122ff138c.pdf"
  },
  "documents1.worldbank.org/BOSIB168eb51730111a2671667dc6908844-5a877693.pdf": {
   "burimi": "https://documents1.worldbank.org/curated/en/099050224104021527/pdf/BOSIB168eb51730111a2671667dc6908844.pdf",
@@ -335,7 +335,7 @@
   "burimi": "https://documents1.worldbank.org/curated/en/099102225071014459/pdf/P178162-03f75e44-cdd8-4786-9ee4-3509d764b18f.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "73900943dc3d359a6449952bf7d5d5efc1bdb1443c9763ac46e0a1af8def552c",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114215/https://documents1.worldbank.org/curated/en/099102225071014459/pdf/P178162-03f75e44-cdd8-4786-9ee4-3509d764b18f.pdf"
  },
  "documents1.worldbank.org/P1813201033cf70518d3b117cd10a7f41d-5d45a00f.pdf": {
   "burimi": "https://documents1.worldbank.org/curated/en/099062524135521211/pdf/P1813201033cf70518d3b117cd10a7f41d.pdf",
@@ -1373,7 +1373,8 @@
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/1.1.1.1.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "067ac97a9d91bd7e87bb6caa7dbab28dff513452ad7d49e10a300d2cfc392231",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "integrimievropian.rks-gov.net/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-3f65bd78.docx": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-of-Flood-Protection-Infrastructure-in-Kosovos-Four-River-Basins-SQ-1.docx",
@@ -1893,6 +1894,12 @@
   "sha256": "b8e4d6e589818d3dae50c54dd6d3fec62cc0430597ba24e24610b3b19f7ead3d",
   "wayback": "https://web.archive.org/web/20261117175846/https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Action-Plan-2024-2026.pdf"
  },
+ "kryeministri.rks-gov.net/Draft-PMMS-Projekti-i-Qeverisjes-Digjitale-te-Kosoves-c93afd81.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/12/Draft-PMMS-Projekti-i-Qeverisjes-Digjitale-te-Kosoves.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "afd6dd7b012b49b2e8d485959cf75ec4c2e03f6157ea795a8cba5085f5fd45bd",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Izvestaj-ex-post-procene-Zakona-br.-06L-035-o-hidrometeoroloskim-aktiv-5eeda21d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Izvestaj-ex–post-procene-Zakona-br.-06L-035-o-hidrometeoroloskim-aktivnostima.pdf",
   "pret_hapesire": "2026-12-24",
@@ -2022,7 +2029,7 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR.-15-2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "327a69a0614e56f6987679c952445fc2669a5fc2a027fc34def4ceedc3a0955e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114315/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR.-15-2026.pdf"
  },
  "kryeministri.rks-gov.net/RREGULLORE-ZKM-NR.-162026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIM-ce860e73.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR.-162026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-AGJENCISE-SE-METROLOGJISE-SE-KOSOVES1.pdf",
@@ -2073,7 +2080,7 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/01/STRATEGJIA-E-REFORMES-SE-ADMINISTRATES-PUBLIKE-2022-2027.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "ffe9c2408ed9aac502eaa2f9301a698e53e8ca30458af8e3aa043a99a7dca0fe",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114342/https://kryeministri.rks-gov.net/wp-content/uploads/2023/01/STRATEGJIA-E-REFORMES-SE-ADMINISTRATES-PUBLIKE-2022-2027.pdf"
  },
  "kryeministri.rks-gov.net/Strategjia-e-Turizmit-2024-2030-1-66e243a5.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Strategjia-e-Turizmit-2024-2030-1.pdf",
@@ -2834,138 +2841,145 @@
   "sha256": "1d8ec05f855e6dd4c7a99cbc121a5b7f04c68f1da55e0ad1e5fb94a878bbef44",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceejugut.rks-gov.net/Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb-052f16ac.docx",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261129012626/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Draft-PLV-Mitrovice-e-Jugut-15.06.26-serb.docx"
  },
  "mitroviceejugut.rks-gov.net/Material-shtese-2c9beaf3.pdf": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Material-shtese.pdf",
   "sha256": "4ab9239c2802c1224b51dbb0a2fa918aa5ae4807d6880040c1261c338dcfc503",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceejugut.rks-gov.net/Material-shtese-2c9beaf3.pdf",
   "verifikuar": "2026-12-19",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114436/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Material-shtese.pdf"
  },
  "mitroviceejugut.rks-gov.net/Raport-Janar-Shtator-2026-KPQDP-1-d9a14a59.pdf": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/10/Raport-Janar-Shtator-2026-KPQDP-1.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "2ba78a66eff9e9ece40ecd9b54b52edba27b3d546a71b728808758099f3d4f12",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114506/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/10/Raport-Janar-Shtator-2026-KPQDP-1.pdf"
  },
  "mitroviceejugut.rks-gov.net/Raport-nga-takimi-i-dyte-publik-i-Kryetarit-me-qytetare-per-vitin-2025-46f7f4aa.pdf": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/01/Raport-nga-takimi-i-dyte-publik-i-Kryetarit-me-qytetare-per-vitin-2025.pdf",
   "sha256": "c6e97dd74ae38b7e8601cd21849b88dc5562199e83446f842a3c53fc8c54030f",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceejugut.rks-gov.net/Raport-nga-takimi-i-dyte-publik-i-Kryetarit-me-qytetare-per-vitin-2025-46f7f4aa.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114535/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/01/Raport-nga-takimi-i-dyte-publik-i-Kryetarit-me-qytetare-per-vitin-2025.pdf"
  },
  "mitroviceejugut.rks-gov.net/Raporti-Financiar-JANAR-SHTATOR-2026-Kuvend-ba82e877.pdf": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-JANAR-SHTATOR-2026-Kuvend.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "30ebf43de3eeecfe9d0476e64bacb6b96b9b14779cb0d1fbddeb61267b4c8d80",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114557/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-JANAR-SHTATOR-2026-Kuvend.pdf"
  },
  "mitroviceejugut.rks-gov.net/Raporti-Financiar-JANAR-SHTATOR-2026-a7ab746d.docx": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-JANAR-SHTATOR-2026.docx",
   "pret_hapesire": "2026-12-24",
   "sha256": "ed6949b96621cc13e1f44e051d22e61b9b04e81c41cf7d7b303e9d1a415e1e88",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114626/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/11/Raporti-Financiar-JANAR-SHTATOR-2026.docx"
  },
  "mitroviceejugut.rks-gov.net/Raporti-gjate-mujor-i-punes-ne-QKMF-eb18c4d0.pdf": {
   "burimi": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Raporti-gjate-mujor-i-punes-ne-QKMF.pdf",
   "sha256": "c8b9cb86fd67bab75c7a239fa04e40773498289ebc40a36df251e7f0ddea8e8c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceejugut.rks-gov.net/Raporti-gjate-mujor-i-punes-ne-QKMF-eb18c4d0.pdf",
   "verifikuar": "2026-12-15",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114658/https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/07/Raporti-gjate-mujor-i-punes-ne-QKMF.pdf"
  },
  "mitroviceeveriut.rks-gov.net/Plani-i-Punes-2025-d4332a48.pdf": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf",
   "sha256": "06b3dc51a1f9ceedc307387fdf387f8f2de57c5854d062eaa362894359a0e8f0",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceeveriut.rks-gov.net/Plani-i-Punes-2025-d4332a48.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20250628211027/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Punes-2025.pdf"
  },
  "mitroviceeveriut.rks-gov.net/Raporti-Financiar-JANAR-MARS-2026-c0c285dc.docx": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/04/Raporti-Financiar-JANAR-MARS-2026.docx",
   "pret_hapesire": "2026-12-24",
   "sha256": "4355a44cf1f139f81febb5591bf893f1b5f1d7264e1622edb7e229736b88f2e7",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114757/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/04/Raporti-Financiar-JANAR-MARS-2026.docx"
  },
  "mitroviceeveriut.rks-gov.net/Raporti-Financiar-Janar-Mars-2026-4801c11c.pdf": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/04/Raporti-Financiar-Janar-Mars-2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "c7652a1fdfe5a04ef1c3bc486b94be8170d0ceeb3b5436188344eead0d266947",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114825/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/04/Raporti-Financiar-Janar-Mars-2026.pdf"
  },
  "mitroviceeveriut.rks-gov.net/Raporti-Financiar-Janar-dhjetor-2025-5fa498a0.pdf": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiar-Janar-dhjetor-2025.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "8c0a2d05bb76db3478fd7c6ff81e132ef7c3977d106f3c9ecc5f00f607a7fc9e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114928/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiar-Janar-dhjetor-2025.pdf"
  },
  "mitroviceeveriut.rks-gov.net/Raporti-Financiare-Janar-Dhjetor-2025-14.01.2025-def75635.docx": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiare-Janar-Dhjetor-2025-14.01.2025.docx",
   "pret_hapesire": "2026-12-24",
   "sha256": "03807698d7045bce618583148a02971ad76ac7ad3c04de9a5b9e01c444d6b876",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224114952/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiare-Janar-Dhjetor-2025-14.01.2025.docx"
  },
  "mitroviceeveriut.rks-gov.net/Raporti-i-Punes-Janar-Qershor-2025-02f4291a.pdf": {
   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf",
   "sha256": "5ea633cfcc7e49fe0f974d2574cad2bfdac8cfa6cbd6e7f79570710ebeabd122",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/mitroviceeveriut.rks-gov.net/Raporti-i-Punes-Janar-Qershor-2025-02f4291a.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224115020/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf"
  },
  "mmphi.rks-gov.net/2024_8aaaa230-750b-444e-9e9d-8434da2a3893-9317e31a.pdf": {
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2024_8aaaa230-750b-444e-9e9d-8434da2a3893.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "88abbda76c45cac2791fbcf35174669f1b71a1a7d16d4bc54130400d9cf22b5c",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20240802023001/https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2024_8aaaa230-750b-444e-9e9d-8434da2a3893.pdf"
  },
  "mpb.rks-gov.net/Plani-i-veprimit-te-Strategjise-per-Migrim-36a55e66.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/3851/Plani%20i%20veprimit%20te%20Strategjise%20per%20Migrim.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "3fde73b4c1df271e01047c67755433dd03e48260aff5866ab0c6fe31058db19b",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224115158/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/3851/Plani%20i%20veprimit%20te%20Strategjise%20per%20Migrim.pdf"
  },
  "mpb.rks-gov.net/Profili-i-Migrimit-2024-a6ebd222.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12430/Profili%20i%20Migrimit%202024%20.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "fa06e777b66f08ea1a434872be99d05b6f1eb961b840f3dba41291236ea4c64e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224115225/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12430/Profili%20i%20Migrimit%202024%20.pdf"
  },
  "mpb.rks-gov.net/Raporti-i-permbushjes-se-planit-te-performances-p-r-2025_AKF-04fe8fed.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12479/Raporti%20i%20permbushjes%20se%20planit%20te%20performances%20p%C3%ABr%202025_AKF.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "481cebe528931863b10fd2eebd0f90eab511d0ab497c923ccb591c38d38d6638",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "mpb.rks-gov.net/STRATEGY-ON-MIGRATION-e874ddea.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2601/STRATEGY%20ON%20MIGRATION.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "91c7ddf497352677ac2d3635c960f4343882b7c8032a3c7a55c225f4af405a90",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224115320/https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2601/STRATEGY%20ON%20MIGRATION.pdf"
  },
  "mpb.rks-gov.net/Strategjia-p-r-Siguri-Kibernetike---ALB.-c4b5c91c.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2692/Strategjia%20p%C3%ABr%20Siguri%20Kibernetike%20-%20ALB..pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "9c4b56e6348999ee4281572e8392532760aad7638dfe7b42f68402099daf2b73",
+  "wayback": "https://web.archive.org/web/20250928011154/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2692/Strategjia%20p%C3%ABr%20Siguri%20Kibernetike%20-%20ALB..pdf"
+ },
+ "mpb.rks-gov.net/UDH-ZIMI-ADMINISTRATIV-MPB-NR.04-2023-P-R-REGJISTRIMIN-E-MJETEVE-aea3a5f6.pdf": {
+  "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2657/UDH%C3%8BZIMI%20ADMINISTRATIV%20(MPB)%20NR.04-2023%20P%C3%8BR%20REGJISTRIMIN%20E%20MJETEVE.PDF",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7636e07896c3489d8e979abbbd8873e8c373a45be84e1ef2b57a19c78e8d5c21",
   "wayback": ""
  },
  "mpb.rks-gov.net/ang.-Raporti-p-r-Menaxhimin-e-Burimeve-Njer-zore-2024-Shtator-2025-93fafd09.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/9318/ang.%20Raporti%20p%C3%ABr%20Menaxhimin%20e%20Burimeve%20Njer%C3%ABzore%202024%20Shtator%202025.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "60eedd4c5f8febf6433d343fa43622722bcb51a20c95da36779f978ab3053b52",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224115424/https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/9318/ang.%20Raporti%20p%C3%ABr%20Menaxhimin%20e%20Burimeve%20Njer%C3%ABzore%202024%20Shtator%202025.pdf"
  },
  "mpb.rks-gov.net/e-Government-Strategy-Kosovo-2023-2027-b96c4b68.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2700/e-Government%20Strategy%20Kosovo%202023-2027.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "663ba21dcafd8a174d49c2d169b87bae0986b7aa1a5af6b11e5ab720853ea0ee",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260924020431/https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/2700/e-Government%20Strategy%20Kosovo%202023-2027.pdf"
  },
  "mpb.rks-gov.net/english-511de826.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/6176/english.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "f4130a0b96130b68084a72663448d58f239df2630a310d4912dbc904316b02d4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260627153321/https://mpb.rks-gov.net/Uploads/Documents/Pdf/EN/6176/english.pdf"
  },
  "msh.rks-gov.net/DownloadDocument-12-7dd2d382.pdf": {
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/07/DownloadDocument-12.pdf",
@@ -4783,6 +4797,12 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "www.opengovpartnership.org/Kosovo_2023-2025_Results-Report_SQ-67bf2154.pdf": {
+  "burimi": "https://www.opengovpartnership.org/wp-content/uploads/2026/08/Kosovo_2023-2025_Results-Report_SQ.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7493c4ff0d3b291b75e6ae3dbe37475e494bd5625a1208457e0ecf5ef7767459",
+  "wayback": ""
+ },
  "www.parlament.gv.at/imfname_11697301-0c48eeed.pdf": {
   "burimi": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf",
   "sha256": "2503daff454afcdada7cb73b5fb0b9b4dccaae2c672e40a75096fd53a75e5194",
@@ -4802,6 +4822,12 @@
   "sha256": "611820d280d5241ba14dd8da2ac9a2be4add5c0c368f87bcce28cd363d2641db",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.prishtinaonline.com/raporti_i_kryetarit_2023-47248fd5.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.respaweb.eu/c0c3247a9499e3327ad75a06e7dfde22-a9d7ece6.pdf": {
+  "burimi": "https://www.respaweb.eu/download/doc/Regional+Comparative+Analysis+on+Integrity+in+the+Public+Sector+in+the+Western+Balkans.pdf/c0c3247a9499e3327ad75a06e7dfde22.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "2087d4e011de712898579721b26a752d352578191ac544621892351b5266a1da",
   "wayback": ""
  },
  "www.riinvestinstitute.org/Financing_and_digitalisation1775831414-f7c48a3c.pdf": {
@@ -4920,6 +4946,12 @@
   "burimi": "https://zka-rks.org/cms/ReportFiles/2025_e17c7bbb-f705-45ba-93b6-14a2684f5390.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "ab9060b709daf9fd6b7fcddf384597c053c3209993ced2bfaa23dcdc28092e87",
+  "wayback": ""
+ },
+ "zka-rks.org/2025_f55bfd12-deb7-4182-a525-d74fdb2a25fe-cb1416e6.pdf": {
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2025_f55bfd12-deb7-4182-a525-d74fdb2a25fe.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "92f2df7487174701bb4d88f106dfac531d9093229d655e448947c1fbbb4caf33",
   "wayback": ""
  },
  "zka-rks.org/2026_065a4f88-60e1-46fb-84b3-2a56bfe9911b-9036d818.pdf": {

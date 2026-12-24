@@ -10947,17 +10947,87 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2022/12/Draft-PMMS-Projekti-i-Qeverisjes-Digjitale-te-Kosoves.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Draft-PMMS-Projekti-i-Qeverisjes-Digjitale-te-Kosoves-c93afd81.pdf",
+   "teksti": "kryeministri.rks-gov.net/Draft-PMMS-Projekti-i-Qeverisjes-Digjitale-te-Kosoves-c93afd81.txt",
+   "bajte": 1770086,
+   "sha256": "afd6dd7b012b49b2e8d485959cf75ec4c2e03f6157ea795a8cba5085f5fd45bd",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-punet-e-brendshme",
+   "titulli": "Kryeministria, drafti i Planit mjedisor e social të Projektit për Qeverisje Digjitale (dhjetor 2022)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.respaweb.eu/download/doc/Regional+Comparative+Analysis+on+Integrity+in+the+Public+Sector+in+the+Western+Balkans.pdf/c0c3247a9499e3327ad75a06e7dfde22.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.respaweb.eu/c0c3247a9499e3327ad75a06e7dfde22-a9d7ece6.pdf",
+   "teksti": "www.respaweb.eu/c0c3247a9499e3327ad75a06e7dfde22-a9d7ece6.txt",
+   "bajte": 1687514,
+   "sha256": "2087d4e011de712898579721b26a752d352578191ac544621892351b5266a1da",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-punet-e-brendshme",
+   "titulli": "ReSPA, analiza rajonale për integritetin në sektorin publik (qershor 2025, anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2657/UDH%C3%8BZIMI%20ADMINISTRATIV%20(MPB)%20NR.04-2023%20P%C3%8BR%20REGJISTRIMIN%20E%20MJETEVE.PDF": {
+   "statusi": "ruajtur",
+   "skedari": "mpb.rks-gov.net/UDH-ZIMI-ADMINISTRATIV-MPB-NR.04-2023-P-R-REGJISTRIMIN-E-MJETEVE-aea3a5f6.pdf",
+   "teksti": "mpb.rks-gov.net/UDH-ZIMI-ADMINISTRATIV-MPB-NR.04-2023-P-R-REGJISTRIMIN-E-MJETEVE-aea3a5f6.txt",
+   "bajte": 3972607,
+   "sha256": "7636e07896c3489d8e979abbbd8873e8c373a45be84e1ef2b57a19c78e8d5c21",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-punet-e-brendshme",
+   "titulli": "MPB, Udhëzimi administrativ 04/2023 për regjistrimin e mjeteve",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.opengovpartnership.org/wp-content/uploads/2026/08/Kosovo_2023-2025_Results-Report_SQ.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.opengovpartnership.org/Kosovo_2023-2025_Results-Report_SQ-67bf2154.pdf",
+   "teksti": "www.opengovpartnership.org/Kosovo_2023-2025_Results-Report_SQ-67bf2154.txt",
+   "bajte": 694459,
+   "sha256": "7493c4ff0d3b291b75e6ae3dbe37475e494bd5625a1208457e0ecf5ef7767459",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-punet-e-brendshme",
+   "titulli": "OGP, raporti i rezultateve për Kosovën 2023-2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://zka-rks.org/cms/ReportFiles/2025_f55bfd12-deb7-4182-a525-d74fdb2a25fe.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2025_f55bfd12-deb7-4182-a525-d74fdb2a25fe-cb1416e6.pdf",
+   "teksti": "zka-rks.org/2025_f55bfd12-deb7-4182-a525-d74fdb2a25fe-cb1416e6.txt",
+   "bajte": 2824629,
+   "sha256": "92f2df7487174701bb4d88f106dfac531d9093229d655e448947c1fbbb4caf33",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-punet-e-brendshme",
+   "titulli": "ZKA, Raporti Vjetor i Auditimit 2024",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 774,
+  "ruajtur": 779,
   "dështuar": 7,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1603187456,
+  "bajte": 1614136751,
   "kufiri": 2000000000,
-  "total_urla": 762
+  "total_urla": 767
  }
 }
