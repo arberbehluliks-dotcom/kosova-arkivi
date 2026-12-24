@@ -254,6 +254,17 @@ def test_draftet_e_ai_mbajne_vetem_te_verifikueshmen():
     assert [x["gjendja"] for x in json.loads((d / "draftet-dokumente.json").read_text())["draftet"]] == ["miratuar", "pret-miratimin"]
     assert k == 0   # pa çelës API: asnjë dështim
 
+def test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme():
+    """24.12.2026: faqja e re e MSH-së ktheu një njoftim kontrate për 7 adresa të vjetra dhe roboti i ruajti si raporte vjetore."""
+    import arkivo as Ar, json, pathlib
+    B = "https://m.net/Documents/DownloadDocument?fileName="; D = {B + "a.pdf": {"sha256": "1"}}
+    assert Ar.i_njejti_per_adresa_te_ndryshme(B + "b.pdf", "1", D) == B + "a.pdf"
+    assert not Ar.i_njejti_per_adresa_te_ndryshme(B + "b.pdf", "2", D)
+    assert not Ar.i_njejti_per_adresa_te_ndryshme("https://m.net/x.pdf", "1", {"https://m.net/x.pdf?lang=en": {"sha256": "1"}})
+    D = json.loads((pathlib.Path(__file__).resolve().parent.parent / "arkivi/dokumentet/indeksi.json").read_text(encoding="utf-8"))["dokumentet"]
+    for u, v in D.items():
+        if v.get("statusi") == "ruajtur" and v.get("sha256"): assert not Ar.i_njejti_per_adresa_te_ndryshme(u, v["sha256"], {k: w for k, w in D.items() if w.get("statusi") == "ruajtur"}), u
+
 
 if __name__ == "__main__":
     for n, f in list(globals().items()):

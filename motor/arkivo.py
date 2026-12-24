@@ -98,6 +98,16 @@ def tekst_ooxml(shteg, lloji):
         return ""
 
 
+def i_njejti_per_adresa_te_ndryshme(url, sha, D):
+    """Faqe e ndërruar: serveri kthen të njëjtin skedar për çdo ?parametër (msh.rks-gov.net, 24.12.2026). Kopja do të kishte titull të gabuar."""
+    a = urlparse(url)
+    if not a.query: return None
+    for u, v in D.items():
+        b = urlparse(u)
+        if u != url and v.get("sha256") == sha and b.query and b.query != a.query and (b.netloc.lower(), b.path) == (a.netloc.lower(), a.path): return u
+    return None
+
+
 KOPJET_IA = {}  # url -> info e kopjes, kur dokumenti erdhi nga Internet Archive
 # Kufiri i kohës për rrugën rezervë në një ekzekutim: workflow-i ka afat 90 min dhe nuk guxon ta humbë punën e bërë.
 KOHA_IA = {"perdorur": 0.0, "kufiri": float(os.environ.get("ARKIVO_KOHA_IA", "1200"))}
@@ -197,6 +207,16 @@ def main():
         if rec and rec.get("sha256") == sha and rec.get("statusi") == "ruajtur":
             rec["kontrolluar"] = sot()
             stat["ekzistues"] += 1
+            continue
+        tjetri = i_njejti_per_adresa_te_ndryshme(u, sha, D)
+        if tjetri:
+            for q in (u, tjetri):
+                v = D.get(q) or {}
+                for k in ("skedari", "teksti"):
+                    if v.get(k) and os.path.exists(os.path.join(a.arkivi, v[k])): os.remove(os.path.join(a.arkivi, v[k]))
+                D[q] = {"statusi": "jo-dokument", "gabimi": "serveri kthen të njëjtin skedar për adresa të ndryshme", "sha256": sha,
+                        "provuar": sot(), "grupi": v.get("grupi", x["grupi"]), "titulli": v.get("titulli", x["titulli"])}
+            stat["dështuar"] += 1
             continue
         if gjithsej + len(trup) > a.max_arkivi:
             # Nuk ruhet te ne, por kërkohet kopje te Internet Archive, që dokumenti të mos humbet nëse burimi e heq.
