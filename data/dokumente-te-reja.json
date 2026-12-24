@@ -1132,6 +1132,76 @@
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
    "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Memorandumi shpjegues për planifikimin e buxhetit për vitin 2027 dhe projeksionet për vitet 2028-2029 i organizuar nga Kuvendi dhe KPF-ja (word)",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Memorandumi-shpjegues-per-buxhetin-nga-Kuvendi-dhe-KPF-ja-2027-2029.docx",
+   "faqja": "https://gllogoc.rks-gov.net/memorandumi-shpjegues-per-planifikimin-e-buxhetit-per-vitin-2027-dhe-projeksionet-per-vitet-2028-2029-i-organizuar-nga-kuvendi-dhe-kpf-ja-word/",
+   "data": "2026-12-22",
+   "gjetur": "2026-12-24",
+   "lexuar": false
+  },
+  {
+   "id": "k-suhareke",
+   "institucioni": "Komuna e Suharekë",
+   "titulli": "76-Ndertimi i rrugëve lokale Gjinoc-Faza e dytë-KAB HOLDING",
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/12/76-Ndertimi-i-rrugeve-lokale-Gjinoc-Faza-e-dyte-KAB-HOLDING.pdf",
+   "faqja": "https://suhareke.rks-gov.net/76-ndertimi-i-rrugeve-lokale-gjinoc-faza-e-dyte-kab-holding/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-24",
+   "lexuar": false
+  },
+  {
+   "id": "k-suhareke",
+   "institucioni": "Komuna e Suharekë",
+   "titulli": "Raporti i punes se kuvendit per vitin 2026",
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-punes-se-kuvendit-per-vitin-2026.pdf",
+   "faqja": "https://suhareke.rks-gov.net/raporti-i-punes-se-kuvendit-per-vitin-2026/",
+   "data": "2026-12-24",
+   "gjetur": "2026-12-24",
+   "lexuar": false
+  },
+  {
+   "id": "k-suhareke",
+   "institucioni": "Komuna e Suharekë",
+   "titulli": "Raporti i Komisionit për Këshillat Lokale 2026",
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-Komisionit-per-Keshillat-Lokale-2026.pdf",
+   "faqja": "https://suhareke.rks-gov.net/raporti-i-komisionit-per-keshillat-lokale-2026/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-24",
+   "lexuar": false
+  },
+  {
+   "id": "k-suhareke",
+   "institucioni": "Komuna e Suharekë",
+   "titulli": "Plani vjetor i punes per KKSB Janar- Dhjetor 2027",
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/12/Plani-vjetor-i-punes-per-KKSB-Janar-Dhjetor-2027.pdf",
+   "faqja": "https://suhareke.rks-gov.net/plani-vjetor-i-punes-per-kksb-janar-dhjetor-2027/",
+   "data": "2026-12-23",
+   "gjetur": "2026-12-24",
+   "lexuar": false
+  },
+  {
+   "id": "k-suhareke",
+   "institucioni": "Komuna e Suharekë",
+   "titulli": "Vendim miratohet plani i punes se Kuvendit per vitin 2027",
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/12/Vendim-miratohet-plani-i-punes-se-Kuvendit-per-vitin-2027.pdf",
+   "faqja": "https://suhareke.rks-gov.net/vendim-miratohet-plani-i-punes-se-kuvendit-per-vitin-2027/",
+   "data": "2026-12-24",
+   "gjetur": "2026-12-24",
+   "lexuar": false
+  },
+  {
+   "id": "k-suhareke",
+   "institucioni": "Komuna e Suharekë",
+   "titulli": "Vendim miratohet plani vjetor i punes se KKSB per vitin 2027",
+   "url": "https://suhareke.rks-gov.net/wp-content/uploads/2026/12/Vendim-miratohet-plani-vjetor-i-punes-se-KKSB-per-vitin-2027.pdf",
+   "faqja": "https://suhareke.rks-gov.net/vendim-miratohet-plani-vjetor-i-punes-se-kksb-per-vitin-2027/",
+   "data": "2026-12-24",
+   "gjetur": "2026-12-24",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
@@ -1143,11 +1213,12 @@
   "mmphi": "sitemap: 404",
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
+  "mpjd": "sitemap: 415",
   "mkrs": "sitemap: bosh",
-  "k-drenas": "sitemap: URLError",
+  "k-dragash": "sitemap: URLError",
   "k-ferizaj": "sitemap: 404",
-  "k-kamenice": "sitemap: URLError",
-  "k-suhareke": "sitemap: URLError"
+  "k-prizren": "sitemap: URLError",
+  "k-rahovec": "sitemap: URLError"
  },
- "kontrolluar": "2026-12-23"
+ "kontrolluar": "2026-12-24"
 }
