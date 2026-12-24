@@ -11233,17 +11233,108 @@
     "data_kopjes": "2025-01-20",
     "mosha_dite": 703
    }
+  },
+  "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/04/KOSOVO-VITICULTURE-AND-WINERY-2023.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mbpzhr.rks-gov.net/KOSOVO-VITICULTURE-AND-WINERY-2023-b26852d4.pdf",
+   "teksti": "mbpzhr.rks-gov.net/KOSOVO-VITICULTURE-AND-WINERY-2023-b26852d4.txt",
+   "bajte": 15240183,
+   "sha256": "1ade5c1758aab43414d196d696c1615e7955eb4fce897adab487e1b90624c01e",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "MBPZHR, Vreshtaria dhe verëtaria në Kosovë 2023 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://enlargement.ec.europa.eu/document/download/bcf83e7a-40d0-46f9-b76d-899c3c001936_en": {
+   "statusi": "ruajtur",
+   "skedari": "enlargement.ec.europa.eu/bcf83e7a-40d0-46f9-b76d-899c3c001936_en-1fc7f5ce.pdf",
+   "teksti": "enlargement.ec.europa.eu/bcf83e7a-40d0-46f9-b76d-899c3c001936_en-1fc7f5ce.txt",
+   "bajte": 497741,
+   "sha256": "92bec1280b1c66d78d9cc1ff627efa8bfa82cdcf592fa68b518599869de701e0",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "Komisioni Evropian, IPA: mbështetja për bujqësinë dhe verërat në Kosovë (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2023/01/STRATEGJIA-2022-2028-FINAL-ENG-Web-Noprint-final-PDF.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/STRATEGJIA-2022-2028-FINAL-ENG-Web-Noprint-final-PDF-251bbe2e.pdf",
+   "teksti": "kryeministri.rks-gov.net/STRATEGJIA-2022-2028-FINAL-ENG-Web-Noprint-final-PDF-251bbe2e.txt",
+   "bajte": 1519048,
+   "sha256": "43571c345280dece92380a17d4f3c0622b31f386ced00e7bc0f48caae8752637",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "MBPZHR, Strategjia për Bujqësi dhe Zhvillim Rural 2022-2028 (anglisht, Kryeministria 2023)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://zka-rks.org/cms/DocumentFiles/2023_f46e90ad-3592-401a-b867-0f0efb9a5573.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2023_f46e90ad-3592-401a-b867-0f0efb9a5573-934d931b.pdf",
+   "teksti": "zka-rks.org/2023_f46e90ad-3592-401a-b867-0f0efb9a5573-934d931b.txt",
+   "bajte": 15523960,
+   "sha256": "29a0ab74fd5d591599ffb2a2299528944117587edb75f943368abbd9ab584c7d",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "ZKA, Raporti vjetor i performancës 2021 (përfshin auditimin e sistemeve të granteve në AZHB)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://seerural.org/wp-content/uploads/2022/12/State-of-the-art-of-the-viticulture-and-wine-sector-in-the-western-balkans.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "SWG RRD, Gjendja e vreshtarisë dhe verës në Ballkanin Perëndimor (2022, anglisht)"
+  },
+  "https://img1.wsimg.com/blobby/go/03cefef5-701c-45ac-b2d7-bc72ecee7da2/PBZHR%202023-27_SHQ_.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "img1.wsimg.com/PBZHR-2023-27_SHQ_-5c53bfe8.pdf",
+   "teksti": "img1.wsimg.com/PBZHR-2023-27_SHQ_-5c53bfe8.txt",
+   "bajte": 5393681,
+   "sha256": "3c22a4c4d218b42a6a2cf6466bfe6fe49ccdb30740ae77bea8e0ebed3627a89c",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "Programi Kombëtar për Bujqësi dhe Zhvillim Rural 2023-2027",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://azhb-rks.net/repository/docs/2023_10_30_075811_Udhezuesi_per_Aplikues__Masa_7__Diversifikimi_i_fermes_dhe_zhvillimi_i_biznesit_.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "azhb-rks.net/2023_10_30_075811_Udhezuesi_per_Aplikues__Masa_7__Diversifikimi_i_ferm-dfdf5bce.pdf",
+   "teksti": "azhb-rks.net/2023_10_30_075811_Udhezuesi_per_Aplikues__Masa_7__Diversifikimi_i_ferm-dfdf5bce.txt",
+   "bajte": 2161838,
+   "sha256": "c3ed3e126bd4ac9bec2ca9410bb79f1e9fe18703405c2b4f418af387acec1d2c",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-bujqesia",
+   "titulli": "AZHB, Udhëzuesi për aplikues, Masa 7 (2023)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 794,
-  "dështuar": 7,
+  "ruajtur": 800,
+  "dështuar": 8,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1631308618,
+  "bajte": 1671645069,
   "kufiri": 2000000000,
-  "total_urla": 782
+  "total_urla": 789
  }
 }
