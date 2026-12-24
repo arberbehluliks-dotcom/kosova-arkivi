@@ -10212,17 +10212,171 @@
    "lloji": "docx",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://mapl.rks-gov.net/wp-content/uploads/2023/03/Raporti-i-punes-se-MAPL-2022.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mapl.rks-gov.net/Raporti-i-punes-se-MAPL-2022-3010ac08.pdf",
+   "teksti": "mapl.rks-gov.net/Raporti-i-punes-se-MAPL-2022-3010ac08.txt",
+   "bajte": 1398308,
+   "sha256": "e8ea7b9da0b1e538c01c39ed487025e185beb808bc14033ca8fa7c134322ccdd",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-komunat",
+   "titulli": "MAPL, Raporti i punës 2022",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://mapl.rks-gov.net/wp-content/uploads/2024/03/Raporti-permbledhes-i-projekteve-MAPL-per-2023_anglisht_compressed.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mapl.rks-gov.net/Raporti-permbledhes-i-projekteve-MAPL-per-2023_anglisht_compressed-1927b68f.pdf",
+   "teksti": "mapl.rks-gov.net/Raporti-permbledhes-i-projekteve-MAPL-per-2023_anglisht_compressed-1927b68f.txt",
+   "bajte": 6291895,
+   "sha256": "263a831ff33ecb672f4618b412be5485cc7333d47e64c9976cc867404932a3fa",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-komunat",
+   "titulli": "MAPL, Raporti përmbledhës i projekteve 2023 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2021/12/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Vete-7.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Ve-1dbd7a85.pdf",
+   "teksti": "kryeministri.rks-gov.net/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Ve-1dbd7a85.txt",
+   "bajte": 880163,
+   "sha256": "c8c8707f8a88c34345afd1effc745ade37d7e9136b709e5d00ca4ae8fd7708b4",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-komunat",
+   "titulli": "Projektligji për ndryshimin e Ligjit Nr. 03/L-040 për Vetëqeverisje Lokale (dhjetor 2021)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://mapl.rks-gov.net/en/?p=86832": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-komunat",
+   "titulli": "MAPL dhe UN-Habitat: publikimi i studimit për pasojat e COVID-19 në komuna (8 shtator 2022)"
+  },
+  "https://unhabitat-kosovo.org/un_habitat_documents/socioeconomicimpactsofcovid19/": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-komunat",
+   "titulli": "UN-Habitat, Socio-economic impacts of COVID-19 (Kosovo municipalities)"
+  },
+  "https://www.opengovpartnership.org/members/gjakova-kosovo/": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-komunat",
+   "titulli": "OGP Local, Gjakova"
+  },
+  "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20Degradimi%20i%20Lumenjeve%202018-2024.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mjedisi",
+   "titulli": "AMMK, Degradimi i shtretërve të lumenjve 2018–2024"
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/Raporti-Vjetor-i-zbatimit-t-te-Strategjise-per-Menaxhimin-e-Integruar-te-Mbeturinave2021-2030-dhe-Planit-te-Veprimit.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Raporti-Vjetor-i-zbatimit-t-te-Strategjise-per-Menaxhimin-e-Integruar--6109d83f.pdf",
+   "teksti": "kryeministri.rks-gov.net/Raporti-Vjetor-i-zbatimit-t-te-Strategjise-per-Menaxhimin-e-Integruar--6109d83f.txt",
+   "bajte": 2148890,
+   "sha256": "faff3d8ec0a4296e04fd88762527e92a273bc9464616770328e13f9ce93fe232",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mjedisi",
+   "titulli": "Raporti i zbatimit të Strategjisë për mbeturinat (qershor 2021–dhjetor 2022)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.mcc.gov/resources/doc/evalbrief-042026-xkx-governance/": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mjedisi",
+   "titulli": "MCC, vlerësimi i programit të qeverisjes në Kosovë (prill 2026)"
+  },
+  "https://www.gtai.de/en/trade/kosovo/tenders/construction-rehabilitation-of-landfill-sites-and-construction-of-critical-infrastructure-solid-waste-management--1976950": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mjedisi",
+   "titulli": "KfW, tenderi për deponitë (shtator 2026)"
+  },
+  "https://konsultimet.rks-gov.net/Storage/Consultations/42562-UpdAl.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "konsultimet.rks-gov.net/42562-UpdAl-1507bf01.pdf",
+   "teksti": "konsultimet.rks-gov.net/42562-UpdAl-1507bf01.txt",
+   "bajte": 10929536,
+   "sha256": "ce860e93715ff43bc286077a1116a275d3f3e34b8519d3ff9663427e9242525c",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mjedisi",
+   "titulli": "Plani i menaxhimit të pellgut Ibër (konsultimi publik)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Copy-of-Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2026-.xlsx": {
+   "statusi": "ruajtur",
+   "skedari": "ferizaj.rks-gov.net/Copy-of-Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2026-c63d3e19.xlsx",
+   "teksti": "ferizaj.rks-gov.net/Copy-of-Formati-Raporti-mujor-i-shpenzimeve-buxhetore-2026-c63d3e19.txt",
+   "bajte": 74484,
+   "sha256": "8e9f31b66750cc6b00069b9a99cabb78408616d1f3f3e88b5ef3e9d65cbcbe08",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-financiare-komunat",
+   "titulli": "Komuna e Ferizaj: Raporti mujor i shpenzimeve buxhetore-Shkurt 2026",
+   "lloji": "xlsx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/Raporti-janar-shtator-2026.docx": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/Raporti-janar-shtator-2026-aa6d18cf.docx",
+   "teksti": "rahovec.rks-gov.net/Raporti-janar-shtator-2026-aa6d18cf.txt",
+   "bajte": 319471,
+   "sha256": "3cb15672d4b60dffa265efe301c0433cc5648421a4cada2a84204532926645ff",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-komunat",
+   "titulli": "",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://rahovec.rks-gov.net/wp-content/uploads/2026/10/DKRS-Raporti-janar-shtator-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "rahovec.rks-gov.net/DKRS-Raporti-janar-shtator-2026-913ff258.pdf",
+   "teksti": "",
+   "bajte": 1889996,
+   "sha256": "f414a37877a8df9708803eb5175fcff02ff2291babd8cf448f777e734f3849ae",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-komunat",
+   "titulli": "",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 726,
-  "dështuar": 6,
+  "ruajtur": 734,
+  "dështuar": 7,
   "tepër i madh": 0,
-  "jo-dokument": 0,
+  "jo-dokument": 5,
   "pret hapësirë": 0,
-  "bajte": 1457171134,
+  "bajte": 1481103877,
   "kufiri": 2000000000,
-  "total_urla": 716
+  "total_urla": 728
  }
 }
