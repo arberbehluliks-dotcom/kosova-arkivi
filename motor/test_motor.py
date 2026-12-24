@@ -266,6 +266,23 @@ def test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme():
         if v.get("statusi") == "ruajtur" and v.get("sha256"): assert not Ar.i_njejti_per_adresa_te_ndryshme(u, v["sha256"], {k: w for k, w in D.items() if w.get("statusi") == "ruajtur"}), u
 
 
+
+def test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte():
+    """Gabim i 24.12.2026: faqja 68 e planit mban titullin «MAPL» mbi tabelën e Mjedisit (15 aktivitete te ministria e gabuar), dhe 11 aktivitete ishin regjistruar dy herë."""
+    import json, pathlib, re
+    D = pathlib.Path(__file__).resolve().parent.parent / "data"; d = lambda n: json.loads((D / n).read_text(encoding="utf-8"))
+    pk, k = d("aktivitetet-pkzh.json"), d("kodet-e-ndryshuara.json"); kode = [x[0] for x in pk]
+    assert len(kode) == len(set(kode))
+    for m in ("ministria_gabim", "dyfish"):
+        for v, r in k[m].items(): assert v not in kode and r in kode, (v, r)
+    keq = [x[0] for x in pk if x[0].startswith("MAPL") and "mjedis" in x[3]]; assert not keq, keq
+    fj = lambda t: {w[:5] for w in re.findall(r"\w+", t.lower()) if len(w) > 3}
+    for i, x in enumerate(pk):
+        for y in pk[i + 1:]:
+            if x[0].split()[-1] == y[0].split()[-1]:
+                a, b = fj(x[1]), fj(y[1]); assert len(a & b) < .75 * max(1, min(len(a), len(b))), ("dyfish", x[0], y[0])
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)

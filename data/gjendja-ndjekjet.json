@@ -691,28 +691,6 @@
 "n": null,
 "t": "Plotësimi i Ligjit për Vetëqeverisje Lokale"
 },
-"pk:MAPL 1.1.14": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Portali nacional për cilësinë e ajrit në Kosovë"
-},
-"pk:MAPL 1.1.16": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Fushata vetëdijesuese për ndryshimet klimatike"
-},
 "pk:MAPL 1.1.2": {
 "d": "2026-12-23",
 "h": {
@@ -767,215 +745,6 @@
 },
 "n": null,
 "t": "Rishikimi funksional i zyrave të komuniteteve"
-},
-"pk:MAPL 1.2.11": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Përmirësimi i deponisë së Pejës dhe celulat"
-},
-"pk:MAPL 1.2.12": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Zgjerimi i deponisë në Dragash dhe Gjilan"
-},
-"pk:MAPL 1.2.15": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Qendrat e transferimit dhe riciklimit të mbeturinave"
-},
-"pk:MAPL 1.2.16": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Projekti për reduktimin e qeseve plastike"
-},
-"pk:MAPL 1.2.17": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Konsolidimi i kompanive publike për mbeturina"
-},
-"pk:MAPL 1.2.18": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "36uzlg"
-},
-"k": {
-"Realizimi": "Me mangësi"
-},
-"n": null,
-"t": "Sistemi i rikthimit të depozitës"
-},
-"pk:MAPL 1.2.19": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Trajnime për kapacitetet e divizionit të mbeturinave"
-},
-"pk:MAPL 1.3.10": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Studimi i fizibilitetit për kapacitetet e akumulimit"
-},
-"pk:MAPL 1.3.11": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Studimi i fizibilitetit për hidrosistemin Kike-Kremenat"
-},
-"pk:MAPL 1.3.12": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Infrastruktura mbrojtëse përgjatë lumenjve urbanë"
-},
-"pk:MAPL 1.3.13": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Asistencë teknike dhe dizajni i projektit të Lepencit"
-},
-"pk:MAPL 1.3.14": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Studimi i vlerësimit të sigurisë së digave"
-},
-"pk:MAPL 1.3.15": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Rehabilitimi i puseve për monitorimin e ujërave"
-},
-"pk:MAPL 1.3.18": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Vlerësimi i gjendjes së ujërrjedhave"
-},
-"pk:MAPL 1.3.19": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Identifikimi dhe regjistrimi i pasurive ujore"
-},
-"pk:MAPL 1.3.20": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Hartat e rrezikut dhe rrezikshmërisë nga përmbytjet"
-},
-"pk:MAPL 1.3.8": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Plani i menaxhimit për Pellgun e Lumit Drini i Bardhë"
-},
-"pk:MAPL 1.3.9": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Plani për pellgjet lumore Ibri, Morava e Binçës, Lepenci"
-},
-"pk:MAPL 2.1.1": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Strategjia për mbrojtjen e mjedisit 2021–2030"
 },
 "pk:MAPL 2.2.1": {
 "d": "2026-12-23",
@@ -4024,6 +3793,171 @@
 "n": null,
 "t": "Projekte infrastrukturore në bashkëpunim ndërmjet nivelit qendror dhe lokal"
 },
+"pk:MMPHI 1.1.14": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Portali nacional për cilësinë e ajrit në Kosovë"
+},
+"pk:MMPHI 1.1.16": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Fushata vetëdijesuese për ndryshimet klimatike"
+},
+"pk:MMPHI 1.2.11": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Përmirësimi i deponisë së Pejës dhe celulat"
+},
+"pk:MMPHI 1.2.12": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Zgjerimi i deponisë në Dragash dhe Gjilan"
+},
+"pk:MMPHI 1.2.15": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Qendrat e transferimit dhe riciklimit të mbeturinave"
+},
+"pk:MMPHI 1.2.16": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Projekti për reduktimin e qeseve plastike"
+},
+"pk:MMPHI 1.2.17": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Konsolidimi i kompanive publike për mbeturina"
+},
+"pk:MMPHI 1.2.18": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "36uzlg"
+},
+"k": {
+"Realizimi": "Me mangësi"
+},
+"n": null,
+"t": "Sistemi i rikthimit të depozitës"
+},
+"pk:MMPHI 1.2.19": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Trajnime për kapacitetet e divizionit të mbeturinave"
+},
+"pk:MMPHI 1.3.15": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Rehabilitimi i puseve për monitorimin e ujërave"
+},
+"pk:MMPHI 1.3.18": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Vlerësimi i gjendjes së ujërrjedhave"
+},
+"pk:MMPHI 1.3.19": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Identifikimi dhe regjistrimi i pasurive ujore"
+},
+"pk:MMPHI 1.3.8": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani i menaxhimit për Pellgun e Lumit Drini i Bardhë"
+},
+"pk:MMPHI 1.3.9": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Plani për pellgjet lumore Ibri, Morava e Binçës, Lepenci"
+},
+"pk:MMPHI 2.1.1": {
+"d": "2026-12-23",
+"h": {
+"Shpjegimi": "1dsv9f1"
+},
+"k": {
+"Realizimi": "Pa të dhëna"
+},
+"n": null,
+"t": "Strategjia për mbrojtjen e mjedisit 2021–2030"
+},
 "pk:MMPHI 2.1.8": {
 "d": "2026-12-23",
 "h": {
@@ -4079,17 +4013,6 @@
 "n": null,
 "t": "Ridizajnim i gjeoportalit dhe azhurnim i të dhënave të pronave"
 },
-"pk:MMPHI 2.3.12": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Plotësimi i projektit të sistemit të adresave"
-},
 "pk:MMPHI 2.3.13": {
 "d": "2026-12-23",
 "h": {
@@ -4100,17 +4023,6 @@
 },
 "n": null,
 "t": "Aplikacion për menaxhimin e të dhënave të shpronësimit"
-},
-"pk:MMPHI 2.3.14": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Projekti për patundshmëri dhe infrastrukturë gjeohapësinore"
 },
 "pk:MMPHI 2.4.11": {
 "d": "2026-12-23",
@@ -5058,17 +4970,6 @@
 "n": null,
 "t": "Themelimi i shoqatave të juristëve në diasporë"
 },
-"pk:MPJD 4.3.1": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Libra dhe materiale për mësimin plotësues në diasporë"
-},
 "pk:MPJD 4.3.10": {
 "d": "2026-12-23",
 "h": {
@@ -5167,17 +5068,6 @@
 },
 "n": null,
 "t": "Takime sensibilizuese me mësues, prindër dhe shoqata"
-},
-"pk:MPJD 4.4.2": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Manifestimi Ditët e Diasporës në Kosovë"
 },
 "pk:MPJD 4.4.3": {
 "d": "2026-12-23",
@@ -5992,17 +5882,6 @@
 },
 "n": null,
 "t": "Hartimi i hartave të rrezikut nga përmbytjet"
-},
-"pk:PKZH 4.6.1": {
-"d": "2026-12-23",
-"h": {
-"Shpjegimi": "1dsv9f1"
-},
-"k": {
-"Realizimi": "Pa të dhëna"
-},
-"n": null,
-"t": "Lidhja e MM për aviacion me Maqedoninë, Malin e Zi, SHBA, Izraelin"
 },
 "pk:PKZH 4.6.2": {
 "d": "2026-12-23",

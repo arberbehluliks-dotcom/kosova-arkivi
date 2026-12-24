@@ -23,6 +23,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("RZ", R / "data" / "realizimi.json", "dict", "RZ"),
     ("RZM", R / "data" / "realizimi-matja.json", "json", "RZM"),
     ("PKZH", R / "data" / "aktivitetet-pkzh.json", "list", "PKZH"),
+    ("PKK", R / "data" / "kodet-e-ndryshuara.json", "json", "PKK"),
     ("KM", R / "data" / "pohimet-partive.json", "line", "KM"),
     ("QL", R / "data" / "qellimet", "qell", "MGOAL"),
     ("KD", R / "data" / "komunat-dokumentet.json", "json", "KOMDOK"),
