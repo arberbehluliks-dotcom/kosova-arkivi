@@ -3123,16 +3123,16 @@ var PKZH = [
   ["MAPL 1.1.4", "Studimi i fizibilitetit për vetëqeverisjen lokale", "MAPL · €0.004 mln", "vetëqeverisje lokale studimi fizibilitetit vetëqeverisjen", "v"],
   ["MAPL 1.1.5", "Raporti final dhe programi afatmesëm i orientimeve", "MAPL · €0.002 mln", "vetëqeverisje lokale raporti final programi", "v"],
   ["MAPL 1.2.1", "Rishikimi funksional i zyrave të komuniteteve", "MAPL · €0.01 mln", "vetëqeverisje lokale rishikimi funksional zyrave", "a"],
-  ["MAPL 2.2.1", "Hartimi i Programit Nacional për Grante 2022–2029", "MAPL · €0.004 mln", "vetëqeverisje lokale hartimi programit nacional", "v"],
-  ["MAPL 2.2.3", "Monitorimi periodik i PNZHL 2022–2029", "MAPL · €0.01 mln", "vetëqeverisje lokale monitorimi periodik pnzhl", "v"],
-  ["MAPL 2.3.1", "Hartimi i termave të referencës", "MAPL · €0.001 mln", "vetëqeverisje lokale hartimi termave referencës", "v"],
+  ["MAPL 2.2.1", "Hartimi i Programit Nacional për Zhvillim Ekonomik Lokal 2022–2029", "MAPL · €0.004 mln", "vetëqeverisje lokale hartimi programit nacional", "v"],
+  ["MAPL 2.2.3", "Monitorimi i Programit Nacional për Zhvillim Ekonomik Lokal", "MAPL · €0.01 mln", "vetëqeverisje lokale monitorimi periodik pnzhl", "v"],
+  ["MAPL 2.3.1", "Termat e referencës për studimin e pasojave të pandemisë në komuna", "MAPL · €0.001 mln", "vetëqeverisje lokale hartimi termave referencës", "v"],
   ["MAPL 2.3.2", "Realizimi i studimit të efekteve të pandemisë", "MAPL · €0.1 mln", "vetëqeverisje lokale realizimi studimit efekteve", "v"],
   ["MAPL 2.3.4", "Konferenca e donatorëve dhe investitorëve", "MAPL · €0.03 mln", "vetëqeverisje lokale konferenca donatorëve investitorëve", "v"],
   ["MAPL 3.2.1", "Granti për komunat sipas performancës", "MAPL · €0.04 mln", "vetëqeverisje lokale granti komunat sipas", "a"],
   ["MAPL 3.2.2", "Mbi 125 projekte kapitale komunale", "MAPL · €16.5 mln", "vetëqeverisje lokale projekte kapitale komunale", "v"],
   ["MAPL 4.1.1", "Plani Nacional i Veprimit për Qeverisje të Hapur", "MAPL · €0.1 mln", "vetëqeverisje lokale plani nacional veprimit", "v"],
   ["MAPL 4.1.2", "Anëtarësimi në Partneritetin për Qeverisje të Hapur", "MAPL · €1.15 mln", "vetëqeverisje lokale anëtarësimi partneritetin qeverisje", "v"],
-  ["MAPL 4.1.3", "Anëtarësimi i 10 komunave çdo vit", "MAPL · €1.15 mln", "vetëqeverisje lokale anëtarësimi komunave", "v"],
+  ["MAPL 4.1.3", "Anëtarësimi i 10 komunave çdo vit në Partneritetin për Qeverisje të Hapur", "MAPL · €1.15 mln", "vetëqeverisje lokale anëtarësimi komunave", "v"],
   ["MAPL 4.3.4", "Departamenti për programim dhe monitorim i projekteve", "MAPL · €0.72 mln", "vetëqeverisje lokale departamenti programim monitorim", "v"],
   ["MMPHI 1.1.16", "Fushata vetëdijesuese për ndryshimet klimatike", "MMPHI · €0.02 mln", "mjedis fushata vetëdijesuese ndryshimet", "v"],
   ["MMPHI 1.2.11", "Përmirësimi i deponisë së Pejës dhe celulat", "MMPHI · €6 mln", "mjedis përmirësimi deponisë pejës", "v"],
@@ -3475,7 +3475,7 @@ function runSearch(raw) {
     if (ok && r.pk && r.pk[4] === "a" && !SRCAUTO) { autoHid++; return false; }
     return ok;
   });
-  var autoNote = autoHid || SRCAUTO ? '<div class="notebox" style="margin:10px 0"><b>Aktivitete të nxjerra automatikisht.</b> ' + (SRCAUTO ? 'Po shfaqen të gjitha aktivitetet e planit. Disa janë nxjerrë automatikisht nga PDF-ja dhe nuk kanë shumë të shfaqur: shumën dhe tekstin zyrtar shiheni te dokumenti. ' : autoHid + ' aktivitete që përputhen janë fshehur, sepse nuk janë verifikuar me dokumentin. ') + '<button type="button" id="autotgl" class="scopebtn">' + (SRCAUTO ? 'Fshih të paverifikuarat' : 'Shfaqi të gjitha') + '</button></div>' : "";
+  var autoNote = autoHid || SRCAUTO ? '<div class="notebox" style="margin:10px 0"><b>Aktivitete të nxjerra automatikisht.</b> ' + (SRCAUTO ? 'Po shfaqen të gjitha aktivitetet që kemi nxjerrë nga plani: ' + PKZH.length + ' nga rreth 1,550. Disa janë nxjerrë automatikisht nga PDF-ja dhe nuk kanë shumë të shfaqur: shumën dhe tekstin zyrtar shiheni te dokumenti. ' : autoHid + ' aktivitete që përputhen janë fshehur, sepse nuk janë verifikuar me dokumentin. ') + '<button type="button" id="autotgl" class="scopebtn">' + (SRCAUTO ? 'Fshih të paverifikuarat' : 'Shfaqi të gjitha') + '</button></div>' : "";
   hits = hits.filter(function (r) { return r.t === "pkzh"; }).concat(hits.filter(function (r) { return r.t !== "pkzh"; }));
   var out = $("qout");
   var tops = topicMatches(toks), topHtml = tops.map(drawTopicCard).join(""), pkh = pkzhBlock(toks);
