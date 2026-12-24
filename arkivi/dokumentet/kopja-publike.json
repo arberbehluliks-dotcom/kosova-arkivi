@@ -301,6 +301,12 @@
   "sha256": "67eb1c81f627d47eedf81686dc17d3aa522eeb5c239a0a7a71e693c977027402",
   "wayback": "https://web.archive.org/web/20261224054344/https://documents1.worldbank.org/curated/en/099041824104539871/pdf/BOSIB-86541249-5ab2-4841-afb3-22b52ffc74f8.pdf"
  },
+ "documents1.worldbank.org/BOSIB168eb51730111a2671667dc6908844-5a877693.pdf": {
+  "burimi": "https://documents1.worldbank.org/curated/en/099050224104021527/pdf/BOSIB168eb51730111a2671667dc6908844.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c4afcdb7f53a531056a415cb52f3965dff4de774a63a36ff89331eddd76db3c3",
+  "wayback": ""
+ },
  "documents1.worldbank.org/P169150-a5ffae99-672a-4320-9818-e5ece759a4b1-8fb318f3.pdf": {
   "burimi": "https://documents1.worldbank.org/curated/en/099082825121093027/pdf/P169150-a5ffae99-672a-4320-9818-e5ece759a4b1.pdf",
   "pret_hapesire": "2026-12-24",
@@ -1696,37 +1702,37 @@
   "burimi": "https://kiesa.rks-gov.net/desk/inc/media/039C60AB-EE74-4CDE-8E49-7EDD70B5B0CA.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "d7605a39fb07a6d9c104605a85bd5dccfe250cf1f0d147549f44c767991c1c9b",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093111/https://kiesa.rks-gov.net/desk/inc/media/039C60AB-EE74-4CDE-8E49-7EDD70B5B0CA.pdf"
  },
  "kiesa.rks-gov.net/2A2C7E8F-E684-4867-8043-EA8452F21601-53e13056.pdf": {
   "burimi": "https://kiesa.rks-gov.net/desk/inc/media/2A2C7E8F-E684-4867-8043-EA8452F21601.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "b03447a5d7f0f14d8155e2833b95ef4efe4afd0970afc7f3d0b5194a4d80f3e4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20251109131636/https://kiesa.rks-gov.net/desk/inc/media/2A2C7E8F-E684-4867-8043-EA8452F21601.pdf"
  },
  "kiesa.rks-gov.net/2E391042-3D82-4155-B028-19B9289D587E-37847a14.pdf": {
   "burimi": "https://kiesa.rks-gov.net/desk/inc/media/2E391042-3D82-4155-B028-19B9289D587E.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "c993ee2e0ed93e44068c8d505c74d35ca4ae9fd2793f7611a31af7824eb771be",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093206/https://kiesa.rks-gov.net/desk/inc/media/2E391042-3D82-4155-B028-19B9289D587E.pdf"
  },
  "kiesa.rks-gov.net/797E6171-635E-4D63-8BEA-35018D76A09A-56a1e6fe.pdf": {
   "burimi": "https://kiesa.rks-gov.net/desk/inc/media/797E6171-635E-4D63-8BEA-35018D76A09A.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "c19658e92569deb15464f14658c66226a66176aa91e110e31e70e9ba0a5c3466",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093235/https://kiesa.rks-gov.net/desk/inc/media/797E6171-635E-4D63-8BEA-35018D76A09A.pdf"
  },
  "kiesa.rks-gov.net/8B38124D-657F-43CF-ACAB-B9991AD1BFA0-fe27816b.pdf": {
   "burimi": "https://kiesa.rks-gov.net/desk/inc/media/8B38124D-657F-43CF-ACAB-B9991AD1BFA0.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "a3388a5928304469c077ddfdbd9ef3fa646e25df68a2c8733504b18dacfd19fd",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093343/https://kiesa.rks-gov.net/desk/inc/media/8B38124D-657F-43CF-ACAB-B9991AD1BFA0.pdf"
  },
  "kiesa.rks-gov.net/E80CC423-8850-4A7C-8BAC-9E727BA13174-9fc08e78.pdf": {
   "burimi": "https://kiesa.rks-gov.net/desk/inc/media/E80CC423-8850-4A7C-8BAC-9E727BA13174.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "1cd3dd52a759f12ab1979f74bf509babb373f7a8f3dd851dbc9870d332e3ccf2",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260904231843/https://kiesa.rks-gov.net/desk/inc/media/E80CC423-8850-4A7C-8BAC-9E727BA13174.pdf"
  },
  "kli-ks.org/Dyshimet-per-skandale-qeveritare-890d4c25.pdf": {
   "burimi": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
@@ -1849,7 +1855,7 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Action-Plan-2024-2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "b8e4d6e589818d3dae50c54dd6d3fec62cc0430597ba24e24610b3b19f7ead3d",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261117175846/https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Action-Plan-2024-2026.pdf"
  },
  "kryeministri.rks-gov.net/Izvestaj-ex-post-procene-Zakona-br.-06L-035-o-hidrometeoroloskim-aktiv-5eeda21d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Izvestaj-ex–post-procene-Zakona-br.-06L-035-o-hidrometeoroloskim-aktivnostima.pdf",
@@ -1873,19 +1879,19 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/08/Koncept-Document-per-fushen-e-mbikqyrjes-se-tregut.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "aeb9692f5f1b7a827f9486fb0617ab2cf2de8af6ffdfc25711c620fc69e4234e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260608021403/https://kryeministri.rks-gov.net/wp-content/uploads/2023/08/Koncept-Document-per-fushen-e-mbikqyrjes-se-tregut.pdf"
  },
  "kryeministri.rks-gov.net/Koncept-Dokumenti-per-Fushen-e-Metrologjise-a0323e4d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/10/Koncept-Dokumenti-per-Fushen-e-Metrologjise.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "bb67e190dae4a67574251b47b97ef20c0397b2b59475982f232ac78883b6e281",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093630/https://kryeministri.rks-gov.net/wp-content/uploads/2024/10/Koncept-Dokumenti-per-Fushen-e-Metrologjise.pdf"
  },
  "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES-e07deee6.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/11/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "c361039f4133d2f22afd9d6cb178bf5aafba31871bfe4212e8634d1c5bd076b4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260608102456/https://kryeministri.rks-gov.net/wp-content/uploads/2024/11/PROJEKTLIGJI-PER-REZERVAT-E-DETYRUESHME-TE-NAFTES.pdf"
  },
  "kryeministri.rks-gov.net/Plani-Kombetar-per-Zvillim-2025-2027-f270678b.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/02/Plani-Kombetar-per-Zvillim-2025-2027.pdf",
@@ -1980,13 +1986,13 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR.-162026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-AGJENCISE-SE-METROLOGJISE-SE-KOSOVES1.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "833f9585894a0a2f9fd93b62566c98484de00db5214d2e13ad1aac7773ca8fb0",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093725/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/RREGULLORE-ZKM-NR.-162026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-AGJENCISE-SE-METROLOGJISE-SE-KOSOVES1.pdf"
  },
  "kryeministri.rks-gov.net/RREGULLORE-ZKM-NR.12.2026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES--4a0906fa.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/RREGULLORE-ZKM-NR.12.2026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-ZKM-NR.-06.2026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-N.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "dc35cad8dc0fe2a663bf39590bad04a736520e680ecba4c100904e5ee06cc9d5",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093746/https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/RREGULLORE-ZKM-NR.12.2026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-ZKM-NR.-06.2026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-N.pdf"
  },
  "kryeministri.rks-gov.net/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hi-4e6df7a7.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hidrometeorologjike.pdf",
@@ -2025,7 +2031,7 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Strategjia-e-Turizmit-2024-2030-1.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "b81cea0d447bd372ce5b02aff2c8cca5de343bfd2854645e0fc600b277d3c795",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260608025536/https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Strategjia-e-Turizmit-2024-2030-1.pdf"
  },
  "kryeministri.rks-gov.net/Strategjia_dhe_Plani_SHQ-8d7e1db1.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia_dhe_Plani_SHQ.pdf",
@@ -2315,111 +2321,112 @@
   "sha256": "0d8c4859ce89b1113b110469316e34815de48f09580459e721f74797c7711a42",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lidhjademokratike.eu/Programi_Botimi-i-trete-5d8e6ffa.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": "",
-  "wayback_gabim": 429
+  "wayback": "https://web.archive.org/web/20261224093832/https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf"
  },
  "lipjan.rks-gov.net/09-RAPORT-JANAR-SHTATOR-I-SHPENZIMEVE-DHE-TE-HYRAVE-2026-1-1-b74c5978.xls": {
   "burimi": "https://lipjan.rks-gov.net/wp-content/uploads/2026/11/09-RAPORT-JANAR-SHTATOR-I-SHPENZIMEVE-DHE-TE-HYRAVE-2026-1-1.xls",
   "sha256": "a046392d52904e297d1353dbc2ed3079f171cde96c0c75d618caccb4a1138738",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lipjan.rks-gov.net/09-RAPORT-JANAR-SHTATOR-I-SHPENZIMEVE-DHE-TE-HYRAVE-2026-1-1-b74c5978.xls",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093903/https://lipjan.rks-gov.net/wp-content/uploads/2026/11/09-RAPORT-JANAR-SHTATOR-I-SHPENZIMEVE-DHE-TE-HYRAVE-2026-1-1.xls"
  },
  "lipjan.rks-gov.net/33551-Raport-5b29be7d.pdf": {
   "burimi": "https://lipjan.rks-gov.net/wp-content/uploads/2026/07/33551-Raport.pdf",
   "sha256": "cc67367efed1ed877c69fbe3ed5b3211efe4dd5953c4f71abae9877f800a7d9b",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lipjan.rks-gov.net/33551-Raport-5b29be7d.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224093930/https://lipjan.rks-gov.net/wp-content/uploads/2026/07/33551-Raport.pdf"
  },
  "lipjan.rks-gov.net/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve-7e6cd57e.pdf": {
   "burimi": "https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf",
   "sha256": "d5102571fcc86f1b965a6e874fd0ecb602240ef0d135fd59a5b4b8a494c1fe89",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lipjan.rks-gov.net/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve-7e6cd57e.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094003/https://lipjan.rks-gov.net/wp-content/uploads/2026/09/6.Raporti-6-mujor-i-zyres-se-kryetarit-dhe-drejtorateve.pdf"
  },
  "lipjan.rks-gov.net/Plani-i-punes-se-kryetarit-2026-6705d745.pdf": {
   "burimi": "https://lipjan.rks-gov.net/wp-content/uploads/2026/05/Plani-i-punes-se-kryetarit-2026.pdf",
   "sha256": "ab569503151877ea7e5f7b3755e54d7fa303bc2b28a1934f048e834a0d61842b",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lipjan.rks-gov.net/Plani-i-punes-se-kryetarit-2026-6705d745.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261203155914/https://lipjan.rks-gov.net/wp-content/uploads/2026/05/Plani-i-punes-se-kryetarit-2026.pdf"
  },
  "lipjan.rks-gov.net/Raporti-Tetor-2026-Buxhet-dhe-Financa-4864d980.pdf": {
   "burimi": "https://lipjan.rks-gov.net/wp-content/uploads/2026/12/Raporti-Tetor-2026-Buxhet-dhe-Financa.pdf",
   "sha256": "fbb9b41456ddfc7c233f6fd27cf9ec1017846d2bd322da7759855dd8f6fc6969",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/lipjan.rks-gov.net/Raporti-Tetor-2026-Buxhet-dhe-Financa-4864d980.pdf",
   "verifikuar": "2026-12-22",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094105/https://lipjan.rks-gov.net/wp-content/uploads/2026/12/Raporti-Tetor-2026-Buxhet-dhe-Financa.pdf"
  },
  "malisheve.rks-gov.net/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025-c836e575.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2025/04/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf",
   "sha256": "bfa27ffd930b0acb64a0a60eafa90b21d65fd8531b4d1926c3c1ad3a84ce792c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025-c836e575.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260607093755/https://malisheve.rks-gov.net/wp-content/uploads/2025/04/Plani-i-Kryetarit-te-Komunes-se-Malisheves-per-vitin-2025.pdf"
  },
  "malisheve.rks-gov.net/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2-55bee6c1.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf",
   "sha256": "5da659c2470cad8c5c69e3bcb092d58f2262af98fd6894e429514415b2f5dc8f",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2-55bee6c1.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094210/https://malisheve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-I-PUNES-SE-KRYETARIT-TE-KOMUNES_JANAR-DHJETOR-2025-2.pdf"
  },
  "malisheve.rks-gov.net/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026-7c991bb3.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026.pdf",
   "sha256": "84f23f64af4e957e1ba5e7a55006c6d665c6bd25c7205b9d7b1bbbc858643c87",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raport-gjashtemujor-i-punes-Periudha-janar-qershor-2026-7c991bb3.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "malisheve.rks-gov.net/Raport-i-shkurter-per-degjime-per-buxhet-a306dda6.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/08/Raport-i-shkurter-per-degjime-per-buxhet.pdf",
   "sha256": "cb8c284549a93e2b1b4c5b205d80c31dcbce70d0e59f41c68358131c870730ef",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raport-i-shkurter-per-degjime-per-buxhet-a306dda6.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094313/https://malisheve.rks-gov.net/wp-content/uploads/2026/08/Raport-i-shkurter-per-degjime-per-buxhet.pdf"
  },
  "malisheve.rks-gov.net/Raporti-Janar-Qershor-2026-111111111111111-a66c591b.docx": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-Janar-Qershor-2026-111111111111111.docx",
   "sha256": "ee79eadd73f048c3d3bff9441f3e0a658ea4b8cb33aaac42a018ee518009f978",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-Janar-Qershor-2026-111111111111111-a66c591b.docx",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094345/https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-Janar-Qershor-2026-111111111111111.docx"
  },
  "malisheve.rks-gov.net/Raporti-Janar-Shtator-2026-final-8ea360e9.docx": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-Janar-Shtator-2026-final.docx",
   "sha256": "2c6431ee61a4e9887e718b1b1e71f7e4af0cd59096e0791aba241240f1db10e1",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-Janar-Shtator-2026-final-8ea360e9.docx",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094412/https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-Janar-Shtator-2026-final.docx"
  },
  "malisheve.rks-gov.net/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed-c9a6aad9.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed.pdf",
   "sha256": "aea3bde8f318f5941ee3e2f7ca435fe49cfbe287142f56cd31416c896cb3db06",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed-c9a6aad9.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094441/https://malisheve.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-THV-DHE-SHPENZIMEVE-JANAR-QERSHOR-2026_compressed.pdf"
  },
  "malisheve.rks-gov.net/Raporti-i-Te-Hyrave-Financiare-Dhe-Shpenzimeve-Per-Periudhen-Janar-Dhj-26a186be.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Te-Hyrave-Financiare-Dhe-Shpenzimeve-Per-Periudhen-Janar-Dhjetor-2025.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "d3e8784265a7efcfd604d70d633f7f84cc9c5baa340612b648d321de4c3a8aee",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094519/https://malisheve.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Te-Hyrave-Financiare-Dhe-Shpenzimeve-Per-Periudhen-Janar-Dhjetor-2025.pdf"
  },
  "malisheve.rks-gov.net/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pd-f80b1d38.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pdf_compressed.pdf",
   "sha256": "575efce9f60158b18b093c38f9515e326539bc2281127275f94c36cd75c75a56",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/malisheve.rks-gov.net/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pd-f80b1d38.pdf",
   "verifikuar": "2026-12-20",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "malisheve.rks-gov.net/VENDIM-PER-LEJE-NDERTIMORE-AL-INVEST-0b2e69f8.pdf": {
   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/12/VENDIM-PER-LEJE-NDERTIMORE-AL-INVEST.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "a335cddd8550a0f27f649203e28acd59f8c937039858b8fbc7d365a3275c5422",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261224094647/https://malisheve.rks-gov.net/wp-content/uploads/2026/12/VENDIM-PER-LEJE-NDERTIMORE-AL-INVEST.pdf"
  },
  "mamushe.rks-gov.net/2023-Yili-SSRM-Faliyet-Raporu-1-1-6a8a9c57.docx": {
   "burimi": "https://mamushe.rks-gov.net/wp-content/uploads/2026/11/2023-Yili-SSRM-Faliyet-Raporu-1-1.docx",
@@ -2687,6 +2694,12 @@
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2026/07/Udhezuesi-per-aplikuesit-Mbeshtetje-financiare-per-projektet-e-OJQ-ve-qe-perkrahin-dhe-promovojne-femijet-nxenesit-me-aftesi-te-jashtezakonshme-talente-dhe-dhunti.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "db512fd8e895c08ce1305f07d5965f956b0067c84a329e0e51d585a3c3b27b0d",
+  "wayback": ""
+ },
+ "mbpzhr.rks-gov.net/Raporti-i-monitorimit-2024-te-zbatimit-te-SBZHR_2022-2028-e8561f6b.pdf": {
+  "burimi": "https://mbpzhr.rks-gov.net/wp-content/uploads/2025/06/Raporti-i-monitorimit-2024-te-zbatimit-te-SBZHR_2022-2028.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "3ba11711ede3ab96067e8a9178f9ea48584f29fb554be84438e16d7e47d77539",
   "wayback": ""
  },
  "mbpzhr.rks-gov.net/Raporti_i_Gjelber_2023al-3aa98a37.pdf": {
@@ -3699,6 +3712,12 @@
   "sha256": "92fb292cfb30ce03aa09a3e9abf8cf8f25aa88fa472534e9f1f6bee703d6e852",
   "wayback": ""
  },
+ "prizren.rks-gov.net/Raporti-i-shpenzimeve-sipas-drejtorive-Janar-Nentor-2026-2979e4da.pdf": {
+  "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-sipas-drejtorive-Janar-Nentor-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ce882def6b7f9af3fbcf06f9ba95b1d14d745fa4b351e8d81f1cdb17d8779ddc",
+  "wayback": ""
+ },
  "prizren.rks-gov.net/Raporti-i-shpenzimeve-sipas-kategorive-Gusht-2026-1609af19.pdf": {
   "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/09/Raporti-i-shpenzimeve-sipas-kategorive-Gusht-2026.pdf",
   "pret_hapesire": "2026-12-24",
@@ -3709,6 +3728,24 @@
   "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/09/Raporti-i-shpenzimeve-sipas-kategorive-Janar-Gusht-2026.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "0e28703bf4155c5ab3a3b74d1f7fc3391cbcb6f856ca6e66fc0cbf9b929a0dc5",
+  "wayback": ""
+ },
+ "prizren.rks-gov.net/Raporti-i-shpenzimeve-sipas-kategorive-Janar-Nentor-2026-1-1b7d1538.pdf": {
+  "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-sipas-kategorive-Janar-Nentor-2026-1.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c99161ea994299b30e6b52c96d2de2b46de8a46a0af216fa8061631b6694ee41",
+  "wayback": ""
+ },
+ "prizren.rks-gov.net/Raporti-i-shpenzimeve-sipas-kategorive-Janar-Nentor-2026-e378cc28.pdf": {
+  "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-sipas-kategorive-Janar-Nentor-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "e8a7db043836f61aeb8b08aa0231b2a61dd0d053b484b78bdc1270ee1e165625",
+  "wayback": ""
+ },
+ "prizren.rks-gov.net/Raporti-i-shpenzimeve-sipas-kategorive-Nentor-2026-909630b9.pdf": {
+  "burimi": "https://prizren.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-shpenzimeve-sipas-kategorive-Nentor-2026.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "ffd5eb1c356eccbfe72b5239db4f55b901407acd83942b653444a5926e2c4540",
   "wayback": ""
  },
  "prizren.rks-gov.net/Raporti-per-Projekt-Planin-e-Punes-se-Ekipit-Komunal-per-te-Drejtat-e--0d014e0d.docx": {
