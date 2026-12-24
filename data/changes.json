@@ -2602,5 +2602,29 @@
   "kind": "seri e tërë",
   "target": "cci-2",
   "summary": "51 periudha u shtuan ose u rishikuan nga burimi"
+ },
+ {
+  "ts": "2026-12-24",
+  "kind": "periudhë e re",
+  "target": "tj-eksport",
+  "summary": "2026-11: None -> 108.4"
+ },
+ {
+  "ts": "2026-12-24",
+  "kind": "periudhë e re",
+  "target": "tj-import",
+  "summary": "2026-11: None -> 671.3"
+ },
+ {
+  "ts": "2026-12-24",
+  "kind": "periudhë e re",
+  "target": "tj-bilanc",
+  "summary": "2026-11: None -> -562.9"
+ },
+ {
+  "ts": "2026-12-24",
+  "kind": "periudhë e re",
+  "target": "tj-mbulim",
+  "summary": "2026-11: None -> 16.1"
  }
 ]

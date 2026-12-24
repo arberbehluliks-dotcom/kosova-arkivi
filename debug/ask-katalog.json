@@ -1242,6 +1242,12 @@
 "perditesuar": "2026-12-23T11:15:30"
 },
 {
+"rruga": "Prices/Purchasing power parities/ppp_tab03.px",
+"id": "ppp_tab03.px",
+"titulli": "BPV-ja dhe konsumi individual aktual (AIC) për kokë banori, në PPS, indekset e vëllimit: Kosova, vendet e BE-së dhe vende të tjera (BE27_2020=100), 2023-2025",
+"perditesuar": "2026-12-23T13:17:20"
+},
+{
 "rruga": "Justice/Jurisprudenca për Persona Madhorë/law01.px",
 "id": "law01.px",
 "titulli": "Numri i Personave Madhorë akuzuar për vepra penale sipas gjykatave themelore dhe degëve të tyre si dhe mënyrës së zgjidhjes së aktakuzës, 2016 - 2024",
@@ -4280,56 +4286,56 @@
 {
 "rruga": "External trade/Monthly indicators/01_exp_bec.px",
 "id": "01_exp_bec.px",
-"titulli": "Eksporti sipas BEC Klasifikimit, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:29:08"
+"titulli": "Eksporti sipas BEC Klasifikimit, 2010M01 - 2026M11",
+"perditesuar": "2026-12-24T12:27:15"
 },
 {
 "rruga": "External trade/Monthly indicators/03_exp_kap.px",
 "id": "03_exp_kap.px",
-"titulli": "Eksporti sipas kapitujve, 2010M1 - 2026M10",
-"perditesuar": "2026-11-24T08:29:21"
+"titulli": "Eksporti sipas kapitujve, 2010M1 - 2026M11",
+"perditesuar": "2026-12-24T12:27:44"
 },
 {
 "rruga": "External trade/Monthly indicators/05_exp_imp_seksionet.px",
 "id": "05_exp_imp_seksionet.px",
-"titulli": "Eksporti dhe importi sipas seksioneve, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:29:41"
+"titulli": "Eksporti dhe importi sipas seksioneve, 2010M01 - 2026M11",
+"perditesuar": "2026-12-24T12:28:11"
 },
 {
 "rruga": "External trade/Monthly indicators/06_exp_country.px",
 "id": "06_exp_country.px",
-"titulli": "Eksporti sipas vendeve të destinacionit, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:37"
+"titulli": "Eksporti sipas vendeve të destinacionit, 2010M01 - 2026M11",
+"perditesuar": "2026-12-24T12:28:24"
 },
 {
 "rruga": "External trade/Monthly indicators/02_imp_bec.px",
 "id": "02_imp_bec.px",
-"titulli": "Importi sipas BEC Klasifikimit, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:10"
+"titulli": "Importi sipas BEC Klasifikimit, 2010M01 - 2026M11",
+"perditesuar": "2026-12-24T12:27:30"
 },
 {
 "rruga": "External trade/Monthly indicators/04_imp_kap.px",
 "id": "04_imp_kap.px",
-"titulli": "Importi sipas kapitujve, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:23"
+"titulli": "Importi sipas kapitujve, 2010M01 - 2026M11",
+"perditesuar": "2026-12-24T12:27:58"
 },
 {
 "rruga": "External trade/Monthly indicators/08_qarkullimi.px",
 "id": "08_qarkullimi.px",
-"titulli": "Qarkullimi i mallrave në tregtinë e jashtme, 2018M01 - 2026M10",
-"perditesuar": "2026-11-24T08:31:08"
+"titulli": "Qarkullimi i mallrave në tregtinë e jashtme, 2018M01 - 2026M11",
+"perditesuar": "2026-12-24T12:28:54"
 },
 {
 "rruga": "External trade/Monthly indicators/09_qarkullimi_kumulativi.px",
 "id": "09_qarkullimi_kumulativi.px",
-"titulli": "Qarkullimi i mallrave në tregtinë e jashtme (kumulativ), 2017M01 - 2026M10",
-"perditesuar": "2026-11-24T08:31:25"
+"titulli": "Qarkullimi i mallrave në tregtinë e jashtme (kumulativ), 2017M01 - 2026M11",
+"perditesuar": "2026-12-24T12:29:13"
 },
 {
 "rruga": "External trade/Monthly indicators/07_imp_country.px",
 "id": "07_imp_country.px",
-"titulli": "Importi sipas vendeve të origjinës, 2010M01 - 2026M10",
-"perditesuar": "2026-11-24T08:30:53"
+"titulli": "Importi sipas vendeve të origjinës, 2010M01 - 2026M11",
+"perditesuar": "2026-12-24T12:28:37"
 },
 {
 "rruga": "External trade/Yearly indicators/tab07.px",

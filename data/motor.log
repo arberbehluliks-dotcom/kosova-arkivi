@@ -17,5 +17,8 @@ OK test_shifrat_e_faqes_ndjekin_muajin
 OK test_buxheti_i_komunave_mbyllet
 OK test_performanca_2025_perputhet_me_raportin
 OK test_njoftimet_pa_perkthime
-0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
+OK test_draftet_e_ai_mbajne_vetem_te_verifikueshmen
+OK test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme
+OK test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte
+4 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
 U ndërtua /home/runner/work/kosova-arkivi/kosova-arkivi/site/index.html
