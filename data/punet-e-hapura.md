@@ -92,3 +92,4 @@ Rregull: kur Chrome nuk lidhet, detyra ruhet këtu dhe vazhdohet sapo shtesa të
 
 ## MKRS — pret Chrome (24.12.2026)
 mkrs-ks.org kthen HTTP 403 për robotin dhe për leximin në ueb. Kur Chrome të jetë i kyçur, hap dhe lexo: raportin e strategjisë për trashëgiminë (5.4.2023), studimin për muzetë («Shqip.pdf»), listat e mbrojtjes 2022–2024, strategjinë për rininë 2024–2032, faqen «100+ punë për 18 muaj», listat e rregulloreve dhe të udhëzimeve. Pastaj kontrollo 1.2.1, 1.3.1 (a i ka Rregullorja 11/2022 formularët), 1.7.2, 2.3.1, 2.3.2, 3.3.3 dhe 4.1.5. Edhe PDF-të e Youth Wiki (pjp-eu.coe.int) dhe strategjia e MKK-së 2023–2027 (mkk.rks-gov.net).
+- MKK (mkk.rks-gov.net): «Rezultatet e arritura në vitin 2023» dhe ceremonia e banesave në Graçanicë (30.4.2024): lexo versionin shqip, ruaj, pastaj plotëso MMK 2.2.2, 2.2.3, 2.2.4 dhe 3.3.1. DRC: faza II për qendrat kolektive (MMK 3.3.2).

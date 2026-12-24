@@ -465,3 +465,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Vetëm nga titujt e kërkimit (mkrs-ks.org kthen HTTP 403):** 1.2.1, 1.7.2, 1.4.6, 1.5.2, 2.3.1, 2.3.2, 3.3.3, 4.1.5. Kontrolloji me Chrome.
 - **Kërkuar e pa gjetur:** plani i ri për konservimin e integruar, kinematë, fondi i skenës së pavarur, numri i lexuesve pas 2021, kodi i qeverisjes së mirë në sport, qendra e rehabilitimit për të rinj, stadiumet e përshtatura për personat me aftësi të kufizuara.
 - **Radha:** të voglat (28): MMK 9, MFPT 3, ME 3, MM, PKZH, DL, DRAKD nga 2, ShKK, DZHR, DPTTIK, AKK nga 1.
+
+### 24.12.2026 (66) — Të voglat (27) dhe mbyllja e «Po shqyrto ministrit»
+- **U bë:** 27 aktivitete: 12 Pjesërisht, 11 Realizuar, 2 Vonuar (PKZH 1.2.2 vetingu, MMK 1.1.3 ligji për të zhvendosurit), 2 Pa të dhëna (PKZH 4.6.2, DZHR 2.4.1). MMK 9, MFPT 3, ME 3, MM 2, DL 2, DRAKD 2, PKZH 2, ShKK, DZHR, DPTTIK, AKK nga 1. **Të gjitha aktivitetet e regjistruara tani kanë vlerësim.** Statuset ekzistuese nuk u prekën. Dokumentet: grupi `realizimi-te-voglat`.
+- **Rishikuesi i pavarur** ndryshoi 2 statuse (MMK 3.3.2 Vonuar → Pjesërisht; DRAKD 4.3.1 Pretendim → Pjesërisht) dhe 16 tekste. Burimi që drafti s'e kishte: Barometri i EPIK/GLPS, shkurt 2025, f. 52–54, që mat zbatimin masë për masë; përdore edhe për ministri të tjera.
+- **Nuk u pranua:** MMK 2.2.1 → Realizuar (rishikuesi vetë e quajti me siguri mesatare; numri për pesë vitet nuk dihet). Shifrat e faqes së MKK-së për vitin 2023 (103 me material ndërtimor, 373 pako, 285 projekte, 751 vende pune) nuk u përdorën: u lexuan vetëm përmes përkthimit dhe nënshumat nuk mbyllen (361 kundrejt 285).
+- **Pret Chrome:** faqet e MKK-së (rezultatet 2023; ceremonia në Graçanicë 30.4.2024) dhe faza II e DRC-së për qendrat kolektive në Leposaviq e Zveçan.
+- **Testi i raportit** (`motor/test_raporti.py`) tani e simulon vetë gjendjen «pa shqyrtuar», sepse asnjë ministri nuk ka më aktivitete të tilla.
+- **Kërkimet në ueb:** buxheti prej 100 u shpenzua.
+- **Radha:** faqja ka 536 nga rreth 1,550 aktivitetet e planit; mbeten rreth 1,000 për t'u nxjerrë nga PDF-ja, pastaj për vlerësim.
