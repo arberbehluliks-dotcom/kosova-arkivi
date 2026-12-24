@@ -2613,16 +2613,6 @@
   },
   {
    "grupi": "realizimi-industria",
-   "titulli": "MINT, Raporti gjashtëmujor 2025 i Strategjisë së Turizmit (serbisht)",
-   "url": "https://mint.rks-gov.net/desk/inc/media/FC2DCF18-7813-467F-89A5-C40639409373.pdf"
-  },
-  {
-   "grupi": "realizimi-industria",
-   "titulli": "MINT, Raporti i monitorimit të Strategjisë Industriale 2023 (serbisht)",
-   "url": "https://mint.rks-gov.net/desk/inc/media/6581F9BA-A54F-4DF5-A1B7-1E8C5344D5AB.pdf"
-  },
-  {
-   "grupi": "realizimi-industria",
    "titulli": "Strategjia e Turizmit të Kosovës 2024-2030",
    "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Strategjia-e-Turizmit-2024-2030-1.pdf"
   },
@@ -2673,11 +2663,6 @@
   },
   {
    "grupi": "realizimi-industria",
-   "titulli": "Ligji Nr. 08/L-279 për Inspektoratin Qendror të Mbikëqyrjes së Tregut",
-   "url": "https://mint.rks-gov.net/desk/inc/media/E73737C4-5441-444A-BA17-52027ADFD749.pdf"
-  },
-  {
-   "grupi": "realizimi-industria",
    "titulli": "KIESA, Lista e përfituesve të granteve për certifikim",
    "url": "https://kiesa.rks-gov.net/desk/inc/media/797E6171-635E-4D63-8BEA-35018D76A09A.pdf"
   },
@@ -2690,6 +2675,16 @@
    "grupi": "realizimi-industria",
    "titulli": "ZKA, Raporti vjetor i auditimit 2022",
    "url": "https://zka-rks.org/cms/uploads/2023/08/Raporti-Vjetor-i-Auditimit-2022-shqip.pdf"
+  },
+  {
+   "grupi": "realizimi-industria",
+   "titulli": "Banka Botërore, Raporti përfundimtar i projektit CERP për eksportin (2024)",
+   "url": "https://documents1.worldbank.org/curated/en/099050224104021527/pdf/BOSIB168eb51730111a2671667dc6908844.pdf"
+  },
+  {
+   "grupi": "realizimi-industria",
+   "titulli": "MBPZHR, Raporti i monitorimit 2024 i Strategjisë për Bujqësi dhe Zhvillim Rural 2022-2028",
+   "url": "https://mbpzhr.rks-gov.net/wp-content/uploads/2025/06/Raporti-i-monitorimit-2024-te-zbatimit-te-SBZHR_2022-2028.pdf"
   }
  ]
 }
