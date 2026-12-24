@@ -11588,17 +11588,59 @@
     "data_kopjes": "2025-03-16",
     "mosha_dite": 648
    }
+  },
+  "https://zka-rks.org/cms/uploads/2023/06/RaportiAuditimit_MMPHI_2022_Shqip.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/RaportiAuditimit_MMPHI_2022_Shqip-cd8fa3dd.pdf",
+   "teksti": "zka-rks.org/RaportiAuditimit_MMPHI_2022_Shqip-cd8fa3dd.txt",
+   "bajte": 1040423,
+   "sha256": "bc12e1959c2e8f27b62801518673af458297fc8956fa0cd0f87c46c3180eea13",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mjedisi-2",
+   "titulli": "ZKA, Raporti i auditimit për MMPHI 2022",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://oark-ks.org/wp-content/uploads/2026/10/Memorandum-Mirekuptimi-mes-OARK-dhe-MMPH.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "oark-ks.org/Memorandum-Mirekuptimi-mes-OARK-dhe-MMPH-b247d56b.pdf",
+   "teksti": "",
+   "bajte": 2900847,
+   "sha256": "3f555e44878c7b22df9f931f1cd1fa66625af746fe98a74cfe38304d91600177",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mjedisi-2",
+   "titulli": "OARK, Memorandumi i mirëkuptimit me MMPH (tetor 2026)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/RREGULLORE-ZKM-NR.-142026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-AGJENCISE-PER-MBROJTJEN-E-MJEDISIT-TE-KOSOVES.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/RREGULLORE-ZKM-NR.-142026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIM-7b48c618.pdf",
+   "teksti": "kryeministri.rks-gov.net/RREGULLORE-ZKM-NR.-142026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIM-7b48c618.txt",
+   "bajte": 251082,
+   "sha256": "38433b4a9f6ec27700068fc1d8522903ee312f49254160c8baf3655608045e6b",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mjedisi-2",
+   "titulli": "ZKM, Rregullorja 14/2026 për organizimin e AMMK-së",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 815,
+  "ruajtur": 818,
   "dështuar": 14,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1711531707,
+  "bajte": 1715724059,
   "kufiri": 2000000000,
-  "total_urla": 797
+  "total_urla": 813
  }
 }
