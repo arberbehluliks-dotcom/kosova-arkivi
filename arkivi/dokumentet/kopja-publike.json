@@ -1211,6 +1211,12 @@
   "sha256": "014feddaef23c48d51c81ba670c96f523da4ef47eeabebda3eefb6c1323a7cb6",
   "wayback": "https://web.archive.org/web/20261223230541/https://haniielezit.rks-gov.net/wp-content/uploads/2026/06/05.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Maj-2026.xlsx"
  },
+ "haniielezit.rks-gov.net/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026-29dc8cac.xlsx": {
+  "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026.xlsx",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c896cec61568eeea7608d816281f15c68bbcbf1973a29e93728df90269081ea9",
+  "wayback": ""
+ },
  "haniielezit.rks-gov.net/07.-Raporti-i-punes-dhe-aktiviteteve-korrik-2026-a670026c.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/09/07.-Raporti-i-punes-dhe-aktiviteteve-korrik-2026.pdf",
   "pret_hapesire": "2026-12-24",
@@ -3717,6 +3723,12 @@
   "sha256": "69808388861a8f0a85212dba9a134d74ea3e6bbf0d3b3924af16ff9db6e1d537",
   "wayback": ""
  },
+ "omik.osce.org/522895-47ed0ca3.pdf": {
+  "burimi": "https://omik.osce.org/sites/default/files/f/documents/6/3/522895.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "c8b69860d01e9e41537ffc1d4710d6302890e001fe701d20df9088d7eae925c4",
+  "wayback": ""
+ },
  "omik.osce.org/568465_0-fd1812b3.pdf": {
   "burimi": "https://omik.osce.org/sites/default/files/f/documents/1/8/568465_0.pdf",
   "pret_hapesire": "2026-12-24",
@@ -4700,6 +4712,12 @@
   "verifikuar": "2026-12-19",
   "wayback": ""
  },
+ "rm.coe.int/1680ab6a79-aec26cab.pdf": {
+  "burimi": "https://rm.coe.int/5th-op-kosovo-en/1680ab6a79",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "f352608a4cc50dfdac66a458839ae19a42e2bf570986696a65ec7ad7a97a1a88",
+  "wayback": ""
+ },
  "rm.coe.int/1680b58e77-67272813.pdf": {
   "burimi": "https://rm.coe.int/mid-term-monitoring-report-2022-2024-on-the-implementation-of-the-stra/1680b58e77",
   "pret_hapesire": "2026-12-24",
@@ -5368,6 +5386,12 @@
   "sha256": "7493c4ff0d3b291b75e6ae3dbe37475e494bd5625a1208457e0ecf5ef7767459",
   "wayback": ""
  },
+ "www.osce.org/Annual-Report-2024-10.02.2026-REV1-docx-3fbd9476.pdf": {
+  "burimi": "https://www.osce.org/sites/default/files/documents/publications/2026/02/Annual%20Report%202024%2010.02.2026%20REV1%20docx.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "695750758c8cd1c1f509eb00886478df0da4ab359bd422b4f80886f225c56f1f",
+  "wayback": ""
+ },
  "www.parlament.gv.at/imfname_11697301-0c48eeed.pdf": {
   "burimi": "https://www.parlament.gv.at/dokument/XXVIII/EU/101640/imfname_11697301.pdf",
   "sha256": "2503daff454afcdada7cb73b5fb0b9b4dccaae2c672e40a75096fd53a75e5194",
@@ -5387,6 +5411,12 @@
   "sha256": "611820d280d5241ba14dd8da2ac9a2be4add5c0c368f87bcce28cd363d2641db",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.prishtinaonline.com/raporti_i_kryetarit_2023-47248fd5.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.rcc.int/1.3_Kosovo_Report-54dc42d2.pdf": {
+  "burimi": "https://www.rcc.int/youth_db/files/user/docs/1.3_Kosovo_Report.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "7107c9724200fb78504a430cd516c5ad15edc0a631096025e70b4aa9b26fa2aa",
   "wayback": ""
  },
  "www.respaweb.eu/c0c3247a9499e3327ad75a06e7dfde22-a9d7ece6.pdf": {
@@ -5413,6 +5443,12 @@
   "burimi": "https://www.riinvestinstitute.org/uploads/files/2023/January/13/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504.pdf",
   "pret_hapesire": "2026-12-24",
   "sha256": "b144e8f0cacbff669863ead1aae18611da33f9df8fbcea8481998cdd2e4a95f0",
+  "wayback": ""
+ },
+ "www.rycowb.org/Youth-Guarantee-Implementation-Policy-Brief-ab63569d.pdf": {
+  "burimi": "https://www.rycowb.org/wp-content/uploads/2025/11/Youth-Guarantee-Implementation-Policy-Brief.pdf",
+  "pret_hapesire": "2026-12-24",
+  "sha256": "4159b78e7bddd4dc63a826904054ede33e20aab3f6206d63ab1ba34d7e90a520",
   "wayback": ""
  },
  "www.sipri.org/20210106_mof-ksv_finance_law_2021-b7a39d11.pdf": {

@@ -12498,17 +12498,199 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://www.mkrs-ks.org/repository/docs/Shqip.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Studimi i fizibilitetit të muzeve në Kosovë"
+  },
+  "https://www.mkrs-ks.org/repository/docs/RKS-PSO-2022-2025_compressed.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Plani strategjik operacional 2022–2025 (RKS-PSO)"
+  },
+  "https://www.mkrs-ks.org/repository/docs/RREGULLORE_NR._11-2022_PER_INVENTARIZIMIN_DHE_PROCESIN_E_PERZGJEDHJES_SE_TRASHEGIMISE_KULTURORE_PER_MBROJTJE.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Rregullorja 11/2022 për inventarizimin e trashëgimisë kulturore"
+  },
+  "https://www.mkrs-ks.org/repository/docs/UDH%C3%8BZIM_ADMINISTRATIV_(MKRS)_NR._02-2025_P%C3%8BR_KRITERET,_K%C3%8BRKESAT,_RREGULLAT_DHE__PROCEDURAT.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Udhëzimi 02/2025 për licencat e trashëgimisë kulturore"
+  },
+  "https://www.mkrs-ks.org/repository/docs/Vendim_i_Ministrit_MKRS_per_Mbrojtje_te_Perkohshme_2022-2023.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Lista e trashëgimisë për mbrojtje të përkohshme 2022–2023"
+  },
+  "https://www.mkrs-ks.org/repository/docs/5360_2_2a.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Lista e trashëgimisë për mbrojtje të përkohshme 2024–2025 (anglisht)"
+  },
+  "https://www.mkrs-ks.org/repository/docs/Thirrja_publike_art_kulture_trashegimi_kulturore_2024_sq.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Thirrja publike për art, kulturë dhe trashëgimi 2024"
+  },
+  "https://www.mkrs-ks.org/repository/docs/Thirrja_ngritja_kapaciteteve_2025-sh.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Thirrja për ngritjen e kapaciteteve 2025"
+  },
+  "https://mkrs-ks.org/repository/docs/3559.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Përfituesit e thirrjes për ngritjen e kapaciteteve 2025"
+  },
+  "https://www.mkrs-ks.org/repository/docs/STRATEGJIA_SHTETERORE_PER_RINI_2024-2032_EN.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Strategjia Shtetërore për Rininë 2024–2032 (anglisht)"
+  },
+  "https://mkrs-ks.org/repository/docs/LIGJI_NR._08_L-205_P%C3%8BR_T%C3%8B_DREJT%C3%8BN_E_AUTORIT_DHE_T%C3%8B_DREJTAT_E_P%C3%8BRAF%C3%8BRTA.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "Ligji 08/L-205 për të drejtën e autorit"
+  },
+  "https://www.mkrs-ks.org/repository/docs/Lista_e_studenteve-pune_praktike.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "MKRS, Lista e studentëve për punë praktike"
+  },
+  "https://omik.osce.org/sites/default/files/f/documents/6/3/522895.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "omik.osce.org/522895-47ed0ca3.pdf",
+   "teksti": "omik.osce.org/522895-47ed0ca3.txt",
+   "bajte": 5425313,
+   "sha256": "c8b69860d01e9e41537ffc1d4710d6302890e001fe701d20df9088d7eae925c4",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "OSBE, Mbrojtja e trashëgimisë kulturore në Kosovë (2022)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.osce.org/sites/default/files/documents/publications/2026/02/Annual%20Report%202024%2010.02.2026%20REV1%20docx.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.osce.org/Annual-Report-2024-10.02.2026-REV1-docx-3fbd9476.pdf",
+   "teksti": "www.osce.org/Annual-Report-2024-10.02.2026-REV1-docx-3fbd9476.txt",
+   "bajte": 949971,
+   "sha256": "695750758c8cd1c1f509eb00886478df0da4ab359bd422b4f80886f225c56f1f",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "OSBE, Raporti vjetor 2024 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://rm.coe.int/5th-op-kosovo-en/1680ab6a79": {
+   "statusi": "ruajtur",
+   "skedari": "rm.coe.int/1680ab6a79-aec26cab.pdf",
+   "teksti": "rm.coe.int/1680ab6a79-aec26cab.txt",
+   "bajte": 814844,
+   "sha256": "f352608a4cc50dfdac66a458839ae19a42e2bf570986696a65ec7ad7a97a1a88",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "Këshilli i Evropës, mendimi i pestë për pakicat në Kosovë 2023 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://pjp-eu.coe.int/documents/42128013/58896112/Kosovo_Chapter%20V.pdf/2ea2039f-2c19-0a92-d1ca-61d1708709c4?t=1712843642326": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "Youth Wiki, Kosova: pjesëmarrja e të rinjve (anglisht)"
+  },
+  "https://pjp-eu.coe.int/documents/42128013/47262475/YouthWiki_volunteering_Kosovo.pdf/4886704f-2c50-9de7-4717-38d128a38bff?t=1639684892000": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "Youth Wiki, Kosova: vullnetarizmi (anglisht)"
+  },
+  "https://www.rycowb.org/wp-content/uploads/2025/11/Youth-Guarantee-Implementation-Policy-Brief.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.rycowb.org/Youth-Guarantee-Implementation-Policy-Brief-ab63569d.pdf",
+   "teksti": "www.rycowb.org/Youth-Guarantee-Implementation-Policy-Brief-ab63569d.txt",
+   "bajte": 660734,
+   "sha256": "4159b78e7bddd4dc63a826904054ede33e20aab3f6206d63ab1ba34d7e90a520",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "RYCO, Garancia për të Rinjtë 2025 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.rcc.int/youth_db/files/user/docs/1.3_Kosovo_Report.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.rcc.int/1.3_Kosovo_Report-54dc42d2.pdf",
+   "teksti": "www.rcc.int/1.3_Kosovo_Report-54dc42d2.txt",
+   "bajte": 929037,
+   "sha256": "7107c9724200fb78504a430cd516c5ad15edc0a631096025e70b4aa9b26fa2aa",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mkrs",
+   "titulli": "RCC, politikat rinore në Kosovë (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://haniielezit.rks-gov.net/wp-content/uploads/2026/07/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026.xlsx": {
+   "statusi": "ruajtur",
+   "skedari": "haniielezit.rks-gov.net/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026-29dc8cac.xlsx",
+   "teksti": "haniielezit.rks-gov.net/06.-Raporti-i-te-hyrave-dhe-shpenzimeve-te-muajit-Qershor-2026-29dc8cac.txt",
+   "bajte": 49235,
+   "sha256": "c896cec61568eeea7608d816281f15c68bbcbf1973a29e93728df90269081ea9",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "raportet-komunat",
+   "titulli": "",
+   "lloji": "xlsx",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 879,
-  "dështuar": 16,
+  "ruajtur": 885,
+  "dështuar": 30,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1847448644,
+  "bajte": 1856277778,
   "kufiri": 2000000000,
-  "total_urla": 874
+  "total_urla": 899
  }
 }
