@@ -435,3 +435,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kërkuar e pa gjetur:** numri i të trajnuarve të IKMN-së dhe IHMK-së, studimi për 5 shtëpitë, raporti kombëtar i banimit, sistemi i gjurmimit të lejeve, gjendja e SESH-it dhe SPAK-ut pas mesit të 2023.
 - **Pret pronarin:** teksti i MMPHI 2.4.13 thotë se ligji për banim social «nuk është ende ligj», por Ligji 10/L-022 u botua në Gazetën Zyrtare nr. 8, 8.5.2026. Nuk u prek pa lejen e tij.
 - **Radha:** ZKM 49, MPJD 70, MKRS 136, pastaj të voglat.
+
+### 24.12.2026 (63) — Zyra e Kryeministrit (ZKM)
+- **U bë:** 49 aktivitete u vlerësuan: 24 Pjesërisht, 14 Pa të dhëna, 7 Realizuar (1.1.2 SKZH 2030, 1.1.3 sektorët e buxhetit, 3.4.2 prona e përbashkët, 3.4.3 fushatat, 3.8.3 plani për PAK, 3.9.1 aktet për fëmijët, 4.1.1 Strategjia e Sigurisë), 3 Vonuar (2.3.7, 3.2.2, 4.4.2), 1 Pretendim (3.5.6). Statuset ekzistuese nuk u prekën. 32 dokumente, grupi `realizimi-zkm`.
+- **Rishikuesi i pavarur** kërkoi ndryshim në 28 nga 49 tekste. Statuset e ndryshuara: 3.6.3 (Pretendim → Pjesërisht, KE 2023 f. 37), 3.6.4 (Realizuar → Pjesërisht), 5.1.1 (Vonuar → Pa të dhëna: SIGMA 2024 nuk mund të arkivohet, prandaj nuk përdoret si provë). Gabimet e drafit: afati i 2.3.7 (fundi 2023, jo 2022), PKIE 2025–2029 ekziston si draft, trajnimet e policisë 2022–2024.
+- **Gabim i veglës:** `motor/afatet_planit.py` ia jepte shenjat e 2.3.7 rreshtit sipër (2.3.6) pa njoftuar. Tani kodet pa shenja shfaqen me ⚠ dhe shihen në imazh. Detyrë: për MASHTI, MSH, MAPL, MINT, MPB, MBPZHR, MMPHI kontrollo afatin vetëm te kodet me ⚠ dhe te rreshti sipër tyre.
+- **Tituj të gabuar në arkiv, të rregulluar:** «Konsultimet 2022» ishte programi i barrës administrative, «2021» programi legjislativ, «2024» raporti i vitit 2023. Fjalët kyçe të ZKM 4.4.1–4.4.3 ishin «inteligjencë»; KHAIA heton aksidentet e aeroplanëve.
+- **Data e SKZH 2030:** raporti i Qeverisë (korrik 2023) thotë 8.3.2023; rishikimi i nëntorit 2026 thotë «prill 2023». U përdor 8.3.2023.
+- **Kërkuar e pa gjetur:** artikujt në gazeta të huaja, takimet me redaktorë, fushatat (€420 mijë), trajnimet e komunikimit, fjalori i sigurisë, memorandumet e KHAIA-s, pajisjet e saj, tri hulumtimet e ABGJ-së, mbledhjet e Këshillit për PAK pas qershorit 2022, orët e gjuhës së shenjave pas 2022. Raporti i RrGK-së (nëntor 2026) u pa vetëm në faqen e parë të saj.
+- **Radha:** MPJD 70, MKRS 136, pastaj të voglat.

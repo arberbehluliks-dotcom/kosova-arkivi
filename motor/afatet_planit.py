@@ -32,4 +32,11 @@ def afatet(f1, f2):
     return dalja
 if __name__ == "__main__":
     a, b = int(sys.argv[1]), int(sys.argv[2]); pr = sys.argv[3] + " " if len(sys.argv) > 3 else ""
-    for f, k, t1, t2, n in afatet(a, b): print(f"f. {f} | {pr}{k} | {t1} … {t2} | {n}")
+    D = afatet(a, b)
+    for f, k, t1, t2, n in D: print(f"f. {f} | {pr}{k} | {t1} … {t2} | {n}")
+    # 24.12.2026: te ZKM 2.3.7 shenjat i shkuan rreshtit sipër (2.3.6) pa asnjë njoftim; kodet pa shenja shihen gjithmonë në imazh, bashkë me fqinjin sipër.
+    gjetur = {(f, k) for f, k, *_ in D}
+    for f in range(a, b + 1):
+        x0 = kolonat(f)[0]
+        for w in sorted((w for w in fjalet(f) if re.fullmatch(r"\d\.\d{1,2}\.\d{1,2}\.?", w[4]) and w[2] < x0), key=lambda w: w[1]):
+            if (f, w[4].rstrip(".")) not in gjetur: print(f"f. {f} | {pr}{w[4].rstrip('.')} | ⚠ PA SHENJA: shih imazhin e faqes (edhe rreshtin sipër)")
