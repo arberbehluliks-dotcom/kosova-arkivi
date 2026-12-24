@@ -12470,16 +12470,44 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2022/08/Projektligji-per-Ratifikimin-e-Marreveshjes-Dypaleshe-te-Bashkepunimit-per-Zhvollim-ndermjet-Republikes-se-Kosoves-dhe-Dukatit-te-Madh-te-Luksem-3.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Projektligji-per-Ratifikimin-e-Marreveshjes-Dypaleshe-te-Bashkepunimit-faf2abd1.pdf",
+   "teksti": "kryeministri.rks-gov.net/Projektligji-per-Ratifikimin-e-Marreveshjes-Dypaleshe-te-Bashkepunimit-faf2abd1.txt",
+   "bajte": 483549,
+   "sha256": "55d38287dd3ecf0a013d9ec2c30da8f4b51cba5814d9918daf97b9d21455daa7",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mpjd",
+   "titulli": "Projektligji për marrëveshjen e zhvillimit me Luksemburgun (2022)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2025/04/Projektligji-per-Ratifikimin-e-Marreveshjes-.sigurime-sociale.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Projektligji-per-Ratifikimin-e-Marreveshjes-.sigurime-sociale-2471f4ab.pdf",
+   "teksti": "kryeministri.rks-gov.net/Projektligji-per-Ratifikimin-e-Marreveshjes-.sigurime-sociale-2471f4ab.txt",
+   "bajte": 272324,
+   "sha256": "eb28430933b38b588abf3b1977e0f75598884f31d01a8db1640b9c9a6a2cb925",
+   "arkivuar": "2026-12-24",
+   "kontrolluar": "2026-12-24",
+   "grupi": "realizimi-mpjd",
+   "titulli": "Projektligji për sigurimet shoqërore me Shqipërinë (2025)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-24",
  "permbledhje": {
-  "ruajtur": 877,
+  "ruajtur": 879,
   "dështuar": 16,
   "tepër i madh": 0,
   "jo-dokument": 8,
   "pret hapësirë": 0,
-  "bajte": 1846692771,
+  "bajte": 1847448644,
   "kufiri": 2000000000,
   "total_urla": 874
  }
