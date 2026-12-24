@@ -383,3 +383,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Zbulim për metodën:** treguesit e PKZH-së janë në kolonën e djathtë të planit (`pdftotext -layout`), një për çdo grup x.y; pa ta vlerësimi nuk ka bazë.
 - **Në vazhdim, Shëndetësia (47 të pashqyrtuara):** 14 dokumente u futën për arkivim (raportet vjetore të MSH 2022–2024, SISh, SHSKUK, FSSH, ZKA). Baza e gatshme: KE 2025 f. kap. 28, KE 2026 f. 79–80, Riinvest prill 2026, Programi i projektligjeve 2026–2028 (ligjet e shëndetësisë ende projektligje).
 - **Radha pas Shëndetësisë:** MAPL 38, MINT 28, MPB 24, MBPZHR 20, MMPHI 16, ZKM 49, MPJD 72, MKRS 136, pastaj të voglat.
+
+### 24.12.2026 (57) — Shëndetësia u shqyrtua e tëra; gabim i arkivit i rregulluar
+- **U bë:** 47 aktivitete të MSH-së te `data/realizimi.json` + `realizimi-matja.json` (tani të gjitha). Të reja: Vonuar 21, Pjesërisht 9, Realizuar 7, Në zbatim 4, Me mangësi 3, Pa të dhëna 2, Pretendim 1. Statuset e vjetra nuk u prekën.
+- **Kryesorja:** 5 nga ligjet e premtuara për 2021–2024 ende nuk janë miratuar; dy u miratuan (sëmundjet ngjitëse, çmimi i barnave); hospici nuk ka nisur; aktet për sigurimin shëndetësor janë planifikuar për 2026–2027; vetë ministria i cakton 48 pozitat e Fondit përsëri.
+- **Gabimi i arkivit:** faqja e re e MSH-së kthen të njëjtin njoftim kontrate për çdo adresë të vjetër `DownloadDocument?fileName=…`; roboti e ruajti 7 herë si «raport vjetor». U hoqën skedarët; `motor/arkivo.py` tani i njeh skedarët e njëjtë për adresa që ndryshojnë vetëm te `?parametri` dhe i shënon «jo-dokument». Testi: `test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme`.
+- **Dokumentet e reja (18):** Strategjia 2025–2030 dhe plani i saj, Plani Institucional MSH 2026 (xlsx), plani për Ligjin 10/L-028 (skanim, OCR), IKSHPK (4), FSSH (2), ZKA 2024, ligjet 08/L-200 e 08/L-220 etj.
+- **Kontrolli i pavarur:** 27 vërejtje; u ndryshuan 4 statuse (2.6.1, 1.2.3, 2.3.2, 2.8.1) dhe rreth 20 tekste, pasi u verifikuan në burim.
+- **E paverifikuar:** përmbajtja e Ligjit 08/L-043 (ndryshimi i Ligjit për Shëndetësi, prill 2022); raportet vjetore të MSH-së 2022–2024 nuk hapen më në adresat e vjetra; raporti i plotë i ZKA-së për furnizimin me barna (vetëm përmbledhja në faqen e saj).
+- **Njoftimet:** 47 ndryshime kalojnë kufirin 40, prandaj njoftimi pret miratim (issue «Njoftimet presin miratimin»: `dergo` ose `hidhe`).
+- **Radha:** MAPL 38, MINT 28, MPB 24, MBPZHR 20, MMPHI 16, ZKM 49, MPJD 72, MKRS 136, pastaj të voglat.
+- **«Pyete Kosovën»:** titulli i aktivitetit tani peshon më shumë se përshkrimi dhe togfjalëshi njihet («sigurimi shëndetësor» → ligji për sigurimin, jo vaksinat e COVID-it). Testi i temave kombëtare lexonte edhe shpjegimin; tani lexon vetëm titullin.

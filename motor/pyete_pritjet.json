@@ -522,5 +522,27 @@
    "16,1",
    "undefined"
   ]
+ },
+ {
+  "q": "sigurimi shëndetësor",
+  "ka": [
+   "Ndryshimi i Ligjit për Sigurim Shëndetësor"
+  ],
+  "nuk": [],
+  "para": "Ndryshimi i Ligjit për Sigurim Shëndetësor"
+ },
+ {
+  "q": "sa inspektorë shëndetësorë u punësuan",
+  "ka": [
+   "Rekrutimi i 30 inspektorëve"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "hospici",
+  "ka": [
+   "(Hospice)"
+  ],
+  "nuk": []
  }
 ]

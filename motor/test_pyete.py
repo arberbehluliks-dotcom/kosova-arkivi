@@ -24,8 +24,10 @@ def main():
             # Vetëm plani kombëtar dhe vetëm titujt që nuk përmendin një komunë: deri më 22.12.2026 këtu merrej titulli i parë,
             # edhe kur ishte projekt i një komune tjetër, dhe testi e kërkonte gabimin (p.sh. «Rruga e Mamushë» → rrugët e Mitrovicës).
             komb = a0.split("Në planet e komunave")[0] if "Në planin e punës 2021–2025 ka" in a0 else ""
-            tit = [x.strip()[:30] for x in re.findall(r"•\s*([^\n]{12,})", komb)]
-            full = [x.strip() for x in re.findall(r"•\s*([^\n]{12,})", komb)]
+            # 24.12.2026: përgjigjja vjen në një rresht të vetëm; titulli mbaron te kodi «PKZH …». Më parë këtu hynte edhe shpjegimi, prandaj
+            # çdo shpjegim i ri që përmendte një komunë e fikte kontrollin e temës.
+            full = [x.split("PKZH ")[0].strip() for x in komb.split("•")[1:] if "PKZH " in x]
+            tit = [x[:30] for x in full]
             bare[t] = [x for x, f in zip(tit, full) if not any(k.split()[0][:5].lower() in f.lower() for k in koms)]
         assert sum(1 for t in TEMAT if bare[t]) >= 3, "testi i temave kombëtare nuk po kontrollon asgjë"
         for k in koms:
@@ -45,6 +47,7 @@ def main():
         for c in json.loads((R / "motor" / "pyete_pritjet.json").read_text(encoding="utf8")):
             a = pg.evaluate(JS, c["q"]); n += 1
             if c["ka"] and not any(x in a for x in c["ka"]): gabime.append((c["q"], "mungon çfarë pritej: " + " / ".join(c["ka"])))
+            if c.get("para") and c["para"] not in (a.split("•") + ["", ""])[1]: gabime.append((c["q"], "i pari duhet të jetë: " + c["para"]))
             for x in c["nuk"]:
                 if x in a: gabime.append((c["q"], "përmban çfarë s'duhet: " + x))
         # Mbulimi: çdo aktivitet i planeve duhet të gjendet kur pyetet me titullin (kampion fiks: çdo i 14-ti i planit kombëtar, çdo i 7-ti i komunave).
