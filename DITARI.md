@@ -519,3 +519,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **MZHR:** 46 aktivitete, gjithsej 712 (Realizuar 22, Pjesërisht 10, Pa të dhëna 14). Rishikuesi: tri «Vonuar» u bënë «Pa të dhëna», 15 tekste u saktësuan. 16 nga 22 dokumentet e vjetra të MZHR-së (desk/inc/media) nuk u arkivuan, sepse serveri nuk i jep më; citohen me adresën e faqes.
 - «Pyete Kosovën»: titulli i saktë i një aktiviteti tani fiton mbi kartën e shpejtë të arsimit (3 raste nga 712).
 - **Mbetet:** ME 62 aktivitete; dëgjimet 2026.
+
+## 25.12.2026 (71) — FMN, Eurostat, Banka Qendrore Evropiane: rregull i përhershëm
+- **Rregull i pronarit:** këto tre institucione kontrollohen gjithmonë. `motor/nderkombetare.py` i pyet çdo ditë (workflow «Të dhënat ekonomike»), «Roja» njofton për vlerë të re; faqja nuk ndryshohet vetë.
+- **FMN, tetor 2026 (konfirmuar nga API-ja e FMN-së):** rritja 2026 3.5% (ishte 3.3%), inflacioni 6.8% (5.9%), llogaria korrente −9.3% (−10.5%), deficiti 2.4% (1.6%), borxhi 18.1%; deficiti 2024/2025 u rishikua 0.2/0.7%.
+- U shtua krahasimi i inflacionit me eurozonën (BQE 17.12.2026: 3.1%). `prc_hicp_manr` i Eurostatit ngriu te 12/2025; përdoret `prc_hicp_minr`.
+- **Pret pronarin:** vlerësimi i qëllimit fiskal të MFPT-së citon ende parashikimin e prillit (1.6%) dhe thotë «brenda rregullës fiskale»; sipas porosisë vlerësimet nuk preken, por FMN tani pret 2.4% kundrejt kufirit 2%.

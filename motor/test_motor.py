@@ -62,6 +62,14 @@ def test_institucionet_nderkombetare():
     s = {"a": {"emri": "E", "institucioni": "I", "vlerat": {"2026": 3.5}}}
     assert nk.te_reja(s, {"a": {"vlerat": {"2026": 3.5}}}) == [] and nk.te_reja(s, {"a": {"vlerat": {"2026": 3.3}}})[0][2] == {"2026": 3.5}
 
+def test_parashikimet_ne_faqe_perputhen_me_fmn():
+    """Rregull i pronarit 25.12.2026: parashikimet në faqe janë ato të botimit të fundit të FMN-së që kemi shqyrtuar."""
+    import re
+    q = json.load(open("../data/nderkombetare-shqyrtuar.json", encoding="utf-8")); h = open("../site/index.html", encoding="utf-8").read()
+    for i, t in (("fmn-rritja", "Rritja reale e PBB-së"), ("fmn-inflacioni", "Inflacioni mesatar vjetor"), ("fmn-llogaria", "Deficiti i llogarisë korrente (% e PBB-së)"), ("fmn-bilanci", "Deficiti i përgjithshëm (% e PBB-së)")):
+        r = re.search(r't: "' + re.escape(t) + r'", u: "%", d: \[\[.*', h).group(0); v = float(re.search(r'\["2026 \(parashikim\)", ([\d.]+)', r).group(1))
+        assert v == abs(q[i]["vlerat"]["2026"]), (t, v, q[i]["vlerat"])
+
 def _rrenja():
     return os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 

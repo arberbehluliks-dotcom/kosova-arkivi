@@ -10,6 +10,7 @@ DALJA, SHQ = R / "data" / "nderkombetare.json", R / "data" / "nderkombetare-shqy
 IMF = "https://www.imf.org/external/datamapper/api/v1/"
 ES = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 ECB = "https://data-api.ecb.europa.eu/service/data/"
+# prc_hicp_manr ngriu te dhjetori 2025; nga janari 2026 Eurostati përdor prc_hicp_minr (coicop18).
 # [id, emri, institucioni, lloji, adresa, parametri]
 SERITE = [
     ["fmn-rritja", "Kosovë: rritja reale e ekonomisë, %", "FMN, World Economic Outlook", "imf", IMF + "NGDP_RPCH/UVK", "NGDP_RPCH"],
@@ -17,9 +18,9 @@ SERITE = [
     ["fmn-llogaria", "Kosovë: llogaria korrente, % e PBB-së", "FMN, World Economic Outlook", "imf", IMF + "BCA_NGDPD/UVK", "BCA_NGDPD"],
     ["fmn-borxhi", "Kosovë: borxhi publik, % e PBB-së", "FMN, World Economic Outlook", "imf", IMF + "GGXWDG_NGDP/UVK", "GGXWDG_NGDP"],
     ["fmn-bilanci", "Kosovë: bilanci i buxhetit, % e PBB-së", "FMN, World Economic Outlook", "imf", IMF + "GGXCNL_NGDP/UVK", "GGXCNL_NGDP"],
-    ["es-inflacioni-xk", "Kosovë: inflacioni vjetor (HICP), %", "Eurostat, prc_hicp_manr", "es", ES + "prc_hicp_manr?format=JSON&geo=XK&coicop=CP00&unit=RCH_A&lastTimePeriod=6", None],
+    ["es-inflacioni-xk", "Kosovë: inflacioni vjetor (HICP), %", "Eurostat, prc_hicp_minr", "es", ES + "prc_hicp_minr?format=JSON&geo=XK&coicop18=TOTAL&unit=RCH_A&lastTimePeriod=6", None],
     ["es-rryma-xk", "Kosovë: çmimi i rrymës për familjet, €/kWh", "Eurostat, nrg_pc_204", "es", ES + "nrg_pc_204?format=JSON&geo=XK&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&lastTimePeriod=4", None],
-    ["es-inflacioni-ea", "Eurozona: inflacioni vjetor (HICP), %", "Eurostat, prc_hicp_manr", "es", ES + "prc_hicp_manr?format=JSON&geo=EA&coicop=CP00&unit=RCH_A&lastTimePeriod=6", None],
+    ["es-inflacioni-ea", "Eurozona: inflacioni vjetor (HICP), %", "Eurostat, prc_hicp_minr", "es", ES + "prc_hicp_minr?format=JSON&geo=EA&coicop18=TOTAL&unit=RCH_A&lastTimePeriod=6", None],
     ["es-pbb-ea", "Eurozona: rritja tremujore e PBB-së, %", "Eurostat, namq_10_gdp", "es", ES + "namq_10_gdp?format=JSON&geo=EA&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ&lastTimePeriod=4", None],
     ["bqe-norma", "Eurozona: norma e depozitave e BQE-së, %", "Banka Qendrore Evropiane", "ecb", ECB + "FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=jsondata", None],
 ]
