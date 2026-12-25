@@ -508,3 +508,5 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kërkime në ueb:** 36 nga 40.
 - **Pret pronarin (kërkon mesazh të qartë që i emërton):** fjalia për ligjin e banimit social te MMPHI 2.4.13; njoftimet e ndalura (`dergo`/`hidhe`). Një përpjekje më 25.12 u ndal nga kontrolli i sigurisë; asgjë nuk ndryshoi.
 - **Radha:** MZHR (46), ME (62), ZKM (68), MD (74). Mbeten 913 rreshta.
+- **Pas publikimit (09:40):** kontrolli live 0 probleme; «Porta e cilësisë» dhe «Roja» kaluan.
+- **Dokumentet shëndetësore të (68):** u arkivuan 5 nga 7 dhe citimet u kontrolluan në tekst: OBSH 2025 (f. 12 dhe 15 sipas numrave të shtypur, faqet 20 dhe 23 të PDF-së), IKSHPK 2023 (f. 4), vizitat 2024 (nuk ka të dhëna për dërgimet në spital, siç shkruan MSH 2.5.1), Swiss TPH (pajisjet 65% → 82%). Dy njoftimet e AKPPM-së për «Barnatari» nuk u shkarkuan; vlerësimi MSH 2.4.8 mbështetet te Ligji i buxhetit, jo tek ato.
