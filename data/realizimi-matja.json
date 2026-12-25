@@ -7425,6 +7425,716 @@
     "KE 2026",
     "QKSS 2026 (vlerësimi i sektorit të mbrojtjes)"
    ]
+  },
+  "MINT 1.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 1.1.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "Ministria e Industrisë 2021 (drafti i UA-së për mallrat strategjike)"
+   ]
+  },
+  "MINT 1.1.6": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 1.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "KE 2026"
+   ]
+  },
+  "MINT 1.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023"
+   ]
+  },
+  "MINT 1.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MINT 1.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "KE 2022"
+   ]
+  },
+  "MINT 1.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022"
+   ]
+  },
+  "MINT 1.3.5": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023"
+   ]
+  },
+  "MINT 1.3.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 1.4.1": {
+   "lloji": "letër",
+   "burimet": [
+    "ZKA 2023 (mbështetja e bizneseve)"
+   ]
+  },
+  "MINT 1.4.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Agjenda e Reformave, hapi 3.1.1)"
+   ]
+  },
+  "MINT 1.4.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026"
+   ]
+  },
+  "MINT 1.4.5": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023"
+   ]
+  },
+  "MINT 1.4.6": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2026"
+   ]
+  },
+  "MINT 1.5.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "KE 2026"
+   ]
+  },
+  "MINT 1.5.5": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2023 (mbështetja e bizneseve)"
+   ]
+  },
+  "MINT 1.5.6": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026"
+   ]
+  },
+  "MINT 1.5.7": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022"
+   ]
+  },
+  "MINT 1.7.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "Qeveria 2024 (Strategjia e Turizmit)"
+   ]
+  },
+  "MINT 1.7.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 1.7.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2024 (Strategjia e Turizmit)",
+    "Ministria e Industrisë 2025 (raporti i turizmit)"
+   ]
+  },
+  "MINT 1.7.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "Qeveria 2024 (Strategjia e Turizmit)"
+   ]
+  },
+  "MINT 2.1.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024"
+   ]
+  },
+  "MINT 2.1.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MINT 2.1.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 2.1.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 2.2.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2026 (Të arriturat)",
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MINT 2.2.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2026 (Të arriturat)",
+    "KIESA, raporti vjetor 2024"
+   ]
+  },
+  "MINT 2.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2026"
+   ]
+  },
+  "MINT 2.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 2.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 2.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 2.3.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 2.3.6": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 2.3.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)",
+    "KE 2026"
+   ]
+  },
+  "MINT 2.3.8": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2026"
+   ]
+  },
+  "MINT 2.4.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MINT 2.4.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "KE 2024",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MINT 2.4.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 2.4.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2024 (plani për integrim evropian)"
+   ]
+  },
+  "MINT 3.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MINT 3.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)",
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 3.2.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KIESA, raporti vjetor 2024",
+    "KIESA (studimi për parqet industriale)"
+   ]
+  },
+  "MINT 3.2.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024"
+   ]
+  },
+  "MINT 3.2.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Agjenda e Reformave, hapi 3.1.1)"
+   ]
+  },
+  "MINT 3.3.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023"
+   ]
+  },
+  "MINT 3.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Agjenda e Reformave, hapi 3.1.1)",
+    "KE 2026"
+   ]
+  },
+  "MINT 3.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Agjenda e Reformave, hapi 3.1.1)"
+   ]
+  },
+  "MINT 3.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Agjenda e Reformave, hapi 3.1.1)",
+    "KE 2026"
+   ]
+  },
+  "MINT 3.4.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 3.4.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KIESA, raporti vjetor 2024"
+   ]
+  },
+  "MINT 3.4.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KIESA, raporti vjetor 2024"
+   ]
+  },
+  "MINT 3.4.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)"
+   ]
+  },
+  "MINT 3.4.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MINT 4.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)"
+   ]
+  },
+  "MINT 4.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2024 (plani për integrim evropian)",
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)"
+   ]
+  },
+  "MINT 4.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "KE 2026"
+   ]
+  },
+  "MINT 4.1.5": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MINT 4.1.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2026"
+   ]
+  },
+  "MINT 4.1.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 4.1.8": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.1.9": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.1.10": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MINT 4.1.11": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (koncept-dokumenti për mbikëqyrjen e tregut)",
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 4.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "KE 2026"
+   ]
+  },
+  "MINT 4.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.2.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.2.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.2.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Rregullorja 16/2026)"
+   ]
+  },
+  "MINT 4.2.6": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 4.2.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "Qeveria 2024 (koncept-dokumenti për metrologjinë)"
+   ]
+  },
+  "MINT 4.3.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MINT 4.3.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MINT 4.3.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "Qeveria 2024 (koncept-dokumenti për metrologjinë)"
+   ]
+  },
+  "MINT 4.3.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2026",
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 4.3.7": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024"
+   ]
+  },
+  "MINT 4.4.1": {
+   "lloji": "terren",
+   "burimet": [
+    "GLPS dhe EPIK 2025",
+    "KE 2026"
+   ]
+  },
+  "MINT 4.4.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022"
+   ]
+  },
+  "MINT 4.4.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)",
+    "KE 2026"
+   ]
+  },
+  "MINT 4.4.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 4.4.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MINT 4.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026"
+   ]
+  },
+  "MINT 4.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MINT 4.5.3": {
+   "lloji": "terren",
+   "burimet": [
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MINT 4.5.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 5.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023"
+   ]
+  },
+  "MINT 5.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.1.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë dhe të Qeverisë"
+   ]
+  },
+  "MINT 5.1.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)"
+   ]
+  },
+  "MINT 5.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 5.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 5.2.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 5.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "Qeveria 2022 (lista e koncept-dokumenteve)"
+   ]
+  },
+  "MINT 5.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MINT 5.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "ZKM 2024 (konsultimet publike)",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MINT 5.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare"
+   ]
+  },
+  "MINT 5.3.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "KE 2023",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.3.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2024"
+   ]
+  },
+  "MINT 5.4.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)"
+   ]
+  },
+  "MINT 5.4.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Ministria e Industrisë 2025 (monitorimi i strategjisë industriale)",
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 5.4.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.4.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MINT 5.4.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2026 (Të arriturat)",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.4.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026"
+   ]
+  },
+  "MINT 5.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2026"
+   ]
+  },
+  "MINT 5.5.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, plani 2025–2027"
+   ]
   }
  }
 }

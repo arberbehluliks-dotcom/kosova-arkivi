@@ -28,7 +28,7 @@ def main():
         # çdo komunë, aktivitet, premtim dhe fjalë ka gjendje të lexueshme
         keq = pg.evaluate("[...KOM.map(k => 'kom:' + k[0]), ...PKZH.map(r => 'pk:' + r[0]), ...ZOT26.map(z => 'zot:' + z.t), ...FJP.map(f => 'fj:' + f.id)].filter(k => { const o = fwNow(k); return !o || !Object.keys(o.k).length || Object.values(o.k).some(v => !v || /undefined|NaN/.test(v)); })")
         prit(not keq, f"pa gjendje: {keq[:5]}")
-        prit(pg.evaluate("() => { const o = { 'pk:MAPL 1.1.14': { a: 1 }, 'pk:MAPL 1.3.10': { a: 2 }, 'pk:MINT 2.4.1': { a: 3 } }; fwKodet(o); return o['pk:MMPHI 1.1.14'].a === 1 && o['pk:PKZH 1.3.10'].a === 2 && o['pk:DZHR 2.4.1'].a === 3 && Object.keys(o).length === 3; }"), "kodet e korrigjuara nuk barten te lista e të ndjekurave")
+        prit(pg.evaluate("() => { const o = { 'pk:MAPL 1.1.14': { a: 1 }, 'pk:MAPL 1.3.10': { a: 2 }, 'pk:MINT 2.4.1': { a: 3 } }; fwKodet(o); return o['pk:MMPHI 1.1.14'].a === 1 && o['pk:PKZH 1.3.10'].a === 2 && o['pk:MINT 2.4.1'].a === 3 && Object.keys(o).length === 3; }"), "kodet e korrigjuara nuk barten te lista e të ndjekurave")
         pg.evaluate("k => { const a = fwAll(); a['pk:' + k].k['Realizimi'] = 'Prova e vjetër'; fwSave(); }", kod); hap()
         prit("1 ndryshim" in pg.text_content("#fwhome"), "faqja e parë nuk e tregon ndryshimin"); pg.evaluate("goMode('fav')")
         prit("Prova e vjetër" in pg.inner_text(".fwd"), "ndryshimi nuk shfaqet"); pg.click("[data-fwseen]"); prit(pg.locator(".fwd").count() == 0, "«I pashë» nuk e mbylli ndryshimin")

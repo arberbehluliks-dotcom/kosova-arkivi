@@ -581,3 +581,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
 - **Pret pronarin:** si më parë (shih `data/punet-e-hapura.md`).
 - **Radha:** MINT (109), MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 492 rreshta.
+
+## 25.12.2026 (77) — Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë (+109)
+- **MINT:** 109 aktivitete, gjithsej 1,191: Realizuar 44, Pa të dhëna 22, Pjesërisht 21, Vonuar 18, Pretendim i Qeverisë 3, Me mangësi 1. v239. Bashkë me 28 të vjetrat, karta e ministrisë numëron 137. Asnjë vlerësim ekzistues nuk u ndryshua.
+- **Pse shumë «Realizuar»:** treguesi i planit është shpesh «projektligji i miratuar» ose «dokumenti i miratuar». Shumica u kryen me vonesë, dhe kjo shkruhet te secili tekst.
+- **Gjetje kryesore:** ligji për inovacionin nuk është miratuar nga Kuvendi (KE 2026, f. 61 dhe 86), ndonëse Qeveria shkruan se e miratoi dhe se krijoi fondin; paneli i ankesave të investitorëve ende pa rregulla (Agjenda e Reformave, hapi 3.1.1); EFTA në fuqi më 1.10.2026; strategjia industriale 51% e kryer.
+- **Burimet kryesore:** KE 2022–2026, raporti gjashtëmujor 2023, programi i reformave 2022–2024, monitorimi i strategjisë industriale 2024, KIESA 2024, ZKA 2023, GLPS dhe EPIK 2025, plani 2025–2027, programi i projektligjeve tetor 2026, Gazeta Zyrtare. Nga 6 dokumentet e reja në radhë, dy për Agjendën e Reformave (3.1.1.3, 3.1.1.4) u lexuan para publikimit.
+- **Rishikimi i pavarur:** 21 drafte me vërejtje; secila u kontrollua në dokument. 9 statuse ndryshuan (2.1.1, 4.1.11, 1.1.5, 5.2.3 → Pa të dhëna; 2.4.3, 3.3.4, 5.1.2, 5.5.1 → Pjesërisht; 4.4.1 → Realizuar); 1.4.3 → Pjesërisht nga leximi im i 3.1.1.3.
+- **Kundërthënie burimesh:** KE 2026 (f. 85) thotë shkurt 2026 për strukturën e agjencisë së investimeve; rregullorja mban datën 14.1.2026. KE (f. 59) thotë se u miratuan të dy strukturat, raporti i Qeverisë thotë se e dyta ende po përfundohej.
+- **Gabim i mundshëm yni, nuk u prek:** MINT 2.2.1 thotë «miratuar Ligji për inovacion» sipas KE 2026, por KE thotë se Kuvendi nuk e ka miratuar. Pret mesazhin e pronarit.
+- **Kodi MINT 2.4.1:** rreshti i vjetër te `data/kodet-e-ndryshuara.json` u hoq, siç ishte shënuar më 24.12.
+- **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
+- **Radha:** MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 383 rreshta.
