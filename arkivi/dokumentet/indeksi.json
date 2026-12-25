@@ -15226,17 +15226,31 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://mod.rks-gov.net/wp-content/uploads/2026/05/4FF79F61-67AA-4D51-BA76-74D56F884CA4.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mod.rks-gov.net/4FF79F61-67AA-4D51-BA76-74D56F884CA4-b870be0b.pdf",
+   "teksti": "mod.rks-gov.net/4FF79F61-67AA-4D51-BA76-74D56F884CA4-b870be0b.txt",
+   "bajte": 68003,
+   "sha256": "5e8b27a70c7c32c25978bb9c303de4add3c6b161ce9b0dada8cc05af599384bc",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Ministria e Mbrojtjes",
+   "titulli": "Ministria e Mbrojtjes, plani i prokurimit 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-25",
  "permbledhje": {
-  "ruajtur": 1046,
+  "ruajtur": 1047,
   "dështuar": 63,
   "tepër i madh": 0,
   "jo-dokument": 15,
   "pret hapësirë": 0,
-  "bajte": 2214471024,
+  "bajte": 2214539027,
   "kufiri": 3000000000,
-  "total_urla": 1098
+  "total_urla": 1099
  }
 }
