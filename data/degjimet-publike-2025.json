@@ -1,0 +1,775 @@
+{
+ "id": "degjimet-publike-2025",
+ "viti": 2025,
+ "perditesuar": "2026-12-25",
+ "burimet": {
+  "gap": [
+   "Instituti GAP, Indeksi i transparencës buxhetore 2025",
+   "https://www.institutigap.org/documents/59282_indeksi_transparences_2025.pdf"
+  ],
+  "mapl": [
+   "MAPL, Raporti i transparencës së komunave 2025",
+   "https://mapl.rks-gov.net/wp-content/uploads/2026/06/serb-RAPORTI-PER-VLERESIMIN-E-TRANSPARENCES-KOMUNALE-S-per-vitin-2025-m.docx"
+  ],
+  "zkm": [
+   "Zyra e Kryeministrit, konsultimet publike 2025",
+   "https://konsultimet.rks-gov.net/Storage/Docs/Doc-69ea1badc326c.pdf"
+  ],
+  "funks": [
+   "MAPL, Raporti për funksionimin e komunave 2025",
+   "https://mapl.rks-gov.net/wp-content/uploads/2026/04/RAPORT-PER-FUNKSIONIMIN-E-KOMUNAVE-TE-REPUBLIKES-SE-KOSOVES-ENG.pdf"
+  ]
+ },
+ "shenim": "n = dëgjime buxhetore të mbajtura gjatë vitit 2025. Kur komuna ka raport me numër të saktë, merret ai; ndryshe numërimi i GAP-it, që ndalet te katër (m=1: katër ose më shumë). 0 = nuk u gjet asnjë dëgjim i dokumentuar. rb/rv/nb/nj/kr: MAPL, Fig. 26, 34, 36; pl: konsultimet e mbyllura në platformën e Qeverisë. Rishikim i pavarur 25.12.2026: Ferizaj e Kaçanik kanë në raport 9 dëgjime, por me tekst të njëjtë dhe «për buxhetin 2025», prandaj merret GAP; Obiliq: 9 votimet nuk numërohen si dëgjime; GAP: teksti (f. 7) thotë 28 komuna me 4+ dhe një me 3, tabelat japin 29 me 4; MAPL (raporti i funksionimit, f. 30): 274 dëgjime në 27 komuna, asnjë në Deçan, Mamushë, Pejë, Ranillug, Shtime; MAPL rb: teksti 23, grafiku 22.",
+ "komunat": {
+  "Deçan": {
+   "n": 9,
+   "m": 0,
+   "g": 4,
+   "gf": 15,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 7,
+   "t": "4 për planin trevjeçar dhe 5 për buxhetin 2026",
+   "u": "https://decan.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-Kryetari.pdf",
+   "f": "f. 34-35",
+   "sh": "MAPL shkruan se kjo komunë nuk mbajti asnjë dëgjim për buxhetin; raporti i vetë komunës i rendit.",
+   "v": [
+    2,
+    0,
+    0.0,
+    0.0
+   ]
+  },
+  "Dragash": {
+   "n": 6,
+   "m": 0,
+   "g": 4,
+   "gf": 35,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 1,
+   "rv": 0,
+   "nb": 6,
+   "t": "3 për planin trevjeçar dhe 3 për buxhetin 2026",
+   "u": "https://dragash.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-Kryetarit-dhe-drejtorive-2025.pdf",
+   "f": "f. 13",
+   "y26": [
+    2,
+    "për planin trevjeçar, qershor",
+    "https://dragash.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-degjimeve-per-KAB-2027-2029.docx"
+   ],
+   "v": [
+    2,
+    0,
+    0.5,
+    0.0
+   ]
+  },
+  "Drenas": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 29,
+   "nj": 3,
+   "pl": 5,
+   "kr": 5,
+   "rb": 1,
+   "rv": 1,
+   "nb": 1,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Ferizaj": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 16,
+   "nj": 0,
+   "pl": 10,
+   "kr": 4,
+   "rb": 1,
+   "rv": 1,
+   "nb": 2,
+   "y26": [
+    3,
+    "27, 28 dhe 29 korrik",
+    "https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Proceverbal-i-pergjithshem-nga-degjimet-buxhetore-PDF.pdf"
+   ],
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Fushë Kosovë": {
+   "n": 2,
+   "m": 0,
+   "g": 2,
+   "gf": 44,
+   "nj": 2,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 2,
+   "v": [
+    1,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Gjakovë": {
+   "n": 9,
+   "m": 0,
+   "g": 4,
+   "gf": 31,
+   "nj": 2,
+   "pl": 1,
+   "kr": 2,
+   "rb": 1,
+   "rv": 0,
+   "nb": 2,
+   "t": "8 në fshatra dhe 1 në qytet, 18-22 gusht 2025",
+   "u": "https://gjakova.rks-gov.net/wp-content/uploads/2025/11/Degjimet-buxhetore-2026-Raporti.pdf",
+   "f": "tabela 2",
+   "p": 139,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.0
+   ]
+  },
+  "Gjilan": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 26,
+   "nj": 4,
+   "pl": 9,
+   "kr": 3,
+   "rb": 1,
+   "rv": 1,
+   "nb": 13,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Graçanicë": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 39,
+   "nj": 0,
+   "pl": 2,
+   "kr": 0,
+   "rb": 1,
+   "rv": 0,
+   "nb": 1,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.0
+   ]
+  },
+  "Hani i Elezit": {
+   "n": 10,
+   "m": 0,
+   "g": 4,
+   "gf": 25,
+   "nj": 4,
+   "pl": 1,
+   "kr": 1,
+   "rb": 1,
+   "rv": 1,
+   "nb": 1,
+   "t": "për buxhetin 2026, 8-15 gusht 2025",
+   "u": "https://haniielezit.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-degjimeve-buxhetore-per-Draft-Buxhetit-2026-2028.docx",
+   "f": "",
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Istog": {
+   "n": 7,
+   "m": 0,
+   "g": 4,
+   "gf": 33,
+   "nj": 7,
+   "pl": 0,
+   "kr": 0,
+   "rb": 1,
+   "rv": 1,
+   "nb": 0,
+   "t": "6 në fshatra e qytet për planin trevjeçar dhe 1 për buxhetin",
+   "u": "https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-degjimeve-publike-me-qytetareper-Kornizen-Afatmesme-Buxhetore-KAB2026–2028.pdf",
+   "f": "f. 1",
+   "u2": "https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-konsultimit-publik-me-qytetare-per-Degjimin-Publik-per-Draft-Buxhetin-e-Komunes-se-Istogut-per-vitet-2026–2028.pdf",
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Junik": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 38,
+   "nj": 5,
+   "pl": 2,
+   "kr": 1,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Kamenicë": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 28,
+   "nj": 17,
+   "pl": 2,
+   "kr": 13,
+   "rb": 1,
+   "rv": 1,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Kaçanik": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 17,
+   "nj": 3,
+   "pl": 0,
+   "kr": 3,
+   "rb": 1,
+   "rv": 1,
+   "nb": 2,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Klinë": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 27,
+   "nj": 3,
+   "pl": 2,
+   "kr": 3,
+   "rb": 1,
+   "rv": 1,
+   "nb": 2,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Kllokot": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": null,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "Instituti GAP nuk gjeti asnjë dokument buxhetor të kësaj komune. MAPL shkruan se 27 komuna mbajtën dëgjime, por nuk i emërton, prandaj nuk mund ta përjashtojmë.",
+   "v": [
+    0,
+    0,
+    0.0,
+    0.0
+   ]
+  },
+  "Leposaviq": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": null,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "Instituti GAP nuk gjeti asnjë dokument buxhetor të kësaj komune. MAPL shkruan se 27 komuna mbajtën dëgjime, por nuk i emërton, prandaj nuk mund ta përjashtojmë.",
+   "v": [
+    0,
+    0,
+    0.0,
+    0.0
+   ]
+  },
+  "Lipjan": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 34,
+   "nj": 4,
+   "pl": 6,
+   "kr": 4,
+   "rb": 1,
+   "rv": 1,
+   "nb": 3,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Malishevë": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 40,
+   "nj": 1,
+   "pl": 2,
+   "kr": 1,
+   "rb": 1,
+   "rv": 1,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Mamushë": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": 45,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "As MAPL, as Instituti GAP nuk gjetën asnjë dëgjim për buxhetin në këtë komunë.",
+   "v": [
+    0,
+    0,
+    0.0,
+    0.0
+   ]
+  },
+  "Mitrovicë e Jugut": {
+   "n": 4,
+   "m": 0,
+   "g": 4,
+   "gf": 18,
+   "nj": 3,
+   "pl": 5,
+   "kr": 3,
+   "rb": 1,
+   "rv": 1,
+   "nb": 4,
+   "t": "për buxhetin 2026-2028",
+   "u": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2025/10/Buxheti-Komunal-2026-2028.pdf",
+   "f": "f. 7",
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Mitrovicë e Veriut": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 42,
+   "nj": 0,
+   "pl": 1,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Novobërdë": {
+   "n": 1,
+   "m": 0,
+   "g": 1,
+   "gf": 46,
+   "nj": 1,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 2,
+   "v": [
+    1,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Obiliq": {
+   "n": 16,
+   "m": 0,
+   "g": 4,
+   "gf": 19,
+   "nj": 0,
+   "pl": 0,
+   "kr": 1,
+   "rb": 1,
+   "rv": 1,
+   "nb": 2,
+   "t": "12 prej tyre në lagje e fshatra; pati edhe 9 takime ku banorët votuan projekte",
+   "u": "https://obiliq.rks-gov.net/wp-content/uploads/2025/10/Raporti-per-mbajtjen-e-Degjimeve-Publike-Buxhetore-2026-2028-PDF-SCAN.pdf",
+   "f": "f. 5-6",
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Partesh": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": null,
+   "nj": 2,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "Instituti GAP nuk gjeti asnjë dokument buxhetor të kësaj komune. MAPL shkruan se 27 komuna mbajtën dëgjime, por nuk i emërton, prandaj nuk mund ta përjashtojmë.",
+   "v": [
+    0,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Pejë": {
+   "n": 12,
+   "m": 0,
+   "g": 4,
+   "gf": 41,
+   "nj": 10,
+   "pl": 0,
+   "kr": 1,
+   "rb": 1,
+   "rv": 1,
+   "nb": 1,
+   "t": "1 për planin trevjeçar dhe 11 për buxhetin 2026, në qytet e fshatra",
+   "u": "https://peja.rks-gov.net/wp-content/uploads/2025/09/Materiali-per-seancen-e-Kuvendit-te-Komunes-se-Pejes-dt.-29.09.2025.pdf",
+   "f": "f. 210-211",
+   "p": 313,
+   "sh": "MAPL shkruan se kjo komunë nuk mbajti asnjë dëgjim për buxhetin; dokumenti i komunës i rendit me datë, vend dhe pjesëmarrës.",
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Podujevë": {
+   "n": 2,
+   "m": 0,
+   "g": 4,
+   "gf": 20,
+   "nj": 3,
+   "pl": 2,
+   "kr": 0,
+   "rb": 1,
+   "rv": 1,
+   "nb": 0,
+   "t": "komuna organizoi 4, por në 2 nuk erdhi asnjë banor",
+   "u": "https://podujeve.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-I-DEGJIMEVE-PUBLIKE-BUXHETORE-2026-GLLAMNIK-DUMNICE-pdf.pdf",
+   "f": "f. 4-5",
+   "p": 13,
+   "v": [
+    1,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Prishtinë": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 36,
+   "nj": 1,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Prizren": {
+   "n": 9,
+   "m": 1,
+   "g": 4,
+   "gf": 21,
+   "nj": 8,
+   "pl": 20,
+   "kr": 7,
+   "rb": 1,
+   "rv": 1,
+   "nb": 9,
+   "t": "për buxhetin 2026; pati edhe të tjera për planin trevjeçar",
+   "u": "https://prizren.rks-gov.net/wp-content/uploads/2026/01/Raporti-i-punes-se-Njesise-per-Komunikim-me-Publikun-per-periudhen-Janar-Dhjetor-2025-PDF.pdf",
+   "f": "f. 2 dhe 12",
+   "p": 288,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Rahovec": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 22,
+   "nj": 1,
+   "pl": 2,
+   "kr": 1,
+   "rb": 1,
+   "rv": 1,
+   "nb": 16,
+   "y26": [
+    22,
+    "16 për buxhetin dhe 6 për planin trevjeçar",
+    "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026.docx"
+   ],
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Ranillug": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 43,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "MAPL shkruan se kjo komunë nuk mbajti asnjë dëgjim për buxhetin; Instituti GAP numëron katër ose më shumë.",
+   "v": [
+    2,
+    0,
+    0.0,
+    0.0
+   ]
+  },
+  "Shtime": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 23,
+   "nj": 9,
+   "pl": 7,
+   "kr": 9,
+   "rb": 1,
+   "rv": 1,
+   "nb": 18,
+   "sh": "MAPL shkruan se kjo komunë nuk mbajti asnjë dëgjim për buxhetin; megjithatë, i njëjti institucion gjeti 18 njoftime dhe një raport për to.",
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Shtërpcë": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": null,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "Instituti GAP nuk gjeti asnjë dokument buxhetor të kësaj komune. MAPL shkruan se 27 komuna mbajtën dëgjime, por nuk i emërton, prandaj nuk mund ta përjashtojmë.",
+   "kv": [
+    "https://shterpce.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-shqyrtimit-Publik-per-PZHK.alb_.-14.10.2025.-STEFAN.FINAL_.DORADA.Oktombar.docx",
+    "Plani Zhvillimor Komunal u diskutua me banorët nga 29 maji deri më 30 qershor 2025"
+   ],
+   "v": [
+    0,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Skënderaj": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 30,
+   "nj": 2,
+   "pl": 1,
+   "kr": 2,
+   "rb": 1,
+   "rv": 0,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.0
+   ]
+  },
+  "Suharekë": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 32,
+   "nj": 2,
+   "pl": 5,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Viti": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 37,
+   "nj": 4,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Vushtrri": {
+   "n": 4,
+   "m": 1,
+   "g": 4,
+   "gf": 24,
+   "nj": 3,
+   "pl": 3,
+   "kr": 3,
+   "rb": 1,
+   "rv": 1,
+   "nb": 0,
+   "v": [
+    2,
+    1,
+    0.5,
+    0.5
+   ]
+  },
+  "Zubin Potok": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": null,
+   "nj": 1,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "Instituti GAP nuk gjeti asnjë dokument buxhetor të kësaj komune. MAPL shkruan se 27 komuna mbajtën dëgjime, por nuk i emërton, prandaj nuk mund ta përjashtojmë.",
+   "v": [
+    0,
+    1,
+    0.0,
+    0.0
+   ]
+  },
+  "Zveçan": {
+   "n": 0,
+   "m": 0,
+   "g": 0,
+   "gf": null,
+   "nj": 0,
+   "pl": 0,
+   "kr": 0,
+   "rb": 0,
+   "rv": 0,
+   "nb": 0,
+   "sh": "Instituti GAP nuk gjeti asnjë dokument buxhetor të kësaj komune. MAPL shkruan se 27 komuna mbajtën dëgjime, por nuk i emërton, prandaj nuk mund ta përjashtojmë.",
+   "v": [
+    0,
+    0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

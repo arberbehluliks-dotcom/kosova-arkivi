@@ -565,5 +565,41 @@
    "MASHTI 1.9.1"
   ],
   "nuk": []
+ },
+ {
+  "q": "Sa dëgjime publike mbajti komuna e Gjakovës?",
+  "ka": [
+   "139 banorë"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "sa degjime publike ka mbajtur prizreni",
+  "ka": [
+   "288 banorë"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Dëgjimet publike në Mamushë",
+  "ka": [
+   "Kjo nuk vërteton se nuk pati"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Cila komunë ka mbajtur më së shumti dëgjime publike?",
+  "ka": [
+   "Obiliq (16)"
+  ],
+  "nuk": [
+   "undefined"
+  ]
  }
 ]

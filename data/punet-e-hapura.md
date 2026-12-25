@@ -1,7 +1,7 @@
 # Punët e hapura (4.12.2026, para ngrirjes më 8.12)
 
-## Aktivitetet PKZH (666 nga rreth 1,550)
-- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) u plotësuan. Lista: `data/plani-mungon.json`. Radha: MZHR (46), pastaj të tjerat.
+## Aktivitetet PKZH (712 nga rreth 1,550)
+- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) u plotësuan. Lista: `data/plani-mungon.json`. Radha: ME (62), pastaj të tjerat.
 - **Chrome:** vendimet e të gjitha mbledhjeve të Qeverisë 2025–2026, për të parë a u miratuan projektligjet për tokën bujqësore, veterinarinë, farërat, pesticidet dhe regjistrimin e bujqësisë.
 - **Kod i dyfishtë në plan:** MSH 2.6.1 (rreshti i dytë, «Edukimi dhe shpërndarja e burimeve njerëzore sipas Planit») pret një zgjidhje për kodin; prova: rreth 183 specializantë të mjekësisë familjare (raporti gjashtëmujor 2023).
 - **MASHTI:** disa nga 59 rreshtat e rinj kanë qelizë bosh në plan, por karta shkruan €0; kontrollo me fotot e faqeve 50–53 dhe shëno «pa shumë» ku duhet.
@@ -98,3 +98,9 @@ Rregull: kur Chrome nuk lidhet, detyra ruhet këtu dhe vazhdohet sapo shtesa të
 ## MKRS — pret Chrome (24.12.2026)
 mkrs-ks.org kthen HTTP 403 për robotin dhe për leximin në ueb. Kur Chrome të jetë i kyçur, hap dhe lexo: raportin e strategjisë për trashëgiminë (5.4.2023), studimin për muzetë («Shqip.pdf»), listat e mbrojtjes 2022–2024, strategjinë për rininë 2024–2032, faqen «100+ punë për 18 muaj», listat e rregulloreve dhe të udhëzimeve. Pastaj kontrollo 1.2.1, 1.3.1 (a i ka Rregullorja 11/2022 formularët), 1.7.2, 2.3.1, 2.3.2, 3.3.3 dhe 4.1.5. Edhe PDF-të e Youth Wiki (pjp-eu.coe.int) dhe strategjia e MKK-së 2023–2027 (mkk.rks-gov.net).
 - MKK (mkk.rks-gov.net): «Rezultatet e arritura në vitin 2023» dhe ceremonia e banesave në Graçanicë (30.4.2024): lexo versionin shqip, ruaj, pastaj plotëso MMK 2.2.2, 2.2.3, 2.2.4 dhe 3.3.1. DRC: faza II për qendrat kolektive (MMK 3.3.2).
+
+## Dëgjimet publike të komunave (25.12.2026)
+- Skedari: `data/degjimet-publike-2025.json`. Numrin e saktë e kemi për 10 komuna (Prizreni «9+»); për 19 vetëm «4+» nga GAP.
+- Për t'u gjetur: procesverbalet e Ferizajt dhe Kaçanikut 2025 (raportet thonë 9, por me tekst të bartur nga cikli i kaluar), Gjilani, Lipjani, Vushtrria, Skenderaj, Kamenica, Klina, Malisheva, Prishtina, Suhareka, Viti, Juniku, Shtimja, Rahoveci 2025, Drenasi (KAB: 2, buxheti: pa numër).
+- Malishevë 2026: raporti thotë 14 dhe 15 dëgjime; mos publiko pa e sqaruar. Viti 2026: plotëso kur të dalin raportet vjetore (janar–mars 2027) dhe GAP 2026.
+- MAPL (raporti i funksionimit 2025, f. 30) thotë «asnjë» për Deçan, Mamushë, Pejë, Ranillug, Shtime, në kundërshtim me raportet e komunave: pyetje e mundshme për MAPL-në.

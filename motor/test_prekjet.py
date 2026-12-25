@@ -33,6 +33,9 @@ def main():
                 if not r or r[0] != k or not (0 <= r[1] < r[2] * .5) or not r[3]: gab.append(f"{emri}, {k}: {r}")
         n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); return !document.querySelector('#mpanel').innerText.includes('Sa para ka komuna'); })")
         if n: gab.append("pa të dhëna në panel: " + ", ".join(n))
+        # Kërkuar 25.12.2026: numri i dëgjimeve publike del te profili i çdo komune; mungesa e dëshmisë nuk shkruhet si «0»
+        n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); const c = document.querySelector('#mpanel .dgj'); return !c || !/^(–|[1-9]\\d*\\+?)$/.test(c.querySelector('.kbu-t > b').textContent); })")
+        if n: gab.append("pa dëgjimet publike në profil: " + ", ".join(n))
         # Raportuar 22.12.2026: «1 pikë në treguesit e arsimit, maksimumi 6» nuk kuptohej. Paneli flet me shërbime, shirita dhe fjalë të zakonshme.
         n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); const p = document.querySelector('#mpanel'), t = p.innerText; return p.querySelectorAll('details.shr').length !== 16 || !t.includes('Shkollat') || /Maksimumi në tabelë|pikë në treguesit|undefined|\\bNaN\\b/.test(t); })")
         if n: gab.append("paneli pa shërbimet e lexueshme: " + ", ".join(n))

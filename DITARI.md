@@ -510,3 +510,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Radha:** MZHR (46), ME (62), ZKM (68), MD (74). Mbeten 913 rreshta.
 - **Pas publikimit (09:40):** kontrolli live 0 probleme; «Porta e cilësisë» dhe «Roja» kaluan.
 - **Dokumentet shëndetësore të (68):** u arkivuan 5 nga 7 dhe citimet u kontrolluan në tekst: OBSH 2025 (f. 12 dhe 15 sipas numrave të shtypur, faqet 20 dhe 23 të PDF-së), IKSHPK 2023 (f. 4), vizitat 2024 (nuk ka të dhëna për dërgimet në spital, siç shkruan MSH 2.5.1), Swiss TPH (pajisjet 65% → 82%). Dy njoftimet e AKPPM-së për «Barnatari» nuk u shkarkuan; vlerësimi MSH 2.4.8 mbështetet te Ligji i buxhetit, jo tek ato.
+
+## 25.12.2026 (70) — dëgjimet publike sipas komunave dhe MZHR (+46)
+- **Kërkesë e pronarit:** vlerësimi i komunave sipas dëgjimeve publike, në profilin e çdo komune. U bë: karta «Sa herë i dëgjoi komuna banorët, viti 2025» te 38 profilet, lista «Dëgjimet publike sipas komunave» te Komunat, përgjigjet te «Pyete Kosovën», v232.
+- **Burimet:** GAP 2025 (f. 15–46, numëron deri në 4), MAPL transparenca 2025 (grafikët e dokumentit: Fig. 26, 34, 36), ZKM konsultimet 2025 (f. 21–23), raportet e 10 komunave. 20 raporte komunash u arkivuan.
+- **Pikët:** dëgjimet 2 / 1 / 0, konsultim për rregullore e plane 1, raporti i dëgjimeve 0,5, raporti vjetor 0,5. Pa dëgjim të gjetur nuk jepet notë.
+- **Rishikimi i pavarur ndryshoi:** Gjakovë 139 pjesëmarrës (jo 132), Obiliq 16 (jo 22: 9 ishin votime), Pejë 12 (me KAB), Ferizaj e Kaçanik «4+» (raportet kanë tekst të bartur), Shtërpcë ka pasur shqyrtim publik të PZHK-së, pesha e vlerësimit (Deçani dilte «Dobët» me 9 dëgjime).
+- **MZHR:** 46 aktivitete, gjithsej 712 (Realizuar 22, Pjesërisht 10, Pa të dhëna 14). Rishikuesi: tri «Vonuar» u bënë «Pa të dhëna», 15 tekste u saktësuan. 16 nga 22 dokumentet e vjetra të MZHR-së (desk/inc/media) nuk u arkivuan, sepse serveri nuk i jep më; citohen me adresën e faqes.
+- «Pyete Kosovën»: titulli i saktë i një aktiviteti tani fiton mbi kartën e shpejtë të arsimit (3 raste nga 712).
+- **Mbetet:** ME 62 aktivitete; dëgjimet 2026.
