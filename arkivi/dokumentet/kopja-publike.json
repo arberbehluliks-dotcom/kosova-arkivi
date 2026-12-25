@@ -22,7 +22,7 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "18a7689fa33d47996d9d4a8b910b7410e0430a6a53765de62b497eed95708ff2",
   "wayback": "",
-  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
+  "wayback_gabim": 520
  },
  "akreditimi.rks-gov.net/Annual_Work_Report_-of_-KSHC_AKA-2025-c53c4979.pdf": {
   "burimi": "https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf",
@@ -535,6 +535,12 @@
   "sha256": "3bfc3f111b75dacec69cd8f753a3de880cfed5fc44fd097ac77b1ad3b0d168a5",
   "wayback": "https://web.archive.org/web/20261222095714/https://dragash.rks-gov.net/wp-content/uploads/2026/01/Raporti-shpenzimeveTetor-Dhjetor-TM4-2025.docx"
  },
+ "ecmandryshe.org/raport_monitorimi_administrata_qendrore_2024_final-c0432091.pdf": {
+  "burimi": "https://ecmandryshe.org/repository/docs/raport_monitorimi_administrata_qendrore_2024_final.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "a8c0b298cfd97f8d190948817f37998277a7b9ce6a4dc2d6ed8c78d78a4ce106",
+  "wayback": ""
+ },
  "ecmikosova.org/1.-TMPC_ALB-9f94e688.pdf": {
   "burimi": "https://ecmikosova.org/wp-content/uploads/2023/11/1.-TMPC_ALB.pdf",
   "pret_hapesire": "2026-12-25",
@@ -563,7 +569,8 @@
   "burimi": "https://enlargement.ec.europa.eu/document/download/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en?filename=4.0.+ANNEX+IV+-+Reform+Agenda+Kosovo.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "a94f69cecf3dbc0443aecafc0d24eb41b35710e8756bdf094bf85494dde7f1ea",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "enlargement.ec.europa.eu/ec34a067-8477-4adc-a123-054b7d62abc4_en-eff2d8d0.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/ec34a067-8477-4adc-a123-054b7d62abc4_en?filename=Kosovo+2021+report.PDF",
@@ -1668,12 +1675,18 @@
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.3.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "72e86d1f3453ff4f7bea0e6d4922da5d1a695c24ef15250722c251199ce382ba",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225205637/https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.3.pdf"
  },
  "integrimievropian.rks-gov.net/3.1.1.4-2d7e055e.pdf": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.4.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "73211c3855bc550d93fc87487bd3dd1e9a3ecf1123d46c5405a3de5e5af36f05",
+  "wayback": "https://web.archive.org/web/20261225205711/https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.4.pdf"
+ },
+ "integrimievropian.rks-gov.net/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1-8279b4c4.docx": {
+  "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1.docx",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "f655cb59e3d864b5979b3611495c4f9736915af292f7c1c34ee1de88c5b85e2b",
   "wayback": ""
  },
  "integrimievropian.rks-gov.net/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-3f65bd78.docx": {
@@ -2338,6 +2351,18 @@
   "sha256": "aeb9692f5f1b7a827f9486fb0617ab2cf2de8af6ffdfc25711c620fc69e4234e",
   "wayback": "https://web.archive.org/web/20260608021403/https://kryeministri.rks-gov.net/wp-content/uploads/2023/08/Koncept-Document-per-fushen-e-mbikqyrjes-se-tregut.pdf"
  },
+ "kryeministri.rks-gov.net/Koncept-Dokument-o-Oblasti-Zastite-Prirode-c72de887.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/07/Koncept-Dokument-o-Oblasti-Zastite-Prirode.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "9aa7e6da94255e1380087e2c6040be310bbf50e14131213dbc4e53e40251b121",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Koncept-Dokument-za-Oblast-Zastite-Zivotne-Sredine-bd222720.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/10/Koncept-Dokument-za-Oblast-Zastite-Zivotne-Sredine.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "8b817c3836f17de73e8b327c888a1fcf1d1763891964c41d58a1c5b507a0101f",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Koncept-Dokumenti-per-Akademine-e-Drejtesise-49503289.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/05/Koncept-Dokumenti-per-Akademine-e-Drejtesise.pdf",
   "pret_hapesire": "2026-12-25",
@@ -2444,13 +2469,19 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/01/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "5cfeb8a2a4e4de44041f92e448db09e43083562268e971a5c621bb7113536691",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20250523044311/https://kryeministri.rks-gov.net/wp-content/uploads/2024/01/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT.pdf"
  },
  "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-BUJQESI-DHE-ZHVILLIM-RURAL-5d5facbe.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/PROJEKTLIGJI-PER-BUJQESI-DHE-ZHVILLIM-RURAL.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "1c694d8ed850aaefe5036dee19b54e9336cae4a5d6d2c325d57a35f66d232b3f",
   "wayback": "https://web.archive.org/web/20261225093307/https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/PROJEKTLIGJI-PER-BUJQESI-DHE-ZHVILLIM-RURAL.pdf"
+ },
+ "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-INSPEKTORATIN-E-QMUNNMRRSB-589c37b9.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/04/PROJEKTLIGJI-PER-INSPEKTORATIN-E-QMUNNMRRSB.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "3d4188087e8efdfc65d561f050a595a117a9d243839cc6e2c019d24f6e799094",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-PYJET-0608fdb8.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/PROJEKTLIGJI-PER-PYJET.pdf",
@@ -2618,6 +2649,12 @@
   "sha256": "d8adcb52e28afc8cb297b0a4284ce495c21bce7d4ee8a167095198534c6bd89d",
   "wayback": "https://web.archive.org/web/20261225082754/https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/Projektligji-per-Ispektoratin-Qendror-te-Trashegimise-Kulturore.pdf"
  },
+ "kryeministri.rks-gov.net/Projektligji-per-Kadaster-ne-Pronen-e-Paluajtshme-e4e60ec6.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/06/Projektligji-per-Kadaster-ne-Pronen-e-Paluajtshme.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "1eba7fdda941a0305a99b69a9ed68c3f7c4cb9721472a0d82d2c868b85067ee8",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Ve-1dbd7a85.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2021/12/Projektligji-per-Ndryshimin-dhe-Plotesimin-e-Ligjit-Nr.-03L-040-per-Vete-7.pdf",
   "pret_hapesire": "2026-12-25",
@@ -2721,6 +2758,12 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "dc35cad8dc0fe2a663bf39590bad04a736520e680ecba4c100904e5ee06cc9d5",
   "wayback": "https://web.archive.org/web/20261224093746/https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/RREGULLORE-ZKM-NR.12.2026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-ZKM-NR.-06.2026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-N.pdf"
+ },
+ "kryeministri.rks-gov.net/RREGULLORE-ZKM-Nr.082024-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMI-0e27cdf7.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/04/RREGULLORE-ZKM-Nr.082024-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-MINISTRISE-SE-MMPHI.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "f50c60bcef7c53f9ffe9853347c5a82188725b9ad3e7632421256e7660009509",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hi-4e6df7a7.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Raport-i-Vleresimit-Ex-Post-per-Ligjin-Nr.-06L-035-per-Veprimtarite-Hidrometeorologjike.pdf",
@@ -2890,6 +2933,12 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "c706c245b287274dfc28bce7e4765fc826c45169dd1c8b8de1bae50b1cb9eff3",
   "wayback": "https://web.archive.org/web/20261225085404/https://kryeministri.rks-gov.net/wp-content/uploads/2025/03/Udhezim-Administrativ-QRK-Nr.-03-2025-per-Masat-e-Vecanta-per-Regjistrimin-e-Prones-se-Paluajtshme-te-Perbashket-ne-Emer-te-dy-Bashkeshorteve.pdf"
+ },
+ "kryeministri.rks-gov.net/Udhezim-Administrativ-per-strukturen-e-pagesave-te-ujit-bf3853a2.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2021/08/Udhezim-Administrativ-per-strukturen-e-pagesave-te-ujit.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "51e794e47ad4873d08782621270c7f8c7bf405f2e14ec7076b756e25fe9f1d68",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/VLERESIMI-I-ZBATIMIT-TE-STRATEGJISE-SE-ARSIMIT-2022-2026-9e7cb5d6.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/10/VLERESIMI-I-ZBATIMIT-TE-STRATEGJISE-SE-ARSIMIT-2022-2026.pdf",
@@ -3092,6 +3141,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-33-te-te-Qeverise-c0ca6855.pdf",
   "verifikuar": "2026-12-16",
   "wayback": "https://web.archive.org/web/20261224090948/https://kryeministri.rks-gov.net/wp-content/uploads/2026/08/Vendimet-e-mbledhjes-se-33-te-te-Qeverise.pdf"
+ },
+ "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-54-te-Qeverise-se-Kosoves-1-12efaf0f.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/01/Vendimet-e-mbledhjes-se-54-te-Qeverise-se-Kosoves-1.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "53a742e3dcc96ff16fafb48ffff7f525681ef221cac71aa0f170a68ffeca2a51",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-69-te-te-Qeverise-1-d3f71b89.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/04/Vendimet-e-mbledhjes-se-69-te-te-Qeverise-1.pdf",
@@ -3929,6 +3984,30 @@
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261224115020/https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2025/07/Raporti-i-Punes-Janar-Qershor-2025.pdf"
  },
+ "mmphi.rks-gov.net/1-Shq---HZKos---Pjesa-tekstuale-1120-a291df53.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/DivisionDocs/1 Shq - HZKos - Pjesa tekstuale 1120.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "9aac8f6db35766e517fb5431c35d91f1f2fae79d65c1edb220fb18f798924458",
+  "wayback": ""
+ },
+ "mmphi.rks-gov.net/2022_fdc7b087-b5fb-4e65-9cd0-c714c8b71e50-f0a11b03.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/DivisionDocs/2022_fdc7b087-b5fb-4e65-9cd0-c714c8b71e50.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "e8229e104fd19fdcd4f3eadf8ba6ee86f142548537e6b80fe703bb0dda0b56ae",
+  "wayback": ""
+ },
+ "mmphi.rks-gov.net/2023_d8a77e4b-0cdc-4825-964b-b42d6466fd9e-677c3ab9.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2023_d8a77e4b-0cdc-4825-964b-b42d6466fd9e.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "d3c15025ccda2357d2cbb02fcfb5605c0eef650656c4ba124e461ec046227835",
+  "wayback": ""
+ },
+ "mmphi.rks-gov.net/2024_6adcb6e7-f964-4687-a447-c0df89d67870-b2f7e6b5.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/DivisionDocs/2024_6adcb6e7-f964-4687-a447-c0df89d67870.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "09e48d16be5b12a632f9524451fd6e862cd72687d2b41ac703fc94ce11e090f8",
+  "wayback": ""
+ },
  "mmphi.rks-gov.net/2024_8aaaa230-750b-444e-9e9d-8434da2a3893-9317e31a.pdf": {
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2024_8aaaa230-750b-444e-9e9d-8434da2a3893.pdf",
   "pret_hapesire": "2026-12-25",
@@ -4545,6 +4624,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/omik.osce.org/Property-Rights-Monitor-2021-2025_final-clean-c0c60e6d.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261225110947/https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf"
+ },
+ "omik.osce.org/Property_Rights_Monitor_2021-2025_ALB_FINAL-b2ac79f8.pdf": {
+  "burimi": "https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property_Rights_Monitor_2021-2025_ALB_FINAL.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "4a786f23db502aed6a1fede5d1b3b9f240418ea84e4e8c45fb6bfb4a6882d47c",
+  "wayback": ""
  },
  "omk-rks.org/Raport-i-punes-per-vitin-2024-c5e44c00.pdf": {
   "burimi": "https://omk-rks.org/wp-content/uploads/Raport-i-punes-per-vitin-2024.pdf",
