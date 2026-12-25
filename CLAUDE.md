@@ -8,6 +8,8 @@
 
 - Hulumtim i thellë për çdo temë (rregull i pronarit, 17.12.2026): kontrollohet çdo faqe e burimit deri në dokumentin e fundit, çdo PDF arkivohet, lexohet plotësisht dhe të dhënat nxirren; asnjë temë nuk mbyllet me përmbledhje faqeje ose me «nuk u gjet» pa listuar çfarë u kontrollua dhe çfarë mbetet.
 
+- **FMN, Eurostat dhe Banka Qendrore Evropiane kontrollohen gjithmonë** (rregull i pronarit, 25.12.2026): para çdo shifre ekonomike shihet botimi i fundit i secilës (FMN: World Economic Outlook, prill dhe tetor, dhe Neni IV; Eurostat: seritë me `geo=XK` dhe eurozona; BQE: parashikimet e marsit, qershorit, shtatorit dhe dhjetorit). Roboti i pyet çdo ditë (`motor/nderkombetare.py` → `data/nderkombetare.json`) dhe «Roja» njofton për vlerë të re. Shifra ndryshohet vetëm pasi lexohet në burim; të dhënat për eurozonën përdoren vetëm si krahasim dhe shënohen si të tilla.
+
 ## Gatishmëria për App Store dhe Google Play (e detyrueshme për çdo ndryshim)
 
 Platforma do të publikohet si aplikacion në App Store dhe Google Play. Çdo punë në këtë depo duhet të ruajë pranueshmërinë e saj:

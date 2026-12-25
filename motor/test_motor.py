@@ -51,6 +51,17 @@ def test_zbulimi():
     assert r == [{"burimi": "x", "tremujori": "TM1 2027", "url": "https://s/2027/02/V_TM1_2027.pdf"}], r
     assert motor.zbulo(b, "2027-01-15", head=lambda u: 404) == []
 
+def test_institucionet_nderkombetare():
+    import nderkombetare as nk, datetime
+    y = str(datetime.date.today().year)
+    assert nk.lexo_imf({"values": {"X": {"UVK": {y: 3.52, "1999": 1}}}}, "X") == {y: 3.5}
+    es = {"id": ["geo", "time"], "size": [1, 2], "dimension": {"time": {"category": {"index": {"2026-09": 0, "2026-10": 1}}}}, "value": {"0": 3.8, "1": 4.0}}
+    assert nk.lexo_es(es) == {"2026-09": 3.8, "2026-10": 4.0}
+    try: nk.lexo_es({**es, "size": [2, 2]}); assert False
+    except ValueError: pass
+    s = {"a": {"emri": "E", "institucioni": "I", "vlerat": {"2026": 3.5}}}
+    assert nk.te_reja(s, {"a": {"vlerat": {"2026": 3.5}}}) == [] and nk.te_reja(s, {"a": {"vlerat": {"2026": 3.3}}})[0][2] == {"2026": 3.5}
+
 def _rrenja():
     return os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 

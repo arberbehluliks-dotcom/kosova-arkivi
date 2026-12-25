@@ -134,6 +134,15 @@ def main():
         if mb: probleme.append("Vendime të Qeverisë që presin të shtohen në faqe: " + ", ".join(f"mbledhja {d['mbledhja']} ({d['data']})" for d in mb))
     except Exception as e: info.append("Kontrolli i mbledhjeve të Qeverisë nuk u bë: " + type(e).__name__)
 
+    # 4d. FMN, Eurostat, BQE (rregull i pronarit 25.12.2026): vlera e re = duhet lexuar në burim dhe përditësuar në faqe.
+    nk = (lexo("data/nderkombetare.json") or {}).get("serite", {})
+    if nk:
+        import nderkombetare
+        for e_, i_, v_ in nderkombetare.te_reja(nk, lexo("data/nderkombetare-shqyrtuar.json") or {}):
+            probleme.append(f"Shifër e re, {i_}: {e_}: " + ", ".join(f"{k} = {x}" for k, x in v_.items()) + ". Lexoje në burim, përditëso faqen, pastaj `python3 motor/nderkombetare.py --shqyrtuar`")
+        pn = [s["emri"] + f" (që nga {s['gabim_qe_nga']})" for s in nk.values() if s.get("gabim")]
+        if pn: info.append("Pa përgjigje nga institucionet ndërkombëtare, kontrolloji me kërkim: " + "; ".join(pn))
+
     # 5. Kontrolli i faqes live.
     kl = (R / "data" / "kontrolli-live.md")
     if kl.exists():

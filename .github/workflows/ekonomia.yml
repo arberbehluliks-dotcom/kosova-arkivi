@@ -4,7 +4,7 @@ on:
   schedule: [{cron: "20 4 * * *"}]
   workflow_dispatch: {}
   push:
-    paths: ["motor/motor.py", "motor/burimet.json", "motor/rezerva.py", ".github/workflows/ekonomia.yml"]
+    paths: ["motor/motor.py", "motor/burimet.json", "motor/rezerva.py", "motor/nderkombetare.py", ".github/workflows/ekonomia.yml"]
 permissions: {contents: write}
 concurrency: {group: ekonomia, cancel-in-progress: false}
 jobs:
@@ -21,6 +21,9 @@ jobs:
       - name: Motori
         continue-on-error: true
         run: cd motor && python motor.py --arkivi ../data --dalja ../data/ndryshime.json --apliko 2>&1 | tee -a ../data/motor.log
+      - name: FMN, Eurostat dhe Banka Qendrore Evropiane
+        continue-on-error: true
+        run: python3 motor/nderkombetare.py 2>&1 | tee -a data/motor.log
       - name: Shifrat e reja brenda faqes
         run: python3 motor/ndertimi.py 2>&1 | tee -a data/motor.log
       - name: Ruaj rezultatin
