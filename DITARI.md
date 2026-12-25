@@ -497,3 +497,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kërkime në ueb:** 24 nga 40.
 - **Radha:** MBPZHR (50); shënimet e para janë gati (ligjet në fuqi, projektligjet e shtyra, KE 2024–2026). Pastaj MZHR, ME, ZKM. Mbeten 963 rreshta (përfshirë 2.6.1 e dyfishtë).
 
+### 25.12.2026 (69) — Bujqësia (MBPZHR): 50 aktivitete që mungonin
+- **U shtuan 50** me vlerësim: Vonuar 18, Realizuar 17, Pjesërisht 8, Pa të dhëna 5, Me mangësi 2. Faqja ka tani 666. Vlerësimet e mëparshme nuk u prekën. Versioni: monitori-v230.
+- **Çfarë del:** ligjet e reja për bujqësinë, ushqimin, pijet alkoolike, tregun, verërat dhe pyjet dolën, të gjitha me vonesë. Toka bujqësore, veterinaria, farërat, pesticidet, bujqësia organike dhe Instituti Bujqësor mbeten pa ligj të ri.
+- **Afatet dhe shumat** u kontrolluan në fotot e faqeve 81–85: të 50 rreshtat kanë €0 të shënuar (jo qelizë bosh).
+- **Rishikuesi i pavarur** ndryshoi 1 status (1.1.9 Pjesërisht → Realizuar: Qeveria, mbledhja e 69-të, 13.4.2022) dhe rreth 20 tekste. Mësime: (1) Barometri i Reformave i shkurtit 2025 vlerëson janar–dhjetor 2024; mos shkruaj «në shkurt 2025 nuk ishte miratuar». (2) Lista vjetore e koncept-dokumenteve nuk dëshmon mosmiratim: lista e korrikut 2022 e mbante dokumentin e tregut edhe pasi ishte miratuar. (3) Projektligji «për mbrojtjen e bimëve» në faqen e Qeverisë (mbledhja 72) është i vitit 2012.
+- **Kërkuar e pa gjetur:** miratimi i koncept-dokumenteve për verërat, veterinarinë dhe Institutin Bujqësor; vendimi për Task Forcën e tokës; udhëzimi për «masat financiare»; auditimet e brendshme; komisioni i kutisë së ankesave; matja e barrës administrative; udhëzimi për zhvillimin rural 2025.
+- **Rrezik:** miratimet e Qeverisë për 2025–2026 u kontrolluan vetëm pjesërisht, sepse arkivi ka pak mbledhje. Kur të lidhet Chrome, kalo vendimet e të gjitha mbledhjeve 2025–2026 për projektligjet e bujqësisë.
+- **Të lexuara vetëm në ueb:** rregulloret 01/2025, 02/2025, 02/2026, listat e koncept-dokumenteve, projektligjet 2021–2022; u shtuan në radhën e arkivit.
+- **Kërkime në ueb:** 36 nga 40.
+- **Pret pronarin (kërkon mesazh të qartë që i emërton):** fjalia për ligjin e banimit social te MMPHI 2.4.13; njoftimet e ndalura (`dergo`/`hidhe`). Një përpjekje më 25.12 u ndal nga kontrolli i sigurisë; asgjë nuk ndryshoi.
+- **Radha:** MZHR (46), ME (62), ZKM (68), MD (74). Mbeten 913 rreshta.

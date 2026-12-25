@@ -1,7 +1,8 @@
 # Punët e hapura (4.12.2026, para ngrirjes më 8.12)
 
-## Aktivitetet PKZH (616 nga rreth 1,550)
-- **25.12.2026:** MASHTI (+59) dhe MSH (+21) u plotësuan. Lista: `data/plani-mungon.json`. Radha: MBPZHR (50), pastaj të tjerat.
+## Aktivitetet PKZH (666 nga rreth 1,550)
+- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) u plotësuan. Lista: `data/plani-mungon.json`. Radha: MZHR (46), pastaj të tjerat.
+- **Chrome:** vendimet e të gjitha mbledhjeve të Qeverisë 2025–2026, për të parë a u miratuan projektligjet për tokën bujqësore, veterinarinë, farërat, pesticidet dhe regjistrimin e bujqësisë.
 - **Kod i dyfishtë në plan:** MSH 2.6.1 (rreshti i dytë, «Edukimi dhe shpërndarja e burimeve njerëzore sipas Planit») pret një zgjidhje për kodin; prova: rreth 183 specializantë të mjekësisë familjare (raporti gjashtëmujor 2023).
 - **MASHTI:** disa nga 59 rreshtat e rinj kanë qelizë bosh në plan, por karta shkruan €0; kontrollo me fotot e faqeve 50–53 dhe shëno «pa shumë» ku duhet.
 - **Chrome:** ruaj Planin Strategjik të IPK-së (ipkmasht.rks-gov.net) dhe programin MASHTI/ASCAP për gjuhën shqipe 2024; roboti nuk i mori.
