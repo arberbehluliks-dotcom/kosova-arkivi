@@ -4193,11 +4193,29 @@
   "sha256": "1a3de54c5cc9a0b4b50dd57c08e51e8a17a43a3ce300b8fbb7b88546eb5af366",
   "wayback": ""
  },
+ "mpb.rks-gov.net/Alb_Pjesa-narrative_Strategjia-Shtet-rore-p-r-Parandalimin-dhe-Luftimi-27eb9b54.pdf": {
+  "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2658/Alb_Pjesa%20narrative_Strategjia%20Shtet%C3%ABrore%20p%C3%ABr%20Parandalimin%20dhe%20Luftimin%20e%20Terrorizmit%202023%20-%202028.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "783694d76008722f18fcbe86ba48c66f549056a0596bc7343c9f11997364259b",
+  "wayback": ""
+ },
+ "mpb.rks-gov.net/PROFILI-I-ZGJERUAR-I-MIGRIMIT-2018---2022-SHQ-006584c9.pdf": {
+  "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2711/PROFILI%20I%20ZGJERUAR%20I%20MIGRIMIT%202018%20-%202022%20SHQ.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "86709d219240aff8f349c088cba95ca181c8fc976b31264f3ca8c76dcd4385d7",
+  "wayback": ""
+ },
  "mpb.rks-gov.net/Plani-i-veprimit-te-Strategjise-per-Migrim-36a55e66.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/3851/Plani%20i%20veprimit%20te%20Strategjise%20per%20Migrim.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "3fde73b4c1df271e01047c67755433dd03e48260aff5866ab0c6fe31058db19b",
   "wayback": "https://web.archive.org/web/20261224115158/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/3851/Plani%20i%20veprimit%20te%20Strategjise%20per%20Migrim.pdf"
+ },
+ "mpb.rks-gov.net/Profili-i-Lehte-i-Migrimit-2021--SHQIP-4e9845eb.pdf": {
+  "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2449/Profili%20i%20Lehte%20i%20Migrimit%202021-%20SHQIP.PDF",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "40c0b6f81595d2b03f5a87e8d081eb3a73f42c7dbfcad9cd9b9d53f7de472c3a",
+  "wayback": ""
  },
  "mpb.rks-gov.net/Profili-i-Migrimit-2024-a6ebd222.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12430/Profili%20i%20Migrimit%202024%20.pdf",
@@ -6426,11 +6444,29 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "www.kosovopolice.com/RAPORTI-I-PUNES-PER-VITIN-2023-SHQIP-fb03dc64.pdf": {
+  "burimi": "https://www.kosovopolice.com/wp-content/uploads/2024/03/RAPORTI-I-PUNES-PER-VITIN-2023-SHQIP.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "7e20ea1431ed0cae0d6d23fb8142c0c6d2a467a57eb67ea876079c59de268ac0",
+  "wayback": ""
+ },
  "www.kosovopolice.com/RAPORTI-VJETOR-2025-ANGLISHT-f80cbf63.pdf": {
   "burimi": "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf",
   "sha256": "b75e427fad6bc300298d78027168fd6ef160b55c78173deb18b6aae063c81ddf",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.kosovopolice.com/RAPORTI-VJETOR-2025-ANGLISHT-f80cbf63.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.kosovopolice.com/RAPORTI-VJETOR-I-PUN-S-I-POLICIS--S--KOSOV-S_shqip-1c9627b1.pdf": {
+  "burimi": "https://www.kosovopolice.com/wp-content/uploads/2022/03/RAPORTI-VJETOR-I-PUN%C3%8BS-I-POLICIS%C3%8B-S%C3%8B-KOSOV%C3%8BS_shqip.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "7ceda33d9c9ab0fdcd0d08bb7bcc90a97da6bb72554c80c461a1c74dd20df971",
+  "wayback": ""
+ },
+ "www.kosovopolice.com/SOCTA-2025-Versioni-i-Hapur-ALB-606e0b2e.pdf": {
+  "burimi": "https://www.kosovopolice.com/wp-content/uploads/2025/10/SOCTA-2025-Versioni-i-Hapur-ALB.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "dc56cd9246c2b1bb34372b718c0d2c290a3d5c07e44961ef571fc1870013af41",
   "wayback": ""
  },
  "www.mit-ks.net/2025_02_26_094035_ITS_Action_Plan_2024-2026-0ed33923.pdf": {
