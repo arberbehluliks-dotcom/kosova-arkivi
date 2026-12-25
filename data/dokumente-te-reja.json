@@ -522,7 +522,8 @@
    "faqja": "https://haniielezit.rks-gov.net/4-2-financimi-i-investimeve-kapitale-2027-2029/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 25.12.2026 (7 faqe). Projektet e komunës për 2027–2029; 11 lidhje te lëvizjet. Për t'u kontrolluar: afatet e shtyra nga 2027 në 2028 krahasuar me tabelën 2026–2028 (f. 1–6)."
   },
   {
    "id": "k-podujeve",
@@ -543,7 +544,8 @@
    "faqja": "https://podujeve.rks-gov.net/raporti-financiar-janar-mars-2026-2/",
    "data": "2026-12-03",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 25.12.2026. Shpenzimet janar–mars 2026 sipas kodeve, pa emra projektesh, prandaj pa lidhje. Për t'u kontrolluar: teksti para tabelës shkruan gabimisht «2025»; tabelat si figura nuk janë në tekstin e arkivit."
   },
   {
    "id": "k-prizren",
@@ -553,7 +555,8 @@
    "faqja": "https://prizren.rks-gov.net/raporti-per-projekt-planin-e-punes-se-ekipit-komunal-per-te-drejtat-e-femijes-2027-2029-pdf-scan/",
    "data": "2026-12-11",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 25.12.2026 (skanim; faqet me nënshkrime janë të palexueshme). I njëjti raport si versioni Word, me procesverbal; pa lidhje me projektet e listuara."
   },
   {
    "id": "k-prizren",
@@ -563,7 +566,8 @@
    "faqja": "https://prizren.rks-gov.net/raporti-per-projekt-planin-e-punes-se-ekipit-komunal-per-te-drejtat-e-femijes-2027-2029/",
    "data": "2026-12-10",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 25.12.2026. Raporti i konsultimit publik të 2.12.2026 për planin e të drejtave të fëmijës; pa lidhje me projektet e listuara."
   },
   {
    "id": "k-haniielezit",
@@ -573,7 +577,8 @@
    "faqja": "https://haniielezit.rks-gov.net/buxheti-2027-2029/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 25.12.2026. Projekt-buxheti 2027–2029; projektet si te Tabela 4.2. Për t'u kontrolluar: subvencionet 2027 dalin 185.000 € në tekst dhe 215.000 € në tabelë."
   },
   {
    "id": "mashti",
