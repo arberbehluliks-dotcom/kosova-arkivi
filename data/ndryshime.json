@@ -1,67 +1,6 @@
 {
- "data": "2026-12-24",
- "ndryshime": [
-  {
-   "lloji": "periudhë e re",
-   "seri": "tj-eksport",
-   "periudha": "2026-11",
-   "e_vjetra": null,
-   "e_reja": 108.4,
-   "data": "2026-12-24",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Qarkullimi i mallrave në tregtinë e jashtme (PxWeb)",
-   "metodologjia": "ASK, statistikat mujore të tregtisë së jashtme; vlerat në milionë € (rreshtat e publikuar në mijë € konvertohen)",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/External%20trade/Monthly%20indicators/08_qarkullimi.px",
-   "hash": "px-2026-12-24"
-  },
-  {
-   "lloji": "periudhë e re",
-   "seri": "tj-import",
-   "periudha": "2026-11",
-   "e_vjetra": null,
-   "e_reja": 671.3,
-   "data": "2026-12-24",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Qarkullimi i mallrave në tregtinë e jashtme (PxWeb)",
-   "metodologjia": "ASK, statistikat mujore të tregtisë së jashtme; vlerat në milionë € (rreshtat e publikuar në mijë € konvertohen)",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/External%20trade/Monthly%20indicators/08_qarkullimi.px",
-   "hash": "px-2026-12-24"
-  },
-  {
-   "lloji": "periudhë e re",
-   "seri": "tj-bilanc",
-   "periudha": "2026-11",
-   "e_vjetra": null,
-   "e_reja": -562.9,
-   "data": "2026-12-24",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Qarkullimi i mallrave në tregtinë e jashtme (PxWeb)",
-   "metodologjia": "ASK, statistikat mujore të tregtisë së jashtme; vlerat në milionë € (rreshtat e publikuar në mijë € konvertohen)",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/External%20trade/Monthly%20indicators/08_qarkullimi.px",
-   "hash": "px-2026-12-24"
-  },
-  {
-   "lloji": "periudhë e re",
-   "seri": "tj-mbulim",
-   "periudha": "2026-11",
-   "e_vjetra": null,
-   "e_reja": 16.1,
-   "data": "2026-12-24",
-   "seq": 1,
-   "shqyrtim": false,
-   "burimi_emri": "ASK, Qarkullimi i mallrave në tregtinë e jashtme (PxWeb)",
-   "metodologjia": "ASK, statistikat mujore të tregtisë së jashtme; vlerat në milionë € (rreshtat e publikuar në mijë € konvertohen)",
-   "publikuar": null,
-   "burimi": "https://askdata.rks-gov.net/api/v1/sq/ASKdata/External%20trade/Monthly%20indicators/08_qarkullimi.px",
-   "hash": "px-2026-12-24"
-  }
- ],
+ "data": "2026-12-25",
+ "ndryshime": [],
  "prova": [],
  "perputhen": [
   {
@@ -148,6 +87,26 @@
    "seri": "bqk-11",
    "periudha": "TM2 2025",
    "vlera": 428.6
+  },
+  {
+   "seri": "tj-eksport",
+   "periudha": "2026-11",
+   "vlera": 108.4
+  },
+  {
+   "seri": "tj-import",
+   "periudha": "2026-11",
+   "vlera": 671.3
+  },
+  {
+   "seri": "tj-bilanc",
+   "periudha": "2026-11",
+   "vlera": -562.9
+  },
+  {
+   "seri": "tj-mbulim",
+   "periudha": "2026-11",
+   "vlera": 16.1
   },
   {
    "seri": "tj-eksport",

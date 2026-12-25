@@ -3,6 +3,7 @@ OK test_krahasimi
 OK test_vetem_shtim
 OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
+OK test_institucionet_nderkombetare
 OK test_numrat_e_komunave_perputhen_me_te_dhenat
 OK test_pyetesori_pa_formulime_te_gabuara
 OK test_rezerva_internet_archive
@@ -20,5 +21,17 @@ OK test_njoftimet_pa_perkthime
 OK test_draftet_e_ai_mbajne_vetem_te_verifikueshmen
 OK test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme
 OK test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte
-4 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
+OK test_afatet_e_planit_sipas_titujve_te_ministrise
+OK test_data_sipas_ores_se_kosoves
+0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
+fmn-rritja {'2024': 4.6, '2025': 3.6, '2026': 3.5, '2027': 3.6}
+fmn-inflacioni {'2024': 1.6, '2025': 3.9, '2026': 6.8, '2027': 4.5}
+fmn-llogaria {'2024': -8.7, '2025': -8.3, '2026': -9.3, '2027': -8.9}
+fmn-borxhi {'2024': 17.9, '2025': 17.5, '2026': 18.1, '2027': 18.8}
+fmn-bilanci {'2024': -0.2, '2025': -0.7, '2026': -2.4, '2027': -2.0}
+es-inflacioni-xk {'2025-07': 4.3, '2025-08': 4.5, '2025-09': 4.7, '2025-10': 5.1, '2025-11': 5.3, '2025-12': 5.3}
+es-rryma-xk {'2024-S2': 0.0746, '2025-S1': 0.0766, '2025-S2': 0.0877, '2026-S1': 0.0869}
+es-inflacioni-ea {'2025-07': 2.0, '2025-08': 2.0, '2025-09': 2.2, '2025-10': 2.1, '2025-11': 2.1, '2025-12': 2.0}
+es-pbb-ea {'2025-Q4': 0.2, '2026-Q1': 0.0, '2026-Q2': 0.7, '2026-Q3': 0.4}
+bqe-norma {'2026-12-25': 2.75}
 U ndërtua /home/runner/work/kosova-arkivi/kosova-arkivi/site/index.html

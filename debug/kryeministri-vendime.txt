@@ -329,7 +329,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 25 Dec 2026 10:28:54 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 26 Dec 2026 10:21:18 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1111,6 +1111,48 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 25 
             				 
 			           
          
+            Rregullore (ZKM) – Nr. 23/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës të Avokaturës Shtetërore         
+         
+            24/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Rregullore (ZKM) nr. 22/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Agjencinë për Shoqërinë eInformacionit         
+         
+            24/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Vendimet e mbledhjes së 26-të të Qeverisë         
+         
+            24/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
             Zyrën e Inspektorit të Përgjithshëm / Prishtinë &#8211; Zyrtar i lartë TI-së për administrim të platformave         
          
             23/12/2026         
@@ -1229,56 +1271,14 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 25 
      
                       
                 
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Vendimi i mbledhjes së 20-të i Qeverisë         
-         
-            12/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
-         
-            11/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				 
-			           
-         
-            Vendimet e mbledhjes së 19-të të Qeverisë         
-         
-            11/12/2026         
-     
-                      
-                
                                  
 		 			 
 				 
 					 1 
  2 
  &hellip; 
- 347 
  348 
+ 349 
  >    				 
 			 
 		 
@@ -1325,9 +1325,15 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Fri, 25 
 				 
 					 Kontakti 				 
 				 
+		 
 				 
 				 
-									  Adresa:  Ndërtesa e Qeverisë, Sheshi “Nëna Terezë”,  10000 Prishtinë, Republika e Kosovës 								 
+									  Adresa:  								 
+				 
+				 
+				 
+									 Ndërtesa e Qeverisë, Sheshi “Nëna Terezë”,  10000 Prishtinë, Republika e Kosovës 								 
+				 
 				 
 		 
 				 
@@ -1877,7 +1883,7 @@ jQuery.uiBackCompat = true;
  
   
  
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.3.5","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"ad13c89189","atomicFormsSendForm":"831f3bae78"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_laptop"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":104014,"title":"Dokumente%20-%20Kryeministri","excerpt":"","featuredImage":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads\/2015\/08\/default-image-1-1024x492.png"}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":true},"version":"4.3.5","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"523b3846b4","atomicFormsSendForm":"e784005829"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet","viewport_laptop"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":104014,"title":"Dokumente%20-%20Kryeministri","excerpt":"","featuredImage":"https:\/\/kryeministri.rks-gov.net\/wp-content\/uploads\/2015\/08\/default-image-1-1024x492.png"}};
 //# sourceURL=elementor-frontend-js-before
  
   
@@ -1893,7 +1899,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
  
  
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","nonce":"806380cef3","urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/kryeministri.rks-gov.net\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"sq","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/kryeministri.rks-gov.net\/wp-admin\/admin-ajax.php","nonce":"93ce9603bc","urls":{"assets":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/kryeministri.rks-gov.net\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"sq","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/kryeministri.rks-gov.net\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
 //# sourceURL=elementor-pro-frontend-js-before
  
   
@@ -1963,6 +1969,15 @@ Lajme => https://kryeministri.rks-gov.net/lajme/
 Dokumente => https://kryeministri.rks-gov.net/dokumente/
 Konkurset => https://kryeministri.rks-gov.net/konkurset/
 Kontakti => https://kryeministri.rks-gov.net/kontakti-2/
+Rregullore (ZKM) – Nr. 23/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës të Avokaturës Shtetërore         
+         
+            24/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-ZKM-–-NR.232026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-AVOKATURES-SHTETERORE.pdf
+Rregullore (ZKM) nr. 22/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Agjencinë për Shoqërinë eInformacionit         
+         
+            24/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-ZKM-NR.-222026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-NE-AGJENCINE-PER-SHOQERINE-E-INFORMACIONIT_.pdf
+Vendimet e mbledhjes së 26-të të Qeverisë         
+         
+            24/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-26-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
 Zyrën e Inspektorit të Përgjithshëm / Prishtinë &#8211; Zyrtar i lartë TI-së për administrim të platformave         
          
             23/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Konkursi-shq-RN00020923-ZIP.pdf
@@ -1990,18 +2005,9 @@ Vendimet e mbledhjes së 21-të të Qeverisë
 Projektligji për Partneritet Publiko &#8211; Privat         
          
             14/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projektligji-per-PPP-2026.pdf
-Vendimi i mbledhjes së 20-të i Qeverisë         
-         
-            12/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendim-i-mbledhjes-se-20-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Rregullore QRK-Nr.10/2026 për plotësimin dhe ndryshimin e Rregullores (QRK) &#8211; Nr. 01/2018 për Kthimin e Personave të Zhvendosur dhe Zgjidhje të Qëndrueshme         
-         
-            11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-QRK-NR.-102026-PER-PLOTESIMIN-DHE-NDRYSHIMIN-E-RREGULLORES-QRK-NR.-012018-PER-KTHIMIN-E-PERSONAVE-TE-ZHVENDOSUR-DHE-ZGJIDHJE-TE-QENDRUESHME.pdf
-Vendimet e mbledhjes së 19-të të Qeverisë         
-         
-            11/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-19-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
-347 => https://kryeministri.rks-gov.net/dokumente/page/347/
 348 => https://kryeministri.rks-gov.net/dokumente/page/348/
+349 => https://kryeministri.rks-gov.net/dokumente/page/349/
 > => https://kryeministri.rks-gov.net/dokumente/page/2/
  => https://kryeministri.rks-gov.net
 +383 (0)38 200 14 803 => tel:+383 (0)38 200 14 803

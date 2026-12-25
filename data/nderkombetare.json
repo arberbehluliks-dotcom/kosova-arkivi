@@ -1,0 +1,125 @@
+{
+ "serite": {
+  "fmn-rritja": {
+   "emri": "Kosovë: rritja reale e ekonomisë, %",
+   "institucioni": "FMN, World Economic Outlook",
+   "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/UVK",
+   "vlerat": {
+    "2024": 4.6,
+    "2025": 3.6,
+    "2026": 3.5,
+    "2027": 3.6
+   },
+   "marre": "2026-12-25"
+  },
+  "fmn-inflacioni": {
+   "emri": "Kosovë: inflacioni mesatar, %",
+   "institucioni": "FMN, World Economic Outlook",
+   "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/UVK",
+   "vlerat": {
+    "2024": 1.6,
+    "2025": 3.9,
+    "2026": 6.8,
+    "2027": 4.5
+   },
+   "marre": "2026-12-25"
+  },
+  "fmn-llogaria": {
+   "emri": "Kosovë: llogaria korrente, % e PBB-së",
+   "institucioni": "FMN, World Economic Outlook",
+   "url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/UVK",
+   "vlerat": {
+    "2024": -8.7,
+    "2025": -8.3,
+    "2026": -9.3,
+    "2027": -8.9
+   },
+   "marre": "2026-12-25"
+  },
+  "fmn-borxhi": {
+   "emri": "Kosovë: borxhi publik, % e PBB-së",
+   "institucioni": "FMN, World Economic Outlook",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/UVK",
+   "vlerat": {
+    "2024": 17.9,
+    "2025": 17.5,
+    "2026": 18.1,
+    "2027": 18.8
+   },
+   "marre": "2026-12-25"
+  },
+  "fmn-bilanci": {
+   "emri": "Kosovë: bilanci i buxhetit, % e PBB-së",
+   "institucioni": "FMN, World Economic Outlook",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/UVK",
+   "vlerat": {
+    "2024": -0.2,
+    "2025": -0.7,
+    "2026": -2.4,
+    "2027": -2.0
+   },
+   "marre": "2026-12-25"
+  },
+  "es-inflacioni-xk": {
+   "emri": "Kosovë: inflacioni vjetor (HICP), %",
+   "institucioni": "Eurostat, prc_hicp_manr",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?format=JSON&geo=XK&coicop=CP00&unit=RCH_A&lastTimePeriod=6",
+   "vlerat": {
+    "2025-07": 4.3,
+    "2025-08": 4.5,
+    "2025-09": 4.7,
+    "2025-10": 5.1,
+    "2025-11": 5.3,
+    "2025-12": 5.3
+   },
+   "marre": "2026-12-25"
+  },
+  "es-rryma-xk": {
+   "emri": "Kosovë: çmimi i rrymës për familjet, €/kWh",
+   "institucioni": "Eurostat, nrg_pc_204",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?format=JSON&geo=XK&nrg_cons=KWH2500-4999&tax=I_TAX&currency=EUR&lastTimePeriod=4",
+   "vlerat": {
+    "2024-S2": 0.0746,
+    "2025-S1": 0.0766,
+    "2025-S2": 0.0877,
+    "2026-S1": 0.0869
+   },
+   "marre": "2026-12-25"
+  },
+  "es-inflacioni-ea": {
+   "emri": "Eurozona: inflacioni vjetor (HICP), %",
+   "institucioni": "Eurostat, prc_hicp_manr",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_manr?format=JSON&geo=EA&coicop=CP00&unit=RCH_A&lastTimePeriod=6",
+   "vlerat": {
+    "2025-07": 2.0,
+    "2025-08": 2.0,
+    "2025-09": 2.2,
+    "2025-10": 2.1,
+    "2025-11": 2.1,
+    "2025-12": 2.0
+   },
+   "marre": "2026-12-25"
+  },
+  "es-pbb-ea": {
+   "emri": "Eurozona: rritja tremujore e PBB-së, %",
+   "institucioni": "Eurostat, namq_10_gdp",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&geo=EA&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ&lastTimePeriod=4",
+   "vlerat": {
+    "2025-Q4": 0.2,
+    "2026-Q1": 0.0,
+    "2026-Q2": 0.7,
+    "2026-Q3": 0.4
+   },
+   "marre": "2026-12-25"
+  },
+  "bqe-norma": {
+   "emri": "Eurozona: norma e depozitave e BQE-së, %",
+   "institucioni": "Banka Qendrore Evropiane",
+   "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=jsondata",
+   "vlerat": {
+    "2026-12-25": 2.75
+   },
+   "marre": "2026-12-25"
+  }
+ }
+}
