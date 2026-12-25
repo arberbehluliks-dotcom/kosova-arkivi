@@ -1869,6 +1869,153 @@
 "v"
 ],
 [
+"MSH 1.1.2",
+"Analiza e vazhdueshme e gjendjes me COVID-19",
+"MSH · €0 mln",
+"covid pandemia analiza raste epidemiologji",
+"v"
+],
+[
+"MSH 1.1.5",
+"Fushata vetëdijësuese për mbrojtje nga pandemia",
+"MSH · shuma te MSH 1.1.4",
+"covid pandemia fushatë vaksinim informim",
+"v"
+],
+[
+"MSH 1.1.6",
+"Ngritja e kapaciteteve njerëzore gjatë pandemisë",
+"MSH · shuma te MSH 1.1.4",
+"covid pandemia mjekë infermierë staf trajnim",
+"v"
+],
+[
+"MSH 1.1.7",
+"Trajtimi i njëjtë i pacientëve me protokolle klinike",
+"MSH · shuma te MSH 1.1.4",
+"covid protokolle klinike udhërrëfyes trajtim",
+"v"
+],
+[
+"MSH 1.1.8",
+"Rritja dhe përmirësimi i kapaciteteve spitalore",
+"MSH · shuma te MSH 1.1.4",
+"covid spital shtretër oksigjen intensiv",
+"v"
+],
+[
+"MSH 1.1.9",
+"Menaxhimi i rasteve të vdekjes nga COVID-19",
+"MSH · shuma te MSH 1.1.4",
+"covid vdekje shkaku certifikata",
+"v"
+],
+[
+"MSH 1.1.10",
+"Koordinimi i ndihmës teknike dhe donacioneve për COVID-19",
+"MSH · €0 mln",
+"covid donacione ndihma donatorë covax",
+"v"
+],
+[
+"MSH 1.2.1",
+"Procedurat e punës për sistemin e mbikëqyrjes së sëmundjeve",
+"MSH · €0 mln",
+"sistemi elektronik sëmundje ngjitëse procedura",
+"v"
+],
+[
+"MSH 1.2.4",
+"Testimi i sistemit elektronik të mbikëqyrjes",
+"MSH · €0 mln",
+"sistemi elektronik sëmundje ngjitëse testim",
+"v"
+],
+[
+"MSH 2.2.1",
+"Përshtatja e ligjeve të shëndetësisë me Ligjin për Kundërvajtje",
+"MSH · €0 mln",
+"ligje shëndetësi kundërvajtje gjoba",
+"v"
+],
+[
+"MSH 2.4.3",
+"Përfshirja e sektorit privat në sistemin e informimit shëndetësor",
+"MSH · €0 mln",
+"sish privat spitale klinika të dhëna",
+"v"
+],
+[
+"MSH 2.4.8",
+"Përmirësimi i sistemit elektronik të agjencisë së barnave",
+"MSH · €0 mln",
+"barna AKPPM barnatari sistemi elektronik",
+"v"
+],
+[
+"MSH 2.5.1",
+"Monitorimi i dërgimit të pacientëve nga mjeku familjar në spital",
+"MSH · €0 mln",
+"referim udhëzim mjeku familjar specialist spital",
+"v"
+],
+[
+"MSH 3.1.3",
+"Edukimi i vazhdueshëm profesional i punonjësve shëndetësorë",
+"MSH · €0 mln",
+"mjekë infermierë trajnim edukim vazhdueshëm",
+"v"
+],
+[
+"MSH 3.3.1",
+"Shpërndarja e stafit në mjekësinë familjare sipas standardeve",
+"MSH · €187.8 mln së bashku me 3.3.2 dhe 3.3.3",
+"mjeku familjar numri banorë staf komuna",
+"v"
+],
+[
+"MSH 3.3.2",
+"Caktimi i mjekut familjar sipas zonës ku banon",
+"MSH · shuma te MSH 3.3.1",
+"zonimi mjeku familjar përzgjedhja ekosova",
+"v"
+],
+[
+"MSH 3.3.3",
+"Forcimi i vizitave në shtëpi",
+"MSH · shuma te MSH 3.3.1",
+"vizita shtëpi nëna fëmijë mjeku familjar",
+"v"
+],
+[
+"MSH 3.3.5",
+"Pajisjet mjekësore në qendrat e mjekësisë familjare",
+"MSH · pa shumë",
+"pajisje mjekësore ambulancë mjeku familjar",
+"v"
+],
+[
+"MSH 3.4.1",
+"Regjistri i mjekëve në mërgatë",
+"MSH · €0 mln",
+"mjekë mërgata diaspora regjistër",
+"v"
+],
+[
+"MSH 3.6.2",
+"Miratimi i dokumentit bazë për sëmundjet e rralla",
+"MSH · pa shumë",
+"sëmundje të rralla barna koncept dokument",
+"v"
+],
+[
+"MSH 4.2.3",
+"Fillimi i mbledhjes së kontributeve për sigurimin shëndetësor",
+"MSH · €0 mln",
+"sigurimi shëndetësor kontribute pagesa premium",
+"v"
+],
+[
 "MASHTI 1.2.1",
 "Ekipet vlerësuese për fëmijët me aftësi të kufizuara",
 "MASHTI · €0.01 mln",

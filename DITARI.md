@@ -486,3 +486,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Për t'u ndjekur:** Ligji për Arsimin e Lartë dhe Ligji për tekstet shkollore ishin parashikuar për 30.11.2026; miratim nuk gjetëm.
 - **Radha:** MSH (22; f. 48–49 të lexuara, provat në nisje), pastaj blloqet e tjera në grupe rreth 45. Mbeten 984 rreshta.
 - **Porta ra pas mesnate:** kontrolli i datave krahasonte me orën UTC të GitHub-it. Tani përdor orën e Kosovës; testi: `test_data_sipas_ores_se_kosoves`.
+
+### 25.12.2026 (68) — Shëndetësia (MSH): 21 aktivitete që mungonin
+- **U shtuan 21** me vlerësim: Pjesërisht 11, Realizuar 3, Vonuar 3, Me mangësi 2, Në zbatim 1, Pa të dhëna 1. Faqja ka tani 616. Vlerësimet e mëparshme nuk u prekën. Versioni: monitori-v229.
+- **Kod i dyfishtë:** plani e ka dy herë 2.6.1. I dyti, «Edukimi dhe shpërndarja e burimeve njerëzore sipas Planit» (2022T1–2024T3), nuk u shtua, sepse faqja kërkon kode unike.
+- **Shuma të përbashkëta në plan (f. 48–49):** 1.1.4–1.1.9 ndajnë €9.74 mln, 3.3.1–3.3.3 ndajnë €187.8 mln. Karta tani e thotë këtë («shuma te …», «së bashku me …») në vend të €0. 3.3.5 dhe 3.6.2 nuk kanë shumë. Mësim: qeliza bosh nuk është €0; shiko foton e faqes para se të shkruash shumën.
+- **Rishikuesi i pavarur** ndryshoi 1 status (1.2.1 Pa të dhëna → Pjesërisht) dhe 14 tekste; citimet e tij u verifikuan në dokumentet lokale. Burimet që drafti s'i kishte: Ligji i buxhetit 2026 f. 137 (Barnatari), Buletini vjetor i IKSHPK-së 2025 f. 58, raporti për të drejtat e njeriut 2021–2022 f. 50, Plani i Veprimit f. 19.
+- **Të lexuara vetëm në ueb (përmbledhje):** OBSH 2025 (f. 12, 15), IKSHPK Analiza 2023 dhe Vizitat 2024, Swiss TPH 2025. U shtuan në radhën e arkivit; kur të ruhen, rikontrollo numrat e faqeve dhe 2.5.1 (a ka numra referimesh).
+- **Kërkuar e pa gjetur:** numri i qytetarëve me mjek familjar pas 2024, regjistri i mjekëve të mërgatës, raporti i testimit të sistemit SMSN, EVP për infermierët, përditësimi i udhëzimit klinik për COVID-19 në 2022.
+- **Kërkime në ueb:** 24 nga 40.
+- **Radha:** MBPZHR (50); shënimet e para janë gati (ligjet në fuqi, projektligjet e shtyra, KE 2024–2026). Pastaj MZHR, ME, ZKM. Mbeten 963 rreshta (përfshirë 2.6.1 e dyfishtë).
+
