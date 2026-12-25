@@ -603,3 +603,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **«Pyete Kosovën»:** foljet «ndërtohet», «u ndërtua», «bëhet» nuk numërohen më si temë kur pyetja ka komunë; «Ku do të ndërtohet deponia e re e Prishtinës?» jepte rrugë. U shtua prova. Edhe «Çka ka bërë komuna e Pejës?» tani i nxjerr aktivitetet e komunës (emri i lakuar i komunës merrej si temë).
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Radha:** MMPHI pjesa e dytë (64), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 292 rreshta.
+
+## 26.12.2026 (79) — Rrugët, hekurudhat, aviacioni dhe siguria rrugore (+64); ligjet e vitit 2026
+- **MMPHI, kodet 3.x dhe 4.x:** 64 aktivitete, gjithsej 1,346: Vonuar 24, Pa të dhëna 18, Realizuar 13, Pjesërisht 7, Pretendim i Qeverisë 1, Me mangësi 1. v241. Karta e ministrisë numëron 190 dhe është e plotë. Asnjë vlerësim ekzistues nuk u ndryshua.
+- **Ligjet e vitit 2026 (Gazeta Zyrtare, lista e ligjeve):** dy tekste ekzistuese janë të vjetruara. MD 2.4.1: ligji 11/L-006 për Byronë e konfiskimit u botua më 16.11.2026 (teksti ynë thotë «pret votimin»). ZKM 4.2.1: ligji 08/L-287 për Këshillin e Sigurisë u botua më 10.12.2026. Presin mesazhin e pronarit. Të panjohur mbeten disa numra 10/L-002 deri 10/L-037; evidenca e Kuvendit nuk hapet (403) dhe nuk u anashkalua.
+- **Gjetje kryesore:** Linja 10 Fushë Kosovë-Mitrovicë rreth 63% në fund të vitit 2025, përfundim i pritur maj 2027 (INFRAKOS); sinjalet dhe faza e tretë ende pa tender; pjesa 8 e autostradës Prishtinë-Gjilan, pjesa 1 e rrugës Prizren-Tetovë dhe pjesa 3 e Prishtinë-Podujevës të papërfunduara në mars 2026 (ZKA); 112 viktima në rrugë në vitin 2025.
+- **Gabim yni i gjetur:** barometri i GLPS dhe EPIK, tabela «Kriteri 2» (f. 17-19), mat nëse plani e përmban obligimin, jo nëse u krye. Zbatimi është vetëm te «Kriteri 3» (f. 20-21). MMPHI 1.1.7, i publikuar më 25.12, e përdor gabimisht f. 19 (statusi «Pa të dhëna» nuk preket). Pret pronarin.
+- **Rishikimi i pavarur:** 11 gabime dhe 9 dyshime, secila e kontrolluar në dokument. Statuse të ndryshuara: 3.4.22 dhe 3.1.10 → Pa të dhëna; 3.4.16 → Pjesërisht; 3.4.9 dhe 4.1.12 → Vonuar.
+- **«Pyete Kosovën»:** «Rruga Deçan-Plavë» dhe «Rruga Prizren-Tetovë» jepnin vetëm rrugët e komunës; tani japin projektin e Qeverisë. U shtuan gjashtë prova.
+- **Dokumente të reja:** 6 u arkivuan dhe u lexuan (Komuniteti i Transportit 2024, 2025, 2026 dhe komiteti i hekurudhave; INFRAKOS 2025; plani ITS). Dy të INFRAKOS-it dështuan (404). Në radhë: ZKA, auditimi i Linjës 10 (mars 2025).
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Radha:** MPB (173), pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 228 rreshta.
