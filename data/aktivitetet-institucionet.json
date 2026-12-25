@@ -1,5 +1,5 @@
 {
- "azhurnuar": "2026-12-24",
+ "azhurnuar": "2026-12-25",
  "shenim": "Njoftime të publikuara nga vetë institucionet; nuk janë vlerësim i realizimit.",
  "aktivitetet": [
   {
@@ -21,12 +21,48 @@
    "data": "2026-12-27"
   },
   {
+   "id": "mint",
+   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "lloji": "ministri",
+   "ministria": "mint",
+   "titulli": "PRICES OF PETROLEUM PRODUCTS FOR THE DATE",
+   "url": "https://minti.rks-gov.net/en/news/prices-of-petroleum-products-for-the-date-25-12-2026/",
+   "data": "2026-12-25"
+  },
+  {
+   "id": "k-junik",
+   "emri": "Komuna e Junik",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Gëzuar Krishtlindjet!…",
+   "url": "https://junik.rks-gov.net/gezuar-krishtlindjet/",
+   "data": "2026-12-25"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ekstrakti i procesverbalit të dëgjimit publik të përgjithshëm, mbajtur më 18.12.2026 dhe Lista e pjesëmarrësve",
+   "url": "https://prishtina.rks-gov.net/ekstrakti-i-procesverbalit-te-degjimit-publik-te-pergjithshem-mbajtur-me-18-12-2026-dhe-lista-e-pjesemarresve/",
+   "data": "2026-12-25"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ndertimi i tribunes lindore 2 korriku – faza e III-te – pune shtese 616-26-10646-521",
+   "url": "https://prishtina.rks-gov.net/ndertimi-i-tribunes-lindore-2-korriku-faza-e-iii-te-pune-shtese-616-26-10646-521/",
+   "data": "2026-12-25"
+  },
+  {
    "id": "qeveria",
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Premijer Kurti učestvovao je na završnoj ceremoniji obeležavanja 80. godišnjice Narodnog pozorišta Kosova  Priština, 24. decembar 2026. Premijer Republike Kosovo, Albin Kurti, sinoć je prisustvovao za",
-   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-mori-pjese-ne-ceremonine-permbyllese-te-shenimit-te-80-vjetorit-te-teatrit-kombetar-te-kosoves/",
+   "titulli": "Prime Minister Kurti Attends Closing Ceremony Marking the 80th Anniversary of the National Theatre of Kosovo  Pristina, 24 December, 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, att",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-mori-pjese-ne-ceremonine-permbyllese-te-shenimit-te-80-vjetorit-te-teatrit-kombetar-te-kosoves/",
    "data": "2026-12-24"
   },
   {
@@ -99,6 +135,213 @@
    "ministria": null,
    "titulli": "Komisioni për Riatdhesim dhe Riintegrim mbajti takimin e radhës  Sot, më 24 dhjetor 2026, u mbajt takimi i Komisionit për Riatdhesim dhe Riintegrim, në të cilin u shqyrtua materiali...",
    "url": "https://suhareke.rks-gov.net/news/komisioni-per-riatdhesim-dhe-riintegrim-mbajti-takimin-e-radhes/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "183 New Soldiers Sworn In  Ferizaj, 24 December 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, attended the swearing-in ceremony of 183...",
+   "url": "https://kryeministri.rks-gov.net/en/news/betohen-183-ushtare-te-rinj/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "mapl",
+   "emri": "MAPL",
+   "lloji": "ministri",
+   "ministria": "mapl",
+   "titulli": "Minister Krasniqi met with the Minister for Inter-Community Relations of North Macedonia, Mr. Agon Ferati  The Minister of Local Government Administration (MLGA), Elbert Krasniqi, held a meeting with ",
+   "url": "https://mapl.rks-gov.net/en/news/minister-krasniqi-met-with-the-minister-for-inter-community-relations-of-north-macedonia-mr-agon-ferati/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "mashti",
+   "emri": "MASHTI",
+   "lloji": "ministri",
+   "ministria": "mashti",
+   "titulli": "Miratohet Ligji për Arsim dhe Aftësim Profesional",
+   "url": "https://mash.rks-gov.net/news/miratohet-ligji-per-arsim-dhe-aftesim-profesional/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "mashti",
+   "emri": "MASHTI",
+   "lloji": "ministri",
+   "ministria": "mashti",
+   "titulli": "Hapet thirrja për aplikim në Programin e Bursave “Stipendium Hungaricum” për vitin akademik 2027/2028",
+   "url": "https://mash.rks-gov.net/news/hapet-thirrja-per-aplikim-ne-programin-e-bursave-stipendium-hungaricum-per-vitin-akademik-2027-2028/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "mm",
+   "emri": "Ministria e Mbrojtjes",
+   "lloji": "ministri",
+   "ministria": "mm",
+   "titulli": "Betohen 183 rekrutë të rinj të FSK-së  Me një ceremoni ushtarake, në sallën e sporteve “Bill Clinton” në Ferizaj, sot janë betuar 183 rekrutë të rinj, të...",
+   "url": "https://mod.rks-gov.net/en/news/betohen-183-rekrute-te-rinj-te-fsk-se/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-decan",
+   "emri": "Komuna e Deçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt Mbledhja e fundi e Kuvendit Komunal ne Deçani për vitin 2026  Është mbajtur mbledhja e dhjetë dhe e fundit e rregullt për këtë vit e Kuvendit të Komunës së Deçanit, e...",
+   "url": "https://decan.rks-gov.net/news/u-mbajt-mbledhja-e-fundit-e-kuvendit-te-komunes-se-decanit-per-vitin-2026/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Kuvendi i Komunës së Drenasit mban mbledhjen e fundit të rregullt për vitin 2026  Kuvendi i Komunës së Drenasit ka mbajtur sot mbledhjen e fundit të rregullt për vitin 2026, të kryesuar nga kryesuesi.",
+   "url": "https://gllogoc.rks-gov.net/news/kuvendi-i-komunes-se-drenasit-mban-mbledhjen-e-fundit-te-rregullt-per-vitin-2026/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-drenas",
+   "emri": "Komuna e Drenas",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Ibrahim Cervadiku shpallet “Sportisti i Vitit 2026” në Drenas, nderohen sportistët, trajnerët, artistët dhe kontribuuesit  Në një atmosferë festive, me pjesëmarrjen e sportistëve, trajnerëve, artistëv",
+   "url": "https://gllogoc.rks-gov.net/news/ibrahim-cervadiku-shpallet-sportisti-i-vitit-2026-ne-drenas-nderohen-sportistet-trajneret-artistet-dhe-kontribuuesit/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-gracanice",
+   "emri": "Komuna e Graçanicë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Опрема и реквизити за различите спортске клубове",
+   "url": "https://gracanica.rks-gov.net/sq/news/oprema-i-rekviziti-za-razlicite-sportske-klubove/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-junik",
+   "emri": "Komuna e Junik",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Golden hour at Gjeravica…",
+   "url": "https://junik.rks-gov.net/golden-hour-at-gjeravica-6/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-mamushe",
+   "emri": "Komuna e Mamushë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "DEBAT PUBLIK për Raportin e Vlerësimit të Ndikimit në Mjedis për Pëlqim Mjedisor, për Bazën e Prodhimit të Betonit në Mamushë.  Për Raportin e Vlerësimit të Ndikimit në Mjedis për Pëlqim Mjedisor “Baz",
+   "url": "https://mamushe.rks-gov.net/news/debat-publik-per-raportin-e-vleresimit-te-ndikimit-ne-mjedis-per-pelqim-mjedisor-per-bazen-e-prodhimit-te-betonit-ne-mamushe/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "KUVENDI I KOMUNËS SË PEJËS MBAJTI MBLEDHJEN E X-TË TË RREGULLT PËR VITIN 2026  Në sallën e Kuvendit të Komunës së Pejës u mbajtmbledhja e dhjetë e rregullt për vitin 2026. Mbledhjen e udhëhoqi...",
+   "url": "https://peja.rks-gov.net/news/kuvendi-i-komunes-se-pejes-mbajti-mbledhjen-e-x-te-te-rregullt-per-vitin-2026/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-peje",
+   "emri": "Komuna e Pejë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "NJOFTIM  Lista e fermerëve përfitues të projektit “Mbështetja e fermerëve për kultivimin e mjedrës në Komunën e Pejës”.",
+   "url": "https://peja.rks-gov.net/news/njoftim-209/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Odluka za prenos finansijskih sredstava u opšti fond Republike Kosova",
+   "url": "https://prishtina.rks-gov.net/sr/odluka-za-prenos-finansijskih-sredstava-u-opsti-fond-republike-kosova/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Vendimi për subvencionimin e NPL Sport Marketing",
+   "url": "https://prishtina.rks-gov.net/vendimi-per-subvencionimin-e-npl-sport-marketing/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Odluka se dodela finansijskih sredstava za LJP „Sport Marketing“ A.D",
+   "url": "https://prishtina.rks-gov.net/sr/odluka-se-dodela-finansijskih-sredstava-za-ljp-sport-marketing-a-d/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Korrigjim i Njoftimit të datës 16.12.2026 për rezultatet përfundimtare – Kimi – TIK – IEAA 24.12.2026",
+   "url": "https://prishtina.rks-gov.net/korrigjim-i-njoftimit-te-dates-16-12-2026-per-rezultatet-perfundimtare-kimi-tik-ieaa-24-12-2026/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Thirrja për mbledhjen e nëntë të Kuvendit të Komunës së Prishtinës pas miratimit në kuvend",
+   "url": "https://prishtina.rks-gov.net/thirrja-per-mbledhjen-e-nente-te-kuvendit-te-komunes-se-prishtines-pas-miratimit-ne-kuvend-5/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Mirëmbajtja dhe Renovimi i Lodrave në Kryeqytet – RITENDER- II 24.12.2026",
+   "url": "https://prishtina.rks-gov.net/mirembajtja-dhe-renovimi-i-lodrave-ne-kryeqytet-ritender-ii-24-12-2026/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-prizren",
+   "emri": "Komuna e Prizren",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Nisin punimet për asfaltimin e rrugëve në Dardania II-1,500 metra infrastrukturë e re  Në lagjen Dardania II në Prizren filloi sot asfaltimi i disa rrugëve, në gjatësi prej rreth 1,500 metrash, projek",
+   "url": "https://prizren.rks-gov.net/news/nisin-punimet-per-asfaltimin-e-rrugeve-ne-dardania-ii-1500-metra-infrastrukture-e-re/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e Komisionit për Hartimin e Projektit për Planin Zhvillimor Komunal për periudhën 2026–2034  Në Komunën e Skenderajt u mbajt mbledhja e Komisionit për Hartimin e Projektit për Planin ",
+   "url": "https://skenderaj.rks-gov.net/news/u-mbajt-mbledhja-e-komisionit-per-hartimin-e-projektit-per-planin-zhvillimor-komunal-per-periudhen-2026-2034/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-skenderaj",
+   "emri": "Komuna e Skënderaj",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt mbledhja e gjashtë dhe e fundit e Këshillit Komunal për Siguri në Bashkësi (KKSB), për vitin 2026  Sot u mbajt mbledhja e gjashtë dhe e fundit e Këshillit Komunal për Siguri në Bashkësi (KKSB)",
+   "url": "https://skenderaj.rks-gov.net/news/u-mbajt-mbledhja-e-gjashte-dhe-e-fundit-e-keshillit-komunal-per-siguri-ne-bashkesi-kksb-per-vitin-2026/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "k-zvecan",
+   "emri": "Komuna e Zveçan",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "U mbajt sesioni i 11-të i rregullt i Kuvendit Komunal të Zveçanit  Në mbledhjen e sotme të Kuvendit Komunal të Zveçanit, u shqyrtuan pikat e rendit të ditës që kishin të bënin...",
+   "url": "https://zvecan.rks-gov.net/news/u-mbajt-sesioni-i-11-te-i-rregullt-i-kuvendit-komunal-te-zvecanit/",
    "data": "2026-12-24"
   },
   {
@@ -196,8 +439,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Premijer Kurti učestvovao je na ceremoniji dodele grantova za 66 preduzeća korisnika  Priština, 23. decembar 2026. Premijer Republike Kosovo, Albin Kurti, učestvovao je na ceremoniji dodele grantova z",
-   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-mori-pjese-ne-ceremonine-e-ndarjes-se-granteve-per-66-bizneset-perfituese/",
+   "titulli": "Prime Minister Kurti Attends Grant Award Ceremony for 66 Beneficiary Businesses  Prishtina, 23 December 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, attended the grant award ceremon",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-mori-pjese-ne-ceremonine-e-ndarjes-se-granteve-per-66-bizneset-perfituese/",
    "data": "2026-12-23"
   },
   {
@@ -205,8 +448,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Vladina komisija za nestala lica predstavila godišnji izveštaj o radu  Priština, 23. decembar 2026. godine Premijer Republike Kosovo, Albin Kurti, prisustvovao je predstavljanju godišnjeg izveštaja o ",
-   "url": "https://kryeministri.rks-gov.net/sr/news/komisioni-qeveritar-per-persona-te-zhdukur-prezantoi-raportin-vjetor-te-punes/",
+   "titulli": "Government Commission on Missing Persons Presents Annual Work Report  Prishtina, 23 December 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, attended the presentation of the annual...",
+   "url": "https://kryeministri.rks-gov.net/en/news/komisioni-qeveritar-per-persona-te-zhdukur-prezantoi-raportin-vjetor-te-punes/",
    "data": "2026-12-23"
   },
   {
@@ -214,8 +457,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Premijer Republike Kosovo, Albin Kurti, posetio je danas postrojenje za preradu vodu u Zubinom Potoku i sedište javnog preduzeća RKV „Mitrovica”  Mitrovica, 23. decembar 2026. Premijer Republike Koso",
-   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-vizitoi-fabriken-e-ujit-ne-zubin-potok-dhe-seline-e-ndermarrjes-publike-kru-mitrovica/",
+   "titulli": "Prime Minister Kurti Visits the Water Treatment Plant in Zubin Potok and the Headquarters of the Publicly Owned Regional Water Supply Company “Mitrovica”  Mitrovica, 23 December 2026 Today, the Prime ",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-vizitoi-fabriken-e-ujit-ne-zubin-potok-dhe-seline-e-ndermarrjes-publike-kru-mitrovica/",
    "data": "2026-12-23"
   },
   {
@@ -390,6 +633,33 @@
    "data": "2026-12-23"
   },
   {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Materialet Përcjellëse të Mbledhjes së jashtëzakonshme të Kuvendit të Kryeqytetit",
+   "url": "https://prishtina.rks-gov.net/materialet-percjellese-te-mbledhjes-se-jashtezakonshme-te-kuvendit-te-kryeqytetit-16/",
+   "data": "2026-12-23"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Thirrja për mbledhjen e jashtëzakonshme të Kuvendit të Komunës së Prishtinës",
+   "url": "https://prishtina.rks-gov.net/thirrja-per-mbledhjen-e-jashtezakonshme-te-kuvendit-te-komunes-se-prishtines-55/",
+   "data": "2026-12-23"
+  },
+  {
+   "id": "k-prishtine",
+   "emri": "Komuna e Prishtinë",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "FURNIZIMI DHE MIRËMBAJTJA E SISTEMIT TË KAMERAVE NË OBJEKTET E KOMUNËS DHE SHKOLLA-KONTRATË KORNIZË 23.12.2026",
+   "url": "https://prishtina.rks-gov.net/furnizimi-dhe-mirembajtja-e-sistemit-te-kamerave-ne-objektet-e-komunes-dhe-shkolla-kontrate-kornize-23-12-2026/",
+   "data": "2026-12-23"
+  },
+  {
    "id": "mint",
    "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
    "lloji": "ministri",
@@ -529,8 +799,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Premijer Kurti primio italijanskog ministra odbrane, Crosetto-a  Priština, 22. decembar 2026. Premijer Republike Kosovo, Albin Kurti, primio je u utorak popodne ministra odbrane Republike Italije, Gui",
-   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-priti-ne-takim-ministrin-e-mbrojtjes-te-italise-crosetto/",
+   "titulli": "Prime Minister Kurti Receives Italian Minister of Defence Crosetto  Prishtina, 22 December 2026 On Tuesday afternoon, the Prime Minister of the Republic of Kosovo, Albin Kurti, received the Minister..",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-priti-ne-takim-ministrin-e-mbrojtjes-te-italise-crosetto/",
    "data": "2026-12-22"
   },
   {
@@ -538,8 +808,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Svečano otvoren novi objekat Geološke službe Kosova  Priština, 22. decembar 2026. Premijer Republike Kosovo, Albin Kurti, prisustvovao je svečanom otvaranju novog objekta Geološke službe Kosova i spol",
-   "url": "https://kryeministri.rks-gov.net/sr/news/inaugurohet-objekti-i-ri-i-sherbimit-gjeologjik-te-kosoves/",
+   "titulli": "New Building of the Kosovo Geological Service Inaugurated  Prishtina, 22 December 2026The Prime Minister of the Republic of Kosovo, Albin Kurti, attended the inauguration of the new building...",
+   "url": "https://kryeministri.rks-gov.net/en/news/inaugurohet-objekti-i-ri-i-sherbimit-gjeologjik-te-kosoves/",
    "data": "2026-12-22"
   },
   {
@@ -547,8 +817,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Potpisani sporazumi sa AKUO Energy za vetropark  Priština, 22. decembar 2026. Premijer Republike Kosovo, Albin Kurti, učestvovao je na ceremoniji potpisivanja sporazuma između Ministarstva ekonomije i",
-   "url": "https://kryeministri.rks-gov.net/sr/news/nenshkruhen-marreveshjet-me-akuo-energy-per-parkun-e-eres/",
+   "titulli": "Agreements with AKUO Energy for Wind Farm Signed  Prishtina, 22 December 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, attended the signing ceremony of the...",
+   "url": "https://kryeministri.rks-gov.net/en/news/nenshkruhen-marreveshjet-me-akuo-energy-per-parkun-e-eres/",
    "data": "2026-12-22"
   },
   {
@@ -682,8 +952,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Premijer Kurti predstavio dostignuća u prvih 100 dana rada Vlade  Priština, 22. decembar 2026. godine Premijer Republike Kosovo, Aljbin Kurti, na konferenciji za medije predstavio je dostignuća u prvi",
-   "url": "https://kryeministri.rks-gov.net/sr/news/kryeministri-kurti-prezantoi-te-arriturat-ne-100-diteshin-e-pare-te-qeverise/",
+   "titulli": "Prime Minister Kurti presents achievements during the first 100 days of the Government  Prishtina, 22 December 2026 The Prime Minister of the Republic of Kosovo, Albin Kurti, presented the achievement",
+   "url": "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-prezantoi-te-arriturat-ne-100-diteshin-e-pare-te-qeverise/",
    "data": "2026-12-22"
   },
   {
@@ -1123,8 +1393,8 @@
    "emri": "Qeveria / Kryeministria",
    "lloji": "qeveria",
    "ministria": null,
-   "titulli": "Potpisani dopune-izemene na osnovni sporazum sa Međunarodnim komitetom Mediteranskih igara  Priština, 21. decembar 2026. Na današnjem sastanku, Organizacioni komitet Mediteranskih igara (OKMI) usvojio",
-   "url": "https://kryeministri.rks-gov.net/sr/news/nenshkruhen-plotesim-ndryshimet-ne-marreveshjen-baze-me-komitetin-nderkombetar-te-lojerave-mesdhetare/",
+   "titulli": "Amendments to the Basic Agreement with the International Committee of the Mediterranean Games Signed  Prishtina, 21 December 2026 At its meeting held today, the Organising Committee of the Mediterrane",
+   "url": "https://kryeministri.rks-gov.net/en/news/nenshkruhen-plotesim-ndryshimet-ne-marreveshjen-baze-me-komitetin-nderkombetar-te-lojerave-mesdhetare/",
    "data": "2026-12-21"
   },
   {
@@ -1179,6 +1449,15 @@
    "ministria": null,
    "titulli": "Njoftim – DUMA  Komuna e Skenderajt përkatësisht Drejtoria për Urbanizëm dhe Mbrojtje të Ambientit, njofton të gjithë qytetarët që posedojnë objekte të ndërtuara...",
    "url": "https://skenderaj.rks-gov.net/news/njoftim-duma/",
+   "data": "2026-12-21"
+  },
+  {
+   "id": "qeveria",
+   "emri": "Qeveria / Kryeministria",
+   "lloji": "qeveria",
+   "ministria": null,
+   "titulli": "25th Meeting of the Government of the Republic of Kosovo  Pristina, 21 December, 2026 The Government of the Republic of Kosovo held an electronic meeting, during which it: Approved the...",
+   "url": "https://kryeministri.rks-gov.net/en/news/mbledhja-e-25-te-e-qeverise-se-republikes-se-kosoves-2/",
    "data": "2026-12-21"
   },
   {
@@ -7768,258 +8047,6 @@
    "titulli": "Одржана девета редовна седница Комитета за заједнице",
    "url": "https://ranillug.rks-gov.net/sr/news/%d0%be%d0%b4%d1%80%d0%b6%d0%b0%d0%bd%d0%b0-%d0%b4%d0%b5%d0%b2%d0%b5%d1%82%d0%b0-%d1%80%d0%b5%d0%b4%d0%be%d0%b2%d0%bd%d0%b0-%d1%81%d0%b5%d0%b4%d0%bd%d0%b8%d1%86%d0%b0-%d0%ba%d0%be%d0%bc%d0%b8%d1%82-15/",
    "data": "2026-11-25"
-  },
-  {
-   "id": "me",
-   "emri": "Ministria e Ekonomisë",
-   "lloji": "ministri",
-   "ministria": "me",
-   "titulli": "Çdo veprim çon peshë!",
-   "url": "https://me.rks-gov.net/blog/cdo-veprim-con-peshe-2/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "mapl",
-   "emri": "MAPL",
-   "lloji": "ministri",
-   "ministria": "mapl",
-   "titulli": "6.6 MILLION EUROS FOR THE DEVELOPMENT OF KOSOVO–MONTENEGRO CROSS-BORDER AREAS  A grant award ceremony was held in Podgorica as part of the first call for proposals under the Montenegro–Kosovo Cross-Bo",
-   "url": "https://mapl.rks-gov.net/en/news/6-6-million-euros-for-the-development-of-kosovo-montenegro-cross-border-areas/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "mapl",
-   "emri": "MAPL",
-   "lloji": "ministri",
-   "ministria": "mapl",
-   "titulli": "700 THOUSAND EUROS INVESTMENT FOR MITROVICA  MLGA Minister Elbert Krasniqi, together with Prime Minister Albin Kurti and the Mayor of Mitrovica, Faton Peci, marked the beginning...",
-   "url": "https://mapl.rks-gov.net/en/news/700-thousand-euros-investment-for-mitrovica/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "mint",
-   "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
-   "lloji": "ministri",
-   "ministria": "mint",
-   "titulli": "Minister Kusari-Lila discussed with the diaspora in Frankfurt the orientation of investments toward production  The Minister of Industry, Entrepreneurship, Trade and Innovation, Mimoza Kusari-Lila, me",
-   "url": "https://minti.rks-gov.net/en/news/minister-kusari-lila-discussed-with-the-diaspora-in-frankfurt-the-orientation-of-investments-toward-production/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "mm",
-   "emri": "Ministria e Mbrojtjes",
-   "lloji": "ministri",
-   "ministria": "mm",
-   "titulli": "Minister Maqedonci Delivers Lecture at Universum College  Ahead of the commemoration of November 28th, the Minister of Defense, Ejup Maqedonci, delivered a lecture today at Universum International...",
-   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-ligjeron-ne-kolegjin-universum/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "mm",
-   "emri": "Ministria e Mbrojtjes",
-   "lloji": "ministri",
-   "ministria": "mm",
-   "titulli": "Minister Maqedonci Hosted the President of the Republic of Kosovo, Justina Shiroka-Pula, for a Meeting  The Minister of Defense, Ejup Maqedonci, welcomed the President of the Republic of Kosovo, Justi",
-   "url": "https://mod.rks-gov.net/en/news/minister-maqedonci-hosted-the-president-of-the-republic-of-kosovo-justina-shiroka-pula-for-a-meeting/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "mm",
-   "emri": "Ministria e Mbrojtjes",
-   "lloji": "ministri",
-   "ministria": "mm",
-   "titulli": "Minister Maqedonci Participated in the Discussion on Strengthening Civil Defense Resilience in Kosovo  The Minister of Defense, Ejup Maqedonci, at the invitation of the Prishtina Institute for Politic",
-   "url": "https://mod.rks-gov.net/en/news/ministri-maqedonci-mori-pjese-ne-diskutimin-per-forcimin-e-rezilences-se-mbrojtjes-civile-ne-kosove/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-decan",
-   "emri": "Komuna e Deçan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Në Qendrën Rinore, u mbajt promovimi i librit me titull “Të kujtohen për të mos u harruar” të autorit Prof. Izet Musaj  Një vepër me vlerë të veçantë historike e arsimore, që sjell në kujtesë gjenerat",
-   "url": "https://decan.rks-gov.net/news/ne-qendren-rinore-u-mbajt-promovimi-i-librit-me-titull-te-kujtohen-per-te-mos-u-harruar-te-autorit-prof-izet-musaj/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-decan",
-   "emri": "Komuna e Deçan",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Deçani sot ishte nikoqir i një aktiviteti të veçantë kulturor ku traditat arti dhe kultura japoneze u prezantuan përmes një programi të pasur dhe interaktiv  Në këtë aktivitet mori pjesë edhe kryetari",
-   "url": "https://decan.rks-gov.net/news/decani-sot-ishte-nikoqir-i-nje-aktiviteti-te-vecante-kulturor-ku-traditat-arti-dhe-kultura-japoneze-u-prezantuan-permes-nje-programi-te-pasur-dhe-interaktiv/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-ferizaj",
-   "emri": "Komuna e Ferizaj",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Kryetari Aliu pret në takim shkrimtarin ferizajas Biser Mehmeti, autorin e veprës “Drita e zezë”  Pata kënaqësinë të pres në takim shkrimtarin ferizajas Biser Mehmeti, autorin e veprës “Drita e zezë”,",
-   "url": "https://ferizaj.rks-gov.net/news/kryetari-aliu-pret-ne-takim-shkrimtarin-ferizajas-biser-mehmeti-autorin-e-vepres-drita-e-zeze/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-ferizaj",
-   "emri": "Komuna e Ferizaj",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Kryetari Aliu priti themeluesin e kompanisë “Hyperion Marketing”, Argjend Salihun  Kryetari i Komunës së Ferizajt, Agim Aliu, ka pritur në zyrën e tij Argjend Salihun, themeluesin e kompanisë “Hyperio",
-   "url": "https://ferizaj.rks-gov.net/news/kryetari-aliu-priti-themeluesin-e-kompanise-hyperion-marketing-argjend-salihun/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-fushekosove",
-   "emri": "Komuna e Fushë Kosovë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Po vazhdojnë punimet në Rrugën “ Hajrullah Zymi ”  Në këtë segment rrugor po punohet në shtrimin e shtresës së parë të asfaltit. Projekti parasheh zgjerimin e rrugës në...",
-   "url": "https://fushekosove.rks-gov.net/news/po-vazhdojne-punimet-ne-rrugen-hajrullah-zymi/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-fushekosove",
-   "emri": "Komuna e Fushë Kosovë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Nis realizimi i projektit për rregullimin e rrugës së Uglarit  Sot ka nisur realizimi i projektit për rregullimin e rrugës së Uglarit, një investim i rëndësishëm infrastrukturor.Projekti, me vlerë të.",
-   "url": "https://fushekosove.rks-gov.net/news/nis-realizimi-i-projektit-per-rregullimin-e-rruges-se-uglarit/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-istog",
-   "emri": "Komuna e Istog",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "U mbajt mbledhja e katërt e Ekipit për të Drejtat e Fëmijës  Është mbajtur mbledhja e katërt e Ekipit Komunal për të Drejtat e Fëmijës në Komunën e Istogut, ku ndër çështjet...",
-   "url": "https://istog.rks-gov.net/news/u-mbajt-mbledhja-e-katert-e-ekipit-per-te-drejtat-e-femijes/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-istog",
-   "emri": "Komuna e Istog",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "U mbajt mbledhja e Komitetit për Komunitete  Është mbajtur mbledhja e Komitetit për Komunitete të cilën e kryesoj kryesuesja e këtij komiteti Blerina Hajrizaj, ku pikë e...",
-   "url": "https://istog.rks-gov.net/news/u-mbajt-mbledhja-e-komitetit-per-komunitete-23/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-kamenice",
-   "emri": "Komuna e Kamenicë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Dardanapress mbajti fushatën vetëdijesuese për edukimin dhe fuqizimin e grave dhe të rinjve  Organizata Joqeveritare Dardanapress, në kuadër të projektit “Barazia Fillon me Edukimin – Fuqizimi i Grave",
-   "url": "https://kamenice.rks-gov.net/news/dardanapress-mbajti-fushaten-vetedijesuese-per-edukimin-dhe-fuqizimin-e-grave-dhe-te-rinjve/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-kamenice",
-   "emri": "Komuna e Kamenicë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "“Kur flet arti, nderohet kombi dhe atdheu” – 34 artistë bëhen bashkë në Kamenicë  Dje, në Shtëpinë e Kulturës në Kamenicë, u hap ekspozita kolektive mbarëkombëtare “Pëllumbat e Paqes”, e cila është or",
-   "url": "https://kamenice.rks-gov.net/news/kur-flet-arti-nderohet-kombi-dhe-atdheu-34-artiste-behen-bashke-ne-kamenice/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-kamenice",
-   "emri": "Komuna e Kamenicë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Kamenica Folkfest” hapi javën e aktiviteteve të Agjendës së 28 Nëntorit në Kamenicë  Me festivalin mbarëkombëtar të folklorit, këngëve dhe valleve “Kamenica Folkfest” nisi java e aktiviteteve të Agjen",
-   "url": "https://kamenice.rks-gov.net/news/kamenica-folkfest-hapi-javen-e-aktiviteteve-te-agjendes-se-28-nentorit-ne-kamenice/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-malisheve",
-   "emri": "Komuna e Malishevë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Njoftim për aktivitetet me rastin e festave të 28 Nëntorit  Me rastin e shënimit të Festave të 28 Nëntorit, nën përkujdesjen e Kryetarit të Komunës , Ekrem Kastrati, Komuna e...",
-   "url": "https://malisheve.rks-gov.net/news/njoftim-per-aktivitetet-me-rastine-festave-te-28-nentorit/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-prizren",
-   "emri": "Komuna e Prizren",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Bashkëpunimi ndërkomunal, mundësi për shërbime më efikase dhe qeverisje më të mirë lokale  Kryetari Shaqir Totaj mori pjesë sot në prezantimin e raportit tematik të OSBE-së “Bashkëpunimi ndërkomunal n",
-   "url": "https://prizren.rks-gov.net/news/ashkepunimi-nderkomunal-mundesi-per-sherbime-me-efikase-dhe-qeverisje-me-te-mire-lokale/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-prizren",
-   "emri": "Komuna e Prizren",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Njoftim për organizimin e konultimeve publike për Projekt-Planin e Punës për Ekipin Komunale për të Drejtat e Fëmijës 2027-2029; Projekt-Statutin e Qendrës për Punë Sociale në Komunën e Prizrenit; Pro",
-   "url": "https://prizren.rks-gov.net/news/njoftim-per-organizimin-e-konultimeve-publike-per-projekt-planin-e-punes-per-ekipin-komunale-per-te-drejtat-e-femijes-2027-2029-projekt-statutin-e-qendres-per-pune-sociale-ne-komunen-e-prizreni/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-prizren",
-   "emri": "Komuna e Prizren",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Bashkëpunimi ndërmjet Komunës, ITP-së dhe Makerspace sjell rezultate konkrete për bizneset  Kryetari Shaqir Totaj mori pjesë sot në prezantimin e rezultateve të bashkëpunimit ndërmjet Komunës së Prizr",
-   "url": "https://prizren.rks-gov.net/news/shaqir-totaj-prezanton-rezultatet-e-bashkepunimit-per-digjitalizimin-e-bizneseve-ne-prizren/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-prizren",
-   "emri": "Komuna e Prizren",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Komuna e Prizrenit organizon aktivitete të veçanta për Festat e Nëntorit  Të nderuar qytetarë, Festat e Nëntorit janë pjesë e krenarisë, historisë dhe identitetit tonë kombëtar. Me këtë rast, Komuna e",
-   "url": "https://prizren.rks-gov.net/news/komuna-e-prizrenit-organizon-aktivitete-te-vecanta-per-festat-e-nentorit/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-rahovec",
-   "emri": "Komuna e Rahovec",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "AKTIVITETET E KOMUNËS SË RAHOVECIT PËR 16 DITËT E AKTIVIZMIT",
-   "url": "https://rahovec.rks-gov.net/news/aktivitetet-e-komunes-se-rahovecit-per-16-ditet-e-aktivizmit/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-skenderaj",
-   "emri": "Komuna e Skënderaj",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Agjenda e aktiviteteve zyrtare të organizuara nga Komuna e Skenderajt për shënimin e 28 Nëntorit  Komuna e Skenderajt, me rastin e shënimit të festave të 28 Nëntorit, organizon një sërë aktivitetesh k",
-   "url": "https://skenderaj.rks-gov.net/news/agjenda-e-aktiviteteve-zyrtare-te-organizuara-nga-komuna-e-skenderajt-per-shenimin-e-28-nentorit/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-suhareke",
-   "emri": "Komuna e Suharekë",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Takim për ide dhe propozime  Grupi i Grave Asambleiste organizon takim me gratë e fshatit Maqitevë, me qëllim të dëgjimit të ideve, propozimeve dhe nevojave...",
-   "url": "https://suhareke.rks-gov.net/news/takim-per-ide-dhe-propozime/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-vushtrri",
-   "emri": "Komuna e Vushtrri",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "Vushtrria, shembull i mirë i bashkëpunimit ndërkombëtar në arsimin profesional!  Sot, në Shkollën e Mesme Teknike “Lutfi Musiqi”, në bashkëpunim me Asociacionin për Promovimin e Punësimit (APPK), u mb",
-   "url": "https://vushtrri.rks-gov.net/news/vushtrria-shembull-i-mire-i-bashkepunimit-nderkombetar-ne-arsimin-profesional/",
-   "data": "2026-11-24"
-  },
-  {
-   "id": "k-vushtrri",
-   "emri": "Komuna e Vushtrri",
-   "lloji": "komune",
-   "ministria": null,
-   "titulli": "NJOFTIM PËR KONSULTIM PUBLIK  Komuna e Vushtrrisë ka vënë në konsultim publik Draft-Rregulloren për Taksa, Tarifa, Ngarkesa dhe Gjoba Komunale, e cila do të...",
-   "url": "https://vushtrri.rks-gov.net/news/njoftim-per-konsultim-publik-12/",
-   "data": "2026-11-24"
   }
  ]
 }
