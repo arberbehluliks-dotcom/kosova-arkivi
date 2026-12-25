@@ -22,7 +22,7 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "18a7689fa33d47996d9d4a8b910b7410e0430a6a53765de62b497eed95708ff2",
   "wayback": "",
-  "wayback_gabim": 520
+  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
  },
  "akreditimi.rks-gov.net/Annual_Work_Report_-of_-KSHC_AKA-2025-c53c4979.pdf": {
   "burimi": "https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf",
@@ -558,6 +558,12 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "92bec1280b1c66d78d9cc1ff627efa8bfa82cdcf592fa68b518599869de701e0",
   "wayback": "https://web.archive.org/web/20261224132652/https://enlargement.ec.europa.eu/document/download/bcf83e7a-40d0-46f9-b76d-899c3c001936_en"
+ },
+ "enlargement.ec.europa.eu/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en-bfe07c36.pdf": {
+  "burimi": "https://enlargement.ec.europa.eu/document/download/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en?filename=4.0.+ANNEX+IV+-+Reform+Agenda+Kosovo.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "a94f69cecf3dbc0443aecafc0d24eb41b35710e8756bdf094bf85494dde7f1ea",
+  "wayback": ""
  },
  "enlargement.ec.europa.eu/ec34a067-8477-4adc-a123-054b7d62abc4_en-eff2d8d0.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/ec34a067-8477-4adc-a123-054b7d62abc4_en?filename=Kosovo+2021+report.PDF",
@@ -1658,6 +1664,18 @@
   "sha256": "2d7fd9e7d64981bba706111cacb1de3fa5795036f9b6cf574e8d9b4ddbf5057b",
   "wayback": "https://web.archive.org/web/20261225081416/https://integrimievropian.rks-gov.net/wp-content/uploads/2023/07/3-PV-ERA-II-miratuar-nga-Kuvendi-ENG.pdf"
  },
+ "integrimievropian.rks-gov.net/3.1.1.3-a5ec6460.pdf": {
+  "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.3.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "72e86d1f3453ff4f7bea0e6d4922da5d1a695c24ef15250722c251199ce382ba",
+  "wayback": ""
+ },
+ "integrimievropian.rks-gov.net/3.1.1.4-2d7e055e.pdf": {
+  "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.4.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "73211c3855bc550d93fc87487bd3dd1e9a3ecf1123d46c5405a3de5e5af36f05",
+  "wayback": ""
+ },
  "integrimievropian.rks-gov.net/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-3f65bd78.docx": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-of-Flood-Protection-Infrastructure-in-Kosovos-Four-River-Basins-SQ-1.docx",
   "pret_hapesire": "2026-12-25",
@@ -2421,6 +2439,12 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "094c3eddd0d13df4237ca43072a02d2adc99934b765b977771a6287dc58a1364",
   "wayback": "https://web.archive.org/web/20261225181634/https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/PROGRAMI-I-PROJEKTLIGJEVE-PER-VITET-2026-2028.pdf"
+ },
+ "kryeministri.rks-gov.net/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT-5bbdab5c.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/01/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "5cfeb8a2a4e4de44041f92e448db09e43083562268e971a5c621bb7113536691",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-BUJQESI-DHE-ZHVILLIM-RURAL-5d5facbe.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/PROJEKTLIGJI-PER-BUJQESI-DHE-ZHVILLIM-RURAL.pdf",

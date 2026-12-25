@@ -15240,17 +15240,87 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.4.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "integrimievropian.rks-gov.net/3.1.1.4-2d7e055e.pdf",
+   "teksti": "integrimievropian.rks-gov.net/3.1.1.4-2d7e055e.txt",
+   "bajte": 550160,
+   "sha256": "73211c3855bc550d93fc87487bd3dd1e9a3ecf1123d46c5405a3de5e5af36f05",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "titulli": "BE, agjenda e reformave: mekanizmi i ankesave dhe kujdesi për investitorët (dëshmia 3.1.1.4)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/3.1.1.3.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "integrimievropian.rks-gov.net/3.1.1.3-a5ec6460.pdf",
+   "teksti": "integrimievropian.rks-gov.net/3.1.1.3-a5ec6460.txt",
+   "bajte": 1538806,
+   "sha256": "72e86d1f3453ff4f7bea0e6d4922da5d1a695c24ef15250722c251199ce382ba",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "titulli": "BE, agjenda e reformave: agjencitë për investime dhe ndërmarrje (dëshmia 3.1.1.3)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://enlargement.ec.europa.eu/document/download/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en?filename=4.0.+ANNEX+IV+-+Reform+Agenda+Kosovo.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "enlargement.ec.europa.eu/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en-bfe07c36.pdf",
+   "teksti": "enlargement.ec.europa.eu/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en-bfe07c36.txt",
+   "bajte": 1337192,
+   "sha256": "a94f69cecf3dbc0443aecafc0d24eb41b35710e8756bdf094bf85494dde7f1ea",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "titulli": "BE, agjenda e reformave e Kosovës (aneksi IV)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://mint.rks-gov.net/desk/inc/media/E7700B46-9C5A-4E5D-A22F-B4BA45B8D10A.pdf": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-25",
+   "grupi": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "titulli": "MINT, vlerësimi i shërbimeve logjistike në Kosovë"
+  },
+  "https://www.state.gov/wp-content/uploads/2026/03/638719_12025-Kosovo-Investment-Climate-Statement.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 405",
+   "provuar": "2026-12-25",
+   "grupi": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "titulli": "Departamenti i Shtetit i SHBA-së, klima e investimeve në Kosovë 2025"
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2024/01/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT-5bbdab5c.pdf",
+   "teksti": "kryeministri.rks-gov.net/PROJEKLIGJI-PER-MBROJTJEN-E-KONSUMATORIT-5bbdab5c.txt",
+   "bajte": 2256176,
+   "sha256": "5cfeb8a2a4e4de44041f92e448db09e43083562268e971a5c621bb7113536691",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "titulli": "Qeveria, projektligji për mbrojtjen e konsumatorit (27.12.2023)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-25",
  "permbledhje": {
-  "ruajtur": 1047,
-  "dështuar": 63,
+  "ruajtur": 1051,
+  "dështuar": 64,
   "tepër i madh": 0,
-  "jo-dokument": 15,
+  "jo-dokument": 16,
   "pret hapësirë": 0,
-  "bajte": 2214539027,
+  "bajte": 2220221361,
   "kufiri": 3000000000,
-  "total_urla": 1099
+  "total_urla": 1105
  }
 }
