@@ -15520,17 +15520,31 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mmphi.rks-gov.net/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e-8aef3fb4.pdf",
+   "teksti": "mmphi.rks-gov.net/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e-8aef3fb4.txt",
+   "bajte": 124411,
+   "sha256": "f1e552ccfde62118aa582ec60d88990d2002d2d050a8d775cf29707f3d677d09",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "Gazeta Zyrtare nr. 9, 13 maj 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-25",
  "permbledhje": {
-  "ruajtur": 1065,
+  "ruajtur": 1066,
   "dështuar": 66,
   "tepër i madh": 0,
   "jo-dokument": 16,
   "pret hapësirë": 0,
-  "bajte": 2254128637,
+  "bajte": 2254253048,
   "kufiri": 3000000000,
-  "total_urla": 1121
+  "total_urla": 1126
  }
 }

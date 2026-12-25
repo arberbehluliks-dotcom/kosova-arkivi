@@ -539,7 +539,7 @@
   "burimi": "https://ecmandryshe.org/repository/docs/raport_monitorimi_administrata_qendrore_2024_final.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "a8c0b298cfd97f8d190948817f37998277a7b9ce6a4dc2d6ed8c78d78a4ce106",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260720214452/https://www.ecmandryshe.org/repository/docs/raport_monitorimi_administrata_qendrore_2024_final.pdf"
  },
  "ecmikosova.org/1.-TMPC_ALB-9f94e688.pdf": {
   "burimi": "https://ecmikosova.org/wp-content/uploads/2023/11/1.-TMPC_ALB.pdf",
@@ -569,8 +569,7 @@
   "burimi": "https://enlargement.ec.europa.eu/document/download/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en?filename=4.0.+ANNEX+IV+-+Reform+Agenda+Kosovo.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "a94f69cecf3dbc0443aecafc0d24eb41b35710e8756bdf094bf85494dde7f1ea",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": "https://web.archive.org/web/20261225212856/https://enlargement.ec.europa.eu/document/download/e9e3a7e1-93f8-40d2-9c72-30a6ff910272_en?filename=4.0.+ANNEX+IV+-+Reform+Agenda+Kosovo.pdf"
  },
  "enlargement.ec.europa.eu/ec34a067-8477-4adc-a123-054b7d62abc4_en-eff2d8d0.pdf": {
   "burimi": "https://enlargement.ec.europa.eu/document/download/ec34a067-8477-4adc-a123-054b7d62abc4_en?filename=Kosovo+2021+report.PDF",
@@ -1687,7 +1686,7 @@
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1.docx",
   "pret_hapesire": "2026-12-25",
   "sha256": "f655cb59e3d864b5979b3611495c4f9736915af292f7c1c34ee1de88c5b85e2b",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225212927/https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1.docx"
  },
  "integrimievropian.rks-gov.net/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-3f65bd78.docx": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-5_ENV_Enhancing-Climate-Resilience-Rehabilitation-and-Construction-of-Flood-Protection-Infrastructure-in-Kosovos-Four-River-Basins-SQ-1.docx",
@@ -2355,13 +2354,13 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/07/Koncept-Dokument-o-Oblasti-Zastite-Prirode.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "9aa7e6da94255e1380087e2c6040be310bbf50e14131213dbc4e53e40251b121",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225212949/https://kryeministri.rks-gov.net/wp-content/uploads/2023/07/Koncept-Dokument-o-Oblasti-Zastite-Prirode.pdf"
  },
  "kryeministri.rks-gov.net/Koncept-Dokument-za-Oblast-Zastite-Zivotne-Sredine-bd222720.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/10/Koncept-Dokument-za-Oblast-Zastite-Zivotne-Sredine.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "8b817c3836f17de73e8b327c888a1fcf1d1763891964c41d58a1c5b507a0101f",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225213021/https://kryeministri.rks-gov.net/wp-content/uploads/2023/10/Koncept-Dokument-za-Oblast-Zastite-Zivotne-Sredine.pdf"
  },
  "kryeministri.rks-gov.net/Koncept-Dokumenti-per-Akademine-e-Drejtesise-49503289.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/05/Koncept-Dokumenti-per-Akademine-e-Drejtesise.pdf",
@@ -2481,7 +2480,7 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/04/PROJEKTLIGJI-PER-INSPEKTORATIN-E-QMUNNMRRSB.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "3d4188087e8efdfc65d561f050a595a117a9d243839cc6e2c019d24f6e799094",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225213052/https://kryeministri.rks-gov.net/wp-content/uploads/2026/04/PROJEKTLIGJI-PER-INSPEKTORATIN-E-QMUNNMRRSB.pdf"
  },
  "kryeministri.rks-gov.net/PROJEKTLIGJI-PER-PYJET-0608fdb8.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/PROJEKTLIGJI-PER-PYJET.pdf",
@@ -4013,6 +4012,12 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "88abbda76c45cac2791fbcf35174669f1b71a1a7d16d4bc54130400d9cf22b5c",
   "wayback": "https://web.archive.org/web/20240802023001/https://mmphi.rks-gov.net/MMPHIFolder/DocumentsFiles/2024_8aaaa230-750b-444e-9e9d-8434da2a3893.pdf"
+ },
+ "mmphi.rks-gov.net/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e-8aef3fb4.pdf": {
+  "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "f1e552ccfde62118aa582ec60d88990d2002d2d050a8d775cf29707f3d677d09",
+  "wayback": ""
  },
  "mmphi.rks-gov.net/2026_aa59c42e-652d-4741-b0f9-7fd2a43d752d-e76de945.pdf": {
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_aa59c42e-652d-4741-b0f9-7fd2a43d752d.pdf",
