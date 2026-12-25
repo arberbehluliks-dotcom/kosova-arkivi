@@ -1,0 +1,1766 @@
+                    Rapid assessment
+           of primary health care and palliative
+                   services in Kosovo[1]
+
+
+
+
+[1]
+      All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council resolution 1244 (1999).
+                    Rapid assessment
+           of primary health care and palliative
+                   services in Kosovo[1]
+
+
+
+
+[1]
+      All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council resolution 1244 (1999).
+Abstract
+
+This report describes the main findings and recommendations of a rapid assessment of primary health care (PHC)
+and palliative services in Kosovo[1]. As part of its 2023 Development Strategy, Kosovo[1] is seeking to strengthen
+family-based PHC, with a focus on preventing and managing chronic noncommunicable diseases. This assessment
+compares the progress with PHC reform with the findings of WHO’s Primary health care in Kosovo[1]: rapid
+assessment 2019 and provides recommendations on developing PHC integrated health services that can meet
+people’s health needs throughout their lives.
+
+
+
+Keywords
+
+PRIMARY HEALTH CARE
+
+KOSOVO[1]
+
+PALLIATIVE CARE
+
+
+
+Document number: WHO/EURO:2025-12383-52157-80093 (PDF)
+
+                                              © World Health Organization 2025
+
+Some rights reserved. This work is available under the Creative Commons Attribution-NonCommercial-ShareAlike
+3.0 IGO licence (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/igo).
+
+Under the terms of this licence, you may copy, redistribute and adapt the work for non-commercial purposes,
+provided the work is appropriately cited, as indicated below. In any use of this work, there should be no suggestion
+that WHO endorses any specific organization, products or services. The use of the WHO logo is not permitted. If you
+adapt the work, then you must license your work under the same or equivalent Creative Commons licence. If you
+create a translation of this work, you should add the following disclaimer along with the suggested citation: “This
+translation was not created by the World Health Organization (WHO). WHO is not responsible for the content or
+accuracy of this translation. The original English edition shall be the binding and authentic edition: Rapid assessment
+of primary health care and palliative services in Kosovo[1]. Copenhagen: WHO Regional Office for Europe; 2025”.
+
+Any mediation relating to disputes arising under the licence shall be conducted in accordance with the mediation
+rules of the World Intellectual Property Organization (http://www.wipo.int/amc/en/mediation/rules/).
+
+Suggested citation. Rapid assessment of primary health care and palliative services in Kosovo[1]. Copenhagen: WHO
+Regional Office for Europe; 2025. Licence: CC BY-NC-SA 3.0 IGO.
+
+Cataloguing-in-Publication (CIP) data. CIP data are available at http://apps.who.int/iris.
+
+Sales, rights and licensing. To purchase WHO publications, see http://apps.who.int/bookorders. To submit requests
+for commercial use and queries on rights and licensing, see https://www.who.int/about/policies/publishing/
+copyright.
+
+Third-party materials. If you wish to reuse material from this work that is attributed to a third party, such as tables,
+figures or images, it is your responsibility to determine whether permission is needed for that reuse and to obtain
+permission from the copyright holder. The risk of claims resulting from infringement of any third-party-owned
+component in the work rests solely with the user.
+
+General disclaimers. The designations employed and the presentation of the material in this publication do not imply
+the expression of any opinion whatsoever on the part of WHO concerning the legal status of any country, territory,
+city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dotted and dashed lines
+on maps represent approximate border lines for which there may not yet be full agreement.
+
+The mention of specific companies or of certain manufacturers’ products does not imply that they are endorsed
+or recommended by WHO in preference to others of a similar nature that are not mentioned. Errors and omissions
+excepted, the names of proprietary products are distinguished by initial capital letters.
+
+All reasonable precautions have been taken by WHO to verify the information contained in this publication.
+However, the published material is being distributed without warranty of any kind, either expressed or implied. The
+responsibility for the interpretation and use of the material lies with the reader. In no event shall WHO be liable for
+damages arising from its use.
+
+Designed by: Studio FFFOG
+
+
+
+[1]
+    All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+resolution 1244 (1999).
+                                                        Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Contents
+Acknowledgements                                                                                                                iv
+
+Abbreviations	                                                                                                                   v
+
+Introduction	                                                                                                                    1
+
+Objectives of the mission	                                                                                                       2
+
+Approach	                                                                                                                        2
+
+Observations and recommended actions	                                                                                            8
+
+      I. The case for change – the “why”	                                                                                        8
+
+             Observations	                                                                                                       8
+
+             Recommended actions	                                                                                                9
+
+      II. Services for whom	                                                                                                     9
+
+             Observations	                                                                                                       9
+
+             Recommended actions	                                                                                               10
+
+      III. What services are provided?	                                                                                         10
+
+             Observations	                                                                                                      10
+
+             Recommended actions	                                                                                               11
+
+      IV. Who provides the services?	                                                                                           12
+
+             Observations	                                                                                                      12
+
+             Recommended actions	                                                                                               12
+
+      V. How are services provided?	                                                                                            15
+
+             Observations	                                                                                                      15
+
+             Recommended actions	                                                                                               16
+
+      VI. Where and when are services provided?	                                                                                18
+
+             Observations	                                                                                                      18
+
+             Recommended actions	                                                                                               18
+
+Progress on primary care developments	                                                                                          19
+
+Priority actions for PHC and next steps	                                                                                        20
+
+Priority actions for palliative care and next steps                                                                             22
+
+References23
+
+
+
+[1]
+    All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+resolution 1244 (1999).
+
+                                                                                                                                  iii
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Acknowledgements
+Mr. Oleksandr Martynenko (Liaison Officer of the
+WHO Office, Pristina) would like to thank Professor
+Liesbeth Borgermans (Consultant to the WHO
+Regional Office for Europe, Copenhagen, Denmark
+from 2021 to 2024); Dr Melitta Jakab (Head of the
+Office, of the WHO European Centre for Primary
+Health Care, Almaty, Kazakhstan); Mr. Laurentino
+Jose Marti Aguasca (Consultant to the WHO
+European Centre for Primary Health Care, Almaty,
+Kazakhstan, 2023); Dr Zulfiya Pirova (Technical
+Officer of the WHO European Centre for Primary
+Health Care, Almaty, Kazakhstan); Dr Julie Ling
+(Technical Officer, Palliative Care of the WHO
+Regional Office for Europe, Copenhagen, Denmark)
+and Dr Edita Haxhiu (Professional Officer of the
+WHO Office, Pristina).
+
+The WHO Office in Pristina expresses sincere
+gratitude to Kosovo[1] health authorities for
+discussion and input provided during the mission
+and report development as well as to primary
+health care professionals for providing information
+that underpins the report and its findings. It also
+wishes to thank the Accessible Quality Healthcare
+project, which is funded by the Swiss Agency for
+Development and Cooperation.
+
+
+
+
+[1]
+    All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+resolution 1244 (1999).
+
+iv
+                                                        Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Abbreviations
+AQH 		              Accessible Quality Healthcare
+
+CHD		               coronary heart disease
+
+CVD		               cardiovascular disease
+
+EHR		               Electronic Health Record
+
+ICPC-3		            International Classification of 		
+		                  Primary Care
+
+NCD		               noncommunicable disease
+
+OOP		               out-of-pocket
+
+PEN		 WHO Package of Essential 		
+		    Noncommunicable Disease 		
+		interventions
+
+PHC		               Primary Health Care
+
+
+
+
+[1]
+    All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+resolution 1244 (1999).
+
+                                                                                                                                  v
+                                                        Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Introduction
+Kosovo[1] authorities prioritize improvements in                    centres, often referred to as Qendra e Mjekësisë
+the delivery of primary health-care (PHC) services                  Familjare. Each municipality has a network of
+that aim at improving access to high-quality,                       PHC, including one main centre and several
+innovative and efficient health services as well                    affiliated family medicine centres. The centres are
+as improved resilience to health emergencies (1).                   distributed across Kosovo[1] to ensure accessibility.
+Kosovo[1] has been working on health-care reforms                   PHC is supported by public funds administered
+to improve the quality and accessibility of health-                 through municipalities.
+care services. These reforms aim to address some
+of the system’s deficiencies and enhance overall                    In 2019, Kosovo[1] health authorities and WHO
+health-care infrastructure. A particular focus is on                conducted a series of assessments on PHC
+strengthening family medicine-based PHC and                         (3). The current regulatory framework of PHC
+enforcing a gatekeeper and coordinator role of                      services in Kosovo[1] is based on the Administrative
+family doctors.                                                     Instruction N°04/2020[2] (4), which defines the
+                                                                    typology of PHC institutions, sets standards for the
+Kosovo[1] is located in the Western Balkans in                      organization and functioning of PHC services and
+south-eastern Europe. According to estimates by                     scopes the professional requirements of staff who
+the Kosovo[1] Agency of Statistics, the population                  provide PHC services.
+of Kosovo[1] is approximately 1.58 million, with 24%
+of the population under 14 years of age and 7%                      In 2023, Kosovo[1] health authorities requested
+over 65 (2).                                                        WHO support to comprehensively assess PHC
+                                                                    service delivery, including palliative care. The WHO
+Kosovo[1] has a decentralized health-care system,                   Office in Pristina and WHO European Centre for
+where health authorities are responsible for health                 Primary Health Care organized a scoping mission
+policy and regulation. Kosovo[1] is administratively                to identify challenges and opportunities for
+divided into 38 municipalities with PHC services                    strengthening the PHC service delivery model and
+primarily delivered at the municipal level and                      making PHC service delivery more responsive to
+provided through a network of family medicine                       people’s health needs.
+
+
+
+
+Objectives of the mission
+The objectives of the mission were to:                              3.   perform a scoping assessment and analysis of
+                                                                         palliative care;
+1.   conduct a rapid assessment of PHC service
+     delivery to identify the key challenges facing                 4.   present preliminary findings to health
+     the current PHC model of care, including                            authorities and counterparts; and
+     but not limited to organizational structure,
+     performance and quality of services;                           5.   discuss and plan next steps and specify
+                                                                         further WHO technical support.
+2.   identify areas of PHC service delivery requiring
+     a more in-depth assessment and analysis;
+
+
+
+
+[1]
+    All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+resolution 1244 (1999).
+[2]
+    Administrative instructions represent legal instruments in Kosovo that are equivalent to laws elsewhere.
+
+                                                                                                                                  1
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Approach
+A rapid assessment guide (Table 1) adapted from the Primary health care measurement framework and
+indicators: monitoring health systems through a primary health care lens (5) (Fig. 1) was used to guide the
+assessment.
+
+Table 1. Rapid assessment of all PHC dimensions
+
+      Structures                  Tasks
+
+      1. Political                •    PHC placed at the heart of efforts to achieve universal health
+      commitment and                   coverage and recognize the broad contribution of PHC to the SDGs
+      leadership
+                                  •    Priority outcomes (short-term, mid-term, longer-term)
+
+      2. Governance               •    Policy frameworks for PHC
+      and policy
+                                  •    Governance structures (e.g. PHC Task Force)
+      frameworks
+                                  •    Mechanisms to promote multisectoral and community
+                                       engagement
+                                  •    Institutional capacity to meet essential public health functions and
+                                       operations
+                                  •    Evidence of effective stewardship of mixed (i.e. public/private)
+                                       health systems
+
+      3. Adjustment to            •    Health priority-setting informed by data and evidence
+      residents’ needs
+                                  •    Measurement and evaluation framework for health plan meeting
+                                       criteria
+
+      4. Financing                •    Financing for PHC (%)
+                                  •    Renumeration of PHC professionals
+                                  •    Co-payments from patients
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+2
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+      Inputs
+
+      5. Physical                  •    Health facility density/distribution
+      infrastructure
+                                   •    Availability of basic WASHa (i.e. safe drinking water, sanitation and
+                                        hygiene) amenities
+                                   •    Availability of power
+                                   •    Availability of communications
+                                   •    Access to emergency transport for interfacility transfer
+
+      6. Health                    •    PHC health worker density and distribution
+      workforce
+                                   •    Production and supply of health workers
+                                   •    Renumeration (i.e. salaries) at PHC level vs hospitals
+                                   •    Licensing of health professionals
+                                   •    Accreditation mechanisms for education and training institutions
+                                   •    National systems for continuing professional development
+
+      7. Medicines and             •    Regulatory mechanisms for medicines to support safety,
+      other products                    effectiveness and quality of health products
+                                   •    Availability of essential medicines
+                                   •    Availability of essential in vitro diagnostics
+                                   •    Availability of priority medical equipment
+
+      8. Health                    •    Accountability mechanisms
+      information
+                                   •    Completeness of reporting by facilities: what data are collected/
+      systems
+                                        reported by PHC facilities?
+                                   •    Percentage of facilities using comprehensive patient records
+                                   •    Functional national human resources information system and
+                                        national health workforce accounts
+                                   •    Completeness of birth registration
+                                   •    Completeness of death registration
+                                   •    Existence of effective surveillance system (to alert emerging
+                                        threats)
+
+      9. Digital                   •    Existence of national e-health strategy
+      technologies for
+                                   •    Telemedicine access
+      health
+                                   •    Percentage of facilities using EHRs
+
+a
+    WASH – Water, sanitation and hygiene.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                 3
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+      Processes
+
+      10. Models of care          Selection and planning of services
+                                  •    PHC service package
+                                  •    PHC service package meeting criteria
+                                  •    Roles and functions of service delivery platforms/settings defined
+                                  Service design
+                                  •    Existence of a registration system
+                                  •    System to promote first contact accessibility
+                                  •    Services delivered in an integrated way
+                                  •    Protocols for patient referral, counter-referral and emergency
+                                       transfer
+                                  •    Existence of care pathways for tracer conditions
+                                  •    Collaboration between PHC and community mental health centres
+                                  •    Collaboration between PHC and palliative care services
+                                       Collaboration between PHC and rehabilitation services
+                                  Organization and facility management
+                                  •    Management capability and leadership
+                                  •    Multidisciplinary team-based service delivery
+                                  •    Existence of supportive supervision system
+                                  •    Facility budgets and expenditures meeting criteria
+                                  Community linkages and engagement
+                                  •    Collaboration between facility- and community-based service
+                                       providers
+                                  •    Community engagement in service planning and organization
+                                  •    Proactive residents’ outreach
+
+      11. Systems for             Percentage of facilities with systems to support quality improvement,
+      improving quality           including the following criteria:
+      of care
+                                  •    existence of focal person for quality improvement and patient
+                                       safety
+                                  •    dedicated resources for action on quality and safety
+                                  •    regular application of quality improvement methods
+                                  •    processes for clinical audits and mortality reviews
+                                  •    availability of clinical guidelines, protocols and checklists
+                                  •    systems for adverse event reporting, including medication harm
+                                  •    existence of an up-to-date risk management protocol
+                                  •    system or mechanism to measure patient experience/patient
+                                       voices
+                                  •    accreditation of health facilities
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+4
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+      12. Resilient health        Percentage of facilities meeting the following criteria for resilient health
+      facilities and ser-         facilities and services:
+      vices
+                                  •    defined health facility emergency management plan
+                                  •    designated team or focal persons for emergency management and
+                                       service continuity
+                                  •    identified priority primary care services to be maintained during
+                                       emergencies
+                                  •    up-to-date protocols for case management for priority health
+                                       emergencies and disasters
+                                  •    staff trained on emergency and disaster risk management and
+                                       service continuity
+                                  •    recent (once in the past five years) assessment of risks and
+                                       structural and non-structural functionality and preparedness of
+                                       facilities
+                                  •    simulation exercises to routinely test the functionality of health
+                                       facility structures, mechanisms and functions
+                                  •    post-emergency reviews conducted to evaluate performance and
+                                       use lessons to recover and strengthen capacities for future risks
+
+      Outputs
+
+      13. Access and              •    Geographical access to services
+      availability
+                                  •    Perceived barriers to access (geographical, financial, sociocultural)
+                                  •    Access to emergency surgery
+                                  •    Existence of a system of post-crash care
+                                  •    Percentage of facilities offering services according to national
+                                       defined service package
+                                  •    Provider availability (absence rate)
+                                  •    Percentage of facilities meeting minimum standards to deliver
+                                       tracer services
+                                  •    Percentage of facilities compliant with infection prevention and
+                                       control measures
+
+      14. Utilization of          •    Outpatient visits
+      services
+                                  •    Emergency unit visits
+                                  •    Hospital discharges
+                                  •    Leading diagnoses (primary care/outpatient visits, inpatient
+                                       diagnoses at discharge)
+
+      15. Core primary            •    First point of contact at primary care services
+      care functions
+                                  •    Patients have a regular health provider
+                                  •    Visits are managed effectively at the primary care level
+                                  •    Services are responsive to patient and community needs
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                 5
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+      16. Effectiveness           •    Diagnostic accuracy (provider knowledge)
+                                  •    Adherence to clinical standards for tracer conditions
+                                  •    30-day hospital case fatality rate (for acute myocardial infarction or
+                                       stroke)
+                                  •    Avoidable complications (e.g. lower limb amputation in diabetes)
+                                  •    Hospital readmission rate for tracer conditions
+                                  •    Admissions for ambulatory care sensitive conditions
+                                  •    The probability of dying between the ages of 30–70 from the four
+                                       major NCDs (CVD, cancer, diabetes or chronic respiratory disease)
+
+      17. Safety                  •    Prescribing practices for antibiotics
+                                  •    Proportion of people 65 years and over prescribed antipsychotics
+
+      18. Efficiency              •    Provider caseload
+
+      19. Timely access           •    Cancer stage at diagnosis (by cancer)
+                                  •    Waiting time to elective surgery
+
+      Outcomes
+
+      Examples                    •    Effectiveness of, for example, hypertension and diabetes mellitus
+                                       type 2 management
+                                  •    Avoidable hospitalizations for NCDs (including mental health)
+                                  •    Visits of practitioners’ distribution
+                                  •    Smoking (% of residents aged 15+)
+                                  •    Pure alcohol consumption (litres per capita)
+                                  •    Overweight (% of residents aged 15+ with body mass index >25)
+                                  •    Obesity (% of residents aged 15+ with body mass index >30)
+                                  •    Patient-reported experiences
+                                  •    People’s perception of health system and services
+
+
+The framework offers essential guidance on how                     For each section of this report, key observations
+PHC-enabling investments and processes in a                        and recommendations have been outlined starting
+health system can lead to improved access to,                      from six “Ws”. The first section focuses on the
+availability of and quality of care, which in turn                 “why” which presents the rationale for adopting
+contribute to achieving improved health outcomes                   the new approach and highlights the significance
+and impact.                                                        of responsive, holistic care for improved patient
+                                                                   outcomes. The second section identifies “the
+Additionally, findings described in this report result             services for whom,” specifying the beneficiary
+from bilateral meetings with health authorities,                   populations. The third and fourth sections explore
+institutions responsible for PHC governance,                       “what” services to be included and “who” will
+health administrators, PHC managers and PHC                        deliver them, emphasizing the need for fit-for-
+professionals. Findings and recommendations on                     purpose PHC professionals with the right skills mix
+the delivery of palliative care complement direct                  and competencies to provide high-quality care.
+observations made during visits to family medicine                 The fifth section discusses “the how,” detailing
+centres of different types by geographical areas                   the strategies and processes for implementing
+and a desktop literature review of both primary                    the new model effectively. Finally, section six
+care and palliative care. A rapid assessment of all                concludes with “the where” and “when,” outlining
+PHC dimensions is provided in Table 1.                             the service locations and the implementation
+                                                                   timeline to provide a roadmap for stakeholders.
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+6
+                                                                          Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Fig. 1. Primary health care measurement framework and indicators
+
+                                 Outcomes                                Impact
+                                 Universal health coverage               Improved health status
+
+
+  Health system
+                                 • Service coverage                      • SDG 3
+                                 • Financial protection                  • Health-related SDGs
+
+
+
+
+                                                                                                                                                                       Monitoring impact
+   objectives
+                                 Health security                         Responsiveness
+
+                                                                         Equity
+
+                                 Processes                               Outputs
+                                 Models of care*                         Access and availability
+                                 • Selection and                         • Accessibility, affordability,
+                                 • planning of services                    acceptability
+                                 • Service design                        • Service availability and readiness
+                                 • Organization and facility             • Utilization of services
+                                   management
+
+
+
+
+     Service delivery
+
+
+
+
+                                                                                                                             Determinants of health and risk factors
+                                 • Community linkages and                Quality care*
+
+
+
+
+                                                                                                                                                                       Monitoring performance of PHC
+
+                                                                                                                                                                                                       Monitoring, Quality, Equity, Resilience
+                                   engagement
+                                                                         • Core primary care functions
+                                                                           » First-contact accessibility
+                                 Systems for improving quality of          » Continuity
+                                 care*
+                                                                           » Comprehensiveness
+                                                                           » Coordination
+                                 Resilient health facilities and           » People-centredness
+                                 services
+                                                                         • Effectiveness
+                                                                         • Safety
+                                                                         • Efficiency
+                                                                         • Timely access
+
+
+                                 Structures                              Inputs
+                                 Governance                              Physical infrastructure*
+                                 • Political commitment and
+                                   leadership*
+                                                                         Health workforce*
+
+
+
+
+   Health systems determinants
+                                 • Governance and policy frameworks*
+                                 • Engagement with communities &
+                                   other multisectoral stakeholders*     Medicines and other health
+
+
+
+
+                                                                                                                                                                       Monitoring capacity of PHC
+                                 • Engagement with private sector        products*
+                                   providers*
+                                                                         Health information
+                                 Adjustment to population health         • Information systems
+                                 needs                                   • Surveillance
+                                 • Monitoring and evaluation*
+                                 • PHC-oriented research*                Digital technologies for health*
+
+                                 Financing
+                                 • Funding and allocation of financial
+                                   resources*
+                                 • Purchasing & payment systems*
+
+
+
+
+                                                               Empowered people & communities
+     PHC
+                                                                Multisectoral policy and action
+  components
+                                                                   Integrated health services
+
+ * PHC strategic and operational levers; SDG = Sustainable Development Goal.                      Focus of PHC measurement conceptual framework
+ Source: (5).
+ [1]
+     All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council resolution
+ 1244 (1999).                                                                                                                                                                                                                                    7
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Observations and
+recommended actions
+I. The case for change – the “why”
+OBSERVATIONS                                                       undiagnosed, 9% were diagnosed but untreated
+                                                                   and 25.4% were treated but uncontrolled. A similar
+Life expectancy at birth in Kosovo[1] remains                      picture was observed with diabetes, with only
+the lowest in the Western Balkans. Although                        around half of patients with diabetes being treated.
+life expectancy at birth increased from 70.44 in                   The low percentages of patients being diagnosed
+2011 to 72.5 in 2019, Kosovars still have a lower                  and treated reflect the lack of comprehensive
+life expectancy than elsewhere in the Western                      screening programmes and suggest poor
+Balkans. The difference is more significant among                  adherence to treatment and clinical guidelines. The
+members of the Ashkali, Egyptian and Roma                          reported number of insulin-dependent patients per
+communities. It is estimated that residents 50                     100 000 varies among municipalities. In 2020, the
+years of age or older will constitute over 30% of the              municipality with the highest number of patients
+population by 2031, and over 50% by 2061.                          under this treatment was Pristina with 1383 per
+                                                                   100 000; the lowest was Gjilan with only 111
+Noncommunicable diseases (NCDs) are the
+                                                                   per 100 000. The more than ten-fold difference
+leading cause of death. NCDs are the leading
+                                                                   between these two municipalities suggests
+cause of death, representing over two thirds of all
+                                                                   differences in data quality and access to diagnosis
+deaths. The rising burden of NCDs is accompanied
+                                                                   and health care.
+by significant health-care and indirect costs – for
+premature deaths or disability. Kosovo’s[1] burden                 Mental health issues are prevalent. Mental
+of disease is similar to most other health systems                 health issues, including depression, anxiety and
+in the WHO European Region and NCDs do not                         post-traumatic stress disorder, also represent
+only affect the elderly, as more than a quarter                    a significant part of the burden of diseases,
+of deaths among the 20–29 age group are due                        particularly given the historical context of conflict
+to NCDs. Cardiovascular diseases (CVDs) are                        in the Western Balkans.
+the leading cause of morbidity and mortality
+(representing over 40% of all deaths in 2018),                     Policies and actions to reduce risk factors
+followed by malignant diseases and respiratory                     associated with the development of chronic
+diseases (1, 6). In 2019, mortality rates due to                   conditions are fractional (8). Screening
+CVDs were higher in males (233 per 100 000) than                   programmes are scarce, while policies to reduce
+in females (210.8 per 100 000). Similarly, death                   exposure to harmful products, such as tobacco
+rates due to neoplasms were 105.8 per 100 000                      and alcohol, do not align with best international
+in males and 63.7 per 100 000 in females. Despite                  practices.
+palliative care being an integral part of PHC and
+an essential part of universal health coverage,                    Despite the demand for palliative care,
+palliative care provision in Kosovo[1] is limited.                 coordination between services is fragmented and
+                                                                   the care provided is limited. This often includes
+NCDs often go undiagnosed and untreated.                           chronic care rather than, specifically, palliative
+The WHO STEPwise approach to                                       care. There are limited opportunities for palliative
+noncommunicable disease risk factor surveillance                   care education and training. Where palliative care
+(STEPS) 2019 survey (7) revealed that 55% of                       is provided, it is based on experiential learning
+hypertension cases in Kosovo[1] were previously                    rather than formal education and training.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+8
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+RECOMMENDED ACTIONS                                                diabetes and hypertension, is necessary for
+                                                                   PHC, too. The use of additional indicators in
+The burden and economic impact of NCDs call                        PHC is recommended, such as those that relate
+for urgent actions to protect the human capital of                 to NCD risk factor control (e.g. prevalence of
+current and future generations. The current status                 smoking, alcohol, overweight and obesity)
+of NCDs and their economic impact in Kosovo[1]                     and the management of NCDs (e.g. avoidable
+emphasizes the need to build a PHC system that                     hospitalizations for hypertension and diabetes).
+addresses the risk factors for chronic conditions
+while effectively managing NCDs to reduce their                    Undertake a Kosovo[1]-wide palliative care
+financial burden.                                                  needs assessment. Utilizing the WHO indicators,
+                                                                   undertake a Kosovo[1]-wide palliative care needs
+Develop condition-specific registries to improve                   assessment (9). The assessment may identify
+the data quality and monitoring of NCDs. The                       policy development, level of need, requirements
+existing cancer registry is adequately followed                    for education and training, funding of services,
+by health-care staff at regional hospitals and the                 provision of palliative care for both adults and
+Institute of Public Health in Pristina. Adopting                   children, and challenges in access to essential
+a similar process for major NCDs, such as                          medicines in Kosovo[1].
+
+
+
+
+II. Services for whom
+OBSERVATIONS                                                       High out-of-pocket (OOP) payments and informal
+                                                                   payments are prevalent. Kosovo[1] health system
+Low use of PHC services. There are on average                      is characterized by low health expenditure and
+1.94 visits to family doctors per resident per year                a high reliability on OOP payments. Its residents
+and 2040 residents per primary care physician                      are highly dependent on OOP payments to pay for
+(10). It is not clear if the low utilization of PHC                pharmaceuticals, including essential medicines
+services can be attributed to low demand for PHC                   for palliative care, such as those for pain and
+services or to inaccuracies in available data, or                  symptom management. Informal payments are
+both.                                                              also prevalent and are used by patients under the
+                                                                   perception that they will receive better care. The
+A formal referral from a family physician is
+                                                                   level of coverage for drugs from the Essential
+required for a resident to consult with specialists in
+                                                                   Drug List increased from 65% (2021–2022) to 75%
+secondary care facilities.
+                                                                   (2022–2023). Moreover, patients from the Roma,
+Limited access to palliative care. In 2018, a report               Ashkali and Egyptian communities are more
+(11) concluded that many Kosovans are without                      vulnerable in having challenges in accessing health
+appropriate palliative care options. The report                    care, creating additional barriers to living a healthy
+suggested that the development of community                        life. It is commonly reported that the already
+and inpatient palliative care, investment in                       limited number of health professionals engage in
+equipment, increasing access to essential                          dual practice (i.e. referring patients to their private
+medicines and strengthening the existing referral                  practice or those of colleagues), decreasing the
+system through pathways of care would result in                    efficiency of public health services and putting the
+strengthening palliative care. It also emphasized                  most vulnerable at risk of impoverishment due to
+the importance of increasing staffing, workforce                   higher health-care costs, including those in need
+education and training and taking a broader                        of palliative care. At the clinical team level, users
+approach to palliative care to include psychosocial                report dissatisfaction when accessing health care,
+and spiritual care.                                                leading them to rely on the private sector to meet
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                 9
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+their health needs. The allocation of public funds                 every three months. Feedback from patients on
+for palliative care is very welcome with funding                   health needs to municipalities and family medicine
+of €20 per patient available for palliative care                   centres is limited. Available PHC data relate mostly
+provision. However, despite this support, there are                to the size and age structure of the population
+still significant OOP expenses for patients and their              in the catchment area. There is a dearth of data
+families, reported to be between 40–80%.                           pertaining to palliative care need or the utilization
+                                                                   of services.
+Lack of accurate population health data. There
+are no reliable data on the actual number of
+people being served in catchment areas or on
+the segmentation of the population by specific                     RECOMMENDED ACTIONS
+health needs and utilization of services. The
+                                                                   Invest in the development of an improved
+affiliated family medicine centres report data on
+                                                                   population e-registry that provides data on
+communicable diseases and vaccinations every
+                                                                   registered residents per family medicine centre.
+week to the main family medicine centre. The
+                                                                   It is recommended to invest in the development
+latter submits to the municipality, which reports to
+                                                                   of an improved and unified population registry for
+the regional institute of public health. The regional
+                                                                   every family medicine centre, which reflects the
+institute of public health reports monthly back to
+                                                                   actual numbers of residents and is stratified by
+the municipalities and family medicine centres.
+                                                                   the age, sex, area of living (i.e. urban vs rural) and
+The regional institute of public health also reports
+                                                                   health and social needs of the people being served.
+on the incidence and prevalence of communicable
+                                                                   The implementation of such a registry would also
+diseases and NCDs, mortality and the utilization of
+                                                                   allow for better prevention and control of NCDs.
+services to the Institute of Public Health in Pristina
+
+
+
+
+III. What services are provided?
+OBSERVATIONS                                                       for the early detection of breast cancer is limited
+                                                                   (breast cancer represents the leading cause of
+Kosovo[1] residents are entitled to health-care                    death by type of cancer among women), but
+services defined under a basic benefit package.                    there is only a limited amount of mammography
+Basic health-care family medicine centres offer                    equipment to provide screening services for
+a range of health-care services, including general                 women. The number of mammographies
+medical care, preventive services, maternal and                    performed at health-care institutions and through
+child health services, the treatment of common                     mobile mammography was below 25 000,
+problems and limited palliative care support. In                   accounting for less than 10% of eligible women.
+practice, some services are less well-implemented,                 Current screening programmes have increased
+including evidence-based interventions for NCDs                    the number of women screened for breast and
+(i.e. “WHO best buys”), the integration of mental                  cervical cancer, but the majority of eligible women
+health in PHC, home care services, palliative care                 remain unscreened.
+and rehabilitation services.
+                                                                   The lack of standardized clinical protocols
+Health promotion and screening at the primary                      for the majority of NCDs leaves health-care
+care level is not systematically or proactively                    workers unable to adhere to evidence-based
+performed. There is no comprehensive strategy to                   service provision. Although efforts have been
+systematically implement health promotion at the                   made to expand the number of clinical guidelines,
+primary level of care, leaving most risk reduction                 some have remained in the planning stages.
+activities to initiatives funded by donors and                     One reason is that stakeholders lack awareness
+nongovernmental organizations. The infrastructure                  and/or knowledge of clinical guidelines (12).
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+10
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+There is no evidence that Kosovo[1] implements                     care costs. Another example is the importance of
+screening for conditions, such as diabetes and                     ensuring close integration of primary care mental
+hypertension (13). However, it has been reported                   health with family doctor services. Professional
+that patients with diabetes receive routine blood                  guidance, policy and incentives should be deployed
+glucose measurements. Over 80% of patients with                    to promote this and ensure that the physical
+diabetes reported regular visits to the doctor, yet                health of people with mental health conditions
+examinations for complications (i.e. secondary                     is systematically managed. Especially for the
+prevention) are low, as only 17% reported having                   most vulnerable residents and those with a higher
+their feet examined . Moreover, the self-monitoring                risk of mental illness, the health system should
+of blood glucose is limited to 78.2% of patients                   ensure that enough mental health professionals
+with diabetes, most of them (74.1%) reporting                      are available. In addition, expanding breast and
+having to purchase their own blood glucose meter                   cervical cancer screening programmes throughout
+and only 4.2% receiving one from organizations                     Kosovo[1] will result in an increased share of eligible
+or donors. Family medicine centres face constant                   women benefiting from early detection of cervical
+shortages in the supply of drugs and medical                       cancer and a better prognosis.
+equipment, reducing their capacity to deliver
+effective care.                                                    Expansion of the service package. Priority areas
+                                                                   for expansion of the service package include
+                                                                   access to more advanced laboratory services
+                                                                   that allow for analyses of samples at accredited,
+RECOMMENDED ACTIONS                                                well-equipped laboratories. For example, the
+                                                                   measurement of average blood sugar level
+Advance health financing reforms to enable
+                                                                   (glycated haemoglobin – HbA1c) in diabetes care
+adequate resources and strategic purchasing
+                                                                   is a key parameter for quality of care. Access to
+for quality services. Health financing reforms
+                                                                   laboratory services should not be possible only as
+could be accelerated to introduce the concept of
+                                                                   part of preventive check-ups, but also as a part of
+strategic purchasing to deliver concrete benefits to
+                                                                   the management of NCDs that require long-term
+residents. One such pilot could be an introduction
+                                                                   follow-up of multiple parameters.
+of the outpatient drugs benefit package, which
+could significantly improve adherence to a                         Develop standardized clinical protocols for the
+treatment regimen for patients with chronic                        prevention and treatment of NCDs and build the
+diseases.                                                          infrastructure to provide evidence-based care.
+                                                                   Standardizing NCD care through developing
+Improve implementation of specific parts of
+                                                                   clinical guidelines will ensure everyone benefits
+the existing service package. Areas that need
+                                                                   from the same care. Equipping health facilities
+improved implementation are WHO “best buys”
+                                                                   with resources to implement standardized
+for NCDs, mental health, home care services,
+                                                                   protocols is important to ensure adherence to
+rehabilitation and palliative care. For example,
+                                                                   standardized care. Clinical audits for implementing
+palliative care is not limited to end-of-life care
+                                                                   the protocols should be embedded as a regular
+and, if introduced early in the disease trajectory as
+                                                                   practice. Empowerment and accountability
+part of PHC, can prevent unnecessary tests and
+                                                                   mechanisms for quality care coordinators across
+interventions – this, in turn, can improve quality of
+                                                                   health facilities is also of high importance.
+life for patients and their families and save health-
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                11
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+IV. Who provides the services?
+OBSERVATIONS                                                       Family medicine centres provide limited
+                                                                   team-based approaches to care. A typical
+Kosovo[1] is facing important challenges in                        family medicine centre is staffed by up to three
+relation to its health workforce, including                        PHC doctors plus nursing staff. There is also
+a pronounced territorial, gender and age                           a substantial turnover of managers in family
+imbalance of health workers and their ongoing                      medicine practices, which poses a threat to the
+outward migration to places with better                            continuity of and investments in PHC.
+working conditions. These problems are further
+underpinned by inadequate health services
+management and weak leadership within PHC
+                                                                   RECOMMENDED ACTIONS
+facilities leading to poor health workforce planning
+and management. Kosovo[1] has among the lowest                     Strategic planning is a powerful approach for
+ratios of physicians and nurses in Europe (14) with                achieving improved availability, accessibility and
+1.44 physicians per 1000 inhabitants compared                      quality of the health workforce. This requires a
+to the European Union average of 3.4 doctors                       comprehensive assessment of the health labour
+per 1000 residents (15). In primary care, there                    market and anticipating future needs – such as
+are 1068 doctors. Overall, there are severe health                 numbers, competences, skills-mix and distribution
+workforce shortages, especially in family medicine,                – and analysing the implications of different
+but also in several other specialties – due to                     possible scenarios. Enhancing working conditions,
+ageing, low applicant pool and out-migration –                     building leadership capacity, providing career
+including palliative care, paediatrics, psychiatry                 pathways, strengthening continuing professional
+and gynaecology. The retention of family doctors                   development, and aligning health-care education
+and specialists poses a particular problem in rural                with residents’ needs are required (16). Further
+and remote areas. Family medicine as a specialty                   investments will be needed to build a health
+generally holds much lower status than other                       workforce registry and strengthen the capacity
+specialties with few young people pursuing the                     for information collection and analysis for policy
+specialization. There is also a need to strengthen                 decision-making. Kosovo’s[1] health workforce
+the family medicine faculty and revamp the                         accounts will also help to keep track of progress in
+medical curriculum in Kosovo[1] universities.                      implementing the document “National Employment
+Palliative care is not included in the undergraduate               Agency Action Plan 2024–2025”.
+curricula of all health-care professionals and there
+are no opportunities for specialization in palliative              Policies and interventions to increase the
+care.                                                              number of future health workers and optimize
+                                                                   the utilization of the existing workforce in PHC
+Nurses have a limited scope of practice despite                    and palliative care facilities are important. These
+standards and descriptions on their roles                          include:
+being available. The capacity for the delivery
+of nursing home services is also limited. The                      1.   implementing strategies specifically designed
+mission met with some nurses with enhanced                              to attract, recruit and retain qualified
+roles who were practicing autonomously, but it                          health profession candidates, especially in
+also encountered examples where a nurse was                             understaffed areas;
+providing clerical/secretarial support to a family
+doctor during a consultation. If family doctors                    2.   broadening the scope of practice of certain
+need this type of support, then training new staff                      cadres, such as nurses, and considering
+to be administrative assistants would allow for a                       the creation of new cadres, such as case
+better use of staff and scarce nursing resources                        managers and self-management counsellors;
+to be deployed elsewhere. Advanced training                        3.   retraining and reallocating, where necessary,
+and development for the existing workforce and                          existing staff, such as specialists in hospitals;
+programmes to develop the primary care and
+palliative care nursing workforce will be required
+to make the concept of the multidisciplinary team
+work optimally.
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+12
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+4.    reviewing and, where necessary, reorienting                  The integration of medical specialists (e.g.
+      curricula to match people’s demands and                      paediatricians, endocrinologists, gynaecologists,
+      interprofessional teamwork; and                              midwives, mental health specialists,
+                                                                   cardiologists, palliative care services and
+5.    scaling up the capacity of production of                     dermatologists) into PHC teams allows for
+      educational institutions.                                    one-stop-shop service offerings providing
+                                                                   convenience and efficiency to patients. In this
+To achieve a more effective geographic
+                                                                   context, different ways of working could be
+distribution of staff in rural areas, designing
+                                                                   envisaged, such as consultant-run email and
+packages of financial, professional and family-
+                                                                   telephone helplines that provide advice for teams;
+friendly incentives to attract and retain health
+                                                                   consultant participation in multidisciplinary team
+workers in underserved geographical areas will
+                                                                   meetings; consultants with sessional time to
+be needed. Access in rural areas can also be
+                                                                   support primary care staff to work in extended
+improved by supportive technology and providing
+                                                                   roles (e.g. by running joint clinics where their main
+adequate diagnostic and treatment tools to
+                                                                   function is to give advice and support primary care
+deliver health services. Using communication
+                                                                   clinicians); and consultant-led education sessions.
+technologies (e.g. eHealth/mHealth) more
+intensively and innovatively to connect staff                      Areas where there may be particular value in
+in remote or isolated areas with specialists in                    using these collaborative practices include
+facilities of higher complexity can improve access                 endocrinology, respiratory disease, dermatology,
+and effectiveness.                                                 musculoskeletal disorders, paediatrics, neurology
+                                                                   and cardiology. The integration of specialists in
+PHC teams with new profiles need to be
+                                                                   PHC teams will also allow for the development of
+expanded. There is an opportunity to expand
+                                                                   locally adapted guidelines, which is considered
+existing PHC teams in family medicine centres
+                                                                   a critical enabler to optimize care pathways
+with new profiles over time and to strengthen
+                                                                   and improve quality of care and quality of life
+collaboration with public health, hospital care
+                                                                   for patients and their families. Such guidelines
+and social services. New profiles could include
+                                                                   describe the respective roles and responsibilities
+the development of multidisciplinary teams, with
+                                                                   of family physicians and specialists in terms of
+social workers, community nurses, psychologists,
+                                                                   screening, diagnosis, treatment and palliative care
+physiotherapists, physical activity counsellors,
+                                                                   provision for a particular condition of disease.
+health promotors and clinical community
+pharmacists, all of whom operate under one                         Accreditation mechanisms are important. It
+roof. Support for self-management and patient                      will be important to revise or establish functional
+education especially requires highly trained                       accreditation mechanisms and, in this context, to
+professionals, such as nurse practitioners. Existing               review the role and responsibilities of professional
+teams should also allow for more flexibility in                    councils and make them accountable for the
+assigning tasks. New tasks for nurses could be                     quality of the actions of their members.
+transferred from family physicians, provided that
+adequate training of nurses is possible. Palliative
+care is a good example of an advanced practice
+role for nurses.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                13
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+The roles of nurses need to be strengthened                        Develop capacity for the management of family
+to allow for the expansion of their roles and                      medicine centres. There are opportunities
+responsibilities. There is significant potential to                to ensure that municipalities and PHC facility
+expand the roles and responsibilities of nurses                    managers have the right level of competence and
+beyond the provision of secretarial support to                     capacity to take responsibility for the management
+doctors. If family doctors do need such support,                   of family medicine centres. Capacity-building is
+then training new staff to be administrative                       recommended in the following areas:
+assistants would allow for a better use of staff
+and scarce nursing resources to be deployed                        1.   using data;
+elsewhere. Advanced training and development for                   2.   performance management and holding health
+the existing workforce and programmes to develop                        service providers to account;
+the primary care and palliative care nursing
+workforce will be required to make the concept of                  3.   needs assessment, setting priorities and
+the multidisciplinary team work optimally.                              planning for multisectoral actions improving
+                                                                        residents’ health; and
+Develop capacity for family medicine in general
+practitioners. The percentage of doctors in PHC                    4.   developing integrated and multidisciplinary
+facilities who are trained in family medicine should                    care that is more proactive in the community
+be increased.                                                           while targeting socioeconomic determinants
+                                                                        of health.
+Describe the knowledge, skills and professional
+attitudes required for every member of the PHC
+team. The knowledge, skills and professional
+attitudes of every member of the PHC team should
+be described based on WHO recommendations for
+integrated health services delivery (17).
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+14
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+V. How are services provided?
+OBSERVATIONS                                                       There is an important opportunity for improved
+                                                                   collaboration and coordination of services. The
+PHC provides mainly reactive services. The                         mission observed services to be fragmented with
+mission observed that PHC services provide                         a lack of horizontal and vertical coordination.
+mainly reactive services, resolving the health                     Coordination between inpatient and outpatient
+problems presented, focusing on prescriptions and                  providers is particularly challenging. Many
+referrals to narrow specialists. Limited proactive                 health-care practitioners noted difficulties in the
+and preventive people-centred interventions were                   continuity of care between PHC and social and
+reported, such as addressing the health needs of                   mental health service providers and between
+vulnerable groups. There is also no systematic                     inpatient and outpatient settings. Palliative care
+screening for cervical, breast or colon cancer, and                outpatient services were not well developed,
+very limited access to palliative care services was                and care was made more challenging by issues
+observed. Kosovo[1] has undertaken various steps                   related to access to essential medicines for
+to improve quality of care, but the impact remains                 palliative care, such as strong opioids for the
+limited due to a lack of payment incentives for                    management of pain and other symptoms.
+improved quality, institutional fragmentation and                  Administrative Instruction 04/2020 (4) regulates
+limited public resources.                                          the referral process from primary to secondary
+                                                                   health care, but a counter-referral from secondary
+The proactive health management of residents                       to primary health care is not generally performed.
+is needed. There are important opportunities                       Furthermore, diagnostic support is frequently
+to address health needs, especially of the most                    unavailable or difficult to obtain, resulting in
+vulnerable groups, in a more timely and effective                  patients seeking care in private facilities located
+way through proactive health management and                        in Pristina. Some interviewees also indicated that
+PHC services for residents. The mission found                      insufficient support is provided to patients on
+insufficient evidence on effective mechanisms                      discharge from hospital. Several care providers
+for exploring the root causes (e.g. health service                 and experts indicated that many patients are
+delivery system) of related gaps in health                         discharged from inpatient care without a care
+outcomes of the local community. The family                        plan, recommendations, medication or information
+medicine centres provide an important opportunity                  about the support available to them. This was
+to develop such mechanisms. This analysis                          notable in people with palliative care needs.
+could form the basis for quality improvement                       These perceived quality gaps showed great
+mechanisms designed to identify:                                   variation: some facilities provided services while
+1.    gaps in PHC clinical performance, in particular              others showed greater variation in the quality of
+      for the prevention and management of                         care because it is not a unified service, there are
+      patients with NCDs;                                          no standardized guidelines or the services are
+                                                                   offered according to the capacities and internal
+2.    opportunities to improve health-care seeking                 organization of municipalities (e.g. number of
+      behaviour in residents;                                      professionals, infrastructure, equipment, training).
+                                                                   Proper measurement of this variation in quality is
+3.    gaps in patient self-management;                             warranted.
+4.    vulnerable resident groups; and                              Lack of a functional health information system.
+                                                                   The lack of a functional health information
+5.    social determinants of health.
+                                                                   system was an additional contributor to the lack
+                                                                   of coordination between different levels of health
+                                                                   care for NCDs.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                15
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+RECOMMENDED ACTIONS                                                to whom care has been delivered and the clinical
+                                                                   decisions taken, and if care was delivered to meet
+There are important opportunities to further                       pre-defined standards, such as those for central-
+upskill family doctors and nurses. It is important                 level service frameworks, evidence-based clinical
+to acknowledge that the implementation of                          guidelines and care pathways. They all contain
+PHC competencies in practice depends on a                          detailed prescriptions of what activities should
+comprehensive suite of policies that address                       be undertaken by the teams that work in family
+the planning, education, regulation, continuous                    medicine centres. For example, a coronary heart
+training, recruitment and retention of the                         disease (CHD) framework can require, as a goal for
+PHC workforce. Upskilling of the PHC health                        teams, a systematically developed and maintained
+workforce could initially focus on training for the                practice-based CHD register to be in place to
+implementation of WHO “best buys”, which are                       provide structured care to people with CHD.
+evidence-based interventions for NCDs that are
+not only highly cost-effective but also feasible and               Other important examples are measures of access
+appropriate to implement within the PHC setting.                   and availability (e.g. waiting times and telephone
+Such “best buys” include risk stratification and                   access to physicians); clinical markers relating
+monitoring for hypertension, cholesterol, diabetes                 to the quality of preventive, acute, chronic and
+and CVD risk. As previously stated, palliative care                social care; and measures of prescribing and
+is also a good example of an area of care where                    referrals. Guidelines, indicators and care pathways
+upskilling the workforce can have a positive                       for palliative care are needed at a primary care
+impact. One way to demonstrate this is to pilot the                level. Compliance to standards may be measured
+development of community palliative care services                  qualitatively or quantitatively by, for example,
+in one rural and one urban location. Collecting data               episodic or routine surveys, assessments of
+by monitoring and documenting the findings from                    medical records, audits, inspection, the production
+this demonstration project would provide evidence                  of annual reports and making audit results
+of the value of developing community palliative                    available to health authorities and patients.
+care services.
+                                                                   Improve residents’ health management.
+Make use of a quality and outcome framework.                       Managing the health and well-being of the
+The development and use of a PHC quality                           registered residents of health care centres is a
+and outcome framework would be an                                  proactive approach. Patients who account for the
+important enabling factor to steer and leapfrog                    majority of total disease burden and spending,
+improvements in quality care in primary health                     especially, should be identified in a timely manner,
+care centres. There are ample opportunities to                     and actions that a team can take to respond
+improve the quality and safety of PHC services                     more effectively to their needs, thereby avoiding
+provided. The Accessible Quality Healthcare (AQH)                  excessive costs, should be determined. Critical
+project promotes and improves the quality of PHC                   steps towards the development of residents’
+in the public sector in Kosovo[1] (13). Specifically,              health management include the use of patient
+this project implemented the WHO Package                           and health registries, using, for example, the
+of Essential Noncommunicable (PEN) Disease                         International Classification of Primary Care
+interventions, which were adapted to the Kosovo[1]                 (ICPC-3) coding system, developed by the World
+context by local experts.                                          Organization of Family Doctors (18). ICPC-3
+                                                                   classifies patient data and clinical activity in the
+While building on previous quality initiatives,                    domains of general or family practice and primary
+family medicine centres could further focus on                     care, taking into account the frequency distribution
+improvements to tracing and adequately explaining                  of health problems seen in these domains. It
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+16
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+allows for the classification of a patient’s reason                4.   running joint clinics with family doctors who
+for a visit, the problems or diagnosis managed,                         have an interest in a particular disease area;
+interventions carried out, and the ordering of                          and
+these data by episodes of care. The International
+Classification of Functioning, Disability and                      5.   joint consultations via video with a family
+Health is another useful tool that allows for the                       doctor, other clinicians, a specialist and a
+multidimensional assessment of functional                               patient.
+status in patients (14). It is a WHO framework                     Areas where these collaborative practices may
+for measuring health and disability both at the                    be particular valuable include endocrinology,
+individual and resident levels. A second critical                  respiratory disease, dermatology, musculoskeletal
+step towards the development of residents’ health                  disorders, paediatrics, neurology, cardiology and
+management includes the use of advance risk                        palliative care.
+stratification and monitoring the health of different
+residents’ groups through the implementation of                    Involve patients and communities in the co-
+internationally used risk stratification tools. One                design and evaluation of services. An important
+example of a first-generation risk stratification                  opportunity exists in taking a public health
+tool is that used for CVD as recommended among                     approach and leveraging the role of patients and
+the PEN disease interventions, where CVD and                       communities in the co-design and evaluation
+diabetes, with their risk factors, are considered                  of services for both entities. This requires
+in an integrated manner. This approach can be                      effective governance structures and processes
+a good starting point given the high burden of                     that allow for empowerment and community
+disease from CVD and diabetes in Kosovo[1].                        participation, including enhanced legitimacy
+                                                                   and improved accountability. This will result in
+Improve chronic diseases management.                               sustainable, equitable and quality person-centred
+Opportunities exist to support the objective of                    health care. Examples of such a governance
+improved chronic disease management and                            structure include having community-elected
+reduced hospital admissions through developing                     representatives participate as full members of
+new models of service delivery for PHC nurses and                  municipality management structures, having
+for family doctors to work with specialists. These                 primary health-care centres provide oversight, or
+might include:                                                     establishing a community advisory board that has
+1.    a multidisciplinary review of the register to                a formal role in providing an oversight of health
+      identify patients at high risk of having NCDs                services. Empowering people and communities
+      and the services most demanded by them;                      to be involved in their care choices is one of the
+                                                                   foundations of the WHO public health model of
+2.    follow-up and counselling of patients with                   palliative care (19).
+      NCDs by PHC nurses, aiming to improve
+      their health literacy and self-management
+      skills; nurses who currently provide check-up
+      services are well positioned to provide such
+      services;
+
+3.    replacing the referral of patients to specialists
+      with advice and guidance via e-mail, phone or
+      video;
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                17
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+VI. Where and when are services provided?
+OBSERVATIONS                                                       RECOMMENDED ACTIONS
+
+Accessibility to primary care services remains                     Regulate demand through an appointment
+good despite the absence of an appointment                         system. Although accessibility to primary care
+system. Family medicine centres operate during                     services is not identified as a critical issue, the
+regular working hours (8:00–16:00) and the                         introduction of an appointment system, including
+network of facilities at the local level offers 24/7               via digital means, would facilitate a better
+services for primary care emergencies. However,                    organization of clinical work. A well-functioning
+there is no appointment system in place. Primary                   e-appointment system entails organizing the
+care services are free, but co-payments apply                      agendas of doctors and nurses and could be a
+according to one’s income (i.e. lower income                       trigger for introducing the registration of patients.
+patients have lower co-payments for some
+                                                                   Introduce quality accreditation of PHC facilities.
+services). There are different exceptions to socially
+                                                                   In addition to the effort to modernize health
+deprived groups that make services free at the
+                                                                   facilities, a programme for the quality assurance
+point of care.
+                                                                   of PHC services would introduce new standards
+Physical infrastructure has improved through                       for medical equipment that could expand the
+renovations. There are 430 family medicine                         quality and capacity of primary care services and
+centres with their respective ambulances forming                   reduce the variability between centres. Quality
+a network of PHC facilities. Some have undergone                   accreditation can go beyond infrastructure
+renovations, mainly in urban areas, initiated by                   and equipment and cover care processes and
+local administrations to improve the quality of                    compliance with clinical guidelines and protocols.
+infrastructure, given the increase of residents.
+                                                                   Plan primary care services and resources with
+Private primary care centres have also proliferated,
+                                                                   updated census information. It is critical to
+especially for paediatric care.
+                                                                   update central- and local-level information about
+Patients with complex needs benefit from home                      the population and their needs. The list of services
+visits. Chronic care teams conduct home visits. In                 offered in PHC at the local level should be based
+Pristina, a centre for home services serves patients               on the recommendations of Kosovo’s[1] public
+that cannot go to the centre. It conducts 40 home                  health authorities. A health-care service mapping
+visits per shift and includes patients with palliative             exercise should be carried out to identify areas
+care needs and chronic conditions.                                 where there are major gaps for professionals
+                                                                   and resources as well as opportunities to provide
+                                                                   services that exploit economies and scale.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+18
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Progress on primary care
+developments
+In relation to the assessment conducted by the WHO Centre for Primary Health Care in 2019, the
+following comparative table (Table 1) is provided to document progress for each of the domains of
+analysis.
+
+
+Table 2. Progress on primary care developments
+
+      PHC domains       assessment 2019                           assessment 2023                              Status
+
+      Health needs      Need for data collection                  Lack of accurate residents’ health           No progress
+                                                                  data
+      Utilization       Low rate of use                           Low use of PHC persists                      No progress
+      Access            Easy access, no appointment               No appointment system                        No progress
+                        system
+      Referral system   Weak gatekeeping role                     Lack of clinical guidelines for NCDs         Improved
+                        Lack of clinical guidelines               Quality improvement in AQH pilots
+                        Pilot through the AQH project
+      Organization      Network of PHC facilities                 Renovation of family centres                 Improved
+                        No accreditation process for              No accreditation of health facilities
+                        public facilities
+      Workforce         No incentive for family medicine          Shortage of professionals                    Worsened
+                        specialty                                 aggravated
+                        Ratio of patients per family doctor       Family medicine crisis
+                        higher than the World Health              No health workforce strategy
+                        Organization Regional Office for
+                                                                  Need to expand the role of nurses
+                        Europe average
+                                                                  persists
+                        Potential of PHC nurses
+
+      Scope of          Reactive services, prescription and       Health promotion and screening not           Improved
+      practice          referrals                                 systematically performed
+                        No patient lists                          Slight improvement in screening for
+                        No systematic screening for               breast and cervical cancer
+                        cancer
+      Performance       Focus on inputs, lack of                  Lack of information persists despite         No progress
+                        information about hospitalizations        the introduction of a new PHC
+                        at PHC facility level                     electronic health record (EHR)
+                                                                  system
+      Governance        Commitment to strengthen                  Commitment maintained, but no                Improved
+                        people-centredness and disease            PHC development plan yet
+                        prevention                                Health planning at local level based
+                        Involvement of local authorities          on the AQH project
+      Funding           Grants and budget lines                   No changes in funding mechanisms             No progress
+                        High OOP payments
+      Information       Need to prioritize data collection        New EHR system working partially             Improved
+      system            through eHealth projects                  but not integrated with secondary
+                                                                  care
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                19
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Priority actions for PHC and
+next steps
+After the assessment of the situation of PHC                       and organize meetings with the support of
+services in Kosovo[1] and considering the evolution                relevant authorities. The terms of reference for
+from the latest assessment in 2019, which shows                    the taskforce will need to be defined, as well as a
+little progress, the recommendation is to focus                    clear mandate that can lead to the creation of a
+on a group of priority actions with relatively low                 technical unit for PHC within the structure of the
+investment requirements and high expected                          agency that is responsible for health policies.
+returns.
+
+Following this effective action-oriented rationale,
+four priority actions are identified and presented.                Action 2. Unpacking decentralization
+These actions rely on accompanying measures
+                                                                   The decentralization of primary care services
+of health system enablers, such as policies for
+                                                                   delivery has benefits but also disadvantages
+financing, medicines, human resources for health
+                                                                   if there is no policy to orchestrate and steer
+and information systems presented in the Fig.2.
+                                                                   developments. Therefore, it is important to
+Their order here is not by priority.
+                                                                   identify the main decentralization issues for
+                                                                   PHC and their consequences. Initiatives, such as
+                                                                   annual meetings with the directors of health of
+Action 1. Setting up a PHC taskforce                               municipalities and PHC facility managers, can help
+                                                                   to create a sense of unity and become a platform
+Improving PHC services across Kosovo[1] requires                   for collaboration and cross-learning. Institutional
+a political mandate, a technical taskforce and                     support and endorsements from health authorities
+the participation of key stakeholders. The first                   would cement the importance of this initiative.
+task is to identify the key stakeholders in PHC
+
+
+
+Fig. 2. Priority actions and system enablers
+
+
+                                                         Unpacking                                      Financing
+           PHC taskforce
+                                                       decentralization                                 Medicines
+
+                                                                                            Human resources for health
+                                                     Data-drivern quality
+      PHC budget analysis
+                                                       improvement                              Information solutions
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+20
+                                                       Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Action 3. Building the case for investing in PHC
+
+Strengthening PHC involves further investment
+in the upcoming years. It is important to analyse
+the PHC component of Kosovo’s[1] health
+accounts, including classification by major
+budget lines. Collaboration with local consultants
+is recommended in order to identify existing
+gaps and organize policy dialogues with health
+and finance authorities to develop the case for
+investing in PHC and improving the financing of
+basic medicines for the management of NCDs.
+A specific capacity-building programme should
+address PHC facility managers.
+
+
+
+Action 4. Developing data-driven quality
+improvement
+
+The link between data and quality improvement is
+critical. As a first step, it is necessary to analyse
+current health data collection efforts and reporting
+systems, considering the development of different
+patient registries. Further actions in digital health,
+such as an e-appointment system, can follow once
+the health information system is in place. Given the
+work developed in the AQH project, collaboration
+with the Swiss Agency for Cooperation and
+Development to conduct a thorough analysis
+of clinical processes of NCDs prevention and
+management would help to scale up the lessons
+learned in the pilots to the central level.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+                                                                                                                                21
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+Priority actions for palliative
+care and next steps
+Key issues include the following.                                  Ensuring that residents in Kosovo[1] receive
+                                                                   high-quality care requires the development and
+1.    A lack of specialized services was identified                strengthening of palliative care. In line with the
+      as an issue with reports that many patients                  mission’s objectives, the following first steps –
+      who need palliative care are not receiving                   short-term achievable objectives – are required.
+      it. Internationally, palliative care levels are
+      organized around palliative care approach,                   •    Undertake a Kosovo[1]-wide palliative care
+      generalist palliative care and specialist care),                  needs assessment. Identify the level of need;
+      but it is reported that palliative care is not                    requirements for education and training,
+      available at these three levels in Kosovo[1]                      the funding of services and the provision of
+      and there is no process to refer patients for                     palliative care for children; and challenges in
+      palliative care.                                                  access to essential medicines.
+
+2.    Guidelines, indicators and care pathways for                 •    Identify key organizations and individuals
+      palliative care are needed at the primary care                    involved in palliative care in Kosovo[1] and set
+      level.                                                            up a key stakeholder group.
+
+3.    Data on the need for palliative care and place               •    Work with funders to include palliative care
+      of death was not available.                                       as part of projects, such as the current Swiss-
+                                                                        funded project for NCDs, which includes
+                                                                        palliative care.
+
+                                                                   •    Pilot the development of community palliative
+                                                                        care services in one rural and one urban
+                                                                        location. Monitor and document the findings
+                                                                        and data.
+
+                                                                   •    Develop guidelines and care pathways for
+                                                                        people with palliative care needs.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+22
+                                                        Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+References[2]
+
+1.    Health Sector Strategy 2017–2021.                             8.   Nguyen HTH, Aliu M, Gonzalez Aquines A,
+      Kosovo[1];2016 (https://kryeministri.rks-gov.                      Hoxha I. The State of Noncommunicable
+      net/wp-content/uploads/2022/07/Strategjia_                         Diseases in Kosovo[‎1]‎. Washington, DC: World
+      sektoriale_e_shendetesise_final-nentor_2016_                       Bank Group; 2023.
+      ENG.pdf).
+                                                                    9.   Assessing the development of palliative care
+2.    Mirë se vini në ASK [Welcome to KAS]                               worldwide: a set of actionable indicators.
+      [website]. Agjencia e Statistikave të Kosovës;                     Geneva: World Health Organization; 2021
+      2024 (https://ask.rks-gov.net/) (in Albanian).                     (https://iris.who.int/handle/10665/345532).
+                                                                         License: CC BY-NC-SA 3.0 IGO.
+3.    Primary health care in Kosovo: rapid
+      assessment. Copenhagen; WHO Regional                          10. Bojaj G, Tahirbegolli B, Beqiri P, Alloqi
+      Office for Europe; 2019 (WHO/EURO:2019-                           Tahirbegolli I, Van Poel E, Willems S, et al.
+      3663-43422-60968; https://iris.who.int/                           Health Service Management and Patient
+      handle/10665/346480).                                             Safety in Primary Care during the COVID-19
+                                                                        Pandemic in Kosovo[‎1]‎. Int J Environ Res
+4.    Administrative Instruction (Health)                               Public Health. 2023;20(4):3768. (http://doi.
+      No. 04/2020. Kosovo[1]; 2020 (https://                            org/10.3390/ijerph20043768).
+      msh.rks-gov.net/Documents/
+      DownloadDocument?fileName=UA%2004-                            11. Jones I, Schneider E, Speigelman AJ.
+      202046929520.6693.pdf).                                           Palliative Care in Kosovo[‎1]: Preliminary
+                                                                        policy recommendations for a national
+5.    World Health Organization & United Nations                        program. University Clinical Center of
+      Children’s Fund (‎UNICEF)‎. Primary health                        Kosovo, National Board for Cancer Control,
+      care measurement framework and indicators:                        Nelson A. Rockefeller Center for Public
+      monitoring health systems through a primary                       Policy and the Social Sciences, Global Health
+      health care lens. Geneva: World Health                            Initiative at the John Sloan Dickey Center for
+      Organization; 2022 (https://iris.who.int/                         International Understanding at Dartmouth
+      handle/10665/352205). License: CC BY-NC-                          College; Kosovo[‎1]; 2018 (https://rockefeller.
+      SA 3.0 IGO.                                                       dartmouth.edu/sites/rockefeller.prod/files/
+6.    Klinika e Onkologjisë Mjekësore [Medical                          palliativecarereportfinal_053119.pdf).
+      Oncology Clinic] [website]. University Hospital               12. Obas KA, Gerold J, Bytyçi-Katanolli A, Jerliu
+      and Clinical Service of Kosovo; 2024 (https://                    N, Kwiatkowski M, Ramadani Q, et al. Study
+      shskuk.rks-gov.net/) (in Albanian).                               protocol: a prospective cohort on non-
+7.    STEPS: prevalence of noncommunicable                              communicable diseases among primary
+      disease risk factors in Kosovo[‎1]‎, 2019.                        healthcare users living in Kosovo[‎1] (KOSCO).
+                                                                        BMJ Open. 2020;10(9):e038889. (https://doi.
+      Copenhagen; WHO Regional Office
+                                                                        org/10.1136/bmjopen-2020-038889) ).
+      for Europe; 2023 (https://iris.who.int/
+      handle/10665/373047). License: CC BY-NC-                      13. Objective [website]. Accessible Quality
+      SA 3.0 IGO.                                                       Healthcare project. (https://aqhproject.org/).
+
+
+
+
+[1]
+    All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council reso-
+lution 1244 (1999).
+[2]
+    All references were accessed on 13 December 2024.
+
+                                                                                                                                  23
+Rapid assessment of primary health care and palliative services in Kosovo[1]
+
+
+
+
+14. International Classification of Functioning,
+    Disability and Health (ICF) [website]. World
+    Health Organization; 2025 (https://www.who.
+    int/standards/classifications/international-
+    classification-of-functioning-disability-and-
+    health).
+
+15. Çitaku H, Miftari R, Ferati F, Krasniqi X.
+    Predictors of Time Delay in Commencing
+    Primary Coronary Intervention in STEMI
+    Kosova: Case-Pilot Study. Journal of
+    International Dental and Medical Research
+    (JIDMR): 2020;13(2):796-800. (https://
+    www.jidmr.com/journal/wp-content/
+    uploads/2020/06/66-M19_1003_
+    Hajdin_%C3%87itaku_Kosova.pdf).
+
+16. Health and care workforce in Europe: time
+    to act. Copenhagen: WHO Regional Office
+    for Europe; 2022 (https://iris.who.int/
+    handle/10665/362379). License: CC BY-NC-
+    SA 3.0 IGO.
+
+17. Integrating health services: brief. Geneva:
+    World Health Organization; ‎2018 (https://iris.
+    who.int/handle/10665/326459). License: CC
+    BY-NC-SA 3.0 IGO.
+
+18. International Classification of Primary Care
+    (ICPC-3) [website]. World Organization of
+    Family Doctors (https://www.icpc-3.info/).
+
+19. Assessing the development of palliative care
+    worldwide: a set of actionable indicators.
+    Geneva: World Health Organization; 2021
+    (https://iris.who.int/handle/10665/345532).
+    License: CC BY-NC-SA 3.0 IGO.
+
+
+
+
+  All references to Kosovo in this document should be understood to be in the context of the United Nations Security Council
+[1]
+
+resolution 1244 (1999).
+
+24
+The WHO Regional Office for Europe
+
+The World Health Organization (WHO) is a specialized agency of the United Nations created in 1948 with the primary
+responsibility for international health matters and public health. The WHO Regional Office for Europe is one of six regional
+offices throughout the world, each with its own programme geared to the particular health conditions of the countries it serves.
+
+
+Member States
+
+Albania                                                           Lithuania
+Andorra                                                           Luxembourg
+Armenia                                                           Malta
+Austria                                                           Monaco
+Azerbaijan                                                        Montenegro
+Belarus                                                           Netherlands (Kingdom of the)
+Belgium                                                           North Macedonia
+Bosnia and Herzegovina                                            Norway
+Bulgaria                                                          Poland
+Croatia                                                           Portugal
+Cyprus                                                            Republic of Moldova
+Czechia                                                           Romania
+Denmark                                                           Russian Federation
+Estonia                                                           San Marino
+Finland                                                           Serbia
+France                                                            Slovakia
+Georgia                                                           Slovenia
+Germany                                                           Spain
+Greece                                                            Sweden
+Hungary                                                           Switzerland
+Iceland                                                           Tajikistan
+Ireland                                                           Türkiye
+Israel                                                            Turkmenistan
+Italy                                                             Ukraine
+Kazakhstan                                                        United Kingdom
+Kyrgyzstan                                                        Uzbekistan
+Latvia
+
+
+
+
+World Health Organization
+Regional Office for Europe
+UN City, Marmorvej 51,
+DK-2100 Copenhagen Ø, Denmark
+Tel.: +45 45 33 70 00 Fax: +45 45 33 70 01
+Email: eurocontact@who.int
+Website: www.who.int/europe                                               WHO/EURO:2025-12383-52157-80093 (PDF)
+

@@ -1,0 +1,791 @@
+                                                                                                                             TYPE Original Research
+                                                                                                                             PUBLISHED 02 July 2025
+                                                                                                                             DOI 10.3389/fpubh.2025.1596249
+
+
+
+
+                                                    Assessing the quality of care in
+OPEN ACCESS                                         primary health care facilities in
+                                                    all municipalities in Kosovo
+EDITED BY
+Kyriakos Souliotis,
+University of Peloponnese, Greece
+
+REVIEWED BY
+Merita Berisha,
+                                                    2016–2023
+University of Prishtina, Albania
+João Paulo Alves Oliveira,
+Universidade de Brasília, Brazil
+                                                    Astrid M. Knoblauch 1,2, Sarah Rajkumar 1,2, Robert Canavan 1,2,
+*CORRESPONDENCE
+                                                    Qamile Ramadani 3, Ariana Bytyçi Katanolli 3, Shegë Bahtiri 3*,
+Shegë Bahtiri                                       Debra Stevenson 1,2,3, Merita Stavileci Mustafa 4, Nicu Fota 1,2,3 and
+  shegë.bahtiri@aqhproject.org
+                                                    Jana Gerold 1,2
+RECEIVED 19 March 2025
+ACCEPTED 19 June 2025                               1
+                                                     Swiss Tropical and Public Health Institute, Swiss Center for International Health, Allschwil,
+PUBLISHED 02 July 2025                              Switzerland, 2 University of Basel, Basel, Switzerland, 3 Acessible Quality Healthcare Project, Pristina,
+CITATION
+                                                    Kosovo, 4 Embassy of Switzerland, Swiss Cooperation Office, Pristina, Kosovo
+Knoblauch AM, Rajkumar S, Canavan R,
+Ramadani Q, Katanolli AB, Bahtiri S,
+Stevenson D, Mustafa MS, Fota N and
+Gerold J (2025) Assessing the quality of care
+                                                    Introduction: Access to quality primary healthcare (PHC) in Kosovo is progressive
+in primary health care facilities in all
+municipalities in Kosovo 2016–2023.                 with substantial reforms that have been implemented to promote the health
+Front. Public Health 13:1596249.                    of its people since its independence in 2008. However, substantial challenges
+doi: 10.3389/fpubh.2025.1596249
+                                                    remain, particularly among managing non-communicable diseases (NCD) like
+COPYRIGHT                                           diabetes and hypertension, due to gaps in structural and procedural aspects.
+© 2025 Knoblauch, Rajkumar, Canavan,
+Ramadani, Katanolli, Bahtiri, Stevenson,
+                                                    The Accessible Quality Healthcare project (2016–2027) aimed at improving the
+Mustafa, Fota and Gerold. This is an                health of the Kosovar population by strengthening the quality of PHC services
+open-access article distributed under the           with a specific focus on NCDs. Three quality of care studies were conducted
+terms of the Creative Commons Attribution
+License (CC BY). The use, distribution or
+                                                    with the aim of measuring progress in PHC and NCD management.
+reproduction in other forums is permitted,          Methods: Three facility-based, cross-sectional studies were conducted
+provided the original author(s) and the
+copyright owner(s) are credited and that the
+                                                    in 2016, 2018 and 2023 across 12, 20, and 38 selected municipalities in
+original publication in this journal is cited, in   Kosovo, respectively. Data were collected on PHC infrastructure, provider-
+accordance with accepted academic                   patient interactions, and patient outcomes using standardized assessments,
+practice. No use, distribution or reproduction
+is permitted which does not comply with
+                                                    observational tools, and exit interviews.
+these terms.                                        Results: The overall infrastructure score improved from 56% in 2016 to 68%
+                                                    in 2023. Clinical observation scores comprised five categories. For instance,
+                                                    doctors’ knowledge and compliance with clinical history and physical
+                                                    examinations revealed a marked increase overall from 2016 to 2023, hygiene
+                                                    and infection prevention control measures increased steadily in 14 municipalities
+                                                    but remained below 60% in 16 municipalities. Clinical adherence to guidelines
+                                                    for managing diabetes and hypertension improved markedly but remained
+                                                    low overall (from 36% in 2016 to 60% in 2023 with regards to diabetes and
+                                                    35% in 2016 to 58% in 2023 regarding hypertension). The overall experience of
+                                                    patients exiting facilities was positive and their perception of doctors’ behaviour
+                                                    scored more than 60% in all years and in seven of the eight indicators. Negative
+                                                    exceptions included a drop in explanations regarding medicine intake from 96%
+                                                    in 2016 to 56% in 2023 and regarding the doctors’ verbal anamnesis, physical
+                                                    examination and explaining the health problems (from 97% in 2016 to 77% in
+                                                    2023).
+                                                    Conclusion: While marked progress was made in improving Kosovo’s
+                                                    healthcare infrastructure and clinical practices, persistent disparities in
+                                                    municipal performance and gaps in doctor-patient communication highlight
+                                                    the need for targeted interventions. Continued investment in healthcare worker
+
+
+
+
+Frontiers in Public Health                                                  01                                                                   frontiersin.org
+Knoblauch et al.                                                                                                           10.3389/fpubh.2025.1596249
+
+
+
+
+                                                  training, better adherence to clinical protocols, and improved communication
+                                                  will be essential to sustain progress and align Kosovo’s healthcare system with
+                                                  European Union standards.
+
+                                                  KEYWORDS
+
+                                                  Kosovo, quality of care, infrastructure, clinical observations, patient satisfaction,
+                                                  primary healthcare, non-communicable diseases
+
+
+
+Introduction                                                                        The primary health care (PHC) setting can be instrumental in
+                                                                               improving NCD prevention by tackling patients’ unhealthy social
+     Kosovo, as a middle-income country, has been a progressive                habits with, among others, motivational counselling on life style
+economy but remains one of the poorest countries in Europe (1–3).              behaviour before the onset of clinical disease (8, 11, 15–17). WHO
+Unemployment remains a challenge with an unemployment rate of                  emphasises using a PHC approach owing to its inclusive, equitable,
+33% in 2022—one of the highest rates in Europe and the Balkans.                cost-effective and efficient nature (18). Moreover, the quality of
+Kosovo has one of the youngest populations in Europe with an average           care in PHC services is crucial for achieving the SDG3 targets,
+age of 26, however, the youth unemployment rate stood at almost 60%            universal health coverage and encouraging the community to
+in the same year (3).                                                          benefit from the services provided. However, Kosovo faces several
+     In terms of population health, life expectancy at birth has had a         challenges at all levels setting itself on course for attaining these
+positively increasing trajectory from 74 years in 2000 to 77 in 2021           goals and realizing its efforts (19). Previous studies in Kosovo
+and 80 in 2022, bringing Kosovo in line with those in western                  revealed that the Kosovar citizens were less satisfied with public
+Europe (>80) and higher than Albania (77), Bosnia Herzegovina                  PHC visits than in other European countries (11, 20). The low
+(75) and Georgia (72), for instance (4). Albeit disease prevention is          physician to population rate, (1.5 per 1,000 compared to the EU
+improving in Kosovo, unhealthy lifestyle factors, such as poor                 average of 4.3 per 1,000) (21), the lacking competencies of a
+nutrition, alcohol consumption, physical inactivity, obesity and               demoralised staff (22), the expectation of medical equipment that
+smoking are still prevalent (5–9). This is despite stringent measures          is lacking or the out-of-pocket payments (14) are all potential
+imposed to control some of those factors, such as prohibiting indoor           components for dissatisfaction that provide plausible reasons for
+smoking, banning tobacco advertising and promoting physical                    shunning PHC services in favour of secondary/tertiary care or
+activity (10). They contribute to the heavy non-communicable                   private services (11).
+disease (NCD) burden that continues to be reported in Kosovo and                    In 2015, Kosovo welcomed the launch of the “Accessible Quality
+reinforces the concerning findings from the World Health                       Healthcare” (AQH) project, a project of the Swiss Agency for
+Organization (WHO)‘s “Primary health care in Kosovo: rapid                     Development and Cooperation (SDC) and facilitated by the locally
+assessment” in 2019 (11), which reported that in 2015,                         registered office of the Swiss Tropical and Public Health Institute
+hospitalization rates for diabetes stood at 396 per 100,000 inhabitants        (Swiss TPH) with national partners. The project’s design was intended
+and 776 per 100,000 for hypertension. The average hospitalization              to improve the health of the Kosovar population by strengthening the
+rates for the 33 Organization for Economic Cooperation and                     quality of PHC in the public sector, with a specific focus on NCDs (7,
+Development countries were, by comparison, less than half for                  8, 23). The long-term AQH project (divided into three phases from
+diabetes (174 per 100,000) and a third for hypertension (131 per               2016 to 2027) supports national institutions in reforming their health
+100,000) (11).                                                                 sector by assisting the decentralization of PHC services through a
+     Kosovo’s healthcare system was based on the former Soviet Union           health system strengthening approach. The three interlinked areas of
+(1922–1991) ‘Semashko model’, a state funded purchaser and provider            support are the following: (1) PHC providers deliver quality services
+of healthcare services for all citizens (12). Since the post-Soviet            that respond better to communities’ needs, (2) health managers
+transition, Kosovo has struggled with an under-performing health               improve their performance in guiding service delivery towards
+system, which has not adequately met the health-related needs of its           continuous quality improvement, and (3) the population improves its
+citizens. Care processes continued to be geared towards treating               health literacy and is empowered to demand the right to quality
+communicable diseases and failed to adapt to evolving population               services and better access to care. The AQH support covered in the
+needs with the growing burden of non-communicable diseases                     first phase approx. 25% of the population (12 municipalities), in the
+(NCDs). Therefore, it has been permanently undergoing major                    second phase more than 50% of the population (20 municipalities)
+healthcare system reforms with the aim of providing decentralized              and, in the third phase, aims for a national coverage (38 municipalities).
+services and extending health insurance coverage to all residents.                  Swiss TPH conducted, as part of the above outlined AQH
+Kosovo’s European Union (EU) membership application in 2022                    intervention, a quality of care study in 2016 (12 municipalities), in
+indicates that their stance on any reforms would advance in alignment          2018 (all 38 municipalities) and in 2023 (20 municipalities). The aim
+with EU healthcare policies to (a) protect and improve the health of           of these studies was to measure project progress and document the
+EU citizens; and (b) support the modernisation and digitalisation of           changes induced in PHC by comparing the quality of care of the
+health systems and infrastructure (13, 14). Furthermore, Kosovo has            structural (facility infrastructure) and procedural (provider-patient
+taken positive steps to embrace the United Nations Sustainable                 interaction) aspects, together with selected outcomes (patient
+Development Goals (SDGs), despite not being a signatory due to its             experience after consultation) in several PHC centres in each of the
+status as a non-member (1).                                                    selected municipalities.
+
+
+Frontiers in Public Health                                                02                                                              frontiersin.org
+Knoblauch et al.                                                                                                                  10.3389/fpubh.2025.1596249
+
+
+
+
+Methods                                                                               for themselves or for a child in their care were interviewed upon
+                                                                                      exiting the facility, provided they gave consent and depending on the
+Study framework and survey design                                                     capacity of the data collectors. The patients included for exit interviews
+                                                                                      were not necessarily the same as for the provider–patient observation.
+     Three facility-based, cross-sectional surveys were conducted
+focusing on the quality of care in the PHC services across selected
+Kosovo municipalities. They focused on patients with cardiovascular                   Data collection
+diseases, including hypertension, diabetes and asthma. These surveys
+were based on the framework provided by Donabedian (24, 25), which                         The quality of care assessment framework was based on three
+was also used in similar studies (26, 27).                                            tools. The first: The infrastructure questionnaire contained six
+     Data were collected at three different levels: (i) the healthcare                dimensions such as facility infrastructure, overall cleanliness and
+facility infrastructure (structural attributes), (ii) the health care                 maintenance and hygiene and safety standards. The second:
+provider (process attributes), and (iii) the patient (outcome attributes).            Observations on provider—patient interactions contained three
+At health facility level, the quality of infrastructure was assessed by               dimensions such as general aspects on adherence on principles of
+means of a health facility assessment tool. At health provider level, the             clinical history and physical examination and the third: Patient
+quality of provider-patient interactions was assessed through                         experience on exit interviews contained four dimensions including
+observations with an observational tool, and at patient level, the                    satisfaction with privacy, satisfaction with doctor-patient interactions,
+quality of patient experience after consultation was assessed via                     satisfaction with the quality of the facility and the socio-demographic
+exit interviews.                                                                      and economic aspects.
+                                                                                           The survey considered a mix of indicators from the WHO “Service
+                                                                                      Availability and Readiness Assessment”-tool and the “Tool to Improve
+Sampling and inclusion                                                                Quality of Health Care” within the “ACCESS” program supported by
+                                                                                      the Novartis Foundation for Sustainable Development (2014) (28, 29).
+     The decentralized PHC system in Kosovo provides one main                         The tools were adapted in collaboration with national partners to the
+family medicine centre (MFMC) and several family medicine centres                     Kosovo local context thereby taking into consideration the national
+(FMC) in each municipality. MFMCs are the largest of the PHC                          PHC norms or, where these were unavailable, the WHO norms
+facilities offering the most services, staff and medical equipment and                established in the “Package of Essential NCD Interventions” (30).
+have a higher volume of patients compared with FMCs.                                       Data collection was performed electronically using the Open Data
+     Inclusion criteria for health facilities required that (i) the facilities        Kit (ODK) software on portable electronic tablet devices. During and
+were either a MFMC or FMC; (ii) they had a minimum of one medical                     after each day of data collection, the local study coordinator and the
+doctor assigned to the facility for at least 1 day per week; and (iii) they           supervisors conducted quality assurance. This entailed monitoring
+were supported by AQH project activities. Inclusion criteria for health               how many observations were conducted at each facility and checking
+providers from the selected facilities for provider–patient observations              samples of the questionnaires for completeness and consistency. The
+required that (i) the health providers were general practitioners                     local study coordinator ensured that the data was correctly saved and
+providing PHC services; (ii) the patients were at least 18 years old or               transferred on a daily basis to a secured server at Swiss TPH in Basel,
+accompanied by a legal guardian, accessing the facility and receiving                 Switzerland.
+a consultation from a health provider; (iii) oral informed consent was                     In 2016, the data collection team consisted of 12 members divided
+given by the provider; and (iv) oral informed consent was given by the                into 6 gender balanced sub-teams wherever possible. In 2018, the data
+patient or his or her legal guardian. Inclusion criteria for patients                 collection team consisted of 23 data collectors divided into 10
+accessing the selected facilities and participating in exit interviews                sub-teams. In 2023, the data collection team consisted of 12 members
+were that (i) they were patients of at least 18 years or accompanied by               divided into 6 sub-teams. The sub-teams were gender balanced, which
+a legal guardian, accessing the facility and received a consultation                  facilitated implementation in the field. Most data collectors had a
+from a health provider; (ii) oral or written informed consent was given               medical or public health background in addition to previous survey
+by the patient or his or her legal guardian; and (iii) they were accessing            experience. Across all surveys, medical students acted as observers for
+the facility to receive services either for themselves or their                       the clinical consultations and were trained and received clear
+accompanying minors.                                                                  instructions prior to data collection. Each sub-team was assigned to a
+     A random probability proportional to size sampling procedure                     set of designated facilities where they conducted the assessments
+was applied for each of the health facilities with the assumption that                closely monitored by the local study coordinator and supervisors.
+the facilities would be allocated to urban and rural areas proportional                    Data collection started at the opening hour of the health facility
+to the size of urban and rural populations in the region. The                         (typically at 8 am) and provider–patient observations and exit
+assumption is based on the central institutional planning of rural and                interviews were conducted until the closing of consultations at the
+urban health facilities per population. Medical doctors observed in the               facility (usually between 14:30–15:00 h) or until the end of the shift of
+provider–patient consultations were selected randomly among all                       the doctor. Two interviewers were present at each site conducting
+medical doctors practicing in a facility. All doctor-patient                          clinical observations and the exit interviews, respectively. Exit
+consultations that occured during data collection in a health facility                interviews were conducted in an appropriate location ensuring
+(i.e., 1 day) were observed, depending on the capacity of the data                    maximum privacy and confidentiality. The structural aspects of the
+collectors. Thus, the same doctor could be observed repeatedly. For                   facility were assessed when the facility was closed or at the end of a
+the exit interviews, all patients at the facility who received care either            working shift.
+
+
+Frontiers in Public Health                                                       03                                                              frontiersin.org
+Knoblauch et al.                                                                                                                10.3389/fpubh.2025.1596249
+
+
+
+
+Data analysis                                                                     ethical clearance was obtained from the Kosovo Medical Chamber on
+                                                                                  3rd of August, 2018 (Reference Number: 04/2018). In the 2023 study,
+     For each domain (i.e., infrastructure, clinical consultation and exit        ethical clearance was obtained from the Kosovo Medical Chamber on
+interview), an overall score was calculated where the denominator was             24th April 2023 (Reference Number: 66/2023).
+‘total number of questions,’ and the nominator was ‘number of
+correctly answered questions.’ The latter could refer to (1) the
+availability and/or functionality of infrastructure, equipment or drugs           Results
+in the infrastructure assessment; or (2) doctors’ adherence to
+standards and protocols according to good practice for the doctor-                Infrastructure
+patient observations. These were sub-divided into five categories: (i)
+principles of clinical history and physical examinations, (ii) hygiene,                The trend for the combined overall average infrastructure scores
+infection prevention and control, (iii) clinical assessment of a diabetes         from 2016 (56%) to 2018 (59%) and finally to 2023 (68%) was positive
+mellitus patient, (iv) clinical assessment of a patient with arterial             across the study facilities in almost all municipalities with the
+hypertension and (v) clinical assessment of a patient with other                  exception of the Novo Brdo municipality, which showed a slight
+condition than diabetes mellitus or hypertension; and (3) satisfying/             downward trajectory from 60% in 2018 to 55% in 2023. These overall
+positive answers with regards to quality of care from the exiting                 scores included both MFMCs and FMCs (Figure 1).
+patients in the exit interviews. In addition, summary scores of                        The overall average infrastructure score in MFMCs remained
+sub-categories within the different domains were calculated using the             stable between 2016 (71%) and 2018 (70%) and then increased to 80%
+same approach. Scores were typically stratified per municipality                  in 2023. In FMCs, there was a steady increase from 51% in 2016 to
+and year.                                                                         60% in 2018 and to 69% in 2023 (Table 1).
+     The overall scores were calculated as additive indices to indicate                Improvements in 2023 were found in most of the following
+the achieved percentage score. For a certain set of questions, e.g.,              infrastructure sub-categories where the average percentage infrastructure
+infection prevention and control measures, the additive index counts              score was assessed: (i) facility infrastructure and overall cleanliness; (ii)
+the answers/criteria which were fulfilled or not fulfilled. Questions/            hygiene; (iii) public accountability; (iv) guidelines and materials; v)
+criteria which were not applicable were not considered. The number                general medical equipment; and (vi) availability of medicines. Facility
+of positive answers was then divided by the total number of valid                 infrastructure and cleanliness trends were mostly positive and values
+answers (ratio). This way a percentage score was obtained for                     were generally quite high (overall average >80% in MFMCs and >60%
+each patient.                                                                     in FMCs). Hygiene standards dramatically increased overall. They were,
+     Data were analysed using Stata Statistical Software v12.1 (2016),            however, higher in 2016 than in 2018 but improved again in 2023. The
+Stata Statistical Software/SE v15.0 (2018) and Stata Statistical Software         public accountability sub-category had varying results depending on the
+and R statistical software in 2023. To calculate the overall scores for           items assessed. In regard to visibility of the contact phone number
+each dimension, weights reflecting the relative importance of each                displayed to the public, there was an increase from an overall average of
+indicator and work stream were assigned. These weights were                       33% in 2016 to 50% in 2023. In addition, there was an increased
+determined based on similar studies and in agreement among the                    availability of information leaflets in facilities concerning the MoH
+AQH team. Summary cross-tables outline differences between MFMC                   helpline for citizens’ complaints from an overall average of 46% in 2016
+and FMC, municipalities, rural and urban facilities, as well as gender            to 87% in 2023. Furthermore, the trend for displaying posters from
+of the patient whereby the different PHCs were categorized into one               pharmaceutical companies saw a dramatic decrease from an overall
+MFMC and two FMCs according to their function.                                    average of 80% in 2016 to 17% in 2023. The availability of guidelines and
+     Statistical differences were assessed based on 95% confidence                material improved in 10 of 12 municipalities that had data for both 2016
+intervals (CIs), corresponding to a 5% significance level.                        and 2023, 2 of those 10 (Mitrovicë and Malishevë) more than doubled
+                                                                                  their 2016 score. The availability of general medical equipment improved
+                                                                                  in 11 of 12 municipalities that had data for both 2016 and 2023, however,
+Ethical considerations and clearance                                              the availability of medicines improved in only 6 of 12 municipalities that
+                                                                                  had data for both 2016 and 2023. In addition, stratifying facility types,
+    Participation in the study was voluntary. Participants were given             the availability of medicines in MFMCs was lower in 2023 (with an
+an information leaflet and asked for their written consent before the             overall average of 65%) than in 2016 (69%). FMCs had a steady overall
+interviews and observations took place. Participants were informed                average of 54% in 2023 compared to 55% in 2016.
+that (i) their participation was voluntary; (ii) they could withdraw
+from participation at any time without consequences; and (iii)
+non-participation would not have any negative effects. Participants               Clinical Observations
+were also informed how the data would be used and that
+confidentiality was ensured as no names or other identifying aspects                  In 2016, 1,013 clinical observations were conducted, 566 in
+would be collected.                                                               MFMCs and 447 in FMCs. In 2018, 1,116 clinical observations were
+    Ethical clearance was obtained in the 2016 study from the Board               made, 644 in MFMCs and 472 in FMCs and in 2023, 922 clinical
+for Ethical-Professional Supervision on 13th April 2016 (Reference                observations were made, 585 in MFMCs and 337 in FMCs.
+Number: 02/2016). For this purpose, the Ministry of Health (MoH)                      The average number of observations per facility in 2016 was 26
+was informed about the objectives of the study and the study design               (min: 0; max: 112), 23 in 2018 (min: 2; max: 98) and 18 in 2023 (min:
+as well as the content of the data collection tools. In the 2018 study,           2; max: 108).
+
+
+Frontiers in Public Health                                                   04                                                                 frontiersin.org
+Knoblauch et al.                                                                                                             10.3389/fpubh.2025.1596249
+
+
+
+
+    FIGURE 1
+    Overall infrastructure score by municipality 2016, 2018, and 2023.
+
+
+
+
+TABLE 1 Infrastructure scores stratified by facilities in 2016, 2018, and 2023.
+
+                                                        MFMC (mean, 95% CI)                                       FMC (mean, 95% CI)
+                                         2016 (n = 11)     2018 (n = 19)     2023 (n = 18)       2016 (n = 11)      2018 (n = 35)       2023 (n = 34)
+ Overall infrastructure                    71 (65–78)         70 (67–74)          80 (76–83)         51 (47–55)         60 (57–63)         69 (66–71)
+
+ Facility Infrastructure & Cleanliness     88 (84–92)         85 (82–89)          90 (87–94)         64 (58–69)         62 (57–67)         74 (70–78)
+
+ Hygiene                                   83 (75–92)         79 (71–87)          92 (87–97)         73 (67–80)         68 (63–74)         93 (91–95)
+
+ Public Accountability                     83 (73–92)         87 (80–94)          89 (82–95)         64 (56–71)         71 (63–78)         66 (58–73)
+
+ Guidelines & Material                     89 (81–97)         68 (58–78)          89 (79–99)         49 (38–60)         56 (47–65)         78 (70–85)
+
+ General Medical Equipment                 69 (58–80)         65 (56–74)          82 (77–87)         45 (37–53)         60 (55–65)         72 (69–75)
+
+ Availability of Medicines                 69 (58–80)         61 (56–66)          65 (59–70)         55 (52–57)         53 (51–56)         54 (50–57)
+
+
+
+     In 2016, 14% of patients attended the facility for hypertension, 3%               The doctors’ knowledge and compliance results revealed marked
+for diabetes and 67% for reasons other than hypertension and                      increases in almost all municipalities (Figure 2). The only substantial
+diabetes, 16% came for a referral. In 2018, 10% of patients attended              decrease in the overall average, from 83% to 52%, occurred in Malishevë.
+the facility for hypertension, 3% for diabetes and 67% for reasons                Klinë, Peja and Skenderaj were the only other municipalities that saw a
+other than hypertension and diabetes, 20% came for a referral. In                 slight negative trajectory from 2018 to 2023. The criteria under
+2023, 14% of patients attended the facility for hypertension, 6% for              observation for doctor’s hygiene, infection prevention and control
+diabetes and 65% for reasons other than hypertension and diabetes,                measures included measures such as whether the doctors washed their
+15% came for a referral.                                                          hands before and after procedures, applied proper decontamination
+     The clinical observation scores from the municipalities that were            procedures and wore protective gloves and masks when required. In
+surveyed in 2016, 2018 and 2023 were compared and the results                     2016, very few measures for the prevention and control of infection were
+presented as overall average percentages. They comprised the                      applied during the observed consultations; an average of only 8% of
+following five categories: (i) principles of clinical history and physical        infection control measures were employed over all facilities and there
+examinations; and (ii) hygiene and infection prevention and control;              was no difference between rural and urban facilities.
+(iii) clinical assessment of a diabetes mellitus patient; (iv) clinical                Infection prevention and control values for 2016, 2018 and 2023
+assessment of a patient with arterial hypertension; and (v) clinical              increased steadily in 14 municipalities but nevertheless remained low
+assessment of a patient with other condition than diabetes mellitus               in many of them and decreased by almost 90% in Ranilug from 2018
+or hypertension.                                                                  to 2023 (Figure 3).
+
+
+Frontiers in Public Health                                                   05                                                             frontiersin.org
+Knoblauch et al.                                                                                                                 10.3389/fpubh.2025.1596249
+
+
+
+
+    FIGURE 2
+    Clinical observation scores for doctors’ knowledge and compliance with principles of clinical history and physical examinations, by municipality (2016,
+    2018, and 2023).
+
+
+
+
+     The disease-specific results of patients with diabetes mellitus,              2023). General improvements adhering to protocols were observed
+arterial hypertension and ‘other illnesses’ were further divided into the          overall during consultations with patients with hypertension (from
+following sub-categories: (i) Questions—whether the doctor asked                   35% in 2016–45% in 2018–58% in 2023). Overall, adherence to
+questions about the illness; (ii) Examination—whether the doctor                   procedural and treatment guidelines for conditions other than
+conducted the examination appropriately; and (iii) Advice– whether                 hypertension and diabetes remained largely the same from 75% in
+the doctor advised and explained results, diagnosis and further steps              2016–73% in 2018–76% in 2023.
+sufficiently (Figure 4).
+     The clinical observations on diabetes and hypertension patients
+(n = 174 in 2016, n = 279 in 2018 and n = 81 in 2023) revealed a low               Exit Interviews
+adherence to procedural and treatment guidelines in 2016. Questions
+that the doctors were required to ask diabetic and hypertension                         In 2016, 716 exit interviews were conducted, 410 in MFMCs and
+patients during consultations covered topics such as whether the                   306 in FMCs, compared to 629 in 2018, 365 in MFMCs and 264 in
+patient had any specific health complaints, had a sedentary lifestyle,             FMCs. In 2023, 948 exit interviews were conducted, 574 in MFMCs
+problems with urine discharge, appetite, eye-sight, alcohol                        and 432 in FMCs. The percentage of patients that reported not having
+consumption and smoking. Examination steps that the doctors were                   visited a health centre in the 3 months prior to the survey increased
+required to perform during consultation of diabetic and                            from 21% in 2016 to 33% in 2018 and 33% in 2023. The overall
+hypertension patients included blood pressure checks, weight                       experience of patients exiting facilities was positive; patients were
+measurement and calculation of the body-mass index, examination                    mostly satisfied or very satisfied with the health services. In
+of the eyes, the skin, mucus membranes, lymph nodes, ears, nose                    comparison to 2018, the ratio of very satisfied patients vs. satisfied
+and thyroid glands. Advice that doctors are required to give to                    patients increased in 2023 (Figure 5).
+diabetic and hypertension patients during consultations included                        The overall patients service score markedly decreased in seven
+the results of any examinations, situation and diagnosis, prognosis,               municipalities (Fushë Kosove, Gjakove, Gllogovc/Drenas,
+nutritional advice and the prevention and treatment of                             Malisheve, Rahovec, Decan and Istoq). A meaningful positive
+hypoglycaemia and other acute and chronic complications of                         change, in terms of patient experience, could only be observed in
+diabetes, signs of extreme hypertension and importance of                          Novo Brdo despite the declining infrastructure results from 2018 to
+adherence to treatment, physical exercise and advice                               2023. During exit interviews, patients gave their perspectives of the
+on contraceptives.                                                                 doctors’ behaviour during consultation. These perspectives were
+     In 2018, save for a slight decrease in the percentage of                      measured over eight different indicators across all years, 2016, 2018
+examinations of diabetic patients (from 33% in 2016–31% in 2018),                  and 2023 (Figure 6). The majority of patients regarded the doctors’
+general improvements for the adherence to protocols were observed                  behaviour positively (>60%) in all recorded years and in seven of the
+during consultations overall (from 36% in 2016–46% in 2018–60% in                  eight indicators. The noticeable negative exceptions were regarding
+
+
+Frontiers in Public Health                                                    06                                                                 frontiersin.org
+Knoblauch et al.                                                                                                               10.3389/fpubh.2025.1596249
+
+
+
+
+    FIGURE 3
+    Clinical observation scores by municipality (2016, 2018, and 2023). Doctors’ hygiene and infection prevention control measures.
+
+
+
+
+    FIGURE 4
+    Disease-specific scores with sub-categories (2016, 2018, and 2023).
+
+
+
+
+the medication intake explanation, which became progressively                     downwards trajectory from 97% in 2016 to 93% in 2018 and 77%
+worse from 96% in 2016 to 91% in 2018 and finally to 56% in 2023.                 in 2023.
+The indicator regarding the doctors’ explaining the questioning,                      At the qualitative level, patients reported positive or negative
+physical examination and health problems also headed in a                         changes on various aspects regarding consultations from different
+
+
+Frontiers in Public Health                                                   07                                                              frontiersin.org
+Knoblauch et al.                                                                                                           10.3389/fpubh.2025.1596249
+
+
+
+
+    FIGURE 5
+    Exit interview scores (2016, 2018, and 2023).
+
+
+
+
+facilities between 2018 and 2023. The following are examples of key            2018 and 2023, whereas the patient satisfaction score decreased over
+positive changes during the consultations: In Mitrovicë, Lipjan,               all the years.
+Malishevë, Obiliq and Vushtrri the patient was given a chance to ask
+questions about the investigation, the health problem and treatment.
+In Mitrovicë, Malishevë and Vushtrri the doctor listened carefully to          Discussion
+patients concerns and questions and gave a satisfactory answer and in
+Lipjan, Skenderaj, Vushtrri and Novo Brdo the doctor asked if the                   Results show disparities between municipalities in different
+patient was currently taking prescription medication. Key negative             domains. A combination of implementing interventions and systemic
+aspects during consultations included; the doctor not explaining the           factors may have contributed to this.
+questioning, physical examinations and the health problem in                        Some cases faced specific issues, such as Malisheva (observing the
+Gjakovë, Malishevë, Fushë Kosovë, Skenderaj, Skenderaj, Kamenica               lowest clinical observation score), which reported an abrupt loss of all
+and Istog. In addition, the doctor did not explain the intake of               its family physicians within 1 year. This may have disrupted service
+prescribed medicine in all but seven municipalities.                           continuity and quality. In general, there are different ratios of
+     An overview on the overall scores per municipality for each               physicians to patient service demands, which can impact service
+domain revealed that the overall infrastructure score increased                availability and quality in varying levels across the municipalities (31).
+between 2018 and 2023, in all municipalities except Novo Brdo                       Municipalities also differ in their healthcare investments, which
+(Table 2). Results from the clinical observations results vary, with           are influenced by varying health financing sources. Some generate
+many municipalities (n = 9) showing an increase in overall score               higher municipal revenues, while others benefit from greater
+trends and several others where the score decreased overall (n = 10).          infrastructural investments depending on central-level financing and
+With few exceptions (Shtime, Ranilug, Novo Brdo and Klinë) the                 jointly established priorities. A detailed analysis of municipal health
+trend from the exit interviews was negative. In six municipalities, the        expenditures could reveal how differing investment priorities relate to
+decrease from 2018 to 2023 was statistically significant (Decan,               the quality of healthcare services (32).
+Gjakovë, Gllogovc, Istog, Malishevë, Rahovec) while only Novo Brdo                  In addition, the timing of the intervention delivery may have
+had a significant positive increase.                                           contributed to differences in the quality of care. Some project
+     A mean comparison was created to observe the overall                      supported interventions were implemented periodically rather than
+infrastructure progress, progress of the doctor-patient performance            uniformly across municipalities. For those municipalities that received
+and the exit interview scores for 2016, 2018 and 2023 (Figure 7). The          the full spectrum of support in 2022 only, more time may be needed
+infrastructure score showed slight improvement between 2016 and                to observe a stable effect across the domains. It is important to note
+2018 and then a marked improvement between 2018 and 2023. The                  that the COVID-19 pandemic also disrupted the timeline for some
+quality of the doctor-patient interaction increased steadily over 2016,        interventions particularly between 2020 and 2022.
+
+
+
+
+Frontiers in Public Health                                                08                                                              frontiersin.org
+Knoblauch et al.                                                                                                              10.3389/fpubh.2025.1596249
+
+
+
+
+    FIGURE 6
+    Exit interview scores of doctors’ behaviour indicators during consultation (2016, 2018, and 2023).
+
+
+
+
+    The overall improvements in Kosovo’s healthcare infrastructure,                 consequence of the AQH project support in this area, a growing
+from 56% in 2016 to 68% in 2023, are consistent with the global                     awareness of IPC measures due to a relevant AQH training module,
+emphasis on the importance of healthcare infrastructure for                         which had been offered since 2017, and/or as an after effect of the
+delivering quality care (33, 34). Flaws in functional healthcare                    rigorous hygiene requirements employed after the COVID-19
+infrastructure, which include access issues and sub-standard medical                pandemic (38, 39).
+care, can dissuade potential patients from seeking timely medical care                  A remaining matter of concern was the decreasing availability of
+jeopardising their own health and that of their community (35).                     medicines in about half of the municipalities between 2016 and 2023. In
+Further, according to a review published in 2022, investments in                    addition, both in MFMCs and FMCs, the availability of medicines was
+physical infrastructure, among others, was considered an important                  lower in 2023 than in 2016. The AQH project, however, did not have a
+factor toward attaining universal health coverage in many low- and                  mandate to support the availability of medicines, and this domain
+middle-income countries (36, 37). Specifically, the overall hygiene                 remained under the responsibility of the Ministry of Health (MoH).
+indicator scores within the infrastructure survey were higher in 2016                   The assessment of clinical practices and the dimension-specific
+than in 2018 but improved again in 2023. This positive trend in                     sub-scores (questions, examination and advice), particularly in the
+hygiene practices aligns with the global push for infection prevention              management of NCDs like diabetes and hypertension, increased
+and control (IPC), a priority in light of the COVID-19 pandemic. The                steadily over the intervention years, reaching about 60% for both
+improvement of the hygiene indicator in this study could be a                       diagnoses in 2023. This improvement reflects AQH’s support to the
+
+
+Frontiers in Public Health                                                     09                                                            frontiersin.org
+Knoblauch et al.                                                                                                                                  10.3389/fpubh.2025.1596249
+
+
+
+
+TABLE 2 Overall scores by municipality (2016, 2018, and 2023).
+
+    Municipalities                 No of              Infrastructure score                  Clinical consultation score              Exit interview score [n (95% CI)]
+                                  facilities                   [na]                                 [n (95% CI)]
+                                                     2016         2018         2023           2016           2018        2023          2016           2018           2023
+    Decan                               2               n/a          49           67            n/a        41 (33–49)   63 (56–69)       n/a        95 (88–100)     82 (79–87)
+
+    Fushë Kosovë                        3               61           64           75        74 (70–78)     70 (63–76)   69 (66–72)   98 (97–100)     84 (77–92)     73 (68–78)
+
+    Gjakovë                             5               67           62           70        80 (77–84)     46 (42–50)   72 (69–75)   95 (92–98)      89 (86–93)     75 (69–80)
+
+    Gllogovc/Drenas                     3               53           55           72        62 (62–63)     63 (60–66)   70 (67–74)   95 (93–96)      91 (88–94)     80 (77–83)
+
+    Gracanica   b
+                                        3               70           65           71          58 (.-.)     55 (49–61)     n/a*         89 (.-.)      79 (72–85)     74 (67–80)
+
+    Istog                               2               n/a          65           70            n/a        78 (74–82)   64 (52–77)       n/a         97 (95–99)     86 (77–95)
+
+    Junik                               1               62           61           76          73 (.-.)     42 (27–57)   77 (74–80)     96 (.-.)      88 (80–96)       89 (.-.)
+
+    Kamenica                            2               n/a          62           72            n/a        79 (75–83)   76 (72–80)       n/a         93 (87–98)     91 (86–96)
+
+    Klinë                               1               n/a          56           75            n/a        79 (76–81)   65 (57–73)       n/a         92 (86–97)     96 (94–99)
+
+    Lipjan                              5               44           49           67          59 (.-.)     70 (68–72)   82 (80–84)     91 (.-.)      86 (83–89)     89 (84–93)
+
+    Malishevë                           3               44           53           58        54 (53–54)     63 (60–65)   34 (31–38)       83          91 (88–94)     83 (81–86)
+
+    Mitrovicë                           6               54           64           68             75        81 (77–85)   86 (84–89)   97 (94–99)      87 (81–93)     81 (75–87)
+
+    Novo Brdo                           2               n/a          60           55            n/a        75 (70–79)   64 (58–70)       n/a         77 (68–85)    97 (94–100)
+
+    Obiliq                              2               59           63           66        71 (70–72)     83 (73–92)   76 (72–80)   97 (96–98)     85 (61–100)     96 (93–99)
+
+    Peja                                3               n/a          62           66            n/a        72 (68–75)   75 (71–79)       n/a         94 (90–97)     90 (83–97)
+
+    Rahovec                             3               58           62           71        70 (57–82)     52 (47–57)   62 (57–67)   95 (95–96)      93 (90–97)     86 (83–89)
+
+    Ranilug                             1               n/a          60           62            n/a        75 (70–79)   69 (61–78)       n/a         86 (80–91)     87 (79–95)
+
+    Shtime                              2               n/a          60           68            n/a        74 (67–81)   74 (70–78)       n/a         89 (84–94)     93 (89–97)
+
+    Skenderaj                           3               52           57           66        62 (57–67)     80 (78–82)   72 (68–76)   93 (89–96)      94 (90–97)     91 (88–95)
+
+    Vushtrri                            3               60           55           79        65 (63–67)     59 (53–66)   82 (78–85)   97 (95–98)      74 (64–85)     82 (77–86)
+
+    Overall                            55               56           59           68        62 (61–63)     67 (66–68)   70 (68–71)   93 (91–94)      89 (88–90)     83 (82–85)
+a
+ 95% CIs not displayed due to small sample sizes.
+b
+  Upon request, in 2023, only facility infrastructure was assessed and exit interviews were performed.
+
+
+
+
+      FIGURE 7
+      Mean overall scores by year (2016, 2018, and 2023).
+
+
+
+
+MoH in designing care pathways for NCDs and establishing clinical                                         Several studies have shown that educational interventions,
+guidelines and protocols that are aligned to international                                            including training, are effective in promoting adherence to clinical
+best practices.                                                                                       practice guidelines (40). The increase in doctors’ knowledge and
+
+Frontiers in Public Health                                                                     10                                                                 frontiersin.org
+Knoblauch et al.                                                                                                              10.3389/fpubh.2025.1596249
+
+
+
+
+compliance with principles of clinical history and physical examinations         appear to be lacking, which must be carefully adapted to local contexts
+could, therefore, be attributed to the AQH support that was given to the         and social structure (48).
+MoH for the training and roll-out of clinical practice guidelines for the            The overall patients service score that significantly decreased in the
+treatment of diabetes and hypertension. One reason for inconsistent              seven municipalities, Fushë Kosove, Gjakove, Gllogovc/Drenas,
+adherence to protocols among doctors may be the frequent turnover of             Malisheve, Rahovec, Decan and Istog was interpreted as a positive trend
+healthcare providers in PHC facilities. Often, after graduation, doctors         in regards to the project objectives as this trend could indicate that
+begin working in PHC centres before leaving to start their residency             patients had a more critical appreciation of health services after heavy
+programs, leading to high staff turnover in PHC centres.                         interventions to increase patients’ awareness of their rights. Addressing
+     The observational scores for doctor’s hygiene, IPC measures                 the disparities in underperforming regions requires a multi-faceted
+increased steadily in 14 municipalities but remained low in many. The            approach that could include increased investments in human resources
+increase in doctors adhering to handwashing practices before and                 and targeted investments towards increasing the support and training
+after procedures could be related to stringent COVID-19 hygiene                  of healthcare workers to ensure accountability in healthcare delivery.
+measures impressed upon the health sector during the pandemic in
+addition to the continuous medical education on infection prevention
+provided by AQH project. Despite the mostly positive increases in                Limitations
+IPC measures overall, it is clear that continuing professional
+development in this field is required in all municipalities to raise                  Similar to the study limitations elsewhere (26, 27) medical students
+awareness to appropriate levels and to reduce healthcare-associated              acted as observers for the clinical consultations and were trained and
+infections and infectious diseases, which should include both                    received clear instructions prior to data collection. However, the
+theoretical and practical learning activities (41).                              observers were not the same across the three surveys. In addition, while
+     Regarding the disease-specific sub-category diabetes, the overall           many observations can be controlled through training of the observers,
+score (including the anamnesis, examination and advice) increased by             some subjectivity on the level of the observation remains. For some
+24% from 2016 to 2023. The biggest increase over the same period was             questions, it was also up to the observers to judge on whether a
+observed in the questions the doctors put to the patients sub-score              denominator was applicable in a given situation. For example, mask
+(25%). The overall hypertension score increased by 23% from 2016 to              wearing during a consultation on hypertension may have been perceived
+2023 with the largest increase in the examination sub-score (25%). The           as “not applicable” and closing a consultation politely after issuing a
+overall score for the sub-category other illnesses (other than diabetes          prescription or a signature process was not necessarily perceived as real
+or hypertension) increased by 1% from 2016 to 2023 and the                       consultation. Equally, the frequency of a patient visiting may have
+examination sub-score decreased by 12%. However, despite only a                  influenced processes; medical doctors may see the same patient several
+slight increase in all categories except the examination sub-score, all          times a week but take physical measures only once per week. Although
+sub-categories (questions, examination and advice) had a base value              efforts were made to introduce a greater degree of standardization,
+in 2016 above 60% and remained stable across all the years, 75, 73 and           potential influences on the outcomes cannot be excluded.
+76%, respectively. Comparing all sub-categories, diabetes and                         The experimental design did not allow for linking the data from the
+hypertension scores barely scratched the surface of 60% in all                   clinical observations and the exit interviews. Separating the two processes,
+sub-categories even by 2023. The positive trends in adherence to                 however, was necessary to ensure confidentiality and to avoid direct
+guidelines related to diabetes and hypertension could be attributed to           hesitancy and/or a biased response by the patients when having to provide
+the support provided by the AQH project to their municipal partners.             a quality judgement if it can directly be linked to the personal doctor.
+Adherence to clinical guidelines is essential for managing chronic                    The study is limited to specific time measurement points. Many
+conditions like diabetes and hypertension, which are leading causes of           changes that took place during the COVID-19 peak period (2020–
+morbidity and mortality in Kosovo and globally (42). As observed in              2022) may have affected the results, including disruptions to supply
+this study, the initial low adherence rates to diabetes protocols in 2016        chains, staff training and other systemic adjustments.
+(36%) are not unique to Kosovo but reflect broader trends especially                  Regarding the study instruments, although based on widely used
+in LMICs, where healthcare workers often struggle with limited                   model-based tools, they have not been formally validated in Kosovo.
+training and high patient volumes (43–45). However, the significant              However, rigorous translation/back-translation, pilot testing for
+improvements by 2023, especially the doubling of patients with                   cultural clarity, reliance on prior Albanian and Kosovar experience,
+hypertension that were examined, reflect the impact of targeted                  and alignment of clinical and infrastructure surveys with current
+interventions and training programs aimed at improving clinical skills.          Kosovar health legislation were ensured.
+     The overall positive experience of patients exiting the facilities               The study would benefit from patient clinical outcome data, which
+could be accredited not just to the improvements in infrastructure and           could be linked to the overall infrastructure and clinical improvements.
+clinical practices but also the positive patient-provider relationship.          However, due to lack of electronic health records in the national health
+Effective communication and empathy are key determinants of patient              system, it is not possible to access clinical data. Other confounders like
+satisfaction, often more so than technical quality of care (46).                 comorbidities and education level were also not available, and since our
+However, the 48% drop in the clear explanation of medication intake              analysis focused on descriptive statistics, we did not perform inferential
+highlights a critical gap in the patient-provider communication that             modelling that would require controlling for confounding variables.
+needs to be addressed. This gap has been linked to the insufficient                   For health providers, the awareness of being observed by a third
+medical communication training seen in post-socialist health                     party, or knowing that exit interviews are taking place on the same
+education systems (47). This could call for targeted training programs           day, suggests that a positive bias in their performance cannot be ruled
+to improve these specific communication skills among doctors that                out (Hawthorne effect) (49).
+
+
+Frontiers in Public Health                                                  11                                                                frontiersin.org
+Knoblauch et al.                                                                                                                               10.3389/fpubh.2025.1596249
+
+
+
+
+Conclusion                                                                                  editing. DS: Writing – review & editing. MM: Writing – review &
+                                                                                            editing. NF: Writing – review & editing. JG: Writing – original draft.
+    The quality of care survey in PHC in Kosovo between 2016
+and 2023 reveals marked progress in infrastructure, clinical
+practices, and hygiene standards, particularly in the management                            Funding
+of NCDs. However, municipal disparities significantly impact
+overall progress and a consistency in achievements. Therefore, a                                The author(s) declare that financial support was received for the
+national intervention is necessary to address the differences in                            research and/or publication of this article. The Accessible Quality
+municipal capacity and especially financial resources. Central                              Healthcare Project (AQH) is a long term Health System Project,
+requirements for standardized equipment and infrastructure                                  funded by the Swiss Agency for Development and Cooperation (SDC)
+must be continuously monitored and enforced, including through                              in three Phases (2015-2027). The Quality of Care (QoC) Study is an
+audits. In addition, the gap in doctor-patient communication and                            inclusive part of the AQH Project.
+the uneven adherence to clinical protocols underscore the need
+for a continued and more focused approach to those areas.
+Advanced training of staff for protocol adherence is necessary,                             Acknowledgments
+and quality monitoring of the protocols must be consistently
+reported at the municipal and central level. In addition, future                                 We would like to thank the Accessible Quality Healthcare Project
+studies can focus on the systemic administrative differences to                             team and specifically Merita Shehu for their support with the field
+better understand disparities at the local level. Kosovo’s                                  work. We warmly thank our local study coordinator Pranvera Krasniqi
+healthcare reforms must prioritise equitable access to care,                                and Myvedete Tershnjaku from the National Institute of Public Health
+sustained investments in healthcare worker training, and                                    Kosovo for their commitment and support in the implementation and
+improvements in patient-provider communication. Strengthening                               quality assurance of the study. Further, we are grateful to Applicable
+the healthcare system’s capacity to deliver high-quality, patient-                          Research Solutions and its staff for ensuring a smooth implementation
+centred care will be essential for Kosovo to achieve its broader                            of data collection and field supervision. Specifically, we would like to
+health goals and align with EU healthcare standards.                                        highlight the excellent work from our data collectors. Lastly, we would
+                                                                                            like to express our gratitude to all participants in our survey including
+                                                                                            facility managers, doctors and patients.
+Data availability statement
+    The datasets presented in this article are not readily available                        Conflict of interest
+because of confidentiality considerations of the public health care
+institutions. Requests to access the datasets should be directed to                             The authors declare that the research was conducted in the
+shege.bahtiri@aqhproject.org.                                                               absence of any commercial or financial relationships that could
+                                                                                            be construed as a potential conflict of interest.
+
+Ethics statement
+                                                                                            Generative AI statement
+    The studies involving humans were approved by Kosovo Doctors
+Chamber, decision reference number: 04/2018. The studies were                                    The author(s) declare that no Gen AI was used in the creation of
+conducted in accordance with the local legislation and institutional                        this manuscript.
+requirements. The participants provided their written informed
+consent to participate in this study.
+                                                                                            Publisher’s note
+Author contributions                                                                            All claims expressed in this article are solely those of the authors
+                                                                                            and do not necessarily represent those of their affiliated
+    AKn: Conceptualization, Writing – original draft. SR: Formal                            organizations, or those of the publisher, the editors and the
+analysis, Writing – review & editing. RC: Writing – original draft. QR:                     reviewers. Any product that may be evaluated in this article, or claim
+Writing – review & editing, Conceptualization. AKa: Methodology,                            that may be made by its manufacturer, is not guaranteed or endorsed
+Writing – review & editing. SB: Methodology, Writing – review &                             by the publisher.
+
+
+
+References
+  1. United Nations, United Nations Kosovo Team. Sustainable development goals |              3. Central Intelligence Agency, U.S.A. Kosovo - 2022 World Factbook Archive. (2022).
+United Nations in Kosovo. (2015). Available online at: https://kosovoteam.un.org/en/        Available online at: https://www.cia.gov/the-world-factbook/about/archives/2022/
+sdgs (Accessed March 16, 2025).                                                             countries/kosovo/#economy (Accessed March 16, 2025).
+  2. World Bank. Kosovo overview: development news, research, data | World                   4. World Bank. Life expectancy at birth, total (years) - Kosovo, World, Albania,
+Bank. (2024). Available online at: https://www.worldbank.org/en/country/kosovo/             Bosnia and Herzegovina, Georgia, Latvia, United States | Data. (2023).
+overview (Accessed March 16, 2025).                                                         Available online at: https://data.worldbank.org/indicator/SP.DYN.LE00.
+
+
+
+Frontiers in Public Health                                                             12                                                                        frontiersin.org
+Knoblauch et al.                                                                                                                                        10.3389/fpubh.2025.1596249
+
+
+
+
+IN?end=2022&locations=XK-1W-AL-BA-GE-LV-US&start=2022&view=bar                                     28. World Health Organization. Service availability and readiness assessment (SARA).
+(Accessed March 16, 2025).                                                                       (2015). Available online at: https://www.who.int/data/data-collection-tools/service-
+                                                                                                 availability-and-readiness-assessment-(sara) (Accessed March 16, 2025).
+  5. Jerliu N, Krasniqi P, Berisha M, Ramadani N. Regular physical activity of older
+people in Kosovo: a population-based survey. Eur J Pub Health. (2015) 25:216. doi:                 29. Mboya D, Mshana C, Kessy F, Alba S, Lengeler C, Renggli S, et al. Embedding
+10.1093/eurpub/ckv175.216                                                                        systematic quality assessments in supportive supervision at primary healthcare level:
+                                                                                                 application of an electronic Tool to Improve Quality of Healthcare in Tanzania. BMC
+   6. Tishukaj F, Shalaj I, Gjaka M, Ademi B, Ahmetxhekaj R, Bachl N, et al. Physical
+                                                                                                 Health Serv Res. (2016) 16:578. doi: 10.1186/s12913-016-1809-4
+fitness and anthropometric characteristics among adolescents living in urban or rural
+areas of Kosovo. BMC Public Health. (2017) 17:711. doi: 10.1186/s12889-017-4727-4                  30. World Health Organization. WHO package of essential noncommunicable (PEN)
+                                                                                                 disease interventions for primary health care. 1st ed. Geneva: World Health Organization
+  7. Obas KA, Bytyci-Katanolli A, Kwiatkowski M, Ramadani Q, Fota N, Jerliu N, et al.            (2020). 1 p.
+Strengthening Primary Healthcare in Kosovo Requires Tailoring Primary, Secondary
+and Tertiary Prevention Interventions and Consideration of Mental Health. Front Public             31. Kosovo Statistics Agency. Kosovo social health statistics 2023. (2024). Available
+Health. (2022) 10:794309. doi: 10.3389/fpubh.2022.794309                                         online at: https://askapi.rks-gov.net/Custom/0d2f0e86-43e6-40ca-a6e8-a2b0ad1db39f.
+                                                                                                 pdf (Accessed March 16, 2025).
+  8. Bytyci-Katanolli A, Merten S, Kwiatkowski M, Obas K, Gerold J, Zahorka M, et al.
+Non-communicable disease prevention in Kosovo: quantitative and qualitative                        32. GAP Institute. Project budget 2023 analysis of Kosovo’s budget revenues and
+assessment of uptake and barriers of an intervention for healthier lifestyles in primary         expenditures. (2022). Available online at: https://www.institutigap.org/
+healthcare. BMC Health Serv Res. (2022) 22:647. doi: 10.1186/s12913-022-07969-5                  documents/32258_projektbuxheti_2023_SHQ(f).pdf (Accessed March 16, 2025).
+  9. Gashi S, Berisha M, Ramadani N, Gashi M, Kern J, Dzakula A, et al. Smoking                    33. World Health Organization. Strategic health infrastructure investments to support
+behaviors in Kosova: results of Steps survey. Zdr Varst. (2017) 56:158–65. doi:                  universal health coverage. (2023). Available online at: https://www.who.int/
+10.1515/sjph-2017-0021                                                                           publications/m/item/strategic-health-infrastructure-investments-to-support-universal-
+                                                                                                 health-coverage (Accessed March 16, 2025).
+  10. Jerliu L. Implementing Kosovo’s tobacco law is a legal and public health priority -
+Kosovo 2.0. (2024). Available online at: https://kosovotwopointzero.com/en/                        34. Kapologwe NA, Meara JG, Kengia JT, Sonda Y, Gwajima D, Alidina S, et al.
+implementing-kosovos-tobacco-law-is-a-legal-and-public-health-priority/                          Development and upgrading of public primary healthcare facilities with essential
+(Accessed March 16, 2025).                                                                       surgical services infrastructure: a strategy towards achieving universal health coverage
+                                                                                                 in Tanzania. BMC Health Serv Res. (2020) 20:218. doi: 10.1186/s12913-020-5057-2
+  11. World Health Organization. Primary health care in Kosovo: rapid assessment.
+(2019).    Available    online    at:    https://iris.who.int/handle/10665/346480                  35. World Health Organization. (2018). Low quality healthcare is increasing the
+(Accessed March 16, 2025).                                                                       burden of illness and health costs globally. Available online at: https://www.who.int/
+                                                                                                 news/item/05-07-2018-low-quality-healthcare-is-increasing-the-burden-of-illness-and-
+ 12. World Health Organization. Rocky road from the Semashko to a new health                     health-costs-globally (Accessed March 16, 2025).
+model. Bull World Health Organ. (2013) 91:320–1. doi: 10.2471/BLT.13.030513
+                                                                                                   36. Jaca A, Malinga T, Iwu-Jaja CJ, Nnaji CA, Okeibunor JC, Kamuya D, et al.
+  13. European Commission. Overview - European Commission. (2024). Available                     Strengthening the health system as a strategy to achieving a universal health coverage
+online        at:         https://health.ec.europa.eu/eu-health-policy/overview_en               in underprivileged communities in Africa: a scoping review. Int J Environ Res Public
+(Accessed March 16, 2025).                                                                       Health. (2022) 19:587. doi: 10.3390/ijerph19010587
+  14. Arenliu Qosaj F, Froeschl G, Berisha M, Bellaqa B, Holle R. Catastrophic                     37. World Health Organization. Primary health care on the road to universal health
+expenditures and impoverishment due to out-of-pocket health payments in Kosovo.                  coverage: 2019 monitoring report. 1st ed. Geneva: World Health Organization
+Cost Eff Resour Alloc. (2018) 16:26. doi: 10.1186/s12962-018-0111-1                              (2021). 1 p.
+  15. Varghese C, Nongkynrih B, Onakpoya I, McCall M, Barkley S, Collins TE. Better                38. Bojaj G, Tahirbegolli B, Beqiri P, Alloqi Tahirbegolli I, Van Poel E, Willems S, et al.
+health and wellbeing for billion more people: integrating non-communicable diseases              Health service management and patient safety in primary care during the COVID-19
+in primary care. BMJ. (2019) 364:l327. doi: 10.1136/bmj.l327                                     pandemic in Kosovo. Int J Environ Res Public Health. (2023) 20:3768. doi:
+                                                                                                 10.3390/ijerph20043768
+  16. Midboe AM, Cucciare MA, Trafton JA, Ketroser N, Chardos JF. Implementing
+motivational interviewing in primary care: the role of provider characteristics. Transl             39. Collins C, Van Poel E, Šantrić Milićević M, Tripkovic K, Adler L, Bjerve Eide T,
+Behav Med. (2011) 1:588–94. doi: 10.1007/s13142-011-0080-9                                       et al. Practice and system factors impact on infection prevention and control in general
+                                                                                                 practice during COVID-19 across 33 countries: results of the PRICOV cross-sectional
+  17. Demaio AR, Nielsen KK, Tersbøl BP, Kallestrup P, Meyrowitsch DW. Primary
+                                                                                                 survey. Int J Environ Res Public Health. (2022) 19:7830. doi: 10.3390/ijerph19137830
+Health Care: a strategic framework for the prevention and control of chronic non-
+communicable disease. Glob Health Action. (2014) 7:24504. doi: 10.3402/gha.v7.24504                40. Pereira VC, Silva SN, Carvalho VKS, Zanghelini F, Barreto JOM. Strategies for the
+                                                                                                 implementation of clinical practice guidelines in public health: an overview of systematic
+  18. World Health Organization. Universal health coverage (UHC). (2025). Available              reviews. Health Res Policy Sys. (2022) 20:13. doi: 10.1186/s12961-022-00815-4
+online at: https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-
+(uhc) (Accessed March 16, 2025).                                                                   41. Koota E, Kaartinen J, Melender HL. Impact of educational interventions for
+                                                                                                 professionals on infection control practices to reduce healthcare-associated infections
+ 19. Hoxha I, Apuk V, Kryeziu B, Rashiti P, Aliu M, Aquines AG, et al. Management of             and prevent infectious diseases: a systematic review. Collegian. (2024) 31:218–31. doi:
+Non-Communicable Diseases in Kosovo: A Scoping Review. Int J Environ Res Public                  10.1016/j.colegn.2024.04.006
+Health. (2023) 20:3299. doi: 10.3390/ijerph20043299
+                                                                                                   42. Charoensri S, Kritmetapak K, Tangpattanasiri T, Pongchaiyakul C. The Impact of
+  20. Tahiri Z, Toçi E, Rrumbullaku L, Hoti K, Roshi E, Burazeri H Patients’ evaluation          New-Onset Diabetes Mellitus and Hypertension on All-Cause Mortality in an
+of primary health care services in Gjilan region, Kosovo | J Public Health | Oxford              Apparently Healthy Population: A Ten-Year Follow-Up Study. Yu L, editor. J Diabetes
+Academic. (2013). Available online at: https://academic.oup.com/jpubhealth/article/36/           Res. (2021) 2021:1–7. doi: 10.1155/2021/3964013
+1/161/1571410?login=false (Accessed March 16, 2025).
+                                                                                                   43. AtienoJalang’o G, Tsolekile LP, Puoane T. Do healthcare workers adhere to
+  21. Republic of Kosovo, Ministry of Health. (2024). Republic of Kosovo health sector           Diabetes clinical care guidelines? A study at a National Hospital, Kenya. J Hypertens.
+strategy 2025-2030. p. 64. Available online at: https://kryeministri.rks-gov.net/wp-             (2014) 3:2167–1095. doi: 10.4172/2167-1095.1000188
+content/uploads/2024/11/Strategjia-Sektoriale-e-Shendetesise-2025-2030-ENG-01.pdf
+(Accessed March 16, 2025).                                                                         44. Nuche-Berenguer B, Kupfer LE. Readiness of Sub-Saharan Africa healthcare
+                                                                                                 systems for the new pandemic, diabetes: a systematic review. J Diabetes Res. (2018)
+  22. Kamberi H, Tanushi V, Kadrija M. View of level of satisfaction among primary               2018:1–12. doi: 10.1155/2018/9262395
+health care workers in Kosovo. (2022). Available online at: https://www.seejph.com/
+index.php/seejph/article/view/339/304 (Accessed March 16, 2025).                                   45. Wiedenmayer K, Ombaka E, Kabudi B, Canavan R, Rajkumar S, Chilunda F, et al.
+                                                                                                 Adherence to standard treatment guidelines among prescribers in primary healthcare
+  23. Obas KA, Gerold J, Bytyçi-Katanolli A, Jerliu N, Kwiatkowski M, Ramadani Q,                facilities in the Dodoma region of Tanzania. BMC Health Serv Res. (2021) 21:1–10. doi:
+et al. Study protocol: a prospective cohort on non-communicable diseases among                   10.1186/s12913-021-06257-y
+primary healthcare users living in Kosovo (KOSCO). BMJ Open. (2020) 10:e038889. doi:
+10.1136/bmjopen-2020-038889                                                                        46. Batbaatar E, Dorjdagva J, Luvsannyam A, Savino MM, Amenta P. Determinants
+                                                                                                 of patient satisfaction: a systematic review. Perspect Public Health. (2017) 137:89–101.
+  24. Donabedian A. The seven pillars of quality. Arch Pathol Lab Med. (1990)                    doi: 10.1177/1757913916634136
+114:1115–8.
+                                                                                                   47. Borowczyk M, Stalmach-Przygoda A, Doroszewska A, Libura M, Chojnacka-
+  25. Donabedian A. The quality of care: how can it be assessed? JAMA. (1988)                    Kuraś M, Małecki Ł, et al. Developing an effective and comprehensive communication
+260:1743–8. doi: 10.1001/jama.1988.03410120089033                                                curriculum for undergraduate medical education in Poland – the review and
+                                                                                                 recommendations. BMC Med Educ. (2023) 23:645. doi: 10.1186/s12909-023-04533-5
+  26. Boller C, Wyss K, Mtasiwa D, Tanner M. Quality and comparison of antenatal care
+in public and private providers in the United Republic of Tanzania. Bull World Health             48. Mirza DM. Are UK communication skills curricula applicable throughout the
+Organ. (2003) PMID: 12751419                                                                     world? Med Educ. (2010) 44:529–30. doi: 10.1111/j.1365-2923.2010.03690.x
+  27. Saric J, Kiefer S, Peshkatari A, Wyss K. Assessing the quality of care at primary            49. Leonard KL, Masatu MC. Using the Hawthorne effect to examine the gap between
+health care level in two pilot regions of Albania. Front Public Health. (2021) 9:747689.         a doctor’s best possible practice and actual performance. J Dev Econ. (2010) 93:226–34.
+doi: 10.3389/fpubh.2021.747689                                                                   doi: 10.1016/j.jdeveco.2009.11.001
+
+
+
+
+Frontiers in Public Health                                                                  13                                                                              frontiersin.org
+
