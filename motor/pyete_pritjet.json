@@ -682,5 +682,61 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Cilat aktivitete ka Ministria e Drejtësisë?",
+  "ka": [
+   "76 aktivitete"
+  ],
+  "nuk": [
+   "MASHTI 3.3.1",
+   "MFPT 2.4.1",
+   "për këtë temë"
+  ]
+ },
+ {
+  "q": "Cilat aktivitete ka MD?",
+  "ka": [
+   "Ministria e Drejtësisë"
+  ],
+  "nuk": [
+   "MFPT 2.4.1"
+  ]
+ },
+ {
+  "q": "Cilat aktivitete ka Zyra e Kryeministrit?",
+  "ka": [
+   "Zyra e Kryeministrit: "
+  ],
+  "nuk": [
+   "MKRS 3.5.3"
+  ]
+ },
+ {
+  "q": "Ministria e Shëndetësisë çfarë ka bërë?",
+  "ka": [
+   "72 aktivitete"
+  ],
+  "nuk": [
+   "për këtë temë"
+  ]
+ },
+ {
+  "q": "Ministria e Punëve të Brendshme plani i punës",
+  "ka": [
+   "presin radhën"
+  ],
+  "nuk": [
+   "për këtë temë"
+  ]
+ },
+ {
+  "q": "Me çfarë merret Ministria e Ekonomisë?",
+  "ka": [
+   "Ministria e Ekonomisë: plani"
+  ],
+  "nuk": [
+   "për këtë temë"
+  ]
  }
 ]

@@ -545,3 +545,16 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
 - **Pret pronarin:** vlerësimet ekzistuese ME 1.2.4, ME 1.2.3, DPTTIK 2.1.5; vlerësimi fiskal i MFPT-së; MMPHI 2.4.13; njoftimet e ndalura; faqja e cituar te ZKM 3.5.7 (KE 2026: f. 40, jo 41).
 - **Radha:** MD (74), MFPT (76), MM (88), MINT (109), MMPHI (156), MPB (178). Mbeten 737 rreshta.
+
+## 25.12.2026 (74) — Ministria e Drejtësisë (+76) dhe karta e ministrisë te «Pyete Kosovën»
+- **MD:** 76 aktivitete, gjithsej 918: Realizuar 47, Pa të dhëna 13, Pjesërisht 8, Vonuar 6, Pretendim i Qeverisë 2. v236. Dy rreshta mungonin te `plani-mungon.json`: MD 2.4.2 (në plan «2..4.2») dhe rreshti pa kod pas 3.3.1 (ligji për personat e zhdukur), te ne MD 3.3.2.
+- **Pse kaq shumë «Realizuar»:** treguesi i planit është shpesh «ligji/udhëzimi i miratuar». Shumica u kryen me vonesë 1–4 vjet dhe kjo shkruhet te secili tekst. «Realizuar» nuk do të thotë se drejtësia u përmirësua.
+- **Burimet kryesore:** KE 2021–2026, raporti 2023 i Strategjisë për Sundimin e Ligjit, raporti gjashtëmujor 2023, Gazeta Zyrtare, lista e ligjeve e Odës së Avokatëve, plani 2025–2027, programi i projektligjeve 2026–2028, Avokati i Popullit (burgjet 2024), MD (marrëveshjet me Francën, 27.7.2026).
+- **Rishikimi i pavarur:** 9 statuse ndryshuan (2.1.9, 2.4.2, 2.6.7, 2.6.8, 2.8.1 → Realizuar; 2.8.2, 2.11.1 → Pjesërisht; 2.9.1, 2.9.2 → Pretendim i Qeverisë, jo «Pjesërisht» siç propozoi rishikuesi, sepse e thotë vetëm ministria), u shtua 3.3.2 dhe rreth 15 tekste u saktësuan. Vërejtjet që ndërronin status ose burim u kontrolluan në dokumentin origjinal.
+- **Rregull koherence:** kur treguesi është koncept-dokumenti dhe vendimi nuk gjendet, por ligji që doli prej tij është në fuqi = «Realizuar» (2.1.9, 2.10.10).
+- **«Pyete Kosovën»:** «Cilat aktivitete ka Ministria e Drejtësisë?» sillte aktivitete të arsimit. Tani pyetja vetëm për një ministri jep kartën e saj: shirit me ngjyra, numrat, shembuj, dhe paralajmërim kur plani i saj nuk është lexuar i gjithi (`MNG`, llogaritet vetë nga `motor/ndertimi.py`). 6 prova të reja te `motor/pyete_pritjet.json`.
+- **Raporti i detajuar:** Ministria e Drejtësisë mungonte në listën e institucioneve (`RAPX`); u shtua.
+- **Arkivi:** 12 dokumente të tjera në radhë për robotin; pas arkivimit lexo KO46/23, koncept-dokumentin e Fondit të Konfiskimit dhe UA 14/2023 e krahaso me MD 2.4.1, 2.4.2 dhe 2.8.1.
+- **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
+- **Pret pronarin:** si më parë (ME 1.2.4, ME 1.2.3, DPTTIK 2.1.5; MFPT; MMPHI 2.4.13; ZKM 3.5.7; njoftimet e ndalura).
+- **Radha:** MFPT (76), MM (88), MINT (109), MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 656 rreshta.

@@ -1,7 +1,10 @@
 # Punët e hapura (4.12.2026, para ngrirjes më 8.12)
 
-## Aktivitetet PKZH (842 nga rreth 1,550)
-- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) dhe ME (+62) dhe ZKM (+68) u plotësuan. Lista: `data/plani-mungon.json`. Radha: MD (74), pastaj të tjerat.
+## Aktivitetet PKZH (918 nga rreth 1,550)
+- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) dhe ME (+62) dhe ZKM (+68) dhe MD (+76) u plotësuan. Lista: `data/plani-mungon.json`. Radha: MFPT (76), pastaj të tjerat.
+- **MD, për t’u konfirmuar:** data e hyrjes në fuqi e marrëveshjeve me Francën (ligjet 11/L-033 dhe 11/L-034, Gazeta Zyrtare); a e miratoi Qeveria Kodin e Procedurës Civile (2.10.3) dhe ndryshimin e ligjit për personat e zhdukur (3.3.2, afati ishte 15.11.2026); a u votua projektligji për Byronë (2.4.1); vendimi për koncept-dokumentin e sanksioneve (2.1.9). Me Chrome: vendimet e Qeverisë 2026.
+- **Në numërimin e përgjithshëm («Sa është realizuar plani?») 17 aktivitetet «Pretendim i Qeverisë, pa verifikim» hyjnë te «në proces»** (`vzCls`), ndonëse nuk kanë dëshmi të pavarur. Nuk u prek, sepse mënyra e vlerësimit pret pronarin. Karta e re e ministrisë i numëron te «pa dëshmi».
+- «Pyete Kosovën»: «Sa është buxheti i Ministrisë së Shëndetësisë?» jep shpenzimet e gjithë Qeverisë; duhet buxheti i ministrisë nga Ligji për Buxhetin 2026.
 - **ZKM, për t’u konfirmuar me burim zyrtar:** Ligji 08/L-287 për Këshillin e Sigurisë: data në Gazetën Zyrtare, hyrja në fuqi dhe kërkesa në Gjykatën Kushtetuese (4.2.1; portalet: botuar më 10.12.2026); çfarë ndodhi në Kuvend me projektligjin për aktet juridike (2.1.2); data e memorandumit me Mbretërinë e Bashkuar (2.6.1, faqja e Kuvendit 403); koncept-dokumenti për Agjencinë për Zhvillim (2.4.1); raporti i AIP-së 2025 (5.4.2).
 - **ZKM, pa dëshmi (18 «Pa të dhëna»):** kryesisht komunikimi me publikun (5.x) dhe hetimi i aksidenteve ajrore (4.x). Me Chrome: konferencat dhe kalendari në kryeministri.rks-gov.net, faqja e KHAIA-s.
 - **ZKM 3.5.7 (vlerësim ekzistues, nuk u prek):** citon KE 2026 f. 41; sistemi i përbashkët për rastet e diskriminimit është në f. 40. Pret pronarin.

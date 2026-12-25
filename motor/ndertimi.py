@@ -24,6 +24,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("RZM", R / "data" / "realizimi-matja.json", "json", "RZM"),
     ("PKZH", R / "data" / "aktivitetet-pkzh.json", "list", "PKZH"),
     ("PKK", R / "data" / "kodet-e-ndryshuara.json", "json", "PKK"),
+    ("MNG", R / "data" / "plani-mungon.json", "mungon", "MNG"),   # sa aktivitete të planit mbeten për t'u lexuar, sipas ministrisë
     ("KM", R / "data" / "pohimet-partive.json", "line", "KM"),
     ("QL", R / "data" / "qellimet", "qell", "MGOAL"),
     ("KD", R / "data" / "komunat-dokumentet.json", "json", "KOMDOK"),
@@ -95,6 +96,12 @@ def main():
             print("MUNGON shenja", shenja); sys.exit(2)
         if forma == "kap":
             data = {k: {"b": v["buxheti_final"], "s": v["shpenzuar"], "p": v["pct_raportuar"] or v["pct"], "u": v["burimi"], "n": v["shenim"]} for k, v in data["rreshtat"].items()}
+        if forma == "mungon":   # MZHR është lexuar me kodet DZHR
+            ka = {x[0] for x in json.loads((R / "data" / "aktivitetet-pkzh.json").read_text(encoding="utf-8"))}
+            nr = {}
+            for x in data["aktivitetet"]:
+                if x["i"] != "MZHR" and x["i"] + " " + x["k"] not in ka: nr[x["i"]] = nr.get(x["i"], 0) + 1
+            data = dict(sorted(nr.items()))
         if forma == "shifrat":
             data = shifrat_e_faqes.ndreq(json.loads(m.group(1)[len("var D = "):-1]), data, json.loads((R / "data" / "series.json").read_text(encoding="utf-8")))
         new = ser(data, forma, name)
