@@ -601,5 +601,86 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Kodi i sjelljes për drejtuesit e ndërmarrjeve publike",
+  "ka": [
+   "ME 3.1.3"
+  ],
+  "nuk": [
+   "Të drejtat e platformës"
+  ]
+ },
+ {
+  "q": "a lejohet ta kopjoj kodin e platformës",
+  "ka": [
+   "Të drejtat e platformës"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "kush i ka të drejtat e faqes",
+  "ka": [
+   "Të drejtat e platformës"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "identiteti elektronik eid",
+  "ka": [
+   "ME 2.1.6"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "ligji i ri për energjinë elektrike a ka hyrë në fuqi",
+  "ka": [
+   "ME 1.1.2"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "sa kushton rryma",
+  "ka": [
+   "€cent/kWh"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "a janë mbajtur ankandet për energji nga dielli",
+  "ka": [
+   "ME 1.1.7"
+  ],
+  "nuk": [
+   "€cent/kWh"
+  ]
+ },
+ {
+  "q": "strategjia e energjisë",
+  "ka": [
+   "ME 1.1.9"
+  ],
+  "nuk": [
+   "€cent/kWh"
+  ]
+ },
+ {
+  "q": "Kosova A",
+  "ka": [
+   "ME 1.2.1"
+  ],
+  "nuk": [
+   "undefined"
+  ]
  }
 ]

@@ -525,3 +525,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN, tetor 2026 (konfirmuar nga API-ja e FMN-së):** rritja 2026 3.5% (ishte 3.3%), inflacioni 6.8% (5.9%), llogaria korrente −9.3% (−10.5%), deficiti 2.4% (1.6%), borxhi 18.1%; deficiti 2024/2025 u rishikua 0.2/0.7%.
 - U shtua krahasimi i inflacionit me eurozonën (BQE 17.12.2026: 3.1%). `prc_hicp_manr` i Eurostatit ngriu te 12/2025; përdoret `prc_hicp_minr`.
 - **Pret pronarin:** vlerësimi i qëllimit fiskal të MFPT-së citon ende parashikimin e prillit (1.6%) dhe thotë «brenda rregullës fiskale»; sipas porosisë vlerësimet nuk preken, por FMN tani pret 2.4% kundrejt kufirit 2%.
+
+## 25.12.2026 (72) — Ministria e Ekonomisë (+62)
+- **ME:** 62 aktivitete, gjithsej 774: Realizuar 23, Pjesërisht 14, Pa të dhëna 14, Vonuar 11. v234.
+- **Burimet kryesore:** KE 2022-2026, raporti gjashtëmujor 2023, PRE 2022-2024, Buxheti 2026 (f. 173-175), Plani Kombëtar 2025-2027, vendimet 9.10.2024 dhe 8.12.2026, Banka Botërore (KODE), ARKEP 2024, raporti minerar 2022, UNDP, KDI, INDEP. 13 nga 20 dokumentet e reja u arkivuan; 7 jo (404/403).
+- **Rishikimi i pavarur:** 4 ndryshime statusi (ekodizajni → Vonuar; siguria kibernetike e energjisë dhe dokumenti për KREN → Pa të dhëna; projektligji për komunikimet → Pjesërisht, njësoj si projektligjet e energjisë), rreth 20 tekste. Propozimi «Realizuar» për projektligjet nuk u pranua: ligji ende nuk vlen për qytetarin. Miratimi i 14 prillit 2026 për energjinë elektrike nuk u vërtetua, prandaj nuk u shkrua.
+- **Mësim:** Qeveria shkroi në tetor 2024 se PKEK «u miratua»; raporti i vetë ministrisë dhe KE 2026 thonë të kundërtën (ME 1.1.11). Burimi qeveritar krahasohet gjithmonë.
+- **«Pyete Kosovën» (gjetur nga porta):** titulli «Kodi i sjelljes për drejtuesit…» hapte kartën e të drejtave të platformës; pyetjet për ligje, strategji dhe ankande të energjisë hapnin çmimin e rrymës. U rregulluan, me 9 raste të reja te `motor/pyete_pritjet.json`; u provuan të 774 titujt.
+- **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
+- **Pret pronarin:** ME 1.2.4, ME 1.2.3 (faqja) dhe DPTTIK 2.1.5, shih `data/punet-e-hapura.md`; edhe të mëparshmet (vlerësimi fiskal i MFPT-së, MMPHI 2.4.13, njoftimet e ndalura).
+- **Radha:** ZKM (68), MD (74), MFPT (76), MM (88), MINT (109), MMPHI (156), MPB (178). Mbeten 805 rreshta.

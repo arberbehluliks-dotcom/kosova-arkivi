@@ -1,8 +1,13 @@
 # Punët e hapura (4.12.2026, para ngrirjes më 8.12)
 
-## Aktivitetet PKZH (712 nga rreth 1,550)
-- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) u plotësuan. Lista: `data/plani-mungon.json`. Radha: ME (62), pastaj të tjerat.
+## Aktivitetet PKZH (774 nga rreth 1,550)
+- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) dhe ME (+62) u plotësuan. Lista: `data/plani-mungon.json`. Radha: ZKM (68), pastaj të tjerat.
 - **Chrome:** vendimet e të gjitha mbledhjeve të Qeverisë 2025–2026, për të parë a u miratuan projektligjet për tokën bujqësore, veterinarinë, farërat, pesticidet dhe regjistrimin e bujqësisë.
+- **ME, sapo të dalë burimi zyrtar (Kuvendi ose Gazeta Zyrtare):** ligjet për Rregullatorin e Energjisë (11/L-029), efiçiencën, komunikimet elektronike (11/L-049) dhe ndryshimet klimatike; portalet raportuan votimin e dytë më 24.12.2026. Prek ME 1.1.3, 1.1.17, 2.2.8. Ligjet për energjinë dhe energjinë elektrike: gjendja në Kuvend (ME 1.1.1, 1.1.2).
+- **ME, pa dëshmi (14 «Pa të dhëna»):** bursat e minierave, analiza e Trepçës, studimi i minierave, softueri i ndërmarrjeve publike, 27 investimet, ndërtesa model në ITP, korridori 5G, studimi i gazit i MCC-së, miratimi i koncept-dokumentit për BRE (1.1.5), UA 02/2023 dhe Rregullorja 05/2023 për Shërbimin Gjeologjik (4.1.3), Laboratori sot (4.2.3). Me Chrome: faqet me.rks-gov.net dhe vendimet e Qeverisë.
+- **ME, dokumente që roboti nuk i merr (404/403):** raporti i programit të energjisë 2024, regjistri dhe kodi i ndërmarrjeve publike, prezantimi i AKEE-së 2022, raporti i pestë EED 2021, ODYSSEE 2023. Ruaji me Chrome.
+- **Pret pronarin (vlerësime ekzistuese që rishikuesi i gjeti të gabuara; nuk u prekën):** ME 1.2.4 «Pa të dhëna» → «Realizuar» (KE 2023, f. 113-114: plani i gazit u përfundua); ME 1.2.3 faqja e KE 2026 është 91, jo 94; DPTTIK 2.1.5 «Realizuar» bie ndesh me ME 2.1.9 (rrjeti 5G në ITP ende punë për t’u kryer në planin 2025-2027, f. 8, dhe Buxhetin 2026, f. 174).
+- «Pyete Kosovën»: pyetja «Kosova B» e nxjerr të parin aktivitetin për Kosova A (të dytin atë për Kosova B); rendit sipas shkronjës.
 - **Kod i dyfishtë në plan:** MSH 2.6.1 (rreshti i dytë, «Edukimi dhe shpërndarja e burimeve njerëzore sipas Planit») pret një zgjidhje për kodin; prova: rreth 183 specializantë të mjekësisë familjare (raporti gjashtëmujor 2023).
 - **MASHTI:** disa nga 59 rreshtat e rinj kanë qelizë bosh në plan, por karta shkruan €0; kontrollo me fotot e faqeve 50–53 dhe shëno «pa shumë» ku duhet.
 - **Chrome:** ruaj Planin Strategjik të IPK-së (ipkmasht.rks-gov.net) dhe programin MASHTI/ASCAP për gjuhën shqipe 2024; roboti nuk i mori.
