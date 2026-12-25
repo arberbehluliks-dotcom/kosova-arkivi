@@ -290,6 +290,12 @@
   "sha256": "0d87073ca6672926320eb4cf9742d23281b1c3a9b7e03c944b0714b94dd358b6",
   "wayback": "https://web.archive.org/web/20240812122649/https://civikos.net/wp-content/uploads/2024/03/Raporti-i-vleresimit-te-Strategjise_Alb.pdf"
  },
+ "data.consilium.europa.eu/pdf-695ba1c7.pdf": {
+  "burimi": "https://data.consilium.europa.eu/doc/document/WK-14930-2026-INIT/en/pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "2a13e0dbb2df291c4a3dfa292819aa1dc2cafbcc693a92ddf95ffc1ae6facd73",
+  "wayback": ""
+ },
  "decan.rks-gov.net/Document-1-ec157162.pdf": {
   "burimi": "https://decan.rks-gov.net/wp-content/uploads/2026/07/Document-1.pdf",
   "sha256": "d0de765758cb8f327170a50228d7fc07f4c7a9a6b6b9c18b791cb893656b11f0",
@@ -1651,6 +1657,12 @@
   "pret_hapesire": "2026-12-25",
   "sha256": "ea362c4e3e4d33304eab7a48008ef2bc6fbcd363e961c85390b9f404bcae957c",
   "wayback": "https://web.archive.org/web/20250514175402/https://indep.info/wp-content/uploads/2022/03/INDEP_Natural-Gas-as-an-Option_30032022.pdf"
+ },
+ "infrakos.com/Infrakos_PPR_2025-4566ee2c.pdf": {
+  "burimi": "https://infrakos.com/wp-content/uploads/2026/09/Infrakos_PPR_2025.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "c3a6e5b9be97dd84181565eea8745b00d23127038776097916dfc7ab84f98df9",
+  "wayback": ""
  },
  "integrimievropian.rks-gov.net/1.1.1.1-e1d9a1d9.pdf": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/1.1.1.1.pdf",
@@ -6421,6 +6433,12 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "www.mit-ks.net/2025_02_26_094035_ITS_Action_Plan_2024-2026-0ed33923.pdf": {
+  "burimi": "https://www.mit-ks.net/repository/docs/2025_02_26_094035_ITS_Action_Plan_2024-2026.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "705b21b43c04a540e0ab696060f7c98a54f1cde1449b58b156f732baaaa118b2",
+  "wayback": ""
+ },
  "www.moe.gov.sg/c483088f-19b8-4bf3-8014-3591d4cc44b9-f16aab86.pdf": {
   "burimi": "https://www.moe.gov.sg/media/newsroom/news/press/2026/c483088f-19b8-4bf3-8014-3591d4cc44b9.pdf",
   "sha256": "1e0f4efd6ab4783bebad4a1a164c38787d52cf7c881cf7baaeda55215cf72ca3",
@@ -6525,11 +6543,29 @@
   "verifikuar": "2026-12-09",
   "wayback": ""
  },
+ "www.transport-community.org/Action-Plans-and-the-EU-Acquis-Progress-Report-digital-e5f959fc.pdf": {
+  "burimi": "https://www.transport-community.org/wp-content/uploads/2025/05/Action-Plans-and-the-EU-Acquis-Progress-Report-digital.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "1fff977bac7295678b6be57aa315fe8b78a6cca381f54ddc4ac106ae45ab9520",
+  "wayback": ""
+ },
+ "www.transport-community.org/Conclusions-28-TC-Rail-draft-266b1ce3.pdf": {
+  "burimi": "https://www.transport-community.org/wp-content/uploads/2026/10/Conclusions-28-TC-Rail-draft.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "1d80ab12307bd2a583ec49c3004a0300def0bfc06965e2d9bd0e06ced403e061",
+  "wayback": ""
+ },
  "www.transport-community.org/Preliminary-data-on-road-fatalities-for-2025-for-publishing-d3a7a620.pdf": {
   "burimi": "https://www.transport-community.org/wp-content/uploads/2026/05/Preliminary-data-on-road-fatalities-for-2025-for-publishing.pdf",
   "sha256": "cf326e96ba9a9692b79accc968186729e9fdd7c7aeb539d173196bfb930ba00c",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.transport-community.org/Preliminary-data-on-road-fatalities-for-2025-for-publishing-d3a7a620.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.transport-community.org/Smart-and-Sustainable-Strategy-2025_Progress_report_FINAL-fd209545.pdf": {
+  "burimi": "https://www.transport-community.org/wp-content/uploads/2025/12/Smart-and-Sustainable-Strategy-2025_Progress_report_FINAL.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "6768108104bcce7cf28fd73ec79ebd17412ff2124cdd83a7f262175dbc2867f1",
   "wayback": ""
  },
  "www.undp.org/29_07_2024_roadmap_publication-6ab64f7f.pdf": {

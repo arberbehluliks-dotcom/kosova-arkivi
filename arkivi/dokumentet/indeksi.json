@@ -15534,17 +15534,115 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://data.consilium.europa.eu/doc/document/WK-14930-2026-INIT/en/pdf": {
+   "statusi": "ruajtur",
+   "skedari": "data.consilium.europa.eu/pdf-695ba1c7.pdf",
+   "teksti": "data.consilium.europa.eu/pdf-695ba1c7.txt",
+   "bajte": 14011475,
+   "sha256": "2a13e0dbb2df291c4a3dfa292819aa1dc2cafbcc693a92ddf95ffc1ae6facd73",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "Komuniteti i Transportit, raporti i përparimit të planeve të veprimit 2026 (dokument i Këshillit të BE-së)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.transport-community.org/wp-content/uploads/2025/05/Action-Plans-and-the-EU-Acquis-Progress-Report-digital.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.transport-community.org/Action-Plans-and-the-EU-Acquis-Progress-Report-digital-e5f959fc.pdf",
+   "teksti": "www.transport-community.org/Action-Plans-and-the-EU-Acquis-Progress-Report-digital-e5f959fc.txt",
+   "bajte": 3443011,
+   "sha256": "1fff977bac7295678b6be57aa315fe8b78a6cca381f54ddc4ac106ae45ab9520",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "Komuniteti i Transportit, raporti i përparimit 2024",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.transport-community.org/wp-content/uploads/2025/12/Smart-and-Sustainable-Strategy-2025_Progress_report_FINAL.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.transport-community.org/Smart-and-Sustainable-Strategy-2025_Progress_report_FINAL-fd209545.pdf",
+   "teksti": "www.transport-community.org/Smart-and-Sustainable-Strategy-2025_Progress_report_FINAL-fd209545.txt",
+   "bajte": 1013759,
+   "sha256": "6768108104bcce7cf28fd73ec79ebd17412ff2124cdd83a7f262175dbc2867f1",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "Komuniteti i Transportit, strategjia për lëvizje të qëndrueshme, raporti 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.transport-community.org/wp-content/uploads/2026/10/Conclusions-28-TC-Rail-draft.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.transport-community.org/Conclusions-28-TC-Rail-draft-266b1ce3.pdf",
+   "teksti": "www.transport-community.org/Conclusions-28-TC-Rail-draft-266b1ce3.txt",
+   "bajte": 169326,
+   "sha256": "1d80ab12307bd2a583ec49c3004a0300def0bfc06965e2d9bd0e06ced403e061",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "Komuniteti i Transportit, komiteti për hekurudhat, tetor 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.mit-ks.net/repository/docs/2025_02_26_094035_ITS_Action_Plan_2024-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.mit-ks.net/2025_02_26_094035_ITS_Action_Plan_2024-2026-0ed33923.pdf",
+   "teksti": "www.mit-ks.net/2025_02_26_094035_ITS_Action_Plan_2024-2026-0ed33923.txt",
+   "bajte": 765336,
+   "sha256": "705b21b43c04a540e0ab696060f7c98a54f1cde1449b58b156f732baaaa118b2",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "Plani i veprimit për sistemin inteligjent të transportit 2024-2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://infrakos.com/wp-content/uploads/2026/08/PPR-Kosovo-Route-10-Jan-June-2026.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 404",
+   "provuar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "INFRAKOS, raporti i Linjës 10, janar-qershor 2026"
+  },
+  "https://infrakos.com/wp-content/uploads/2026/09/Infrakos_PPR_2025.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "infrakos.com/Infrakos_PPR_2025-4566ee2c.pdf",
+   "teksti": "infrakos.com/Infrakos_PPR_2025-4566ee2c.txt",
+   "bajte": 7833343,
+   "sha256": "c3a6e5b9be97dd84181565eea8745b00d23127038776097916dfc7ab84f98df9",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "INFRAKOS, raporti i Linjës 10 për vitin 2025",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://infrakos.com/wp-content/uploads/2025/05/Annual-Report-2024.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 404",
+   "provuar": "2026-12-25",
+   "grupi": "MMPHI",
+   "titulli": "INFRAKOS, raporti vjetor 2024"
   }
  },
  "azhurnuar": "2026-12-25",
  "permbledhje": {
-  "ruajtur": 1066,
-  "dështuar": 66,
+  "ruajtur": 1072,
+  "dështuar": 68,
   "tepër i madh": 0,
   "jo-dokument": 16,
   "pret hapësirë": 0,
-  "bajte": 2254253048,
+  "bajte": 2281489298,
   "kufiri": 3000000000,
-  "total_urla": 1126
+  "total_urla": 1134
  }
 }
