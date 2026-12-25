@@ -442,13 +442,13 @@
   "burimi": "https://dragash.rks-gov.net/wp-content/uploads/2025/09/Raporti-i-degjimeve-per-Buxhetin-e-vitit-2026.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "977784ecf58e5ffea98a47c5070e7d2fcb1252bc795a00cdfed83d019629fc0a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225105643/https://dragash.rks-gov.net/wp-content/uploads/2025/09/Raporti-i-degjimeve-per-Buxhetin-e-vitit-2026.pdf"
  },
  "dragash.rks-gov.net/Raporti-i-degjimeve-per-KAB-2027-2029-be348584.docx": {
   "burimi": "https://dragash.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-degjimeve-per-KAB-2027-2029.docx",
   "pret_hapesire": "2026-12-25",
   "sha256": "fe256f5b7fca888dfed53d28e6b7cbe723cb54f9de02dd9da5fdd38aeab641e0",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225105710/https://dragash.rks-gov.net/wp-content/uploads/2026/06/Raporti-i-degjimeve-per-KAB-2027-2029.docx"
  },
  "dragash.rks-gov.net/Raporti-i-realizimit-te-buxhetit-janar-qershor-2025-bc8a27c0.docx": {
   "burimi": "https://dragash.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-realizimit-te-buxhetit-janar-qershor-2025.docx",
@@ -643,7 +643,7 @@
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Proceverbal-i-pergjithshem-nga-degjimet-buxhetore-PDF.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "a6ab8ec9864fb124755be63605fa15c1faf87821d7918fb584f23382c7ae2833",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225105754/https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Proceverbal-i-pergjithshem-nga-degjimet-buxhetore-PDF.pdf"
  },
  "ferizaj.rks-gov.net/Raporti-Financiar-Janar-Mars-2026-PDF-7500aafb.pdf": {
   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/08/Raporti-Financiar-Janar-Mars-2026-PDF.pdf",
@@ -812,7 +812,7 @@
   "burimi": "https://gjakova.rks-gov.net/wp-content/uploads/2025/11/Degjimet-buxhetore-2026-Raporti.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "8f5293354e9cf692fea64de4cf842827d294eb5631c4f7863bee2cc7b4fe337e",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225105816/https://gjakova.rks-gov.net/wp-content/uploads/2025/11/Degjimet-buxhetore-2026-Raporti.pdf"
  },
  "gjakova.rks-gov.net/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029-66bbc0ea.pdf": {
   "burimi": "https://gjakova.rks-gov.net/wp-content/uploads/2025/08/Draft-Plani-i-Veprimit-per-Transparence-ne-Komune-2026-2029.pdf",
@@ -1098,7 +1098,7 @@
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2025/07/RAPORTI-I-DEGJIMEVE-BUXHETORE-KAB-2026-2028.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "78428f6e91145fc5d738dc436d832ce67d0325c534c749c3b61e6fb615302938",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225105846/https://gllogoc.rks-gov.net/wp-content/uploads/2025/07/RAPORTI-I-DEGJIMEVE-BUXHETORE-KAB-2026-2028.pdf"
  },
  "gllogoc.rks-gov.net/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026-670d2727.pdf": {
   "burimi": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/08/Raport-i-gjashtemujor-i-punes-Janar-Qershor-2026.pdf",
@@ -1432,7 +1432,8 @@
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2025/10/Raporti-i-degjimeve-buxhetore-per-Draft-Buxhetit-2026-2028.docx",
   "pret_hapesire": "2026-12-25",
   "sha256": "50240fc22c54ee9a001b0d0c572641ddf1c89b999ab4fd1e6fcff6ab72da2a9b",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "haniielezit.rks-gov.net/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane--9befd8da.pdf": {
   "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-permbushjes-se-obligimeve-te-komunave-nga-Agjenda-Evropiane-pe.pdf",
@@ -1650,13 +1651,13 @@
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-degjimeve-publike-me-qytetareper-Kornizen-Afatmesme-Buxhetore-KAB2026–2028.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "aafd710797d2eb214eb21c6ecfedde3bd907d01604b2ae45da770b49e0a7cb51",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260607100151/https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-degjimeve-publike-me-qytetareper-Kornizen-Afatmesme-Buxhetore-KAB2026%E2%80%932028.pdf"
  },
  "istog.rks-gov.net/Raport-nga-procesi-i-konsultimit-publik-me-qytetare-per-Degjimin-Publi-716e2f79.pdf": {
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-konsultimit-publik-me-qytetare-per-Degjimin-Publik-per-Draft-Buxhetin-e-Komunes-se-Istogut-per-vitet-2026–2028.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "c9fe8f0e99080c5f15f096eea5f8b8587ef763901d5b2cdfd6e2efdce9dd337c",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225105957/https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-konsultimit-publik-me-qytetare-per-Degjimin-Publik-per-Draft-Buxhetin-e-Komunes-se-Istogut-per-vitet-2026%E2%80%932028.pdf"
  },
  "istog.rks-gov.net/Raporti-mujor-i-Pranimeve-dhe-Shpenzimeve-Buxhetore-DHJETOR-2025-8f522a51.xlsx": {
   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/01/Raporti-mujor-i-Pranimeve-dhe-Shpenzimeve-Buxhetore-DHJETOR-2025.xlsx",
@@ -3099,19 +3100,19 @@
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Komuna-Hani-i-Elezit.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "432396031e0988f1631a8417d1545ce2e7fdb025a599562dd43645b91bd73abb",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110047/https://mapl.rks-gov.net/wp-content/uploads/2026/08/Komuna-Hani-i-Elezit.pdf"
  },
  "mapl.rks-gov.net/Komuna-Kllokot-4861ce69.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Komuna-Kllokot.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "58059b7cdff0e6a119a541a797ff75f4afb2d322347f620e04ab415112d740fa",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110109/https://mapl.rks-gov.net/wp-content/uploads/2026/08/Komuna-Kllokot.pdf"
  },
  "mapl.rks-gov.net/Komuna-Ranillug-f839e351.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/08/Komuna-Ranillug.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "90292e36fbe4a84ccbb02f596d4b4bb47bdeb9772c25567f5c6546a034d58058",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110135/https://mapl.rks-gov.net/wp-content/uploads/2026/08/Komuna-Ranillug.pdf"
  },
  "mapl.rks-gov.net/MPG-2025-Shq-f9f6108d.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2025/11/MPG-2025-Shq.pdf",
@@ -4009,93 +4010,93 @@
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-shpenzimeve-Janar-Qershor-2026-Excel.xlsx",
   "pret_hapesire": "2026-12-25",
   "sha256": "aadba4c6f412adc2db9a796f0e1c82e5f098bca562cb260c246671e7e905775a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110157/https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-shpenzimeve-Janar-Qershor-2026-Excel.xlsx"
  },
  "obiliq.rks-gov.net/Raporti-i-shpenzimeve-Janar-Qershor-2026-PDF-8770426b.pdf": {
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-shpenzimeve-Janar-Qershor-2026-PDF.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "91a4c44bfa4da48480a8863df11cfca44ddb4cafc63e033d19ba968a8481eda5",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110218/https://obiliq.rks-gov.net/wp-content/uploads/2026/08/Raporti-i-shpenzimeve-Janar-Qershor-2026-PDF.pdf"
  },
  "obiliq.rks-gov.net/Raporti-per-mbajtjen-e-Degjimeve-Publike-Buxhetore-2026-2028-PDF-SCAN-16f73fd3.pdf": {
   "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2025/10/Raporti-per-mbajtjen-e-Degjimeve-Publike-Buxhetore-2026-2028-PDF-SCAN.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "d34425adc20f4ce0d2b75bade8fd405b05c3565114ec7cd04ab091873774c3cd",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110240/https://obiliq.rks-gov.net/wp-content/uploads/2025/10/Raporti-per-mbajtjen-e-Degjimeve-Publike-Buxhetore-2026-2028-PDF-SCAN.pdf"
  },
  "oik-rks.org/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM--1ac0c9a0.pdf": {
   "burimi": "https://oik-rks.org/wp-content/uploads/2025/06/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM-2024_compressed.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "db1ce9e483dcad05ef5a29511f1d0d8b501276454e1d4b89cbb07dd6281a4859",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110425/https://oik-rks.org/wp-content/uploads/2025/06/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM-2024_compressed.pdf"
  },
  "oik-rks.org/organized-1-738603cf.pdf": {
   "burimi": "https://oik-rks.org/wp-content/uploads/2026/09/organized-1.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "d04bac74c94ab4ed08f0c4504c898f98f648fa0765f8080d2441f3547bcfac16",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110453/https://oik-rks.org/wp-content/uploads/2026/09/organized-1.pdf"
  },
  "oik-rks.org/organized-2-c3c73a3e.pdf": {
   "burimi": "https://oik-rks.org/wp-content/uploads/2025/12/organized-2.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "586eaa7fbcbe14181e802a4bbfea3e16ebef87b117cf9bdd07f80748c8f1c810",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110514/https://oik-rks.org/wp-content/uploads/2025/12/organized-2.pdf"
  },
  "ojqfinancime.rks-gov.net/RAPORTI-PER-FINANCIM-TE-OJQ-ve-per-vitin-2024-1-161ad0d1.pdf": {
   "burimi": "https://ojqfinancime.rks-gov.net/wp-content/uploads/2026/03/RAPORTI-PER-FINANCIM-TE-OJQ-ve-per-vitin-2024-1.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "17eb55d2a383430c29659cb447fe4e16622ee1d784b7fe899e5ab6c762775165",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110539/https://ojqfinancime.rks-gov.net/wp-content/uploads/2026/03/RAPORTI-PER-FINANCIM-TE-OJQ-ve-per-vitin-2024-1.pdf"
  },
  "ojqfinancime.rks-gov.net/Raporti-Vjetor-per-fionancim-2025-SHQIP-1-8ab7783a.pdf": {
   "burimi": "https://ojqfinancime.rks-gov.net/wp-content/uploads/2026/06/Raporti-Vjetor-per-fionancim-2025-SHQIP-1.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "847b6d83506715d8a087ecc382705e5830f9ce2a0efb75c8b02a214f0cd3f3a8",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110618/https://ojqfinancime.rks-gov.net/wp-content/uploads/2026/06/Raporti-Vjetor-per-fionancim-2025-SHQIP-1.pdf"
  },
  "ojqfinancime.rks-gov.net/RaportiVjetor_per_financim_2023SQ-e47d8438.pdf": {
   "burimi": "https://ojqfinancime.rks-gov.net/wp-content/uploads/2024/06/RaportiVjetor_per_financim_2023SQ.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "69808388861a8f0a85212dba9a134d74ea3e6bbf0d3b3924af16ff9db6e1d537",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20250712002708/https://ojqfinancime.rks-gov.net/wp-content/uploads/2024/06/RaportiVjetor_per_financim_2023SQ.pdf"
  },
  "omik.osce.org/522895-47ed0ca3.pdf": {
   "burimi": "https://omik.osce.org/sites/default/files/f/documents/6/3/522895.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "c8b69860d01e9e41537ffc1d4710d6302890e001fe701d20df9088d7eae925c4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110820/https://cdn.osce.org/sites/default/files/f/documents/6/3/522895.pdf"
  },
  "omik.osce.org/568465_0-fd1812b3.pdf": {
   "burimi": "https://omik.osce.org/sites/default/files/f/documents/1/8/568465_0.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "29112c87e78409d03c1d3c8f2f9bde84f77bc17ffab592ad6e70d436470fb5f4",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110850/https://cdn.osce.org/sites/default/files/f/documents/1/8/568465_0.pdf"
  },
  "omik.osce.org/Info_Sheet_CCs_2025_ENG_clean-57b183e5.pdf": {
   "burimi": "https://omik.osce.org/sites/default/files/documents/publications/2026/04/Info_Sheet_CCs_2025_ENG_clean.pdf",
   "sha256": "5a60d7bfc65a256c319c9c94a83de73f8bb0c5dc9213c80ecb00fec5aaabf5d2",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/omik.osce.org/Info_Sheet_CCs_2025_ENG_clean-57b183e5.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110923/https://omik.osce.org/sites/default/files/documents/publications/2026/04/Info_Sheet_CCs_2025_ENG_clean.pdf"
  },
  "omik.osce.org/Property-Rights-Monitor-2021-2025_final-clean-c0c60e6d.pdf": {
   "burimi": "https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf",
   "sha256": "a42c6a99343f7bb5761ae488aee8a39229ac62badbad30dd72659263eeb00f80",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/omik.osce.org/Property-Rights-Monitor-2021-2025_final-clean-c0c60e6d.pdf",
   "verifikuar": "2026-12-09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225110947/https://omik.osce.org/sites/default/files/documents/publications/2026/06/Property%20Rights%20Monitor%202021-2025_final%20clean.pdf"
  },
  "omk-rks.org/Raport-i-punes-per-vitin-2024-c5e44c00.pdf": {
   "burimi": "https://omk-rks.org/wp-content/uploads/Raport-i-punes-per-vitin-2024.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "9df24c3fa2d6eb09c5ce0b8095b4f96ab896ce46291fbab99575233eca47d06f",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225111008/https://omk-rks.org/wp-content/uploads/Raport-i-punes-per-vitin-2024.pdf"
  },
  "opendatakosovo.org/AL-Open-Governance-Office-of-the-PrimeMinister-9aceba4d.pdf": {
   "burimi": "https://opendatakosovo.org/wp-content/uploads/2024/01/AL-Open-Governance-Office-of-the-PrimeMinister.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "cee7fbf591c07dc6775676b8ef529527618684b0bd1a9bbc6fe0e7f5f0521519",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225111032/https://opendatakosovo.org/wp-content/uploads/2024/01/AL-Open-Governance-Office-of-the-PrimeMinister.pdf"
  },
  "partesh.rks-gov.net/Fin.9-mesecni-izv-c26bbbdb.pdf": {
   "burimi": "https://partesh.rks-gov.net/wp-content/uploads/2026/11/Fin.9-mesecni-izv.pdf",
