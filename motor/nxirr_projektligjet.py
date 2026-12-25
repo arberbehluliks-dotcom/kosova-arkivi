@@ -1,48 +1,43 @@
 #!/usr/bin/env python3
-"""Nxjerr projektligjet nga Programi i Projektligjeve 2026–2028 (dokumenti i arkivuar) te data/projektligjet-2026-2028.json."""
+"""Nxjerr projektligjet nga Programi i Projektligjeve 2026–2028 (botimi i 6 tetorit 2026, vendimi 01/05) te data/projektligjet-2026-2028.json.
+Botimi i mëparshëm (20.2.2026, 174 projektligje) mbetet në arkiv; numrat e tij nuk përputhen me këta."""
 import re, json, glob, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
-F = glob.glob(str(R / "arkivi/dokumentet/kryeministri.rks-gov.net/Programi-i-Projekligjeve-per-vitet-2026-2028-*.txt"))[0]
-L = [re.sub(r"[\ue000-\uf8ff]", "", x) for x in open(F, encoding="utf-8").read().split("\n")]
+F = glob.glob(str(R / "arkivi/dokumentet/kryeministri.rks-gov.net/PROGRAMI-I-PROJEKTLIGJEVE-PER-VITET-2026-2028-*.txt"))[0]
+L = re.sub(r"[\ue000-\uf8ff]", "", open(F, encoding="utf-8").read()).replace("\f", "\n").split("\n")
 HD = re.compile(r"^\s*([IVX]+)\.\s+((?:ZYRA|MINISTRIA).*)$")
-ENT = re.compile(r"^\s{0,8}(\d{1,3})\s+(?:\d+\.\s+)?(Proj\w*.*)$")
+ENT = re.compile(r"^\s{0,8}(\d{1,3})\.\s+(?:\d+\.?\s*)(Proj\w*.*)$")
 DT = re.compile(r"(\d{2}\.\d{2}\.\s?\d{4})")
+MIR = re.compile(r"I miratuar me|Vendimin\s+Nr\.?|\b\d{1,2}/\d{2}\.?\s*dt\.?")
 rows, sec, cur = [], None, None
 for l in L:
     h = HD.match(l)
     if h:
-        name = re.sub(r"\s*\(([A-Z ]+)\)\s*$", "", h.group(2).strip()); sec = name.strip(); cur = None; continue
-    if not sec:
-        continue
+        sec = re.sub(r"\s*\(.*$", "", h.group(2).strip()).strip(); cur = None; continue
+    if not sec: continue
     m = ENT.match(l)
     if m:
-        cur = {"n": int(m.group(1)), "m": sec, "t": m.group(2).strip(), "d": None, "alb": True}; rows.append(cur)
-        d = DT.search(l)
-        if d: cur["d"] = d.group(1); cur["t"] = DT.sub("", cur["t"]).strip()
-        continue
-    if cur and cur["alb"]:
-        s = l.strip()
-        if not s or re.match(r"^\d+/26$", s): continue
-        if s[0] in "-−–" : cur["alb"] = False; continue
-        d = DT.search(l)
-        if d: cur["d"] = d.group(1); s = DT.sub("", l).strip()
-        cur["t"] += " " + s
-# tre projektligje kanë kolonë të dytë (shënim miratimi) që përzihet në tekst; titujt janë nga kolona e parë e dokumentit
-OVR = {  # titujt si në kolonën e parë të dokumentit (f. 3, 7–9)
-    10: "Projektligji për Ratifikimin e “Marrëveshjes Ndërmjet Republikës së Kosovës dhe Bashkimit Evropian mbi Aranzhimet për Zbatimin e Përkrahjes së Unionit për Kosovën në Kuadër të Instrumentit për Reforma dhe Rritje”",
-    38: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë për “Instrumentin për Reforma dhe Rritje për Ballkanin Perëndimor” Ndërmjet Bashkimit Evropian, që Përfaqësohet nga Komisioni Evropian si Huadhënës, dhe Kosovës si Huamarrës dhe Bankës Qendrore të Kosovës si Agjent i Huamarrësit",
-    39: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë në mes të Republikës së Kosovës Përfaqësuar nga Ministria e Financave, Punës dhe Transfereve, dhe Asociacioni Ndërkombëtar për Zhvillim për Projektin “Kompas” - Qasja Gjithëpërfshirëse e Kosovës për Forcimin e Sistemit të Shëndetësisë",
-    40: "Projektligji për Ratifikimin e Marrëveshjes së Kredisë në mes të Republikës së Kosovës përfaqësuar nga Ministria e Financave, Punës dhe Transfereve, dhe Asociacioni Ndërkombëtar për Zhvillim (ANZH) për projektin “Edukimi në Fëmijërinë e Hershme dhe Kujdesi për Kapitalin njerëzor të Kosovës”",
-    41: "Projektligji për Ratifikimin e Marrëveshjes së Financimit, për Programin e parë për “Financimin e Politikave Zhvillimore për Efektivitetin Fiskal, Konkurrueshmërinë dhe Rritjen e Gjelbër”, në mes të Republikës së Kosovës e përfaqësuar nga Ministria e Financave, Punës dhe Transfereve dhe Asociacionit të Ndërkombëtar për Zhvillim",
-    45: "Projektligji mbi Ndarjet Buxhetore për Buxhetin e Republikës së Kosovës, për vitin 2026",
-}
+        cur = {"n": int(m.group(1)), "m": sec, "t": "", "d": None, "mir": False, "alb": True}; rows.append(cur); s = m.group(2)
+    elif cur: s = l.strip()
+    else: continue
+    if not s or re.match(r"^\d+/30$", s): continue
+    if not m and s[0] in "-−–": cur["alb"] = False
+    if MIR.search(s): cur["mir"] = True
+    d = DT.search(s)
+    if d and not cur["d"]: cur["d"] = re.sub(r"\s", "", d.group(1))
+    if cur["alb"]: cur["t"] += " " + MIR.sub("", DT.sub("", s))
+# miratimet e Qeverisë pas 6 tetorit 2026, sipas vendimeve të arkivuara (numri i vendimit në koment)
+MIRA = {21: "11.12.2026", 43: "02.11.2026", 102: "07.12.2026", 12: "07.12.2026", 181: "07.12.2026", 193: "08.12.2026", 120: "08.12.2026", 166: "24.12.2026",
+        # mbledhja e 11-të, 16.11.2026 (faqja e Kryeministrisë; vendimet në PDF nuk janë gjetur ende)
+        19: "16.11.2026", 20: "16.11.2026", 29: "16.11.2026", 185: "16.11.2026", 187: "16.11.2026"}  # 01/19, 01/09, 01/16, 02/16, 03/16, 01/17, 02/17, 01/26
 out = []
 for r in rows:
-    if r["n"] in OVR:
-        out.append({"n": r["n"], "m": r["m"], "t": OVR[r["n"]], "d": None, "st": "Miratuar nga Qeveria më 12.02.2026"}); continue
-    t = re.sub(r"\s+", " ", DT.sub("", r["t"])).strip().rstrip(";.").strip()
-    t = re.sub(r"^\d+\.\s*", "", t).replace("Projktligji", "Projektligji").replace("Projektligii", "Projektligji")
-    out.append({"n": r["n"], "m": r["m"], "t": t, "d": re.sub(r"\s", "", r["d"]) if r["d"] else None})
-ns = [x["n"] for x in out]
-json.dump(out, open(R / "data/projektligjet-2026-2028.json", "w"), ensure_ascii=False, indent=0)
-print(len(out), "projektligje;", "pa afat:", sum(1 for x in out if not x["d"]), "; numra të munguar:", sorted(set(range(1, max(ns) + 1)) - set(ns)))
+    t = re.sub(r"\s+", " ", r["t"]).strip().rstrip(";.,").strip().replace("Projektligii", "Projektligji").replace("Projktligji", "Projektligji").replace("Projekligji", "Projektligji").replace("Mbrojten Sociale dhe Perftimeve Sociale", "Programet e Mbrojtjes Sociale dhe Përfitimeve Sociale")
+    x = {"n": r["n"], "m": r["m"], "t": t, "d": None if r["mir"] else r["d"]}
+    if r["mir"]: x["st"] = "Miratuar nga Qeveria më " + (r["d"] or "?")
+    if r["n"] in MIRA: x["d"], x["st"] = None, "Miratuar nga Qeveria më " + MIRA[r["n"]]
+    out.append(x)
+if __name__ == "__main__":
+    ns = [x["n"] for x in out]
+    json.dump(out, open(R / "data/projektligjet-2026-2028.json", "w"), ensure_ascii=False, indent=0)
+    print(len(out), "projektligje; miratuar:", sum(1 for x in out if "st" in x), "; pa afat:", [x["n"] for x in out if not x["d"] and "st" not in x], "; numra të munguar:", sorted(set(range(1, max(ns) + 1)) - set(ns)))

@@ -558,3 +558,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
 - **Pret pronarin:** si më parë (ME 1.2.4, ME 1.2.3, DPTTIK 2.1.5; MFPT; MMPHI 2.4.13; ZKM 3.5.7; njoftimet e ndalura).
 - **Radha:** MFPT (76), MM (88), MINT (109), MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 656 rreshta.
+
+## 25.12.2026 (75) — Ministria e Financave, Punës dhe Transfereve (+76) dhe programi i ri i projektligjeve
+- **MFPT:** 76 aktivitete, gjithsej 994: Vonuar 28, Pjesërisht 20, Realizuar 16, Pa të dhëna 8, Me mangësi 4. v237. Bashkë me 11 të vjetrat, karta e ministrisë numëron 87.
+- **Gjetje kryesore:** ligjet për prokurimin, punën, sigurinë në punë, TVSH-në dhe tatimet presin ende; u miratuan nga Qeveria vetëm në fund të vitit 2026 ligji për depozitat (16.11) dhe ai për partneritetin publiko-privat (11.12).
+- **Gabim yni i gjetur:** lista e projektligjeve në faqe ishte nga botimi i shkurtit 2026 (174). Qeveria miratoi botimin e ri më 6.10.2026 (vendimi 01/05): 200 projektligje me afate të reja. `motor/nxirr_projektligjet.py` u rishkrua; miratimet pas 6 tetorit mbahen te `MIRA` (30 të miratuara). Test i ri: `test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit`.
+- **Mësim:** para se të citohet një program ose plan i Qeverisë, kontrollohet nëse ka botim më të ri. 33 tekste ekzistuese citojnë ende botimin e shkurtit; presin mesazhin e pronarit (`data/punet-e-hapura.md`).
+- **Rishikimi i pavarur:** 6 statuse ndryshuan pas kontrollit në dokument (1.1.4, 3.2.1 → Vonuar; 2.2.1, 4.3.2 → Realizuar; 2.2.3, 4.2.2 → Pjesërisht); 1.4.3 → Pjesërisht nga kërkimi im (mbledhja e 11-të). Rreth 15 tekste u saktësuan.
+- **FMN/Eurostat/BQE:** FMN 2026 (Neni IV) u përdor për tatimet; blloku nuk ka shifra të Eurostatit a BQE-së.
+- **Kërkimi:** «inspektorë shëndetësorë» nxirrte inspektorët e punës; u ndreq dhe u shtuan 4 prova.
+- **Pret pronarin:** si më parë, plus afatet e projektligjeve dhe MFPT 4.3.3.
+- **Radha:** MM (88), MINT (109), MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 580 rreshta.

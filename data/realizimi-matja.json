@@ -6307,6 +6307,529 @@
     "Qeveria 2025",
     "Qeveria 2026"
    ]
+  },
+  "MFPT 1.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "KE 2025"
+   ]
+  },
+  "MFPT 1.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "KE 2025"
+   ]
+  },
+  "MFPT 1.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "KE 2024",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MFPT 1.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "MFPT 2022 (strategjia)",
+    "ZKM 2025 (konsultimet publike)",
+    "KE 2025"
+   ]
+  },
+  "MFPT 1.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "MFPT 2022 (strategjia)",
+    "BQK 2026"
+   ]
+  },
+  "MFPT 1.2.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.2.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.2.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Kërkim në dokumentet e Qeverisë"
+   ]
+  },
+  "MFPT 1.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "ZKM 2026 (financimi i OJQ-ve)"
+   ]
+  },
+  "MFPT 1.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, plani 2025–2027"
+   ]
+  },
+  "MFPT 1.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, dhjetor 2026",
+    "KE 2025"
+   ]
+  },
+  "MFPT 1.3.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare 2022"
+   ]
+  },
+  "MFPT 1.3.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.3.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.3.8": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.3.9": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024",
+    "KE 2025"
+   ]
+  },
+  "MFPT 1.3.10": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.3.11": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.3.12": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.3.13": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.3.14": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare 2021",
+    "Gazeta Zyrtare 2022",
+    "ZKA 2025"
+   ]
+  },
+  "MFPT 1.3.15": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare 2021"
+   ]
+  },
+  "MFPT 1.4.1": {
+   "lloji": "letër",
+   "burimet": [
+    "BQK 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.4.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.4.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Kryeministria, nëntor 2026",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.4.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 1.4.5": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "FMN 2026"
+   ]
+  },
+  "MFPT 1.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "NJIF 2023"
+   ]
+  },
+  "MFPT 1.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "NJIF 2023",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.5.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.5.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2021",
+    "KE 2026"
+   ]
+  },
+  "MFPT 1.5.5": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MFPT 2.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2024",
+    "INDEP 2022"
+   ]
+  },
+  "MFPT 2.2.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)",
+    "INDEP 2022"
+   ]
+  },
+  "MFPT 2.2.3": {
+   "lloji": "terren",
+   "burimet": [
+    "INDEP 2022",
+    "Qeveria 2022 (programi i reformave)"
+   ]
+  },
+  "MFPT 2.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare 2021"
+   ]
+  },
+  "MFPT 2.3.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2023"
+   ]
+  },
+  "MFPT 2.4.2": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2022 (programi i reformave)"
+   ]
+  },
+  "MFPT 2.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria, plani 2025–2027",
+    "KE 2026"
+   ]
+  },
+  "MFPT 2.6.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Lëvizja FOL 2025",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 3.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "FMN 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 3.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "FMN 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 3.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 3.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 3.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti për të drejtat e njeriut)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 3.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 3.3.1": {
+   "lloji": "terren",
+   "burimet": [
+    "ATK 2022",
+    "KE 2026"
+   ]
+  },
+  "MFPT 3.3.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "KE 2026"
+   ]
+  },
+  "MFPT 3.3.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "KE 2025"
+   ]
+  },
+  "MFPT 3.3.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2024"
+   ]
+  },
+  "MFPT 4.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare 2026"
+   ]
+  },
+  "MFPT 4.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "ZKA 2024 (MFPT)",
+    "ZKA 2026"
+   ]
+  },
+  "MFPT 4.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2024",
+    "KE 2025",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 4.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "BE 2024 (vlerësimi)",
+    "Avokati i Popullit 2026"
+   ]
+  },
+  "MFPT 4.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "GLPS dhe EPIK 2025",
+    "Qeveria, dhjetor 2026"
+   ]
+  },
+  "MFPT 4.3.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "ZKM 2025 (financimi i OJQ-ve)",
+    "ZKM 2026 (financimi i OJQ-ve)"
+   ]
+  },
+  "MFPT 4.3.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i projektligjeve)",
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2025"
+   ]
+  },
+  "MFPT 4.3.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MFPT 4.4.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Banka Botërore 2025",
+    "Ministria e Punës 2026",
+    "ZKA 2026"
+   ]
+  },
+  "MFPT 5.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.1.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 5.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2022 (programi i projektligjeve)",
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.1.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MFPT 5.1.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2025"
+   ]
+  },
+  "MFPT 5.2.1": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2026",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MFPT 5.2.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.2.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2026",
+    "ETF 2025"
+   ]
+  },
+  "MFPT 5.2.6": {
+   "lloji": "letër",
+   "burimet": [
+    "ETF 2025"
+   ]
+  },
+  "MFPT 5.2.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.3.1": {
+   "lloji": "terren",
+   "burimet": [
+    "ETF 2025",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "ETF 2025"
+   ]
+  },
+  "MFPT 5.3.3": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2026"
+   ]
+  },
+  "MFPT 5.3.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
   }
  }
 }

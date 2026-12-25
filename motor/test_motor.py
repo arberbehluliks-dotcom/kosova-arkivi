@@ -324,6 +324,19 @@ def test_data_sipas_ores_se_kosoves():
     assert k.sot_kosove(datetime(2026, 12, 24, 23, 27, tzinfo=timezone.utc)) == "2026-12-25"
     assert k.sot_kosove(datetime(2026, 12, 24, 22, 30, tzinfo=timezone.utc)) == "2026-12-24"
 
+def test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit():
+    """25.12.2026: faqja mbante botimin e shkurtit (174), kur Qeveria kishte miratuar të riun më 6 tetor (200)."""
+    import json
+    L = json.load(open(os.path.join(_rrenja(), "data", "projektligjet-2026-2028.json"), encoding="utf-8"))
+    assert [x["n"] for x in L] == list(range(1, len(L) + 1)) and len(L) >= 200
+    for x in L: assert (x["d"] or x.get("st")) and x["t"].startswith("Projekt") and "Nacrt" not in x["t"], x
+    h = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    assert 'n: "%d", l: "projektligje' % len(L) in h, "numri i projektligjeve te faqja nuk përputhet me të dhënat"
+    lev = {str(x["n"]): x["t"] for x in L}
+    for x in json.load(open(os.path.join(_rrenja(), "data", "levizjet.json"), encoding="utf-8"))["levizjet"]:
+        if x["lloji"] == "projektligj": assert lev[x["kodi"]] == x["titulli_objektivit"], x["kodi"]
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
