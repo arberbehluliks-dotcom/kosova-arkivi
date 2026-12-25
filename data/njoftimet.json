@@ -1,62 +1,62 @@
 {
  "shenim": "Ndryshimet që u dërgohen atyre që i ndjekin. Prodhohet nga motor/njoftimet.py; nuk redaktohet me dorë.",
- "gjeneruar": "2026-12-24",
+ "gjeneruar": "2026-12-25",
  "pezull": {
   "nga": "2026-12-24",
-  "numri": 211,
+  "numri": 380,
   "shembuj": [
    {
-    "id": "ef8e6d2f66ab0ca3e34e",
-    "d": "2026-12-24",
+    "id": "0b201e8cf3e86c848a3e",
+    "d": "2026-12-25",
     "k": "pk:MASHTI 1.6.4",
     "t": "Ngritja e sistemit efektiv për licencimin dhe gradimin e mësimdhënësve",
     "b": "Realizimi: Me mangësi (më parë: Pa të dhëna)"
    },
    {
-    "id": "2ae84fdec423f3b2c752",
-    "d": "2026-12-24",
+    "id": "542cb1f710126b4c0948",
+    "d": "2026-12-25",
     "k": "pk:MASHTI 1.11.1",
     "t": "Digjitalizimi i të dhënave, proceseve dhe shërbimeve në funksion të cilësisë së arsimit",
     "b": "Realizimi: Me mangësi (më parë: Pa të dhëna)"
    },
    {
-    "id": "09ea909aeb1a9c92c117",
-    "d": "2026-12-24",
+    "id": "56a747e7f0e0a3db1f29",
+    "d": "2026-12-25",
     "k": "pk:MASHTI 2.2.2",
     "t": "Pajisja e shkollave me punëtori dhe mjete për punë praktike (shkolla profesionale)",
     "b": "Realizimi: Me mangësi (më parë: Pa të dhëna)"
    },
    {
-    "id": "e6e9540d497bd299d8e6",
-    "d": "2026-12-24",
+    "id": "956284e17d4c3df66ae8",
+    "d": "2026-12-25",
     "k": "pk:MASHTI 4.1.4",
     "t": "Përmirësimi i infrastrukturës akademike",
     "b": "Realizimi: Pjesërisht (më parë: Pa të dhëna)"
    },
    {
-    "id": "c096e3a9daad40e18815",
-    "d": "2026-12-24",
+    "id": "0feea174eaf4bf7478f4",
+    "d": "2026-12-25",
     "k": "pk:MASHTI 4.3.3",
     "t": "Dhënia e bursave për studentë brenda dhe jashtë vendit",
     "b": "Realizimi: Në zbatim (më parë: Pa të dhëna)"
    },
    {
-    "id": "76da9709ac9df2e75da7",
-    "d": "2026-12-24",
+    "id": "6b1a2d93cb5d41eabb4d",
+    "d": "2026-12-25",
     "k": "pk:MSH 1.1.1",
     "t": "Sigurimi i vaksinave kundër COVID-19",
     "b": "Realizimi: Realizuar (më parë: Pa të dhëna)"
    },
    {
-    "id": "f1898685eb1787ae1756",
-    "d": "2026-12-24",
+    "id": "2629405d992add646186",
+    "d": "2026-12-25",
     "k": "pk:MSH 2.7.1",
     "t": "Zbatimi i rekomandimeve nga studimet e fizibilitetit (WBIF, JICA)",
     "b": "Realizimi: Vonuar (më parë: Pa të dhëna)"
    },
    {
-    "id": "167054b8f6a76ada2539",
-    "d": "2026-12-24",
+    "id": "612c9d1e8fd35d8e936b",
+    "d": "2026-12-25",
     "k": "pk:MSH 2.1.4",
     "t": "Ndërtimi i institucioneve specifike për kujdes paliativ (Hospice)",
     "b": "Realizimi: Vonuar (më parë: Pa të dhëna)"
