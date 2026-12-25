@@ -4,6 +4,7 @@ OK test_vetem_shtim
 OK test_rregullat_aktive_kundrejt_tekstit_real
 OK test_zbulimi
 OK test_institucionet_nderkombetare
+OK test_parashikimet_ne_faqe_perputhen_me_fmn
 OK test_numrat_e_komunave_perputhen_me_te_dhenat
 OK test_pyetesori_pa_formulime_te_gabuara
 OK test_rezerva_internet_archive
@@ -29,9 +30,9 @@ fmn-inflacioni {'2024': 1.6, '2025': 3.9, '2026': 6.8, '2027': 4.5}
 fmn-llogaria {'2024': -8.7, '2025': -8.3, '2026': -9.3, '2027': -8.9}
 fmn-borxhi {'2024': 17.9, '2025': 17.5, '2026': 18.1, '2027': 18.8}
 fmn-bilanci {'2024': -0.2, '2025': -0.7, '2026': -2.4, '2027': -2.0}
-es-inflacioni-xk {'2025-07': 4.3, '2025-08': 4.5, '2025-09': 4.7, '2025-10': 5.1, '2025-11': 5.3, '2025-12': 5.3}
+es-inflacioni-xk {'2026-06': 6.0, '2026-07': 6.5, '2026-08': 7.3, '2026-09': 7.8, '2026-10': 7.1, '2026-11': 5.9}
 es-rryma-xk {'2024-S2': 0.0746, '2025-S1': 0.0766, '2025-S2': 0.0877, '2026-S1': 0.0869}
-es-inflacioni-ea {'2025-07': 2.0, '2025-08': 2.0, '2025-09': 2.2, '2025-10': 2.1, '2025-11': 2.1, '2025-12': 2.0}
+es-inflacioni-ea {'2026-06': 2.8, '2026-07': 2.9, '2026-08': 3.2, '2026-09': 3.8, '2026-10': 4.0, '2026-11': 3.7}
 es-pbb-ea {'2025-Q4': 0.2, '2026-Q1': 0.0, '2026-Q2': 0.7, '2026-Q3': 0.4}
 bqe-norma {'2026-12-25': 2.75}
 U ndërtua /home/runner/work/kosova-arkivi/kosova-arkivi/site/index.html
