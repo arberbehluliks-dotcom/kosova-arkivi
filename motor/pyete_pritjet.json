@@ -834,5 +834,74 @@
    "MINT 1.2.1"
   ],
   "nuk": []
+ },
+ {
+  "q": "Cilat aktivitete ka Ministria e Mjedisit?",
+  "ka": [
+   "126 aktivitete"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Kush paguan për ujin e lumenjve?",
+  "ka": [
+   "MMPHI 1.3.4"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "A ka ligj kundër zhurmës?",
+  "ka": [
+   "MMPHI 1.1.4"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Sa ndërtime janë pa leje?",
+  "ka": [
+   "MMPHI 2.4.15"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Sa zona të mbrojtura të natyrës ka Kosova?",
+  "ka": [
+   "MMPHI 2.1.6"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Parku Kombëtar Sharri",
+  "ka": [
+   "MMPHI 2.2.12"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Ku do të ndërtohet deponia e re e Prishtinës?",
+  "ka": [
+   "MMPHI 1.2.13"
+  ],
+  "nuk": [
+   "Agim Ramadani"
+  ]
+ },
+ {
+  "q": "Çka u ndërtua në Prizren?",
+  "ka": [
+   "Prizren"
+  ],
+  "nuk": [
+   "SHBA"
+  ]
+ },
+ {
+  "q": "Çka ka bërë komuna e Pejës?",
+  "ka": [
+   "Pejë"
+  ],
+  "nuk": [
+   "nuk gjetëm aktivitet për këtë temë"
+  ]
  }
 ]

@@ -6335,6 +6335,643 @@
 "v"
 ],
 [
+"MMPHI 1.1.1",
+"Ligji për ajrin e pastër",
+"MMPHI · €0",
+"ligj ajër ndotje mbrojtje cilësi",
+"v"
+],
+[
+"MMPHI 1.1.2",
+"Ligji për ndotjen nga fabrikat",
+"MMPHI · €0",
+"ligj parandalim kontroll integruar ndotje industri",
+"v"
+],
+[
+"MMPHI 1.1.3",
+"Ligji për ndikimin e projekteve në mjedis",
+"MMPHI · €0",
+"ligj vlerësim ndikim mjedis vnm projekt",
+"v"
+],
+[
+"MMPHI 1.1.4",
+"Ligji kundër zhurmës",
+"MMPHI · €0",
+"ligj zhurmë mbrojtje",
+"v"
+],
+[
+"MMPHI 1.1.5",
+"Ligji për ndryshimet klimatike",
+"MMPHI · €0",
+"ligj ndryshime klimatike klima gazra",
+"v"
+],
+[
+"MMPHI 1.1.6",
+"Sa tym lejohet të lëshojnë fabrikat",
+"MMPHI · €0",
+"udhëzim administrativ norma shkarkim ajër burime të palëvizshme tym",
+"v"
+],
+[
+"MMPHI 1.1.7",
+"Kalendari i përputhjes së ligjeve me BE-në",
+"MMPHI · €0",
+"kalendar udhërrëfyes përafrim legjislacion mjedis be",
+"v"
+],
+[
+"MMPHI 1.1.8",
+"Dokumenti për vlerësimin mjedisor të planeve",
+"MMPHI · €0",
+"koncept dokument vlerësim strategjik mjedisor vsm",
+"v"
+],
+[
+"MMPHI 1.1.9",
+"Strategjia për uljen e gazrave serrë",
+"MMPHI · €0",
+"strategji afatgjatë dekarbonizim qymyr emetim",
+"v"
+],
+[
+"MMPHI 1.1.10",
+"Nga vjen ndotja e ajrit?",
+"MMPHI · €0",
+"burime ndotje ajri raport identifikim",
+"v"
+],
+[
+"MMPHI 1.1.11",
+"Plani për ajrin e pastër",
+"MMPHI · €0",
+"plan veprimi cilësi ajri",
+"v"
+],
+[
+"MMPHI 1.1.12",
+"Masat kundër ndotjes së ajrit në qytete",
+"MMPHI · €0",
+"masa kontroll ndotje ajër prishtinë autobus aglomerat",
+"v"
+],
+[
+"MMPHI 1.1.13",
+"Sa gazra serrë lëshoi Kosova",
+"MMPHI · €0",
+"inventar gazra serrë emetim co2 2019",
+"v"
+],
+[
+"MMPHI 1.1.15",
+"Trajnimi i 12 zyrtarëve për klimën",
+"MMPHI · €0",
+"trajnim zyrtarë ndryshime klimatike",
+"v"
+],
+[
+"MMPHI 1.2.1",
+"Strategjia për mbeturinat",
+"MMPHI · €0",
+"strategji menaxhim integruar mbeturina 2021 2030",
+"v"
+],
+[
+"MMPHI 1.2.2",
+"Ligji për mbeturinat",
+"MMPHI · €0",
+"ligj mbeturina riciklim ndryshim",
+"v"
+],
+[
+"MMPHI 1.2.3",
+"Ligji për mbeturinat e minierave",
+"MMPHI · €0",
+"ligj mbeturina industri nxjerrëse minerale minierë",
+"v"
+],
+[
+"MMPHI 1.2.4",
+"Ligji për kimikatet",
+"MMPHI · €0",
+"ligj kimikate ndryshim substanca",
+"v"
+],
+[
+"MMPHI 1.2.5",
+"Ligji për mjetet kundër dëmtuesve (biocidet)",
+"MMPHI · €0",
+"ligj produkte biocide insekte dezinfektim",
+"v"
+],
+[
+"MMPHI 1.2.6",
+"Kush prodhon ambalazh, paguan për mbeturinën",
+"MMPHI · €0",
+"udhëzim përgjegjësi e zgjeruar prodhues ndotësi paguan ambalazh",
+"v"
+],
+[
+"MMPHI 1.2.7",
+"Plani për mbeturinat e rrezikshme",
+"MMPHI · €0",
+"plan menaxhim mbeturina të rrezikshme",
+"v"
+],
+[
+"MMPHI 1.2.8",
+"Plani për mbeturinat e ndërtimit",
+"MMPHI · €0",
+"plan menaxhim mbeturina ndërtim rrënim demolim",
+"v"
+],
+[
+"MMPHI 1.2.9",
+"Plani i mbeturinave për rajonin e Prishtinës",
+"MMPHI · €0",
+"plan menaxhim mbeturina rajoni prishtinës vsm",
+"v"
+],
+[
+"MMPHI 1.2.10",
+"Studimi për deponinë e Mirashit",
+"MMPHI · €0",
+"studim fizibiliteti deponi mirash obiliq mbeturina",
+"v"
+],
+[
+"MMPHI 1.2.13",
+"Vendi për deponinë e re të Prishtinës",
+"MMPHI · €0",
+"lokacion deponi e re prishtinë vendim mbeturina",
+"v"
+],
+[
+"MMPHI 1.2.14",
+"Vendi për ruajtjen e mbeturinave të rrezikshme",
+"MMPHI · €0",
+"lokacion depo mbeturina të rrezikshme",
+"v"
+],
+[
+"MMPHI 1.3.1",
+"Plani i punës për ujërat",
+"MMPHI · €0",
+"plan veprimi strategji ujëra 2023 2025",
+"v"
+],
+[
+"MMPHI 1.3.2",
+"Ligji për ujërat",
+"MMPHI · €0",
+"ligj ujëra resurse ujore lumenj",
+"v"
+],
+[
+"MMPHI 1.3.3",
+"Dokumenti për pagesën e menaxhimit të ujit",
+"MMPHI · €0",
+"koncept dokument financim menaxhim resurse ujore",
+"v"
+],
+[
+"MMPHI 1.3.4",
+"Ligji për pagesën e menaxhimit të ujit",
+"MMPHI · €0",
+"ligj financim menaxhim resurse ujore",
+"v"
+],
+[
+"MMPHI 1.3.5",
+"Sa e pastër duhet të jetë uji që derdhet në lumë",
+"MMPHI · €0",
+"udhëzim shkarkim ujëra të ndotura kanalizim vlera kufizuese lum",
+"v"
+],
+[
+"MMPHI 1.3.6",
+"Rregullat për lejet e ujit",
+"MMPHI · €0",
+"udhëzim administrativ leje ujore procedura",
+"v"
+],
+[
+"MMPHI 1.3.7",
+"Sa paguhet uji nga lumenjtë",
+"MMPHI · €0",
+"udhëzim struktura e pagesave të ujit çmim zhavorr",
+"v"
+],
+[
+"MMPHI 1.3.16",
+"Regjistri i shfrytëzuesve dhe ndotësve të ujit",
+"MMPHI · €0",
+"kadastër shfrytëzues ndotës ujë aglomerat",
+"v"
+],
+[
+"MMPHI 1.3.17",
+"A i respektojnë rregullat hidrocentralet?",
+"MMPHI · €0",
+"leje ujore hidrocentral kontroll monitorim",
+"v"
+],
+[
+"MMPHI 1.3.21",
+"Sistemi informativ për të drejtat ujore",
+"MMPHI · €0",
+"sistem informativ ujor procedura e drejta ujore",
+"v"
+],
+[
+"MMPHI 2.1.2",
+"Dokumenti për mbrojtjen e mjedisit",
+"MMPHI · €0",
+"koncept dokument mbrojtja e mjedisit",
+"v"
+],
+[
+"MMPHI 2.1.3",
+"Ligji i ri për mjedisin",
+"MMPHI · €0",
+"ligj mbrojtja e mjedisit",
+"v"
+],
+[
+"MMPHI 2.1.4",
+"Ligji për mbrojtjen e natyrës",
+"MMPHI · €0",
+"ligj mbrojtja e natyrës kafshë bimë",
+"v"
+],
+[
+"MMPHI 2.1.6",
+"60 zona të reja të mbrojtura të natyrës",
+"MMPHI · €0",
+"zona të mbrojtura natyrë monument park",
+"v"
+],
+[
+"MMPHI 2.1.7",
+"Raporti për gjendjen e natyrës",
+"MMPHI · €0",
+"raport gjendja e natyrës zona të mbrojtura biodiversitet",
+"v"
+],
+[
+"MMPHI 2.2.2",
+"Plani i punës për planet hapësinore",
+"MMPHI · €0",
+"plan detal planifikim hapësinor harta zonale",
+"v"
+],
+[
+"MMPHI 2.2.3",
+"Riorganizimi i Institutit për Planifikim",
+"MMPHI · €0",
+"institut planifikim hapësinor ristrukturim organogram",
+"v"
+],
+[
+"MMPHI 2.2.4",
+"Puna e përbashkët me universitetet",
+"MMPHI · €0",
+"universitet hulumtim planifikim hapësinor studentë",
+"v"
+],
+[
+"MMPHI 2.2.5",
+"Çfarë u duhet fshatrave?",
+"MMPHI · €0",
+"zona rurale fshat plan projekte zhvillimore",
+"v"
+],
+[
+"MMPHI 2.2.6",
+"Harta e trashëgimisë kulturore dhe natyrore",
+"MMPHI · €0",
+"bazë të dhënash trashëgimi kulturore monumente zonë mbrojtëse",
+"v"
+],
+[
+"MMPHI 2.2.7",
+"Harta e shtigjeve për këmbësorë dhe biçikleta",
+"MMPHI · €0",
+"mobilitet i ngadalshëm shtigje biçikletë këmbësorë bazë të dhënash",
+"v"
+],
+[
+"MMPHI 2.2.8",
+"Pyetjet e planifikimit në regjistrimin e popullsisë",
+"MMPHI · €0",
+"censusi regjistrimi i popullsisë pyetësor planifikim hapësinor",
+"v"
+],
+[
+"MMPHI 2.2.9",
+"Rregullat teknike të planifikimit",
+"MMPHI · €0",
+"udhëzim norma teknike planifikim hapësinor",
+"v"
+],
+[
+"MMPHI 2.2.10",
+"Plani Hapësinor i Kosovës",
+"MMPHI · €0",
+"plan hapësinor i kosovës hapësira ndërtim",
+"v"
+],
+[
+"MMPHI 2.2.11",
+"Plani kombëtar për lëvizje të qëndrueshme",
+"MMPHI · €0",
+"plan mobilitet i qëndrueshëm transport",
+"v"
+],
+[
+"MMPHI 2.2.12",
+"Plani i ri për Parkun e Sharrit",
+"MMPHI · €0",
+"plan hapësinor parku kombëtar sharri",
+"v"
+],
+[
+"MMPHI 2.2.13",
+"Si menaxhohet Parku i Sharrit",
+"MMPHI · €0",
+"plan menaxhimi parku kombëtar sharri",
+"v"
+],
+[
+"MMPHI 2.2.14",
+"Plani për Parkun Bjeshkët e Nemuna",
+"MMPHI · €0",
+"plan hapësinor parku kombëtar bjeshkët e nemuna",
+"v"
+],
+[
+"MMPHI 2.2.15",
+"Si menaxhohet Parku Bjeshkët e Nemuna",
+"MMPHI · €0",
+"plan menaxhimi parku kombëtar bjeshkët e nemuna",
+"v"
+],
+[
+"MMPHI 2.2.16",
+"Harta Zonale e Kosovës",
+"MMPHI · €0",
+"harta zonale e kosovës hzk",
+"v"
+],
+[
+"MMPHI 2.2.17",
+"Trajnimi për bazën e hartave",
+"MMPHI · €0",
+"trajnim staf bazë e të dhënave hapësinore gis",
+"v"
+],
+[
+"MMPHI 2.2.18",
+"Rregullat për planet e zonave të veçanta",
+"MMPHI · €0",
+"udhëzim qrk plane hapësinore zona të veçanta",
+"v"
+],
+[
+"MMPHI 2.2.19",
+"Rregullat për mbikëqyrje dhe gjoba",
+"MMPHI · €0",
+"udhëzim qrk mbikëqyrje ndëshkim planifikim ndërtim",
+"v"
+],
+[
+"MMPHI 2.3.1",
+"Ligji për kadastrën",
+"MMPHI · €0",
+"ligj kadastër pronë e paluajtshme regjistrim",
+"v"
+],
+[
+"MMPHI 2.3.2",
+"Ligji për hartat digjitale të shtetit",
+"MMPHI · €0",
+"ligj infrastruktura kombëtare e informacionit hapësinor gjeoportal",
+"v"
+],
+[
+"MMPHI 2.3.3",
+"Dokumenti për Agjencinë Kadastrale",
+"MMPHI · €0",
+"koncept dokument agjencia kadastrale fushëveprim",
+"v"
+],
+[
+"MMPHI 2.3.4",
+"Ligji për Agjencinë Kadastrale",
+"MMPHI · €0",
+"ligj agjencia kadastrale organizim",
+"v"
+],
+[
+"MMPHI 2.3.5",
+"Dokumenti për Odën e Gjeodetëve",
+"MMPHI · €0",
+"koncept dokument oda e gjeodetëve matës toke",
+"v"
+],
+[
+"MMPHI 2.3.6",
+"Ligji për Odën e Gjeodetëve",
+"MMPHI · €0",
+"ligj oda e gjeodetëve matës toke licencë",
+"v"
+],
+[
+"MMPHI 2.3.7",
+"Dokumenti për shpronësimet",
+"MMPHI · €0",
+"koncept dokument shpronësim pronë kompensim",
+"v"
+],
+[
+"MMPHI 2.3.8",
+"Ligji për shpronësimet",
+"MMPHI · €0",
+"ligj shpronësim pronë kompensim rrugë",
+"v"
+],
+[
+"MMPHI 2.3.9",
+"Rregullimi i kadastrës në 140 zona",
+"MMPHI · €0",
+"rindërtim kadastër zona kadastrale pronë matje",
+"v"
+],
+[
+"MMPHI 2.4.1",
+"Ligji për odat e arkitektëve dhe inxhinierëve",
+"MMPHI · €0",
+"ligj oda arkitekt inxhinier ndërtim",
+"v"
+],
+[
+"MMPHI 2.4.2",
+"Ligji për banesat në bashkëpronësi",
+"MMPHI · €0",
+"ligj ndërtesë banim bashkëpronësi administrim hyrje ashensor",
+"v"
+],
+[
+"MMPHI 2.4.3",
+"Ligji për shitjen e banesave shoqërore",
+"MMPHI · €0",
+"ligj shitje banesa e drejta banesore",
+"v"
+],
+[
+"MMPHI 2.4.4",
+"Ligji për banimin social",
+"MMPHI · €0",
+"ligj banim social i përballueshëm banesë",
+"v"
+],
+[
+"MMPHI 2.4.5",
+"Dokumenti për kursimin e energjisë në ndërtesa",
+"MMPHI · €0",
+"koncept dokument performancë energjetike ndërtesa",
+"v"
+],
+[
+"MMPHI 2.4.6",
+"Ligji për kursimin e energjisë në ndërtesa",
+"MMPHI · €0",
+"ligj performancë energjetike ndërtesa energji",
+"v"
+],
+[
+"MMPHI 2.4.7",
+"Rregullat për banim dhe ndërtim",
+"MMPHI · €0",
+"kornizë ligjore banim ndërtim ligj",
+"v"
+],
+[
+"MMPHI 2.4.8",
+"Odat e arkitektëve dhe inxhinierëve",
+"MMPHI · €0",
+"oda arkitekt inxhinier licencë themelim",
+"v"
+],
+[
+"MMPHI 2.4.10",
+"Studimi për banimin social",
+"MMPHI · €0",
+"studim fizibiliteti banim social banesë",
+"v"
+],
+[
+"MMPHI 2.4.12",
+"Plani i shtetit për banesa të përballueshme",
+"MMPHI · €0",
+"politikë plan banim i përballueshëm social strategji",
+"v"
+],
+[
+"MMPHI 2.4.15",
+"Sa ndërtime janë ende pa leje?",
+"MMPHI · €0",
+"legalizim ndërtime pa leje objekt regjistër",
+"v"
+],
+[
+"MMPHI 2.4.16",
+"Kodi i Ndërtimit",
+"MMPHI · €0",
+"kodi i ndërtimit rregulla teknike siguri",
+"v"
+],
+[
+"MMPHI 2.4.17",
+"Certifikata e energjisë për ndërtesa",
+"MMPHI · €0",
+"certifikatë performancë energjetike ndërtesa kursim",
+"v"
+],
+[
+"MMPHI 2.4.18",
+"Plani për ndërtesa që harxhojnë pak energji",
+"MMPHI · €0",
+"plan kombëtar nzeb ndërtesa afër zero energji",
+"v"
+],
+[
+"MMPHI 2.4.19",
+"Llojet e shtëpive sipas harxhimit të energjisë",
+"MMPHI · €0",
+"tipologji ndërtesa rezidenciale shtëpi energji",
+"v"
+],
+[
+"MMPHI 2.5.1",
+"Dokumenti për inspektimin e mjedisit",
+"MMPHI · €0",
+"koncept dokument inspektim mjedis ujëra ndërtim",
+"v"
+],
+[
+"MMPHI 2.5.2",
+"Ligji për inspektorët e mjedisit",
+"MMPHI · €0",
+"ligj inspektorat qendror mjedis ujëra natyrë ndërtim",
+"v"
+],
+[
+"MMPHI 2.5.3",
+"Kontrolli i 400 shfrytëzuesve të ujit",
+"MMPHI · €0",
+"inspektim shfrytëzues ujë inspektor lumë",
+"v"
+],
+[
+"MMPHI 2.5.4",
+"Kontrolli i gurëthyesve dhe zhavorrit pa leje",
+"MMPHI · €0",
+"aktivitet ilegal gur zhavorr rërë minerale inspektim",
+"v"
+],
+[
+"MMPHI 2.5.5",
+"Kontrolli i mbeturinave të rrezikshme",
+"MMPHI · €0",
+"mbikëqyrje mbeturina të rrezikshme minierë",
+"v"
+],
+[
+"MMPHI 2.5.6",
+"Inspektorat më i fortë për mjedisin",
+"MMPHI · €0",
+"inspektorat mjedis riorganizim inspektorë rrjet evropian",
+"v"
+],
+[
+"MMPHI 2.5.7",
+"Trajnimi i inspektorëve të mjedisit",
+"MMPHI · €0",
+"trajnim inspektorë mjedis impel",
+"v"
+],
+[
+"MMPHI 2.5.8",
+"Trajnimi i komunave për mbeturinat",
+"MMPHI · €0",
+"trajnim komuna mbeturina zyrtarë komunal",
+"v"
+],
+[
 "MBPZHR 1.1.1",
 "Strategjia dhe programi për bujqësi e zhvillim rural",
 "MBPZHR · €0.5 mln",

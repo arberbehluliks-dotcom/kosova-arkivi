@@ -593,3 +593,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kodi MINT 2.4.1:** rreshti i vjetër te `data/kodet-e-ndryshuara.json` u hoq, siç ishte shënuar më 24.12.
 - **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
 - **Radha:** MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 383 rreshta.
+
+## 25.12.2026 (78) — Ministria e Mjedisit, pjesa e parë (+91)
+- **MMPHI, kodet 1.x dhe 2.x:** 91 aktivitete, gjithsej 1,282: Realizuar 30, Pa të dhëna 23, Vonuar 21, Pjesërisht 17. v240. Bashkë me 35 të vjetrat, karta numëron 126. Asnjë vlerësim ekzistues nuk u ndryshua. Pjesa e dytë (kodet 3.x dhe 4.x, 64 rreshta) mbetet.
+- **Gjetje kryesore:** ligji për financimin e ujërave (10/L-021) është në Gazetën Zyrtare që nga 13.5.2026; ligji i ri për mjedisin, natyrën, zhurmën, planifikimin dhe shpronësimin ende mungojnë; Plani Hapësinor i Kosovës dhe Harta Zonale janë ende draft; OSBE: rreth 36,000 kërkesa për legalizim, më shumë se gjysma pa vendim.
+- **Mësim:** mungesa nga programi i projektligjeve i tetorit 2026 nuk vërteton që ligji nuk ekziston: ai mund të jetë miratuar ndërkohë. Drafti ynë për 1.3.4 ishte «Vonuar» dhe do të ishte gabim. Para çdo «Vonuar» për ligj kontrollohet Gazeta Zyrtare 2026.
+- **Rishikimi i pavarur:** 15 drafte për ndryshim, secili u kontrollua në dokument. Statuse të ndryshuara: 2.4.3, 1.3.3 dhe 1.3.4 → Realizuar; 2.3.6, 1.2.8 dhe 2.4.8 → Pjesërisht.
+- **Burimet:** KE 2021–2026, AMMK 2024 dhe 2025, raporti gjashtëmujor 2023, strategjia për ujërat, raporti i strategjisë së mbeturinave, GLPS dhe EPIK, EC Ma Ndryshe, OSBE, ZKA 2025, AKK 2025, vendimet e mbledhjeve 208, 223, 3 dhe 7, LuxDev. 15 nga 17 dokumente të reja u arkivuan; dy dështuan (Komuniteti i Energjisë, mars 2025; drafti i planit të Sharrit).
+- **«Pyete Kosovën»:** foljet «ndërtohet», «u ndërtua», «bëhet» nuk numërohen më si temë kur pyetja ka komunë; «Ku do të ndërtohet deponia e re e Prishtinës?» jepte rrugë. U shtua prova. Edhe «Çka ka bërë komuna e Pejës?» tani i nxjerr aktivitetet e komunës (emri i lakuar i komunës merrej si temë).
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Radha:** MMPHI pjesa e dytë (64), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 292 rreshta.
