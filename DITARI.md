@@ -569,3 +569,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kërkimi:** «inspektorë shëndetësorë» nxirrte inspektorët e punës; u ndreq dhe u shtuan 4 prova.
 - **Pret pronarin:** si më parë, plus afatet e projektligjeve dhe MFPT 4.3.3.
 - **Radha:** MM (88), MINT (109), MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 580 rreshta.
+
+## 25.12.2026 (76) — Ministria e Mbrojtjes (+88)
+- **MM:** 88 aktivitete, gjithsej 1,082: Realizuar 23, Pa të dhëna 23, Pjesërisht 17, Pretendim i Qeverisë 16, Vonuar 6, Me mangësi 3. v238. Bashkë me MM 2.5.1 dhe 2.5.2, karta e ministrisë numëron 90.
+- **Gjetje kryesore:** katër ligjet bazë janë në fuqi; ligji për inteligjencën ushtarake u miratua nga Qeveria në mars 2023, nuk u bë ligj dhe është riplanifikuar për 30.6.2027; dokumenti për rezervën pret prej vitit 2021; ZKA dha opinion me vërejtje për vitet 2021 dhe 2022, pa vërejtje për 2023–2025; kujdestaritë e papaguara 2025 rreth €2.87 milionë.
+- **Burimet kryesore:** raportet vjetore të MM-së 2021–2025, QKSS (tetor 2026), ZKA 2023–2025 (2024 dhe 2025 me OCR), KE 2025–2026, plani i integritetit 2026–2028, Strategjia e Mbrojtjes 2023, Udhëzimi 03/2020. 15 dokumente u arkivuan; plani i prokurimit 2026 është në radhë.
+- **Rregull:** kur vetëm raporti i ministrisë e thotë dhe rezultati nuk shihet askund tjetër = «Pretendim i Qeverisë, pa verifikim»; kur e konfirmon ZKA, KE, QKSS, partneri ose një dokument publik = «Realizuar».
+- **Rishikimi i pavarur:** 5 statuse ndryshuan pas kontrollit në dokument (1.1.1, 1.4.2 → Pa të dhëna; 1.4.8, 1.4.9 → Pjesërisht; 1.4.12 → Pjesërisht nga koherenca me 1.4.9), rreth 25 tekste u saktësuan. Një vërejtje u refuzua: 182 ushtarët nga komunitetet janë edhe në f. 29 të raportit, siç e citojmë.
+- **Kundërthënie të shkruara hapur:** plani afatgjatë (raporti 2024 «i përfunduar», raporti 2025 «nis hartimi»), regjimenti i tretë (QKSS f. 21 dhe 30), atashetë (raporti 2024, f. 18).
+- **«Pyete Kosovën»:** «Sa ushtarë ka Kosova?» nxirrte atashetë; te pyetjet «Sa …», në barazim fiton aktiviteti që jep numrin. 4 prova të reja; 1,473 pyetje nga titujt pa gabime.
+- **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
+- **Pret pronarin:** si më parë (shih `data/punet-e-hapura.md`).
+- **Radha:** MINT (109), MMPHI (155), MPB (173); pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 492 rreshta.
