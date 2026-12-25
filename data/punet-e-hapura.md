@@ -1,7 +1,10 @@
 # Punët e hapura (4.12.2026, para ngrirjes më 8.12)
 
-## Aktivitetet PKZH (774 nga rreth 1,550)
-- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) dhe ME (+62) u plotësuan. Lista: `data/plani-mungon.json`. Radha: ZKM (68), pastaj të tjerat.
+## Aktivitetet PKZH (842 nga rreth 1,550)
+- **25.12.2026:** MASHTI (+59), MSH (+21) dhe MBPZHR (+50) dhe MZHR (+46) dhe ME (+62) dhe ZKM (+68) u plotësuan. Lista: `data/plani-mungon.json`. Radha: MD (74), pastaj të tjerat.
+- **ZKM, për t’u konfirmuar me burim zyrtar:** Ligji 08/L-287 për Këshillin e Sigurisë: data në Gazetën Zyrtare, hyrja në fuqi dhe kërkesa në Gjykatën Kushtetuese (4.2.1; portalet: botuar më 10.12.2026); çfarë ndodhi në Kuvend me projektligjin për aktet juridike (2.1.2); data e memorandumit me Mbretërinë e Bashkuar (2.6.1, faqja e Kuvendit 403); koncept-dokumenti për Agjencinë për Zhvillim (2.4.1); raporti i AIP-së 2025 (5.4.2).
+- **ZKM, pa dëshmi (18 «Pa të dhëna»):** kryesisht komunikimi me publikun (5.x) dhe hetimi i aksidenteve ajrore (4.x). Me Chrome: konferencat dhe kalendari në kryeministri.rks-gov.net, faqja e KHAIA-s.
+- **ZKM 3.5.7 (vlerësim ekzistues, nuk u prek):** citon KE 2026 f. 41; sistemi i përbashkët për rastet e diskriminimit është në f. 40. Pret pronarin.
 - **Chrome:** vendimet e të gjitha mbledhjeve të Qeverisë 2025–2026, për të parë a u miratuan projektligjet për tokën bujqësore, veterinarinë, farërat, pesticidet dhe regjistrimin e bujqësisë.
 - **ME, sapo të dalë burimi zyrtar (Kuvendi ose Gazeta Zyrtare):** ligjet për Rregullatorin e Energjisë (11/L-029), efiçiencën, komunikimet elektronike (11/L-049) dhe ndryshimet klimatike; portalet raportuan votimin e dytë më 24.12.2026. Prek ME 1.1.3, 1.1.17, 2.2.8. Ligjet për energjinë dhe energjinë elektrike: gjendja në Kuvend (ME 1.1.1, 1.1.2).
 - **ME, pa dëshmi (14 «Pa të dhëna»):** bursat e minierave, analiza e Trepçës, studimi i minierave, softueri i ndërmarrjeve publike, 27 investimet, ndërtesa model në ITP, korridori 5G, studimi i gazit i MCC-së, miratimi i koncept-dokumentit për BRE (1.1.5), UA 02/2023 dhe Rregullorja 05/2023 për Shërbimin Gjeologjik (4.1.3), Laboratori sot (4.2.3). Me Chrome: faqet me.rks-gov.net dhe vendimet e Qeverisë.

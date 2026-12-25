@@ -535,3 +535,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
 - **Pret pronarin:** ME 1.2.4, ME 1.2.3 (faqja) dhe DPTTIK 2.1.5, shih `data/punet-e-hapura.md`; edhe të mëparshmet (vlerësimi fiskal i MFPT-së, MMPHI 2.4.13, njoftimet e ndalura).
 - **Radha:** ZKM (68), MD (74), MFPT (76), MM (88), MINT (109), MMPHI (156), MPB (178). Mbeten 805 rreshta.
+
+## 25.12.2026 (73) — Zyra e Kryeministrit (+68)
+- **ZKM:** 68 aktivitete, gjithsej 842: Pjesërisht 24, Pa të dhëna 18, Realizuar 13, Vonuar 10, Pretendim i Qeverisë 2, Me mangësi 1. v235.
+- **Burimet kryesore:** KE 2022–2026, raporti gjashtëmujor 2023, raporti i MPB-së për reformën e administratës (viti 2024, f. 12–24 dhe 41–46), Rregullorja 17/2024, programet kundër burokracisë 2022–2027 dhe 2025–2028, plani 2025–2027, programet e projektligjeve 2023–2028, ZKM dhe Këshilli i Evropës 2022–2024. 7 nga 11 dokumentet e reja u arkivuan (Gazeta Zyrtare dhe WBIF janë faqe HTML; Kuvendi i refuzon robotët, 403).
+- **Rishikimi i pavarur:** 22 tekste u saktësuan, 5 ndërruan status (2.2.4 dhe 2.3.3 citonin trajnerë të një teme tjetër; 2.3.4, 2.3.5 dhe 5.3.4 kishin dëshmi në arkiv). Programi 2025–2028, i lexuar pas arkivimit, ndryshoi edhe 2.2.2, 2.2.4, 2.3.2 dhe 2.3.3.
+- **Rregull koherence:** projektligji i miratuar nga Qeveria që pastaj nuk u bë ligj dhe nis nga fillimi = «Vonuar» (ZKM 2.1.2, 3.5.3, 3.5.4), njësoj si MAPL 1.1.1, MSH 2.2.5 dhe MINT 5.2.4. Propozimi i rishikuesit «Pjesërisht» nuk u pranua për këtë arsye.
+- **Mësim:** drafti i rishikimit të SKZH-së (nëntor 2026) është i pamiratuar; u përdor vetëm te ZKM 1.2.7, i shënuar si draft.
+- **FMN/Eurostat/BQE:** ky bllok nuk ka shifra makroekonomike, prandaj nuk u përdorën.
+- **Pret pronarin:** vlerësimet ekzistuese ME 1.2.4, ME 1.2.3, DPTTIK 2.1.5; vlerësimi fiskal i MFPT-së; MMPHI 2.4.13; njoftimet e ndalura; faqja e cituar te ZKM 3.5.7 (KE 2026: f. 40, jo 41).
+- **Radha:** MD (74), MFPT (76), MM (88), MINT (109), MMPHI (156), MPB (178). Mbeten 737 rreshta.
