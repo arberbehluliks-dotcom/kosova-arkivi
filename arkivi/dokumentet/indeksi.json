@@ -14358,17 +14358,143 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2025/01/Programi-per-Parandalimin-dhe-Zvogelimin-e-Barres-Administrative-2025-2028-ALB.docx": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Programi-per-Parandalimin-dhe-Zvogelimin-e-Barres-Administrative-2025--75ef8699.docx",
+   "teksti": "kryeministri.rks-gov.net/Programi-per-Parandalimin-dhe-Zvogelimin-e-Barres-Administrative-2025--75ef8699.txt",
+   "bajte": 135779,
+   "sha256": "224508a37819700099d282bf200f7f6da54e624eaf0f8e523317f93c28467b00",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Programi për Parandalimin dhe Zvogëlimin e Barrës Administrative 2025–2028",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Veprimit-2025-2026-ALB.docx": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Plani-i-Veprimit-2025-2026-ALB-7be2967f.docx",
+   "teksti": "kryeministri.rks-gov.net/Plani-i-Veprimit-2025-2026-ALB-7be2967f.txt",
+   "bajte": 56637,
+   "sha256": "0dd824cb9180ad8fade0bf02b5b7697824c9de3af3979c4aff94bd0dff5c1bf0",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Plani i veprimit 2025–2026 për zvogëlimin e barrës administrative",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ikap.rks-gov.net/wp-content/uploads/2026/02/Plani-Vjetor-i-Trajnimit-2026-IKAP.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ikap.rks-gov.net/Plani-Vjetor-i-Trajnimit-2026-IKAP-368591e9.pdf",
+   "teksti": "ikap.rks-gov.net/Plani-Vjetor-i-Trajnimit-2026-IKAP-368591e9.txt",
+   "bajte": 212056,
+   "sha256": "e7a1f06f3551c23eb831108c9f250f8dda363ac3763c567e5d1d3172a029a827",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "IKAP, Plani vjetor i trajnimit 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://ikap.rks-gov.net/wp-content/uploads/2026/04/Katalogu-i-trajnimeve-2026-Final.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ikap.rks-gov.net/Katalogu-i-trajnimeve-2026-Final-611ce701.pdf",
+   "teksti": "ikap.rks-gov.net/Katalogu-i-trajnimeve-2026-Final-611ce701.txt",
+   "bajte": 4418653,
+   "sha256": "cdc0ad53119a02f61500c21adb4c21cd888cc6c07ddc25a17585648bdce54eab",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "IKAP, Katalogu i trajnimeve 2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Projektligji-per-aktet-juridike.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Projektligji-per-aktet-juridike-da1c047f.pdf",
+   "teksti": "kryeministri.rks-gov.net/Projektligji-per-aktet-juridike-da1c047f.txt",
+   "bajte": 604664,
+   "sha256": "f2242ff20eb8246d1312facec419fa21706ae2984131b0e0bba171ca4f4745e8",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Projektligji për aktet juridike (2021–2022)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2022/08/Projektligji-per-aktet-juridike-1.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Projektligji-per-aktet-juridike-1-88f0358b.pdf",
+   "teksti": "kryeministri.rks-gov.net/Projektligji-per-aktet-juridike-1-88f0358b.txt",
+   "bajte": 424164,
+   "sha256": "a13854b060d6c9c12f590ba532f88a30611691fbee0f0d6178d74ed53a9ac257",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Projektligji për aktet juridike, versioni i gushtit 2022",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.eca.europa.eu/ECAPublications/SR-2026-16/SR-2026-16_EN.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.eca.europa.eu/SR-2026-16_EN-246614a5.pdf",
+   "teksti": "www.eca.europa.eu/SR-2026-16_EN-246614a5.txt",
+   "bajte": 3443197,
+   "sha256": "7c26f7017567d75b4c887cfeaf0deab8b798b4a29a4f9c36bd24950a0d02cde7",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Gjykata Evropiane e Auditorëve, Raporti special 16/2026",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://gzk.rks-gov.net/ActDetail.aspx?ActID=66686": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Ligji nr. 08/L-117 për Qeverinë (Gazeta Zyrtare)"
+  },
+  "https://gzk.rks-gov.net/ActDetail.aspx?ActID=71104": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Ligji nr. 08/L-175 për mbrojtjen e informacionit të klasifikuar (Gazeta Zyrtare)"
+  },
+  "https://www.wbif.eu/beneficiaries/kosovo": {
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
+   "provuar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "WBIF, faqja për Kosovën"
+  },
+  "https://assembly-kosova.org/eng/home/dokumente/memorandum/": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-25",
+   "grupi": "Zyra e Kryeministrit",
+   "titulli": "Kuvendi, memorandumet"
   }
  },
  "azhurnuar": "2026-12-25",
  "permbledhje": {
-  "ruajtur": 989,
-  "dështuar": 59,
+  "ruajtur": 996,
+  "dështuar": 60,
   "tepër i madh": 0,
-  "jo-dokument": 9,
+  "jo-dokument": 12,
   "pret hapësirë": 0,
-  "bajte": 2058944109,
+  "bajte": 2068239259,
   "kufiri": 3000000000,
-  "total_urla": 1031
+  "total_urla": 1042
  }
 }
