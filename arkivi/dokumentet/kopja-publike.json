@@ -294,7 +294,7 @@
   "burimi": "https://data.consilium.europa.eu/doc/document/WK-14930-2026-INIT/en/pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "2a13e0dbb2df291c4a3dfa292819aa1dc2cafbcc693a92ddf95ffc1ae6facd73",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225231948/https://data.consilium.europa.eu/doc/document/WK-14930-2026-INIT/en/pdf"
  },
  "decan.rks-gov.net/Document-1-ec157162.pdf": {
   "burimi": "https://decan.rks-gov.net/wp-content/uploads/2026/07/Document-1.pdf",
@@ -1662,7 +1662,7 @@
   "burimi": "https://infrakos.com/wp-content/uploads/2026/09/Infrakos_PPR_2025.pdf",
   "pret_hapesire": "2026-12-25",
   "sha256": "c3a6e5b9be97dd84181565eea8745b00d23127038776097916dfc7ab84f98df9",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261225232059/https://infrakos.com/wp-content/uploads/2026/09/Infrakos_PPR_2025.pdf"
  },
  "integrimievropian.rks-gov.net/1.1.1.1-e1d9a1d9.pdf": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/09/1.1.1.1.pdf",
@@ -6673,6 +6673,12 @@
   "sha256": "c2ea9ef13b1bd9b6eccfe95eaa1b34011959c46c69d7ade206236ad4cf225128",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/zka-rks.org/2025_bcb6a8cb-6c44-4c0f-ba44-fcf44ca19c03-5a315aea.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "zka-rks.org/2025_c77b9604-d771-4db0-a601-4db27c919ddd-ce89ce67.pdf": {
+  "burimi": "https://zka-rks.org/cms/ReportFiles/2025_c77b9604-d771-4db0-a601-4db27c919ddd.pdf",
+  "pret_hapesire": "2026-12-25",
+  "sha256": "451da7c9eb52ff07267f454dc17037a3cd0fa99dcb15e3d808c0cfaf15103583",
   "wayback": ""
  },
  "zka-rks.org/2025_e17c7bbb-f705-45ba-93b6-14a2684f5390-aae4628c.pdf": {

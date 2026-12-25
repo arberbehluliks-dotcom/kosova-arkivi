@@ -15632,17 +15632,31 @@
    "provuar": "2026-12-25",
    "grupi": "MMPHI",
    "titulli": "INFRAKOS, raporti vjetor 2024"
+  },
+  "https://zka-rks.org/cms/ReportFiles/2025_c77b9604-d771-4db0-a601-4db27c919ddd.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "zka-rks.org/2025_c77b9604-d771-4db0-a601-4db27c919ddd-ce89ce67.pdf",
+   "teksti": "zka-rks.org/2025_c77b9604-d771-4db0-a601-4db27c919ddd-ce89ce67.txt",
+   "bajte": 2726904,
+   "sha256": "451da7c9eb52ff07267f454dc17037a3cd0fa99dcb15e3d808c0cfaf15103583",
+   "arkivuar": "2026-12-25",
+   "kontrolluar": "2026-12-25",
+   "grupi": "ZKA",
+   "titulli": "ZKA, auditimi i performancës për Linjën 10 hekurudhore (mars 2025)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-25",
  "permbledhje": {
-  "ruajtur": 1072,
+  "ruajtur": 1073,
   "dështuar": 68,
   "tepër i madh": 0,
   "jo-dokument": 16,
   "pret hapësirë": 0,
-  "bajte": 2281489298,
+  "bajte": 2284216202,
   "kufiri": 3000000000,
-  "total_urla": 1134
+  "total_urla": 1131
  }
 }
