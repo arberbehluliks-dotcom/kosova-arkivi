@@ -15606,8 +15606,8 @@
    "versione": []
   },
   "https://infrakos.com/wp-content/uploads/2026/08/PPR-Kosovo-Route-10-Jan-June-2026.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
    "provuar": "2026-12-26",
    "grupi": "MMPHI",
    "titulli": "INFRAKOS, raporti i Linjës 10, janar-qershor 2026"
@@ -15627,8 +15627,8 @@
    "versione": []
   },
   "https://infrakos.com/wp-content/uploads/2025/05/Annual-Report-2024.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
+   "statusi": "jo-dokument",
+   "gabimi": "përgjigja nuk është skedar pdf (ndoshta faqe HTML)",
    "provuar": "2026-12-26",
    "grupi": "MMPHI",
    "titulli": "INFRAKOS, raporti vjetor 2024"
@@ -15758,17 +15758,45 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://www.kosovopolice.com/wp-content/uploads/2025/06/RAPORTI-ANGLISHT-2024.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.kosovopolice.com/RAPORTI-ANGLISHT-2024-5636d851.pdf",
+   "teksti": "www.kosovopolice.com/RAPORTI-ANGLISHT-2024-5636d851.txt",
+   "bajte": 7271713,
+   "sha256": "cd42b2f2d71f5159a2f82213d0fd0e5ec5bf5ae5b963b4ea7098892eb3fd2afc",
+   "arkivuar": "2026-12-26",
+   "kontrolluar": "2026-12-26",
+   "grupi": "MPB",
+   "titulli": "Policia e Kosovës, raporti vjetor 2024 (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.kosovopolice.com/wp-content/uploads/2026/05/ADMINISTRATIVE-INSTRUCTION-NO.-01-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.kosovopolice.com/ADMINISTRATIVE-INSTRUCTION-NO.-01-2026-40d0a159.pdf",
+   "teksti": "www.kosovopolice.com/ADMINISTRATIVE-INSTRUCTION-NO.-01-2026-40d0a159.txt",
+   "bajte": 404551,
+   "sha256": "6896dcf85b1f497df8cbfcbe70e9fafcb20e3a48f7449a74d8672688c8c025e9",
+   "arkivuar": "2026-12-26",
+   "kontrolluar": "2026-12-26",
+   "grupi": "MPB",
+   "titulli": "Policia e Kosovës, Udhëzimi 01/2026 për gradimin (anglisht)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-26",
  "permbledhje": {
-  "ruajtur": 1080,
-  "dështuar": 68,
+  "ruajtur": 1082,
+  "dështuar": 66,
   "tepër i madh": 1,
-  "jo-dokument": 17,
+  "jo-dokument": 19,
   "pret hapësirë": 0,
-  "bajte": 2308235974,
+  "bajte": 2315912238,
   "kufiri": 3000000000,
-  "total_urla": 1144
+  "total_urla": 1142
  }
 }

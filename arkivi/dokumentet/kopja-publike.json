@@ -1698,7 +1698,8 @@
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/10/5.3.1.1.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "31787130f0a25e4f7a3bf706c1c00905cf89ca5ef11ac52afe25469e00b5f4ee",
-  "wayback": "https://web.archive.org/web/20261226004115/https://integrimievropian.rks-gov.net/wp-content/uploads/2026/10/5.3.1.1.pdf"
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "integrimievropian.rks-gov.net/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1-8279b4c4.docx": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1.docx",
@@ -4161,8 +4162,7 @@
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2022.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "b9aa3b3ee8836200c48a77f4d0653708fe97b42942c8f580e84f5d4aa0abc908",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": "https://web.archive.org/web/20261226005106/https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2022.pdf"
  },
  "mod.rks-gov.net/RAPORTI-VJETOR-2023-05f7c17b.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2023.pdf",
@@ -6456,6 +6456,18 @@
   "sha256": "ff0c49284456ac2513cc02f2bff8e1504204dfe9b7d05c122a124874c43d19f1",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.klgi-ks.com/2ce29c2db04773c484ebb3ccedfbc017-aa978b93.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.kosovopolice.com/ADMINISTRATIVE-INSTRUCTION-NO.-01-2026-40d0a159.pdf": {
+  "burimi": "https://www.kosovopolice.com/wp-content/uploads/2026/05/ADMINISTRATIVE-INSTRUCTION-NO.-01-2026.pdf",
+  "pret_hapesire": "2026-12-26",
+  "sha256": "6896dcf85b1f497df8cbfcbe70e9fafcb20e3a48f7449a74d8672688c8c025e9",
+  "wayback": ""
+ },
+ "www.kosovopolice.com/RAPORTI-ANGLISHT-2024-5636d851.pdf": {
+  "burimi": "https://www.kosovopolice.com/wp-content/uploads/2025/06/RAPORTI-ANGLISHT-2024.pdf",
+  "pret_hapesire": "2026-12-26",
+  "sha256": "cd42b2f2d71f5159a2f82213d0fd0e5ec5bf5ae5b963b4ea7098892eb3fd2afc",
   "wayback": ""
  },
  "www.kosovopolice.com/RAPORTI-I-PUNES-PER-VITIN-2023-SHQIP-fb03dc64.pdf": {
