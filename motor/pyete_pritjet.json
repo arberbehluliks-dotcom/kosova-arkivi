@@ -715,7 +715,7 @@
  {
   "q": "Ministria e Shëndetësisë çfarë ka bërë?",
   "ka": [
-   "72 aktivitete"
+   "73 aktivitete"
   ],
   "nuk": [
    "për këtë temë"
@@ -1065,10 +1065,67 @@
  {
   "q": "Ministria e Punëve të Jashtme plani i punës",
   "ka": [
-   "presin radhën"
+   "97 aktivitete"
   ],
   "nuk": [
-   "për këtë temë"
+   "për këtë temë",
+   "presin radhën"
   ]
+ },
+ {
+  "q": "Projektligji për diplomatët",
+  "ka": [
+   "MPJD 1.2.2"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Ligji për mërgatën",
+  "ka": [
+   "MPJD 1.6.2"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Projektet me Malin e Zi",
+  "ka": [
+   "MAPL 3.3.4"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Paratë e BE-së kush i menaxhon?",
+  "ka": [
+   "MAPL 3.4.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Strategjia për të drejtat e komuniteteve",
+  "ka": [
+   "MMK 1.1.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Klasa shqipe në mërgatë",
+  "ka": [
+   "MPJD 4.3.8"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Faqja për të rinjtë",
+  "ka": [
+   "MKRS 3.6.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Ministria e Administrimit të Pushtetit Lokal plani i punës",
+  "ka": [
+   "39 aktivitete"
+  ],
+  "nuk": []
  }
 ]

@@ -3255,6 +3255,188 @@
 "v"
 ],
 [
+"MPJD 1.1.1",
+"Ekipi për strategjinë e politikës së jashtme",
+"MPJD · €0",
+"grup punues strategji politikë e jashtme",
+"v"
+],
+[
+"MPJD 1.1.2",
+"Konferenca për politikën e jashtme",
+"MPJD · €0",
+"konferencë strategji politikë e jashtme",
+"v"
+],
+[
+"MPJD 1.1.3",
+"Strategjia e politikës së jashtme",
+"MPJD · €0",
+"strategji politikë e jashtme miratim qeveri",
+"v"
+],
+[
+"MPJD 1.2.2",
+"Projektligji për diplomatët",
+"MPJD · €0",
+"projektligj shërbimi i jashtëm diplomat ambasador",
+"v"
+],
+[
+"MPJD 1.2.3",
+"Ekipi për rregullat e diplomatëve",
+"MPJD · €0",
+"grup punues akt nënligjor shërbimi i jashtëm",
+"v"
+],
+[
+"MPJD 1.2.5",
+"Rregullat për diplomatët",
+"MPJD · €0",
+"akt nënligjor shërbimi i jashtëm diplomat ministër",
+"v"
+],
+[
+"MPJD 1.3.2",
+"Projektligji për protokollin e shtetit",
+"MPJD · €0",
+"projektligj protokoll shteti ceremoni hartim",
+"v"
+],
+[
+"MPJD 1.3.3",
+"Miratimi i ligjit për protokollin",
+"MPJD · €0",
+"projektligj protokoll shteti qeveri miratim",
+"v"
+],
+[
+"MPJD 1.3.5",
+"Si po zbatohet ligji për protokollin?",
+"MPJD · €0",
+"vlerësim ndryshim ligj protokoll shteti",
+"v"
+],
+[
+"MPJD 1.4.1",
+"Ligji për sanksionet financiare",
+"MPJD · €400,623",
+"ligj sanksione financiare ndërkombëtare terrorizëm ngrirje",
+"v"
+],
+[
+"MPJD 1.5.1",
+"Marrëveshja me Malin e Zi për BE-në",
+"MPJD · €0",
+"ligj ratifikim marrëveshje mali i zi aderim be",
+"v"
+],
+[
+"MPJD 1.6.1",
+"Ekipi për ligjin e mërgatës",
+"MPJD · €0",
+"grup punues ligj diasporë mërgatë",
+"v"
+],
+[
+"MPJD 1.6.2",
+"Projektligji për mërgatën",
+"MPJD · €0",
+"projektligj diasporë mërgatë draft",
+"v"
+],
+[
+"MPJD 1.10.1",
+"Pasaportë dhe letërnjoftim në ambasadë",
+"MPJD · €0",
+"regjistër gjendje civile pasaportë letërnjoftim ambasadë konsullatë",
+"v"
+],
+[
+"MPJD 3.3.2",
+"Plani për të hyrë në organizata botërore",
+"MPJD · €0",
+"strategji anëtarësim organizata ndërkombëtare këshilli i evropës",
+"v"
+],
+[
+"MPJD 3.3.4",
+"Ekipet e përbashkëta për organizatat",
+"MPJD · €0",
+"grup punues bashkërendim ministri organizata ndërkombëtare",
+"v"
+],
+[
+"MPJD 3.4.1",
+"A e ndjek Kosova politikën e BE-së?",
+"MPJD · €0",
+"dialog politik msa politikë e jashtme bashkimi evropian harmonizim",
+"v"
+],
+[
+"MPJD 3.4.3",
+"Takimi i lartë Kosovë-BE",
+"MPJD · €0",
+"këshilli i stabilizim asociimit msa takim bruksel",
+"v"
+],
+[
+"MPJD 3.4.6",
+"Analiza për shtetet e BE-së",
+"MPJD · €0",
+"analizë dosje shtete anëtare bashkimi evropian",
+"v"
+],
+[
+"MPJD 4.2.1",
+"Çfarë ekspertësh nga mërgata duhen?",
+"MPJD · €0",
+"nevojë ekspert mërgatë diasporë institucion profil",
+"v"
+],
+[
+"MPJD 4.2.5",
+"Juristët shqiptarë në katër shtete",
+"MPJD · €5,000",
+"rrjet jurist avokat suedi belgjikë francë turqi mërgatë",
+"v"
+],
+[
+"MPJD 4.3.8",
+"Klasa të reja shqipe në mërgatë",
+"MPJD · €0",
+"klasë e re mësim plotësues gjuhë shqipe mërgatë diasporë",
+"v"
+],
+[
+"MPJD 4.3.12",
+"Dokumenti për mësimin e shqipes në mërgatë",
+"MPJD · €0",
+"koncept dokument mësim plotësues gjuhë shqipe mërgatë",
+"v"
+],
+[
+"MPJD 4.4.1",
+"Koncerte, filma dhe ekspozita për mërgatën",
+"MPJD · €1.86 mln",
+"aktivitet kulturor koncert film teatër ekspozitë mërgatë diasporë",
+"v"
+],
+[
+"MPJD 4.4.7",
+"Regjistri i mësuesve dhe shoqatave në mërgatë",
+"MPJD · €0",
+"regjistër mësues këshill prindër shoqatë mërgatë diasporë",
+"v"
+],
+[
+"MPJD 5.4.1",
+"Biseda me bizneset",
+"MPJD · €0",
+"konsultim odë ekonomike shoqatë biznes diplomaci ekonomike",
+"v"
+],
+[
 "MM 2.5.1",
 "Pajisje dhe armatim modern sipas standardeve NATO",
 "MM · €118.75 mln",
@@ -5740,6 +5922,13 @@
 "v"
 ],
 [
+"MSH 2.6.2",
+"Shpërndarja e mjekëve dhe infermierëve",
+"MSH · €0",
+"edukim shpërndarje burime njerëzore shëndetësi mjek infermier",
+"v"
+],
+[
 "MASHTI 1.2.1",
 "Ekipet vlerësuese për fëmijët me aftësi të kufizuara",
 "MASHTI · €0.01 mln",
@@ -7287,6 +7476,62 @@
 "v"
 ],
 [
+"MKRS 1.9.1",
+"Trashëgimia kulturore në shkolla",
+"MKRS · €0",
+"trashëgimi kulturore natyrore plan program shkollë marrëveshje mashti",
+"v"
+],
+[
+"MKRS 1.9.2",
+"Doracakët për trashëgiminë kulturore",
+"MKRS · €0",
+"doracak udhëzues mësimdhënës trashëgimi kulturore diversitet",
+"v"
+],
+[
+"MKRS 2.1.2",
+"Paratë e teatrit, filarmonisë dhe galerisë",
+"MKRS · €0",
+"llogari bankare kod buxhetor zyrtar financiar institucion kulturë teatër",
+"v"
+],
+[
+"MKRS 2.1.3",
+"Kush i drejton institucionet e kulturës?",
+"MKRS · €0",
+"drejtor teatër galeri filarmoni zgjedhje profesionist konkurs",
+"v"
+],
+[
+"MKRS 3.6.1",
+"Faqja për të rinjtë",
+"MKRS · €0",
+"portal shtetëror rini mundësi punë trajnim kosovoyouth",
+"v"
+],
+[
+"MKRS 3.9.3",
+"A po zbatohet ligji për rininë?",
+"MKRS · €0",
+"ligj rini zbatim komunë akt nënligjor",
+"v"
+],
+[
+"MKRS 3.10.3",
+"Ministritë së bashku për rininë",
+"MKRS · €0",
+"koordinim ndërinstitucional strategji rini",
+"v"
+],
+[
+"MKRS 4.5.2",
+"Librat e edukimit fizik",
+"MKRS · €0",
+"literaturë libër edukim fizik shkollë sport",
+"v"
+],
+[
 "MAPL 1.1.1",
 "Plotësimi i Ligjit për Vetëqeverisje Lokale",
 "MAPL · €0.004 mln",
@@ -7403,6 +7648,139 @@
 "Departamenti për programim dhe monitorim i projekteve",
 "MAPL · €0.72 mln",
 "vetëqeverisje lokale departamenti programim monitorim",
+"v"
+],
+[
+"MAPL 1.2.2",
+"Drejtori komunale për të drejtat e njeriut",
+"MAPL · €0",
+"drejtori komunale të drejtat e njeriut komunitete",
+"v"
+],
+[
+"MAPL 1.2.3",
+"Trajnimi i zyrtarëve për të drejtat e njeriut",
+"MAPL · €5,000",
+"trajnim zyrtar komunal të drejtat e njeriut barazi gjinore",
+"v"
+],
+[
+"MAPL 2.1.1",
+"Dy projekte me Bankën Botërore",
+"MAPL · €0",
+"banka botërore komunat për të rinjtë grant projekt",
+"v"
+],
+[
+"MAPL 2.1.2",
+"Ndihma për 4,000 biznese të vogla",
+"MAPL · €0",
+"rimëkëmbje ekonomike lokale biznes i vogël nvm komunë",
+"v"
+],
+[
+"MAPL 2.1.3",
+"Ndihma për të rinjtë në vështirësi",
+"MAPL · €0",
+"të rinj të margjinalizuar 15-24 grant trajnim komunë",
+"v"
+],
+[
+"MAPL 2.2.2",
+"Programi për ekonominë e komunave",
+"MAPL · €0",
+"zbatim program nacional zhvillim ekonomik lokal pnzhel",
+"v"
+],
+[
+"MAPL 3.3.1",
+"Projektet me Maqedoninë e Veriut (2014-2020)",
+"MAPL · €0",
+"bashkëpunim ndërkufitar maqedoni e veriut ipa ii thirrje",
+"v"
+],
+[
+"MAPL 3.3.2",
+"Programi i ri me Maqedoninë e Veriut",
+"MAPL · €0",
+"programim ndërkufitar maqedoni e veriut ipa iii",
+"v"
+],
+[
+"MAPL 3.3.3",
+"Projektet me Maqedoninë e Veriut (2021-2027)",
+"MAPL · €0",
+"bashkëpunim ndërkufitar maqedoni e veriut ipa iii projekt grant",
+"v"
+],
+[
+"MAPL 3.3.4",
+"Projektet me Malin e Zi (2014-2020)",
+"MAPL · €0",
+"bashkëpunim ndërkufitar mali i zi ipa ii projekt",
+"v"
+],
+[
+"MAPL 3.3.5",
+"Projektet me Malin e Zi (2021-2027)",
+"MAPL · €0",
+"bashkëpunim ndërkufitar mali i zi ipa iii projekt grant",
+"v"
+],
+[
+"MAPL 3.3.6",
+"Projektet me Shqipërinë (2014-2020)",
+"MAPL · €0",
+"bashkëpunim ndërkufitar shqipëri ipa ii projekt",
+"v"
+],
+[
+"MAPL 3.3.7",
+"Programi i ri me Shqipërinë",
+"MAPL · €0",
+"programim ndërkufitar shqipëri ipa iii",
+"v"
+],
+[
+"MAPL 3.3.8",
+"Projektet me Shqipërinë (2021-2027)",
+"MAPL · €0",
+"bashkëpunim ndërkufitar shqipëri ipa iii projekt grant",
+"v"
+],
+[
+"MAPL 3.4.1",
+"Njësia që i menaxhon paratë e BE-së",
+"MAPL · €0",
+"njësi kontraktim financim fonde ipa cfcu",
+"v"
+],
+[
+"MAPL 3.4.2",
+"Kontrolluesi i parave të BE-së",
+"MAPL · €0",
+"autoritet auditimi fonde ipa",
+"v"
+],
+[
+"MAPL 4.3.1",
+"Trajnimet e zyrtarëve komunalë",
+"MAPL · €0",
+"ngritje kapacitete zyrtar komunal trajnim",
+"v"
+],
+[
+"MAPL 4.3.2",
+"Të rinj të shkolluar për komunat",
+"MAPL · €0",
+"young cell bursë shkollim zyrtar integrim evropian komunë",
+"v"
+],
+[
+"MAPL 4.3.3",
+"Trajnimi i stafit të MAPL-së",
+"MAPL · €0",
+"ngritje kapacitete staf mapl trajnim",
 "v"
 ],
 [
@@ -10574,6 +10952,27 @@
 "Sistemi i menaxhimit të informacionit për të zhvendosurit",
 "MMK · €0.05 mln",
 "sistem informacioni të zhvendosur komuna",
+"v"
+],
+[
+"MMK 1.1.1",
+"Strategjia për të drejtat e komuniteteve",
+"MMK · €10,000",
+"strategji mbrojtje promovim të drejta komunitete pakicë serb rom turk",
+"v"
+],
+[
+"MMK 1.1.2",
+"Dokumenti për të zhvendosurit",
+"MMK · €0",
+"koncept dokument persona të zhvendosur kthim",
+"v"
+],
+[
+"MMK 1.1.4",
+"Dokumenti për projektet e komuniteteve",
+"MMK · €0",
+"koncept dokument përkrahje projekte komunitete",
 "v"
 ]
 ]

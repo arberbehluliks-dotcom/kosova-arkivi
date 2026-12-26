@@ -303,6 +303,15 @@ def test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte():
                 a, b = fj(x[1]), fj(y[1]); assert len(a & b) < .75 * max(1, min(len(a), len(b))), ("dyfish", x[0], y[0])
 
 
+def test_plani_eshte_i_plote_pa_total_te_vjeteruar():
+    """Gabim i 26.12.2026: faqja thoshte «nga rreth 1,550», ndërsa lista e plotë kishte 1,581 aktivitete."""
+    import json, pathlib
+    R = pathlib.Path(__file__).resolve().parent.parent; d = lambda n: json.loads((R / "data" / n).read_text(encoding="utf-8"))
+    kode = {x[0] for x in d("aktivitetet-pkzh.json")}; h = (R / "site" / "index.html").read_text(encoding="utf-8")
+    assert "nga rreth 1,550" not in h
+    mung = [x["i"] + " " + x["k"] for x in d("plani-mungon.json")["aktivitetet"] if x["i"].replace("MZHR", "DZHR") + " " + x["k"] not in kode]; assert not mung, mung
+
+
 def test_afatet_e_planit_sipas_titujve_te_ministrise():
     """Gabim i 24.12.2026: kolona fikse e tremujorëve jepte te MPB-ja afate një tremujor më vonë se plani."""
     import shutil, afatet_planit as a

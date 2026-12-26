@@ -636,3 +636,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **«Pyete Kosovën»:** nëntë prova të reja; prova «presin radhën» kaloi nga MPB te MPJD, sepse MPB u plotësua.
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Radha:** MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 55 rreshta.
+
+## 26.12.2026 (82) — Aktivitetet e fundit: MPJD, MAPL, MKRS, MMK dhe MSH (+57); lista e planit u plotësua
+- **57 aktivitete, gjithsej 1,581:** MPJD 26 (tani 97), MAPL 19 (39), MKRS 8 (147), MMK 3 (12), MSH 1 (73). Pa të dhëna 14, Pjesërisht 14, Realizuar 11, Vonuar 11, Pretendim i Qeverisë 6, Me mangësi 1. v244. Asnjë vlerësim ekzistues nuk u ndryshua. Nga `data/plani-mungon.json` nuk mungon më asnjë rresht (46 të MZHR-së janë në faqe me kodin DZHR).
+- **Kode të gabuara në vetë planin:** «123.3» (f. 67) është MAPL 1.2.3; në f. 48 kodi MSH 2.6.1 shtypet dy herë, i dyti është regjistruar si MSH 2.6.2; në f. 67 ka edhe një rresht pa kod («Programimi i programit Kosovë-Mali i Zi, IPA III»), që nuk u shtua sepse s'ka numër. MAPL 2.1.1 i vërtetë u shtua dhe rreshti i tij u hoq nga `data/kodet-e-ndryshuara.json`.
+- **Gjetje kryesore:** projektligji për diplomatët doli nga Qeveria më 7.12.2026, pesë vjet me vonesë; ligjet për protokollin dhe për mërgatën janë shtyrë për 25.12.2027; projekti «Komunat për të rinjtë» përfundoi 195 nisma dhe trajnoi 3,188 të rinj (Banka Botërore), ndërsa projekti i dytë për ekonominë lokale nuk nisi; autoriteti i auditimit për fondet e BE-së ende mungon (KE 2026); programet IPA III me tre fqinjët nisën vonë (2024-2026).
+- **Rishikimi i pavarur:** 20 drafte me vërejtje, secila e kontrolluar në burim. Statuse të ndryshuara: MAPL 1.2.2 → Vonuar; MPJD 3.3.4 → Pretendim; MPJD 3.4.6 → Pretendim. U ndreq edhe një shifër e keqkuptuar (922 pjesëmarrës nga grupe në vështirësi, jo vetëm nga tri komunitetet).
+- **Botimet e KE 2026:** tekstet e reja citojnë botimin e parlament.gv.at; katër tekste ekzistuese (MPJD 3.4.2, MPJD 3.4.8, MKRS 3.5.1, MKRS 3.8.1) citojnë botimin e Komisionit, ku faqet dalin 3-4 më tutje. Për t'u njësuar me leje.
+- **«Pyete Kosovën»:** tetë prova të reja; prova «presin radhën» e MPJD-së u kthye në numër të plotë.
+- **Gabim yni i gjetur:** faqja «Pyete Kosovën» shkruante «nga rreth 1,550» aktivitete; numri ishte i vjetruar. U hoq dhe u shtua provë në `motor/test_motor.py`, që kontrollon edhe se nga plani nuk mungon asnjë rresht.
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Radha:** lista e planit 2021-2025 është e plotë. Vijojnë punët te `punet-e-hapura` (me Chrome) dhe mesazhet e pronarit.
