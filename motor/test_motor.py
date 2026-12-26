@@ -321,12 +321,14 @@ def test_njoftimet_lexohen_nga_ballina_kur_feed_i_mbyllet():
     B = "https://x.rks-gov.net"
     faqet = {B + "/": '<a href="%s/news/miratohet-ligji-per-eficience/"><img></a><a href="/news/">Lajme</a><a href="%s/en/news/law-on-efficiency/"><img></a><a href="%s/news/njoftim-pa-date-fare/"><img></a>' % (B, B, B),
              B + "/news/miratohet-ligji-per-eficience/": '<meta property="article:published_time" content="%s"><h1>Miratohet ligji për eficiencë</h1>' % d1,
-             B + "/news/njoftim-pa-date-fare/": "<h1>Njoftim pa datë fare</h1>"}
+             B + "/news/njoftim-pa-date-fare/": "<h1>Njoftim pa datë fare</h1>",
+             B + "/news/thirrje-per-fermeret/": '<h1>Ministria</h1><span class="elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-custom"> %s 19:17 </span><h1>Thirrje për fermerët</h1>' % (sot - timedelta(days=3)).strftime("%d/%m/%Y")}
+    faqet[B + "/"] += '<a href="%s/news/thirrje-per-fermeret/"><img></a>' % B
     def merr(u):
         if u in faqet: return faqet[u].encode()
         raise urllib.error.HTTPError(u, 403, "", {}, None)
     _, it, rr = ak.burimi({"id": "x", "baza": B}, merr, merr)
-    assert rr == "ballina" and [(a, b) for a, b, _ in it] == [("Miratohet ligji për eficiencë", B + "/news/miratohet-ligji-per-eficience/")], (rr, it)
+    assert rr == "ballina" and [(a, b) for a, b, _ in it] == [("Miratohet ligji për eficiencë", B + "/news/miratohet-ligji-per-eficience/"), ("Thirrje për fermerët", B + "/news/thirrje-per-fermeret/")], (rr, it)
 
 
 def test_vendimet_ne_faqe_jane_te_njejta_me_te_dhenat():

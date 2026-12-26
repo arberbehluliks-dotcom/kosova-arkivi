@@ -161,9 +161,16 @@ def hap_njoftimet(adresat, merr_fn, kuf):
         except Exception: continue
         d = re.search(r"article:published_time[\"'][^>]*content=[\"']([^\"']+)", h) or re.search(r"\"datePublished\":\s*\"([^\"]+)", h)
         d = data_nga(d.group(1)) if d else None
-        ti = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S | re.I) or re.search(r"<title>(.*?)</title>", h, re.S | re.I)
-        ti = pastro(ti.group(1))[:200] if ti else ""
-        if d and d >= kuf and len(ti) >= 8: out.append((ti, f, d))
+        if not d:
+            # faqet e reja të ministrive (dhjetor 2026): «24/12/2026 19:17» te rreshti i informatave të njoftimit
+            e = re.search(r"elementor-post-info__item[^>]*>\s*(\d{1,2})/(\d{1,2})/(20\d{2})(?:\s+(\d{1,2}):(\d{2}))?\s*<", h)
+            try: d = datetime(int(e.group(3)), int(e.group(2)), int(e.group(1)), int(e.group(4) or 12), int(e.group(5) or 0), tzinfo=timezone.utc) if e else None
+            except ValueError: d = None
+        tt = [pastro(x) for x in re.findall(r"<h1[^>]*>(.*?)</h1>", h, re.S | re.I)] or [pastro(x) for x in re.findall(r"<title>(.*?)</title>", h, re.S | re.I)]
+        slug = set(re.findall(r"[a-z0-9]{4,}", f.rstrip("/").rsplit("/", 1)[-1].lower()))
+        perb = lambda x: len(slug & set(re.findall(r"[a-z0-9]{4,}", x.lower().replace("ë", "e").replace("ç", "c"))))
+        ti = max(tt, key=perb)[:200] if tt else ""
+        if d and kuf <= d <= datetime.now(timezone.utc) + timedelta(days=1) and len(ti) >= 8: out.append((ti, f, d))
     return out
 
 def diag_data(baza, merr_fn):
