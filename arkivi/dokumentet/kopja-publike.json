@@ -1698,7 +1698,7 @@
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/10/5.3.1.1.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "31787130f0a25e4f7a3bf706c1c00905cf89ca5ef11ac52afe25469e00b5f4ee",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004115/https://integrimievropian.rks-gov.net/wp-content/uploads/2026/10/5.3.1.1.pdf"
  },
  "integrimievropian.rks-gov.net/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1-8279b4c4.docx": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1.docx",
@@ -2719,8 +2719,7 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Projektligji-per-aktet-juridike.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "f2242ff20eb8246d1312facec419fa21706ae2984131b0e0bba171ca4f4745e8",
-  "wayback": "",
-  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
+  "wayback": "https://web.archive.org/web/20261226004146/https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Projektligji-per-aktet-juridike.pdf"
  },
  "kryeministri.rks-gov.net/Projektligjit-per-Ratifikimin-e-Marreveshjes-ndermjet-Ministrise-se-Mb-7e9d97c8.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/12/Projektligjit-per-Ratifikimin-e-Marreveshjes-ndermjet-Ministrise-se-Mbr-3.pdf",
@@ -3210,8 +3209,7 @@
   "burimi": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026-1.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "d2ce1183353c883425f74b025d7a804579d4cd294ab99ae1cee479015d2385ee",
-  "wayback": "",
-  "wayback_gabim": 523
+  "wayback": "https://web.archive.org/web/20261226004207/https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026-1.pdf"
  },
  "legalpoliticalstudies.org/GLPS-Reform-Agenda-Update-Kosovo-March-2026-2db24397.pdf": {
   "burimi": "https://legalpoliticalstudies.org/wp-content/uploads/2026/04/GLPS-Reform-Agenda-Update-Kosovo-March-2026.pdf",
@@ -4037,7 +4035,7 @@
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "f1e552ccfde62118aa582ec60d88990d2002d2d050a8d775cf29707f3d677d09",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004255/https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e.pdf"
  },
  "mmphi.rks-gov.net/2026_aa59c42e-652d-4741-b0f9-7fd2a43d752d-e76de945.pdf": {
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_aa59c42e-652d-4741-b0f9-7fd2a43d752d.pdf",
@@ -4067,13 +4065,13 @@
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/3ABBF515-52C5-49EF-B865-B370E1193D21.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "64ae719297ead94e8f3d933f8e6246f3fe6647526296eb658aa40c3ddede2b88",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004319/https://mod.rks-gov.net/wp-content/uploads/2026/05/3ABBF515-52C5-49EF-B865-B370E1193D21.pdf"
  },
  "mod.rks-gov.net/4FF79F61-67AA-4D51-BA76-74D56F884CA4-b870be0b.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/4FF79F61-67AA-4D51-BA76-74D56F884CA4.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "5e8b27a70c7c32c25978bb9c303de4add3c6b161ce9b0dada8cc05af599384bc",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004359/https://mod.rks-gov.net/wp-content/uploads/2026/05/4FF79F61-67AA-4D51-BA76-74D56F884CA4.pdf"
  },
  "mod.rks-gov.net/65DAA29B-F5F0-43EA-8861-123EA7675BFD-fb63ee75.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/65DAA29B-F5F0-43EA-8861-123EA7675BFD.pdf",
@@ -4109,31 +4107,31 @@
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/B61784B3-64F1-4044-B438-4C8621B4A52A.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "78aa94dd16fd9eb037e8b00f7ead7d7b4214799b770733ae1187bc1193d682b3",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004518/https://mod.rks-gov.net/wp-content/uploads/2026/05/B61784B3-64F1-4044-B438-4C8621B4A52A.pdf"
  },
  "mod.rks-gov.net/BA301A3B-C855-437C-9273-E96AA6E60F64-6101f84a.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/BA301A3B-C855-437C-9273-E96AA6E60F64.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "263f75474f9167173b75da5f8c4329870b1c21cba6bc17cd4805ec1cbad59ed1",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004548/https://mod.rks-gov.net/wp-content/uploads/2026/05/BA301A3B-C855-437C-9273-E96AA6E60F64.pdf"
  },
  "mod.rks-gov.net/KSF-AND-PARTNERS-2022-135f5c9c.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/KSF-AND-PARTNERS-2022.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "49d43db8ffddb4aa8822bd8c677b8b9c4dc65bd114700a3c6ed9274e79042579",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004611/https://mod.rks-gov.net/wp-content/uploads/2026/05/KSF-AND-PARTNERS-2022.pdf"
  },
  "mod.rks-gov.net/KSF-AND-PARTNERS-2024-cb53ecb8.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/KSF-AND-PARTNERS-2024.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "e6d43c2a517001dcf2b4ab0772185b1e128342742bddab75a9ea91313c3ae9a2",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004704/https://mod.rks-gov.net/wp-content/uploads/2026/05/KSF-AND-PARTNERS-2024.pdf"
  },
  "mod.rks-gov.net/KSF-and-Partners-2023-8f61bcba.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/KSF-and-Partners-2023.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "25334d2ae75fbec633afb1689b9326184ea8c73f9d293e8ff686975c39a2f0ff",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004812/https://mod.rks-gov.net/wp-content/uploads/2026/05/KSF-and-Partners-2023.pdf"
  },
  "mod.rks-gov.net/Newsletter-June-2026-1f8b7655.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/07/Newsletter-June-2026.pdf",
@@ -4151,67 +4149,68 @@
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/Plani-i-Integritetit-2026-2028-1.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "ec10759fda517f5c65cc14d31cc34bb7970b0b43580e3066eada25f4f8e8401c",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226004918/https://mod.rks-gov.net/wp-content/uploads/2026/05/Plani-i-Integritetit-2026-2028-1.pdf"
  },
  "mod.rks-gov.net/RAPORTI-VJETOR-2021-8c1cbb6e.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2021.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "8bd94fc4f38ed863223f38927247b51885a1dd79ba20570e70408acb5695a229",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005018/https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2021.pdf"
  },
  "mod.rks-gov.net/RAPORTI-VJETOR-2022-939da65b.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2022.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "b9aa3b3ee8836200c48a77f4d0653708fe97b42942c8f580e84f5d4aa0abc908",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "mod.rks-gov.net/RAPORTI-VJETOR-2023-05f7c17b.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2023.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "604712fc5b55971a1c93308e48825bebd1329ca15c91e3cf95c37f8b33f22f96",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005133/https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2023.pdf"
  },
  "mod.rks-gov.net/RAPORTI-VJETOR-2024_-b3b2328e.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2024_.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "8eeec7d4b9de8641ae3888c7c533a1f4d1470892baf3bf97e067ab5d565a09c8",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005221/https://mod.rks-gov.net/wp-content/uploads/2026/05/RAPORTI-VJETOR-2024_.pdf"
  },
  "mod.rks-gov.net/RAPORTI-VJETOR-2025-25d6b4ff.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-2025.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "07646bece220167f81201dd09f1f2e1cd46e5e74ec699ad5e666ca8922139a24",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005336/https://mod.rks-gov.net/wp-content/uploads/2026/06/RAPORTI-VJETOR-2025.pdf"
  },
  "mod.rks-gov.net/Raporti-i-Auditimit-2023-e39eef8d.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-Auditimit-2023.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "091eddb242fefd1a8247d3dcef64e9de67a5adb3c335ff8c691bfaef6ce7cc91",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005433/https://mod.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-Auditimit-2023.pdf"
  },
  "mod.rks-gov.net/Raporti-i-Auditimit-2024-2474914b.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-Auditimit-2024.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "f4619125546904c6a0b5a32a6ab11dab23e85bf9367c56fb9a0cd99aa1b75909",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005459/https://mod.rks-gov.net/wp-content/uploads/2026/05/Raporti-i-Auditimit-2024.pdf"
  },
  "mod.rks-gov.net/Raporti-i-Auditimit-2025-939cd340.pdf": {
   "burimi": "https://mod.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-Auditimit-2025.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "1a3de54c5cc9a0b4b50dd57c08e51e8a17a43a3ce300b8fbb7b88546eb5af366",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005527/https://mod.rks-gov.net/wp-content/uploads/2026/07/Raporti-i-Auditimit-2025.pdf"
  },
  "mpb.rks-gov.net/Alb_Pjesa-narrative_Strategjia-Shtet-rore-p-r-Parandalimin-dhe-Luftimi-27eb9b54.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2658/Alb_Pjesa%20narrative_Strategjia%20Shtet%C3%ABrore%20p%C3%ABr%20Parandalimin%20dhe%20Luftimin%20e%20Terrorizmit%202023%20-%202028.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "783694d76008722f18fcbe86ba48c66f549056a0596bc7343c9f11997364259b",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20260713150627/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2658/Alb_Pjesa%20narrative_Strategjia%20Shtet%C3%ABrore%20p%C3%ABr%20Parandalimin%20dhe%20Luftimin%20e%20Terrorizmit%202023%20-%202028.pdf"
  },
  "mpb.rks-gov.net/PROFILI-I-ZGJERUAR-I-MIGRIMIT-2018---2022-SHQ-006584c9.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2711/PROFILI%20I%20ZGJERUAR%20I%20MIGRIMIT%202018%20-%202022%20SHQ.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "86709d219240aff8f349c088cba95ca181c8fc976b31264f3ca8c76dcd4385d7",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005625/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2711/PROFILI%20I%20ZGJERUAR%20I%20MIGRIMIT%202018%20-%202022%20SHQ.pdf"
  },
  "mpb.rks-gov.net/Plani-i-veprimit-te-Strategjise-per-Migrim-36a55e66.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/3851/Plani%20i%20veprimit%20te%20Strategjise%20per%20Migrim.pdf",
@@ -4223,7 +4222,7 @@
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2449/Profili%20i%20Lehte%20i%20Migrimit%202021-%20SHQIP.PDF",
   "pret_hapesire": "2026-12-26",
   "sha256": "40c0b6f81595d2b03f5a87e8d081eb3a73f42c7dbfcad9cd9b9d53f7de472c3a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20240627103306/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2449/Profili%20i%20Lehte%20i%20Migrimit%202021-%20SHQIP.PDF"
  },
  "mpb.rks-gov.net/Profili-i-Migrimit-2024-a6ebd222.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12430/Profili%20i%20Migrimit%202024%20.pdf",
@@ -4277,7 +4276,7 @@
   "burimi": "https://mpfvlc.rks-gov.net/wp-content/uploads/2026/04/Stakeholder-Engagement-Plan.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "15fd1027f21769f3bff9e6a93f8472f21494623d6f70bcfdcd5920e94f02f285",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005729/https://mpfvlc.rks-gov.net/wp-content/uploads/2026/04/Stakeholder-Engagement-Plan.pdf"
  },
  "msh.rks-gov.net/DownloadDocument-12-7dd2d382.pdf": {
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/07/DownloadDocument-12.pdf",
@@ -4450,7 +4449,8 @@
   "burimi": "https://ngoaktiv.org/wp-content/uploads/2023/06/Denimi-Alternativ-Puna-ne-dobi-te-pergjithshme.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "0022e6141775e4f8349adc50850248aed43504dcf94702219c6be1c2b64cc297",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 404
  },
  "novoberde.rks-gov.net/Budzet-2025-2027-alb-1-031270dd.pdf": {
   "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2025/06/Budzet-2025-2027-alb-1.pdf",
@@ -4491,7 +4491,7 @@
   "burimi": "https://oak-ks.org/assets/cms/uploads/files/Lista_e_Ligjeve%20-%2006.02.2023.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "c552af0aeb7a7504d54b907108badaeccc0e72718288416e13a6d32941670c24",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005815/https://oak-ks.org/assets/cms/uploads/files/Lista_e_Ligjeve%20-%2006.02.2023.pdf"
  },
  "oark-ks.org/LIGJI_NR._08_L-012____PER_ODAT_E_ARKITEKTEVE_DHE_INXHINIEREVE_NE_FUSHE-ef5ab73f.pdf": {
   "burimi": "https://oark-ks.org/wp-content/uploads/2026/03/LIGJI_NR._08_L-012____PER_ODAT_E_ARKITEKTEVE_DHE_INXHINIEREVE_NE_FUSHEN_E_NDERTIMIT.pdf",
@@ -4604,7 +4604,7 @@
   "burimi": "https://oik-rks.org/wp-content/uploads/2026/03/RAPORTI-IAP-2025-ALBWEB-FINAL-DIZAJN_compressed.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "dab79dc0eb5f4328044cabc3f7767df3cc199f03f27dcefbe09659135e876cf8",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261226005841/https://oik-rks.org/wp-content/uploads/2026/03/RAPORTI-IAP-2025-ALBWEB-FINAL-DIZAJN_compressed.pdf"
  },
  "oik-rks.org/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM--1ac0c9a0.pdf": {
   "burimi": "https://oik-rks.org/wp-content/uploads/2025/06/RAPORTI-VJETOR-MKP-2024-GODISNJI-IZVESTAJ-NMPT-2024-ANNUAL-REPORT-NPM-2024_compressed.pdf",
