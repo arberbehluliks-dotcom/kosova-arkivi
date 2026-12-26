@@ -13077,8 +13077,8 @@
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
    "provuar": "2026-12-26",
-   "grupi": "MASHTI",
-   "titulli": "IPK, Plani Strategjik 2026-2030"
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   },
   "https://masht.rks-gov.net/wp-content/uploads/2024/12/03-ALB-ProgamiOrientues-GjuheShqipe-3.pdf": {
    "statusi": "jo-dokument",
@@ -13517,29 +13517,29 @@
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
    "provuar": "2026-12-26",
-   "grupi": "Zhvillimi rajonal",
-   "titulli": "Ligji nr. 08/L-190 për Zhvillim Rajonal të Balancuar"
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   },
   "https://mzhr.rks-gov.net/desk/inc/media/1b56e298-0f2f-4ce6-8b33-1d3fba73102a.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
    "provuar": "2026-12-26",
-   "grupi": "Zhvillimi rajonal",
-   "titulli": "Rregullorja (QRK) nr. 21/2024 për Programin për Zhvillim Rajonal të Balancuar"
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   },
   "https://mzhr.rks-gov.net/desk/inc/media/F39EC532-3787-48AF-AF31-913D4BA147C1.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
    "provuar": "2026-12-26",
-   "grupi": "Zhvillimi rajonal",
-   "titulli": "Rregullorja (QRK) nr. 32/2024 për Qendrat për Zhvillim Rajonal"
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   },
   "https://mzhr.rks-gov.net/desk/inc/media/4c1ed218-90d1-4c86-86b3-cc1ef936de44.pdf": {
    "statusi": "dështuar",
    "gabimi": "HTTP 404",
    "provuar": "2026-12-26",
-   "grupi": "Zhvillimi rajonal",
-   "titulli": "Rregullorja (QRK) nr. 34/2024 për performancën rajonale (anglisht)"
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   },
   "https://mzhr.rks-gov.net/desk/inc/media/c83587cf-c645-4967-b9c2-165f1740e005.pdf": {
    "statusi": "dështuar",
@@ -15799,17 +15799,52 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://ipkmasht.rks-gov.net/uploads/2026/10/Plani-Strategjik-i-IPK-se-30.01.2026-31mars-2026.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "ipkmasht.rks-gov.net/Plani-Strategjik-i-IPK-se-30.01.2026-31mars-2026-79f468a9.pdf",
+   "teksti": "ipkmasht.rks-gov.net/Plani-Strategjik-i-IPK-se-30.01.2026-31mars-2026-79f468a9.txt",
+   "bajte": 988953,
+   "sha256": "44dff086c18bd13cb941fbd04c9a4514df9167bd7e69679f52c40a103dc21fa6",
+   "arkivuar": "2026-12-26",
+   "kontrolluar": "2026-12-26",
+   "grupi": "MASHTI",
+   "titulli": "IPK, Plani Strategjik 2026-2030",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://icmp.int/wp-content/uploads/2026/06/260410_ICMP_ANNUAL-REPORT_2025_DIGITAL_DEF-1.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-26",
+   "grupi": "lidhjet-raport",
+   "titulli": ""
+  },
+  "https://pjp-eu.coe.int/documents/42128013/58896112/Kosovo_Chapter%20V.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-26",
+   "grupi": "lidhjet-raport",
+   "titulli": ""
+  },
+  "https://pjp-eu.coe.int/documents/42128013/47262475/YouthWiki_volunteering_Kosovo.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2026-12-26",
+   "grupi": "lidhjet-raport",
+   "titulli": ""
   }
  },
  "azhurnuar": "2026-12-26",
  "permbledhje": {
-  "ruajtur": 1083,
-  "dështuar": 65,
+  "ruajtur": 1084,
+  "dështuar": 68,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
-  "bajte": 2322961375,
+  "bajte": 2323950328,
   "kufiri": 3000000000,
-  "total_urla": 1146
+  "total_urla": 1145
  }
 }

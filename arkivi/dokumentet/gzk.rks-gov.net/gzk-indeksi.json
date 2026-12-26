@@ -24,5 +24,57 @@
     "emri": "inline; filename=LIGJI_NR._11_L-013_PËR_NDRYSHIMIN_DHE_PLOTËSIMIN_E_LIGJIT_NR._10_L-001_MBI_NDARJET_BUXHETORE_PËR_BUXHETIN_E_REPUBLIKËS_SË_KOSOVËS_PËR_VITIN_2026.pdf"
    }
   ]
+ },
+ "79080": {
+  "titulli": "Ligji nr. 08/L-190 për Zhvillim Rajonal të Balancuar",
+  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=79080",
+  "provuar": "2026-12-26",
+  "skedaret": [
+   {
+    "skedari": "gzk.rks-gov.net/akt-79080-1.pdf",
+    "bajte": 208075,
+    "sha256": "a20530e3683c473d2dbbfd35aa9e0cca3c5627dd64b6d530a2553d800d0c1125",
+    "emri": "inline; filename=LIGJI_NR.08_L-190_PËR_ZHVILLIM_RAJONAL_TË_BALANCUAR.pdf"
+   }
+  ]
+ },
+ "96683": {
+  "titulli": "Rregullorja (QRK) nr. 21/2024 për Programin për Zhvillim Rajonal të Balancuar",
+  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=96683",
+  "provuar": "2026-12-26",
+  "skedaret": [
+   {
+    "skedari": "gzk.rks-gov.net/akt-96683-1.pdf",
+    "bajte": 593703,
+    "sha256": "c456fd06981112443026a62024a86db9843c6c94f3a28ae39340a95000532f81",
+    "emri": "inline; filename=RREGULLORE_(QRK)_-_NR._21_2024_PËR_MENAXHIMIN_E_PROGRAMIT___PËR_ZHVILLIM_RAJONAL_TË_BALANCUAR.pdf"
+   }
+  ]
+ },
+ "100050": {
+  "titulli": "Rregullorja (QRK) nr. 32/2024 për Qendrat për Zhvillim Rajonal",
+  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=100050",
+  "provuar": "2026-12-26",
+  "skedaret": [
+   {
+    "skedari": "gzk.rks-gov.net/akt-100050-1.pdf",
+    "bajte": 254639,
+    "sha256": "c148d86b572bac47e214c71ecd92c4c09644795eb1bbd55537f8c6cf4890b947",
+    "emri": "inline; filename=RREGULLORE_(QRK)_-_NR._32_2024_PËR_THEMELIMIN_FUNKSIONIMIN_ORGANIZIMIN_DHE_MONITORIMIN_E_QENDRAVE_PËR_ZHVILLIM_RAJONAL_NË_RAJONET_ZHVILLIMORE.pdf"
+   }
+  ]
+ },
+ "99152": {
+  "titulli": "Rregullorja (QRK) nr. 34/2024 për performancën rajonale",
+  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=99152",
+  "provuar": "2026-12-26",
+  "skedaret": [
+   {
+    "skedari": "gzk.rks-gov.net/akt-99152-1.pdf",
+    "bajte": 264635,
+    "sha256": "e7f7d3c2d9a3afb1c89d6319efc49f831cb929c2305832f181b4370f2626428b",
+    "emri": "inline; filename=RREGULLORE_(QRK)_NR.34_2024_PËR_PERFORMANCË_RAJONALE_DHE_MONITORIM_TË_ZHVILLIMIT_SOCIO_-_EKONOMIK_RAJONAL_TË_BALANCUAR.pdf"
+   }
+  ]
  }
 }
