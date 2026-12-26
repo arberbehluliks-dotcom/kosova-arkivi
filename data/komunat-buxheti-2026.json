@@ -13,7 +13,7 @@
   "s": "sipas sektorëve (shih sektoret)",
   "p": "banorë",
   "kl": "klauzola e investimeve, shtesë",
-  "sh": "shpenzuar 2026: m muaji, t gjithsej, k investime, b buxheti aktual i investimeve, gj pjesa e investimeve që shkoi për vendime gjyqësore",
+  "sh": "shpenzuar 2026: m muaji, t gjithsej, k investime, b buxheti aktual i investimeve, gj pjesa e investimeve që shkoi për vendime gjyqësore, gk investimet e tabelës nga e cila merret gj, kur ndryshon nga k",
   "y27": "buxheti 2027: t gjithsej, st punonjës, k kategoritë, g grante, v të hyra vetanake, h huamarrje"
  },
  "sektoret": [
@@ -102,7 +102,7 @@
     "k": 3030708.18,
     "b": 3472444.68,
     "u": "https://decan.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-financiar-Janar-Shtator-2026-1.docx",
-    "gj": 2631630.99
+    "gj": 2789179.94
    }
   },
   "Dragash": {
@@ -135,7 +135,8 @@
     "t": 9389546.1,
     "k": 2124618.86,
     "b": 4232062.98,
-    "u": "https://dragash.rks-gov.net/wp-content/uploads/2026/12/22.-Vendim-per-realizimin-e-buxhetit-Janar-Shtator-2026.pdf"
+    "u": "https://dragash.rks-gov.net/wp-content/uploads/2026/12/22.-Vendim-per-realizimin-e-buxhetit-Janar-Shtator-2026.pdf",
+    "gj": 250724.41
    },
    "y27": {
     "t": 14043470,
@@ -836,7 +837,8 @@
     "t": 21704278.09,
     "k": 4938772.11,
     "b": 8821378.92,
-    "u": "https://lipjan.rks-gov.net/wp-content/uploads/2026/11/09-RAPORT-JANAR-SHTATOR-I-SHPENZIMEVE-DHE-TE-HYRAVE-2026-1-1.xls"
+    "u": "https://lipjan.rks-gov.net/wp-content/uploads/2026/11/09-RAPORT-JANAR-SHTATOR-I-SHPENZIMEVE-DHE-TE-HYRAVE-2026-1-1.xls",
+    "gj": 3435627.69
    },
    "y27": {
     "t": 29194275,
@@ -884,7 +886,8 @@
     "t": 19240980.1,
     "k": 5230491.33,
     "b": 6487480.88,
-    "u": "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pdf_compressed.pdf"
+    "u": "https://malisheve.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-te-Hyrave-dhe-shpenzimeve-per-periudhen-Janar-Shtator-2026pdf_compressed.pdf",
+    "gj": 740400.93
    },
    "y27": {
     "t": 23161856,
@@ -1641,7 +1644,7 @@
     "k": 3060083.88,
     "b": 6345052.56,
     "u": "https://suhareke.rks-gov.net/wp-content/uploads/2026/10/RAPORTI-FINANCIAR-JANAR-SHTATOR-2026-SUJAREKE.pdf",
-    "gj": 781512.31
+    "gj": 781173.01
    }
   },
   "Viti": {
@@ -1731,8 +1734,9 @@
     "k": 5509295.37,
     "b": 5621622.24,
     "u": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/10/Raporti-financiar-Janar-Shtator-2026-Excel.xls",
-    "gj": 4335205.15,
-    "n": "Tabela e projekteve në të njëjtin raport jep 5,712,521.16 € për investimet; përdoret shuma që mbyllet me totalin."
+    "gj": 2843163.7,
+    "n": "Pjesa për vendime gjykatash vjen nga tabela e projekteve, ku investimet janë 5,712,521.16 €; te totali i komunës raporti shkruan 5,509,295.37 €.",
+    "gk": 5712521.16
    }
   },
   "Zubin Potok": {

@@ -96,7 +96,7 @@ def main():
         if not m:
             print("MUNGON shenja", shenja); sys.exit(2)
         if forma == "kap":
-            data = {k: {"b": v["buxheti_final"], "s": v["shpenzuar"], "p": v["pct_raportuar"] or v["pct"], "u": v["burimi"], "n": v["shenim"]} for k, v in data["rreshtat"].items()}
+            data = {k: {"b": v["buxheti_final"], "s": v["shpenzuar"], "p": v["pct_raportuar"] or v["pct"], "u": v["burimi"], "n": v["shenim"], **({"g": v["gjyqesore"]} if v.get("gjyqesore") else {})} for k, v in data["rreshtat"].items()}
         if forma == "mungon":   # MZHR është lexuar me kodet DZHR
             ka = {x[0] for x in json.loads((R / "data" / "aktivitetet-pkzh.json").read_text(encoding="utf-8"))}
             nr = {}

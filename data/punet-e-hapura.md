@@ -36,10 +36,11 @@
 - **Pret pronarin (vlerësime ekzistuese që rishikuesi i gjeti të gabuara; nuk u prekën):** ME 1.2.4 «Pa të dhëna» → «Realizuar» (KE 2023, f. 113-114: plani i gazit u përfundua); ME 1.2.3 faqja e KE 2026 është 91, jo 94; DPTTIK 2.1.5 «Realizuar» bie ndesh me ME 2.1.9 (rrjeti 5G në ITP ende punë për t’u kryer në planin 2025-2027, f. 8, dhe Buxhetin 2026, f. 174).
 - **Chrome:** ruaj Planin Strategjik të IPK-së (ipkmasht.rks-gov.net) dhe programin MASHTI/ASCAP për gjuhën shqipe 2024; roboti nuk i mori.
 - **Me Chrome:** hap airqualitykosova.rks-gov.net (MMPHI 1.1.14). Më 24.12.2026 adresa ridrejtoi te cons.rks-gov.net; nëse punon, përditëso tekstin; nëse jo, shqyrto «Me mangësi».
-- 540 kanë shumën e barabartë me totalin e rreshtit në PDF (kolona e fundit, ose shuma e viteve kur nuk ka total). 7 kanë shumën të fshehur (flag "a" te data/aktivitetet-pkzh.json): PKZH 1.3.10, MSH 2.6.1, MKRS 1.5.1, MAPL 1.2.1, MAPL 1.2.16, MMPHI 2.2.1, MINT 1.4.2 — kontrollo me dorë me PDF-në.
 - Rreshti MAPL 1.2.3 u hoq (kod i pasaktë). Titujt janë përmbledhje, jo teksti zyrtar.
 
 ## Arkivi i dokumenteve
+- **Dokumente me emra banorësh (26.12.2026):** 7 dokumente (takime publike me kërkesat e banorëve, lista nënshkrimesh, vlerësim dëmesh) u hoqën nga depoja; mbeten te faqet e komunave. Lista: `data/arkivi-perjashtuar.json`. Roboti i ndalon vetë të ngjashmet me statusin «pret shikim»; pas shikimit adresa shkon te «lejuar» ose «perjashtuar».
+- **Ligji për hidrometeorologjinë (vlerësimi i Qeverisë, dhjetor 2026):** asnjë akt nënligjor nuk doli që nga viti 2018. Dëshmi e mundshme për aktivitete të MMPHI-së.
 - **26.12.2026, lidhje te lista e burimeve që mbeten për t’u gjetur (me Chrome):** MZHR «Avancimi 2017-2021», «Plani institucional 2025-2027», «Analiza 2023»; Qeveria, konferenca e 7 majit 2025 dhe forumi me Turqinë 2024; ME, miratimi i Strategjisë së Energjisë 2023; Hungaria, komisioni ekonomik 2023; WBIF, hartat e përmbytjeve. Pesë të tjera u zëvendësuan me adresat e reja (Gazeta Zyrtare, IPK).
 - **26.12.2026, me Chrome:** 65 dokumente që roboti nuk i merr: MKRS (12, faqja refuzon), MZHR (15, adresat 404: gjej adresat e reja nga menyja e faqes), AMMK (7), Komuniteti i Energjisë (5), ME (4), Kuvendi (4), të tjera. Lista: `indeksi.json`, statusi «dështuar».
 - 4 pa kopje: FMN CR 2026 (403), AAK «Kosova Fituese» (403), SIGMA 2024 (kthen HTML), AMKMK 2023 (404). Duhet shkarkim nga browser-i ose URL e re.
@@ -51,19 +52,17 @@
 - Pa raport vjetor të gjetur: Skenderaj, Istog, Fushë Kosovë, Junik, Kllokot, Mamushë, Vushtrri, Leposaviq, Zveçan, Zubin Potok, Shtërpcë.
 
 ## Pas datave
-- Pas 18.12.2026: përditëso shifrat që varen nga PBB-ja.
 - 23.12.2026: Anketa e Fuqisë Punëtore TM3-2026.
 - Vjetari Statistikor 2026 dhe rishikimi i ASK Benchmark: kontrollo faqen e ASK-së.
 
 - 2026-12-04: rishikuar manualisht 15 rreshta 'v': 5 shuma korrigjuar (MPJD 1.2.1, 1.7.2, 4.1.2, 4.3.11, ZKM 3.6.2), 3 fshehur (MASHTI 1.11.4, MPB 4.3.4, MAPL 3.2.1 — nuk u gjet rreshti i saktë në PDF). Pjesa tjetër e 'v' (rreth 430) verifikuar me rregullin e totalit më herët.
-- 2026-12-04: kontroll automatik i 437 rreshtave 'v' me totalin e PDF (përputhje titulli+kodi): 434 përputhen; 2 të fshehur (ZKM 3.3.3 — ose €0.01 ose €0.02 mln, e paqartë; MPJD 2.4.1 — rreshti nuk u gjet); MSH 2.6.1 konfirmuar dorazi.
 
 ## Investimet kapitale sipas komunave 2025 (4.12.2026)
 - Nuk ka tabelë publike të përbashkët për 38 komunat; çdo komunë e publikon raportin e vet financiar janar–dhjetor 2025.
 - Lexuar nga PDF: Hani i Elezit, Rahovec, Prishtinë, Junik, Obiliq, Pejë (me përqindje); Prizren (vetëm shpenzimi, pa buxhet kapital).
-- Të pa lexueshme me mjetin aktual (Word/docx): Deçan, Klinë, Kaçanik, Drenas, Dragash, Kamenicë, Mitrovicë e Veriut, Istog, Gjakovë, Skenderaj, Malishevë (raporti i kryetarit nuk ka total).
-- Vetëm janar–shtator në faqe: Ferizaj, Mitrovicë e Jugut. Pa raport të gjetur: Gjilan, Lipjan, Fushë Kosovë, Vushtrri, Viti, Shtime, komunat e veriut dhe serbe.
-- Suharekë: tabela e gjetur vlen vetëm për një drejtori (shërbime publike), jo për gjithë komunën; nuk përdoret.
+- 26.12.2026: u shtuan Dragash, Suharekë, Ferizaj, Malishevë, Istog dhe Mitrovicë e Veriut (16 komuna gjithsej). Pa shifër 2025: Deçan (raporti me 56 f. është listë faturash, pa total), Klinë, Kaçanik, Drenas, Gjakovë, Skenderaj, Lipjan, Vushtrri, Viti, Shtime, Podujevë (kemi vetëm janar–shtator), Mitrovicë e Jugut (vetëm janar–shtator) dhe komunat serbe.
+- Vendimet gjyqësore brenda investimeve (kodi 34000): 17 komuna. Për të tjerat raporti nuk e ndan; Prishtina 2025 jep vetëm totalin e pagesave përmbarimore (€45,7 mln), jo pjesën kapitale. Klina 2026: në skanim duket vetëm një rresht prej €25.000, të verifikohet.
+- Malishevë: tabela te raporti i kryetarit 2025 (f. 95) është e vitit 2023; përdoret raporti financiar.
 - Shtim i radhës: motor/shto_kapitale.py (shton rreshtin në data/ dhe duhet ri-ngulitur te blloku /*@@KAP*/ në site/index.html).
 
 ## Plane veprimi të komunave (5.12.2026)

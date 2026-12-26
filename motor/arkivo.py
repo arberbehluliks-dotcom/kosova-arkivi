@@ -57,6 +57,27 @@ def gjej_urlt(data_dir):
     return dalja
 
 
+# Dokumente që mund të kenë emra banorësh (kërkesa në takime publike, lista me nënshkrime, vlerësime dëmesh):
+# nuk hyjnë në depon publike pa u parë. Pas shikimit adresa shkon te «lejuar» ose te «perjashtuar» në data/arkivi-perjashtuar.json.
+PRIVAT_RE = re.compile(r"raport\w*[-\s].*takimi?t?[-\s].*publik|proces-?verbal|list\w*[-\s]e[-\s]pjes[eë]marr|nënshkrimet|vler[eë]simi?t?[-\s]t?[eë]?[-\s]?d[eë]me|p[eë]rfituesve[-\s]t[eë][-\s](ndihm|banes)", re.I)
+
+
+def lista_private(data_dir):
+    f = os.path.join(data_dir, "arkivi-perjashtuar.json")
+    d = json.load(open(f, encoding="utf8")) if os.path.exists(f) else {}
+    return d.get("perjashtuar", {}), set(d.get("lejuar", []))
+
+
+def hiq_privatet(D, arkivi, perjashtuar):
+    """Heq nga arkivi kopjen, tekstin dhe versionet e dokumenteve me të dhëna personale; në indeks mbetet vetëm arsyeja."""
+    for u, arsye in perjashtuar.items():
+        v = D.get(u) or {}
+        for r in [v] + list(v.get("versione") or []):
+            for k in ("skedari", "teksti"):
+                if r.get(k) and os.path.exists(os.path.join(arkivi, r[k])): os.remove(os.path.join(arkivi, r[k]))
+        D[u] = {"statusi": "privat", "arsyeja": arsye, "grupi": v.get("grupi", ""), "titulli": v.get("titulli", "")}
+
+
 def lloji_nga(url, cd=""):
     m = re.search(r"\.(%s)(?:\?|$)" % EXT, url, re.I)
     return (m.group(1).lower() if m else "pdf")
@@ -176,12 +197,18 @@ def main():
                        "Nuk mbishkruhen; ndryshimet e burimit ruhen si version i ri.")
     D = ix["dokumentet"]
     urls = gjej_urlt(a.data)
+    perjashtuar, lejuar = lista_private(a.data)
+    hiq_privatet(D, a.arkivi, perjashtuar)
     shkarkuar = 0
     gjithsej = sum(v.get("bajte", 0) for v in D.values() if v.get("statusi") == "ruajtur")
     stat = {"ri": 0, "ekzistues": 0, "dështuar": 0, "ndryshuar": 0}
     for x in urls:
         u = x["url"]
         rec = D.get(u)
+        if u in perjashtuar: continue
+        if not (rec and rec.get("statusi") == "ruajtur") and u not in lejuar and PRIVAT_RE.search(unquote(u.rsplit("/", 1)[-1]) + " | " + x["titulli"]):
+            D[u] = {"statusi": "pret shikim", "arsyeja": "mund të ketë emra banorësh", "grupi": x["grupi"], "titulli": x["titulli"]}
+            continue
         if rec and rec.get("statusi") == "ruajtur" and not a.rikontrollo:
             stat["ekzistues"] += 1
             continue
@@ -264,7 +291,7 @@ def main():
     for u in [u for u, v in D.items() if v.get("statusi") == "dështuar" and u not in aktive]:
         del D[u]
     ix["azhurnuar"] = sot()
-    ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument", "pret hapësirë")}
+    ix["permbledhje"] = {k: sum(1 for v in D.values() if v.get("statusi") == k) for k in ("ruajtur", "dështuar", "tepër i madh", "jo-dokument", "pret hapësirë", "privat", "pret shikim")}
     ix["permbledhje"]["bajte"], ix["permbledhje"]["kufiri"] = gjithsej, a.max_arkivi
     ix["permbledhje"]["total_urla"] = len(urls)
     json.dump(ix, open(ix_shteg, "w", encoding="utf8"), ensure_ascii=False, indent=1)

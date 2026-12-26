@@ -242,8 +242,8 @@
    "faqja": "https://mzhr.rks-gov.net/analiza-e-investimeve-kapitale-sipas-rajoneve-zhvillimore-ne-kosove-2024/",
    "data": "2026-12-09",
    "gjetur": "2026-12-21",
-   "lexuar": false,
-   "shenim": "Pjesërisht i lexuar më 23.12.2026: përmbledhja, tabelat 1, 2, 7, 38–40 dhe përfundimet; Tabela 7 është në platformë. Mbeten tabelat sipas komunave."
+   "lexuar": true,
+   "shenim": "Në përdorim te «Investimet e shtetit sipas rajoneve»."
   },
   {
    "id": "k-lipjan",
@@ -362,7 +362,8 @@
    "faqja": "https://suhareke.rks-gov.net/42-projekt-bashkfinancim-ndertimi-i-rruges-guri-motozit-faza-e-dyt-kab-world/",
    "data": "2026-12-11",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Kontrata €1.789.162,45; u shtua te planet e komunës."
   },
   {
    "id": "k-prizren",
@@ -382,7 +383,8 @@
    "faqja": "https://suhareke.rks-gov.net/49-projekt-me-bashkfinancim-rikonstruimi-i-shtreses-se-reshtan-semetisht-breshanc-nishor-kab/",
    "data": "2026-12-07",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Kontrata €428.187,00; u shtua."
   },
   {
    "id": "qeveria",
@@ -588,7 +590,8 @@
    "faqja": "https://mash.rks-gov.net/sr/alldocuments/izvestaj-o-monitoringu-za-sprovodenje-strategije-obrazovanja-2022-2026-za-2025-godinu/",
    "data": "2026-12-10",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Versioni serbisht i raportit të MASHTI-t, i lexuar më 22.12.2026."
   },
   {
    "id": "mzhr",
@@ -694,7 +697,8 @@
    "faqja": "https://obiliq.rks-gov.net/raport-mbi-mbajtjen-publik-per-projektin-komunal-per-integritet-2027-2030-nr-03-052-01-37805-26/",
    "data": "2026-11-26",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Debat për planin e integritetit, 19.11.2026; pa shifra për faqen."
   },
   {
    "id": "k-gjakove",
@@ -736,7 +740,8 @@
    "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-5-raport-i-punes-se-keshillit-komunal-per-siguri-ne-bashkesi-per-vitin-2026/",
    "data": "2026-12-13",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "4 mbledhje të KKSB-së në vitin 2026; pa shifra për faqen."
   },
   {
    "id": "qeveria",
@@ -746,7 +751,8 @@
    "faqja": "https://kryeministri.rks-gov.net/sr/izvestaj-o-ex-post-proceni-zakona-br-08-l-181-o-proceni-uticaja-na-zivotnu-sredinu/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Versioni serbisht i vlerësimit të ligjit 08/L-181."
   },
   {
    "id": "qeveria",
@@ -756,7 +762,8 @@
    "faqja": "https://kryeministri.rks-gov.net/raport-i-vleresimit-ex-post-per-ligjin-nr-06-l-035-per-veprimtarite-hidrometeorologjike/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Gjetje: asnjë akt nënligjor nuk doli që nga viti 2018 (f. 10-11); në listën e burimeve."
   },
   {
    "id": "qeveria",
@@ -766,7 +773,8 @@
    "faqja": "https://kryeministri.rks-gov.net/sr/izvestaj-ex-post-procene-zakona-br-06-l-035-o-hidrometeoroloskim-aktivnostima/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Versioni serbisht i vlerësimit për hidrometeorologjinë."
   },
   {
    "id": "k-dragash",
@@ -848,7 +856,8 @@
    "faqja": "https://gjilan.rks-gov.net/dzhe-plani-vjetor-i-punes-per-vitin-2027/",
    "data": "2026-12-15",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Plan procesi pa shuma; pa projekte të matshme."
   },
   {
    "id": "k-suhareke",
@@ -868,7 +877,8 @@
    "faqja": "https://suhareke.rks-gov.net/plani-i-punes-se-kuvendit-2027-2/",
    "data": "2026-12-14",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Plan seancash; pa projekte."
   },
   {
    "id": "k-gjakove",
@@ -888,7 +898,8 @@
    "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-7-draft-plani-i-punes-se-kuvendit-2027/",
    "data": "2026-12-13",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Plan seancash; pa projekte."
   },
   {
    "id": "k-suhareke",
@@ -898,7 +909,8 @@
    "faqja": "https://suhareke.rks-gov.net/plani-i-punes-se-kuvendit-2027/",
    "data": "2026-12-07",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Kopje e planit të seancave."
   },
   {
    "id": "k-kamenice",
@@ -929,7 +941,8 @@
    "faqja": "https://haniielezit.rks-gov.net/tabela-4-1-2027-2029/",
    "data": "2026-12-04",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Projeksion i komunës; në faqe përdoret ligji i miratuar i buxhetit 2027."
   },
   {
    "id": "k-gjakove",
@@ -994,7 +1007,8 @@
    "faqja": "https://viti.rks-gov.net/vendim-per-miratimin-e-raportit-te-vleresimit-te-demeve/",
    "data": "2026-12-07",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Nuk ruhet në depo: Vlerësim dëmesh për shtëpinë e një familjeje."
   },
   {
    "id": "k-viti",
@@ -1048,7 +1062,8 @@
    "faqja": "https://rahovec.rks-gov.net/raport-takimi-i-dyte-publik-i-kryetarit/",
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Nuk ruhet në depo: Emra banorësh me kërkesat e tyre."
   },
   {
    "id": "k-gjilan",
@@ -1080,7 +1095,8 @@
    "faqja": "https://rahovec.rks-gov.net/raport-i-takimit-te-dyte-publik/",
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Nuk ruhet në depo: Emra banorësh me kërkesat e tyre."
   },
   {
    "id": "k-skenderaj",
@@ -1156,7 +1172,8 @@
    "faqja": "https://gllogoc.rks-gov.net/memorandumi-shpjegues-per-planifikimin-e-buxhetit-per-vitin-2027-dhe-projeksionet-per-vitet-2028-2029-i-organizuar-nga-kuvendi-dhe-kpf-ja-word/",
    "data": "2026-12-22",
    "gjetur": "2026-12-24",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Buxheti 2027 i planifikuar €24.620.842; në faqe përdoret ligji i miratuar."
   },
   {
    "id": "k-suhareke",
@@ -1166,7 +1183,8 @@
    "faqja": "https://suhareke.rks-gov.net/76-ndertimi-i-rrugeve-lokale-gjinoc-faza-e-dyte-kab-holding/",
    "data": "2026-12-23",
    "gjetur": "2026-12-24",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Kontrata €10.945,00; u shtua."
   },
   {
    "id": "k-suhareke",
@@ -1239,7 +1257,8 @@
    "faqja": "https://mitroviceejugut.rks-gov.net/vendim-per-transfer-ne-shpenzime-kapitale-2026/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Rialokimi €487.274,50; u shtua."
   },
   {
    "id": "k-skenderaj",
@@ -1260,7 +1279,8 @@
    "faqja": "https://dragash.rks-gov.net/raporti-nga-takimi-ii-i-dyte-publik-me-qytetare-per-vitin-2026-word/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Nuk ruhet në depo: Listë pjesëmarrësish me nënshkrime dhe fotografi."
   },
   {
    "id": "k-dragash",
@@ -1270,7 +1290,8 @@
    "faqja": "https://dragash.rks-gov.net/raporti-nga-takimi-ii-i-dyte-publik-me-qytetare-per-vitin-2026-scan/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Nuk ruhet në depo: Listë pjesëmarrësish me nënshkrime."
   },
   {
    "id": "k-haniielezit",

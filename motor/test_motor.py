@@ -345,7 +345,40 @@ def test_buxheti_i_ministrive_mbyllet():
     b = json.load(open(os.path.join(_rrenja(), "data", "ministrite-buxheti-2026.json"), encoding="utf-8"))
     assert len(b["min"]) == 16
     for k, r in b["min"].items(): assert abs(sum(r["k"]) + r["kl"] - r["t"]) <= 2, (k, r)
+    kb = json.load(open(os.path.join(_rrenja(), "data", "komunat-buxheti-2026.json"), encoding="utf-8"))["gjithsej"]
+    assert abs(b["gjithsej"] + kb + b["interesi"] - b["shteti"]) <= 5
     assert sum(r["t"] for r in b["min"].values()) + sum(v[1] for v in b["vec"].values()) < b["gjithsej"] == 3024702043
+
+
+def test_dokumentet_me_emra_banoresh_nuk_ruhen():
+    """26.12.2026: roboti ruajti raporte takimesh me emra banorësh dhe lista nënshkrimesh në depon publike."""
+    import arkivo as Ar, tempfile
+    for t in ("Raport-takimi-i-dyte-publik-i-kryetarit.pdf", "Procesverbal-ne-degjimin-publik.docx", "Ekstrakti-dhe-Lista-e-pjesemarresve.pdf", "raporti i vleresimit te demeve.pdf"):
+        assert Ar.PRIVAT_RE.search(t), t
+    for t in ("Raporti-financiar-janar-dhjetor-2025.pdf", "Raporti-i-degjimeve-buxhetore-2026.pdf", "Plani-i-punes-2027.pdf"): assert not Ar.PRIVAT_RE.search(t), t
+    r = _rrenja(); pj, _ = Ar.lista_private(os.path.join(r, "data")); D = json.load(open(os.path.join(r, "arkivi/dokumentet/indeksi.json"), encoding="utf-8"))["dokumentet"]
+    assert len(pj) >= 7
+    for u in pj: assert D[u]["statusi"] == "privat" and not D[u].get("skedari"), u
+    with tempfile.TemporaryDirectory() as d:
+        open(os.path.join(d, "a.pdf"), "w").write("x"); K = {"u": {"statusi": "ruajtur", "skedari": "a.pdf"}}
+        Ar.hiq_privatet(K, d, {"u": "emra"}); assert not os.path.exists(os.path.join(d, "a.pdf")) and K["u"]["statusi"] == "privat"
+
+
+def test_investimet_e_komunave_dhe_vendimet_gjyqesore():
+    """26.12.2026: pjesa për vendime gjyqësore nuk e kalon kurrë shpenzimin; Malisheva mos merret nga tabela e vitit 2023 (raporti i kryetarit)."""
+    lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    R = lexo("komunat-kapitale-2025.json")["rreshtat"]
+    for k, r in R.items():
+        assert r["shpenzuar"] <= (r["buxheti_final"] or 1e12) and r["burimi"].startswith("https://"), k
+        if r["buxheti_final"]: assert abs(r["shpenzuar"] / r["buxheti_final"] * 100 - r["pct"]) < 0.06, k
+        assert 0 <= r.get("gjyqesore", 0) < r["shpenzuar"], k
+        if r["pct_raportuar"]: assert abs(r["pct_raportuar"] - r["pct"]) <= 0.6, k
+    assert R["Malishevë"]["shpenzuar"] == 6717680.34
+    for k, b in lexo("komunat-buxheti-2026.json")["komunat"].items():
+        h = b.get("sh") or {}
+        if h.get("gj"): assert 0 < h["gj"] < (h.get("gk") or h["k"]), k
+    B = lexo("komunat-buxheti-2026.json")["komunat"]   # rishikimi i pavarur 26.12.2026: Vushtrria kishte shumën e të gjitha kategorive, Deçanit i mungonte fondi 21
+    assert (B["Vushtrri"]["sh"]["gj"], B["Deçan"]["sh"]["gj"], B["Lipjan"]["sh"]["gj"]) == (2843163.70, 2789179.94, 3435627.69)
 
 
 def test_shumat_e_kartave_perputhen_me_planin():

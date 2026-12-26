@@ -669,3 +669,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë vlerësim ekzistues. MPB 3.13.3 ka edhe një dëshmi të re (vendimi 05/26), pret pronarin.
 - **Radha:** punët me Chrome (IPK, vendimet 2024-2026, 65 dokumente), planet 2027 të komunave të tjera, Anketa e Fuqisë Punëtore.
 - **Lidhjet e burimeve:** faqet e reja të ministrive ndërruan adresat e dokumenteve. Ligji 08/L-190 dhe rregulloret 21, 32 dhe 34/2024 tani hapen nga Gazeta Zyrtare, plani i IPK-së nga adresa e re, raporti i energjisë nga faqja e ministrisë; shtatë lidhje të tjera presin Chrome (`punet-e-hapura`).
+
+## 26.12.2026 (85) — Investimet e komunave dhe gjykatat, «Pyete Kosovën» me vite, dokumentet me emra banorësh
+- **Investimet kapitale 2025:** u shtuan Dragash, Suharekë, Ferizaj, Malishevë, Istog dhe Mitrovicë e Veriut (16 komuna gjithsej). Te Malisheva raporti i kryetarit (f. 95) ka tabelën e vitit 2023; u përdor raporti financiar 2025.
+- **Karta e re «Sa nga paratë e investimeve shkojnë për vendime gjykatash?»:** 17 komuna, kodi 34000 nga raportet e vetë komunave (2026 për 12, 2025 për 5). Shpjegimi vjen nga analiza e Institutit GAP (tetor 2025). Pjesa del edhe te profili i komunës dhe te «Pyete Kosovën».
+- **Gabime tona, tashmë live, të ndrequra:** Vushtrri €4,3 mln → €2,84 mln (ishte shuma e të gjitha kategorive), Deçan €2,63 → €2,79 mln (mungonte fondi 21), Suharekë 781.512,31 → 781.173,01. Rishikuesi i pavarur kontrolloi 38 shifra në dokument; edhe Lipjani u ndreq para publikimit (€3,44 mln).
+- **«Pyete Kosovën», gabim i rëndë i ndrequr:** çdo pyetje me «në vitin 2025» merrte përgjigje për komunën e Vitisë. Tani viti dallohet nga komuna dhe pyetjet me vit marrin shifrën e atij viti (inflacioni, papunësia, rritja, paga, borxhi, eksporti, importi, remitencat, banorët, largimet, buxheti i shtetit). Kërkimi në plan përputhet vetëm në fillim të fjalës («jetes» nuk është më «ndërmjetësues»). 32 prova të reja.
+- **Buxheti i shtetit 2026:** €3.955.595.904 (qendra 3,02 mld, komunat 867,6 mln, interesi 63,2 mln), me provë që mbyllet.
+- **Të dhëna personale:** roboti kishte ruajtur shtatë dokumente me emra banorësh, nënshkrime ose dëme shtëpish. U hoqën nga depoja dhe nga kërkimi (`data/arkivi-perjashtuar.json`); roboti tani i ndalon vetë. Historiku i git-it i mban ende versionet e vjetra.
+- **Komunat:** tri kontrata të Suharekës (€1.789.162,45; €428.187; €10.945) dhe rialokimi i Mitrovicës së Jugut (€487.274,50) hynë te planet. 22 dokumente u lexuan, 26 mbeten.
+- **FMN/Eurostat/BQE:** pa shifra të reja makroekonomike; seritë u lidhën me pyetjet, jo u ndryshuan.
+- **Pa ndryshuar:** asnjë vlerësim i aktiviteteve të planit të Qeverisë.
+- **Radha:** 26 dokumentet e palexuara, punët me Chrome, mesazhet e pronarit.

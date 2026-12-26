@@ -1,6 +1,6 @@
 {
  "viti": 2025,
- "shenim": "Burimi: raporti financiar i vetë komunës për janar–dhjetor 2025. Buxheti final = buxheti i fundit i investimeve kapitale (kodi 300 / shpenzime kapitale). Përqindja = shpenzuar / buxheti final.",
+ "shenim": "Burimi: raporti financiar i vetë komunës për janar–dhjetor 2025. Buxheti final = buxheti i fundit i investimeve kapitale (kodi 300 / shpenzime kapitale). Përqindja = shpenzuar / buxheti final. «gjyqesore» = pjesa e shpenzimit kapital që shkoi për pagesa sipas vendimeve gjyqësore (kodi 34000), sipas raportit të vetë komunës; mungon kur raporti nuk e ndan. Malishevë: raporti i kryetarit (f. 95) ka tabelën e vitit 2023, prandaj përdoret raporti financiar 2025.",
  "rreshtat": {
   "Hani i Elezit": {
    "buxheti_final": 1295254.03,
@@ -8,7 +8,9 @@
    "pct": 64.7,
    "pct_raportuar": 64.72,
    "burimi": "https://haniielezit.rks-gov.net/wp-content/uploads/2026/04/Raporti-financiar-janar-dhjetor-2025-per-publikim-1.pdf",
-   "shenim": "Raporti thotë se përqindjet nuk janë përfundimtare"
+   "shenim": "Raporti thotë se përqindjet nuk janë përfundimtare",
+   "gjyqesore": 86985.42,
+   "gjyqesore_vendi": "f. 16, kodi 34000"
   },
   "Rahovec": {
    "buxheti_final": 6747309.67,
@@ -32,7 +34,9 @@
    "pct": 53.7,
    "pct_raportuar": 53.7,
    "burimi": "https://junik.rks-gov.net/wp-content/uploads/2026/03/Raporti-periodik-i-buxhetit-Janar-Dhjetor-2025-Final-1.pdf",
-   "shenim": "Buxheti final përfshin donacione"
+   "shenim": "Buxheti final përfshin donacione",
+   "gjyqesore": 171033.53,
+   "gjyqesore_vendi": "shënimi nën tabelën e projekteve"
   },
   "Obiliq": {
    "buxheti_final": 5793600.13,
@@ -40,7 +44,9 @@
    "pct": 99.9,
    "pct_raportuar": null,
    "burimi": "https://obiliq.rks-gov.net/wp-content/uploads/2026/02/Raporti-i-Shpenzimeve-Janar-Dhjetor-2025-PDF-15.01.2026.pdf",
-   "shenim": "Kolonat e tabelës janë të ngatërruara në tekstin e lexuar; përqindja është llogaritur"
+   "shenim": "Kolonat e tabelës janë të ngatërruara në tekstin e lexuar; përqindja është llogaritur",
+   "gjyqesore": 1514865.53,
+   "gjyqesore_vendi": "tabela «Investimet kapitale», kolona «Vendime gjyqësore»"
   },
   "Pejë": {
    "buxheti_final": 15039847.54,
@@ -48,7 +54,9 @@
    "pct": 87.6,
    "pct_raportuar": 87.57,
    "burimi": "https://peja.rks-gov.net/wp-content/uploads/2026/01/Raporti-Vjetor-2025.pdf",
-   "shenim": ""
+   "shenim": "",
+   "gjyqesore": 2157491.23,
+   "gjyqesore_vendi": "tabela e shpenzimeve kapitale, kodi 34000"
   },
   "Prizren": {
    "buxheti_final": null,
@@ -64,7 +72,9 @@
    "pct": 90.0,
    "pct_raportuar": 90.04,
    "burimi": "https://kamenice.rks-gov.net/wp-content/uploads/2026/04/RAPORTI-VJETOR-FINANCIAR-JANAR-DHJETOR-2025-Shqip.docx",
-   "shenim": ""
+   "shenim": "",
+   "gjyqesore": 725558.2,
+   "gjyqesore_vendi": "tabela sipas kodeve, kodi 34000"
   },
   "Fushë Kosovë": {
    "buxheti_final": 8798722.8,
@@ -72,7 +82,9 @@
    "pct": 76.2,
    "pct_raportuar": null,
    "burimi": "https://fushekosove.rks-gov.net/wp-content/uploads/2026/05/Informata-Financiare-Janar-Dhjetor-2025-1_11zon.pdf",
-   "shenim": "Kundrejt mjeteve të alokuara raporti jep 83.96%"
+   "shenim": "Kundrejt mjeteve të alokuara raporti jep 83.96%",
+   "gjyqesore": 1921761.29,
+   "gjyqesore_vendi": "f. 23-34: shuma e nëntë rreshtave me kodin 34000"
   },
   "Gjilan": {
    "buxheti_final": null,
@@ -81,6 +93,58 @@
    "pct_raportuar": null,
    "burimi": "https://gjilan.rks-gov.net/wp-content/uploads/2026/12/Raporti-mujor-per-pranime-dhe-shpenzime-nentor-2026.xlsx",
    "shenim": "Raporti mujor jep vetëm shpenzimin, jo buxhetin e investimeve"
+  },
+  "Dragash": {
+   "buxheti_final": 4615582.0,
+   "shpenzuar": 4132831.29,
+   "pct": 89.5,
+   "pct_raportuar": null,
+   "burimi": "https://dragash.rks-gov.net/wp-content/uploads/2026/04/1.-Vendim-Raporti-financiar-janar-dhjetor-2025-shqip.pdf",
+   "shenim": "",
+   "gjyqesore": 261803.76,
+   "gjyqesore_vendi": "f. 11, kodi 34000"
+  },
+  "Suharekë": {
+   "buxheti_final": 7555513.53,
+   "shpenzuar": 6793153.41,
+   "pct": 89.9,
+   "pct_raportuar": 89.91,
+   "burimi": "https://suhareke.rks-gov.net/wp-content/uploads/2026/01/Raporti-vjetor-per-vitin-2025.pdf",
+   "shenim": "Raporti u përgatit para fundit të vitit: të hyrat i jep deri më 26 dhjetor 2025"
+  },
+  "Ferizaj": {
+   "buxheti_final": 12774470.43,
+   "shpenzuar": 12741089.64,
+   "pct": 99.7,
+   "pct_raportuar": 99.74,
+   "burimi": "https://ferizaj.rks-gov.net/wp-content/uploads/2026/03/Raporti-i-punAs-2025-FINAL-2.pdf",
+   "shenim": ""
+  },
+  "Malishevë": {
+   "buxheti_final": 6726283.8,
+   "shpenzuar": 6717680.34,
+   "pct": 99.9,
+   "pct_raportuar": 99.87,
+   "burimi": "https://malisheve.rks-gov.net/wp-content/uploads/2026/04/Raporti-i-Te-Hyrave-Financiare-Dhe-Shpenzimeve-Per-Periudhen-Janar-Dhjetor-2025.pdf",
+   "shenim": "",
+   "gjyqesore": 924780.8,
+   "gjyqesore_vendi": "f. 20, Tab. 7.5"
+  },
+  "Istog": {
+   "buxheti_final": 5751105.49,
+   "shpenzuar": 5502535.84,
+   "pct": 95.7,
+   "pct_raportuar": 95.68,
+   "burimi": "https://istog.rks-gov.net/wp-content/uploads/2026/03/RAPORTI-FINANCIAR-VJETOR-2025_compressed-1-1.pdf",
+   "shenim": ""
+  },
+  "Mitrovicë e Veriut": {
+   "buxheti_final": 2330022.84,
+   "shpenzuar": 1295977.75,
+   "pct": 55.6,
+   "pct_raportuar": 55.62,
+   "burimi": "https://mitroviceeveriut.rks-gov.net/wp-content/uploads/2026/02/Raporti-Financiar-Janar-dhjetor-2025.pdf",
+   "shenim": ""
   }
  }
 }

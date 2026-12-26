@@ -3,7 +3,7 @@
  "viti": 2026,
  "burimi": "Gazeta Zyrtare, Ligji nr. 10/L-001 mbi ndarjet buxhetore për Buxhetin 2026, Tabela 3.1 dhe 3.1.B",
  "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682",
- "shenim": "Buxheti fillestar sipas ligjit. t = gjithsej, k = [paga, mallra, komunale, subvencione, investime] nga Tabela 3.1, kl = klauzola e investimeve (Tabela 3.1.B, vetëm investime), p = vende pune, f = faqja e PDF-së. Emrat sipas ligjit; gjatë vitit disa ministri u ndanë. Rishikimi (Ligji 11/L-013, 12.11.2026) shtoi €102 mln te kontigjencat e Ministrisë së Financave dhe €20 mln te pensionet.",
+ "shenim": "Buxheti fillestar sipas ligjit. t = gjithsej, k = [paga, mallra, komunale, subvencione, investime] nga Tabela 3.1, kl = klauzola e investimeve (Tabela 3.1.B, vetëm investime), p = vende pune, f = faqja e PDF-së. Emrat sipas ligjit; gjatë vitit disa ministri u ndanë. Rishikimi (Ligji 11/L-013, 12.11.2026) shtoi €102 mln te kontigjencat e Ministrisë së Financave dhe €20 mln te pensionet. shteti = buxheti i përgjithshëm (niveli qendror + komunat + interesi i borxhit), përmbledhja e të njëjtit ligj.",
  "gjithsej": 3024702043,
  "vec": {
   "msh": [
@@ -240,5 +240,7 @@
    "p": 609,
    "f": 36
   }
- }
+ },
+ "shteti": 3955595904,
+ "interesi": 63245445
 }

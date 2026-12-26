@@ -94,6 +94,7 @@ def main():
     dr = [d for d in (lexo("data/dokumente-te-reja.json") or {}).get("dokumentet", []) if not d.get("lexuar")]
     if dr: info.append(f"{len(dr)} dokumente të reja presin leximin: " + "; ".join(d["institucioni"] + " – " + d["titulli"][:50] for d in dr[:6]))
     if pm: info.append(f"Arkivi: {pm.get('ruajtur','?')} dokumente të ruajtura")
+    if pm.get("pret shikim"): info.append(f"{pm['pret shikim']} dokumente presin shikim, sepse mund të kenë emra banorësh (shih data/arkivi-perjashtuar.json)")
     ia = [u for u, d in (ix.get("dokumentet") or {}).items() if isinstance(d, dict) and d.get("marre_nga")]
     if ia: info.append(f"{len(ia)} dokumente erdhën nga Internet Archive, sepse faqja zyrtare refuzoi serverët e GitHub-it")
 
