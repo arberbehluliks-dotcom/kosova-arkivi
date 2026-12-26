@@ -22,8 +22,11 @@ OK test_njoftimet_pa_perkthime
 OK test_draftet_e_ai_mbajne_vetem_te_verifikueshmen
 OK test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme
 OK test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte
+OK test_plani_eshte_i_plote_pa_total_te_vjeteruar
+OK test_shumat_e_kartave_perputhen_me_planin
 OK test_afatet_e_planit_sipas_titujve_te_ministrise
 OK test_data_sipas_ores_se_kosoves
-burime me feed: 51 | pa feed: 3 | aktivitete: 894
-dokumente të reja: 15 | presin për nesër: 0 | që nga 2026-12-22 | pa sitemap: 14 nga 54
+OK test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit
+burime me feed: 51 | pa feed: 3 | aktivitete: 856
+dokumente të reja: 0 | presin për nesër: 0 | që nga 2026-12-23 | pa sitemap: 13 nga 54
 lidhjet: kontrollohen të hënën

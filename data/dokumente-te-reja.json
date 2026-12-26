@@ -1375,11 +1375,10 @@
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
   "mkrs": "sitemap: bosh",
-  "k-ferizaj": "sitemap: URLError",
-  "k-gjilan": "sitemap: URLError",
+  "k-dragash": "sitemap: URLError",
+  "k-ferizaj": "sitemap: 404",
   "k-kline": "sitemap: URLError",
-  "k-mitroviceeveriut": "sitemap: 404",
-  "k-prizren": "sitemap: URLError"
+  "k-mitroviceeveriut": "sitemap: 404"
  },
- "kontrolluar": "2026-12-25"
+ "kontrolluar": "2026-12-26"
 }
