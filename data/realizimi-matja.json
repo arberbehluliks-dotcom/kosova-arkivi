@@ -1,6 +1,6 @@
 {
  "_shpjegim": "Për çdo aktivitet të vlerësuar te realizimi.json: lloji (letër = dokument, ligj, takim, studim; terren = ndërtim, shërbim, para te qytetari, institucion që punon) dhe burimet e cituara në vlerësim. Klasifikimi bëhet me dorë nga titulli i aktivitetit në PKZH. Numërohen vetëm burimet që vërtet e mbështetin vlerësimin: faqet e pahapura, titujt e dokumenteve të palexuara dhe burimet që \"nuk e përmendin\" nuk numërohen. Kontrolluar nga rishikues i pavarur më 16.12.2026.",
- "perditesuar": "2026-12-25",
+ "perditesuar": "2026-12-26",
  "aktivitetet": {
   "MKRS 4.2.5": {
    "lloji": "terren",
@@ -9145,6 +9145,600 @@
    "lloji": "terren",
    "burimet": [
     "ZKA 2026 (auditimi i ministrisë për 2025)"
+   ]
+  },
+  "MPB 1.1.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.1.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "Policia 2025 (SOCTA 2025)"
+   ]
+  },
+  "MPB 1.1.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2025",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.1.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2024 (raporti vjetor 2023)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.1.6": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "Policia 2024 (raporti vjetor 2023)",
+    "Policia 2026 (raporti vjetor 2025)"
+   ]
+  },
+  "MPB 1.1.7": {
+   "lloji": "terren",
+   "burimet": [
+    "Agjencia e Forenzikës 2025 (raporti vjetor 2024)",
+    "Agjencia e Forenzikës 2026 (raporti i performancës 2025)"
+   ]
+  },
+  "MPB 1.1.8": {
+   "lloji": "terren",
+   "burimet": [
+    "Agjencia e Forenzikës 2025 (raporti vjetor 2024)",
+    "ICMP 2026 (raporti vjetor 2025)"
+   ]
+  },
+  "MPB 1.1.9": {
+   "lloji": "letër",
+   "burimet": [
+    "Agjencia e Forenzikës 2025 (raporti vjetor 2024)"
+   ]
+  },
+  "MPB 1.1.13": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2023",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MPB 1.1.14": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.2.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (Agjenda e Reformave, hapi 5.3.1.1)"
+   ]
+  },
+  "MPB 1.2.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2023"
+   ]
+  },
+  "MPB 1.2.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (Agjenda e Reformave, hapi 5.3.1.1)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.2.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria, tetor 2026 (Agjenda e Reformave, hapi 5.3.1.1)"
+   ]
+  },
+  "MPB 1.3.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022"
+   ]
+  },
+  "MPB 1.3.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "KE 2023",
+    "KE 2025"
+   ]
+  },
+  "MPB 1.4.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "KE 2026",
+    "Qeveria, tetor 2026 (Agjenda e Reformave, hapi 5.3.1.1)"
+   ]
+  },
+  "MPB 1.4.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.4.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.4.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022"
+   ]
+  },
+  "MPB 1.4.5": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)"
+   ]
+  },
+  "MPB 1.4.6": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)"
+   ]
+  },
+  "MPB 1.4.7": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)"
+   ]
+  },
+  "MPB 1.5.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MPB 1.5.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.5.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.5.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria, tetor 2026 (Agjenda e Reformave, hapi 5.3.1.1)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.5.5": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.5.6": {
+   "lloji": "letër",
+   "burimet": [
+    "Kërkim në dokumentet e ministrisë, të Policisë dhe të Qeverisë"
+   ]
+  },
+  "MPB 1.5.7": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.5.8": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2024",
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.5.9": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "Policia 2024 (raporti vjetor 2023)",
+    "KE 2024"
+   ]
+  },
+  "MPB 1.5.10": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2023",
+    "KE 2024"
+   ]
+  },
+  "MPB 1.6.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2023"
+   ]
+  },
+  "MPB 1.6.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2025",
+    "KE 2026",
+    "Qeveria, tetor 2026 (Agjenda e Reformave, hapi 5.3.1.1)"
+   ]
+  },
+  "MPB 1.6.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023"
+   ]
+  },
+  "MPB 1.6.4": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2024"
+   ]
+  },
+  "MPB 1.7.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "ZKA 2026 (auditimi i ministrisë për 2025)"
+   ]
+  },
+  "MPB 1.8.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "Policia 2026 (raporti vjetor 2025)"
+   ]
+  },
+  "MPB 1.8.2": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2026 (raporti vjetor 2025)"
+   ]
+  },
+  "MPB 1.8.3": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.8.4": {
+   "lloji": "letër",
+   "burimet": [
+    "Gazeta Zyrtare",
+    "ZKA 2026 (auditimi i ministrisë për 2025)",
+    "Policia 2026 (Udhëzimi 01/2026)"
+   ]
+  },
+  "MPB 1.8.5": {
+   "lloji": "letër",
+   "burimet": [
+    "ZKA 2026 (auditimi i ministrisë për 2025)"
+   ]
+  },
+  "MPB 1.8.6": {
+   "lloji": "letër",
+   "burimet": [
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MPB 1.8.7": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.9.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "Policia 2024 (raporti vjetor 2023)",
+    "Policia 2026 (raporti vjetor 2025)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.9.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2021",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.10.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.10.2": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2022 (Profili i migrimit 2021)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.10.3": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MPB 1.10.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "MPB 2025 (Profili i migrimit 2024)"
+   ]
+  },
+  "MPB 1.10.5": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "Vendimet e Qeverisë, 9 dhjetor 2026"
+   ]
+  },
+  "MPB 1.11.1": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2023 (Profili i migrimit 2018–2022)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.11.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "Avokati i Popullit 2025 (raporti për parandalimin e torturës)"
+   ]
+  },
+  "MPB 1.11.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "KE 2025"
+   ]
+  },
+  "MPB 1.11.4": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "MPB 2025 (Profili i migrimit 2024)"
+   ]
+  },
+  "MPB 1.12.2": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MPB 1.12.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (Profili i migrimit 2021)",
+    "MPB 2022 (raporti i strategjisë për migrim)"
+   ]
+  },
+  "MPB 1.12.4": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)"
+   ]
+  },
+  "MPB 1.12.5": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MPB 1.12.6": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022",
+    "GLPS dhe EPIK 2025"
+   ]
+  },
+  "MPB 1.12.7": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2023 (Profili i migrimit 2018–2022)",
+    "KE 2022"
+   ]
+  },
+  "MPB 1.12.8": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (Profili i migrimit 2021)",
+    "KE 2022"
+   ]
+  },
+  "MPB 1.12.9": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)"
+   ]
+  },
+  "MPB 1.12.10": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "MPB 2025 (Profili i migrimit 2024)",
+    "KE 2023"
+   ]
+  },
+  "MPB 1.12.11": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2023 (Profili i migrimit 2018–2022)"
+   ]
+  },
+  "MPB 1.12.12": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (Profili i migrimit 2021)",
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "KE 2022"
+   ]
+  },
+  "MPB 1.12.13": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2024 (raporti vjetor 2023)",
+    "Policia 2026 (raporti vjetor 2025)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.12.14": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2022"
+   ]
+  },
+  "MPB 1.13.1": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "KE 2024"
+   ]
+  },
+  "MPB 1.13.2": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "KE 2026",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MPB 1.13.3": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.13.4": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2022 (raporti vjetor 2021)",
+    "Policia 2024 (raporti vjetor 2023)",
+    "Policia 2026 (raporti vjetor 2025)"
+   ]
+  },
+  "MPB 1.13.5": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (Profili i migrimit 2021)",
+    "MPB 2025 (Profili i migrimit 2024)",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.13.6": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MPB 1.13.7": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2023",
+    "GLPS dhe EPIK 2025",
+    "Qeveria 2023 (raporti gjashtëmujor)"
+   ]
+  },
+  "MPB 1.13.8": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)"
+   ]
+  },
+  "MPB 1.13.9": {
+   "lloji": "terren",
+   "burimet": [
+    "MPB 2022 (raporti i strategjisë për migrim)"
+   ]
+  },
+  "MPB 1.13.10": {
+   "lloji": "terren",
+   "burimet": [
+    "Policia 2024 (raporti vjetor 2023)"
+   ]
+  },
+  "MPB 1.13.11": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2026",
+    "Qeveria, tetor 2026 (programi i projektligjeve)"
+   ]
+  },
+  "MPB 1.13.12": {
+   "lloji": "terren",
+   "burimet": [
+    "Qeveria 2023 (raporti gjashtëmujor)",
+    "KE 2022"
+   ]
+  },
+  "MPB 1.14.1": {
+   "lloji": "letër",
+   "burimet": [
+    "MPB 2023 (Profili i migrimit 2018–2022)"
+   ]
+  },
+  "MPB 1.15.1": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2021",
+    "KE 2023"
+   ]
+  },
+  "MPB 1.15.2": {
+   "lloji": "letër",
+   "burimet": [
+    "KE 2021",
+    "KE 2022"
+   ]
+  },
+  "MPB 1.15.3": {
+   "lloji": "terren",
+   "burimet": [
+    "KE 2022",
+    "KE 2023",
+    "KE 2026"
+   ]
+  },
+  "MPB 1.16.1": {
+   "lloji": "letër",
+   "burimet": [
+    "Policia 2026 (raporti vjetor 2025)"
    ]
   }
  }

@@ -614,3 +614,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Dokumente të reja:** 6 u arkivuan dhe u lexuan (Komuniteti i Transportit 2024, 2025, 2026 dhe komiteti i hekurudhave; INFRAKOS 2025; plani ITS). Dy të INFRAKOS-it dështuan (404). Në radhë: ZKA, auditimi i Linjës 10 (mars 2025).
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Radha:** MPB (173), pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 228 rreshta.
+
+## 26.12.2026 (80) — Ministria e Punëve të Brendshme, pjesa e parë: policia, kufiri, migrimi (+86)
+- **MPB, kodet 1.x:** 86 aktivitete, gjithsej 1,432: Realizuar 37, Pjesërisht 25, Pa të dhëna 15, Pretendim i Qeverisë 6, Vonuar 3. v242. Bashkë me 26 të vjetrat, karta e ministrisë numëron 112. Asnjë vlerësim ekzistues nuk u ndryshua. Pjesa e dytë (kodet 2.x, 3.x, 4.x, 92 rreshta) mbetet.
+- **Kodet e cunguara te PDF-ja:** «1.3.1» në f. 32 është 1.3.2; pesë rreshtat «1.12.1» (f. 38-39) janë 1.12.10-1.12.14; «1.13.1» të tjerët janë 1.13.10-1.13.12.
+- **Gjetje kryesore:** ligji për kufirin dhe ai për pensionimin e parakohshëm të policëve ende mungojnë (planifikuar për 31.12.2026 dhe 30.6.2027); €64 milionë të bllokuara kundrejt €566 mijë të konfiskuara në vitin 2025; 95 nga 161 vendet e departamentit të inteligjencës të plotësuara; njësia për identifikimin e të zhdukurve ishte ende projekt në nëntor 2024; Europol, SIENA dhe zyrtari në Hagë punojnë.
+- **Rishikimi i pavarur:** 41 drafte me vërejtje, secila e kontrolluar në faqen e plotë. 10 statuse ndryshuan: 1.1.4, 1.1.13, 1.8.4, 1.12.11 → Realizuar (kjo e fundit pastaj Pretendim); 1.8.2, 1.5.1, 1.6.2 → Pjesërisht; 1.8.6 → Vonuar; 1.1.9, 1.5.3 → Pa të dhëna. Rregulli i datës 25.12 (76) u zbatua edhe këtu: kur vetëm raporti i vetë institucionit e thotë = «Pretendim i Qeverisë, pa verifikim» (6 aktivitete).
+- **Gabim yni i shmangur:** drafti për pensionimin e policëve thoshte se ligji nuk është në programin e projektligjeve; ishte në faqen tjetër (f. 16). Mësim: programi lexohet i tëri, jo vetëm faqja e parë e ministrisë.
+- **Të dhëna personale:** dokumenti i Agjendës së Reformave 5.3.1.1 (tetor 2026) përmban telefona dhe e-maila zyrtarësh; u hoq nga arkivi brenda pak minutash dhe faqja çon te burimi. Kontrollo dokumente të tilla para se t'i vësh në radhë. (Mbetet në historikun e Git-it.)
+- **Burimet:** KE 2021-2026, raportet e Policisë 2021, 2023, 2025 dhe SOCTA 2025, profilet e migrimit 2021, 2018-2022, 2024, raporti i strategjisë për migrim (qershor 2022), Agjencia e Forenzikës 2024 dhe 2025, ZKA 2025, GLPS dhe EPIK, Avokati i Popullit 2024, ICMP 2025. U lexua edhe auditimi i ZKA-së për Linjën 10 (mars 2025): pajtohet me tekstet tona; afati i ri 2027, 27 ndryshime të kontratave, €30 milionë kosto shtesë.
+- **«Pyete Kosovën»:** «A është Kosova anëtare e Interpolit?» nxirrte internetin dhe organizata të tjera; u ndreq. Tetë prova të reja.
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Radha:** MPB pjesa e dytë (92), pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 147 rreshta.

@@ -945,5 +945,64 @@
    "MMPHI 3.1.14"
   ],
   "nuk": []
+ },
+ {
+  "q": "Si e lufton policia trafikimin me njerëz?",
+  "ka": [
+   "MPB 1.1.5"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "A ka më pak krim në Kosovë?",
+  "ka": [
+   "MPB 1.1.6"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "A është Kosova anëtare e Interpolit?",
+  "ka": [
+   "MPB 1.16.1"
+  ],
+  "nuk": [
+   "MMPHI 3.5.9",
+   "DZHR 3.2.2"
+  ]
+ },
+ {
+  "q": "Kur pensionohen policët më herët?",
+  "ka": [
+   "MPB 1.8.6"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Qendra e migrantëve në Vranidoll",
+  "ka": [
+   "MPB 1.11.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Ligji për kontrollin e kufirit",
+  "ka": [
+   "MPB 1.13.11"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Sa policë të rinj u punësuan?",
+  "ka": [
+   "MPB 1.8.3"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Zyrtari i Kosovës në Europol",
+  "ka": [
+   "MPB 1.15.1"
+  ],
+  "nuk": []
  }
 ]
