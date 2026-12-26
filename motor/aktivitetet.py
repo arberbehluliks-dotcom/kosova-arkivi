@@ -166,6 +166,20 @@ def hap_njoftimet(adresat, merr_fn, kuf):
         if d and d >= kuf and len(ti) >= 8: out.append((ti, f, d))
     return out
 
+def diag_data(baza, merr_fn):
+    """Për raportin: si e shkruan faqja datën, në ballinë dhe te njoftimi i parë (shkurt, pa përmbajtje tjetër)."""
+    out = []
+    def cop(t, em):
+        t = re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.I | re.S)
+        m = re.search(r"\d{1,2}[/.-]\d{1,2}[/.-]20\d{2}|20\d{2}-\d{2}-\d{2}|\d{1,2}\s+[A-Za-zëç]{3,9},?\s+20\d{2}", t)
+        out.append("%s[%d]: %s" % (em, len(t), re.sub(r"\s+", " ", t[max(0, m.start() - 420):m.end() + 420]) if m else "pa datë: " + re.sub(r"\s+", " ", pastro(t))[:200]))
+    try:
+        t = merr_fn(baza + "/").decode("utf-8", "ignore"); cop(t, "ballina")
+        h = re.search(r"href=[\"'](" + re.escape(baza) + r"/news/[^\"'#?]{8,})", t)
+        if h: cop(merr_fn(h.group(1)).decode("utf-8", "ignore"), "njoftimi")
+    except Exception as e: out.append(str(getattr(e, "code", "") or type(e).__name__))
+    return " || ".join(out)[:2600]
+
 def lexo_ballinen(baza, merr_fn, dite=120, maks=12):
     """Rezerva e fundit (MBPZHR dhe ME nga 23.12.2026: feed-i dhe wp-json të mbyllura): adresat /news/… nga ballina, pastaj secili njoftim hapet vetë."""
     t = merr_fn(baza + "/").decode("utf-8", "ignore")
@@ -235,7 +249,7 @@ def burimi_baze(b, merr_fn=merr, merr_js_fn=merr_js):
     try:
         it = lexo_ballinen(baza, merr_fn)
         if it: return b["id"], it, "ballina"
-        gabime.append("ballina: asnjë njoftim me datë")
+        gabime.append("ballina: asnjë njoftim me datë; " + diag_data(baza, merr_fn))
     except Exception as e:
         gabime.append("ballina: %s" % (getattr(e, "code", "") or type(e).__name__))
     return b["id"], None, gabime
