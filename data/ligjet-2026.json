@@ -1,0 +1,391 @@
+{
+ "id": "ligjet-2026",
+ "titulli": "Ligjet e botuara në Gazetën Zyrtare gjatë vitit 2026",
+ "perditesuar": "2026-12-26",
+ "deri": "24.12.2026",
+ "u": "https://gzk.rks-gov.net/GazetaZyrtareYear.aspx",
+ "shenim": "Lexuar më 26.12.2026 në faqen e secilit numër të Gazetës Zyrtare (1–20/2026 dhe 1–2/2025). «Lista e ligjeve në fuqi» e Gazetës nuk mjafton: i lë jashtë ligjet që ndryshojnë ligje të tjera (10/L-025, 11/L-013, 11/L-017) dhe 08/L-291, pa shpjegim. Numërohet data e botimit, jo e miratimit në Kuvend. Ligjet mund të jenë miratuar më herët: 08/L- janë nga legjislatura e tetë. Emrat janë të thjeshtuar nga ne.",
+ "llojet": {
+  "v": "ligje të reja",
+  "n": "ndryshime ligjesh",
+  "b": "buxheti",
+  "k": "kredi dhe financime nga jashtë",
+  "e": "marrëveshje me BE-në",
+  "r": "tregti e lirë",
+  "d": "bashkëpunim gjyqësor",
+  "t": "marrëveshje të tjera"
+ },
+ "gz": {
+  "1": "22.1.2026",
+  "2": "27.1.2026",
+  "3": "25.2.2026",
+  "4": "2.3.2026",
+  "5": "21.4.2026",
+  "6": "30.4.2026",
+  "7": "6.5.2026",
+  "8": "8.5.2026",
+  "9": "13.5.2026",
+  "10": "14.5.2026",
+  "11": "15.5.2026",
+  "12": "19.5.2026",
+  "13": "21.10.2026",
+  "14": "3.11.2026",
+  "15": "12.11.2026",
+  "16": "16.11.2026",
+  "17": "27.11.2026",
+  "18": "3.12.2026",
+  "19": "10.12.2026",
+  "20": "24.12.2026"
+ },
+ "gzid": 591,
+ "viti2025": [
+  [
+   "08/L-249",
+   "21.5.2025",
+   "Këshilli Prokurorial (ndryshim)"
+  ],
+  [
+   "08/L-294",
+   "2.6.2025",
+   "Zyrtarët publikë (ndryshim)"
+  ]
+ ],
+ "rreshtat": [
+  [
+   "08/L-279",
+   1,
+   "v",
+   "Inspektorati Qendror i Mbikëqyrjes së Tregut"
+  ],
+  [
+   "08/L-291",
+   1,
+   "v",
+   "Gjykata Administrative"
+  ],
+  [
+   "08/L-304",
+   2,
+   "v",
+   "Bankat"
+  ],
+  [
+   "10/L-002",
+   3,
+   "e",
+   "Marrëveshja me BE-në për Instrumentin për Reforma dhe Rritje"
+  ],
+  [
+   "10/L-003",
+   3,
+   "k",
+   "Banka Botërore: financat publike, konkurrueshmëria dhe rritja e gjelbër"
+  ],
+  [
+   "10/L-004",
+   3,
+   "k",
+   "Bashkimi Evropian: kredia e Instrumentit për Reforma dhe Rritje"
+  ],
+  [
+   "10/L-005",
+   3,
+   "k",
+   "Banka Botërore: KOMPAS, forcimi i shëndetësisë"
+  ],
+  [
+   "10/L-006",
+   3,
+   "k",
+   "Banka Botërore: edukimi në fëmijërinë e hershme"
+  ],
+  [
+   "10/L-001",
+   4,
+   "b",
+   "Buxheti i shtetit për vitin 2026"
+  ],
+  [
+   "10/L-008",
+   5,
+   "t",
+   "Qasja në arsimin e lartë në Ballkanin Perëndimor"
+  ],
+  [
+   "10/L-009",
+   5,
+   "e",
+   "Fondet e BE-së, IPA 2018 (ndryshim)"
+  ],
+  [
+   "10/L-010",
+   5,
+   "e",
+   "Fondet e BE-së, IPA 2017 (ndryshim)"
+  ],
+  [
+   "10/L-011",
+   5,
+   "k",
+   "Banka Evropiane për Investime: energjia diellore në KEK"
+  ],
+  [
+   "10/L-012",
+   5,
+   "k",
+   "BERZH: kursimi i energjisë në ndërtesa publike"
+  ],
+  [
+   "10/L-013",
+   5,
+   "k",
+   "Fondi Saudit: rruga Prishtinë–Mitrovicë (kredi shtesë)"
+  ],
+  [
+   "10/L-014",
+   5,
+   "k",
+   "BERZH: trajtimi i ujërave të zeza në Podujevë"
+  ],
+  [
+   "10/L-015",
+   6,
+   "k",
+   "Banka Botërore: zhvillimi i sektorit financiar"
+  ],
+  [
+   "10/L-016",
+   6,
+   "k",
+   "Agjencia Franceze për Zhvillim: kredi e bazuar në politika"
+  ],
+  [
+   "10/L-017",
+   6,
+   "k",
+   "KfW (Gjermani): energjia dhe klima"
+  ],
+  [
+   "10/L-018",
+   6,
+   "k",
+   "Banka Botërore: tregtia dhe transporti në Ballkanin Perëndimor"
+  ],
+  [
+   "10/L-023",
+   7,
+   "v",
+   "Shtetësia e Kosovës"
+  ],
+  [
+   "10/L-027",
+   7,
+   "v",
+   "Lojërat Mesdhetare Prishtina 2030"
+  ],
+  [
+   "10/L-007",
+   8,
+   "t",
+   "Anëtarësimi në Bordin e Paqes"
+  ],
+  [
+   "10/L-022",
+   8,
+   "v",
+   "Banimi social dhe i përballueshëm"
+  ],
+  [
+   "10/L-034",
+   8,
+   "e",
+   "Fondet e BE-së, IPA 2020 (ndryshim)"
+  ],
+  [
+   "10/L-035",
+   8,
+   "e",
+   "Fondet e BE-së, IPA 2019 (ndryshim)"
+  ],
+  [
+   "10/L-021",
+   9,
+   "v",
+   "Financimi i menaxhimit të ujërave"
+  ],
+  [
+   "10/L-024",
+   9,
+   "v",
+   "Lëndët plasëse"
+  ],
+  [
+   "10/L-025",
+   9,
+   "n",
+   "Kontabiliteti, raportimi financiar dhe auditimi (ndryshim)"
+  ],
+  [
+   "10/L-026",
+   10,
+   "v",
+   "Shërbimet e pagesave"
+  ],
+  [
+   "10/L-028",
+   11,
+   "v",
+   "Sigurimi i detyrueshëm shëndetësor"
+  ],
+  [
+   "10/L-029",
+   11,
+   "v",
+   "Matura shtetërore"
+  ],
+  [
+   "10/L-030",
+   11,
+   "v",
+   "Masa të përkohshme për produktet themelore kur tregu destabilizohet"
+  ],
+  [
+   "10/L-036",
+   12,
+   "r",
+   "Tregtia e lirë me shtetet e EFTA-s"
+  ],
+  [
+   "10/L-037",
+   12,
+   "r",
+   "CEFTA, Protokolli shtesë 5"
+  ],
+  [
+   "10/L-038",
+   12,
+   "r",
+   "CEFTA, Protokolli shtesë 6: tregtia në shërbime"
+  ],
+  [
+   "10/L-039",
+   12,
+   "r",
+   "CEFTA, Protokolli shtesë 7: zgjidhja e mosmarrëveshjeve"
+  ],
+  [
+   "10/L-040",
+   12,
+   "t",
+   "Marrëveshja me Shqipërinë për Lojërat Mesdhetare 2030"
+  ],
+  [
+   "11/L-002",
+   13,
+   "k",
+   "Agjencia Franceze për Zhvillim: Lojërat Mesdhetare"
+  ],
+  [
+   "11/L-014",
+   13,
+   "e",
+   "Fondet e BE-së, IPA 2021 (ndryshim)"
+  ],
+  [
+   "11/L-015",
+   13,
+   "e",
+   "Fondet e BE-së, IPA 2022 (ndryshim)"
+  ],
+  [
+   "11/L-016",
+   13,
+   "e",
+   "Fondet e BE-së, IPA 2026–2027"
+  ],
+  [
+   "11/L-017",
+   14,
+   "n",
+   "Parandalimi i pastrimit të parave (ndryshim)"
+  ],
+  [
+   "11/L-013",
+   15,
+   "b",
+   "Rishikimi i buxhetit 2026"
+  ],
+  [
+   "11/L-006",
+   16,
+   "v",
+   "Byroja Shtetërore: verifikimi dhe konfiskimi i pasurisë së pajustifikueshme"
+  ],
+  [
+   "11/L-024",
+   17,
+   "d",
+   "Suedia: ekstradimi"
+  ],
+  [
+   "11/L-025",
+   17,
+   "d",
+   "Suedia: transferimi i të dënuarve"
+  ],
+  [
+   "11/L-026",
+   17,
+   "d",
+   "Suedia: ndihma juridike në çështje penale"
+  ],
+  [
+   "11/L-027",
+   17,
+   "d",
+   "Belgjika: ndihma juridike në çështje penale"
+  ],
+  [
+   "11/L-030",
+   18,
+   "d",
+   "Konventa për njohjen e vendimeve të gjykatave të huaja"
+  ],
+  [
+   "11/L-031",
+   18,
+   "t",
+   "Komisioni Ndërkombëtar për Personat e Zhdukur (ndryshim i marrëveshjes)"
+  ],
+  [
+   "11/L-035",
+   18,
+   "d",
+   "Konventa për zgjedhjen e gjykatës"
+  ],
+  [
+   "08/L-287",
+   19,
+   "v",
+   "Këshilli i Sigurisë"
+  ],
+  [
+   "11/L-032",
+   20,
+   "d",
+   "Konventa Lubjanë–Hagë: hetimi i gjenocidit dhe i krimeve të luftës"
+  ],
+  [
+   "11/L-033",
+   20,
+   "d",
+   "Franca: ekstradimi"
+  ],
+  [
+   "11/L-034",
+   20,
+   "d",
+   "Franca: ndihma juridike në çështje penale"
+  ]
+ ]
+}

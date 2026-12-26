@@ -1495,5 +1495,69 @@
    "undefined",
    "302.575"
   ]
+ },
+ {
+  "q": "Sa ligje u miratuan në vitin 2026?",
+  "ka": [
+   "56 ligje",
+   "18",
+   "13",
+   "Gazeta Zyrtare"
+  ],
+  "nuk": [
+   "undefined",
+   "Kalendarit"
+  ]
+ },
+ {
+  "q": "Sa ligje u miratuan në vitin 2025?",
+  "ka": [
+   "2 ligje",
+   "08/L-249",
+   "08/L-294"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa ligje u miratuan në vitin 2023?",
+  "ka": [
+   "nuk i kemi numëruar"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa kredi mori Kosova në vitin 2026?",
+  "ka": [
+   "13 marrëveshje",
+   "Banka Botërore"
+  ],
+  "nuk": [
+   "undefined",
+   "mikrofinanc"
+  ]
+ },
+ {
+  "q": "Cilat ligje do të miratohen?",
+  "ka": [
+   "projektligje në radhë",
+   "Kuvendi"
+  ],
+  "nuk": [
+   "undefined",
+   "Nuk e kuptova"
+  ]
+ },
+ {
+  "q": "Sa dëgjime publike mbajti Vushtrria në vitin 2025?",
+  "ka": [
+   "9"
+  ],
+  "nuk": [
+   "undefined"
+  ]
  }
 ]

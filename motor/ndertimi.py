@@ -41,6 +41,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("MBX", R / "data" / "ministrite-buxheti-2026.json", "json", "MBX"),
     ("DGJ", R / "data" / "degjimet-publike-2025.json", "json", "DGJ"),
     ("PRF", R / "data" / "komunat-performanca-2025.json", "json", "PRF"),
+    ("LIG", R / "data" / "ligjet-2026.json", "json", "LIG"),
     ("KAP", R / "data" / "komunat-kapitale-2025.json", "kap", "MAPKAP"),
 ]
 

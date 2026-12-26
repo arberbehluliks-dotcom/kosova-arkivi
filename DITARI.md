@@ -681,3 +681,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** pa shifra të reja makroekonomike; seritë u lidhën me pyetjet, jo u ndryshuan.
 - **Pa ndryshuar:** asnjë vlerësim i aktiviteteve të planit të Qeverisë.
 - **Radha:** 26 dokumentet e palexuara, punët me Chrome, mesazhet e pronarit.
+
+## 26.12.2026 (86) — Ligjet e vitit 2026, raportet e ministrive (me Chrome)
+- **Karta e re «Ligjet e vitit 2026»** (te «Kush bën çfarë») dhe tri lloje pyetjesh te «Pyete Kosovën»: sa ligje, sa kredi, cilat ligje priten. 56 ligje në 20 numra të Gazetës Zyrtare: 18 për punët e vendit, 13 kredi, 8 marrëveshje me BE-në, 17 marrëveshje të tjera. Në vitin 2025: 2.
+- **Gabim i shmangur:** «Lista e ligjeve në fuqi» jepte asnjë ligj për 2025 dhe 52 për 2026, sepse i lë jashtë ligjet ndryshuese. U lexua faqja e secilit numër; testi `test_ligjet_2026`.
+- **Rishikimi i pavarur:** asnjë gabim te ligjet; pesë kredi/marrëveshje dhe pesë data u konfirmuan në dokumente të tjera. Gjeti se prova e re ishte pas bllokut të nisjes dhe nuk ekzekutohej; u ndreq dhe tani e ndalon një provë tjetër. Gazeta nuk i hapet rishikuesit, prandaj numërimi 56 dhe 2 mbështetet te leximi ynë i drejtpërdrejtë.
+- **Vushtrri:** 9 dëgjime buxhetore në vitin 2025 (më parë «katër ose më shumë»), nga raporti i vetë komunës. Lipjani ka vetëm oraret, prandaj mbetet shifra e GAP-it.
+- **Radha e arkivit:** 29 dokumente të reja nga ME, MPB, MSH, MAPL, MASHTI dhe Vushtrria, përveç 86 vendimeve të Qeverisë dhe dokumenteve të MZHR-së nga v249.
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Pa ndryshuar:** asnjë vlerësim i aktiviteteve të planit të Qeverisë. Gazeta e konfirmon botimin e ligjeve për MD 2.4.1 dhe ZKM 4.2.1; pret pronarin.
+- **Radha:** leximi i vendimeve dhe i raporteve të ministrive sapo t'i ruajë roboti; 26 dokumentet e palexuara; mesazhet e pronarit.

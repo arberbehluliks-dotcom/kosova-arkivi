@@ -1,7 +1,7 @@
 {
  "id": "degjimet-publike-2025",
  "viti": 2025,
- "perditesuar": "2026-12-25",
+ "perditesuar": "2026-12-26",
  "burimet": {
   "gap": [
    "Instituti GAP, Indeksi i transparencës buxhetore 2025",
@@ -716,8 +716,8 @@
    ]
   },
   "Vushtrri": {
-   "n": 4,
-   "m": 1,
+   "n": 9,
+   "m": 0,
    "g": 4,
    "gf": 24,
    "nj": 3,
@@ -731,7 +731,10 @@
     1,
     0.5,
     0.5
-   ]
+   ],
+   "t": "për buxhetin 2026, të mbajtura në qershor 2025",
+   "u": "https://vushtrri.rks-gov.net/wp-content/uploads/2026/01/Raporti-per-mbajtjen-e-Takimeve-Publike-Konsultimeve-Publike-dhe-Degjimeve-Buxhetore-Janar-%E2%80%93-Dhjetor-2025.pdf",
+   "f": "f. 3"
   },
   "Zubin Potok": {
    "n": 0,

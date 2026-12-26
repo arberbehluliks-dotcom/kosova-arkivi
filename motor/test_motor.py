@@ -430,6 +430,26 @@ def test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit():
         if x["lloji"] == "projektligj": assert lev[x["kodi"]] == x["titulli_objektivit"], x["kodi"]
 
 
+def test_ligjet_2026():
+    """26.12.2026: «Lista e ligjeve në fuqi» i lë jashtë ligjet ndryshuese; numërimi bëhet sipas numrave të Gazetës."""
+    L = json.load(open(os.path.join(_rrenja(), "data", "ligjet-2026.json"), encoding="utf-8"))
+    R = L["rreshtat"]
+    kodet = [r[0] for r in R]
+    assert len(kodet) == len(set(kodet)) == 56
+    assert {r[1] for r in R} == set(range(1, 21)) == {int(k) for k in L["gz"]}, "çdo numër i Gazetës ka së paku një ligj"
+    assert all(r[2] in L["llojet"] and r[3] for r in R)
+    assert {"10/L-025", "11/L-013", "11/L-017", "08/L-291"} <= set(kodet)
+    lloj = lambda x: sum(r[2] in x for r in R)
+    assert (lloj("vnb"), lloj("k"), lloj("e"), lloj("rdt")) == (18, 13, 8, 17)
+    assert len(L["viti2025"]) == 2
+
+
+def test_asnje_prove_pas_nisjes():
+    """26.12.2026: një provë e shkruar pas bllokut __main__ nuk ekzekutohej kurrë, pa asnjë paralajmërim."""
+    t = open(os.path.join(_rrenja(), "motor", "test_motor.py"), encoding="utf-8").read()
+    assert "\ndef test_" not in t[t.rindex("\nif __name__"):]
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
