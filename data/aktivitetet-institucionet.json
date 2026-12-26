@@ -4287,6 +4287,15 @@
    "data": "2026-12-10"
   },
   {
+   "id": "k-partesh",
+   "emri": "Komuna e Partesh",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Radionica povodom kampanje 16 dana aktivizma protiv nasilja nad ženama i nasilja u porodici",
+   "url": "https://partesh.rks-gov.net/sr/news/radionica-povodom-kampanje-16-dana-aktivizma-protiv-nasilja-nad-zenama-i-nasilja-u-porodici/",
+   "data": "2026-12-10"
+  },
+  {
    "id": "mint",
    "emri": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
    "lloji": "ministri",
@@ -4572,6 +4581,15 @@
    "ministria": null,
    "titulli": "Obavestenje za Javnu debatu 24.12.2026",
    "url": "https://partesh.rks-gov.net/sr/obavestenje-za-javnu-debatu-24-12-2026/",
+   "data": "2026-12-09"
+  },
+  {
+   "id": "k-partesh",
+   "emri": "Komuna e Partesh",
+   "lloji": "komune",
+   "ministria": null,
+   "titulli": "Obavestenje javna debata",
+   "url": "https://partesh.rks-gov.net/sr/news/obavestenje-javna-debata-2/",
    "data": "2026-12-09"
   },
   {

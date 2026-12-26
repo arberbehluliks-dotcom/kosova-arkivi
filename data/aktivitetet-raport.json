@@ -9,7 +9,6 @@
   "msh",
   "mfpt",
   "mpb",
-  "mm",
   "mmphi",
   "mzhr",
   "mkk",
@@ -54,6 +53,7 @@
  ],
  "pa_feed": [
   "mbpzhr",
+  "mm",
   "me",
   "mpjd",
   "mkrs"
@@ -69,7 +69,19 @@
    "html /lajmet-2/: 404",
    "html /news/: pa lajme me datë [219680 bajt, 11 lidhje /news/, 0 data; alternate\" hreflang=\"en\" href=\"https://mbpzhr.rks-gov.net/en/news/\"/> <link rel=\"alternate\" hreflang=\"sr\" href=\"https://mbpzhr.rks-gov.net/sr/vesti/\"/> <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://mbpzhr.rks-gov.net/lajme/\"/> <link href='https://fonts.gstatic.com' crossorigin rel='preconnect'/> <link rel=\"a]",
    "html /: pa lajme me datë [456323 bajt, 24 lidhje /news/, 15 data; tainer\"> <a href=\"https://mbpzhr.rks-gov.net/news/a-po-kercenojne-zjarret-ne-natyre-prodhimin-tone-ushqimor/\"> <img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-190887\" height=\"618\" data-lazy-sizes=\"(max-width: 494px) 100vw, 494px\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http]",
-   "ballina: asnjë njoftim me datë"
+   "ballina: asnjë njoftim me datë; ballina[367167]: 5ef8d e-con-full news-date-row e-flex e-con e-child\" data-id=\"c65ef8d\" data-element_type=\"container\" data-e-type=\"container\"> <div class=\"elementor-element elementor-element-5137666 elementor-widget elementor-widget-shortcode\" data-id=\"5137666\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"shortcode.default\"> <div class=\"elementor-widget-container\"> <div class=\"elementor-shortcode\">03/11/2026</div> </div> </div> </div> <div class=\"elementor-element elementor-element-5b96519 post-title elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"5b96519\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\"> <div class=\"elementor-widget-container\"> <h1 class=\"elementor-heading-title elementor-siz || njoftimi[176186]:  48-48 48H48c-26.5 0-48-21.5-48-48V204c0-6.6 5.4-12 12-12zm436-44v-36c0-26.5-21.5-48-48-48h-48V12c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v52H160V12c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v52H48C21.5 64 0 85.5 0 112v36c0 6.6 5.4 12 12 12h424c6.6 0 12-5.4 12-12z\"></path></svg> </span> <span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-custom\"> 03/11/2026 09:46 </span> </li> </ul> </div> </div> <div class=\"elementor-element elementor-element-9113044 elementor-widget__width-initial e-transform elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"9113044\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
+  ],
+  "mm": [
+   "/feed/: 2",
+   "/rss.xml: 404",
+   "/?feed=rss2: 2",
+   "autodiscovery: pa lidhje feed",
+   "wp-json: 403",
+   "html /lajmet/: pa lajme me datë [144811 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
+   "html /lajmet-2/: 404",
+   "html /news/: URLError",
+   "html /: pa lajme me datë [236852 bajt, 16 lidhje /news/, 8 data; container\"> <a href=\"https://mod.rks-gov.net/news/betohen-183-rekrute-te-rinj-te-fsk-se/\"> <picture loading=\"lazy\" decoding=\"async\" class=\"attachment-full size-full wp-image-207261\"> <source type=\"image/avif\" data-lazy-srcset=\"https://mod.rks-gov.net/wp-content/uploads/2026/12/0-scaled.jpg.avif 2]",
+   "ballina: asnjë njoftim me datë; ballina[186330]: ks-gov.net/wp-content/uploads/2026/12/0-scaled.jpg.avif 2560w, https://mod.rks-gov.net/wp-content/uploads/2026/12/0-300x200.jpg.avif 300w, https://mod.rks-gov.net/wp-content/uploads/2026/12/0-768x512.jpg.avif 768w, https://mod.rks-gov.net/wp-content/uploads/2026/12/0-1024x683.jpg.avif 1024w, https://mod.rks-gov.net/wp-content/uploads/2026/12/0-1536x1025.jpg.avif 1536w, https://mod.rks-gov.net/wp-content/uploads/2026/12/0-2048x1366.jpg.avif 2048w\" sizes=\"(max-width: 2560px) 100vw, 2560px\"/> <img decoding=\"async\" alt=\"\" height=\"1708\" data-lazy-sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202560%201708'%3E%3C/svg%3E\" data-lazy-srcset=\"https://mod.rks-gov.net/wp-content/uploads/2026/12/0-scaled.jpg 2560w, https://mod.rks-gov.net/wp-content/uploads/2026/12/0-300 || njoftimi[139666]:  48-48 48H48c-26.5 0-48-21.5-48-48V204c0-6.6 5.4-12 12-12zm436-44v-36c0-26.5-21.5-48-48-48h-48V12c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v52H160V12c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v52H48C21.5 64 0 85.5 0 112v36c0 6.6 5.4 12 12 12h424c6.6 0 12-5.4 12-12z\"></path></svg> </span> <span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-custom\"> 24/12/2026 14:11 </span> </li> </ul> </div> </div> <div class=\"elementor-element elementor-element-5b2af05 elementor-widget__width-initial e-transform elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"5b2af05\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
   ],
   "me": [
    "/feed/: 2",
@@ -81,7 +93,7 @@
    "html /lajmet-2/: pa lajme me datë [158302 bajt, 0 lidhje /news/, 0 data; <!doctype html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <title>Lajme]",
    "html /news/: pa lajme me datë [161331 bajt, 2 lidhje /news/, 0 data; el=\"alternate\" hreflang=\"en\" href=\"https://me.rks-gov.net/en/news/\" /> <link href='https://fonts.gstatic.com' crossorigin rel='preconnect' /> <link rel=\"alternate\" title=\"oEmbed (JSON)\" type=\"application/json+oembed\" href=\"https://me.rks-gov.net/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fme.rks-gov.net%2Fen%2Fnews%2]",
    "html /: pa lajme me datë [597742 bajt, 32 lidhje /news/, 16 data; -container\"> <a href=\"https://me.rks-gov.net/news/miratohet-ligji-per-eficience-te-energjise-me-pak-konsum-me-pak-shpenzime-dhe-me-shume-mundesi-per-investime/\"> <img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-96829\" height=\"1254\" data-lazy-sizes=\"(max-width: 1254px) 100vw,]",
-   "ballina: asnjë njoftim me datë"
+   "ballina: asnjë njoftim me datë; ballina[523872]: 0151b e-con-full news-date-row e-flex e-con e-child\" data-id=\"e60151b\" data-element_type=\"container\" data-e-type=\"container\"> <div class=\"elementor-element elementor-element-65a4d0e elementor-widget elementor-widget-shortcode\" data-id=\"65a4d0e\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"shortcode.default\"> <div class=\"elementor-widget-container\"> <div class=\"elementor-shortcode\">24/12/2026</div> </div> </div> </div> <div class=\"elementor-element elementor-element-d72968a post-title elementor-widget elementor-widget-theme-post-title elementor-page-title elementor-widget-heading\" data-id=\"d72968a\" data-element_type=\"widget\" data-e-type=\"widget\" data-widget_type=\"theme-post-title.default\"> <div class=\"elementor-widget-container\"> <h1 class=\"elementor-heading-title elementor-siz || njoftimi[114956]:  48-48 48H48c-26.5 0-48-21.5-48-48V204c0-6.6 5.4-12 12-12zm436-44v-36c0-26.5-21.5-48-48-48h-48V12c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v52H160V12c0-6.6-5.4-12-12-12h-40c-6.6 0-12 5.4-12 12v52H48C21.5 64 0 85.5 0 112v36c0 6.6 5.4 12 12 12h424c6.6 0 12-5.4 12-12z\"></path></svg> </span> <span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-custom\"> 24/12/2026 19:17 </span> </li> </ul> </div> </div> <div class=\"elementor-element elementor-element-9113044 elementor-widget__width-initial e-transform elementor-widget-divider--view-line elementor-widget elementor-widget-divider\" data-id=\"9113044\" data-element_type=\"widget\" data-e-type=\"widget\" data-settings=\"{&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:"
   ],
   "mkrs": [
    "/feed/: 7",
@@ -93,11 +105,12 @@
    "html /lajmet-2/: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]",
    "html /news/: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]",
    "html /: pa lajme me datë [34492 bajt, 0 lidhje /news/, 0 data; <!DOCTYPE html> <html lang=\"sq\"> <head> <meta charset=\"UTF-8\"> <meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; script-src 'sha256-FWxvUxq2QLIaxMwFqWZfGGj9z7eMHfyLD7V+ep]",
-   "ballina: asnjë njoftim me datë"
+   "ballina: asnjë njoftim me datë; ballina[7002]: pa datë: Faqja në Rikonstruktim | Qeveria e Republikës së Kosovës Republika e Kosovës · Qeveria e Republikës së Kosovës SQ SR EN Qeveria e Republikës së Kosovës Mirëmbajtje në proces Faqja është në rikonstrukt"
   ]
  },
  "deshtime": {
   "mbpzhr": "2026-12-22",
+  "mm": "2026-12-26",
   "me": "2026-12-23",
   "mpjd": "2026-12-26",
   "mkrs": "2026-12-22"
@@ -111,7 +124,6 @@
   "msh": "2026-10-08",
   "mfpt": "2026-12-09",
   "mpb": "2026-12-18",
-  "mm": "2026-12-24",
   "mmphi": "2026-11-02",
   "mzhr": "2026-12-24",
   "mkk": "2026-12-04",
@@ -126,7 +138,7 @@
   "k-haniielezit": "2026-12-18",
   "k-istog": "2026-12-22",
   "k-junik": "2026-12-25",
-  "k-kacanik": "2026-10-15",
+  "k-kacanik": "2026-12-24",
   "k-kamenice": "2026-12-21",
   "k-kline": "2026-12-22",
   "k-kllokot": "2026-12-10",
