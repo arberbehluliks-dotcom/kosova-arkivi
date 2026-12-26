@@ -13584,11 +13584,24 @@
    "titulli": "Rregullorja (ZKM) nr. 02/2024 për organizimin e MZHR-së"
   },
   "https://mzhr.rks-gov.net/desk/inc/media/70164106-e82b-48ef-aae2-7b46107f387d.pdf": {
-   "statusi": "dështuar",
-   "gabimi": "HTTP 404",
-   "provuar": "2026-12-26",
+   "statusi": "ruajtur",
+   "skedari": "mzhr.rks-gov.net/70164106-e82b-48ef-aae2-7b46107f387d-db89863a.pdf",
+   "teksti": "mzhr.rks-gov.net/70164106-e82b-48ef-aae2-7b46107f387d-db89863a.txt",
+   "bajte": 7049137,
+   "sha256": "5a3f17bb207fac62e5bf67cc94bbd27e29255a727209691dbb840ff61e41b62d",
+   "arkivuar": "2026-12-26",
+   "kontrolluar": "2026-12-26",
    "grupi": "Zhvillimi rajonal",
-   "titulli": "MZHR, raporti i Programit për Zhvillim Rajonal 2024 (shqip)"
+   "titulli": "MZHR, raporti i Programit për Zhvillim Rajonal 2024 (shqip)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": [],
+   "marre_nga": {
+    "burimi": "internet-archive",
+    "kopja": "https://web.archive.org/web/20250524080421id_/https://mzhr.rks-gov.net/desk/inc/media/70164106-E82B-48EF-AAE2-7B46107F387D.pdf",
+    "data_kopjes": "2025-05-24",
+    "mosha_dite": 581
+   }
   },
   "https://mzhr.rks-gov.net/wp-content/uploads/2026/02/832918EF-45F6-44D6-86C3-C5FA78302523.pdf": {
    "statusi": "ruajtur",
@@ -15790,13 +15803,13 @@
  },
  "azhurnuar": "2026-12-26",
  "permbledhje": {
-  "ruajtur": 1082,
-  "dështuar": 66,
+  "ruajtur": 1083,
+  "dështuar": 65,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
-  "bajte": 2315912238,
+  "bajte": 2322961375,
   "kufiri": 3000000000,
-  "total_urla": 1142
+  "total_urla": 1146
  }
 }

@@ -1699,7 +1699,7 @@
   "pret_hapesire": "2026-12-26",
   "sha256": "31787130f0a25e4f7a3bf706c1c00905cf89ca5ef11ac52afe25469e00b5f4ee",
   "wayback": "",
-  "wayback_gabim": 404
+  "wayback_gabim": 429
  },
  "integrimievropian.rks-gov.net/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1-8279b4c4.docx": {
   "burimi": "https://integrimievropian.rks-gov.net/wp-content/uploads/2026/01/PIF-2_ENV_Construction-of-hazardous-waste-management-storage-SQ-1.docx",
@@ -3405,8 +3405,7 @@
   "burimi": "https://manifesta14.org/wp-content/uploads/2023/06/Manifesta-14-Public-Survey.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "b8db3b0ba85eddfeac8ae716cc9277f8aef492c51a02d306f1373cee657b7f32",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": ""
  },
  "mapl.rks-gov.net/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period--cd7cdba2.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2026/03/2.-Izvestaj-o-ispunjenju-obaveza-opstina-iz-Evropske-agende-za-period-janua.pdf",
@@ -4338,6 +4337,12 @@
   "sha256": "deb1206c235ba9bac8e8e6e66b3771ee6624659ed577c96551915fdf81487c88",
   "wayback": "https://web.archive.org/web/20261222052253/https://mzhr.rks-gov.net/wp-content/uploads/2026/02/5836FABD-8298-4C0B-A1D9-90D0D254CBA9.pdf"
  },
+ "mzhr.rks-gov.net/70164106-e82b-48ef-aae2-7b46107f387d-db89863a.pdf": {
+  "burimi": "https://mzhr.rks-gov.net/desk/inc/media/70164106-e82b-48ef-aae2-7b46107f387d.pdf",
+  "pret_hapesire": "2026-12-26",
+  "sha256": "5a3f17bb207fac62e5bf67cc94bbd27e29255a727209691dbb840ff61e41b62d",
+  "wayback": ""
+ },
  "mzhr.rks-gov.net/832918EF-45F6-44D6-86C3-C5FA78302523-fc0091a4.pdf": {
   "burimi": "https://mzhr.rks-gov.net/wp-content/uploads/2026/02/832918EF-45F6-44D6-86C3-C5FA78302523.pdf",
   "pret_hapesire": "2026-12-26",
@@ -4449,8 +4454,7 @@
   "burimi": "https://ngoaktiv.org/wp-content/uploads/2023/06/Denimi-Alternativ-Puna-ne-dobi-te-pergjithshme.pdf",
   "pret_hapesire": "2026-12-26",
   "sha256": "0022e6141775e4f8349adc50850248aed43504dcf94702219c6be1c2b64cc297",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": ""
  },
  "novoberde.rks-gov.net/Budzet-2025-2027-alb-1-031270dd.pdf": {
   "burimi": "https://novoberde.rks-gov.net/wp-content/uploads/2025/06/Budzet-2025-2027-alb-1.pdf",
