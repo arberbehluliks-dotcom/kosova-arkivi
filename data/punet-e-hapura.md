@@ -40,6 +40,7 @@
 - Rreshti MAPL 1.2.3 u hoq (kod i pasaktë). Titujt janë përmbledhje, jo teksti zyrtar.
 
 ## Arkivi i dokumenteve
+- **26.12.2026, lidhje te lista e burimeve që mbeten për t’u gjetur (me Chrome):** MZHR «Avancimi 2017-2021», «Plani institucional 2025-2027», «Analiza 2023»; Qeveria, konferenca e 7 majit 2025 dhe forumi me Turqinë 2024; ME, miratimi i Strategjisë së Energjisë 2023; Hungaria, komisioni ekonomik 2023; WBIF, hartat e përmbytjeve. Pesë të tjera u zëvendësuan me adresat e reja (Gazeta Zyrtare, IPK).
 - **26.12.2026, me Chrome:** 65 dokumente që roboti nuk i merr: MKRS (12, faqja refuzon), MZHR (15, adresat 404: gjej adresat e reja nga menyja e faqes), AMMK (7), Komuniteti i Energjisë (5), ME (4), Kuvendi (4), të tjera. Lista: `indeksi.json`, statusi «dështuar».
 - 4 pa kopje: FMN CR 2026 (403), AAK «Kosova Fituese» (403), SIGMA 2024 (kthen HTML), AMKMK 2023 (404). Duhet shkarkim nga browser-i ose URL e re.
 - Thirrja e funksionit arkivo: net.http_post te /functions/v1/arkivo me apikey + Authorization të çelësit publik.

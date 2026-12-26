@@ -668,3 +668,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Kontrolluar pa gjetje të re:** Anketa e Fuqisë Punëtore TM3 2026 nuk doli në kërkimin te ASK; PBB-ja TM3 është tashmë në faqe. FMN, Eurostat dhe BQE: roboti i lexoi sot, asnjë shifër e faqes nuk ndryshon në këtë bllok.
 - **Pa ndryshuar:** asnjë vlerësim ekzistues. MPB 3.13.3 ka edhe një dëshmi të re (vendimi 05/26), pret pronarin.
 - **Radha:** punët me Chrome (IPK, vendimet 2024-2026, 65 dokumente), planet 2027 të komunave të tjera, Anketa e Fuqisë Punëtore.
+- **Lidhjet e burimeve:** faqet e reja të ministrive ndërruan adresat e dokumenteve. Ligji 08/L-190 dhe rregulloret 21, 32 dhe 34/2024 tani hapen nga Gazeta Zyrtare, plani i IPK-së nga adresa e re, raporti i energjisë nga faqja e ministrisë; shtatë lidhje të tjera presin Chrome (`punet-e-hapura`).
