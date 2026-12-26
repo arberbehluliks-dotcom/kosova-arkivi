@@ -15778,17 +15778,33 @@
    "provuar": "2026-12-26",
    "grupi": "lidhjet-raport",
    "titulli": ""
+  },
+  "https://www.institutigap.org/documents/22695_Paraqitja%20jo%20e%20sakt%C3%AB%20e%20realizimit%20t%C3%AB%20investimeve%20kapitale%20t%C3%AB%20komunave.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "www.institutigap.org/22695_Paraqitja-jo-e-sakt-e-realizimit-t-investimeve-kapitale-t-komuna-c9c30ea8.pdf",
+   "teksti": "www.institutigap.org/22695_Paraqitja-jo-e-sakt-e-realizimit-t-investimeve-kapitale-t-komuna-c9c30ea8.txt",
+   "bajte": 488264,
+   "sha256": "7a3deea4f557ba2607bde63b3215da1cc2eb93eb76e58099b8672ed2e6c6044b",
+   "arkivuar": "2026-12-26",
+   "kontrolluar": "2026-12-26",
+   "grupi": "Komunat",
+   "titulli": "Instituti GAP, Paraqitja jo e saktë e realizimit të investimeve kapitale të komunave (tetor 2025)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-26",
  "permbledhje": {
-  "ruajtur": 1084,
+  "ruajtur": 1078,
   "dështuar": 68,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
-  "bajte": 2323950328,
+  "privat": 7,
+  "pret shikim": 0,
+  "bajte": 2310475257,
   "kufiri": 3000000000,
-  "total_urla": 1145
+  "total_urla": 1148
  }
 }
