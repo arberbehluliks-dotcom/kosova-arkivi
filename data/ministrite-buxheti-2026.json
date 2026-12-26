@@ -1,0 +1,244 @@
+{
+ "id": "ministrite-buxheti-2026",
+ "viti": 2026,
+ "burimi": "Gazeta Zyrtare, Ligji nr. 10/L-001 mbi ndarjet buxhetore për Buxhetin 2026, Tabela 3.1 dhe 3.1.B",
+ "url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682",
+ "shenim": "Buxheti fillestar sipas ligjit. t = gjithsej, k = [paga, mallra, komunale, subvencione, investime] nga Tabela 3.1, kl = klauzola e investimeve (Tabela 3.1.B, vetëm investime), p = vende pune, f = faqja e PDF-së. Emrat sipas ligjit; gjatë vitit disa ministri u ndanë. Rishikimi (Ligji 11/L-013, 12.11.2026) shtoi €102 mln te kontigjencat e Ministrisë së Financave dhe €20 mln te pensionet.",
+ "gjithsej": 3024702043,
+ "vec": {
+  "msh": [
+   "Shërbimi Spitalor dhe Klinik Universitar (spitalet)",
+   197679248
+  ],
+  "mashti": [
+   "Universiteti i Prishtinës",
+   35926238
+  ]
+ },
+ "min": {
+  "mfpt": {
+   "e": "Ministria e Financave, Punës dhe Transfereve",
+   "t": 1194770851,
+   "k": [
+    50251955,
+    15910661,
+    897576,
+    1102860660,
+    14500000
+   ],
+   "kl": 10350000,
+   "p": 2693,
+   "f": 39
+  },
+  "mbpzhr": {
+   "e": "Ministria e Bujqësisë, Pylltarisë dhe Zhvillimit Rural",
+   "t": 95684279,
+   "k": [
+    8245496,
+    6000000,
+    264783,
+    77630000,
+    3544000
+   ],
+   "kl": 0,
+   "p": 937,
+   "f": 47
+  },
+  "mint": {
+   "e": "Ministria e Industrisë, Ndërmarrësisë dhe Tregtisë",
+   "t": 27238732,
+   "k": [
+    3014452,
+    5500000,
+    158280,
+    8246000,
+    10320000
+   ],
+   "kl": 0,
+   "p": 331,
+   "f": 50
+  },
+  "mmphi": {
+   "e": "Ministria e Mjedisit, Planifikimit Hapësinor dhe Infrastrukturës",
+   "t": 310841268,
+   "k": [
+    6132762,
+    37605515,
+    481490,
+    1643814,
+    243688265
+   ],
+   "kl": 21289422,
+   "p": 636,
+   "f": 53
+  },
+  "msh": {
+   "e": "Ministria e Shëndetësisë",
+   "t": 102407847,
+   "k": [
+    18873544,
+    44097600,
+    281848,
+    2813805,
+    25973000
+   ],
+   "kl": 10368050,
+   "p": 1482,
+   "f": 57
+  },
+  "mkrs": {
+   "e": "Ministria e Kulturës, Rinisë dhe Sportit",
+   "t": 98040794,
+   "k": [
+    8550336,
+    5550000,
+    383908,
+    17116550,
+    66440000
+   ],
+   "kl": 0,
+   "p": 831,
+   "f": 58
+  },
+  "mashti": {
+   "e": "Ministria e Arsimit, Shkencës, Teknologjisë dhe Inovacionit",
+   "t": 110062784,
+   "k": [
+    25954911,
+    14350000,
+    1590459,
+    25305360,
+    38862054
+   ],
+   "kl": 4000000,
+   "p": 2282,
+   "f": 62
+  },
+  "mkk": {
+   "e": "Ministria për Komunitete dhe Kthim",
+   "t": 5594753,
+   "k": [
+    1102753,
+    375000,
+    17000,
+    2100000,
+    2000000
+   ],
+   "kl": 0,
+   "p": 121,
+   "f": 65
+  },
+  "mapl": {
+   "e": "Ministria e Administrimit të Pushtetit Lokal",
+   "t": 6639573,
+   "k": [
+    1247573,
+    335000,
+    7000,
+    1000000,
+    4050000
+   ],
+   "kl": 0,
+   "p": 129,
+   "f": 66
+  },
+  "me": {
+   "e": "Ministria e Ekonomisë",
+   "t": 78957820,
+   "k": [
+    1849894,
+    5800000,
+    23130,
+    24352870,
+    2400000
+   ],
+   "kl": 44531926,
+   "p": 204,
+   "f": 66
+  },
+  "mpb": {
+   "e": "Ministria e Punëve të Brendshme dhe Administratës Publike",
+   "t": 247882339,
+   "k": [
+    136800926,
+    44270623,
+    4450400,
+    2171367,
+    53396773
+   ],
+   "kl": 6792250,
+   "p": 11901,
+   "f": 69
+  },
+  "md": {
+   "e": "Ministria e Drejtësisë",
+   "t": 56947471,
+   "k": [
+    21660702,
+    12500000,
+    1088769,
+    11898000,
+    9800000
+   ],
+   "kl": 0,
+   "p": 2169,
+   "f": 73
+  },
+  "mpjd": {
+   "e": "Ministria e Punëve të Jashtme dhe Diasporës",
+   "t": 52012049,
+   "k": [
+    8842498,
+    23935000,
+    839551,
+    2000000,
+    16395000
+   ],
+   "kl": 0,
+   "p": 389,
+   "f": 76
+  },
+  "mm": {
+   "e": "Ministria e Mbrojtjes",
+   "t": 216097561,
+   "k": [
+    53381701,
+    45905600,
+    1169000,
+    0,
+    115641260
+   ],
+   "kl": 0,
+   "p": 5479,
+   "f": 77
+  },
+  "mzhr": {
+   "e": "Ministria e Zhvillimit Rajonal",
+   "t": 5070299,
+   "k": [
+    733939,
+    335000,
+    1360,
+    2000000,
+    2000000
+   ],
+   "kl": 0,
+   "p": 60,
+   "f": 79
+  },
+  "zkm": {
+   "e": "Zyra e Kryeministrit",
+   "t": 21192931,
+   "k": [
+    5551518,
+    7047500,
+    88226,
+    7505687,
+    1000000
+   ],
+   "kl": 0,
+   "p": 609,
+   "f": 36
+  }
+ }
+}

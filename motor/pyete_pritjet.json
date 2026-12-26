@@ -1127,5 +1127,49 @@
    "39 aktivitete"
   ],
   "nuk": []
+ },
+ {
+  "q": "Sa është buxheti i Ministrisë së Shëndetësisë?",
+  "ka": [
+   "€102,4 mln",
+   "€197,7 mln"
+  ],
+  "nuk": [
+   "€14,3 miliardë",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa buxhet ka Ministria e Arsimit?",
+  "ka": [
+   "€110,1 mln",
+   "€14,4 mln"
+  ],
+  "nuk": [
+   "€14,3 miliardë",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Buxheti i Ministrisë së Financave",
+  "ka": [
+   "€1,19 mld",
+   "pensionet"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Cila ministri ka më së shumti buxhet?",
+  "ka": [
+   "€310,8 mln",
+   "€216,1 mln"
+  ],
+  "nuk": [
+   "€14,3 miliardë",
+   "undefined"
+  ]
  }
 ]

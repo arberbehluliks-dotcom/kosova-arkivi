@@ -1090,7 +1090,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-se-ekzekutivit-per-vitin-2027/",
    "data": "2026-12-23",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1100,7 +1101,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-sherbime-publike-per-vitin-2027/",
    "data": "2026-12-23",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1121,7 +1123,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-shendetesi-dhe-mireqenie-sociale-per-vitin-2027/",
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1131,7 +1134,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-bujqesi-pylltari-dhe-zhvillim-rural-per-vitin-2027/",
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1141,7 +1145,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-kulture-rini-dhe-sport-per-vitin-2027/",
    "data": "2026-12-22",
    "gjetur": "2026-12-23",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-drenas",
@@ -1171,7 +1176,8 @@
    "faqja": "https://suhareke.rks-gov.net/raporti-i-punes-se-kuvendit-per-vitin-2026/",
    "data": "2026-12-24",
    "gjetur": "2026-12-24",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; Kuvendi i Suharekës 2026: 13 mbledhje të rregullta, 73 akte"
   },
   {
    "id": "k-suhareke",
@@ -1222,7 +1228,8 @@
    "data": "2026-12-24",
    "mbledhja": 26,
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; te vendimet e Qeverisë"
   },
   {
    "id": "k-mitroviceejugut",
@@ -1242,7 +1249,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-buxhet-dhe-financa-per-vitin-2027/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-dragash",
@@ -1312,7 +1320,8 @@
    "faqja": "https://haniielezit.rks-gov.net/2-2-plani-i-punes-se-ekzekutivit-te-komunes-se-hanit-te-elezit-per-vitin-2027/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit"
   },
   {
    "id": "k-skenderaj",
@@ -1322,7 +1331,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-komunale-te-arsimit-per-vitin-2027/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1332,7 +1342,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-gjeodezi-kadaster-dhe-prone-per-vitin-2027/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1342,7 +1353,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-per-zhvillim-ekonomik-ndermarresi-inovacion-dhe-turizem/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1352,7 +1364,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-se-administrates/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   },
   {
    "id": "k-skenderaj",
@@ -1362,7 +1375,8 @@
    "faqja": "https://skenderaj.rks-gov.net/plani-i-punes-i-drejtorise-se-inspektoratit-komunal-per-vitin-2027/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
   }
  ],
  "pa_sitemap": {

@@ -151,8 +151,12 @@ def lexo_sitemap(baza, merr_fn, dite=30, maks=12):
         if not re.search(r"/(news|post|lajme)-sitemap\d*\.xml", u) or (lm and lm < k10): continue
         try: hyr.update({f: d for f, d in hyrjet(merr_fn(u).decode("utf-8", "ignore")) if d >= k10})
         except Exception: continue
+    return hap_njoftimet([f for f, _ in sorted(hyr.items(), key=lambda t: t[1], reverse=True)[:maks]], merr_fn, kuf)
+
+def hap_njoftimet(adresat, merr_fn, kuf):
+    """Hap çdo njoftim: titulli nga <h1>, data nga data e publikimit që shkruan vetë faqja. Pa datë: anashkalohet, nuk hamendësohet."""
     out = []
-    for f, _ in sorted(hyr.items(), key=lambda t: t[1], reverse=True)[:maks]:
+    for f in adresat:
         try: h = merr_fn(f).decode("utf-8", "ignore")
         except Exception: continue
         d = re.search(r"article:published_time[\"'][^>]*content=[\"']([^\"']+)", h) or re.search(r"\"datePublished\":\s*\"([^\"]+)", h)
@@ -161,6 +165,15 @@ def lexo_sitemap(baza, merr_fn, dite=30, maks=12):
         ti = pastro(ti.group(1))[:200] if ti else ""
         if d and d >= kuf and len(ti) >= 8: out.append((ti, f, d))
     return out
+
+def lexo_ballinen(baza, merr_fn, dite=120, maks=12):
+    """Rezerva e fundit (MBPZHR dhe ME nga 23.12.2026: feed-i dhe wp-json të mbyllura): adresat /news/… nga ballina, pastaj secili njoftim hapet vetë."""
+    t = merr_fn(baza + "/").decode("utf-8", "ignore")
+    adr = []
+    for h in re.findall(r"<a\b[^>]*?href=[\"']([^\"'#?]+)", t, re.I):
+        u = urllib.parse.urljoin(baza + "/", html.unescape(h).strip())
+        if u.startswith(baza + "/news/") and len(u) > len(baza) + 14 and u not in adr: adr.append(u)
+    return hap_njoftimet(adr[:maks], merr_fn, datetime.now(timezone.utc) - timedelta(days=dite))
 
 def burimi(b, merr_fn=merr, merr_js_fn=merr_js):
     """Rrugët e zakonshme; nëse më i riu është mbi 30 ditë i vjetër (feed i braktisur), provohet edhe sitemap-i."""
@@ -219,6 +232,12 @@ def burimi_baze(b, merr_fn=merr, merr_js_fn=merr_js):
             gabime.append("html %s: pa lajme me datë %s" % (lp, diag(merr_fn(baza + lp))))
         except Exception as e:
             gabime.append("html %s: %s" % (lp, getattr(e, "code", "") or type(e).__name__))
+    try:
+        it = lexo_ballinen(baza, merr_fn)
+        if it: return b["id"], it, "ballina"
+        gabime.append("ballina: asnjë njoftim me datë")
+    except Exception as e:
+        gabime.append("ballina: %s" % (getattr(e, "code", "") or type(e).__name__))
     return b["id"], None, gabime
 
 def pa_perkthime(lista):

@@ -659,3 +659,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Chrome:** nuk ishte i lidhur; puna me shfletues mbetet te `punet-e-hapura`.
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Radha:** punët me Chrome, dëgjimet publike 2026, mesazhet e pronarit.
+
+## 26.12.2026 (84) — Mbledhja 26, buxheti i ministrive, planet 2027, njoftimet e MBPZHR-së dhe ME-së
+- **Vendimet e Qeverisë:** mbledhja 26 (24.12.2026) u lexua e tëra, bashkë me annekset e buxhetit si imazh, dhe hyri në faqe me nëntë pika. Testi i ri ndalon mospërputhjen mes `data/vendimet.json` dhe listës në faqe.
+- **«Pyete Kosovën», buxheti i ministrisë:** më parë sillte shpenzimet e gjithë Qeverisë. Tani 16 ministritë dalin nga Ligji 10/L-001, Tabela 3.1 dhe 3.1.B (`data/ministrite-buxheti-2026.json`), me shirit sipas kategorive; totali i tabelës përputhet me ligjin. Shuma del edhe te karta e ministrisë. «Kosova B» nxjerr të parin aktivitetin e duhur.
+- **Komunat:** planet e punës 2027 të Skenderajt (69 f.) dhe Hanit të Elezit (79 f.) u lexuan me OCR dhe shifrat u panë në imazh: 31 projekte të reja. Te Hani i Elezit €1,114,000 për Gorancë–Krivenik nuk tregohet, sepse nuk pajtohet me buxhetin e drejtorisë.
+- **Roboti i njoftimeve:** MBPZHR dhe ME e mbyllën listën automatike më 23.12; shtuar rruga rezervë nga ballina (data merret nga vetë njoftimi) dhe testi.
+- **Kontrolluar pa gjetje të re:** Anketa e Fuqisë Punëtore TM3 2026 nuk doli në kërkimin te ASK; PBB-ja TM3 është tashmë në faqe. FMN, Eurostat dhe BQE: roboti i lexoi sot, asnjë shifër e faqes nuk ndryshon në këtë bllok.
+- **Pa ndryshuar:** asnjë vlerësim ekzistues. MPB 3.13.3 ka edhe një dëshmi të re (vendimi 05/26), pret pronarin.
+- **Radha:** punët me Chrome (IPK, vendimet 2024-2026, 65 dokumente), planet 2027 të komunave të tjera, Anketa e Fuqisë Punëtore.

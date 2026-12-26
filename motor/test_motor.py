@@ -312,6 +312,40 @@ def test_plani_eshte_i_plote_pa_total_te_vjeteruar():
     mung = [x["i"] + " " + x["k"] for x in d("plani-mungon.json")["aktivitetet"] if x["i"].replace("MZHR", "DZHR") + " " + x["k"] not in kode]; assert not mung, mung
 
 
+def test_njoftimet_lexohen_nga_ballina_kur_feed_i_mbyllet():
+    """23.12.2026: MBPZHR dhe ME e mbyllën feed-in dhe wp-json; ballina i ka lidhjet, por karta e ka datën larg titullit."""
+    import urllib.error
+    from datetime import datetime, timezone, timedelta
+    import aktivitetet as ak
+    sot = datetime.now(timezone.utc); d1 = (sot - timedelta(days=2)).strftime("%Y-%m-%dT09:00:00+00:00")
+    B = "https://x.rks-gov.net"
+    faqet = {B + "/": '<a href="%s/news/miratohet-ligji-per-eficience/"><img></a><a href="/news/">Lajme</a><a href="%s/en/news/law-on-efficiency/"><img></a><a href="%s/news/njoftim-pa-date-fare/"><img></a>' % (B, B, B),
+             B + "/news/miratohet-ligji-per-eficience/": '<meta property="article:published_time" content="%s"><h1>Miratohet ligji për eficiencë</h1>' % d1,
+             B + "/news/njoftim-pa-date-fare/": "<h1>Njoftim pa datë fare</h1>"}
+    def merr(u):
+        if u in faqet: return faqet[u].encode()
+        raise urllib.error.HTTPError(u, 403, "", {}, None)
+    _, it, rr = ak.burimi({"id": "x", "baza": B}, merr, merr)
+    assert rr == "ballina" and [(a, b) for a, b, _ in it] == [("Miratohet ligji për eficiencë", B + "/news/miratohet-ligji-per-eficience/")], (rr, it)
+
+
+def test_vendimet_ne_faqe_jane_te_njejta_me_te_dhenat():
+    """26.12.2026: mbledhja e re hyri te data/vendimet.json, por lista MATDEC në faqe mbahej veç dhe do të mbetej pas."""
+    h = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    blloku = h[h.index("var MATDEC = ["):]; blloku = blloku[:blloku.index("\n];")]
+    ne_faqe = [(int(a), b) for a, b in re.findall(r'\{ n: (\d+), d: "([\d.]+)"', blloku)]
+    te_dhenat = [(r[0], r[1]) for r in json.load(open(os.path.join(_rrenja(), "data", "vendimet.json"), encoding="utf-8"))["rows"]]
+    assert ne_faqe == te_dhenat, (ne_faqe[:3], te_dhenat[:3])
+
+
+def test_buxheti_i_ministrive_mbyllet():
+    """26.12.2026: çdo ministri = shuma e kategorive + klauzola e investimeve; asnjë nuk e kalon totalin e ligjit."""
+    b = json.load(open(os.path.join(_rrenja(), "data", "ministrite-buxheti-2026.json"), encoding="utf-8"))
+    assert len(b["min"]) == 16
+    for k, r in b["min"].items(): assert abs(sum(r["k"]) + r["kl"] - r["t"]) <= 2, (k, r)
+    assert sum(r["t"] for r in b["min"].values()) + sum(v[1] for v in b["vec"].values()) < b["gjithsej"] == 3024702043
+
+
 def test_shumat_e_kartave_perputhen_me_planin():
     """26.12.2026: 14 karta thoshin «€0» kur plani parasheh €1,500–€4,500, 23 thoshin «€0» aty ku plani e ka qelizën bosh, dhe shumat e vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»)."""
     lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
