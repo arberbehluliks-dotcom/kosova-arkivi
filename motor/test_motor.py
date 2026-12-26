@@ -1,5 +1,5 @@
 """Prova pa rrjet: kontrollon logjikën e nxjerrjes, krahasimit dhe shtimit vetëm-shtim."""
-import json, os, shutil, tempfile, motor
+import json, os, re, shutil, tempfile, motor
 
 TEKST = "Inflacioni mesatar në tremujorin e dytë arriti 6,8 % ndërsa kreditë u rritën 12,5 %."
 
@@ -310,6 +310,21 @@ def test_plani_eshte_i_plote_pa_total_te_vjeteruar():
     kode = {x[0] for x in d("aktivitetet-pkzh.json")}; h = (R / "site" / "index.html").read_text(encoding="utf-8")
     assert "nga rreth 1,550" not in h
     mung = [x["i"] + " " + x["k"] for x in d("plani-mungon.json")["aktivitetet"] if x["i"].replace("MZHR", "DZHR") + " " + x["k"] not in kode]; assert not mung, mung
+
+
+def test_shumat_e_kartave_perputhen_me_planin():
+    """26.12.2026: 14 karta thoshin «€0» kur plani parasheh €1,500–€4,500, 23 thoshin «€0» aty ku plani e ka qelizën bosh, dhe shumat e vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»)."""
+    lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    B = lexo("buxheti-plani.json")["shumat"]; gab = []
+    for r in lexo("aktivitetet-pkzh.json"):
+        m = re.search(r"€\s?([\d.,]+)\s*(mln|mld)?", r[2])
+        v = float(m.group(1).replace(",", "")) * {"mln": 1e6, "mld": 1e9}.get(m.group(2), 1) if m else None
+        if m and m.group(2) == "mln" and v < 1e6: gab.append((r[0], "nën një milion shkruhet i plotë: " + r[2]))
+        if r[0] not in B: continue
+        p = B[r[0]][0]
+        if (p is None) != (v is None) or (p is not None and abs(v - p) > 0.02 * p): gab.append((r[0], r[2], p))
+    assert not gab, gab[:10]
+    assert len(B) >= 1500
 
 
 def test_afatet_e_planit_sipas_titujve_te_ministrise():

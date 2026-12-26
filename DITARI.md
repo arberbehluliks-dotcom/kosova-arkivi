@@ -647,3 +647,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Gabim yni i gjetur:** faqja «Pyete Kosovën» shkruante «nga rreth 1,550» aktivitete; numri ishte i vjetruar. U hoq dhe u shtua provë në `motor/test_motor.py`, që kontrollon edhe se nga plani nuk mungon asnjë rresht.
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Radha:** lista e planit 2021-2025 është e plotë. Vijojnë punët te `punet-e-hapura` (me Chrome) dhe mesazhet e pronarit.
+
+## 26.12.2026 (83) — Shumat e planit: 1,581 karta kundrejt PDF-së
+- **Pse:** kontrolli i kartave të MASHTI-t me «€0» tregoi një gabim më të gjerë. Tabela e planit u lexua sipas vijave (kodi, pesë vitet, totali) dhe u krahasua me çdo kartë.
+- **U ndreqën 122 shuma:** 14 karta thoshin «€0» kur plani parasheh €1,500 deri €4,500 (ZKM 8, MPJD 5, MPB 1); 23 thoshin «€0» aty ku plani e ka qelizën bosh, tani «pa shumë» (MASHTI 21, MFPT 2.6.1, MMPHI 3.3.2); shuma të vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»); MMPHI 2.2.1 ishte €0.2 mln, plani ka €100,000; ZKM 3.3.3 ishte €0.02 mln, plani ka €10,000; ShKK 2.7.4 nuk kishte shumë, plani ka €4,404,648. Shumat nën një milion tani shkruhen të plota (€25,000, jo €0.03 mln).
+- **Gjashtë shuma të fshehura u konfirmuan dhe u hapën:** ZKM 3.3.3, MPJD 2.4.1, MASHTI 1.11.4, MAPL 1.2.1, MAPL 3.2.1, MMPHI 2.2.1.
+- **Totali i gabuar në vetë planin (5 rreshta):** ZKM 3.2.1, MPJD 1.4.1, MPJD 4.4.1, MM 2.2.1, MASHTI 2.1.1. Tregojmë shumën e viteve dhe e themi në kartë.
+- **Rishikimi i pavarur:** 122 nga 122 shuma pa gabim. Gjeti titullin e pasaktë te ZKM 3.6.3 (pret pronarin).
+- **Kontroll i përhershëm:** `data/buxheti-plani.json` dhe `test_shumat_e_kartave_perputhen_me_planin`. Asnjë vlerësim, status apo tekst realizimi nuk u ndryshua. v245.
+- **Programi i projektligjeve:** ndryshimi i 25 nëntorit 2026 (vendimi 01/14) nuk prek tekstet tona. Afatet e reja për 33 tekstet që presin lejen u përgatitën te `punet-e-hapura`. E re: MPB 3.13.3 thotë «nuk ka pasur përparim», por Qeveria e miratoi projektligjin më 16.11.2026.
+- **Chrome:** nuk ishte i lidhur; puna me shfletues mbetet te `punet-e-hapura`.
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Radha:** punët me Chrome, dëgjimet publike 2026, mesazhet e pronarit.
