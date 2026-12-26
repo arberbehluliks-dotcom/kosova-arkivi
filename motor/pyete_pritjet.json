@@ -724,10 +724,11 @@
  {
   "q": "Ministria e Punëve të Brendshme plani i punës",
   "ka": [
-   "presin radhën"
+   "204 aktivitete"
   ],
   "nuk": [
-   "për këtë temë"
+   "për këtë temë",
+   "presin radhën"
   ]
  },
  {
@@ -1004,5 +1005,70 @@
    "MPB 1.15.1"
   ],
   "nuk": []
+ },
+ {
+  "q": "Ligji për tubimet publike",
+  "ka": [
+   "MPB 2.1.12"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "A mund ta vazhdoj regjistrimin e makinës në internet?",
+  "ka": [
+   "MPB 2.4.3"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Certifikata e lindjes në e-Kosova",
+  "ka": [
+   "MPB 2.4.8"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Brigada e mbrojtjes civile",
+  "ka": [
+   "MPB 4.3.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Paralajmërimi për zjarret në mal",
+  "ka": [
+   "MPB 4.3.2"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Vetingu në polici",
+  "ka": [
+   "MPB 4.1.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Lista e infrastrukturës kritike",
+  "ka": [
+   "MPB 2.2.3"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Faqja e të dhënave të hapura",
+  "ka": [
+   "MPB 3.10.1"
+  ],
+  "nuk": []
+ },
+ {
+  "q": "Ministria e Punëve të Jashtme plani i punës",
+  "ka": [
+   "presin radhën"
+  ],
+  "nuk": [
+   "për këtë temë"
+  ]
  }
 ]

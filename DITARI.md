@@ -626,3 +626,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **«Pyete Kosovën»:** «A është Kosova anëtare e Interpolit?» nxirrte internetin dhe organizata të tjera; u ndreq. Tetë prova të reja.
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Radha:** MPB pjesa e dytë (92), pastaj MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 147 rreshta.
+
+## 26.12.2026 (81) — Ministria e Punëve të Brendshme, pjesa e dytë: siguria, administrata publike, emergjencat, Inspektorati i Policisë (+92)
+- **MPB, kodet 2.x, 3.x, 4.x:** 92 aktivitete, gjithsej 1,524: Realizuar 26, Pa të dhëna 20, Pjesërisht 18, Vonuar 17, Pretendim i Qeverisë 9, Me mangësi 2. v243. Karta e ministrisë numëron 204 dhe është e plotë. Asnjë vlerësim ekzistues nuk u ndryshua. Kode të cunguara në këtë pjesë nuk ka.
+- **Gjetje kryesore:** në vitin 2024 ushtruesit e detyrës mbanin 72% të vendeve më të larta drejtuese; nga 2,980 vende të planifikuara u plotësuan 1,096; lista e infrastrukturës kritike u miratua më 16.12.2026, pesë vjet me vonesë; faqja e të dhënave të hapura për periudha të gjata nuk punonte (OGP 2026); vlerësimi i rrezikut nga fatkeqësitë nuk ishte përditësuar që nga 2016; brigada e mbrojtjes civile pret ligjin; dokumenti për vetingun në polici nuk doli në kohë.
+- **Ligje të gjetura në Gazetën Zyrtare:** 08/L-274 (sigurimi privat, 12.8.2024), 10/L-024 (lëndët plasëse, 13.5.2026), 08/L-166 (tubimet publike), 08/L-063 (agjencitë, 5.9.2022), 08/L-262 (procedura administrative). Pa këtë kontroll dy do të dilnin gabimisht «Vonuar».
+- **Rishikimi i pavarur:** 26 drafte me vërejtje, secila e kontrolluar në faqen e plotë. Statuse të ndryshuara: 2.2.2 → Pjesërisht; 2.2.4, 2.2.5, 4.1.1 → Vonuar. U ndreqën edhe faqet e cituara (KE 2026 f. 5, programi f. 15), 3.2.2 (72%), 3.13.4 (44 nga 81 ligje) dhe 4.2.1 (2 nga 9 rekomandime).
+- **Pa u kontrolluar:** raportet vjetore të Inspektoratit Policor 2020-2025 nuk hapen me mjetet e seancës. Prandaj 4.4.1, 4.4.2 dhe 4.4.4 janë «Pretendim», 4.4.3 «Pa të dhëna». Nuk u vunë në radhë për robotin, sepse nuk dimë nëse kanë të dhëna personale.
+- **«Pyete Kosovën»:** nëntë prova të reja; prova «presin radhën» kaloi nga MPB te MPJD, sepse MPB u plotësua.
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
+- **Radha:** MPJD 26, MAPL 18, MKRS 8, MMK 3. Mbeten 55 rreshta.
