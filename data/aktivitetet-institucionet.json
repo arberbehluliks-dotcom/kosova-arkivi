@@ -435,6 +435,24 @@
    "data": "2026-12-24"
   },
   {
+   "id": "me",
+   "emri": "Ministria e Ekonomisë",
+   "lloji": "ministri",
+   "ministria": "me",
+   "titulli": "Miratohet Ligji për Efiçiencë të Energjisë, më pak konsum, më pak shpenzime dhe më shumë mundësi për investime",
+   "url": "https://me.rks-gov.net/news/miratohet-ligji-per-eficience-te-energjise-me-pak-konsum-me-pak-shpenzime-dhe-me-shume-mundesi-per-investime/",
+   "data": "2026-12-24"
+  },
+  {
+   "id": "me",
+   "emri": "Ministria e Ekonomisë",
+   "lloji": "ministri",
+   "ministria": "me",
+   "titulli": "Kuvendi miraton Ligjin për Rregullatorin e Energjisë, më shumë mbrojtje për qytetarët dhe më shumë mundësi për bizneset",
+   "url": "https://me.rks-gov.net/news/kuvendi-miraton-ligjin-per-rregullatorin-e-energjise-me-shume-mbrojtje-per-qytetaret-dhe-me-shume-mundesi-per-bizneset/",
+   "data": "2026-12-24"
+  },
+  {
    "id": "mzhr",
    "emri": "Ministria e Zhvillimit Rajonal",
    "lloji": "ministri",
@@ -747,6 +765,15 @@
    "ministria": null,
    "titulli": "FURNIZIMI DHE MIRËMBAJTJA E SISTEMIT TË KAMERAVE NË OBJEKTET E KOMUNËS DHE SHKOLLA-KONTRATË KORNIZË 23.12.2026",
    "url": "https://prishtina.rks-gov.net/furnizimi-dhe-mirembajtja-e-sistemit-te-kamerave-ne-objektet-e-komunes-dhe-shkolla-kontrate-kornize-23-12-2026/",
+   "data": "2026-12-23"
+  },
+  {
+   "id": "me",
+   "emri": "Ministria e Ekonomisë",
+   "lloji": "ministri",
+   "ministria": "me",
+   "titulli": "KRU “Mitrovica” me dyfishim të arkëtimit, zgjerim të shërbimeve dhe investime strategjike",
+   "url": "https://me.rks-gov.net/news/kru-mitrovica-me-dyfishim-te-arketimit-zgjerim-te-sherbimeve-dhe-investime-strategjike/",
    "data": "2026-12-23"
   },
   {
@@ -1098,6 +1125,15 @@
    "ministria": null,
    "titulli": "Është mbajtur mbledhja e radhës e Komitetit për Politikë dhe Financa  Sot u mbajt mbledhja e radhës e Komitetit për Politikë dhe Financa (KPF) të Komunës së Skenderajt, e udhëhequr nga...",
    "url": "https://skenderaj.rks-gov.net/news/eshte-mbajtur-mbledhja-e-radhes-e-komitetit-per-politike-dhe-financa-4/",
+   "data": "2026-12-22"
+  },
+  {
+   "id": "me",
+   "emri": "Ministria e Ekonomisë",
+   "lloji": "ministri",
+   "ministria": "me",
+   "titulli": "Ministria e Ekonomisë nënshkruan kontratën për ndërtimin e parkut me erë me kapacitet prej 98 MW në Kosovë",
+   "url": "https://me.rks-gov.net/news/ministria-e-ekonomise-nenshkruan-kontraten-per-ndertimin-e-parkut-me-ere-me-kapacitet-prej-98-mw-ne-kosove/",
    "data": "2026-12-22"
   },
   {
