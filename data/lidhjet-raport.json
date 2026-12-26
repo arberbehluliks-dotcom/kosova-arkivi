@@ -1,6 +1,6 @@
 {
- "data": "2026-12-22",
- "kontrolluar": 724,
+ "data": "2026-12-26",
+ "kontrolluar": 1949,
  "shenim": "404/500 nga serveri i GitHub mund të jetë bllokim i robotëve: disa adresa që këtu dalin 404 shfaqen në kërkues. Kontrollo me dorë para se të hiqet një burim.",
  "te_prishura": [
   {
@@ -16,6 +16,149 @@
    "kodi": 500,
    "ku": [
     "data/lidhjet-verifikuara.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://documents1.worldbank.org/curated/en/099021926120513130/pdf/P506792-9a9da708-54d5-4400-8fee-b5b1a86c553e.pdf",
+   "kodi": 500,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://ipkmasht.rks-gov.net/wp-content/uploads/2026/04/Plani-Strategjik-i-IPK-se-30.01.2026-31mars-2026.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/2cffdd57-981c-4487-a940-e58ebef528cc.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/269669bf-3ea6-4f59-9864-a5b3a4ac82de.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/5abdf3aa-8f61-4cc2-93a0-169f9febbecf.docx",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/1b56e298-0f2f-4ce6-8b33-1d3fba73102a.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/F39EC532-3787-48AF-AF31-913D4BA147C1.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/4c1ed218-90d1-4c86-86b3-cc1ef936de44.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/3b7d64ef-813e-42b1-b53e-475d3cb3e91b.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/?p=273952",
+   "kodi": 404,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://me.rks-gov.net/wp-content/uploads/2026/01/PROGRESS-REPORT-FOR-2024-OF-THE-KOSOVO-ENERGY-STRATEGY-IMPLEMENTATION-PROGRAM-KESIP-FOR-THE-PERIOD-2022-2025.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://me.rks-gov.net/?p=21158",
+   "kodi": 404,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.biblioteka-ks.org/kosova-ne-panairin-e-librit-ne-leipzig-2026/",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://amkmk.rks-gov.net/wp-content/uploads/2024/09/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM.pdf",
+   "kodi": 404,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/?p=248418",
+   "kodi": 404,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.gov.pl/web/diplomacy/establishment-of-consular-relations-between-the-republic-of-poland-and-the-republic-of-kosovo",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://pristina.mfa.gov.hu/eng/news/the-hungarian-kosovar-joint-commission-on-economic-cooperation-held-its-second-session-in-budapest",
+   "kodi": 404,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://unhabitat-kosovo.org/un_habitat_documents/socioeconomicimpactsofcovid19/",
+   "kodi": "URLError",
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://wbif.eu/technicalassistancegrants/WB25-KOS-ENV-02",
+   "kodi": 500,
+   "ku": [
     "site/index.html"
    ]
   },
@@ -37,18 +180,6 @@
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json",
-    "data/burimet.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/sources.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.vetevendosje.org/qeveria-kurti-3-zotimet-dhe-programet-e-reja-2025-2029/",
    "kodi": "URLError",
    "ku": [
@@ -59,49 +190,21 @@
    ]
   },
   {
-   "url": "https://womensnetwork.org/wp-content/uploads/2025/04/Citizen-Budget-and-MTEF-ENG-2.pdf",
-   "kodi": "URLError",
+   "url": "https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-degjimeve-publike-me-qytetareper-Kornizen-Afatmesme-Buxhetore-KAB2026–2028.pdf",
+   "kodi": "UnicodeEncodeError",
    "ku": [
-    "data/dokumentet-seed.json",
+    "data/arkivi-shtese.json",
+    "data/degjimet-publike-2025.json",
     "site/index.html"
    ]
   },
   {
-   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
-   "kodi": "URLError",
+   "url": "https://istog.rks-gov.net/wp-content/uploads/2026/03/Raport-nga-procesi-i-konsultimit-publik-me-qytetare-per-Degjimin-Publik-per-Draft-Buxhetin-e-Komunes-se-Istogut-per-vitet-2026–2028.pdf",
+   "kodi": "UnicodeEncodeError",
    "ku": [
     "data/arkivi-shtese.json",
-    "data/dokumentet-burimore.json",
-    "data/dokumentet-seed.json",
-    "data/programet-partive.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
-   ]
-  },
-  {
-   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
-   "kodi": "URLError",
-   "ku": [
-    "data/arkivi-shtese.json"
+    "data/degjimet-publike-2025.json",
+    "site/index.html"
    ]
   },
   {
@@ -117,6 +220,267 @@
    "ku": [
     "data/arkivi-shtese.json",
     "data/dokumente-te-reja.json"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Shtator-2026.xlsx",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Gusht-2026.xlsx",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Korrik-2026.xlsx",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Qershor-2026.xlsx",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Maj-2026.xlsx",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://gjakova.rks-gov.net/wp-content/uploads/2026/10/Raporti-i-Shpenzimeve-dhe-te-Hyrave-–-Prill-2026.xlsx",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/10/27763-26-KK-Dorezimi-i-Raportit-Nentemujor-Financiar-per-periudhen-01.01.2026-–-30.09.2026.pdf",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kacanik.rks-gov.net/wp-content/uploads/2026/05/8999-26-KK-Dorezimi-i-Raportit-Tremujor-Financiar-per-periudhen-01.01.2026-–-31.03.2026.pdf",
+   "kodi": "UnicodeEncodeError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://ppsekosovo.org/file/repository/PPSE_Sustainable_Agriculture_Study_final_ENG_1_.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://seerural.org/wp-content/uploads/2022/12/State-of-the-art-of-the-viticulture-and-wine-sector-in-the-western-balkans.pdf",
+   "kodi": "RemoteDisconnected",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mbpzhr-ks.net/repository/docs/Kosovo__Green_Report_2022.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://unhabitat-kosovo.org/wp-content/uploads/2020/05/ASSESSMENT-OF-THE-GIS-SITUATION.pdf",
+   "kodi": "URLError",
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://diasporafordevelopment.eu/wp-content/uploads/2024/04/Kosovo-Factsheet-v.2.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mkk.rks-gov.net/docs/strategy-home/rs_l/STRATEGIJA%20ZA%20ZA%C5%A0TITU%20I%20PROMOVISANJE%20PRAVA%20ZAJEDNICA%20I%20NJIHOVIH%20PRIPADNIKA%202023%20-%202027_compressed.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://akppm.rks-gov.net/CMS/Medias/Njoftim%20per%20aplikim%20te%20variacioneve.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://akppm.rks-gov.net/CMS/Medias/Njoftim%20per%20aplikim%20te%20variacioneve%2024.11.2025.docx",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/E98F6623-4B54-4F84-BB65-5D070929ED4C.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/8e49bbcd-242a-4f78-9aed-3c31f150501c.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/c83587cf-c645-4967-b9c2-165f1740e005.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/7EB7AFDE-9E47-4C19-958F-E980110525CD.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/CEC9D480-0307-4BAC-9250-34A6451147F6.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/765F4AAA-BC65-4FC7-87E3-DDD3E58B5924.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/80CC9C7A-5481-4470-9EF7-53508AE310A1.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/51c8f5dc-4aa5-4afb-8ab3-667ca877be25.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/desk/inc/media/70164106-e82b-48ef-aae2-7b46107f387d.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2026/06/Kodi-i-Etikes-dhe-Qeverisjes-Korporative-per-Ndermarrjet-Publike-2.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2026/06/REGISTER-OF-CENTRAL-PUBLIC-ENTERPRISES-2026.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2023/04/Raporti-Vjetor-2021-per-Ndermarrjet-Publike.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://anjf.rks-gov.net/desk/inc/media/C1CF4A2D-2D60-4F59-BCE4-1D70C1C22858.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://shkk.rks-gov.net/wp-content/uploads/2024/05/UA-GZ-MD-NR-14_2023-NJEK-03.01.24.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mmphi.rks-gov.net/MMPHIFolder/AnnouncementFiles/2025_49f0ac70-a0b9-4086-910b-a2d67c03ede6.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mmphi.rks-gov.net/DivisionDocs/1",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://infrakos.com/wp-content/uploads/2026/08/PPR-Kosovo-Route-10-Jan-June-2026.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://infrakos.com/wp-content/uploads/2025/05/Annual-Report-2024.pdf",
+   "kodi": 404,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://pdk.info/library-content/pdk-programi-2026",
+   "kodi": 404,
+   "ku": [
+    "data/dokumentet-burimore.json",
+    "data/lidhjet-verifikuara.json"
+   ]
+  },
+  {
+   "url": "https://internationalbudget.org",
+   "kodi": 520,
+   "ku": [
+    "data/lidhjet-verifikuara.json",
+    "data/renditjet-per-verifikim.json"
+   ]
+  },
+  {
+   "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=jsondata",
+   "kodi": "TimeoutError",
+   "ku": [
+    "data/nderkombetare.json"
    ]
   },
   {
@@ -179,11 +543,257 @@
    ]
   },
   {
-   "url": "https://www.riinvestinstitute.org/uploads/files/2026/April/10/Financing_and_digitalisation1775831414.pdf",
+   "url": "https://www.energy-community.org/dam/jcr:052296eb-f400-4e5e-b62e-24e3106e32dc/Kosovo_IR25CP.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kosovo.iom.int/news/eu-community-stabilization-programme",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/page.aspx?id=2%2C7%2C2024%2C1259",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mzhr.rks-gov.net/page.aspx?id=2%2C7",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://icmp.int/wp-content/uploads/2026/06/260410_ICMP_ANNUAL-REPORT_2025_DIGITAL_DEF-1.pdf",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/auditimi-2026-11.json",
+    "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.admin.ch/en/nsb?id=87873",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.assembly-kosova.org/shq/ballina/dokumente/memorandum/",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.energy-community.org/dam/jcr:6effa6f5-ce77-44f1-a0f7-fded56d36849/EECG_KEEA-21062022.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.energy-community.org/dam/jcr%3A77676cd2-5766-4526-97b8-82ed52bc31d3/5thEED_AnnualReport_122021.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/?page=1%2C111",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/?page=1%2C112",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/?page=1%2C162",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/Shqip.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/Vendim_i_Ministrit_MKRS_per_Mbrojtje_te_Perkohshme_2022-2023.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mkrs-ks.org/?page=1%2C6%2C3072",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://mkrs-ks.org/?page=1%2C6%2C2657",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/Thirrja_ngritja_kapaciteteve_2025-sh.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/?page=1%2C6%2C3066",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/?page=1%2C28",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/?page=1%2C27",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/STRATEGJIA_SHTETERORE_PER_RINI_2024-2032_EN.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.kuvendikosoves.org/Uploads/Data/Documents/Evidencaeligjeve_LBevdvH3uT.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://omik.osce.org/mission-kosovo/662575",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.undp.org/kosovo/stories/cultural-heritage-hands-young-people-kosovo",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.undp.org/kosovo/projects/cultural-heritage-driver-economic-revival-janjeve/janjevo",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Projektligjit-per-Ratifikimin-e-Marreveshjes-Ndermjet-Republikes-se-Koso....pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.riinvestinstitute.org/uploads/files/2023/January/13/Vendimarrja_e_grave_ne_sektorin_publik_dhe_privat-11673602504.pdf",
    "kodi": 429,
    "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/ENG%20Raporti%20per%20gjendjen%20e%20mbeturinave%20ne%20Kosove%202023-2024.pdf",
+   "kodi": 403,
+   "ku": [
     "data/dokumentet-seed.json",
-    "data/qellimet/msh.json",
+    "data/qellimet/mmphi.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "http://ammk-rks.net/assets/cms/uploads/files/Dokumente/RAPORTI%20PER%20GJENDJEN%20E%20NATYRES%20%202018%20-%202021%20ALB.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://ammk-rks.net/assets/cms/uploads/files/PM%20Bjeshket%20e%20Namuna%2008.04.2024.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "http://www.ammk-rks.net/al/lajmi-single/807",
+   "kodi": 403,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://oirk.org/Dokumentet/",
+   "kodi": 429,
+   "ku": [
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20Degradimi%20i%20Lumenjeve%202018-2024.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json",
     "site/index.html"
    ]
   },
@@ -216,20 +826,10 @@
    ]
   },
   {
-   "url": "https://www.gtai.de/de/trade/kosovo/wirtschaftsumfeld/kosovos-wirtschaft-waechst-trotz-zahlreicher-herausforderungen-263994",
-   "kodi": 403,
-   "ku": [
-    "data/qellimet/me.json",
-    "data/qellimet/mfpt.json",
-    "data/qellimet/mint.json",
-    "data/qellimet/mmphi.json",
-    "site/index.html"
-   ]
-  },
-  {
    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kosea2026001-source-pdf.pdf",
    "kodi": 403,
    "ku": [
+    "data/arkivi-shtese.json",
     "data/dokumentet-seed.json",
     "data/qellimet/me.json",
     "data/qellimet/mint.json",
@@ -243,15 +843,6 @@
    "ku": [
     "data/dokumentet-seed.json",
     "data/qellimet/me.json",
-    "site/index.html"
-   ]
-  },
-  {
-   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/ENG%20Raporti%20per%20gjendjen%20e%20mbeturinave%20ne%20Kosove%202023-2024.pdf",
-   "kodi": 403,
-   "ku": [
-    "data/dokumentet-seed.json",
-    "data/qellimet/mmphi.json",
     "site/index.html"
    ]
   },
@@ -297,18 +888,17 @@
    ]
   },
   {
-   "url": "https://www.coe.int/en/web/portal/-/pace-recommends-that-kosovo*-becomes-a-member-of-the-council-of-europe",
+   "url": "https://www.imf.org/external/datamapper/datasets/WEO",
    "kodi": 403,
    "ku": [
+    "data/observations.json",
     "site/index.html"
    ]
   },
   {
-   "url": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
+   "url": "https://www.coe.int/en/web/portal/-/pace-recommends-that-kosovo*-becomes-a-member-of-the-council-of-europe",
    "kodi": 403,
    "ku": [
-    "data/auditimi-2026-11.json",
-    "data/dokumentet-seed.json",
     "site/index.html"
    ]
   },
@@ -335,10 +925,30 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/Programi_Botimi-i-trete.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/burimet.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/sources.json",
+    "site/index.html"
+   ]
+  },
+  {
    "url": "https://meetings.imf.org/-/media/Files/Publications/CR/2025/English/1kosea2025001-print-pdf.ashx",
    "kodi": 403,
    "ku": [
     "data/dokumentet-seed.json",
+    "site/index.html"
+   ]
+  },
+  {
+   "url": "https://www.kuvendikosoves.org/shq/projektligjet/projektligji/?draftlaw=662",
+   "kodi": 403,
+   "ku": [
+    "data/komunat-buxheti-2026.json",
     "site/index.html"
    ]
   },
@@ -353,10 +963,237 @@
    ]
   },
   {
+   "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json",
+    "data/dokumentet-burimore.json",
+    "data/dokumentet-seed.json",
+    "data/programet-partive.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/12/Dyshimet-per-skandale-qeveritare.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/11/KD_Zbatimi-i-vendimeve-te-GjK_GSh_27.07.2026.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Llogaridhenia-dhe-integriteti-ne-sistemin-e-drejtesise.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://kli-ks.org/wp-content/uploads/2026/10/Hulumtim-parlamentar-Reforma-e-Keshillit-Gjyqesor-Keshillit-Prokurorial-dhe-Akademise-se-Drejtesise.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/IWRM_K_SPS_Raport_Analitik_per_Harmonizimin_e_Politikave_Kryesore_Sektoriale_82146dc3aa.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://ammk-rks.net/assets/cms/uploads/files/PLANI%20HAP%C3%8BSINOR%20I%20PARKUT%20KOMB%C3%8BTAR%20%E2%80%9CSHARRI%E2%80%9D%20(2).pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Draft%20Raporti%20-%20Vler%C3%ABsimi%20Strategjik%20Mjedisor%20p%C3%ABr%20Parkun%20Komb%C3%ABtar%20Sharri_.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.ammk-rks.net/assets/cms/uploads/files/Raporti%20i%20mjedisit%202022%20drafti%20final%20alb%20-%20Finale.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "http://www.ammk-rks.net/assets/cms/uploads/files/Raport%20vjetor%20p%C3%ABr%20gjendjen%20e%20mjedisit%20SHQIP%20ueb.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/RKS-PSO-2022-2025_compressed.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/RREGULLORE_NR._11-2022_PER_INVENTARIZIMIN_DHE_PROCESIN_E_PERZGJEDHJES_SE_TRASHEGIMISE_KULTURORE_PER_MBROJTJE.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/UDH%C3%8BZIM_ADMINISTRATIV_(MKRS)_NR._02-2025_P%C3%8BR_KRITERET,_K%C3%8BRKESAT,_RREGULLAT_DHE__PROCEDURAT.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/5360_2_2a.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/Thirrja_publike_art_kulture_trashegimi_kulturore_2024_sq.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mkrs-ks.org/repository/docs/3559.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://mkrs-ks.org/repository/docs/LIGJI_NR._08_L-205_P%C3%8BR_T%C3%8B_DREJT%C3%8BN_E_AUTORIT_DHE_T%C3%8B_DREJTAT_E_P%C3%8BRAF%C3%8BRTA.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/Lista_e_studenteve-pune_praktike.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://pjp-eu.coe.int/documents/42128013/58896112/Kosovo_Chapter%20V.pdf/2ea2039f-2c19-0a92-d1ca-61d1708709c4?t=1712843642326",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://pjp-eu.coe.int/documents/42128013/47262475/YouthWiki_volunteering_Kosovo.pdf/4886704f-2c50-9de7-4717-38d128a38bff?t=1639684892000",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.kuvendikosoves.org/Uploads/Data/Documents/277Projektligjipersport_uE38BqnEz9.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.mkrs-ks.org/repository/docs/Regjistri_i_Trash%C3%ABgimis%C3%AB_Kulturore_-_Shqip.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.odyssee-mure.eu/private/workshop-papers/zagreb-2023/2_3_Kosovo_NZ_AP.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://assembly-kosova.org/eng/home/dokumente/memorandum/",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://yihr-ks.org/wp-content/uploads/2025/05/04-Report-Civil-Society-Report-on-Human-Rights-2024-ALB-01.pdf",
+   "kodi": 429,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.assemblyofkosovo.org/Uploads/Data/Documents/Lawno.08-L-150_mqb49bDcS2.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
+   "url": "https://www.energy-community.org/dam/jcr:fcde5039-9487-4cbe-8e7c-f7b22a94a0a5/ME_Kosova%20-%20Presentation%20for%2037th%20EECG%20-%20March%202025.pdf",
+   "kodi": 403,
+   "ku": [
+    "data/arkivi-shtese.json"
+   ]
+  },
+  {
    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "kodi": 403,
    "ku": [
     "data/dokumentet-burimore.json"
+   ]
+  },
+  {
+   "url": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH/UVK",
+   "kodi": 403,
+   "ku": [
+    "data/nderkombetare.json"
+   ]
+  },
+  {
+   "url": "https://www.imf.org/external/datamapper/api/v1/PCPIPCH/UVK",
+   "kodi": 403,
+   "ku": [
+    "data/nderkombetare.json"
+   ]
+  },
+  {
+   "url": "https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/UVK",
+   "kodi": 403,
+   "ku": [
+    "data/nderkombetare.json"
+   ]
+  },
+  {
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/UVK",
+   "kodi": 403,
+   "ku": [
+    "data/nderkombetare.json"
+   ]
+  },
+  {
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/UVK",
+   "kodi": 403,
+   "ku": [
+    "data/nderkombetare.json"
    ]
   },
   {

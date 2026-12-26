@@ -83,18 +83,6 @@
    "html /: pa lajme me datë [597742 bajt, 32 lidhje /news/, 16 data; -container\"> <a href=\"https://me.rks-gov.net/news/miratohet-ligji-per-eficience-te-energjise-me-pak-konsum-me-pak-shpenzime-dhe-me-shume-mundesi-per-investime/\"> <img decoding=\"async\" alt=\"\" class=\"attachment-full size-full wp-image-96829\" height=\"1254\" data-lazy-sizes=\"(max-width: 1254px) 100vw,]",
    "ballina: asnjë njoftim me datë"
   ],
-  "mpjd": [
-   "/feed/: 415",
-   "/rss.xml: 415",
-   "/?feed=rss2: 415",
-   "autodiscovery: 415",
-   "wp-json: 415",
-   "html /lajmet/: 415",
-   "html /lajmet-2/: 415",
-   "html /news/: 415",
-   "html /: 415",
-   "ballina: 415"
-  ],
   "mkrs": [
    "/feed/: 7",
    "/rss.xml: 7",
@@ -153,7 +141,7 @@
   "k-partesh": "2026-12-21",
   "k-peje": "2026-12-24",
   "k-podujeve": "2026-12-18",
-  "k-prishtine": "2026-12-22",
+  "k-prishtine": "2026-12-26",
   "k-prizren": "2026-12-24",
   "k-ranillug": "2026-12-23",
   "k-rahovec": "2026-12-21",

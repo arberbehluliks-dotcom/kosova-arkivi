@@ -1390,10 +1390,9 @@
   "me": "sitemap: 404",
   "mpjd": "sitemap: 415",
   "mkrs": "sitemap: bosh",
-  "k-ferizaj": "sitemap: 404",
-  "k-haniielezit": "sitemap: URLError",
-  "k-mitroviceeveriut": "sitemap: 404",
-  "k-rahovec": "sitemap: TimeoutError"
+  "k-ferizaj": "sitemap: URLError",
+  "k-kamenice": "sitemap: URLError",
+  "k-mitroviceeveriut": "sitemap: 404"
  },
  "kontrolluar": "2026-12-26"
 }
