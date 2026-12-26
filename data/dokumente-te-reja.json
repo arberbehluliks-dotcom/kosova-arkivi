@@ -373,7 +373,8 @@
    "faqja": "https://prizren.rks-gov.net/raportet-planet-e-ndermarrjeve-publike/",
    "data": "2026-12-07",
    "gjetur": "2026-12-21",
-   "lexuar": false
+   "lexuar": false,
+   "shenim": "I skanuar: teksti i arkivit është bosh; pret OCR."
   },
   {
    "id": "k-suhareke",
@@ -601,7 +602,8 @@
    "faqja": "https://mzhr.rks-gov.net/sr/izvestaj-o-sprovodenju-programa-za-regionalni-razvojza-2024-godinu/",
    "data": "2026-12-08",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026. Për t’u kontrolluar: 17 nga 27 projekte të përfunduara më 2024 (f. 9, 18); tregu i Podujevës €500.000 te f. 14, por €400.000 te f. 22. Raport i vitit 2024, pa lëvizje të re."
   },
   {
    "id": "k-prishtine",
@@ -644,7 +646,8 @@
    "faqja": "https://suhareke.rks-gov.net/raporti-perfundimtar-duhel/",
    "data": "2026-12-07",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026 (procesverbale, pa numra faqesh): plani i zonës ekonomike Duhël doli nga shqyrtimi publik dhe kalon për miratim në Kuvend; nuk ka objekt përkatës te planet. Përmend me emër pjesëmarrës: për shqyrtim nëse duhet hequr nga depoja."
   },
   {
    "id": "k-mitroviceejugut",
@@ -676,7 +679,8 @@
    "faqja": "https://mzhr.rks-gov.net/sr/sazeti-izvestaj-o-projektima-koje-je-mrr-realizovalo-u-saradnji-sa-opstinama-tokom-2021-godine/",
    "data": "2026-12-01",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026. Për t’u kontrolluar: 15 projekte në 15 komuna më 2021 (f. 4). Raport i vjetër, pa lëvizje të re."
   },
   {
    "id": "k-istog",
@@ -805,7 +809,8 @@
    "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2023/",
    "data": "2026-11-25",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026 (turqisht): shëndetësia dhe mirëqenia sociale 2023; pa objekt përkatës te planet."
   },
   {
    "id": "k-mamushe",
@@ -815,7 +820,8 @@
    "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2024/",
    "data": "2026-11-25",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar 26.12.2026 (turqisht): objekti i ri i QKMF-së u hap më 2024, sipas komunës; pa objekt përkatës te planet."
   },
   {
    "id": "k-mamushe",
