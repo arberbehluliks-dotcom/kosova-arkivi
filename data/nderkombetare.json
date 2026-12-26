@@ -10,7 +10,7 @@
     "2026": 3.5,
     "2027": 3.6
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "fmn-inflacioni": {
    "emri": "Kosovë: inflacioni mesatar, %",
@@ -22,7 +22,7 @@
     "2026": 6.8,
     "2027": 4.5
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "fmn-llogaria": {
    "emri": "Kosovë: llogaria korrente, % e PBB-së",
@@ -34,7 +34,7 @@
     "2026": -9.3,
     "2027": -8.9
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "fmn-borxhi": {
    "emri": "Kosovë: borxhi publik, % e PBB-së",
@@ -46,7 +46,7 @@
     "2026": 18.1,
     "2027": 18.8
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "fmn-bilanci": {
    "emri": "Kosovë: bilanci i buxhetit, % e PBB-së",
@@ -58,7 +58,7 @@
     "2026": -2.4,
     "2027": -2.0
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "es-inflacioni-xk": {
    "emri": "Kosovë: inflacioni vjetor (HICP), %",
@@ -72,7 +72,7 @@
     "2026-10": 7.1,
     "2026-11": 5.9
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "es-rryma-xk": {
    "emri": "Kosovë: çmimi i rrymës për familjet, €/kWh",
@@ -84,7 +84,7 @@
     "2025-S2": 0.0877,
     "2026-S1": 0.0869
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "es-inflacioni-ea": {
    "emri": "Eurozona: inflacioni vjetor (HICP), %",
@@ -98,7 +98,7 @@
     "2026-10": 4.0,
     "2026-11": 3.7
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "es-pbb-ea": {
    "emri": "Eurozona: rritja tremujore e PBB-së, %",
@@ -110,16 +110,16 @@
     "2026-Q2": 0.7,
     "2026-Q3": 0.4
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   },
   "bqe-norma": {
    "emri": "Eurozona: norma e depozitave e BQE-së, %",
    "institucioni": "Banka Qendrore Evropiane",
    "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=jsondata",
    "vlerat": {
-    "2026-12-25": 2.75
+    "2026-12-26": 2.75
    },
-   "marre": "2026-12-25"
+   "marre": "2026-12-26"
   }
  }
 }

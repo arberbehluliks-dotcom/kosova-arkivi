@@ -22,8 +22,11 @@ OK test_njoftimet_pa_perkthime
 OK test_draftet_e_ai_mbajne_vetem_te_verifikueshmen
 OK test_arkivi_nuk_ruan_te_njejtin_skedar_per_adresa_te_ndryshme
 OK test_plani_pa_dyfishe_dhe_me_ministrine_e_sakte
+OK test_plani_eshte_i_plote_pa_total_te_vjeteruar
+OK test_shumat_e_kartave_perputhen_me_planin
 OK test_afatet_e_planit_sipas_titujve_te_ministrise
 OK test_data_sipas_ores_se_kosoves
+OK test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit
 0 ndryshime, 0 vlera prove (rregull jo aktiv), 0 gabime
 fmn-rritja {'2024': 4.6, '2025': 3.6, '2026': 3.5, '2027': 3.6}
 fmn-inflacioni {'2024': 1.6, '2025': 3.9, '2026': 6.8, '2027': 4.5}
@@ -34,5 +37,5 @@ es-inflacioni-xk {'2026-06': 6.0, '2026-07': 6.5, '2026-08': 7.3, '2026-09': 7.8
 es-rryma-xk {'2024-S2': 0.0746, '2025-S1': 0.0766, '2025-S2': 0.0877, '2026-S1': 0.0869}
 es-inflacioni-ea {'2026-06': 2.8, '2026-07': 2.9, '2026-08': 3.2, '2026-09': 3.8, '2026-10': 4.0, '2026-11': 3.7}
 es-pbb-ea {'2025-Q4': 0.2, '2026-Q1': 0.0, '2026-Q2': 0.7, '2026-Q3': 0.4}
-bqe-norma {'2026-12-25': 2.75}
+bqe-norma {'2026-12-26': 2.75}
 U ndërtua /home/runner/work/kosova-arkivi/kosova-arkivi/site/index.html
