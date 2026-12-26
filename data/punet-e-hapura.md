@@ -129,5 +129,7 @@ mkrs-ks.org kthen HTTP 403 për robotin dhe për leximin në ueb. Kur Chrome të
 ## Dëgjimet publike të komunave (25.12.2026)
 - Skedari: `data/degjimet-publike-2025.json`. Numrin e saktë e kemi për 10 komuna (Prizreni «9+»); për 19 vetëm «4+» nga GAP.
 - Për t'u gjetur: procesverbalet e Ferizajt dhe Kaçanikut 2025 (raportet thonë 9, por me tekst të bartur nga cikli i kaluar), Gjilani, Lipjani, Vushtrria, Skenderaj, Kamenica, Klina, Malisheva, Prishtina, Suhareka, Viti, Juniku, Shtimja, Rahoveci 2025, Drenasi (KAB: 2, buxheti: pa numër).
+- **Me Chrome (gjetur më 26.12.2026, nuk hapen ndryshe):** Vushtrri ka rubrikën «Raportet për dëgjimet publike» me filtër për vitet 2023-2026 (vushtrri.rks-gov.net/degjimet-publike/; raporti për buxhetin 2027, 31.7.2026). Lipjani ka oraret 2021-2026 (lipjan.rks-gov.net/degjimet-buxhetore-2/), por orari tregon vetëm çfarë u planifikua, jo çfarë u mbajt: duhet edhe raporti. Procesverbalet mund të kenë emra banorësh: mos i arkivo pa i parë.
+- Klinë: 20 dëgjime buxhetore gjenden vetëm për vitin 2024 (raporti i kryetarit); për 2025 numri mungon ende.
 - Malishevë 2026: raporti thotë 14 dhe 15 dëgjime; mos publiko pa e sqaruar. Viti 2026: plotëso kur të dalin raportet vjetore (janar–mars 2027) dhe GAP 2026.
 - MAPL (raporti i funksionimit 2025, f. 30) thotë «asnjë» për Deçan, Mamushë, Pejë, Ranillug, Shtime, në kundërshtim me raportet e komunave: pyetje e mundshme për MAPL-në.
