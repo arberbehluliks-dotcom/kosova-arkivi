@@ -357,7 +357,9 @@ def test_dokumentet_me_emra_banoresh_nuk_ruhen():
         assert Ar.PRIVAT_RE.search(t), t
     for t in ("Raporti-financiar-janar-dhjetor-2025.pdf", "Raporti-i-degjimeve-buxhetore-2026.pdf", "Plani-i-punes-2027.pdf"): assert not Ar.PRIVAT_RE.search(t), t
     r = _rrenja(); pj, _ = Ar.lista_private(os.path.join(r, "data")); D = json.load(open(os.path.join(r, "arkivi/dokumentet/indeksi.json"), encoding="utf-8"))["dokumentet"]
-    assert len(pj) >= 7
+    assert len(pj) >= 9
+    for x in ("Z. X, i lindur më 24 janar", "data e vdekjes 8 korrik", "ndaj të njëjtit është ngritur aktakuzë"): assert Ar.PRIVAT_TEKST.search(x), x
+    for x in ("aktakuza është ngritur nga prokurori", "fëmijë të lindur në vitin 2025"): assert not Ar.PRIVAT_TEKST.search(x), x
     for u in pj: assert D[u]["statusi"] == "privat" and not D[u].get("skedari"), u
     with tempfile.TemporaryDirectory() as d:
         open(os.path.join(d, "a.pdf"), "w").write("x"); K = {"u": {"statusi": "ruajtur", "skedari": "a.pdf"}}

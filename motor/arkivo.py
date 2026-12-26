@@ -61,6 +61,9 @@ def gjej_urlt(data_dir):
 # nuk hyjnë në depon publike pa u parë. Pas shikimit adresa shkon te «lejuar» ose te «perjashtuar» në data/arkivi-perjashtuar.json.
 PRIVAT_RE = re.compile(r"raport\w*[-\s].*takimi?t?[-\s].*publik|proces-?verbal|list\w*[-\s]e[-\s]pjes[eë]marr|nënshkrimet|vler[eë]simi?t?[-\s]t?[eë]?[-\s]?d[eë]me|p[eë]rfituesve[-\s]t[eë][-\s](ndihm|banes)", re.I)
 
+# Edhe përmbajtja: data e lindjes, numri personal ose aktakuza ndaj një personi të emëruar (vendimet 265/2025 dhe 2/2026).
+PRIVAT_TEKST = re.compile(r"\b[ie] lindur m[eéë] ?\d|data e vdekjes:? ?\d|numri? personal:? ?\d{6}|ndaj (tij|saj|t[eéë] nj[eéë]jtit)[^.]{0,40}ngritur aktakuz", re.I)
+
 
 def lista_private(data_dir):
     f = os.path.join(data_dir, "arkivi-perjashtuar.json")
@@ -263,6 +266,11 @@ def main():
         shkarkuar += len(trup)
         tx = tekst_pdf(shteg) if lloji == "pdf" else tekst_ooxml(shteg, lloji)
         txs = ""
+        if u not in lejuar and PRIVAT_TEKST.search(re.sub(r"\s+", " ", tx)):
+            os.remove(shteg)
+            D[u] = {"statusi": "pret shikim", "arsyeja": "përmbajtja ka të dhëna personale", "grupi": x["grupi"], "titulli": x["titulli"]}
+            gjithsej -= len(trup)
+            continue
         if tx.strip():
             txs = rel.rsplit(".", 1)[0] + ".txt"
             open(os.path.join(a.arkivi, txs), "w", encoding="utf8").write(tx)

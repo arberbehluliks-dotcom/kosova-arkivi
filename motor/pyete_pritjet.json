@@ -1559,5 +1559,26 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Çfarë vendosi Qeveria në mbledhjen e fundit?",
+  "ka": [
+   "Mbledhja ",
+   "Qeveria, vendimet e mbledhjes"
+  ],
+  "nuk": [
+   "undefined",
+   "PKZH MFPT"
+  ]
+ },
+ {
+  "q": "Çfarë vendosi Qeveria në mbledhjen 5?",
+  "ka": [
+   "06.10.2026",
+   "rrymën"
+  ],
+  "nuk": [
+   "undefined"
+  ]
  }
 ]

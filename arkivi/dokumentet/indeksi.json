@@ -16284,18 +16284,10 @@
    "versione": []
   },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2026/09/Vendimet-e-mbledhjes-se-2-te-te-Qeverise-1-compressed.pdf": {
-   "statusi": "ruajtur",
-   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-2-te-te-Qeverise-1-compressed-9766701c.pdf",
-   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-2-te-te-Qeverise-1-compressed-9766701c.txt",
-   "bajte": 7136499,
-   "sha256": "9191f9c5b7519992b14165d767c42a8cbf7f07705b6fa30ec6650c0cdc1cc999",
-   "arkivuar": "2026-12-26",
-   "kontrolluar": "2026-12-26",
+   "statusi": "privat",
+   "arsyeja": "Vendim pezullimi me emër dhe aktakuzë",
    "grupi": "Vendimet e Qeverisë",
-   "titulli": "Qeveria, vendimet e mbledhjes 2 (26.9.2026)",
-   "lloji": "pdf",
-   "tekst_i_lexueshem": true,
-   "versione": []
+   "titulli": "Qeveria, vendimet e mbledhjes 2 (26.9.2026)"
   },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2026/10/Vendimet-e-mbledhjes-se-5-te-te-Qeverise.pdf": {
    "statusi": "ruajtur",
@@ -16620,18 +16612,10 @@
    "versione": []
   },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2025/08/Vendimet-e-mbledhjes-se-265-te-Qeverise-1.pdf": {
-   "statusi": "ruajtur",
-   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-265-te-Qeverise-1-ee4fc660.pdf",
-   "teksti": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-265-te-Qeverise-1-ee4fc660.txt",
-   "bajte": 5061105,
-   "sha256": "421709c15666d01a00bcc0c6158af78f3aa0859502a1e5478c175685c5f4d25b",
-   "arkivuar": "2026-12-26",
-   "kontrolluar": "2026-12-26",
+   "statusi": "privat",
+   "arsyeja": "Emra me aktakuzë, datëlindje dhe të dhëna të një të vdekuri",
    "grupi": "Vendimet e Qeverisë",
-   "titulli": "Qeveria, vendimet e mbledhjes 265 (1.8.2025)",
-   "lloji": "pdf",
-   "tekst_i_lexueshem": true,
-   "versione": []
+   "titulli": "Qeveria, vendimet e mbledhjes 265 (1.8.2025)"
   },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2025/07/Vendimet-e-mbledhjes-se-264-te-Qeverise.pdf": {
    "statusi": "ruajtur",
@@ -17560,12 +17544,12 @@
  },
  "azhurnuar": "2026-12-26",
  "permbledhje": {
-  "ruajtur": 1204,
+  "ruajtur": 1202,
   "dështuar": 68,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
-  "privat": 7,
+  "privat": 9,
   "pret shikim": 0,
   "bajte": 2742007764,
   "kufiri": 3000000000,

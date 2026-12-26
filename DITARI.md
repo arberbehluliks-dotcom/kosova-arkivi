@@ -691,3 +691,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike në këtë bllok.
 - **Pa ndryshuar:** asnjë vlerësim i aktiviteteve të planit të Qeverisë. Gazeta e konfirmon botimin e ligjeve për MD 2.4.1 dhe ZKM 4.2.1; pret pronarin.
 - **Radha:** leximi i vendimeve dhe i raporteve të ministrive sapo t'i ruajë roboti; 26 dokumentet e palexuara; mesazhet e pronarit.
+
+## 26.12.2026 (87) — Vendimet e Qeverisë 2–10 dhe mbrojtja e të dhënave personale
+- **Faqja thoshte gabim** se vendimet e mbledhjeve 2, 3, 5, 7, 8, 9 dhe 10 nuk gjenden. Dokumentet u gjetën me Chrome, u lexuan dhe hynë në faqe; mungon vetëm mbledhja 1. Mbledhja 11: gjashtë marrëveshje për ratifikim, jo pesë.
+- **Rishikimi i pavarur (mbledhjet 3–10):** datat, shumat dhe numri i projektligjeve pa gabim; dy formulime të pasakta u ndreqën (rezervuari i Prizrenit, Korporata e Ruajtjes së Energjisë) dhe u shtuan nëntë vendime që mungonin.
+- **«Pyete Kosovën»:** «Çfarë vendosi Qeveria në mbledhjen e fundit?» dhe sipas numrit të mbledhjes.
+- **Të dhëna personale:** dy dokumente vendimesh (2/2026 dhe 265/2025) kishin emra me aktakuzë, datëlindje dhe të dhëna të një të vdekuri. U hoqën nga depoja (gjithsej 9). Roboti tani e lexon edhe përmbajtjen para se ta ruajë. Edhe këto dy mbeten në historikun e git-it: hyjnë te «Pastro historikun».
+- **FMN/Eurostat/BQE:** pa shifra makroekonomike.
+- **Pa ndryshuar:** asnjë vlerësim i aktiviteteve të planit.
+- **Radha:** raportet 2023–2025 të Ministrisë së Ekonomisë, MSH-së, MAPL-së dhe performanca e MPB-së; vendimet 2024–2025 kundrejt punëve «për t'u konfirmuar».
