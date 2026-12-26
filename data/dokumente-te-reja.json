@@ -1388,11 +1388,12 @@
   "mmphi": "sitemap: 404",
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
+  "mpjd": "sitemap: 415",
   "mkrs": "sitemap: bosh",
-  "k-dragash": "sitemap: URLError",
   "k-ferizaj": "sitemap: 404",
-  "k-kline": "sitemap: URLError",
-  "k-mitroviceeveriut": "sitemap: 404"
+  "k-haniielezit": "sitemap: URLError",
+  "k-mitroviceeveriut": "sitemap: 404",
+  "k-rahovec": "sitemap: TimeoutError"
  },
  "kontrolluar": "2026-12-26"
 }
