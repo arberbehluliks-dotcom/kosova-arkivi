@@ -1,5 +1,5 @@
 {
- "data": "2026-12-26",
+ "data": "2026-12-27",
  "ok": [
   "qeveria",
   "mapl",
@@ -15,6 +15,7 @@
   "mzhr",
   "mkk",
   "me",
+  "mpjd",
   "k-decan",
   "k-dragash",
   "k-drenas",
@@ -55,22 +56,9 @@
   "k-zvecan"
  ],
  "pa_feed": [
-  "mpjd",
   "mkrs"
  ],
  "pse": {
-  "mpjd": [
-   "/feed/: 415",
-   "/rss.xml: 415",
-   "/?feed=rss2: 415",
-   "autodiscovery: 415",
-   "wp-json: 415",
-   "html /lajmet/: 415",
-   "html /lajmet-2/: 415",
-   "html /news/: 415",
-   "html /: 415",
-   "ballina: 415"
-  ],
   "mkrs": [
    "/feed/: 7",
    "/rss.xml: 7",
@@ -85,7 +73,6 @@
   ]
  },
  "deshtime": {
-  "mpjd": "2026-12-26",
   "mkrs": "2026-12-22"
  },
  "i_fundit": {
@@ -94,7 +81,7 @@
   "mbpzhr": "2026-11-03",
   "mashti": "2026-12-24",
   "md": "2026-03-13",
-  "mint": "2026-12-26",
+  "mint": "2026-12-28",
   "msh": "2026-10-08",
   "mfpt": "2026-12-09",
   "mpb": "2026-12-18",
@@ -103,6 +90,7 @@
   "mzhr": "2026-12-24",
   "mkk": "2026-12-04",
   "me": "2026-12-24",
+  "mpjd": "2026-12-17",
   "k-decan": "2026-12-24",
   "k-dragash": "2026-12-23",
   "k-drenas": "2026-12-24",
@@ -113,7 +101,7 @@
   "k-gracanice": "2026-12-24",
   "k-haniielezit": "2026-12-18",
   "k-istog": "2026-12-22",
-  "k-junik": "2026-12-25",
+  "k-junik": "2026-12-24",
   "k-kacanik": "2026-12-24",
   "k-kamenice": "2026-12-21",
   "k-kline": "2026-12-22",
@@ -129,7 +117,7 @@
   "k-partesh": "2026-12-21",
   "k-peje": "2026-12-24",
   "k-podujeve": "2026-12-18",
-  "k-prishtine": "2024-01-11",
+  "k-prishtine": "2026-12-26",
   "k-prizren": "2026-12-24",
   "k-ranillug": "2026-12-23",
   "k-rahovec": "2026-12-21",

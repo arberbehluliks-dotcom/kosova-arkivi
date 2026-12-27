@@ -26,10 +26,14 @@ OK test_plani_eshte_i_plote_pa_total_te_vjeteruar
 OK test_njoftimet_lexohen_nga_ballina_kur_feed_i_mbyllet
 OK test_vendimet_ne_faqe_jane_te_njejta_me_te_dhenat
 OK test_buxheti_i_ministrive_mbyllet
+OK test_dokumentet_me_emra_banoresh_nuk_ruhen
+OK test_investimet_e_komunave_dhe_vendimet_gjyqesore
 OK test_shumat_e_kartave_perputhen_me_planin
 OK test_afatet_e_planit_sipas_titujve_te_ministrise
 OK test_data_sipas_ores_se_kosoves
 OK test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit
-burime me feed: 52 | pa feed: 2 | aktivitete: 864
+OK test_ligjet_2026
+OK test_asnje_prove_pas_nisjes
+burime me feed: 53 | pa feed: 1 | aktivitete: 827
 dokumente të reja: 0 | presin për nesër: 0 | që nga 2026-12-24 | pa sitemap: 13 nga 54
 lidhjet: kontrollohen të hënën

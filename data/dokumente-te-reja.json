@@ -1408,6 +1408,7 @@
  ],
  "pa_sitemap": {
   "mbpzhr": "sitemap: 404",
+  "mint": "sitemap: TimeoutError",
   "msh": "sitemap: 404",
   "mfpt": "sitemap: bosh",
   "mpb": "sitemap: 404",
@@ -1415,11 +1416,10 @@
   "mmphi": "sitemap: 404",
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
-  "mpjd": "sitemap: 415",
   "mkrs": "sitemap: bosh",
   "k-ferizaj": "sitemap: 404",
-  "k-kamenice": "sitemap: URLError",
+  "k-kacanik": "sitemap: URLError",
   "k-mitroviceeveriut": "sitemap: 404"
  },
- "kontrolluar": "2026-12-26"
+ "kontrolluar": "2026-12-27"
 }
