@@ -34,6 +34,7 @@ OK test_data_sipas_ores_se_kosoves
 OK test_projektligjet_jane_te_plota_dhe_nga_botimi_i_fundit
 OK test_ligjet_2026
 OK test_asnje_prove_pas_nisjes
-burime me feed: 53 | pa feed: 1 | aktivitete: 827
-dokumente të reja: 0 | presin për nesër: 0 | që nga 2026-12-24 | pa sitemap: 13 nga 54
-lidhjet: kontrollohen të hënën
+burime me feed: 53 | pa feed: 1 | aktivitete: 805
+dokumente të reja: 11 | presin për nesër: 0 | që nga 2026-12-25 | pa sitemap: 15 nga 54
+lidhje unike: 2117
+kontrolluar 2117 | të prishura 50 | të bllokuara 93

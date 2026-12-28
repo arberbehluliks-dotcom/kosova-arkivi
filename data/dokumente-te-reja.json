@@ -1404,11 +1404,120 @@
    "gjetur": "2026-12-25",
    "lexuar": true,
    "shenim": "Lexuar 26.12.2026; rreshtat te komunat-plani-veprimit (plani i ekzekutivit i përfshin planet e drejtorive)"
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raporti vjetor i punës së Kryetarit Janar – Dhjetor 2026",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-vjetor-i-punes-se-Kryetarit-dhjetor-2026_compressed.pdf",
+   "faqja": "https://rahovec.rks-gov.net/raporti-vjetor-i-punes-se-kryetarit-dhjetor-2026-3/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Plani i Punës i Kryetarit të Komunës, Drejtorive dhe Zyrave për vitin 2027",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-se-Zyres-per-Komunikim-me-Publikun-per-vitin-2026-pdf.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/plani-i-punes-i-kryetarit-te-komunes-drejtorive-dhe-zyrave-per-vitin-2027/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Raport për zbatimin e Planit të Integritetit i Komunës së Drenasit për vitin 2026",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Raporti-per-zbatimin-e-Planit-te-Integritetit.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/raport-per-zbatimin-e-planit-te-integritetit-i-komunes-se-drenasit-per-vitin-2026/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raporti mbi realizimin e planit për vitin 2026, si dhe informatë mbi planin vjetor të prokurimit publik 2027",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-mbi-realizimin-e-planit-per-vitin-2026-si-dhe-informate-mbi-planin-vjetor-te-prokurimit-publik-2027.pdf",
+   "faqja": "https://rahovec.rks-gov.net/raporti-mbi-realizimin-e-planit-per-vitin-2026-si-dhe-informate-mbi-planin-vjetor-te-prokurimit-publik-2027/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raporti për zbatimin e planit të integritetit për vitin 2026",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-per-zbatimin-e-planit-te-integritetit-per-vitin-2026.pdf",
+   "faqja": "https://rahovec.rks-gov.net/raporti-per-zbatimin-e-planit-te-integritetit-per-vitin-2026/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Raporti i Vlerësimit të menaxhimit të rreziqeve të Komunës së Drenasit për vitin 2026",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/raporti-i-vlersimit-te-menaxhimit-te-rreziqeve-te-Komunes-se-Drenasit-per-vitin-2026.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/raporti-i-vleresimit-te-menaxhimit-te-rreziqeve-te-komunes-se-drenasit-per-vitin-2026/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-mamushe",
+   "institucioni": "Komuna e Mamushë",
+   "titulli": "Raportet per Sinjalizim",
+   "url": "https://mamushe.rks-gov.net/wp-content/uploads/2026/01/Raporti-vjetror-per-Sinjalizim-2025.pdf",
+   "faqja": "https://mamushe.rks-gov.net/raportet-sinjalizim/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raporti i Komitetit per Komunitete-2026",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/Raporti-i-Komitetit-per-Komunitete-2026_compressed.pdf",
+   "faqja": "https://rahovec.rks-gov.net/raporti-i-komitetit-per-komunitete-2026/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-skenderaj",
+   "institucioni": "Komuna e Skënderaj",
+   "titulli": "Raport Pune i Këshillit Komunal për Siguri në Bashkësi për vitin 2026",
+   "url": "https://skenderaj.rks-gov.net/wp-content/uploads/2026/12/2379_261228135618_001.pdf",
+   "faqja": "https://skenderaj.rks-gov.net/raport-pune-i-keshillit-komunal-per-siguri-ne-bashkesi-per-vitin-2026/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Plani i Punës për vitin 2027 i Këshillit Komunal për Siguri në Bashkësi",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-KKSB-se-per-vitin-2027-1.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/plani-i-punes-per-vitin-2027-i-keshillit-komunal-per-siguri-ne-bashkesi/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "Projektligj për Programet e Mbrojtjes Sociale dhe Përfitimeve Sociale",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Projektligj-per-Programet-e-Mbrojtjes-Sociale-dhe-Perfitimeve-Sociale.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-28",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
   "mbpzhr": "sitemap: 404",
-  "mint": "sitemap: TimeoutError",
   "msh": "sitemap: 404",
   "mfpt": "sitemap: bosh",
   "mpb": "sitemap: 404",
@@ -1417,9 +1526,12 @@
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
   "mkrs": "sitemap: bosh",
+  "k-dragash": "sitemap: URLError",
   "k-ferizaj": "sitemap: 404",
-  "k-kacanik": "sitemap: URLError",
+  "k-haniielezit": "sitemap: URLError",
+  "k-kllokot": "sitemap: URLError",
+  "k-malisheve": "sitemap: URLError",
   "k-mitroviceeveriut": "sitemap: 404"
  },
- "kontrolluar": "2026-12-27"
+ "kontrolluar": "2026-12-28"
 }
