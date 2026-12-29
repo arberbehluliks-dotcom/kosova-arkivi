@@ -1514,24 +1514,94 @@
    "data": "2026-12-28",
    "gjetur": "2026-12-28",
    "lexuar": false
+  },
+  {
+   "id": "mashti",
+   "institucioni": "MASHTI",
+   "titulli": "RAPORTI NARRATIV 2025",
+   "url": "https://mash.rks-gov.net/wp-content/uploads/2026/12/Raporti-narrativ-per-zbatimin-e-Planit-Institucional-2025.pdf",
+   "faqja": "https://mash.rks-gov.net/alldocuments/raporti-narrativ-2025/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-29",
+   "lexuar": false
+  },
+  {
+   "id": "k-mamushe",
+   "institucioni": "Komuna e Mamushë",
+   "titulli": "Raporti 6 mujor për Sinjalizim per vitin 2026",
+   "url": "https://mamushe.rks-gov.net/wp-content/uploads/2026/12/Raporti-6-mujor-per-Sinjalizim-per-vitin-2026.pdf",
+   "faqja": "https://mamushe.rks-gov.net/raporti-6-mujor-per-sinjalizim-per-vitin-2026/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-29",
+   "lexuar": false
+  },
+  {
+   "id": "k-mitroviceejugut",
+   "institucioni": "Komuna e Mitrovicë e Jugut",
+   "titulli": "Raport i Punes Janar – Dhjetor 2026 – Drejtoria per Ekonomi, Zhvillim, Turizem dhe Integrime Evropiane",
+   "url": "https://mitroviceejugut.rks-gov.net/wp-content/uploads/2026/12/Raport-Janar-Dhjetor-2026-Drejtoria-per-Ekonomi-Zhvillim-Turizem-dhe-Integrime-Evropiane.pdf",
+   "faqja": "https://mitroviceejugut.rks-gov.net/raport-i-punes-janar-dhjetor-2026-drejtoria-per-ekonomi-zhvillim-turizem-dhe-integrime-evropiane/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-29",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Raporti vjetor 2026",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/20261229105206350.pdf",
+   "faqja": "https://rahovec.rks-gov.net/raporti-vjetor-2026/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-29",
+   "lexuar": false
+  },
+  {
+   "id": "k-podujeve",
+   "institucioni": "Komuna e Podujevë",
+   "titulli": "Plani i Punës së Komitetit për Komunitete për vitin 2027",
+   "url": "https://podujeve.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-se-Komitetit-per-Komunitete-per-vitin-2027-2.pdf",
+   "faqja": "https://podujeve.rks-gov.net/plani-i-punes-se-komitetit-per-komunitete-per-vitin-2027/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-29",
+   "lexuar": false
+  },
+  {
+   "id": "k-rahovec",
+   "institucioni": "Komuna e Rahovec",
+   "titulli": "Plani i punës 2027",
+   "url": "https://rahovec.rks-gov.net/wp-content/uploads/2026/12/20261229105136010.pdf",
+   "faqja": "https://rahovec.rks-gov.net/plani-i-punes-2027/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-29",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Plani i Punës së Zyrës për Komunikim me Publikun për vitin 2027",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Punes-i-Zyres-per-Komunikim-me-Publikun-per-vitin-2027.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/plani-i-punes-se-zyres-per-komunikim-me-publikun-per-vitin-2027/",
+   "data": "2026-12-28",
+   "gjetur": "2026-12-29",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
+  "mapl": "sitemap: URLError",
   "mbpzhr": "sitemap: 404",
+  "mint": "sitemap: URLError",
   "msh": "sitemap: 404",
-  "mfpt": "sitemap: bosh",
+  "mfpt": "sitemap: URLError",
   "mpb": "sitemap: 404",
   "mm": "sitemap: 404",
   "mmphi": "sitemap: 404",
   "mkk": "sitemap: 404",
   "me": "sitemap: 404",
   "mkrs": "sitemap: bosh",
-  "k-dragash": "sitemap: URLError",
   "k-ferizaj": "sitemap: 404",
   "k-haniielezit": "sitemap: URLError",
-  "k-kllokot": "sitemap: URLError",
-  "k-malisheve": "sitemap: URLError",
+  "k-kacanik": "sitemap: URLError",
   "k-mitroviceeveriut": "sitemap: 404"
  },
- "kontrolluar": "2026-12-28"
+ "kontrolluar": "2026-12-29"
 }
