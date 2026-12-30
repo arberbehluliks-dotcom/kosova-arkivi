@@ -1584,14 +1584,62 @@
    "data": "2026-12-28",
    "gjetur": "2026-12-29",
    "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Plani Vjetor i mbështetjes financiare për OJQ-të Komunës së Drenasit për vitin 2027",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-Vjetor-i-mbeshtetjes-financiare-per-OJQ-te-viti-2027-Komuna-Drenas.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/plani-vjetor-i-mbeshtetjes-financiare-per-ojq-te-komunes-se-drenasit-per-vitin-2027/",
+   "data": "2026-12-30",
+   "gjetur": "2026-12-30",
+   "lexuar": false
+  },
+  {
+   "id": "k-kamenice",
+   "institucioni": "Komuna e Kamenicë",
+   "titulli": "Raporti për Takimin Publik lidhur megjashtë mujorin e dytë të punës së Ekzekutivitpër vitin 2026",
+   "url": "https://kamenice.rks-gov.net/wp-content/uploads/2026/12/37998.pdf",
+   "faqja": "https://kamenice.rks-gov.net/raporti-per-takimin-publik-lidhur-megjashte-mujorin-e-dyte-te-punes-se-ekzekutivitper-vitin-2026/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-30",
+   "lexuar": false
+  },
+  {
+   "id": "k-drenas",
+   "institucioni": "Komuna e Drenas",
+   "titulli": "Plani i punës së Kuvendit të Komunës për vitin 2027",
+   "url": "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-te-KK-per-vitin-2027.pdf",
+   "faqja": "https://gllogoc.rks-gov.net/plani-i-punes-se-kuvendit-te-komunes-per-vitin-2027/",
+   "data": "2026-12-30",
+   "gjetur": "2026-12-30",
+   "lexuar": false
+  },
+  {
+   "id": "k-peje",
+   "institucioni": "Komuna e Pejë",
+   "titulli": "Plani i Punës së Kuvendit të Komunës së Pejës për vitin 2027",
+   "url": "https://peja.rks-gov.net/wp-content/uploads/2026/12/103.1.-Plani-i-Punes-se-Kuvendit-Komunal-Peje-per-vitin-2027.xlsx",
+   "faqja": "https://peja.rks-gov.net/plani-i-punes-se-kuvendit-te-komunes-se-pejes-per-vitin-2027/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-30",
+   "lexuar": false
+  },
+  {
+   "id": "k-peje",
+   "institucioni": "Komuna e Pejë",
+   "titulli": "Plani i Punës së KKSB-së për vitin 2027",
+   "url": "https://peja.rks-gov.net/wp-content/uploads/2026/12/108.1.-Plani-i-Punes-se-KKSB-se-per-vitin-2027.docx",
+   "faqja": "https://peja.rks-gov.net/plani-i-punes-se-kksb-se-per-vitin-2027/",
+   "data": "2026-12-29",
+   "gjetur": "2026-12-30",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
-  "mapl": "sitemap: URLError",
   "mbpzhr": "sitemap: 404",
-  "mint": "sitemap: URLError",
   "msh": "sitemap: 404",
-  "mfpt": "sitemap: URLError",
+  "mfpt": "sitemap: bosh",
   "mpb": "sitemap: 404",
   "mm": "sitemap: 404",
   "mmphi": "sitemap: 404",
@@ -1599,9 +1647,10 @@
   "me": "sitemap: 404",
   "mkrs": "sitemap: bosh",
   "k-ferizaj": "sitemap: 404",
-  "k-haniielezit": "sitemap: URLError",
-  "k-kacanik": "sitemap: URLError",
-  "k-mitroviceeveriut": "sitemap: 404"
+  "k-gjakove": "sitemap: URLError",
+  "k-mitroviceeveriut": "sitemap: 404",
+  "k-prizren": "sitemap: TimeoutError",
+  "k-vushtrri": "sitemap: URLError"
  },
- "kontrolluar": "2026-12-29"
+ "kontrolluar": "2026-12-30"
 }
