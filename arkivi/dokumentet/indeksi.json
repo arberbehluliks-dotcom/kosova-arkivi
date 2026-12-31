@@ -13175,7 +13175,7 @@
   },
   "https://akppm.rks-gov.net/CMS/Medias/Njoftim%20per%20aplikim%20te%20variacioneve%2024.11.2025.docx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='akppm.rks-gov.net', port=443): Max retries exceeded with url: /CMS/Medias/Njoftim%20per%20apli | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectionError: HTTPSConnectionPool(host='akppm.rks-gov.net', port=443): Max retries exceeded with url: /CMS/Medias/Njoftim%20per%20apli | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Shëndetësia",
    "titulli": "AKPPM, Njoftim për variacionet në sistemin Barnatari (nëntor 2025)"
@@ -14058,14 +14058,14 @@
   },
   "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2026/06/Kodi-i-Etikes-dhe-Qeverisjes-Korporative-per-Ndermarrjet-Publike-2.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Ministria e Ekonomisë",
    "titulli": "ME, Kodi i etikës dhe qeverisjes korporative për ndërmarrjet publike"
   },
   "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2026/06/REGISTER-OF-CENTRAL-PUBLIC-ENTERPRISES-2026.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Ministria e Ekonomisë",
    "titulli": "ME, regjistri i ndërmarrjeve publike qendrore 2026"
@@ -14211,7 +14211,7 @@
   },
   "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2023/04/Raporti-Vjetor-2021-per-Ndermarrjet-Publike.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Ministria e Ekonomisë",
    "titulli": "ME, raporti i performancës së ndërmarrjeve publike qendrore 2021"
@@ -14414,7 +14414,7 @@
   },
   "https://anjf.rks-gov.net/desk/inc/media/C1CF4A2D-2D60-4F59-BCE4-1D70C1C22858.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='anjf.rks-gov.net', port=443): Max retries exceeded with url: /desk/inc/media/C1CF4A2D-2D60-4F5 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='anjf.rks-gov.net', port=443): Max retries exceeded with url: /desk/inc/media/C1CF4A2D-2D60-4F5 | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Ministria e Drejtësisë",
    "titulli": "Agjencia për Ndihmë Juridike Falas, Raporti vjetor 2025"
@@ -17735,14 +17735,14 @@
   },
   "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-Vjetor-i-mbeshtetjes-financiare-per-OJQ-te-viti-2027-Komuna-Drenas.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Drenas: Plani Vjetor i mbështetjes financiare për OJQ-të Komunës së Drenasit për vitin 2027"
   },
   "https://kamenice.rks-gov.net/wp-content/uploads/2026/12/37998.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='kamenice.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/3 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='kamenice.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/3 | Internet Archive: <urlopen error timed out>",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Kamenicë: Raporti për Takimin Publik lidhur megjashtë mujorin e dytë të punës së Ekzekutivitpër vitin 2026"
@@ -17784,21 +17784,21 @@
   },
   "https://askapi.rks-gov.net/Custom/306b51e2-7cb4-4bbd-b51c-1646490cfafa.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/306b51e2-7cb4-4bbd-b51c | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/306b51e2-7cb4-4bbd-b51c | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM2 2026 (23.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/2886e942-34a6-4aa4-b38c-065cb962934f.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2886e942-34a6-4aa4-b38c | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2886e942-34a6-4aa4-b38c | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM1 2026 (26.10.2026)"
   },
   "https://askapi.rks-gov.net/Custom/c986eade-e7e5-413c-8948-f6e065652d9c.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/c986eade-e7e5-413c-8948 | Internet Archive: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/c986eade-e7e5-413c-8948 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, 2025 (2.10.2026)"
@@ -17886,12 +17886,26 @@
    "lloji": "pdf",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://askapi.rks-gov.net/Custom/d2a3424d-de3c-40bd-9809-79199df973e7.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/d2a3424d-de3c-40bd-9809 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Të dhënat e tregut të punës sipas komunave, ReKos 2024, raporti i plotë, 331 faqe (19.3.2026)"
+  },
+  "https://askapi.rks-gov.net/Custom/e07c811d-803f-404b-bce8-424fdb1de866.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/e07c811d-803f-404b-bce8 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Njoftim: korrigjimi i profileve të komunave, ReKos 2024 (21.12.2026)"
   }
  },
  "azhurnuar": "2026-12-31",
  "permbledhje": {
   "ruajtur": 1228,
-  "dështuar": 62,
+  "dështuar": 64,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
@@ -17899,6 +17913,6 @@
   "pret shikim": 0,
   "bajte": 2810458489,
   "kufiri": 3000000000,
-  "total_urla": 1273
+  "total_urla": 1275
  }
 }
