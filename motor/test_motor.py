@@ -395,6 +395,17 @@ def test_punesimi_sipas_komunave_mbyllet():
     assert set(d["veri"]) <= set(K)
 
 
+def test_jetesa_sipas_komunave_mbyllet():
+    """31.12.2026: uji, kanalizimi, ngrohja dhe burimi i jetesës (regjistrimi 2024): çdo rresht dhe çdo kolonë mbyllet me totalin e Kosovës."""
+    lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    d = lexo("komunat-jetesa-2024.json"); K, z = d["komunat"], d["kosova"]
+    assert set(K) == set(lexo("komunat-buxheti-2026.json")["komunat"])
+    for n, k in list(K.items()) + [("Kosova", z)]:
+        assert sum(k["u"]) == sum(k["k"]), n
+        assert k["n"][0] == sum(k["n"][1:]) <= sum(k["u"]), n
+    for f in "uknj": assert [sum(k[f][i] for k in K.values()) for i in range(len(z[f]))] == z[f], f
+
+
 def test_shumat_e_kartave_perputhen_me_planin():
     """26.12.2026: 14 karta thoshin «€0» kur plani parasheh €1,500–€4,500, 23 thoshin «€0» aty ku plani e ka qelizën bosh, dhe shumat e vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»)."""
     lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))

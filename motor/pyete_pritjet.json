@@ -1638,6 +1638,11 @@
    "45 nga 100",
    "undefined",
    "39,072"
+  ],
+  "te_gjitha": [
+   "39 nga 100",
+   "39.072",
+   "regjistrimi 2024"
   ]
  },
  {
@@ -1649,6 +1654,10 @@
   "nuk": [
    "10,9%",
    "undefined"
+  ],
+  "te_gjitha": [
+   "32,3%",
+   "Dragash"
   ]
  },
  {
@@ -1660,6 +1669,10 @@
   "nuk": [
    "Zveçan (",
    "undefined"
+  ],
+  "te_gjitha": [
+   "Partesh (62,1%)",
+   "Shtërpcë"
   ]
  },
  {
@@ -1669,6 +1682,9 @@
   ],
   "nuk": [
    "undefined"
+  ],
+  "te_gjitha": [
+   "7 nga 100"
   ]
  },
  {
@@ -1678,6 +1694,9 @@
   ],
   "nuk": [
    "undefined"
+  ],
+  "te_gjitha": [
+   "Prishtinë (59,2%)"
   ]
  },
  {
@@ -1687,6 +1706,9 @@
   ],
   "nuk": [
    "undefined"
+  ],
+  "te_gjitha": [
+   "nuk u regjistruan"
   ]
  },
  {
@@ -1697,6 +1719,9 @@
   "nuk": [
    "10,6%",
    "undefined"
+  ],
+  "te_gjitha": [
+   "72 nga 100"
   ]
  },
  {
@@ -1707,6 +1732,9 @@
   "nuk": [
    "62,1%",
    "undefined"
+  ],
+  "te_gjitha": [
+   "Junik (72,2%)"
   ]
  },
  {
@@ -1717,6 +1745,9 @@
   "nuk": [
    "21 nga 100",
    "undefined"
+  ],
+  "te_gjitha": [
+   "34 nga 100"
   ]
  },
  {
@@ -1727,6 +1758,9 @@
   "nuk": [
    "62,1%",
    "undefined"
+  ],
+  "te_gjitha": [
+   "57,7%"
   ]
  },
  {
@@ -1738,6 +1772,10 @@
   "nuk": [
    "45 nga 100",
    "undefined"
+  ],
+  "te_gjitha": [
+   "Drenas",
+   "39 nga 100"
   ]
  },
  {
@@ -1756,6 +1794,9 @@
   ],
   "nuk": [
    "undefined"
+  ],
+  "te_gjitha": [
+   "Për vitin 2019 nuk kemi shifra"
   ]
  },
  {
@@ -1766,6 +1807,9 @@
   "nuk": [
    "51 nga 100",
    "undefined"
+  ],
+  "te_gjitha": [
+   "59 nga 100"
   ]
  },
  {
@@ -1775,6 +1819,9 @@
   ],
   "nuk": [
    "undefined"
+  ],
+  "te_gjitha": [
+   "Më pak: Mamushë (1,9%)"
   ]
  },
  {
@@ -1791,6 +1838,449 @@
   "nuk": [
    "Gjakovë: papunësia",
    "undefined"
+  ]
+ },
+ {
+  "q": "Sa banorë kanë ujësjellës në Viti?",
+  "ka": [
+   "31,2%",
+   "75,3%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "31,2%",
+   "75,3%"
+  ]
+ },
+ {
+  "q": "Cila komunë ka më pak ujësjellës?",
+  "ka": [
+   "Më pak: Mamushë (20,9%)"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "Më pak: Mamushë (20,9%)"
+  ]
+ },
+ {
+  "q": "Sa banorë janë në kanalizim në Deçan?",
+  "ka": [
+   "39,5%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "39,5%"
+  ]
+ },
+ {
+  "q": "Me çka ngrohen banorët në Obiliq?",
+  "ka": [
+   "56,1%",
+   "Qymyr: 20,4%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "56,1%",
+   "Qymyr: 20,4%"
+  ]
+ },
+ {
+  "q": "Nga çka jetojnë banorët në Malishevë?",
+  "ka": [
+   "9,1%",
+   "nga paratë nga jashtë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "9,1%",
+   "nga paratë nga jashtë"
+  ]
+ },
+ {
+  "q": "Cila komunë jeton më shumë nga paratë nga jashtë?",
+  "ka": [
+   "Malishevë (9,1%)"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "Malishevë (9,1%)"
+  ]
+ },
+ {
+  "q": "Sa banorë kanë ujësjellës në Kosovë?",
+  "ka": [
+   "75,3%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "75,3%"
+  ]
+ },
+ {
+  "q": "Cilat projekte të ujësjellësit ka Rahoveci?",
+  "ka": [],
+  "nuk": [
+   "96,8%",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A është i pastër uji në Prizren?",
+  "ka": [],
+  "nuk": [
+   "91,6%",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Me çka ngrohen në Prishtinë?",
+  "ka": [
+   "33,5%",
+   "25,7%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "33,5%",
+   "25,7%"
+  ]
+ },
+ {
+  "q": "Sa njerëz s'kanë kanalizim në Deçan?",
+  "ka": [
+   "60,5%",
+   "nuk janë të lidhur",
+   "Pa kanalizim: 4,5%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "60,5%",
+   "nuk janë të lidhur",
+   "Pa kanalizim: 4,5%"
+  ]
+ },
+ {
+  "q": "Sa njerëz nuk kanë ujësjellës në Viti?",
+  "ka": [
+   "68,8%",
+   "nuk do të thotë pa ujë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "68,8%",
+   "nuk do të thotë pa ujë"
+  ]
+ },
+ {
+  "q": "Sa shpenzon për ujë komuna e Prizrenit?",
+  "ka": [],
+  "nuk": [
+   "91,6%",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "Sa para vijnë nga jashtë në Kosovë?",
+  "ka": [
+   "Remitenc"
+  ],
+  "nuk": [
+   "migrant",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "Remitenc"
+  ]
+ },
+ {
+  "q": "Sa njerëz ngrohen me rrymë në Fushë Kosovë?",
+  "ka": [
+   "64,7%",
+   "ngrohen kryesisht me rrymë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "64,7%",
+   "ngrohen kryesisht me rrymë"
+  ]
+ },
+ {
+  "q": "Sa ngrohen me qymyr në Obiliq?",
+  "ka": [
+   "20,4%",
+   "kryesisht me qymyr"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "20,4%",
+   "kryesisht me qymyr"
+  ]
+ },
+ {
+  "q": "Sa banorë ngrohen me pelet në Mamushë?",
+  "ka": [
+   "14,9%",
+   "kryesisht me pelet"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "14,9%",
+   "kryesisht me pelet"
+  ]
+ },
+ {
+  "q": "Cila komunë ngrohet më shumë me rrymë?",
+  "ka": [
+   "Fushë Kosovë (64,7%)"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "Fushë Kosovë (64,7%)"
+  ]
+ },
+ {
+  "q": "Sa banorë kanë gropa septike në Deçan?",
+  "ka": [
+   "40,0%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "40,0%"
+  ]
+ },
+ {
+  "q": "Sa njerëz ngrohen nga Termokosi në Prishtinë?",
+  "ka": [
+   "25,7%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "25,7%"
+  ]
+ },
+ {
+  "q": "Nga se jetojnë banorët në Dragash?",
+  "ka": [
+   "nga pensioni"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "nga pensioni"
+  ]
+ },
+ {
+  "q": "Cili është burimi kryesor i jetesës në Pejë?",
+  "ka": [
+   "nga pensioni"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "nga pensioni"
+  ]
+ },
+ {
+  "q": "Sa banorë jetojnë nga ndihma sociale në Malishevë?",
+  "ka": [
+   "6,5%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "6,5%"
+  ]
+ },
+ {
+  "q": "Sa njerëz nuk kanë ujësjellës në Mamushë?",
+  "ka": [
+   "79,1%",
+   "ujë jashtë banesës"
+  ],
+  "nuk": [
+   "shumica kanë burime",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "79,1%",
+   "ujë jashtë banesës"
+  ]
+ },
+ {
+  "q": "Sa banorë kanë ujë në Mitrovicën e Veriut?",
+  "ka": [
+   "Pa sistem uji: 1 banor.",
+   "nuk u regjistruan"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "Pa sistem uji: 1 banor.",
+   "nuk u regjistruan"
+  ]
+ },
+ {
+  "q": "A është uji i pijshëm në Prizren?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "A pihet uji i çezmës në Gjilan?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "Si është uji në Pejë?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "A ka ndërprerje të ujit në Prishtinë?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "A mungon uji në Ferizaj?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "Sa kushton uji në Prizren?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "A ka ujë të ngrohtë në Gjakovë?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "Sa dru priten ilegalisht në Istog?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "A ka përmbytje uji në Skënderaj?",
+  "ka": [],
+  "nuk": [
+   "(regjistrimi 2024)",
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": []
+ },
+ {
+  "q": "Sa para dërgojnë migrantët nga jashtë në Kosovë?",
+  "ka": [
+   "Remitencat"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "Remitencat"
   ]
  }
 ]

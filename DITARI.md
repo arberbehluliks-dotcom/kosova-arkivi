@@ -744,3 +744,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Radha:** profilet e 38 komunave (ASK, 2.7.2026, disa të korrigjuara më 21.12.2026), Atlasi (28.12), Profili gjinor (30.12), qasja në teknologji sipas komunave (18.2), kushtet e jetesës sipas komunave (10.2).
 - **FMN/Eurostat/BQE:** nuk kanë të dhëna sipas komunave.
 - **Pa ndryshuar:** asnjë vlerësim; dy zotimet e punësimit presin pronarin.
+
+## 31.12.2026 (92) — Uji, kanalizimi, ngrohja dhe nga çka jetojnë banorët, sipas komunave
+- **Burimet (ASK, regjistrimi 2024, lexuar në Chrome):** «Banesat dhe ndërtesat sipas komunave» (7ad0666b, Tab. 1.3–1.5) dhe «Kushtet dhe organizimi i jetesës sipas komunave» (9e75ceaf, Tab. 1). 38 komuna; çdo rresht dhe çdo kolonë mbyllet me totalin e Kosovës (`test_jetesa_sipas_komunave_mbyllet`).
+- **Në faqe (v257):** blloku «Si jetojnë banorët» te profili, karta me katër butona (uji, kanalizimi, druri, paratë nga jashtë) dhe pyetjet; te uji dhe kanalizimi dalin edhe projektet e komunës që ndjekim.
+- **Rishikimi i pavarur:** 0 dallime te të dhënat; u ndreqën para publikimit pyetjet për rrymën, qymyrin, peletin, gropat septike dhe cilësinë e ujit, etiketa («brenda banesës») dhe shënimet për Mamushën, Graçanicën dhe Termokosin (24 prova të reja).
+- **Fjali e pasaktë e ndrequr:** faqja thoshte se uji dhe kanalizimi sipas komunës gjenden vetëm si mesatare kombëtare.
+- **Provat:** fusha e re `te_gjitha` te `pyete_pritjet.json` kërkon çdo fjalë të pritur; «ka» kërkon vetëm njërën.
+- **FMN/Eurostat/BQE:** nuk kanë të dhëna sipas komunave.
+- **Pa ndryshuar:** asnjë vlerësim.
+- **Lexuar pa vlerë për faqen:** «Plani i punës 2027» dhe «Raporti vjetor 2026» i Rahovecit janë vetëm për bujqësinë; «Realizimi i planit» është raporti i prokurimit (50 aktivitete, 33 kontrata, 4,744,607.37 €).
+- **Radha:** qasja në teknologji sipas komunave (ASK, 18.2.2026), profilet e komunave, «Migrimi Kosovar 2024» (2.12.2026), «Parashikimi i popullsisë 2025–2060» (2.7.2026).

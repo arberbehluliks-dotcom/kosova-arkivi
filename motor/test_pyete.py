@@ -46,6 +46,8 @@ def main():
         import json
         for c in json.loads((R / "motor" / "pyete_pritjet.json").read_text(encoding="utf8")):
             a = pg.evaluate(JS, c["q"]); n += 1
+            for x in c.get("te_gjitha", []):   # 31.12.2026: «ka» kërkon vetëm një përputhje dhe fshihte gabime në pjesën tjetër të përgjigjes
+                if x not in a: gabime.append((c["q"], "mungon: " + x))
             if c["ka"] and not any(x in a for x in c["ka"]): gabime.append((c["q"], "mungon çfarë pritej: " + " / ".join(c["ka"])))
             if c.get("para") and c["para"] not in (a.split("•") + ["", ""])[1]: gabime.append((c["q"], "i pari duhet të jetë: " + c["para"]))
             for x in c["nuk"]:
