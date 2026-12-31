@@ -144,10 +144,9 @@ mkrs-ks.org kthen HTTP 403 për robotin dhe për leximin në ueb. Kur Chrome të
 - MSH (7 dokumente), IPK, AME, ARC, dy të ME-së dhe raporti i Vushtrrisë janë skanime pa tekst: duhen lexuar me OCR.
 - **Hapësira e arkivit:** 2,742 MB nga kufiri 3,000 MB. Para radhës tjetër të madhe duhet vendosur: kompresim i skanimeve ose ruajtje jashtë git-it.
 
-## Tregu i punës 2025 (31.12.2026) — E PARA kur të hapet Chrome
-- ASK e ka botuar Anketën e Fuqisë Punëtore 2025 (sipas mediave më 2.10.2026) dhe TM1 2026 (26.10.2026). Shifra që qarkullojnë, ende të pakontrolluara në dokument: punësimi 44.6%, pjesëmarrja 50.0%, papunësia 10.9%, joaktivë 537,176 (gratë 67.8%, burrat 32.1%), fuqia punëtore 537,528, të punësuar 479,022.
-- Kujdes: raportohet se viti 2025 është llogaritur sipas regjistrimit të popullsisë 2024, prandaj kërcimi 38.6% → 44.6% mund të jetë pjesërisht metodë. Të lexohet shënimi metodologjik para se të krahasohet me 2024.
-- Ku: ask.rks-gov.net/Releases me Chrome. U provuan pa sukses: kërkimi (tri herë), askdata tab1b (ndalet te 2024), roboti i GitHub-it (ASK nuk u përgjigjet atyre serverëve; u hoq).
-- Kur të konfirmohen: kartat e ekonomisë, seritë punesimi-*, krahasimet, `punAns`. Dy zotimet (punësimi 45%, pjesëmarrja 50% në 2026) thonë «Të dhënat e 2025 nuk janë publikuar ende»: teksti dhe statusi presin mesazhin e pronarit.
-- IPK: pronari e dha lejen (31.12.2026) për shkarkimin e raporteve vjetore 2020–2025 në kompjuterin e tij.
+## Tregu i punës (31.12.2026) — ✅ i mbyllur për shifrat
+- U gjet me Chrome te ask.rks-gov.net/**Publication** (jo te «Releases», ku ASK nuk e ka shpallur): AFP 2025 dhe TM1–TM3 2026. Shifrat hynë në faqe nga f. 10–11 të dokumenteve. Kontrollo gjithmonë edhe «Publication».
+- **Pret mesazhin e pronarit «Përditëso dy zotimet e punësimit»:** zotimet «punësimi 45% në 2026» dhe «pjesëmarrja 50% në 2026» thonë ende se viti 2025 s'është botuar. Shifrat zyrtare: 44.6% dhe 50.0% (2025), 45.2% dhe 50.7% (TM3 2026). Caku duket i arritur, por me metodë të re; statusi është vendim i pronarit.
+- Për t'u lexuar kur t'i ruajë roboti: «Tregu i punës sipas komunave, ReKos 2024» (punësimi te profili i çdo komune) dhe «Gratë dhe burrat 2024–2025».
+- IPK 2025 u lexua nga raporti i performancës (arkivi): 160 raste penale, 47 të arrestuar (41 policë), 129 policë të suspenduar, 12 inspektime, 29 nga 32 aktivitete të kryera. Raportet e vjetra: pronari e dha lejen (31.12.2026) për shkarkimin e raporteve vjetore 2020–2025 në kompjuterin e tij.
 - Raportet vjetore 2026 të komunave po dalin: Rahoveci hyri në faqe (viti i plotë). MSH 2024 është OCR-uar, për t'u lexuar.

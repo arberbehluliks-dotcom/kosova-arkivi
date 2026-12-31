@@ -714,3 +714,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Punësimi:** faqja thoshte se viti 2024 është i fundit i publikuar nga ASK; u korrigjua. Shifrat 2025 nuk hynë, sepse dokumenti origjinal nuk u hap (hollësitë te punet-e-hapura.md). «Pyete Kosovën» përgjigjet tani për të punësuarit, gratë dhe joaktivët, me vitin 2024 nga ASK.
 - **FMN/Eurostat/BQE:** pa shifra të reja në këtë bllok.
 - **Pa ndryshuar:** asnjë vlerësim.
+
+## 31.12.2026 (89) — Anketa e Fuqisë Punëtore 2025 dhe TM3 2026
+- **Nga dokumentet zyrtare të ASK-së (f. 10–11, të lexuara në Chrome):** 2025: punësimi 44.6%, papunësia 10.9%, joaktivë 537,176 (50.0%; gratë 67.8%). TM3 2026: 45.2%, 10.9%, 523,030 (49.3%; gratë 66.4%). U përditësuan ekonomia, dy tabelat e kryefaqes, seritë dhe «Pyete Kosovën» (100 pika).
+- **Paralajmërimi i ASK-së:** për 2025 ndryshuan mostra dhe pyetësori; dallimi me 2024 mund të jetë metodë. Prandaj viti 2025 nuk hyn te krahasimi i qeverive dhe kudo tregohet shënimi.
+- **FMN/Eurostat/BQE:** nuk u kontrolluan për punësimin në këtë bllok; të bëhet në leximin e radhës.
+- **Pa ndryshuar:** statuset e zotimeve; dy zotimet e punësimit presin pronarin.

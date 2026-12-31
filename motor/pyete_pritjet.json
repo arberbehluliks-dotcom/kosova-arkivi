@@ -120,7 +120,6 @@
  {
   "q": "Çfarë është papunësia?",
   "ka": [
-   "10.8%",
    "10.9%"
   ],
   "nuk": [
@@ -1256,8 +1255,8 @@
  {
   "q": "Sa është papunësia në vitin 2025?",
   "ka": [
-   "10.8%",
-   "2024"
+   "10,9%",
+   "2025"
   ],
   "nuk": [
    "Hap gjithçka për Viti",
@@ -1422,8 +1421,8 @@
  {
   "q": "Sa është papunësia e të rinjve?",
   "ka": [
-   "19,5%",
-   "2024"
+   "21,3%",
+   "2025"
   ],
   "nuk": [
    "undefined"
@@ -1584,8 +1583,9 @@
  {
   "q": "Sa njerëz punojnë në Kosovë?",
   "ka": [
-   "39 nga 100",
-   "414.493"
+   "45 nga 100",
+   "479.311",
+   "metodën"
   ],
   "nuk": [
    "undefined",
@@ -1595,7 +1595,7 @@
  {
   "q": "Sa gra punojnë në Kosovë?",
   "ka": [
-   "21 nga 100"
+   "29 nga 100"
   ],
   "nuk": [
    "undefined",
@@ -1605,8 +1605,9 @@
  {
   "q": "Sa njerëz nuk punojnë dhe nuk kërkojnë punë?",
   "ka": [
-   "57 nga 100",
-   "74,1%"
+   "49 nga 100",
+   "523.030",
+   "66,4%"
   ],
   "nuk": [
    "undefined"
@@ -1617,6 +1618,17 @@
   "ka": [
    "21,8 mln",
    "dhjetor"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa njerëz nuk punojnë dhe nuk kërkojnë punë në vitin 2025?",
+  "ka": [
+   "50 nga 100",
+   "537.176",
+   "67,8%"
   ],
   "nuk": [
    "undefined"

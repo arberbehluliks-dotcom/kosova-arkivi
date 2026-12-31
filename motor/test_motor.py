@@ -452,6 +452,13 @@ def test_asnje_prove_pas_nisjes():
     assert "\ndef test_" not in t[t.rindex("\nif __name__"):]
 
 
+def test_krahasimet_ne_faqe_si_te_dhenat():
+    """31.12.2026: data/krahasime.json kishte vitin 2025, por kopja brenda faqes ndalej te 2024."""
+    f = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    i = f.index("var KRAH = ") + 11
+    assert json.loads(f[i:f.index("\n", i)].rstrip().rstrip(";")) == json.load(open(os.path.join(_rrenja(), "data", "krahasime.json"), encoding="utf-8"))
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
