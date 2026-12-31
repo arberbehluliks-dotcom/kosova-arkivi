@@ -127,6 +127,12 @@
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261209163956/https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf"
  },
+ "askapi.rks-gov.net/7ad0666b-97e9-472c-86b2-47feaca3744e-aa05aae4.pdf": {
+  "burimi": "https://askapi.rks-gov.net/Custom/7ad0666b-97e9-472c-86b2-47feaca3744e.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "5a804c6559b07fbe2e6e50dd6abf63e0078a315dfde4a2d989c28d218376b9d1",
+  "wayback": ""
+ },
  "askapi.rks-gov.net/989a1c6d-b8b8-4136-b864-68afda22d817-1d0bc1b9.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
   "sha256": "d0b1a1d4bb5afa559de3ad86bb7fd9c50a942a489d3c54c2a86459f57845a200",
@@ -2463,25 +2469,25 @@
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-1.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "0ba19e4f37250ddbc541b8cf10140cd5e9a7dd0518f43e3d9ff03a922a22fe2a",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261231154540/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-1.pdf"
  },
  "kryeministri.rks-gov.net/Kurti-2-87daf4f5.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "386159ea35e31324ebf752f4284a14b0ca52855c374c36d1e26a752f6ff87eda",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261231154634/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
  },
  "kryeministri.rks-gov.net/Kurti-3-057952b3.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-3.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "8c36c37eeda771f6c53f2953a5c5e9f1faa6c5421e028f977e7c4df159deb710",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261231154928/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-3.pdf"
  },
  "kryeministri.rks-gov.net/Kurti-4-100-diteshi-c03aec7d.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-4-100-diteshi.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "9e33e011387e8ec360b7fab3b787b75ed826e50d7f031c8af34f1089f8a9764f",
-  "wayback": ""
+  "wayback": "https://web.archive.org/web/20261231155118/https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-4-100-diteshi.pdf"
  },
  "kryeministri.rks-gov.net/Lista-e-Koncept-Dokumenteve-2024-date-24-janar-2024-92-db6a7fdc.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/01/Lista-e-Koncept-Dokumenteve-2024-date-24-janar-2024-92.pdf",
@@ -4228,7 +4234,7 @@
   "pret_hapesire": "2026-12-31",
   "sha256": "f1d063f93920f71dd7cdc7e78e7dcd8d489d9f664c5b7d5bcb2893fcaf571d43",
   "wayback": "",
-  "wayback_gabim": 523
+  "wayback_gabim": 520
  },
  "mash.rks-gov.net/STEM-Thirrja-per-mbeshtetje-financiare-2025-4ace0bfc.pdf": {
   "burimi": "https://mash.rks-gov.net/wp-content/uploads/2025/10/STEM-Thirrja-per-mbeshtetje-financiare-2025.pdf",
@@ -4392,7 +4398,8 @@
   "burimi": "https://me.rks-gov.net/wp-content/uploads/2026/01/PROGRESS-REPORT-FOR-2024-OF-THE-KOSOVO-ENERGY-STRATEGY-IMPLEMENTATION-PROGRAM-KESIP-FOR-THE-PERIOD-2022-2025.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "5f0c62137693334319a66b5b659d275d2d38a6067587d237fcbb870432ba8cb9",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "me.rks-gov.net/Plani-Institucional-2026-2028-i-Ministrise-se-Ekonomise-7e403e3f.pdf": {
   "burimi": "https://me.rks-gov.net/wp-content/uploads/2026/04/Plani-Institucional-2026-2028-i-Ministrise-se-Ekonomise.pdf",
@@ -7591,6 +7598,12 @@
   "sha256": "ac69482da0b1ce321435128cdecf311aba03703c6062f205581a76a2edfadc21",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.v-dem.net/V-Dem_Institute_Democracy_Report_2026_lowres-89c1785a.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.vetevendosje.org/zotimet-siguri-dhe-begati-fcc94ab9.pdf": {
+  "burimi": "https://www.vetevendosje.org/zotimet-siguri-dhe-begati.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "f31ef42084884e3e3a53fa47ec3500489703222d38b00a88e83c32be8c0bcf5f",
   "wayback": ""
  },
  "www.visionofhumanity.org/Global-Peace-Index-2026-Report-1273fe01.pdf": {
