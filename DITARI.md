@@ -734,3 +734,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **U pastrua (v255):** një pyetje prove e përsëritur, një listë e vjetër sektorësh që nuk përdorej, një emër variabli i përdorur dy herë.
 - **Mbeten me qëllim:** 11 skedarë të njëjtë të ruajtur nga dy adresa (40,4 MB); dy rreshta që përsëriten te PKZH 2025–2027 (7.2.4 dhe 7.5.1), sepse përsëriten në vetë planin: te 7.5.1 u pa në dokument, te 7.2.4 rreshtat vijnë pas dy ligjeve të ndryshme.
 - **Pa ndryshuar:** asnjë vlerësim, asnjë shifër.
+
+## 31.12.2026 (91) — Punësimi sipas komunave (regjistrimi 2024)
+- **Burimi:** ASK, «Të dhënat e tregut të punës sipas komunave», 331 faqe, 19.3.2026 (d2a3424d), tabelat 2 dhe 3, lexuar në Chrome. ed657210 ishte vetëm njoftimi me 3 faqe. Të 15 kolonat e 38 komunave mblidhen saktësisht në totalin e Kosovës; testi `test_punesimi_sipas_komunave_mbyllet`.
+- **Në faqe (v256):** te profili i komunës (100 pika, gra/burra, vendi), karta «Ku ka punë pjesa më e madhe e banorëve?» dhe pyetjet «Sa njerëz punojnë në …?», «Cila komunë ka më shumë papunësi?». Më parë pyetja për një komunë merrte shifrën e gjithë Kosovës.
+- **Rishikimi i pavarur:** 38 komuna × 2 tabela pa asnjë dallim; u ndreqën para publikimit rrumbullakimi i dyfishtë, pyetjet për burrat, joaktivët, vitet pa të dhëna, «Gllogoc» dhe ndarësi i mijësheve (11 prova të reja). Mbetet: `toLocaleString("sq")` në pjesët e tjera të faqes del «39,072» në shfletues që s’e mbështesin shqipen.
+- **Kujdes:** regjistrimi dhe anketa matin ndryshe (ASK e quan regjistrimin burim plotësues); katër komunat e veriut nuk renditen.
+- **Arkivi:** serverët e GitHub-it nuk arrijnë te askapi.rks-gov.net (ConnectTimeout): 8 dokumentet e ASK-së nuk u ruajtën. Mbeten në radhë; nëse dështojnë prapë, pronari mund t'i shkarkojë dhe ngarkojë.
+- **Radha:** profilet e 38 komunave (ASK, 2.7.2026, disa të korrigjuara më 21.12.2026), Atlasi (28.12), Profili gjinor (30.12), qasja në teknologji sipas komunave (18.2), kushtet e jetesës sipas komunave (10.2).
+- **FMN/Eurostat/BQE:** nuk kanë të dhëna sipas komunave.
+- **Pa ndryshuar:** asnjë vlerësim; dy zotimet e punësimit presin pronarin.

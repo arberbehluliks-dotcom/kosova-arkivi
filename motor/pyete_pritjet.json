@@ -1626,5 +1626,171 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Sa njerëz punojnë në Prizren?",
+  "ka": [
+   "39 nga 100",
+   "39.072",
+   "Regjistrimi 2024"
+  ],
+  "nuk": [
+   "45 nga 100",
+   "undefined",
+   "39,072"
+  ]
+ },
+ {
+  "q": "Sa është papunësia në Dragash?",
+  "ka": [
+   "32,3%",
+   "Dragash"
+  ],
+  "nuk": [
+   "10,9%",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Cila komunë ka më shumë papunësi?",
+  "ka": [
+   "Partesh (62,1%)",
+   "Shtërpcë"
+  ],
+  "nuk": [
+   "Zveçan (",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa gra punojnë në Dragash?",
+  "ka": [
+   "7 nga 100"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Në cilën komunë kanë punë më shumë njerëz?",
+  "ka": [
+   "Prishtinë (59,2%)"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa njerëz punojnë në Leposaviq?",
+  "ka": [
+   "nuk u regjistruan"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa njerëz as punojnë, as kërkojnë punë në Junik?",
+  "ka": [
+   "72 nga 100"
+  ],
+  "nuk": [
+   "10,6%",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Cila komunë ka më shumë banorë që as punojnë, as kërkojnë punë?",
+  "ka": [
+   "Junik (72,2%)"
+  ],
+  "nuk": [
+   "62,1%",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa burra punojnë në Dragash?",
+  "ka": [
+   "34 nga 100"
+  ],
+  "nuk": [
+   "21 nga 100",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Papunësia te burrat në Partesh",
+  "ka": [
+   "57,7%"
+  ],
+  "nuk": [
+   "62,1%",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa njerëz punojnë në Gllogoc?",
+  "ka": [
+   "Drenas",
+   "39 nga 100"
+  ],
+  "nuk": [
+   "45 nga 100",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Çfarë bën komuna për punësimin?",
+  "ka": [],
+  "nuk": [
+   "Partesh (",
+   "Prishtinë (59",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa ishte papunësia në Prizren në vitin 2019?",
+  "ka": [
+   "Për vitin 2019 nuk kemi shifra"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa njerëz nuk punojnë në Gjakovë?",
+  "ka": [
+   "59 nga 100"
+  ],
+  "nuk": [
+   "51 nga 100",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Cila komunë ka më pak papunësi?",
+  "ka": [
+   "Më pak: Mamushë (1,9%)"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa kompani punojnë në Prizren?",
+  "ka": [],
+  "nuk": [
+   "39 nga 100",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Krahaso papunësinë në Pejë dhe Gjakovë",
+  "ka": [],
+  "nuk": [
+   "Gjakovë: papunësia",
+   "undefined"
+  ]
  }
 ]

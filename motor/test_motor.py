@@ -383,6 +383,18 @@ def test_investimet_e_komunave_dhe_vendimet_gjyqesore():
     assert (B["Vushtrri"]["sh"]["gj"], B["Deçan"]["sh"]["gj"], B["Lipjan"]["sh"]["gj"]) == (2843163.70, 2789179.94, 3435627.69)
 
 
+def test_punesimi_sipas_komunave_mbyllet():
+    """31.12.2026: regjistrimi 2024, tabelat 2 dhe 3 të ASK-së. Çdo komunë mbyllet brenda vetes dhe 38 komunat japin saktësisht totalin e Kosovës."""
+    lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    d = lexo("komunat-punesimi-2024.json"); K = d["komunat"]
+    assert set(K) == set(lexo("komunat-buxheti-2026.json")["komunat"]) and len(K) == 38
+    for n, k in list(K.items()) + [("Kosova", d["kosova"])]:
+        for s in "gfm": assert k[s][0] == k[s][1] + k[s][2] + k[s][3], (n, s)
+        assert k["g"] == [a + b for a, b in zip(k["f"], k["m"])], n
+    for s in "gfm": assert [sum(k[s][i] for k in K.values()) for i in range(4)] == d["kosova"][s], s
+    assert set(d["veri"]) <= set(K)
+
+
 def test_shumat_e_kartave_perputhen_me_planin():
     """26.12.2026: 14 karta thoshin «€0» kur plani parasheh €1,500–€4,500, 23 thoshin «€0» aty ku plani e ka qelizën bosh, dhe shumat e vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»)."""
     lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
