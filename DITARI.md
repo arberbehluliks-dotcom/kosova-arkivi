@@ -53,6 +53,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 
 ## Regjistri i seancave
 
+### 31.12.2026 (vazhdim) — ekspozeja e Kurtit për programin qeveritar (13.09.2026)
+- Lexuar e plotë nga Kryeministria (lidhja nga pronari); teksti i plotë ruhet te `arkivi/dokumentet/kryeministri.rks-gov.net/ekspoze-kurti-programi-qeveritar-2026-09-13.txt` (arkivimi automatik nuk ruan faqe HTML).
+- 14 zotime fjalë për fjalë te `data/fjalet-publike.json` (+ FJP në faqe; gjithsej 21): Buxheti 2027 «në tetor» → u dërgua më 2.11 (🟡 me vonesë, dëshmi: vendimi i mbledhjes 9); municioni «brenda 2026» (afati sot); Superpuna për gratë deri 13.03.2027; shtesat 60/90 €; investimet kapitale > 1 mld €; 1,000 gra në FSK; 200 inspektorë; 15 qendra inovacioni; aviokompani publike; Xhandarmëria; deponia e Mirashit; paga e 13-të; hekurudha Gjakovë–Shkodër; Brezovica.
+- Dallim i dukshëm me programin zgjedhor: në ekspoze, 90 € për fëmijë lidhen me «familjet me tre e më shumë fëmijë»; aviokompania dhe Xhandarmëria janë zotime të reja.
+- Kurti thotë se edhe ekspozeja e shkurtit 2026 mbetet e vlefshme → **në radhë**: gjej dhe lexo ekspozenë e shkurtit 2026 në faqen e Kryeministrisë.
+- Pas 1.1.2027: kontrollo nisjen e prodhimit të municionit (Ministria e Mbrojtjes, vendimet e Qeverisë).
+
 ### 31.12.2026 — programi i VV-së në platformë
 - **Gjetja:** programi zyrtar i VV-së «Zotimet: Siguri dhe Begati» (zgjedhjet 28.12.2025, mandati 2025–2029) gjendet te faqja e degës së VV-së në Zvicër, https://vetevendosje.ch/programi-vv/ (lidhja e dhënë nga pronari), me PDF në vetevendosje.org/zotimet-siguri-dhe-begati.pdf. Platforma deri tani shkruante «VV nuk e ka publikuar programin», gjë që nuk qëndron më.
 - **Lexuar i plotë** në shfletues: letra e Kurtit, «Pesë vendimet e para», 24 fusha. Për zgjedhjet e 7.6.2026 nuk gjetëm program tjetër të VV-së.
