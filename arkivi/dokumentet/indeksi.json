@@ -13175,7 +13175,7 @@
   },
   "https://akppm.rks-gov.net/CMS/Medias/Njoftim%20per%20aplikim%20te%20variacioneve%2024.11.2025.docx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='akppm.rks-gov.net', port=443): Max retries exceeded with url: /CMS/Medias/Njoftim%20per%20apli | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectionError: HTTPSConnectionPool(host='akppm.rks-gov.net', port=443): Max retries exceeded with url: /CMS/Medias/Njoftim%20per%20apli | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Shëndetësia",
    "titulli": "AKPPM, Njoftim për variacionet në sistemin Barnatari (nëntor 2025)"
@@ -14414,7 +14414,7 @@
   },
   "https://anjf.rks-gov.net/desk/inc/media/C1CF4A2D-2D60-4F59-BCE4-1D70C1C22858.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='anjf.rks-gov.net', port=443): Max retries exceeded with url: /desk/inc/media/C1CF4A2D-2D60-4F5 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='anjf.rks-gov.net', port=443): Max retries exceeded with url: /desk/inc/media/C1CF4A2D-2D60-4F5 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Ministria e Drejtësisë",
    "titulli": "Agjencia për Ndihmë Juridike Falas, Raporti vjetor 2025"
@@ -17742,28 +17742,28 @@
   },
   "https://kamenice.rks-gov.net/wp-content/uploads/2026/12/37998.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='kamenice.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/3 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='kamenice.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/3 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Kamenicë: Raporti për Takimin Publik lidhur megjashtë mujorin e dytë të punës së Ekzekutivitpër vitin 2026"
   },
   "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-te-KK-per-vitin-2027.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Drenas: Plani i punës së Kuvendit të Komunës për vitin 2027"
   },
   "https://peja.rks-gov.net/wp-content/uploads/2026/12/103.1.-Plani-i-Punes-se-Kuvendit-Komunal-Peje-per-vitin-2027.xlsx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/103.1 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/103.1 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Pejë: Plani i Punës së Kuvendit të Komunës së Pejës për vitin 2027"
   },
   "https://peja.rks-gov.net/wp-content/uploads/2026/12/108.1.-Plani-i-Punes-se-KKSB-se-per-vitin-2027.docx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/108.1 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/108.1 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Pejë: Plani i Punës së KKSB-së për vitin 2027"
@@ -17804,7 +17804,7 @@
   },
   "https://askapi.rks-gov.net/Custom/2886e942-34a6-4aa4-b38c-065cb962934f.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2886e942-34a6-4aa4-b38c | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2886e942-34a6-4aa4-b38c | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM1 2026 (26.10.2026)"
@@ -17909,7 +17909,7 @@
   },
   "https://askapi.rks-gov.net/Custom/e07c811d-803f-404b-bce8-424fdb1de866.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/e07c811d-803f-404b-bce8 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/e07c811d-803f-404b-bce8 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Njoftim: korrigjimi i profileve të komunave, ReKos 2024 (21.12.2026)"
@@ -17940,19 +17940,33 @@
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Kushtet dhe organizimi i jetesës sipas komunave, ReKos 2024 (10.2.2026)"
+  },
+  "https://www.eeas.europa.eu/sites/default/files/2025/documents/Kosovo%202025%20Report_SQ.DOCX": {
+   "statusi": "ruajtur",
+   "skedari": "www.eeas.europa.eu/Kosovo-2025-Report_SQ-b10d342a.docx",
+   "teksti": "www.eeas.europa.eu/Kosovo-2025-Report_SQ-b10d342a.txt",
+   "bajte": 2330990,
+   "sha256": "6d1dceb11741aae8687dc8c977e8407392a1549876875aff3eb35e1a5ed160e6",
+   "arkivuar": "2026-12-31",
+   "kontrolluar": "2026-12-31",
+   "grupi": "BE",
+   "titulli": "Raporti i Komisionit Evropian për Kosovën 2025 (shqip)",
+   "lloji": "docx",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-31",
  "permbledhje": {
-  "ruajtur": 1230,
+  "ruajtur": 1231,
   "dështuar": 64,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
   "privat": 9,
   "pret shikim": 0,
-  "bajte": 2832648541,
+  "bajte": 2834979531,
   "kufiri": 3000000000,
-  "total_urla": 1277
+  "total_urla": 1278
  }
 }
