@@ -20,6 +20,15 @@ def lidhjet(faqe):
         return [a.textContent, a.href, k.textContent.slice(0, 300)] })""")
 
 
+def hap(faqe, u):
+    """Faqja e ASK-së mban lidhje të hapura, prandaj «networkidle» nuk arrihet kurrë: pritet derisa të dalin lidhjet."""
+    faqe.goto(u, wait_until="domcontentloaded", timeout=120000)
+    for _ in range(20):
+        faqe.wait_for_timeout(1500)
+        if faqe.locator("a[href*='/Details/'], a[href*='askapi']").count() > 3: break
+    faqe.wait_for_timeout(2500)
+
+
 def main():
     from playwright.sync_api import sync_playwright
     dal, regj = R / "data" / "ask-botimet.json", R / "debug" / "ask"
@@ -34,8 +43,7 @@ def main():
                 try: pergjigjet.append((r.url, r.text()))
                 except Exception: pass
         f.on("response", ruaj)
-        f.goto(BAZA, wait_until="networkidle", timeout=90000)
-        f.wait_for_timeout(4000)
+        hap(f, BAZA)
         lista = {}
         for t, u, k in lidhjet(f):
             if "/Releases/Details/" in u: lista[u] = pastro(t if len(pastro(t)) > 12 else k)
@@ -44,7 +52,7 @@ def main():
         gjetur = []
         for u, t in lista.items():
             if not PUNA.search(t): continue
-            f.goto(u, wait_until="networkidle", timeout=90000); f.wait_for_timeout(2000)
+            hap(f, u)
             dok = sorted({urljoin(u, h) for _, h, _ in lidhjet(f) if re.search(r"askapi\.rks-gov\.net/Custom/|\.pdf$", h, re.I)})
             nr = u.rstrip("/").rsplit("/", 1)[-1]
             (regj / f"{nr}.txt").write_text(f.inner_text("body"), encoding="utf-8")
@@ -58,6 +66,8 @@ def main():
                 except Exception as e: print("dokumenti:", d, str(e)[:120])
             gjetur.append({"titulli": t, "url": u, "dokumentet": dok})
         b.close()
+    if not lista:
+        print("teksti i faqes:", (regj / "releases.txt").read_text(encoding="utf-8")[:1500]); print("API:", [u for u, _ in pergjigjet][:15])
     if not lista: print("ASK: lista doli bosh; skedari i vjetër mbetet"); return 1
     dal.write_text(json.dumps({"perditesuar": date.today().isoformat(), "burimi": BAZA, "tregu_i_punes": gjetur,
                                "njoftimet": [{"titulli": t, "url": u} for u, t in lista.items()]}, ensure_ascii=False, indent=1), encoding="utf-8")
