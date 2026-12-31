@@ -12358,7 +12358,7 @@
   },
   "https://kryeministri.rks-gov.net/wp-content/uploads/2022/05/Projektligjit-per-Ratifikimin-e-Marreveshjes-Ndermjet-Republikes-se-Koso....pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='kryeministri.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2022/ | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "HTTP 403",
    "provuar": "2026-12-31",
    "grupi": "realizimi-mpjd",
    "titulli": "Projektligji për statusin e forcave me Maqedoninë e Veriut"
@@ -14065,7 +14065,7 @@
   },
   "https://me.rks-gov.net/njpmnp/wp-content/uploads/sites/3/2026/06/REGISTER-OF-CENTRAL-PUBLIC-ENTERPRISES-2026.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: HTTP Error 404: NOT FOUND",
+   "gabimi": "ConnectionError: HTTPSConnectionPool(host='me.rks-gov.net', port=443): Max retries exceeded with url: /njpmnp/wp-content/uploads/sites/3/ | Internet Archive: <urlopen error _ssl.c:994: The handshake operation timed out>",
    "provuar": "2026-12-31",
    "grupi": "Ministria e Ekonomisë",
    "titulli": "ME, regjistri i ndërmarrjeve publike qendrore 2026"
@@ -15700,7 +15700,7 @@
   },
   "https://icmp.int/wp-content/uploads/2026/06/260410_ICMP_ANNUAL-REPORT_2025_DIGITAL_DEF-1.pdf": {
    "statusi": "dështuar",
-   "gabimi": "HTTP 202",
+   "gabimi": "HTTP 403",
    "provuar": "2026-12-31",
    "grupi": "lidhjet-raport",
    "titulli": ""
@@ -17749,14 +17749,14 @@
   },
   "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-te-KK-per-vitin-2027.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: <urlopen error _ssl.c:994: The handshake operation timed out>",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Drenas: Plani i punës së Kuvendit të Komunës për vitin 2027"
   },
   "https://peja.rks-gov.net/wp-content/uploads/2026/12/103.1.-Plani-i-Punes-se-Kuvendit-Komunal-Peje-per-vitin-2027.xlsx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/103.1 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/103.1 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Pejë: Plani i Punës së Kuvendit të Komunës së Pejës për vitin 2027"
@@ -17770,49 +17770,49 @@
   },
   "https://www.vetevendosje.org/zotimet-siguri-dhe-begati.pdf": {
    "statusi": "dështuar",
-   "gabimi": "HTTP 404",
+   "gabimi": "SSLError: HTTPSConnectionPool(host='www.vetevendosje.org', port=443): Max retries exceeded with url: /zotimet-siguri-dhe-begati.pd | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
    "provuar": "2026-12-31",
-   "grupi": "programet-e-partive",
-   "titulli": "VV, Zotimet: Siguri dhe Begati — programi 2025-2029 (zgjedhjet 28.12.2025)"
+   "grupi": "lidhjet-verifikuara",
+   "titulli": ""
   },
   "https://askapi.rks-gov.net/Custom/2a8846dc-069c-4e5f-b440-aa5909ca495a.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2a8846dc-069c-4e5f-b440 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2a8846dc-069c-4e5f-b440 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM3 2026 (24.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/306b51e2-7cb4-4bbd-b51c-1646490cfafa.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/306b51e2-7cb4-4bbd-b51c | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/306b51e2-7cb4-4bbd-b51c | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM2 2026 (23.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/2886e942-34a6-4aa4-b38c-065cb962934f.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2886e942-34a6-4aa4-b38c | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/2886e942-34a6-4aa4-b38c | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM1 2026 (26.10.2026)"
   },
   "https://askapi.rks-gov.net/Custom/c986eade-e7e5-413c-8948-f6e065652d9c.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/c986eade-e7e5-413c-8948 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/c986eade-e7e5-413c-8948 | Internet Archive: <urlopen error _ssl.c:994: The handshake operation timed out>",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, 2025 (2.10.2026)"
   },
   "https://askapi.rks-gov.net/Custom/9325edf3-82a0-4b9b-aea6-e6b6b3133958.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/9325edf3-82a0-4b9b-aea6 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/9325edf3-82a0-4b9b-aea6 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM4 2025"
   },
   "https://askapi.rks-gov.net/Custom/0bbb3d76-ffea-4572-9c17-f340ef2aa51f.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/0bbb3d76-ffea-4572-9c17 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/0bbb3d76-ffea-4572-9c17 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Anketa e Fuqisë Punëtore, TM3 2025"
@@ -17830,19 +17830,75 @@
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Gratë dhe burrat në Kosovë 2024–2025 (29.12.2026)"
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-1.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Kurti-1-6cb8700d.pdf",
+   "teksti": "kryeministri.rks-gov.net/Kurti-1-6cb8700d.txt",
+   "bajte": 4692645,
+   "sha256": "0ba19e4f37250ddbc541b8cf10140cd5e9a7dd0518f43e3d9ff03a922a22fe2a",
+   "arkivuar": "2026-12-31",
+   "kontrolluar": "2026-12-31",
+   "grupi": "qeveria-vetevleresim",
+   "titulli": "Kryeministria, Të arriturat kryesore të Qeverisë Kurti 1",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Kurti-2-87daf4f5.pdf",
+   "teksti": "kryeministri.rks-gov.net/Kurti-2-87daf4f5.txt",
+   "bajte": 6811571,
+   "sha256": "386159ea35e31324ebf752f4284a14b0ca52855c374c36d1e26a752f6ff87eda",
+   "arkivuar": "2026-12-31",
+   "kontrolluar": "2026-12-31",
+   "grupi": "qeveria-vetevleresim",
+   "titulli": "Kryeministria, Të arriturat kryesore të Qeverisë Kurti 2 (botimi në faqen e të arriturave)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-3.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Kurti-3-057952b3.pdf",
+   "teksti": "kryeministri.rks-gov.net/Kurti-3-057952b3.txt",
+   "bajte": 5741161,
+   "sha256": "8c36c37eeda771f6c53f2953a5c5e9f1faa6c5421e028f977e7c4df159deb710",
+   "arkivuar": "2026-12-31",
+   "kontrolluar": "2026-12-31",
+   "grupi": "qeveria-vetevleresim",
+   "titulli": "Kryeministria, Të arriturat kryesore të Qeverisë Kurti 3",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-4-100-diteshi.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Kurti-4-100-diteshi-c03aec7d.pdf",
+   "teksti": "kryeministri.rks-gov.net/Kurti-4-100-diteshi-c03aec7d.txt",
+   "bajte": 5859266,
+   "sha256": "9e33e011387e8ec360b7fab3b787b75ed826e50d7f031c8af34f1089f8a9764f",
+   "arkivuar": "2026-12-31",
+   "kontrolluar": "2026-12-31",
+   "grupi": "qeveria-vetevleresim",
+   "titulli": "Kryeministria, Qeveria Kurti 4 – 100 ditëshi",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
   }
  },
  "azhurnuar": "2026-12-31",
  "permbledhje": {
-  "ruajtur": 1224,
+  "ruajtur": 1228,
   "dështuar": 62,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
   "privat": 9,
   "pret shikim": 0,
-  "bajte": 2787353846,
+  "bajte": 2810458489,
   "kufiri": 3000000000,
-  "total_urla": 1269
+  "total_urla": 1273
  }
 }
