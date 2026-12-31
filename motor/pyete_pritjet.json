@@ -3125,5 +3125,297 @@
    "undefined",
    "NaN"
   ]
+ },
+ {
+  "q": "Sa kosovarë jetojnë jashtë?",
+  "ka": [
+   "526.988"
+  ],
+  "te_gjitha": [
+   "526.988"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa kosovarë jetojnë në Gjermani?",
+  "ka": [
+   "211.916"
+  ],
+  "te_gjitha": [
+   "211.916"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse po ikin njerëzit nga Kosova?",
+  "ka": [
+   "bashkim me familjen",
+   "27%"
+  ],
+  "te_gjitha": [
+   "bashkim me familjen",
+   "27%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Nga cila komunë kanë ikur më shumë njerëz?",
+  "ka": [
+   "Junik",
+   "Prishtinë"
+  ],
+  "te_gjitha": [
+   "Junik",
+   "Prishtinë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz kanë ikur nga Suhareka?",
+  "ka": [
+   "24.242",
+   "53"
+  ],
+  "te_gjitha": [
+   "24.242",
+   "53"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz u larguan nga Kosova në 2023?",
+  "ka": [
+   "21,244"
+  ],
+  "te_gjitha": [
+   "21,244"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra kanë pronë?",
+  "ka": [
+   "14%",
+   "85%"
+  ],
+  "te_gjitha": [
+   "14%",
+   "85%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz janë analfabetë?",
+  "ka": [
+   "2,3%",
+   "74%"
+  ],
+  "te_gjitha": [
+   "2,3%",
+   "74%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa para dërgon diaspora?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A mund të votojë diaspora?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa të larguar nga puna ka?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse u largua ministri?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse u larguan serbët nga Kosova?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa kosovarë punojnë në Gjermani?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa kosovarë janë në burg në Zvicër?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gjermanë jetojnë në Kosovë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa emigrantë jetojnë në Kosovë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz jetojnë jashtë qytetit në Pejë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa deputetë u larguan nga seanca?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa emigrantë kanë hyrë në Kosovë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "526.988",
+   "211.916",
+   "111.932",
+   "bashkim me familjen",
+   "36.054",
+   "29,656",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz janë ende të zhvendosur nga lufta?",
+  "ka": [
+   "15.533"
+  ],
+  "te_gjitha": [
+   "15.533"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
  }
 ]

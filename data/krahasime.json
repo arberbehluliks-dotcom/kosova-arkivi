@@ -251,6 +251,27 @@
    "nota": "Seri me ndërprerje pas 2022: vlerat e reja nuk krahasohen drejtpërdrejt me të vjetrat."
   },
   {
+   "id": "zhv",
+   "t": "Sa njerëz janë ende të zhvendosur brenda Kosovës?",
+   "u": "persona brenda Kosovës",
+   "d": {
+    "2008": 20218,
+    "2016": 16557,
+    "2017": 16413,
+    "2018": 16209,
+    "2019": 16151,
+    "2020": 16027,
+    "2021": 15683,
+    "2022": 15646,
+    "2023": 15641,
+    "2024": 15582,
+    "2025": 15533
+   },
+   "k": "line",
+   "src": "IDMC (Qendra për Monitorimin e Zhvendosjes së Brendshme), sipas ASK-së: Zhvendosja e popullsisë si pasojë e luftës 1998–1999, 31.12.2026, Tab. 1",
+   "nota": "Njerëz që u detyruan të largohen nga shtëpia në luftën 1998–1999 ose në mars 2004 dhe jetojnë ende diku tjetër në Kosovë. Për vitet 2009–2015 raporti nuk jep shifra."
+  },
+  {
    "id": "une",
    "t": "Sa është papunësia?",
    "u": "% (15–64 vjeç)",

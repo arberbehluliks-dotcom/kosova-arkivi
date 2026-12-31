@@ -1,0 +1,64 @@
+{
+ "id": "gjinia-2024",
+ "viti": 2024,
+ "kontrolluar": "2026-12-31",
+ "burimi": "ASK, «Profili gjinor i Kosovës», Regjistrimi 2024 (30.12.2026), f. 11, 12 dhe 15",
+ "url": "https://askapi.rks-gov.net/Custom/7b417422-5ff3-4711-aa9e-c19c997f486a.pdf",
+ "rreshtat": [
+  [
+   "prona",
+   "🏠",
+   "Pronarët e banesave",
+   "nga 100 pronarë",
+   14,
+   85,
+   "nga pronarët e banesave"
+  ],
+  [
+   "puna",
+   "💼",
+   "Jetojnë kryesisht nga puna e vet",
+   "nga 100 gra dhe nga 100 burra",
+   19,
+   36,
+   ""
+  ],
+  [
+   "tjere",
+   "👨‍👩‍👧",
+   "I mbajnë të tjerët",
+   "nga 100 gra dhe nga 100 burra",
+   56,
+   38,
+   ""
+  ],
+  [
+   "uni",
+   "🎓",
+   "Kanë kryer universitetin",
+   "nga 100 gra dhe nga 100 burra, mosha 10+",
+   17,
+   17,
+   ""
+  ],
+  [
+   "dok",
+   "📜",
+   "Me doktoraturë",
+   "nga 100 veta me doktoraturë",
+   32,
+   68,
+   "nga personat me doktoraturë"
+  ],
+  [
+   "ana",
+   "✏️",
+   "Nuk dinë shkrim e lexim",
+   "nga 100 analfabetë",
+   74,
+   26,
+   "nga personat analfabetë"
+  ]
+ ],
+ "analfabete": 2.3
+}

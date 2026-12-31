@@ -1,0 +1,444 @@
+{
+ "id": "migrimi-2024",
+ "viti": 2024,
+ "kontrolluar": "2026-12-31",
+ "burimi": "ASK, Regjistrimi 2024: «Migrimi Kosovar» (2.12.2026)",
+ "url": "https://askapi.rks-gov.net/Custom/6b16b865-61f2-41d6-b9db-0717d2b8dbb4.pdf",
+ "shenim": "Numërohen njerëzit që familjarët në Kosovë i treguan se jetojnë jashtë 12 muaj ose më shumë, dhe ata që u regjistruan vetë në internet. ASK thotë se vlerësimet e tjera japin pothuajse dy herë më shumë njerëz me origjinë nga Kosova (f. 29).",
+ "gjithsej": 526988,
+ "burra": 296685,
+ "gra": 230303,
+ "popullsia": 1602515,
+ "ardhur": 71511,
+ "pa_komune": 13,
+ "shtetet": [
+  [
+   "🇩🇪",
+   "Gjermani",
+   211916
+  ],
+  [
+   "🇨🇭",
+   "Zvicër",
+   111932
+  ],
+  [
+   "🇸🇪",
+   "Suedi",
+   25030
+  ],
+  [
+   "🇦🇹",
+   "Austri",
+   24922
+  ],
+  [
+   "🇮🇹",
+   "Itali",
+   24607
+  ],
+  [
+   "🇫🇷",
+   "Francë",
+   23958
+  ],
+  [
+   "🇺🇸",
+   "SHBA",
+   17416
+  ],
+  [
+   "🇸🇮",
+   "Slloveni",
+   14228
+  ],
+  [
+   "🇧🇪",
+   "Belgjikë",
+   11364
+  ],
+  [
+   "🇬🇧",
+   "Britani e Madhe",
+   6141
+  ],
+  [
+   "🌍",
+   "Shtete të tjera",
+   55474
+  ]
+ ],
+ "arsyet": [
+  [
+   "👨‍👩‍👧",
+   "bashkim me familjen",
+   142859
+  ],
+  [
+   "💼",
+   "punë",
+   120600
+  ],
+  [
+   "❔",
+   "nuk dihet",
+   103789
+  ],
+  [
+   "🧾",
+   "arsye të tjera",
+   50892
+  ],
+  [
+   "👶",
+   "kanë lindur jashtë",
+   34904
+  ],
+  [
+   "🤲",
+   "mirëqenie sociale",
+   33770
+  ],
+  [
+   "🕊️",
+   "lufta 1998–1999",
+   26957
+  ],
+  [
+   "🎓",
+   "shkollim",
+   9706
+  ],
+  [
+   "🩺",
+   "shëndet",
+   3511
+  ]
+ ],
+ "periudhat": [
+  [
+   "deri më 1989",
+   20728
+  ],
+  [
+   "1990–1999",
+   106582
+  ],
+  [
+   "2000–2009",
+   74150
+  ],
+  [
+   "2010–2019",
+   111227
+  ],
+  [
+   "2020–prill 2024",
+   77224
+  ],
+  [
+   "kanë lindur jashtë",
+   34904
+  ],
+  [
+   "viti nuk dihet",
+   102173
+  ]
+ ],
+ "kolonat": [
+  "popullsia",
+  "ardhur nga jashtë",
+  "jashtë Kosovës",
+  "ardhur nga komuna të tjera",
+  "dalë në komuna të tjera"
+ ],
+ "komunat": {
+  "Deçan": [
+   27775,
+   868,
+   12763,
+   2829,
+   4922
+  ],
+  "Gjakovë": [
+   78699,
+   3384,
+   32785,
+   6961,
+   9648
+  ],
+  "Drenas": [
+   48079,
+   1287,
+   15148,
+   6803,
+   11674
+  ],
+  "Gjilan": [
+   82980,
+   7994,
+   34338,
+   10659,
+   8980
+  ],
+  "Dragash": [
+   28896,
+   815,
+   7232,
+   410,
+   3894
+  ],
+  "Istog": [
+   33008,
+   1484,
+   14895,
+   2284,
+   4945
+  ],
+  "Kaçanik": [
+   27716,
+   1312,
+   9854,
+   2429,
+   5568
+  ],
+  "Klinë": [
+   30503,
+   1161,
+   13927,
+   5527,
+   6677
+  ],
+  "Fushë Kosovë": [
+   63949,
+   4837,
+   12311,
+   31848,
+   4374
+  ],
+  "Kamenicë": [
+   22868,
+   1334,
+   11182,
+   1098,
+   11228
+  ],
+  "Mitrovicë e Jugut": [
+   64742,
+   2247,
+   21814,
+   7114,
+   8612
+  ],
+  "Leposaviq": [
+   9485,
+   46,
+   106,
+   16,
+   364
+  ],
+  "Lipjan": [
+   55044,
+   2138,
+   15990,
+   5775,
+   8778
+  ],
+  "Novobërdë": [
+   4493,
+   289,
+   1212,
+   1588,
+   1476
+  ],
+  "Obiliq": [
+   22815,
+   896,
+   4825,
+   5127,
+   5733
+  ],
+  "Rahovec": [
+   41799,
+   967,
+   20909,
+   820,
+   6297
+  ],
+  "Pejë": [
+   82745,
+   4004,
+   36054,
+   8954,
+   8734
+  ],
+  "Podujevë": [
+   70975,
+   1785,
+   21111,
+   3397,
+   20301
+  ],
+  "Prishtinë": [
+   227466,
+   14303,
+   45717,
+   59597,
+   21904
+  ],
+  "Prizren": [
+   147246,
+   6914,
+   45391,
+   13007,
+   7348
+  ],
+  "Skënderaj": [
+   40664,
+   1625,
+   16651,
+   4026,
+   14243
+  ],
+  "Shtime": [
+   24308,
+   698,
+   7251,
+   3694,
+   4693
+  ],
+  "Shtërpcë": [
+   10771,
+   93,
+   434,
+   346,
+   2071
+  ],
+  "Suharekë": [
+   45749,
+   1138,
+   24242,
+   1605,
+   6264
+  ],
+  "Ferizaj": [
+   109255,
+   3820,
+   33503,
+   17860,
+   6828
+  ],
+  "Viti": [
+   35566,
+   1540,
+   16802,
+   3270,
+   6806
+  ],
+  "Vushtrri": [
+   61528,
+   1529,
+   22541,
+   4550,
+   11077
+  ],
+  "Zubin Potok": [
+   3385,
+   17,
+   349,
+   188,
+   233
+  ],
+  "Zveçan": [
+   2867,
+   4,
+   124,
+   9,
+   411
+  ],
+  "Malishevë": [
+   43888,
+   796,
+   21281,
+   3846,
+   8037
+  ],
+  "Junik": [
+   3943,
+   351,
+   2337,
+   448,
+   788
+  ],
+  "Mamushë": [
+   5607,
+   246,
+   520,
+   51,
+   104
+  ],
+  "Hani i Elezit": [
+   8533,
+   502,
+   1018,
+   560,
+   1332
+  ],
+  "Graçanicë": [
+   18486,
+   720,
+   641,
+   8075,
+   479
+  ],
+  "Ranillug": [
+   2481,
+   65,
+   91,
+   206,
+   153
+  ],
+  "Partesh": [
+   3240,
+   105,
+   376,
+   394,
+   114
+  ],
+  "Kllokot": [
+   3041,
+   80,
+   555,
+   707,
+   323
+  ],
+  "Mitrovicë e Veriut": [
+   7920,
+   117,
+   695,
+   219,
+   884
+  ]
+ },
+ "faqet": "Tab. 6 (f. 21), 9 (f. 29), 14 (f. 36–37), 18 (f. 53), 19 (f. 56), 22 (f. 65)",
+ "vitet_regjistrimi": {
+  "2018": 15644,
+  "2019": 17749,
+  "2020": 13798,
+  "2021": 17544,
+  "2022": 21366,
+  "2023": 21644
+ },
+ "vitet": {
+  "2021": 42728,
+  "2022": 41553,
+  "2023": 21244,
+  "2024": 37451,
+  "2025": 29656
+ },
+ "vitet_burimi": [
+  "ASK, Popullsia e Kosovës 2025, vlerësim (korrik 2026)",
+  "https://askapi.rks-gov.net/Custom/9f5f2359-b58c-413f-8a5a-3e8fb76c33a7.pdf"
+ ],
+ "vitet_shenim": "Vlerësimi vjetor i ASK-së (Popullsia e Kosovës), jo regjistrimi. Regjistrimi jep më pak (p.sh. 21.366 për 2022), sepse numëron vetëm ata që u regjistruan dhe që e treguan vitin."
+}

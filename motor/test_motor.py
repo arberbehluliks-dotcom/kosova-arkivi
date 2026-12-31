@@ -426,6 +426,22 @@ def test_pohimet_e_qeverise():
     assert (round(3500 / 383.5), round(4600 / 755.7), round(7000 / 942.1, 1)) == (9, 6, 7.4)
 
 
+def test_asnje_funksion_i_dyfishte():
+    """31.12.2026: një funksion i ri me emrin e një të vjetri (drawMig) e prishi skedën «Migrimi» pa asnjë gabim në konsolë."""
+    import re, collections
+    f = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    d = [k for k, v in collections.Counter(re.findall(r"^function (\w+)\(", f, re.M)).items() if v > 1]
+    assert not d, d
+
+
+def test_migrimi_2024():
+    """31.12.2026: komunat, shtetet, arsyet dhe periudhat japin totalin e ASK-së; lëvizjet e brendshme bilancohen."""
+    D = json.load(open(os.path.join(_rrenja(), "data", "migrimi-2024.json"), encoding="utf-8")); K = D["komunat"]
+    assert len(K) == 38 and [sum(v[i] for v in K.values()) for i in range(5)] == [1602515, 71511, 526988 - D["pa_komune"], 226297, 226297]
+    for f in ("shtetet", "arsyet"): assert sum(r[2] for r in D[f]) == D["gjithsej"] == D["burra"] + D["gra"], f
+    assert sum(r[1] for r in D["periudhat"]) == D["gjithsej"]
+
+
 def test_jetesa_silc_dhe_teknologjia():
     """31.12.2026: komunat japin totalin e Kosovës; pragu €100 (deri 2022) nuk përzihet me €200."""
     l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))

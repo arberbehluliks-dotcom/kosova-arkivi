@@ -763,6 +763,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
 - **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.
 
+## 31.12.2026 (97) — Kosovarët jashtë, gratë dhe burrat, të zhvendosurit nga lufta (v262)
+
+- **«Migrimi Kosovar 2024»** (ASK, 2.12.2026): `data/migrimi-2024.json`: 526.988 të regjistruar jashtë, sipas shtetit, arsyes, periudhës dhe 38 komunave; lëvizjet mes komunave. Të gjitha shumat dalin saktësisht. ASK thotë se numri i vërtetë është pothuajse dyfish (f. 29).
+- **Dy burime të ASK-së për largimet në vit:** vlerësimi vjetor (42.728 në 2021 … 29.656 në 2025) dhe regjistrimi (më pak). Në faqe përdoret vetëm vlerësimi vjetor.
+- **«Profili gjinor»** (30.12.2026): `data/gjinia-2024.json`. **Të zhvendosurit nga lufta** (31.12.2026): seri 2008–2025 (IDMC).
+- **Rishikimi i pavarur** kapi para publikimit: funksioni i ri `drawMig` mbishkruante të vjetrin dhe prishte skedën «Migrimi» (tani ka test kundër emrave të dyfishtë), dhe pyetje që kapeshin gabim.
+- **Popullsia 2024:** ASK jep 1.602.515 (gjithë banorët rezidentë) dhe 1.585.566 (persona në banesa të zakonshme; dok. 7ad0666b). Faqja ia atribuonte gabimisht të parën ZKM-së; u ndreq. **Për t’u kontrolluar:** a krahasohet rënia −8,9% me të njëjtën bazë të vitit 2011 (1.739.825 kundrejt 1.780.021).
+- **Radha në Chrome:** «Gratë dhe burrat 2024–2025» (6a638822), «Parashikimi i popullsisë 2025–2060», «TIK 2026», Atlasi, buxheti 2027.
+
 ## 31.12.2026 (96) — A i përballojnë familjet shpenzimet? Interneti dhe pajisjet sipas komunave (v261)
 
 - **SILC 2025** (ASK, 30.12.2026) dhe shtatë anketat 2018–2024 u lexuan në Chrome: `data/jetesa-silc.json`. Tregues i ri në kryefaqe «Shpenzim i papritur €200» (46,6%), dy grafikë ndër vite (mishi, ngrohja), «Pyete Kosovën». **Kujdes:** deri në 2022 pyetja ishte për €100, nga 2023 për €200; nuk krahasohen. Në 2019 pushimi dhe mishi janë të dyja 32,0% / 68,0% edhe në faqet e brendshme (f. 16–17), pra kështu i ka botuar ASK.
