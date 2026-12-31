@@ -831,7 +831,8 @@
    "faqja": "https://mamushe.rks-gov.net/raporti-i-vjetor-punes-janar-dhjetor-2025-3/",
    "data": "2026-11-25",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026 (turqisht). Raporti i shëndetësisë dhe mirëqenies sociale 2025, Mamushë; asnjë projekt i planit nuk lidhet. Për t'u kontrolluar: buxheti i shpenzuar 390.464,87 €."
   },
   {
    "id": "qeveria",
@@ -841,7 +842,8 @@
    "faqja": "https://kryeministri.rks-gov.net/sr/izvestaj-o-ex-post-evaluaciji-zakona-br-08-l-177-o-institutu-za-zlocine-pocinjene-tokom-rata-na-kosovu/",
    "data": "2026-11-24",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026 (serbisht, 19 faqe). Vlerësimi i Ligjit 08/L-177, miratuar me vendimin 02/13 të 23.11.2026; lidhur me MD 3.2.1. Për t'u kontrolluar: buxheti 2025 398.262,80 € (f. 13); zërat e listuar nuk mblidhen në këtë shumë."
   },
   {
    "id": "k-gracanice",
@@ -873,7 +875,8 @@
    "faqja": "https://suhareke.rks-gov.net/plani-punes-i-kksb-per-2027-2/",
    "data": "2026-12-15",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Plani 2027 i Këshillit për Siguri në Suharekë: gjashtë mbledhje sipas temave; pa projekte me vlerë."
   },
   {
    "id": "k-suhareke",
@@ -894,7 +897,8 @@
    "faqja": "https://gjakova.rks-gov.net/mbledhja-11-pika-6-plani-i-punes-se-kksb-se-per-vitin-2027/",
    "data": "2026-12-13",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Plani 2027 i Këshillit për Siguri në Gjakovë: 15 objektiva, ndër ta kamera shtesë në rrugët kryesore; pa vlera."
   },
   {
    "id": "k-gjakove",
@@ -937,7 +941,8 @@
    "faqja": "https://gjakova.rks-gov.net/sr/radovi-na-poboljsanju-skolskih-prostora-u-okviru-projekta-zelena-generacija-2/",
    "data": "2026-12-10",
    "gjetur": "2026-12-22",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026 (serbisht, 3 faqe). Gjakova anuloi më 08.12.2026 tenderin për hapësirat shkollore «Gjenerata e Gjelbër»: asnjë ofertë. Projekti nuk është në listën e projekteve komunale."
   },
   {
    "id": "k-haniielezit",
