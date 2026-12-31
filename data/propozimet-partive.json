@@ -1,12 +1,13 @@
 {
- "pershkrim": "Propozime konkrete të partive, krah për krah. 'null' do të thotë se shifra/angazhimi nuk u gjet në pjesën e lexuar të dokumentit, JO se partia nuk e ka. VV nuk është përfshirë sepse nuk e ka publikuar programin.",
- "azhurnuar": "2026-11-28",
+ "pershkrim": "Propozime konkrete të partive, krah për krah. 'null' do të thotë se shifra/angazhimi nuk u gjet në pjesën e lexuar të dokumentit, JO se partia nuk e ka.",
+ "azhurnuar": "2026-12-31",
  "burimet": {
   "AAK": "dokument_aak_2026",
   "PDK": "dokument_pdk_2025",
-  "LDK": "dokument_ldk_2024"
+  "LDK": "dokument_ldk_2024",
+  "VV": "dokument_vv_2025"
  },
- "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026-2029 (zgjedhjet e 7 qershorit 2026), PDK 2025 (28 dhjetor 2025), LDK Programi Politik, botimi i tretë (dhjetor 2024; nuk është programi i 113 zotimeve 2026, që është PDF me imazh). Faqet e LDK janë të përafërta. VV nuk e ka publikuar programin.",
+ "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026-2029 (zgjedhjet e 7 qershorit 2026), PDK 2025 (28 dhjetor 2025), LDK Programi Politik, botimi i tretë (dhjetor 2024; nuk është programi i 113 zotimeve 2026, që është PDF me imazh). Faqet e LDK janë të përafërta. VV: programi «Zotimet: Siguri dhe Begati» për zgjedhjet e 28 dhjetorit 2025; nuk gjetëm program tjetër për 7 qershorin 2026.",
  "rreshta": [
   {
    "sektori": "Ekonomia",
@@ -19,6 +20,10 @@
    "LDK": {
     "vlera": "5% në vit; PBB 13–14 mld € në fund të mandatit",
     "vendi": "f. 43"
+   },
+   "VV": {
+    "vlera": "PBB 12 miliardë € në vitin 2026 (projeksion); PBB për banor mbi 10,000 € gjatë mandatit",
+    "vendi": "Letra"
    }
   },
   {
@@ -28,7 +33,11 @@
     "vlera": "1.1 mld € (2026), deri 1.5 mld €/vit",
     "vendi": "f. 5, 32"
    },
-   "PDK": null
+   "PDK": null,
+   "VV": {
+    "vlera": "ekzekutim vjetor mbi 1 miliard €",
+    "vendi": "Projektet kapitale"
+   }
   },
   {
    "sektori": "Pagat",
@@ -37,7 +46,11 @@
     "vlera": "500 €",
     "vendi": "f. 5, 33, 37"
    },
-   "PDK": null
+   "PDK": null,
+   "VV": {
+    "vlera": "500 € në fillim të mandatit, rritje çdo vit; pa tatim",
+    "vendi": "Letra; Punëtorët"
+   }
   },
   {
    "sektori": "Pagat",
@@ -53,6 +66,10 @@
    "LDK": {
     "vlera": "koeficienti nga 110 € në 150 € që në javën e parë",
     "vendi": "f. 43"
+   },
+   "VV": {
+    "vlera": "rritja vazhdon sipas buxhetit; paga mesatare publike mbi 1,000 €",
+    "vendi": "Letra; Punëtorët"
    }
   },
   {
@@ -63,7 +80,11 @@
     "vendi": "f. 37; f. 63"
    },
    "PDK": null,
-   "shenim": "Dokumenti i AAK ka dy shifra të ndryshme (40% dhe 50%) në vende të ndryshme."
+   "shenim": "Dokumenti i AAK ka dy shifra të ndryshme (40% dhe 50%) në vende të ndryshme.",
+   "VV": {
+    "vlera": "pagë më e lartë me licencimin e avancuar të mësimdhënësve (pa përqindje)",
+    "vendi": "Shkolla"
+   }
   },
   {
    "sektori": "Pagat",
@@ -72,7 +93,8 @@
     "vlera": "+45%",
     "vendi": "f. 37"
    },
-   "PDK": null
+   "PDK": null,
+   "VV": null
   },
   {
    "sektori": "Pensionet",
@@ -88,6 +110,10 @@
    "LDK": {
     "vlera": "asnjë pension nën 150 €",
     "vendi": "f. 43"
+   },
+   "VV": {
+    "vlera": "rritja vazhdon me buxhetin dhe reformën pensionale; 150 € në kohën e programit, dhjetor 2025 (pa shifër të re)",
+    "vendi": "Letra"
    }
   },
   {
@@ -100,6 +126,10 @@
    "PDK": {
     "vlera": "50 €/muaj për çdo fëmijë deri 16 vjeç",
     "vendi": "§2.3"
+   },
+   "VV": {
+    "vlera": "dyfishim: 60–90 € për fëmijë; nëna lehona e papunë 500 €/muaj për 6 muaj",
+    "vendi": "Familja"
    }
   },
   {
@@ -112,6 +142,10 @@
    "PDK": {
     "vlera": "0% deri 400 €; 8% për 400–800 €; 10% mbi 800 €",
     "vendi": "§1.1"
+   },
+   "VV": {
+    "vlera": "0% deri në pagën minimale (500 €)",
+    "vendi": "Punëtorët"
    }
   },
   {
@@ -124,6 +158,10 @@
    "PDK": {
     "vlera": "biznese me qarkullim deri 10,000 € të liruara",
     "vendi": "§1.3"
+   },
+   "VV": {
+    "vlera": "6,000 € e para e fitimit vjetor të biznesit individual pa tatim; amortizim i përshpejtuar",
+    "vendi": "Punëtorët; Prodhimtari"
    }
   },
   {
@@ -140,7 +178,8 @@
    "LDK": {
     "vlera": "heqje e TVSH-së në shportën bazë të konsumit",
     "vendi": "f. 45"
-   }
+   },
+   "VV": null
   },
   {
    "sektori": "Taksat",
@@ -156,7 +195,8 @@
    "LDK": {
     "vlera": "heqje e TVSH-së në faturat e energjisë elektrike",
     "vendi": "f. 45, ~56"
-   }
+   },
+   "VV": null
   },
   {
    "sektori": "Taksat",
@@ -166,7 +206,8 @@
    "LDK": {
     "vlera": "2% kthim për blerësit",
     "vendi": "f. 45"
-   }
+   },
+   "VV": null
   },
   {
    "sektori": "Shëndetësia",
@@ -182,6 +223,10 @@
    "LDK": {
     "vlera": "premium 3.5% punëdhënësi + 3.5% punëmarrësi (~140 mln €/vit)",
     "vendi": "~f. 98"
+   },
+   "VV": {
+    "vlera": "funksionalizim përfundimtar pas hyrjes në fuqi të ligjit (pa shifra)",
+    "vendi": "Mbrojtja e shëndetit"
    }
   },
   {
@@ -192,7 +237,8 @@
    "LDK": {
     "vlera": "synim 5% e PBB-së (aktualisht 3.3%); 1 mjek familjeje për 1,500 banorë",
     "vendi": "~f. 88–92"
-   }
+   },
+   "VV": null
   },
   {
    "sektori": "Shëndetësia",
@@ -205,6 +251,10 @@
    "LDK": {
     "vlera": "7 spitale të përgjithshme (~100 mln €); qendër e re spitalore QKUK 500 mln € në 6 vjet; barna gjenerike falas për sëmundje kronike",
     "vendi": "~f. 92, 94, 97"
+   },
+   "VV": {
+    "vlera": "spitale të reja në Mitrovicë e Ferizaj; poliklinika në 6 komuna; barnat esenciale deri 100 mln €; listë e barnave të rimbursueshme",
+    "vendi": "Mbrojtja e shëndetit"
    }
   },
   {
@@ -214,7 +264,8 @@
     "vlera": "6% e PBB-së",
     "vendi": "f. 63"
    },
-   "PDK": null
+   "PDK": null,
+   "VV": null
   },
   {
    "sektori": "Arsimi",
@@ -223,6 +274,10 @@
    "PDK": {
     "vlera": "fond 30 mln €/vit",
     "vendi": "§7.9"
+   },
+   "VV": {
+    "vlera": "dyfishim i buxhetit për bursa; edhe për kolegjet private",
+    "vendi": "Studentët"
    }
   },
   {
@@ -239,6 +294,10 @@
    "LDK": {
     "vlera": "80 çerdhe të reja në 4 vjet (~60 mln €); synim 95% përfshirje 3–6 vjeç",
     "vendi": "~f. 107"
+   },
+   "VV": {
+    "vlera": "më shumë fëmijë në çerdhe publike, bono për çerdhet jopublike; parafillori për të gjithë fëmijët 5–6 vjeç",
+    "vendi": "Shkolla"
    }
   },
   {
@@ -249,7 +308,8 @@
    "LDK": {
     "vlera": "maksimumi 20 nxënës (~30 mln € për hapësira)",
     "vendi": "~f. 107"
-   }
+   },
+   "VV": null
   },
   {
    "sektori": "Energjia",
@@ -265,6 +325,10 @@
    "LDK": {
     "vlera": "central me gaz 500 MW (~500 mln €), ndërtim 4–5 vjet",
     "vendi": "f. 53, ~54"
+   },
+   "VV": {
+    "vlera": "kapacitete të reja nga linjiti me gazifikim (pa MW)",
+    "vendi": "Letra; Energjia"
    }
   },
   {
@@ -281,6 +345,10 @@
    "LDK": {
     "vlera": "mbyllje e Kosovës A; Kosova B rehabilitohet nga 520 në 560 MW (~50 mln €)",
     "vendi": "f. 55, ~54"
+   },
+   "VV": {
+    "vlera": "Kosova B modernizohet, Kosova A rehabilitohet; kapaciteti neto nga 610 në 855 MW",
+    "vendi": "Energjia"
    }
   },
   {
@@ -297,6 +365,10 @@
    "LDK": {
     "vlera": "parqe solare 500 MW + erë 500 MW; 32% e konsumit final nga burime të ripërtëritshme",
     "vendi": "~f. 54, 55"
+   },
+   "VV": {
+    "vlera": "erë 135 → 305 MW; diell 30 → 250 MW; bateri 170 MW / 340 MWh; 20% e konsumit nga burime të pastra",
+    "vendi": "Energjia"
    }
   },
   {
@@ -313,6 +385,10 @@
    "LDK": {
     "vlera": "anëtarësim sa më i shpejtë (pa afat)",
     "vendi": "f. 15, 25"
+   },
+   "VV": {
+    "vlera": "përshpejtim i përgatitjeve për anëtarësim (pa afat)",
+    "vendi": "Mbrojtja"
    }
   },
   {
@@ -329,6 +405,10 @@
    "LDK": {
     "vlera": "marrja e statusit të vendit kandidat (pa afat)",
     "vendi": "f. 15, 25"
+   },
+   "VV": {
+    "vlera": "statusi i vendit kandidat; të gjithë kapitujt e mbyllur deri në 2030",
+    "vendi": "Politika e jashtme"
    }
   },
   {
@@ -345,7 +425,8 @@
    "LDK": {
     "vlera": "njohje reciproke; pa pretendime territoriale",
     "vendi": "f. 16"
-   }
+   },
+   "VV": null
   },
   {
    "sektori": "Politika e jashtme",
@@ -358,6 +439,10 @@
    "LDK": {
     "vlera": "2% e PBB-së",
     "vendi": "f. 117"
+   },
+   "VV": {
+    "vlera": "mbi 1 miliard € për ushtrinë në 4 vjet (pa % të PBB-së)",
+    "vendi": "Mbrojtja"
    }
   },
   {
@@ -367,7 +452,11 @@
     "vlera": "lirim nga tatimi në fitim për 5 vjet",
     "vendi": "f. 70"
    },
-   "PDK": null
+   "PDK": null,
+   "VV": {
+    "vlera": "garanci shtetërore për kredi, deri 100 mln € investime",
+    "vendi": "Mërgata"
+   }
   },
   {
    "sektori": "Politika e jashtme",
@@ -377,6 +466,10 @@
    "LDK": {
     "vlera": "njohje nga 5 shtetet e BE-së që ende nuk e njohin Kosovën",
     "vendi": "f. 17, 25"
+   },
+   "VV": {
+    "vlera": "thellim i marrëdhënieve me shtetet mosnjohëse (pa numër)",
+    "vendi": "Politika e jashtme"
    }
   }
  ]

@@ -1,6 +1,6 @@
 {
  "pershkrim": "Indeks i programeve zgjedhore të partive: çështja, përmbledhja, vendi në dokument. Vetëm ajo që është lexuar në dokumentin zyrtar; mungesa e një rreshti NUK do të thotë se partia nuk e trajton.",
- "azhurnuar": "2026-12-17",
+ "azhurnuar": "2026-12-31",
  "burimet": {
   "AAK": {
    "titulli": "Programi Zgjedhor 2026-2029 (PDF, 129 faqe; titulli konfirmuar nga dokumenti)",
@@ -28,7 +28,12 @@
    "statusi": "lexuar i plotë me OCR me rrotullim (17.12.2026); indeksuar vetëm çështjet që përputhen me indeksin ekzistues. Çështje pa rresht LDK (p.sh. gjinia, personat me aftësi të kufizuara, uji, media) NUK do të thotë se LDK nuk i trajton — nuk u gjet zotim i qartë për to në broshurë."
   },
   "VV": {
-   "statusi": "programi nuk është publikuar; shfaqet «pa të dhëna»"
+   "titulli": "VV, «Zotimet: Siguri dhe Begati», programi për zgjedhjet e 28.12.2025 (mandati 2025–2029)",
+   "url": "https://vetevendosje.ch/programi-vv/",
+   "pdf": "https://www.vetevendosje.org/zotimet-siguri-dhe-begati.pdf",
+   "referenca": "seksioni i programit (24 fusha, letra dhe pesë vendimet e para)",
+   "statusi": "lexuar i plotë (31.12.2026): letra hyrëse, pesë vendimet e para dhe të 24 fushat në faqen e degës së VV-së në Zvicër (vetevendosje.ch), e cila lidh PDF-në zyrtare në vetevendosje.org; PDF-ja u radhit për arkivim.",
+   "paralajmerim": "Ky është programi i zgjedhjeve të 28 dhjetorit 2025. Për zgjedhjet e 7 qershorit 2026 nuk gjetëm program tjetër të publikuar. Faqja e mëparshme e zotimeve në vetevendosje.org u hoq (404, 17.12.2026)."
   }
  },
  "ceshtjet": [
@@ -44,6 +49,10 @@
     "PDK": {
      "permbledhje": "Autonomi e universiteteve, cilësi e mësimdhënies, kërkim shkencor dhe bashkëpunim ndërkombëtar.",
      "vendi": "§7.8"
+    },
+    "VV": {
+     "permbledhje": "Arsimi falas në universitetet publike vazhdon (u realizua në mandatin e parë); profilizim dhe buxhetim sipas performancës; konvikt i ri dhe tri salla biblioteke në Qendrën e Studentëve.",
+     "vendi": "Studentët; Shkolla – universiteti – dija"
     }
    },
    "fjale_kyce": "universitet fakultet arsim i larte studim"
@@ -64,6 +73,10 @@
     "LDK": {
      "permbledhje": "Punëdhënësi që punëson të diplomuar deri në 25 vjeç merr 500 € në muaj për 6–12 muaj; programi financon 15,000 vende pune në vit; fond kombëtar 40 mln € për AI, inovacion dhe startup-e.",
      "vendi": "zotimet 6, 73–74, f. 7, 63–64"
+    },
+    "VV": {
+     "permbledhje": "Fondi i Inovacionit për start-up-et; parqe inovacioni dhe inkubatorë në komuna e universitete; Kulla TIK në Prishtinë.",
+     "vendi": "Inovacioni dhe teknologjia"
     }
    },
    "fjale_kyce": "startup te rinj punesim sipermarrje"
@@ -84,6 +97,10 @@
     "LDK": {
      "permbledhje": "Trepça: 200 mln € brenda mandatit (buxhet dhe PPP) për linja përpunimi; zona industriale dhe klasterë sektorialë në çdo rajon; lehtësime tatimore për eksportuesit (mbi 50% të prodhimit për eksport); mbështetje për NVM-të me garanci kreditore dhe grante; aviokompani kombëtare (70 mln € publike + ~100 mln € private).",
      "vendi": "zotimet 53–56, 64, 66, f. 46–47, 56–57"
+    },
+    "VV": {
+     "permbledhje": "Banka Zhvillimore; 1 miliard € garanci shtetërore për kredi investimi në prodhim; amortizim i përshpejtuar; atashetë ekonomikë për investime të huaja.",
+     "vendi": "Prodhimtari e ndërmarrësia; Politika e jashtme"
     }
    },
    "fjale_kyce": "biznes investim investitor ndermarrje"
@@ -104,6 +121,10 @@
     "LDK": {
      "permbledhje": "Eko-Fond 50 mln € për mbeturinat dhe zonat e ndotura; standarde të ajrit, ujit dhe tokës sipas BE-së; pesëfishim i inspektorëve të ndërtimit dhe mjedisit; funksionalizim i laboratorëve të mjedisit; përafrim me EU Green Deal.",
      "vendi": "zotimet 105–113, f. 85–89"
+    },
+    "VV": {
+     "permbledhje": "Informim në kohë reale për ajrin; mbyllje e të gjitha deponive ilegale; aksion shtetëror për mbrojtjen e natyrës dhe ripyllëzim.",
+     "vendi": "Mjedisi"
     }
    },
    "fjale_kyce": "mjedis ajr ndotje mbetur riciklim deponi"
@@ -124,6 +145,10 @@
     "LDK": {
      "permbledhje": "120 mln € investim publik në infrastrukturë digjitale (cloud qeveritar, broadband universal); të gjitha shërbimet publike online brenda mandatit përmes e-Kosova të unifikuar; qendër digjitale për diasporën; Fond Kombëtar i AI-së 40 mln €.",
      "vendi": "zotimet 72–75, f. 63–64"
+    },
+    "VV": {
+     "permbledhje": "Arka fiskale digjitale dhe faturë elektronike; shërbime konsullore digjitale; padi dhe gjykim online; subvencione bujqësore me aplikim nga shtëpia.",
+     "vendi": "Financat publike; Mërgata; Drejtësia; Prodhimi – ekonomia bujqësore"
     }
    },
    "fjale_kyce": "dixhital digjital e-qeverisje teknologji"
@@ -140,6 +165,10 @@
     "PDK": {
      "permbledhje": "Vetëm tërthorazi: mbështetje për nënat e reja dhe rritje e pjesëmarrjes së grave në tregun e punës.",
      "vendi": "§2.4"
+    },
+    "VV": {
+     "permbledhje": "«Superpuna» për gratë: 6 muaj pagë minimale nga shteti; 1,000 gra ushtarake; buxhet për klubet sportive të vajzave.",
+     "vendi": "Gratë; Mbrojtja; Sportet"
     }
    },
    "fjale_kyce": "gra grua gjinor barazi nena"
@@ -160,6 +189,10 @@
     "LDK": {
      "permbledhje": "Teatër i Operës dhe Baletit (25 mln €); modernizim i Muzeut Kombëtar (15 mln €); fond kulturor vjetor 10 mln €; Stadium Kombëtar me 30,000 vende; kompleks sportiv kombëtar 110 mln € në katër vite; pesë stadiume rajonale (12 mln € secili); 50 mln € për salla sportive shkollore.",
      "vendi": "zotimet 85–104, f. 73–83"
+    },
+    "VV": {
+     "permbledhje": "200 milionë € për industrinë kreative; rrjet kinemash publike; 250 milionë € për 20 stadiume; Lojërat Mesdhetare 2030.",
+     "vendi": "Arti; Sportet"
     }
    },
    "fjale_kyce": "kultur sport art trashegimi stadium"
@@ -180,6 +213,10 @@
     "LDK": {
      "permbledhje": "Autostrada e Anamoravës dhe Magjistralja e Pejës ndërtohen njëkohësisht; përfundim i të gjitha magjistraleve brenda mandatit; Unaza e Jashtme e Prishtinës (rreth 300 mln €); hekurudha rreth 100 mln € në tri projekte (Xërxë–Prizren ~25 mln €, Klinë–Pejë ~22 mln €, Hani i Elezit–Fushë Kosovë).",
      "vendi": "zotimet 67–69, f. 58–59"
+    },
+    "VV": {
+     "permbledhje": "Hekurudha Gjakovë–Shkodër; autostrada e Gjilanit deri në Dheun e Bardhë; rruga e Dukagjinit; Prizren–Tetovë; Porti i thatë.",
+     "vendi": "Infrastruktura e së ardhmes"
     }
    },
    "fjale_kyce": "rruge autostrad hekurudh tren infrastruktur"
@@ -196,6 +233,10 @@
     "LDK": {
      "permbledhje": "Brezovica dhe Peja si resorte ndërkombëtare skijimi (rreth 200 mln €); Sharri park kombëtar dhe ekoturizëm; Dukagjini: grante deri 80% të investimeve private në bujtina rurale dhe rrugë turistike «Dukagjini Trail».",
      "vendi": "zotimet 58–60, f. 51–52"
+    },
+    "VV": {
+     "permbledhje": "Deri 500 milionë € për Brezovicën; Qendra turistike Dukagjini në Pejë dhe Rugovë.",
+     "vendi": "Turizmi malor"
     }
    },
    "fjale_kyce": "turiz destinacion"
@@ -212,6 +253,10 @@
     "LDK": {
      "permbledhje": "Gjykata/dhoma të specializuara për krimet ekonomike dhe korrupsionin e nivelit të lartë; reformë e Këshillit Gjyqësor dhe Prokurorial; veting në polici; mbrojtje ligjore për denoncuesit.",
      "vendi": "zotimet 48–51, f. 42–44"
+    },
+    "VV": {
+     "permbledhje": "Prokurori e re e specializuar kundër krimit të organizuar dhe korrupsionit (sipas modelit të SPAK); Zyra Hetimore Disiplinore.",
+     "vendi": "Drejtësia"
     }
    },
    "fjale_kyce": "korrupsion"
@@ -232,6 +277,10 @@
     "LDK": {
      "permbledhje": "Anëtarësim në NATO brenda mandatit përmes partneritetit strategjik me SHBA-në; njohje nga shumica e anëtarëve të OKB-së.",
      "vendi": "zotimet 33–35, f. 30–31"
+    },
+    "VV": {
+     "permbledhje": "Statusi i vendit kandidat; të gjithë kapitujt e mbyllur deri në vitin 2030; përshpejtim i përgatitjeve për NATO-n dhe më shumë marrëveshje SOFA.",
+     "vendi": "Politika e jashtme; Mbrojtja"
     }
    },
    "fjale_kyce": "be bashkim evropian nato anetaresim"
@@ -260,6 +309,10 @@
     "PDK": {
      "permbledhje": "Arsim gjithëpërfshirës për fëmijët me nevoja të veçanta, pakicat dhe zonat rurale.",
      "vendi": "§7.10"
+    },
+    "VV": {
+     "permbledhje": "Program i zgjeruar për nxënësit me nevoja të veçanta: logoped, psikolog, aktivitete sportive dhe rekreative.",
+     "vendi": "Shkolla – universiteti – dija"
     }
    },
    "fjale_kyce": "aftesi te kufizuara handikap paaftesi"
@@ -276,6 +329,10 @@
     "PDK": {
      "permbledhje": "Mbrojtje e lumenjve, liqeneve dhe ujit të pijshëm; trajtim i ujërave të zeza.",
      "vendi": "§4.4"
+    },
+    "VV": {
+     "permbledhje": "400 milionë € për pesë diga (Firajë, Dragaçinë, Pollatë, Desivojcë, Kuçicë); ujësjellës në çdo vendbanim; impiante të vogla për ujërat e zeza; ujitje.",
+     "vendi": "Letra; Ujërat; Prodhimi – ekonomia bujqësore"
     }
    },
    "fjale_kyce": "uje ujit ujitje lumenj kanalizim"
@@ -296,6 +353,10 @@
     "LDK": {
      "permbledhje": "Veting në polici; forcim i policimit në lagje për sigurinë e shkollave; Qendër Kombëtare kundër Ekstremizmit dhe Terrorizmit në bashkëpunim me EUROPOL dhe INTERPOL.",
      "vendi": "zotimet 24, 51–52, f. 21, 44"
+    },
+    "VV": {
+     "permbledhje": "Pensionim i parakohshëm, nga 63 deri në 55 vjeç; reformë e gradave; njësia e dronëve dhe antidronëve; modernizim i menaxhimit të kufirit.",
+     "vendi": "Siguria dhe policia"
     }
    },
    "fjale_kyce": "polic siguri krim"
@@ -316,6 +377,10 @@
     "LDK": {
      "permbledhje": "Zotime me shuma: QKUK e re me 38 klinika (500 mln €, dy faza në 6 vite), pajisje mjekësore 100 mln € në dy vitet e para, Fond i Sigurimeve Shëndetësore me kontribute 3.5% + 3.5% (viti i parë nga buxheti, rreth 150 mln €), kartelë shëndetësore kombëtare 30 mln €, mbulim i garantuar i barnave esenciale, linjë 24-orëshe për shëndetin mendor, spital rajonal në Mitrovicë.",
      "vendi": "zotimet 12–20, f. 12–17"
+    },
+    "VV": {
+     "permbledhje": "Kontroll i plotë mjekësor (check-up) për çdo qytetar brenda vitit; spitale të reja në Mitrovicë e Ferizaj; poliklinika në gjashtë komuna; barnat esenciale deri 100 milionë €.",
+     "vendi": "Mbrojtja e shëndetit"
     }
    },
    "fjale_kyce": "spital qkuk shendetesi mjek ilac"
@@ -348,6 +413,10 @@
     "LDK": {
      "permbledhje": "Standard i ri kombëtar për hyrje në profesionin e mësuesit, me qendër kombëtare testimi dhe rangim meritor (nuk prek mësuesit aktualë); modulet e AI dhe kodimit në kurrikulë nga klasa e katërt.",
      "vendi": "zotimet 25, 76, f. 22, 65"
+    },
+    "VV": {
+     "permbledhje": "Licencim shtetëror dhe pagë më e lartë me licencimin e avancuar; bonus për mësimdhënësit me doktoraturë në shkollat e mesme të komunave më të largëta; 5 gjimnaze të specializuara; rishikim i teksteve.",
+     "vendi": "Shkolla – universiteti – dija"
     }
    },
    "fjale_kyce": "mesues shkoll arsim para"

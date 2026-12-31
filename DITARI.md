@@ -37,7 +37,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 12. **🔁 Aktivitetet e bartura nga plani në plan** — krahaso PKZH 2021-2025 me SKZH/PKZH 2025-2027 dhe projektligjet 2026-2028; shëno ato që përsëriten. Rregulli në faqe thotë «Së shpejti»: pas zbatimit hiqe këtë fjalë.
 13. **Klasifikimi letër/terren për aktivitetet e reja** — çdo hyrje e re te realizimi.json kërkon hyrje te realizimi-matja.json (ndertimi.py ndalon ndryshe).
 14. **Faqet `rks-gov.net` refuzojnë serverët e GitHub-it** (17.12) — *rruga rezervë u ndërtua në të njëjtën ditë (`motor/rezerva.py`): motori dhe arkivimi marrin kopjen e Internet Archive kur faqja zyrtare refuzon; mbetet të shihet në ekzekutimin e parë nëse Internet Archive i arrin këto faqe.* 248 lidhje dhe 2 burime të motorit (vendimet e Qeverisë) nuk arrihen nga workflow-t, pra përditësimi automatik nga kryeministri.rks-gov.net nuk funksionon. Zgjidhje për t'u provuar: leximi përmes Internet Archive (`web.archive.org/web/2026/...`) ose një runner/ndërmjetës në Evropë. Deri atëherë këto burime përditësohen në seancë.
-15. **Lidhje burimesh me 404/500 (Roja, 17.12):** amkmk.rks-gov.net (raporti ZKA 2023 MKRS), epi.yale.edu/measure/2024/EPI, vetevendosje.org (zotimet 2025-2029), pdk.info (programi 2026) dhe një kopje e PDK-së, taxsummaries.pwc.com, internationalbudget.org. Për secilën: gjej adresën e re në faqen e institucionit ose lidhe me kopjen te `arkivi/`. Lista e përditësuar është te njoftimi «⚠️ Roja» në GitHub.
+15. **Lidhje burimesh me 404/500 (Roja, 17.12):** amkmk.rks-gov.net (raporti ZKA 2023 MKRS), epi.yale.edu/measure/2024/EPI, vetevendosje.org (zotimet 2025-2029 — zgjidhur 31.12: programi gjendet te vetevendosje.ch), pdk.info (programi 2026) dhe një kopje e PDK-së, taxsummaries.pwc.com, internationalbudget.org. Për secilën: gjej adresën e re në faqen e institucionit ose lidhe me kopjen te `arkivi/`. Lista e përditësuar është te njoftimi «⚠️ Roja» në GitHub.
 
 ## Presin vendimin e pronarit
 
@@ -52,6 +52,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Autori / «Rreth nesh».
 
 ## Regjistri i seancave
+
+### 31.12.2026 — programi i VV-së në platformë
+- **Gjetja:** programi zyrtar i VV-së «Zotimet: Siguri dhe Begati» (zgjedhjet 28.12.2025, mandati 2025–2029) gjendet te faqja e degës së VV-së në Zvicër, https://vetevendosje.ch/programi-vv/ (lidhja e dhënë nga pronari), me PDF në vetevendosje.org/zotimet-siguri-dhe-begati.pdf. Platforma deri tani shkruante «VV nuk e ka publikuar programin», gjë që nuk qëndron më.
+- **Lexuar i plotë** në shfletues: letra e Kurtit, «Pesë vendimet e para», 24 fusha. Për zgjedhjet e 7.6.2026 nuk gjetëm program tjetër të VV-së.
+- **Futur:** qëndrimi i VV-së te 36 pohimet e «Kush e thotë?» (`pohimet-partive.json`), te 16 nga 18 çështjet (`programet-partive.json`; pa rresht: media, banesat për çiftet e reja), te 21 nga 29 propozimet krah për krah (`propozimet-partive.json`, edhe kolona VV në faqe) dhe te «Çfarë u premtua në fushatë» (4 parti). Burimi `vvprog` → vetevendosje.ch. Referencat janë sipas seksionit, jo faqes së PDF-së.
+- **Verifikim i pavarur** (agjent i veçantë, me shfletues): asnjë shifër e shpikur, asnjë qëndrim i gabuar; 8 korrigjime formulimi u zbatuan (gazi natyror «nuk e përmend», check-up «brenda vitit», arsimi falas si masë e realizuar, «mësimdhënës me doktoraturë», PBB 12 mld € «në 2026, projeksion», pensioni 150 € «në dhjetor 2025», Kosova A, diaspora).
+- **Arkivimi:** PDF-ja u shtua te `data/arkivi-shtese.json`; roboti po e arkivon. Shell-i i seancës nuk i arrin vetevendosje.org/.ch.
+- **Mbetet:** pas arkivimit, të shtohen numrat e faqeve të PDF-së te `vendi` dhe të kontrollohet që PDF-ja = teksti i faqes; zotimet e VV-së (p.sh. 5 vendimet e para: paga e 13-të, ligji për çmimet tavan, pakoja kundër inflacionit 200 mln €) të lidhen me ndjekjen e realizimit te «Qeveria 2026-2030».
 
 ### 17.12.2026 (mbrëmje) — kontrollet automatike
 - **Porta e cilësisë** (`.github/workflows/porta.yml`): në çdo push ekzekuton `kontrollo_gjithcka.py`; kur dështon hap issue «❌ Porta e cilësisë nuk kaloi» (pronari merr email), e mbyll kur kalon.
