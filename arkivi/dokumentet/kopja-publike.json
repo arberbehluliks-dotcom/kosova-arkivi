@@ -2459,6 +2459,30 @@
   "sha256": "96d0ffb3db21d1a53d6206e9b6da4c0be01aa8ce384ded696b177e21e42f26b2",
   "wayback": "https://web.archive.org/web/20260608021450/https://kryeministri.rks-gov.net/wp-content/uploads/2024/12/Kosovo-2024-Report-SQ.pdf"
  },
+ "kryeministri.rks-gov.net/Kurti-1-6cb8700d.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-1.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "0ba19e4f37250ddbc541b8cf10140cd5e9a7dd0518f43e3d9ff03a922a22fe2a",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Kurti-2-87daf4f5.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "386159ea35e31324ebf752f4284a14b0ca52855c374c36d1e26a752f6ff87eda",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Kurti-3-057952b3.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-3.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "8c36c37eeda771f6c53f2953a5c5e9f1faa6c5421e028f977e7c4df159deb710",
+  "wayback": ""
+ },
+ "kryeministri.rks-gov.net/Kurti-4-100-diteshi-c03aec7d.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-4-100-diteshi.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "9e33e011387e8ec360b7fab3b787b75ed826e50d7f031c8af34f1089f8a9764f",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Lista-e-Koncept-Dokumenteve-2024-date-24-janar-2024-92-db6a7fdc.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2024/01/Lista-e-Koncept-Dokumenteve-2024-date-24-janar-2024-92.pdf",
   "pret_hapesire": "2026-12-31",
@@ -4364,6 +4388,12 @@
   "sha256": "da7f35fb92fedabf2fbdd2bbc70b820fae6283736c5c3ef29a7e6a80406aea91",
   "wayback": "https://web.archive.org/web/20260607101619/https://me.rks-gov.net/wp-content/uploads/2023/04/Ang-Raporti-Progresi-per-vitin-2022-Strategjia-Minerare-e-Republikes-se-Kosoves-2012-2025.pdf"
  },
+ "me.rks-gov.net/PROGRESS-REPORT-FOR-2024-OF-THE-KOSOVO-ENERGY-STRATEGY-IMPLEMENTATION--0f8d78bb.pdf": {
+  "burimi": "https://me.rks-gov.net/wp-content/uploads/2026/01/PROGRESS-REPORT-FOR-2024-OF-THE-KOSOVO-ENERGY-STRATEGY-IMPLEMENTATION-PROGRAM-KESIP-FOR-THE-PERIOD-2022-2025.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "5f0c62137693334319a66b5b659d275d2d38a6067587d237fcbb870432ba8cb9",
+  "wayback": ""
+ },
  "me.rks-gov.net/Plani-Institucional-2026-2028-i-Ministrise-se-Ekonomise-7e403e3f.pdf": {
   "burimi": "https://me.rks-gov.net/wp-content/uploads/2026/04/Plani-Institucional-2026-2028-i-Ministrise-se-Ekonomise.pdf",
   "pret_hapesire": "2026-12-31",
@@ -4624,7 +4654,8 @@
   "burimi": "https://mkk.rks-gov.net/docs/strategy-home/rs_l/STRATEGIJA%20ZA%20ZA%C5%A0TITU%20I%20PROMOVISANJE%20PRAVA%20ZAJEDNICA%20I%20NJIHOVIH%20PRIPADNIKA%202023%20-%202027_compressed.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "df330d8d07a3d779b9febdc90ccc4833620b81c2bf6a69280f0ff1aa60e8002a",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "mmphi.rks-gov.net/1-Shq---HZKos---Pjesa-tekstuale-1120-a291df53.pdf": {
   "burimi": "https://mmphi.rks-gov.net/DivisionDocs/1 Shq - HZKos - Pjesa tekstuale 1120.pdf",
@@ -4660,7 +4691,8 @@
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/AnnouncementFiles/2025_49f0ac70-a0b9-4086-910b-a2d67c03ede6.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "c2b537972e7ebef531665ff98b3e1ffa21426d3b12bd4ce234b53e1afcf59dff",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "mmphi.rks-gov.net/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e-8aef3fb4.pdf": {
   "burimi": "https://mmphi.rks-gov.net/MMPHIFolder/LegislationDocs/2026_6af47790-b2ee-4ff0-8764-6df60bc0057e.pdf",
@@ -4847,7 +4879,7 @@
   "pret_hapesire": "2026-12-31",
   "sha256": "0bef47564a48abcf972ea8fa39c0d4c5d92014edde8d53d922f984ee6fa04611",
   "wayback": "",
-  "wayback_gabim": 404
+  "wayback_gabim": 429
  },
  "mpb.rks-gov.net/Plani-i-Performances-2026-e744e76b.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12474/Plani%20i%20Performances%202026.pdf",
@@ -4889,8 +4921,7 @@
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12475/Raporti%20i%20Performanc%C3%ABs.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "d4bee19b76f766e8a79ce6da07165c8957a3fea698531f142e6b50305570bd71",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": ""
  },
  "mpb.rks-gov.net/Raporti-i-Performanc-s-p-r-vitin-2025-IPK-db0d2d2b.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12477/Raporti%20i%20Performanc%C3%ABs%20p%C3%ABr%20vitin%202025%2C%20%20IPK.pdf",
@@ -4980,8 +5011,7 @@
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/03/DownloadDocument-55.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "56de0823438d174b493ebf9f71f3d0af8cc6918319f4c2ad6dae5fb849c892d6",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": ""
  },
  "msh.rks-gov.net/DownloadDocument-8-d3d84a63.xlsx": {
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/04/DownloadDocument-8.xlsx",
@@ -5005,8 +5035,7 @@
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2024/03/Plani48340205.7347.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "7a3a3e11c94fc7099778a269f1c3ed62de9832fb1771c99a7c66b977e45cbc0f",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": ""
  },
  "msh.rks-gov.net/Protokolli-Klinik-Trajtimi-i-semundjes-se-sheqerit-tip-2-me-antidiabet-d18c54c6.pdf": {
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/10/Protokolli-Klinik-Trajtimi-i-semundjes-se-sheqerit-tip-2-me-antidiabetike-oral-te-te-rriturit.pdf",
@@ -6621,6 +6650,12 @@
   "burimi": "https://seerural.org/wp-content/uploads/2022/12/State-of-the-art-of-the-viticulture-and-wine-sector-in-the-western-balkans.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "046335393fa734c05ecf250c72e68a34cd1ae23d557e74604ff81e9a511fb54e",
+  "wayback": ""
+ },
+ "shkk.rks-gov.net/UA-GZ-MD-NR-14_2023-NJEK-03.01.24-df38a458.pdf": {
+  "burimi": "https://shkk.rks-gov.net/wp-content/uploads/2024/05/UA-GZ-MD-NR-14_2023-NJEK-03.01.24.pdf",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "a1d6ec4bc8587cfbeca194d5a1e1113ac607c4b1af8adaedc9ac93e590feb43c",
   "wayback": ""
  },
  "shskukadmin.rks-gov.net/Raporti-i-punes-2024-janar-dhjetor-SHSKUK-i-aprovuar-1-ebf3272a.pdf": {
