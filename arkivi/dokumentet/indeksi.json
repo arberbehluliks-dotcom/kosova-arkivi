@@ -17749,21 +17749,21 @@
   },
   "https://gllogoc.rks-gov.net/wp-content/uploads/2026/12/Plani-i-punes-te-KK-per-vitin-2027.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='gllogoc.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/Pl | Internet Archive: <urlopen error [Errno 111] Connection refused>",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Drenas: Plani i punës së Kuvendit të Komunës për vitin 2027"
   },
   "https://peja.rks-gov.net/wp-content/uploads/2026/12/103.1.-Plani-i-Punes-se-Kuvendit-Komunal-Peje-per-vitin-2027.xlsx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/103.1 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/103.1 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Pejë: Plani i Punës së Kuvendit të Komunës së Pejës për vitin 2027"
   },
   "https://peja.rks-gov.net/wp-content/uploads/2026/12/108.1.-Plani-i-Punes-se-KKSB-se-per-vitin-2027.docx": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/108.1 | Internet Archive: <urlopen error timed out>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='peja.rks-gov.net', port=443): Max retries exceeded with url: /wp-content/uploads/2026/12/108.1 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
    "provuar": "2026-12-31",
    "grupi": "Komunat",
    "titulli": "Komuna e Pejë: Plani i Punës së KKSB-së për vitin 2027"
@@ -17909,7 +17909,7 @@
   },
   "https://askapi.rks-gov.net/Custom/e07c811d-803f-404b-bce8-424fdb1de866.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/e07c811d-803f-404b-bce8 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/e07c811d-803f-404b-bce8 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Njoftim: korrigjimi i profileve të komunave, ReKos 2024 (21.12.2026)"
@@ -18020,44 +18020,65 @@
   },
   "https://askapi.rks-gov.net/Custom/6b16b865-61f2-41d6-b9db-0717d2b8dbb4.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/6b16b865-61f2-41d6-b9db | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/6b16b865-61f2-41d6-b9db | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Migrimi Kosovar, ReKos 2024 (2.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/7b417422-5ff3-4711-aa9e-c19c997f486a.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/7b417422-5ff3-4711-aa9e | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/7b417422-5ff3-4711-aa9e | Internet Archive: <urlopen error [Errno 111] Connection refused>",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Profili gjinor në Kosovë, ReKos 2024 (30.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/5c19a027-b5b0-44f1-9135-500e0f6e6f1d.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/5c19a027-b5b0-44f1-9135 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/5c19a027-b5b0-44f1-9135 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Zhvendosja e popullsisë si pasojë e luftës 1998–1999, ReKos 2024 (31.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/6a638822-16fb-4b7f-9f45-2352985f2226.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/6a638822-16fb-4b7f-9f45 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/6a638822-16fb-4b7f-9f45 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Gratë dhe burrat në Kosovë 2024–2025 (29.12.2026)"
   },
   "https://askapi.rks-gov.net/Custom/75241190-9596-40ca-b5a9-1de8c99941ed.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/75241190-9596-40ca-b5a9 | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/75241190-9596-40ca-b5a9 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Parashikimi i popullsisë së Kosovës 2025–2060 (2.7.2026)"
+  },
+  "https://askapi.rks-gov.net/Custom/41e8abf8-e814-45c7-933c-e070122cf342.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/41e8abf8-e814-45c7-933c | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa TIK në ekonomitë familjare 2026 (23.10.2026)"
+  },
+  "https://askapi.rks-gov.net/Custom/1aa7822d-469a-49dc-a52f-083befe12ba2.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/1aa7822d-469a-49dc-a52f | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa TIK në ekonomitë familjare 2025 (3.3.2026)"
+  },
+  "https://askapi.rks-gov.net/Custom/563a6abd-175b-49b6-b73a-8bf0a65464a1.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/563a6abd-175b-49b6-b73a | Internet Archive: u kalua (kufiri i kohës për këtë ekzekutim)",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa TIK në ekonomitë familjare 2024 (3.11.2025)"
   }
  },
  "azhurnuar": "2026-12-31",
  "permbledhje": {
   "ruajtur": 1231,
-  "dështuar": 78,
+  "dështuar": 81,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
@@ -18065,6 +18086,6 @@
   "pret shikim": 0,
   "bajte": 2834979531,
   "kufiri": 3000000000,
-  "total_urla": 1292
+  "total_urla": 1295
  }
 }
