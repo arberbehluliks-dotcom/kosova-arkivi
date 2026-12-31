@@ -38,6 +38,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("ARS", R / "data" / "arsimi-2025-26.json", "json", "ARS"),
     ("D", R / "data" / "observations.json", "shifrat", "D"),
     ("KBX", R / "data" / "komunat-buxheti-2026.json", "json", "KBX"),
+    ("BEF", R / "data" / "be-fushat.json", "json", "BEF"),
     ("JOA", R / "data" / "joaktiviteti.json", "json", "JOA"),
     ("PQV", R / "data" / "pohimet-qeverise.json", "json", "PQV"),
     ("JET", R / "data" / "komunat-jetesa-2024.json", "json", "JET"),

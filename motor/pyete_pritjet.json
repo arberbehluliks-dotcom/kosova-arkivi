@@ -101,7 +101,7 @@
  {
   "q": "Vizat",
   "ka": [
-   "Nuk kam të dhëna"
+   "Kufijtë, vizat dhe siguria"
   ],
   "nuk": [
    "undefined"
@@ -143,7 +143,7 @@
   ],
   "nuk": [
    "Rruga drejt BE-së",
-   "0 nga 7",
+   "1 nga 38",
    "undefined"
   ]
  },
@@ -156,7 +156,7 @@
   ],
   "nuk": [
    "Rruga drejt BE-së",
-   "0 nga 7"
+   "1 nga 38"
   ]
  },
  {
@@ -164,7 +164,7 @@
   "ka": [],
   "nuk": [
    "Rruga drejt BE-së",
-   "0 nga 7"
+   "1 nga 38"
   ]
  },
  {
@@ -172,13 +172,13 @@
   "ka": [],
   "nuk": [
    "Rruga drejt BE-së",
-   "0 nga 7"
+   "1 nga 38"
   ]
  },
  {
   "q": "Rruga drejt BE-së",
   "ka": [
-   "0 nga 7"
+   "1 nga 38"
   ],
   "nuk": [
    "undefined"
@@ -2286,10 +2286,10 @@
  {
   "q": "A janë të vërteta të arriturat e Qeverisë?",
   "ka": [
-   "Kontrolluam 14 pohime"
+   "Kontrolluam 15 pohime"
   ],
   "te_gjitha": [
-   "Kontrolluam 14 pohime",
+   "Kontrolluam 15 pohime",
    "Eksporti ndaj importit"
   ],
   "nuk": [
@@ -2299,10 +2299,10 @@
  {
   "q": "Çfarë ka arritur Qeveria Kurti?",
   "ka": [
-   "Kontrolluam 14 pohime"
+   "Kontrolluam 15 pohime"
   ],
   "te_gjitha": [
-   "Kontrolluam 14 pohime",
+   "Kontrolluam 15 pohime",
    "Eksporti ndaj importit"
   ],
   "nuk": [
@@ -2314,7 +2314,7 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 14 pohime",
+   "Kontrolluam 15 pohime",
    "undefined"
   ]
  },
@@ -2323,7 +2323,7 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 14 pohime",
+   "Kontrolluam 15 pohime",
    "undefined"
   ]
  },
@@ -2332,7 +2332,7 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 14 pohime",
+   "Kontrolluam 15 pohime",
    "undefined"
   ]
  },
@@ -2341,17 +2341,17 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 14 pohime",
+   "Kontrolluam 15 pohime",
    "undefined"
   ]
  },
  {
   "q": "Çfarë arriti Kurti në ekonomi?",
   "ka": [
-   "Kontrolluam 14 pohime"
+   "Kontrolluam 15 pohime"
   ],
   "te_gjitha": [
-   "Kontrolluam 14 pohime"
+   "Kontrolluam 15 pohime"
   ],
   "nuk": [
    "undefined"
@@ -2655,6 +2655,248 @@
   "te_gjitha": [
    "165.364",
    "68% janë nxënës"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa fusha kanë progres sipas raportit të BE-së?",
+  "ka": [
+   "27 nga 38"
+  ],
+  "te_gjitha": [
+   "27 nga 38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A po i afrohemi BE-së?",
+  "ka": [
+   "27 nga 38"
+  ],
+  "te_gjitha": [
+   "27 nga 38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si e vlerëson BE-ja energjinë?",
+  "ka": [
+   "Energjia",
+   "progres i kufizuar"
+  ],
+  "te_gjitha": [
+   "Energjia",
+   "progres i kufizuar"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si e vlerëson Komisioni Evropian bujqësinë?",
+  "ka": [
+   "Bujqësia",
+   "pa progres"
+  ],
+  "te_gjitha": [
+   "Bujqësia",
+   "pa progres"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë thotë raporti i BE-së për gjykatat?",
+  "ka": [
+   "Gjykatat",
+   "pa progres"
+  ],
+  "te_gjitha": [
+   "Gjykatat",
+   "pa progres"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Raporti i BE-së për Shqipërinë",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "27 nga 38",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Raporti i BE-së për Serbinë",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "27 nga 38",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa jemi afruar në rrugën drejt BE-së?",
+  "ka": [
+   "27 nga 38"
+  ],
+  "te_gjitha": [
+   "27 nga 38"
+  ],
+  "nuk": [
+   "Transporti:",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si e vlerëson BE-ja konkurrencën?",
+  "ka": [
+   "Konkurrenca e ndershme"
+  ],
+  "te_gjitha": [
+   "Konkurrenca e ndershme"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si e vlerëson BE-ja pronësinë intelektuale?",
+  "ka": [
+   "Pronësia intelektuale"
+  ],
+  "te_gjitha": [
+   "Pronësia intelektuale"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë thotë raporti i BE-së për politikën e jashtme?",
+  "ka": [
+   "nuk jep notë"
+  ],
+  "te_gjitha": [
+   "nuk jep notë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Raporti i BE-së 2025",
+  "ka": [
+   "35 nga 38"
+  ],
+  "te_gjitha": [
+   "35 nga 38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa fusha pa progres ka Kosova në BE?",
+  "ka": [
+   "11",
+   "Gjykatat"
+  ],
+  "te_gjitha": [
+   "11",
+   "Gjykatat"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si jemi me korrupsionin sipas BE-së?",
+  "ka": [
+   "Lufta kundër korrupsionit"
+  ],
+  "te_gjitha": [
+   "Lufta kundër korrupsionit"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa para jep BE-ja për Kosovën?",
+  "ka": [
+   "61,8",
+   "882,6"
+  ],
+  "te_gjitha": [
+   "61,8",
+   "882,6"
+  ],
+  "nuk": [
+   "14,3",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "35 nga 38 fusha a është e vërtetë?",
+  "ka": [
+   "35 nga 38",
+   "27 nga 38"
+  ],
+  "te_gjitha": [
+   "35 nga 38",
+   "27 nga 38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë thotë Komisioni Evropian për Kosovën?",
+  "ka": [
+   "27 nga 38"
+  ],
+  "te_gjitha": [
+   "27 nga 38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Raporti i progresit 2026",
+  "ka": [
+   "27 nga 38"
+  ],
+  "te_gjitha": [
+   "27 nga 38"
   ],
   "nuk": [
    "undefined",

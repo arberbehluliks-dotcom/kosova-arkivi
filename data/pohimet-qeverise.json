@@ -255,6 +255,23 @@
     " "
    ],
    "sh": "Paga më e lartë €2.090, më e ulëta €523,60, sipas dokumentit të Qeverisë."
+  },
+  {
+   "id": "fushat-be",
+   "ic": "🇪🇺",
+   "v": "ok",
+   "tema": "Progresi drejt BE-së",
+   "q": [
+    "35 nga 38 fusha me progres në raportin 2025",
+    "K2",
+    53
+   ],
+   "b": [
+    "35 nga 38 në raportin 2025",
+    "Komisioni Evropian, Raporti 2025",
+    "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+   ],
+   "sh": "Në raportin e ri, të nëntorit 2026, janë 27 nga 38."
   }
  ]
 }

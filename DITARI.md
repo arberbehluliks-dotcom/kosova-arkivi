@@ -763,6 +763,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
 - **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.
 
+## 31.12.2026 (95) — Raporti i BE-së: të gjitha 38 fushat, 2024–2026 (v260)
+
+- **Gjetja:** «Rruga drejt BE-së» mbulonte 7 fusha dhe thoshte 0 me progres të mirë; raporti 2026 ka 38 fusha me notë progresi: 1 e mirë (lëvizja e kapitalit), 9 disi, 17 e kufizuar, 11 pa progres. Fusha me progres: 36 (2024), 35 (2025), 27 (2026). Kapitulli 31 nuk ka notë progresi.
+- **Të dhënat:** `data/be-fushat.json`, nga raportet në arkiv. Rishikimi i pavarur: 228 nga 228 vlera të sakta.
+- **Pohimi i Qeverisë «35 nga 38»** u vërtetua për raportin 2025 (dokumenti e thotë vetë vitin, f. 53) → «Përputhet». Shënimi i mëparshëm se raporti 2025 mungon në arkiv ishte i gabuar.
+- **Faqja:** moduli «Integrimi evropian», karta në kryefaqe, «Pyete Kosovën» (15+ raste). Ngjyra e treguesit nuk u ndryshua. Data e raportit u ndreq: 4 nëntor 2026 (jo 5).
+- **Në radhë te roboti:** versioni shqip i raportit 2025 (EEAS), për termat zyrtarë.
+- **Pa kontrolluar:** pohimi «14 fusha u ngritën një shkallë» (kërkon raportet 2021–2023, që janë në arkiv).
+
 ## 31.12.2026 (94) — Tregues më vete: «As punojnë, as kërkojnë punë»
 - **Kërkesa e pronarit:** gjysma e njerëzve në moshë pune që nuk numërohen te papunësia të jenë tregues më vete.
 - **Burimet (lexuar në Chrome):** tabela vjetore e ASK-së 2012–2024 (tab1b.px), raporti 2025, TM3 2026 (49,3%; gra 66,4; burra 32,2) dhe arsyet nga regjistrimi 2024 (Tab. 20; nëntë arsye mblidhen saktësisht në 548.896).

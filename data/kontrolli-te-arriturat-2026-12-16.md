@@ -20,4 +20,4 @@ Rregulli: asnjë nga këto shifra nuk hyn te statusi i veprimtarive; mund të sh
 - Katër dokumentet u lexuan nga arkivi: Kurti-1 (3 shkurt – 3 qershor 2020), Kurti-2 (2021–2026), Kurti-3 (11 shkurt – 12 shtator 2026), Kurti-4 (13 shtator – 22 dhjetor 2026).
 - Versioni aktual i Kurti-2 thotë 4:1 për pabarazinë e pagave (me shembullin 2.090 € / 523,60 €), jo 5:1.
 - 14 pohime me burim janë te `data/pohimet-qeverise.json` (skeda «Çfarë thotë Qeveria, çfarë thonë burimet»). Asnjë status aktiviteti nuk preket.
-- Nuk u futën: buxheti 2027 prej 4,27 mld (tabela e ligjit nuk është në arkiv), «35 nga 38 fusha» (Raporti i KE-së 2025 mungon në arkiv), 433 mijë vende pune (të dhëna administrative, nuk krahasohen me anketën), humbjet e ujit, Kurti-1 (masa të vitit 2020 pa burim të pavarur në arkiv).
+- Nuk u futën: buxheti 2027 prej 4,27 mld (tabela e ligjit nuk është në arkiv), «35 nga 38 fusha» (përditësim 31.12.2026: raporti ishte në arkiv nën www.ecoi.net; shifra u vërtetua dhe u fut), 433 mijë vende pune (të dhëna administrative, nuk krahasohen me anketën), humbjet e ujit, Kurti-1 (masa të vitit 2020 pa burim të pavarur në arkiv).

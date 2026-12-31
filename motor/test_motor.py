@@ -426,6 +426,14 @@ def test_pohimet_e_qeverise():
     assert (round(3500 / 383.5), round(4600 / 755.7), round(7000 / 942.1, 1)) == (9, 6, 7.4)
 
 
+def test_be_fushat():
+    """31.12.2026: numrat e fushave sipas raporteve të KE-së; 35 nga 38 (2025) është edhe pohimi i Qeverisë, i verifikuar në raport."""
+    D = json.load(open(os.path.join(_rrenja(), "data", "be-fushat.json"), encoding="utf-8")); R = D["rreshtat"]
+    n = {y: [sum(r[y][1] == p for r in R) for p in range(4)] for y in ("2024", "2025", "2026")}
+    assert len(R) == 38 and n == {"2024": [2, 20, 12, 4], "2025": [3, 20, 14, 1], "2026": [11, 17, 9, 1]}
+    assert all(r[y][0] in (1, 1.5, 2, 2.5, 3) for r in R for y in n) and len({r["n"] for r in R}) == 38
+
+
 def test_joaktiviteti_perputhet_me_punesimin():
     """31.12.2026: tregues më vete me kërkesë të pronarit. Seria del nga punësimi dhe papunësia (dallim deri 0,2 pikë) dhe treguesi në kryefaqe përputhet me të."""
     S = {x["id"]: x["d"] for x in json.load(open(os.path.join(_rrenja(), "data", "krahasime.json"), encoding="utf-8"))["seri"]}

@@ -1,0 +1,751 @@
+{
+ "id": "be-fushat",
+ "kontrolluar": "2026-12-31",
+ "rregulla": "Notat që Komisioni Evropian i jep Kosovës në raportin vjetor, pjesa e parë (f. 3–20). Vetëm fushat ku raporti e thotë shprehimisht progresin: 38 në secilin vit. Kapitulli 31 (politika e jashtme dhe e sigurisë) nuk ka notë progresi, prandaj nuk numërohet. Disa fusha përfshijnë njëra-tjetrën (kapitulli 23 me gjykatat, korrupsionin dhe lirinë e shprehjes; kapitulli 24 me krimin e organizuar). Niveli: 1 = faza e hershme, 2 = një nivel përgatitjeje, 3 = përgatitje mesatare, 4 = nivel i mirë, 5 = përgatitje e përparuar; ,5 = ndërmjet. Progresi: 0 = pa progres, 1 = i kufizuar, 2 = disi progres, 3 = i mirë, 4 = shumë i mirë.",
+ "burimet": {
+  "2024": [
+   "Komisioni Evropian, Raporti për Kosovën 2024",
+   "https://kryeministri.rks-gov.net/wp-content/uploads/2024/12/Kosovo-2024-Report.pdf"
+  ],
+  "2025": [
+   "Komisioni Evropian, Raporti për Kosovën 2025",
+   "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+  ],
+  "2026": [
+   "Komisioni Evropian, Raporti për Kosovën 2026",
+   "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
+  ]
+ },
+ "grupet": [
+  "Themelet",
+  "Tregu i brendshëm",
+  "Ekonomia dhe njerëzit",
+  "Gjelbër dhe lidhje",
+  "Bujqësia dhe rajonet",
+  "Marrëdhëniet me jashtë"
+ ],
+ "rreshtat": [
+  {
+   "g": 0,
+   "ic": "🏛️",
+   "n": "Administrata publike",
+   "k": "",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    2
+   ],
+   "m": "zkm"
+  },
+  {
+   "g": 0,
+   "ic": "📜",
+   "n": "Drejtësia dhe të drejtat e njeriut",
+   "k": "23",
+   "2024": [
+    1.5,
+    1
+   ],
+   "2025": [
+    1.5,
+    1
+   ],
+   "2026": [
+    1.5,
+    1
+   ],
+   "m": "md"
+  },
+  {
+   "g": 0,
+   "ic": "⚖️",
+   "n": "Gjykatat",
+   "k": "",
+   "2024": [
+    1,
+    1
+   ],
+   "2025": [
+    1.5,
+    1
+   ],
+   "2026": [
+    1.5,
+    0
+   ],
+   "m": "md"
+  },
+  {
+   "g": 0,
+   "ic": "🕵️",
+   "n": "Lufta kundër korrupsionit",
+   "k": "",
+   "2024": [
+    1.5,
+    1
+   ],
+   "2025": [
+    1.5,
+    1
+   ],
+   "2026": [
+    1.5,
+    1
+   ],
+   "m": "md"
+  },
+  {
+   "g": 0,
+   "ic": "📰",
+   "n": "Liria e shprehjes",
+   "k": "",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    0
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "zkm"
+  },
+  {
+   "g": 0,
+   "ic": "🛂",
+   "n": "Kufijtë, vizat dhe siguria",
+   "k": "24",
+   "2024": [
+    2,
+    2
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    2
+   ],
+   "m": "mpb"
+  },
+  {
+   "g": 0,
+   "ic": "🚔",
+   "n": "Lufta kundër krimit të organizuar",
+   "k": "",
+   "2024": [
+    1.5,
+    2
+   ],
+   "2025": [
+    1.5,
+    2
+   ],
+   "2026": [
+    2,
+    2
+   ],
+   "m": "mpb"
+  },
+  {
+   "g": 0,
+   "ic": "🏪",
+   "n": "Ekonomia e tregut",
+   "k": "",
+   "2024": [
+    2,
+    3
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    2
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 0,
+   "ic": "🏁",
+   "n": "Aftësia për të konkurruar në Evropë",
+   "k": "",
+   "2024": [
+    1,
+    1
+   ],
+   "2025": [
+    1.5,
+    2
+   ],
+   "2026": [
+    1.5,
+    1
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 0,
+   "ic": "📝",
+   "n": "Prokurimi publik (tenderët)",
+   "k": "5",
+   "2024": [
+    2.5,
+    1
+   ],
+   "2025": [
+    2.5,
+    1
+   ],
+   "2026": [
+    2.5,
+    1
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 0,
+   "ic": "📊",
+   "n": "Statistikat",
+   "k": "18",
+   "2024": [
+    2,
+    2
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    2
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 0,
+   "ic": "🧮",
+   "n": "Kontrolli i parasë publike",
+   "k": "32",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    0
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 1,
+   "ic": "📦",
+   "n": "Lëvizja e mallrave",
+   "k": "1",
+   "2024": [
+    2.5,
+    1
+   ],
+   "2025": [
+    2.5,
+    0
+   ],
+   "2026": [
+    2.5,
+    0
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 1,
+   "ic": "👷",
+   "n": "Lëvizja e punëtorëve",
+   "k": "2",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    0
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 1,
+   "ic": "🛎️",
+   "n": "Hapja e bizneseve dhe shërbimet",
+   "k": "3",
+   "2024": [
+    3,
+    1
+   ],
+   "2025": [
+    3,
+    1
+   ],
+   "2026": [
+    3,
+    1
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 1,
+   "ic": "💶",
+   "n": "Lëvizja e kapitalit dhe pagesat",
+   "k": "4",
+   "2024": [
+    3,
+    1
+   ],
+   "2025": [
+    3,
+    2
+   ],
+   "2026": [
+    3,
+    3
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 1,
+   "ic": "🏢",
+   "n": "Ligjet për kompanitë",
+   "k": "6",
+   "2024": [
+    2,
+    0
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 1,
+   "ic": "💡",
+   "n": "Pronësia intelektuale",
+   "k": "7",
+   "2024": [
+    3,
+    2
+   ],
+   "2025": [
+    3,
+    1
+   ],
+   "2026": [
+    3,
+    1
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 1,
+   "ic": "🤝",
+   "n": "Konkurrenca e ndershme",
+   "k": "8",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    0
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 1,
+   "ic": "🏦",
+   "n": "Bankat dhe sigurimet",
+   "k": "9",
+   "2024": [
+    3,
+    2
+   ],
+   "2025": [
+    3,
+    1
+   ],
+   "2026": [
+    3,
+    2
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 1,
+   "ic": "🩺",
+   "n": "Shëndeti dhe mbrojtja e konsumatorit",
+   "k": "28",
+   "2024": [
+    1,
+    1
+   ],
+   "2025": [
+    1,
+    1
+   ],
+   "2026": [
+    1,
+    1
+   ],
+   "m": "msh"
+  },
+  {
+   "g": 2,
+   "ic": "💻",
+   "n": "Digjitalizimi dhe mediat",
+   "k": "10",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    0
+   ],
+   "m": "me"
+  },
+  {
+   "g": 2,
+   "ic": "🧾",
+   "n": "Tatimet",
+   "k": "16",
+   "2024": [
+    2,
+    2
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 2,
+   "ic": "💹",
+   "n": "Politika ekonomike dhe monetare",
+   "k": "17",
+   "2024": [
+    3,
+    2
+   ],
+   "2025": [
+    3,
+    2
+   ],
+   "2026": [
+    3,
+    1
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 2,
+   "ic": "🧑‍🏭",
+   "n": "Puna dhe mbrojtja sociale",
+   "k": "19",
+   "2024": [
+    1.5,
+    3
+   ],
+   "2025": [
+    2,
+    3
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 2,
+   "ic": "🏭",
+   "n": "Ndërmarrjet dhe industria",
+   "k": "20",
+   "2024": [
+    3,
+    2
+   ],
+   "2025": [
+    3,
+    1
+   ],
+   "2026": [
+    3,
+    1
+   ],
+   "m": "mint"
+  },
+  {
+   "g": 2,
+   "ic": "🔬",
+   "n": "Shkenca dhe kërkimi",
+   "k": "25",
+   "2024": [
+    1,
+    1
+   ],
+   "2025": [
+    1,
+    1
+   ],
+   "2026": [
+    1,
+    0
+   ],
+   "m": "mashti"
+  },
+  {
+   "g": 2,
+   "ic": "🎓",
+   "n": "Arsimi dhe kultura",
+   "k": "26",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "mashti"
+  },
+  {
+   "g": 2,
+   "ic": "🛃",
+   "n": "Dogana",
+   "k": "29",
+   "2024": [
+    3,
+    3
+   ],
+   "2025": [
+    3,
+    2
+   ],
+   "2026": [
+    3,
+    2
+   ],
+   "m": "mfpt"
+  },
+  {
+   "g": 3,
+   "ic": "🚌",
+   "n": "Transporti",
+   "k": "14",
+   "2024": [
+    1,
+    2
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "mmphi"
+  },
+  {
+   "g": 3,
+   "ic": "⚡",
+   "n": "Energjia",
+   "k": "15",
+   "2024": [
+    2,
+    2
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    1
+   ],
+   "m": "me"
+  },
+  {
+   "g": 3,
+   "ic": "🛤️",
+   "n": "Lidhjet me Evropën (rrugë, hekurudhë, rrymë)",
+   "k": "21",
+   "2024": [
+    2,
+    1
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    0
+   ],
+   "m": "mmphi"
+  },
+  {
+   "g": 3,
+   "ic": "🌳",
+   "n": "Mjedisi dhe klima",
+   "k": "27",
+   "2024": [
+    1,
+    1
+   ],
+   "2025": [
+    1,
+    1
+   ],
+   "2026": [
+    1,
+    0
+   ],
+   "m": "mmphi"
+  },
+  {
+   "g": 4,
+   "ic": "🚜",
+   "n": "Bujqësia",
+   "k": "11",
+   "2024": [
+    2,
+    2
+   ],
+   "2025": [
+    2,
+    1
+   ],
+   "2026": [
+    2,
+    0
+   ],
+   "m": "mbpzhr"
+  },
+  {
+   "g": 4,
+   "ic": "🥛",
+   "n": "Siguria e ushqimit",
+   "k": "12",
+   "2024": [
+    2.5,
+    3
+   ],
+   "2025": [
+    3,
+    2
+   ],
+   "2026": [
+    3,
+    0
+   ],
+   "m": "mbpzhr"
+  },
+  {
+   "g": 4,
+   "ic": "🐟",
+   "n": "Peshkimi",
+   "k": "13",
+   "2024": [
+    1,
+    0
+   ],
+   "2025": [
+    1,
+    0
+   ],
+   "2026": [
+    1,
+    1
+   ],
+   "m": "mbpzhr"
+  },
+  {
+   "g": 4,
+   "ic": "🗺️",
+   "n": "Zhvillimi i rajoneve",
+   "k": "22",
+   "2024": [
+    1,
+    2
+   ],
+   "2025": [
+    1,
+    1
+   ],
+   "2026": [
+    1,
+    2
+   ],
+   "m": "mzhr"
+  },
+  {
+   "g": 5,
+   "ic": "🌍",
+   "n": "Tregtia dhe marrëveshjet me jashtë",
+   "k": "30",
+   "2024": [
+    1,
+    1
+   ],
+   "2025": [
+    2,
+    2
+   ],
+   "2026": [
+    2,
+    2
+   ],
+   "m": "mint"
+  }
+ ]
+}
