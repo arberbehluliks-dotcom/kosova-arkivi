@@ -39,6 +39,8 @@ SPEC = [  # (shenja, skedari, forma)
     ("D", R / "data" / "observations.json", "shifrat", "D"),
     ("KBX", R / "data" / "komunat-buxheti-2026.json", "json", "KBX"),
     ("BEF", R / "data" / "be-fushat.json", "json", "BEF"),
+    ("SLC", R / "data" / "jetesa-silc.json", "json", "SLC"),
+    ("TEK", R / "data" / "komunat-teknologjia-2024.json", "json", "TEK"),
     ("JOA", R / "data" / "joaktiviteti.json", "json", "JOA"),
     ("PQV", R / "data" / "pohimet-qeverise.json", "json", "PQV"),
     ("JET", R / "data" / "komunat-jetesa-2024.json", "json", "JET"),

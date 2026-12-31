@@ -1,0 +1,107 @@
+{
+ "id": "jetesa-silc",
+ "kontrolluar": "2026-12-31",
+ "burimi": "ASK, Rezultatet e Anketës mbi të Ardhurat dhe Kushtet e Jetesës (SILC), 2018–2025, kapitulli «Konkluzione»",
+ "shenim": "Përqindja e ekonomive familjare që kanë deklaruar se nuk e përballojnë. Shpenzimi i papritur: €100 në vitet 2018–2022, €200 nga viti 2023, prandaj nuk krahasohen. Pagesat: shuma e «vështirësi të mëdha» dhe «vështirësi».",
+ "viti": 2025,
+ "mostra": 3277,
+ "url": {
+  "2018": "https://askapi.rks-gov.net/Custom/e3a39778-f934-4df3-a594-e828da02a95c.pdf",
+  "2019": "https://askapi.rks-gov.net/Custom/3f93abc0-edc2-40f5-bd14-c1bb769eea54.pdf",
+  "2020": "https://askapi.rks-gov.net/Custom/456661d9-c26c-4b18-b859-02b1edfcff8a.pdf",
+  "2021": "https://askapi.rks-gov.net/Custom/6ada4eb4-218e-49ed-b265-509e928f3934.pdf",
+  "2022": "https://askapi.rks-gov.net/Custom/0e4f8244-38b2-4104-b198-d2ed4b28bb41.pdf",
+  "2023": "https://askapi.rks-gov.net/Custom/eae105cc-1eb7-41c3-b327-0e25782f183b.pdf",
+  "2024": "https://askapi.rks-gov.net/Custom/6331435d-6113-4df9-9b83-b5a965176e44.pdf",
+  "2025": "https://askapi.rks-gov.net/Custom/bc64e07b-acca-4e9b-a642-19e32bedea91.pdf"
+ },
+ "seri": [
+  {
+   "id": "sh200",
+   "ic": "🆘",
+   "t": "një shpenzim të papritur prej €200",
+   "d": {
+    "2023": 55.7,
+    "2024": 48.0,
+    "2025": 46.6
+   }
+  },
+  {
+   "id": "pus",
+   "ic": "🏖️",
+   "t": "një javë pushim larg shtëpisë",
+   "d": {
+    "2018": 69.5,
+    "2019": 68.0,
+    "2020": 57.3,
+    "2021": 56.8,
+    "2022": 54.3,
+    "2023": 43.4,
+    "2024": 53.4,
+    "2025": 45.3
+   }
+  },
+  {
+   "id": "mish",
+   "ic": "🍗",
+   "t": "mish, pulë ose peshk çdo të dytën ditë",
+   "d": {
+    "2018": 61.3,
+    "2019": 68.0,
+    "2020": 54.0,
+    "2021": 43.0,
+    "2022": 49.2,
+    "2023": 36.5,
+    "2024": 42.2,
+    "2025": 38.8
+   }
+  },
+  {
+   "id": "pag",
+   "ic": "🧾",
+   "t": "pagesat e zakonshme me vështirësi",
+   "d": {
+    "2018": 44.0,
+    "2019": 39.0,
+    "2020": 29.6,
+    "2021": 49.9,
+    "2022": 28.2,
+    "2023": 20.7,
+    "2024": 22.7,
+    "2025": 21.3
+   }
+  },
+  {
+   "id": "ngr",
+   "ic": "🔥",
+   "t": "ngrohjen e mjaftueshme të shtëpisë",
+   "d": {
+    "2018": 40.2,
+    "2019": 37.4,
+    "2020": 23.0,
+    "2021": 14.9,
+    "2022": 26.6,
+    "2023": 13.8,
+    "2024": 21.6,
+    "2025": 18.5
+   }
+  }
+ ],
+ "sh100": {
+  "2018": 47.3,
+  "2019": 57.7,
+  "2020": 57.0,
+  "2021": 57.0,
+  "2022": 43.4
+ },
+ "disa": {
+  "2018": 34.3,
+  "2019": 37.6,
+  "2020": 52.7,
+  "2021": 36.0,
+  "2022": 43.6,
+  "2023": 44.1,
+  "2024": 36.1,
+  "2025": 35.1
+ }
+}

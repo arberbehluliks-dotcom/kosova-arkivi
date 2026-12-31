@@ -2286,10 +2286,10 @@
  {
   "q": "A janë të vërteta të arriturat e Qeverisë?",
   "ka": [
-   "Kontrolluam 15 pohime"
+   "Kontrolluam 16 pohime"
   ],
   "te_gjitha": [
-   "Kontrolluam 15 pohime",
+   "Kontrolluam 16 pohime",
    "Eksporti ndaj importit"
   ],
   "nuk": [
@@ -2299,10 +2299,10 @@
  {
   "q": "Çfarë ka arritur Qeveria Kurti?",
   "ka": [
-   "Kontrolluam 15 pohime"
+   "Kontrolluam 16 pohime"
   ],
   "te_gjitha": [
-   "Kontrolluam 15 pohime",
+   "Kontrolluam 16 pohime",
    "Eksporti ndaj importit"
   ],
   "nuk": [
@@ -2314,7 +2314,7 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 15 pohime",
+   "Kontrolluam 16 pohime",
    "undefined"
   ]
  },
@@ -2323,7 +2323,7 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 15 pohime",
+   "Kontrolluam 16 pohime",
    "undefined"
   ]
  },
@@ -2332,7 +2332,7 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 15 pohime",
+   "Kontrolluam 16 pohime",
    "undefined"
   ]
  },
@@ -2341,17 +2341,17 @@
   "ka": [],
   "te_gjitha": [],
   "nuk": [
-   "Kontrolluam 15 pohime",
+   "Kontrolluam 16 pohime",
    "undefined"
   ]
  },
  {
   "q": "Çfarë arriti Kurti në ekonomi?",
   "ka": [
-   "Kontrolluam 15 pohime"
+   "Kontrolluam 16 pohime"
   ],
   "te_gjitha": [
-   "Kontrolluam 15 pohime"
+   "Kontrolluam 16 pohime"
   ],
   "nuk": [
    "undefined"
@@ -2897,6 +2897,229 @@
   ],
   "te_gjitha": [
    "27 nga 38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje nuk përballojnë mishin?",
+  "ka": [
+   "38,8%"
+  ],
+  "te_gjitha": [
+   "38,8%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje nuk përballojnë një shpenzim të papritur?",
+  "ka": [
+   "46,6%"
+  ],
+  "te_gjitha": [
+   "46,6%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje nuk përballonin një shpenzim të papritur në 2021?",
+  "ka": [
+   "57%",
+   "€100"
+  ],
+  "te_gjitha": [
+   "57%",
+   "€100"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje kanë vështirësi me pagesat?",
+  "ka": [
+   "21,3%"
+  ],
+  "te_gjitha": [
+   "21,3%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje nuk mund ta mbajnë shtëpinë ngrohtë?",
+  "ka": [
+   "18,5%"
+  ],
+  "te_gjitha": [
+   "18,5%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje kanë internet në Leposaviq?",
+  "ka": [
+   "48,8%",
+   "familje"
+  ],
+  "te_gjitha": [
+   "48,8%",
+   "familje"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje kanë kompjuter në Prizren?",
+  "ka": [
+   "49,9%"
+  ],
+  "te_gjitha": [
+   "49,9%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Cila komunë ka më shumë vetura?",
+  "ka": [
+   "Familje që kanë veturë",
+   "Deçan"
+  ],
+  "te_gjitha": [
+   "Familje që kanë veturë",
+   "Deçan"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje kanë internet?",
+  "ka": [
+   "97,1%"
+  ],
+  "te_gjitha": [
+   "97,1%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje kanë panele diellore në Prishtinë?",
+  "ka": [
+   "1,3%"
+  ],
+  "te_gjitha": [
+   "1,3%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa vetura ka policia e Kosovës?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "e familjeve",
+   "familje që",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa studentë kanë kompjuter në Kosovë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "e familjeve",
+   "familje që",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa ditë pushim kanë mundësi të marrin punëtorët?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "45,3%",
+   "18,5%",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A mund ta ngrohim shtëpinë me gaz?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "45,3%",
+   "18,5%",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje mund të përballojnë mishin?",
+  "ka": [
+   "61,2%",
+   "38,8%"
+  ],
+  "te_gjitha": [
+   "61,2%",
+   "38,8%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa familje kanë vështirësi me faturat e rrymës?",
+  "ka": [
+   "21,3%",
+   "35,1%"
+  ],
+  "te_gjitha": [
+   "21,3%",
+   "35,1%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa vetura ka në Kosovë?",
+  "ka": [
+   "nuk është numri i veturave"
+  ],
+  "te_gjitha": [
+   "nuk është numri i veturave"
   ],
   "nuk": [
    "undefined",

@@ -299,6 +299,42 @@
    "nota": "Këta njerëz nuk numërohen te papunësia. Te gratë: 82.2% në 2012, 67.8% në 2025. Te burrat: 44.6% dhe 32.1%. Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Për vitin 2025 ASK ndërroi mostrën dhe pyetësorin, prandaj ulja nga 56.8% në 50% nuk do të thotë domosdo se aq njerëz hynë në punë."
   },
   {
+   "id": "silc-mish",
+   "t": "Sa familje nuk përballojnë mish çdo të dytën ditë?",
+   "u": "% e familjeve",
+   "d": {
+    "2018": 61.3,
+    "2019": 68.0,
+    "2020": 54.0,
+    "2021": 43.0,
+    "2022": 49.2,
+    "2023": 36.5,
+    "2024": 42.2,
+    "2025": 38.8
+   },
+   "k": "line",
+   "src": "ASK, Rezultatet e Anketës mbi të Ardhurat dhe Kushtet e Jetesës (SILC), 2018–2025",
+   "nota": "Mish, pulë ose peshk. Familjet e kanë deklaruar vetë në anketë (3.277 familje në 2025). Ndryshimet e vogla nga një vit në tjetrin mund të vijnë edhe nga anketa. Seria nis nga 2018, viti i parë i kësaj ankete."
+  },
+  {
+   "id": "silc-ngr",
+   "t": "Sa familje nuk përballojnë ta mbajnë shtëpinë ngrohtë?",
+   "u": "% e familjeve",
+   "d": {
+    "2018": 40.2,
+    "2019": 37.4,
+    "2020": 23.0,
+    "2021": 14.9,
+    "2022": 26.6,
+    "2023": 13.8,
+    "2024": 21.6,
+    "2025": 18.5
+   },
+   "k": "line",
+   "src": "ASK, Rezultatet e Anketës mbi të Ardhurat dhe Kushtet e Jetesës (SILC), 2018–2025",
+   "nota": "Familjet e kanë deklaruar vetë në anketë (3.277 familje në 2025). Luhatjet nga një vit në tjetrin mund të vijnë edhe nga anketa. Seria nis nga 2018, viti i parë i kësaj ankete."
+  },
+  {
    "id": "yth",
    "t": "Papunësia e të rinjve",
    "u": "% (15–24 vjeç)",

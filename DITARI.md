@@ -763,6 +763,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
 - **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.
 
+## 31.12.2026 (96) — A i përballojnë familjet shpenzimet? Interneti dhe pajisjet sipas komunave (v261)
+
+- **SILC 2025** (ASK, 30.12.2026) dhe shtatë anketat 2018–2024 u lexuan në Chrome: `data/jetesa-silc.json`. Tregues i ri në kryefaqe «Shpenzim i papritur €200» (46,6%), dy grafikë ndër vite (mishi, ngrohja), «Pyete Kosovën». **Kujdes:** deri në 2022 pyetja ishte për €100, nga 2023 për €200; nuk krahasohen. Në 2019 pushimi dhe mishi janë të dyja 32,0% / 68,0% edhe në faqet e brendshme (f. 16–17), pra kështu i ka botuar ASK.
+- **Teknologjia sipas komunave** (ASK, 18.2.2026): `data/komunat-teknologjia-2024.json`; 38 komunat japin saktësisht totalin në çdo kolonë. Te kartela e komunës dhe te renditja «Si jetojnë banorët».
+- **Pohimi «14 fusha u ngritën një shkallë»** (Kurti 2, f. 53) u kontrollua me raportet e KE-së 2021 dhe 2025 → «Përputhet» (13 nga lista + gjykatat; korrupsioni i njëjtë; 1 ra).
+- **Dokumentet e ASK-së** janë në radhën e arkivit, por serveri i ASK-së nuk u përgjigjet serverëve të GitHub-it.
+- **Rishikimi i pavarur:** 190 vlerat e komunave dhe të gjitha vlerat SILC përputhen me pamjet e dokumenteve; u ndreq rreshti i pagesave (21% me vështirësi + 35% me disa vështirësi) dhe 8 pyetje që kapeshin gabim. **Për t’u shqyrtuar:** «asnjë fushë nuk shënoi regres» (Kurti 2, f. 53); «Sa kushton interneti/mishi?» dhe «Sa vetura importohen?» marrin përgjigje të dobëta.
+- **Të reja te ASK për radhën tjetër:** «Zhvendosja e popullsisë si pasojë e luftës» (31.12.2026), «Profili gjinor» (30.12), «Gratë dhe burrat 2024–2025» (29.12), «TIK 2026» (23.10), «Migrimi Kosovar 2024», «Parashikimi i popullsisë 2025–2060».
+
 ## 31.12.2026 (95) — Raporti i BE-së: të gjitha 38 fushat, 2024–2026 (v260)
 
 - **Gjetja:** «Rruga drejt BE-së» mbulonte 7 fusha dhe thoshte 0 me progres të mirë; raporti 2026 ka 38 fusha me notë progresi: 1 e mirë (lëvizja e kapitalit), 9 disi, 17 e kufizuar, 11 pa progres. Fusha me progres: 36 (2024), 35 (2025), 27 (2026). Kapitulli 31 nuk ka notë progresi.

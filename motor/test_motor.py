@@ -426,6 +426,18 @@ def test_pohimet_e_qeverise():
     assert (round(3500 / 383.5), round(4600 / 755.7), round(7000 / 942.1, 1)) == (9, 6, 7.4)
 
 
+def test_jetesa_silc_dhe_teknologjia():
+    """31.12.2026: komunat japin totalin e Kosovës; pragu €100 (deri 2022) nuk përzihet me €200."""
+    l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    T = l("komunat-teknologjia-2024.json"); assert len(T["komunat"]) == 38 and T["kosova"] == [366595, 355848, 196911, 278246, 4409]
+    assert [sum(v[i] for v in T["komunat"].values()) for i in range(5)] == T["kosova"] and all(max(v) == v[0] for v in T["komunat"].values())
+    S = l("jetesa-silc.json"); K = {x["id"]: x["d"] for x in l("krahasime.json")["seri"]}; D = {x["id"]: x["d"] for x in S["seri"]}
+    assert set(D["sh200"]) == {"2023", "2024", "2025"} and set(S["sh100"]) == {"2018", "2019", "2020", "2021", "2022"}
+    assert K["silc-mish"] == D["mish"] and K["silc-ngr"] == D["ngr"]
+    P = {"2018": (17.4, 26.6), "2019": (14.2, 24.8), "2020": (12.7, 16.9), "2021": (21.6, 28.3), "2022": (8.1, 20.1), "2023": (5.4, 15.3), "2024": (5.4, 17.3), "2025": (5.5, 15.8)}
+    assert all(round(a + b, 1) == D["pag"][y] for y, (a, b) in P.items())
+
+
 def test_be_fushat():
     """31.12.2026: numrat e fushave sipas raporteve të KE-së; 35 nga 38 (2025) është edhe pohimi i Qeverisë, i verifikuar në raport."""
     D = json.load(open(os.path.join(_rrenja(), "data", "be-fushat.json"), encoding="utf-8")); R = D["rreshtat"]
