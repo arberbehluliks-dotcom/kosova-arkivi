@@ -2293,15 +2293,6 @@ var EU = [
   ["Lufta kundër krimit të organizuar", "Një nivel përgatitjeje", "Disi progres"]
 ];
 
-/* ---------- Etiketat e sektorit për filtrat ---------- */
-var SECS = [
-  ["all", "Të gjithë sektorët"], ["shendetesia", "Shëndetësia"], ["arsimi", "Arsimi"],
-  ["drejtesia", "Drejtësia dhe sundimi i ligjit"], ["ekonomia", "Ekonomia dhe industria"], ["social", "Mirëqenia sociale"], ["financat", "Financat publike"],
-  ["bujqesia", "Bujqësia"], ["mjedisi", "Mjedisi dhe infrastruktura"], ["jashtme", "Politika e jashtme"],
-  ["administrata", "Administrata publike"], ["kultura", "Kultura, rinia dhe sporti"], ["komunitetet", "Komunitetet dhe zhvillimi rajonal"]
-];
-var SLABEL = {};
-SECS.forEach(function (s) { SLABEL[s[0]] = s[1]; });
 var SKEY = { "Drejtësia": "drejtesia", "Shëndetësia": "shendetesia", "Financat publike dhe prokurimi": "financat", "Ekonomia dhe rimëkëmbja": "ekonomia", "Politika e jashtme": "jashtme", "Arsimi": "arsimi" };
 SECTORS.forEach(function (s) { s.k = SKEY[s.n]; });
 var MKEY = {
@@ -9371,12 +9362,12 @@ g("pz-ft").textContent=D.n_obs+" vëzhgime nga "+D.n_ser+" tregues · përditës
 pzRender();
 function bn(G){var pen=G*.05,tx=G-pen,t=tx<=250?0:tx<=450?(tx-250)*.08:16+(tx-450)*.10;return{g:G,pen:pen,t:t,n:G-pen-t,emp:G*.05}}
 function ng(n){var lo=n,hi=n*2+500;for(var i=0;i<60;i++){var m=(lo+hi)/2;bn(m).n<n?lo=m:hi=m}return(lo+hi)/2}
-var MD="g";
-function calc(){var v=Math.max(0,parseFloat(g("pz-pg").value)||0),r=bn(MD==="g"?v:ng(v));var f=function(x){return x.toLocaleString("sq",{minimumFractionDigits:2,maximumFractionDigits:2})+" €"};var p=function(x){return r.g?x/r.g*100:0};
+var PZM="g";
+function calc(){var v=Math.max(0,parseFloat(g("pz-pg").value)||0),r=bn(PZM==="g"?v:ng(v));var f=function(x){return x.toLocaleString("sq",{minimumFractionDigits:2,maximumFractionDigits:2})+" €"};var p=function(x){return r.g?x/r.g*100:0};
 g("pz-spl").innerHTML='<i style="width:'+p(r.n)+'%;background:var(--pg-good)"></i><i style="width:'+p(r.pen)+'%;background:var(--gold)"></i><i style="width:'+p(r.t)+'%;background:var(--pg-bad)"></i>';
 g("pz-ln").innerHTML='<div><span><span class="pz-dot" style="background:var(--pg-good)"></span>Të mbeten (neto)</span><b>'+f(r.n)+'</b></div><div><span><span class="pz-dot" style="background:var(--gold)"></span>Pensioni yt (5%)</span><span>'+f(r.pen)+'</span></div><div><span><span class="pz-dot" style="background:var(--pg-bad)"></span>Tatimi në pagë</span><span>'+f(r.t)+'</span></div><div class="tot"><span>Paga bruto</span><span>'+f(r.g)+'</span></div><div class="pz-sub"><span>Kosto totale për punëdhënësin (bruto + 5% pension)</span><span>'+f(r.g+r.emp)+'</span></div>'}
 g("pz-pg").oninput=calc;
-g("pz-mode").onclick=function(e){var b=e.target.closest("button");if(!b)return;MD=b.dataset.m;Array.prototype.forEach.call(g("pz-mode").children,function(x){x.classList.toggle("on",x===b)});calc()};
+g("pz-mode").onclick=function(e){var b=e.target.closest("button");if(!b)return;PZM=b.dataset.m;Array.prototype.forEach.call(g("pz-mode").children,function(x){x.classList.toggle("on",x===b)});calc()};
 
 var CFG=[["tm","cpi-vjetor","2026-10","2025-10","down",0.3,"price","Inflacioni, tetor","%"]];
 function pk(p){var y=(p.match(/(\d{4})/)||[0,0])[1]*1,q=p.match(/(?:T|TM)(\d)/),m=p.match(/^\d{4}-(\d\d)/);return y*100+(q?+q[1]:m?+m[1]:0)}

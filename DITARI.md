@@ -728,3 +728,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Paralajmërimi i ASK-së:** për 2025 ndryshuan mostra dhe pyetësori; dallimi me 2024 mund të jetë metodë. Prandaj viti 2025 nuk hyn te krahasimi i qeverive dhe kudo tregohet shënimi.
 - **FMN/Eurostat/BQE:** nuk u kontrolluan për punësimin në këtë bllok; të bëhet në leximin e radhës.
 - **Pa ndryshuar:** statuset e zotimeve; dy zotimet e punësimit presin pronarin.
+
+## 31.12.2026 (90) — Kontrolli i dyfishimeve
+- **Pa dyfishime:** radha e arkivit (1090 adresa), 1581 aktivitetet e planit dhe vlerësimet e tyre, vëzhgimet statistikore, 21 fjalët publike, propozimet e partive.
+- **U pastrua (v255):** një pyetje prove e përsëritur, një listë e vjetër sektorësh që nuk përdorej, një emër variabli i përdorur dy herë.
+- **Mbeten me qëllim:** 11 skedarë të njëjtë të ruajtur nga dy adresa (40,4 MB); dy rreshta që përsëriten te PKZH 2025–2027 (7.2.4 dhe 7.5.1), sepse përsëriten në vetë planin: te 7.5.1 u pa në dokument, te 7.2.4 rreshtat vijnë pas dy ligjeve të ndryshme.
+- **Pa ndryshuar:** asnjë vlerësim, asnjë shifër.
