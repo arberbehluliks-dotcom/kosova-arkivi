@@ -17936,7 +17936,7 @@
   },
   "https://askapi.rks-gov.net/Custom/9e75ceaf-b948-4d71-aed7-784612f87de0.pdf": {
    "statusi": "dështuar",
-   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/9e75ceaf-b948-4d71-aed7 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/9e75ceaf-b948-4d71-aed7 | Internet Archive: HTTP Error 404: NOT FOUND",
    "provuar": "2026-12-31",
    "grupi": "ASK",
    "titulli": "Kushtet dhe organizimi i jetesës sipas komunave, ReKos 2024 (10.2.2026)"
@@ -17954,12 +17954,75 @@
    "lloji": "docx",
    "tekst_i_lexueshem": true,
    "versione": []
+  },
+  "https://askapi.rks-gov.net/Custom/18d262c6-b027-441b-8c1d-292fee100454.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/18d262c6-b027-441b-8c1d | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Qasja në teknologji dhe elektronikë sipas komunave, ReKos 2024 (18.2.2026)"
+  },
+  "https://askapi.rks-gov.net/Custom/e3a39778-f934-4df3-a594-e828da02a95c.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/e3a39778-f934-4df3-a594 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2018"
+  },
+  "https://askapi.rks-gov.net/Custom/3f93abc0-edc2-40f5-bd14-c1bb769eea54.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/3f93abc0-edc2-40f5-bd14 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2019"
+  },
+  "https://askapi.rks-gov.net/Custom/456661d9-c26c-4b18-b859-02b1edfcff8a.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/456661d9-c26c-4b18-b859 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2020"
+  },
+  "https://askapi.rks-gov.net/Custom/6ada4eb4-218e-49ed-b265-509e928f3934.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/6ada4eb4-218e-49ed-b265 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2021"
+  },
+  "https://askapi.rks-gov.net/Custom/0e4f8244-38b2-4104-b198-d2ed4b28bb41.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/0e4f8244-38b2-4104-b198 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2022"
+  },
+  "https://askapi.rks-gov.net/Custom/eae105cc-1eb7-41c3-b327-0e25782f183b.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/eae105cc-1eb7-41c3-b327 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2023"
+  },
+  "https://askapi.rks-gov.net/Custom/6331435d-6113-4df9-9b83-b5a965176e44.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/6331435d-6113-4df9-9b83 | Internet Archive: HTTP Error 404: NOT FOUND",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2024"
+  },
+  "https://askapi.rks-gov.net/Custom/bc64e07b-acca-4e9b-a642-19e32bedea91.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "ConnectTimeout: HTTPSConnectionPool(host='askapi.rks-gov.net', port=443): Max retries exceeded with url: /Custom/bc64e07b-acca-4e9b-a642 | Internet Archive: <urlopen error [Errno 111] Connection refused>",
+   "provuar": "2026-12-31",
+   "grupi": "ASK",
+   "titulli": "Anketa mbi të Ardhurat dhe Kushtet e Jetesës (SILC) 2025"
   }
  },
  "azhurnuar": "2026-12-31",
  "permbledhje": {
   "ruajtur": 1231,
-  "dështuar": 64,
+  "dështuar": 73,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
@@ -17967,6 +18030,6 @@
   "pret shikim": 0,
   "bajte": 2834979531,
   "kufiri": 3000000000,
-  "total_urla": 1278
+  "total_urla": 1287
  }
 }
