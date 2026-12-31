@@ -22,7 +22,7 @@
   "pret_hapesire": "2026-12-31",
   "sha256": "18a7689fa33d47996d9d4a8b910b7410e0430a6a53765de62b497eed95708ff2",
   "wayback": "",
-  "wayback_gabim": 520
+  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Read timed out. (read tim"
  },
  "akreditimi.rks-gov.net/Annual_Work_Report_-of_-KSHC_AKA-2025-c53c4979.pdf": {
   "burimi": "https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf",
@@ -131,7 +131,8 @@
   "burimi": "https://askapi.rks-gov.net/Custom/7ad0666b-97e9-472c-86b2-47feaca3744e.pdf",
   "pret_hapesire": "2026-12-31",
   "sha256": "5a804c6559b07fbe2e6e50dd6abf63e0078a315dfde4a2d989c28d218376b9d1",
-  "wayback": ""
+  "wayback": "",
+  "wayback_gabim": 520
  },
  "askapi.rks-gov.net/989a1c6d-b8b8-4136-b864-68afda22d817-1d0bc1b9.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
@@ -7277,6 +7278,12 @@
   "sha256": "879c371e8d27e345c4909ebac7956e51a5729b65817ac30c0f41ba29725f79f3",
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/www.economicsandpeace.org/Global-Peace-Index-2026-Report-d98f5649.pdf",
   "verifikuar": "2026-12-09",
+  "wayback": ""
+ },
+ "www.eeas.europa.eu/Kosovo-2025-Report_SQ-b10d342a.docx": {
+  "burimi": "https://www.eeas.europa.eu/sites/default/files/2025/documents/Kosovo%202025%20Report_SQ.DOCX",
+  "pret_hapesire": "2026-12-31",
+  "sha256": "6d1dceb11741aae8687dc8c977e8407392a1549876875aff3eb35e1a5ed160e6",
   "wayback": ""
  },
  "www.eeas.europa.eu/Report_Evaluation-EU-support-to-social-protection_2019-23-230d3681.pdf": {
