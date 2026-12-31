@@ -57,7 +57,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Lexuar e plotë nga Kryeministria (lidhja nga pronari); teksti i plotë ruhet te `arkivi/dokumentet/kryeministri.rks-gov.net/ekspoze-kurti-programi-qeveritar-2026-09-13.txt` (arkivimi automatik nuk ruan faqe HTML).
 - 14 zotime fjalë për fjalë te `data/fjalet-publike.json` (+ FJP në faqe; gjithsej 21): Buxheti 2027 «në tetor» → u dërgua më 2.11 (🟡 me vonesë, dëshmi: vendimi i mbledhjes 9); municioni «brenda 2026» (afati sot); Superpuna për gratë deri 13.03.2027; shtesat 60/90 €; investimet kapitale > 1 mld €; 1,000 gra në FSK; 200 inspektorë; 15 qendra inovacioni; aviokompani publike; Xhandarmëria; deponia e Mirashit; paga e 13-të; hekurudha Gjakovë–Shkodër; Brezovica.
 - Dallim i dukshëm me programin zgjedhor: në ekspoze, 90 € për fëmijë lidhen me «familjet me tre e më shumë fëmijë»; aviokompania dhe Xhandarmëria janë zotime të reja.
-- Kurti thotë se edhe ekspozeja e shkurtit 2026 mbetet e vlefshme → **në radhë**: gjej dhe lexo ekspozenë e shkurtit 2026 në faqen e Kryeministrisë.
+- Kurti thotë se edhe ekspozeja e shkurtit 2026 (11.02.2026, para votimit 66–49) mbetet e vlefshme → **në radhë**. Provuar pa sukses (31.12): kërkimi në faqe `?s=ekspoze` (nuk ngarkohet në shfletuesin në re), 3 kërkime në ueb (shqip/anglisht); gjenden vetëm fjalimet e 12.02 dhe 17.02. Mbetet: lista «Fjalimet» faqe pas faqe për shkurtin 2026, faqja e Kuvendit (transkripti i seancës së 11.02.2026).
 - Pas 1.1.2027: kontrollo nisjen e prodhimit të municionit (Ministria e Mbrojtjes, vendimet e Qeverisë).
 
 ### 31.12.2026 — programi i VV-së në platformë
@@ -65,7 +65,7 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Lexuar i plotë** në shfletues: letra e Kurtit, «Pesë vendimet e para», 24 fusha. Për zgjedhjet e 7.6.2026 nuk gjetëm program tjetër të VV-së.
 - **Futur:** qëndrimi i VV-së te 36 pohimet e «Kush e thotë?» (`pohimet-partive.json`), te 16 nga 18 çështjet (`programet-partive.json`; pa rresht: media, banesat për çiftet e reja), te 21 nga 29 propozimet krah për krah (`propozimet-partive.json`, edhe kolona VV në faqe) dhe te «Çfarë u premtua në fushatë» (4 parti). Burimi `vvprog` → vetevendosje.ch. Referencat janë sipas seksionit, jo faqes së PDF-së.
 - **Verifikim i pavarur** (agjent i veçantë, me shfletues): asnjë shifër e shpikur, asnjë qëndrim i gabuar; 8 korrigjime formulimi u zbatuan (gazi natyror «nuk e përmend», check-up «brenda vitit», arsimi falas si masë e realizuar, «mësimdhënës me doktoraturë», PBB 12 mld € «në 2026, projeksion», pensioni 150 € «në dhjetor 2025», Kosova A, diaspora).
-- **Arkivimi:** PDF-ja u shtua te `data/arkivi-shtese.json`; roboti po e arkivon. Shell-i i seancës nuk i arrin vetevendosje.org/.ch.
+- **Arkivimi:** PDF-ja në vetevendosje.org jep 404 (roboti dhe shfletuesi, 31.12); u hoq nga `arkivi-shtese.json` dhe u shënua «hequr» te `lidhjet-verifikuara.json`. Teksti i plotë i faqes vetevendosje.ch (letra, 5 vendimet, 24 fushat) ruhet te `arkivi/dokumentet/vetevendosje.ch/vv-zotimet-siguri-dhe-begati-2025.txt`. Internet Archive është i bllokuar për shfletuesin e seancës.
 - **Mbetet:** pas arkivimit, të shtohen numrat e faqeve të PDF-së te `vendi` dhe të kontrollohet që PDF-ja = teksti i faqes; zotimet e VV-së (p.sh. 5 vendimet e para: paga e 13-të, ligji për çmimet tavan, pakoja kundër inflacionit 200 mln €) të lidhen me ndjekjen e realizimit te «Qeveria 2026-2030».
 
 ### 17.12.2026 (mbrëmje) — kontrollet automatike

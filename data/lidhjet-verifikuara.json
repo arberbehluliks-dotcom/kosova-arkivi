@@ -54,6 +54,12 @@
    "statusi": "punon",
    "shenim": "500 vetëm për robotin; hapet me shfletues. Rritja e PBB-së: faqja ekziston, jep Kosovën 2025 = 3.6% (kontrolluar përmes kërkimit në uebfaqen e Bankës Botërore)",
    "kontrolluar": "2026-12-19"
+  },
+  {
+   "url": "https://www.vetevendosje.org/zotimet-siguri-dhe-begati.pdf",
+   "statusi": "hequr",
+   "shenim": "404 (kontrolluar me shfletues 31.12.2026); teksti i plotë i programit ruhet te arkivi/dokumentet/vetevendosje.ch/vv-zotimet-siguri-dhe-begati-2025.txt",
+   "kontrolluar": "2026-12-31"
   }
  ]
 }
