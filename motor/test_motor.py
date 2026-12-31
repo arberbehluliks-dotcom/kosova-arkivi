@@ -459,6 +459,12 @@ def test_krahasimet_ne_faqe_si_te_dhenat():
     assert json.loads(f[i:f.index("\n", i)].rstrip().rstrip(";")) == json.load(open(os.path.join(_rrenja(), "data", "krahasime.json"), encoding="utf-8"))
 
 
+def test_arkivi_ruhet_para_kopjeve():
+    """31.12.2026: ruajtja ishte hapi i fundit; me shumë dokumente kufiri i kohës mund ta ndalte para saj."""
+    t = open(os.path.join(_rrenja(), ".github", "workflows", "arkivo.yml"), encoding="utf-8").read()
+    assert t.index("name: Ruaj në depo") < t.index("name: Kopje publike")
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"): f(); print("OK", n)
