@@ -1312,7 +1312,8 @@
    "faqja": "https://haniielezit.rks-gov.net/4-plani-i-punes-se-komitetit-per-komunitete-per-vitin-2027/",
    "data": "2026-12-24",
    "gjetur": "2026-12-25",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Plani 2027 i Komitetit për Komunitete në Hanin e Elezit: mbledhje dhe takime mujore; pa projekte dhe pa vlera."
   },
   {
    "id": "k-haniielezit",
@@ -1478,7 +1479,8 @@
    "faqja": "https://mamushe.rks-gov.net/raportet-sinjalizim/",
    "data": "2026-12-28",
    "gjetur": "2026-12-28",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Mamushë: asnjë rast sinjalizimi në vitin 2025; asnjë projekt i planit nuk lidhet."
   },
   {
    "id": "k-rahovec",
@@ -1518,7 +1520,8 @@
    "faqja": "https://kryeministri.rks-gov.net/dokumente/",
    "data": "2026-12-28",
    "gjetur": "2026-12-28",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Teksti shqip (81 faqe, tri gjuhë); miratuar nga Qeveria me vendimin 01/26, 24.12.2026; projektligji nr. 166. Shumat i cakton Qeveria me vendim, nuk janë në ligj. Për t'u kontrolluar: rezidenca 183 ditë në 12 muaj (neni 6), rivlerësimi çdo 6 muaj (neni 10), shtesat për fëmijë deri në 16 vjeç (neni 14), pagesa 6 muaj për lehonat e papuna (neni 15), gjobat 300–1.000 € për përfituesit dhe 500–2.000 € për zyrtarët (neni 33), organizimi i ri nga 1.1.2028 (neni 34)."
   },
   {
    "id": "mashti",
@@ -1528,7 +1531,8 @@
    "faqja": "https://mash.rks-gov.net/alldocuments/raporti-narrativ-2025/",
    "data": "2026-12-29",
    "gjetur": "2026-12-29",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Përmbledhja narrative e MASH-it për 2025; lidhur me MASHTI 1.1.1, 1.2.2, 1.3.4 dhe 1.6.4. Për t'u kontrolluar (deklarime të ministrisë, pa provë të pavarur; teksti i arkivit pa numra faqesh): 6 çerdhe nga MASH dhe 6 nga BE të ndërtuara, 27 në ndërtim; 1 shkollë nga MASH dhe 1 nga BE të përfunduara, 18 nga MASH dhe 1 nga BE në ndërtim; 61 asistentë; 100 nga 154 aktivitete të realizuara (64.93%), 44 pjesërisht, 10 jo."
   },
   {
    "id": "k-mamushe",
@@ -1538,7 +1542,8 @@
    "faqja": "https://mamushe.rks-gov.net/raporti-6-mujor-per-sinjalizim-per-vitin-2026/",
    "data": "2026-12-29",
    "gjetur": "2026-12-29",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar më 31.12.2026. Mamushë: asnjë rast sinjalizimi në janar–qershor 2026; asnjë projekt i planit nuk lidhet."
   },
   {
    "id": "k-mitroviceejugut",
