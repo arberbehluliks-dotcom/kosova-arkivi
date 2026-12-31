@@ -1,0 +1,164 @@
+{
+ "id": "gjinia-2025",
+ "viti": 2025,
+ "kontrolluar": "2026-12-31",
+ "burimi": "ASK, «Gratë dhe burrat në Kosovë 2024–2025» (29.12.2026)",
+ "url": "https://askapi.rks-gov.net/Custom/6a638822-16fb-4b7f-9f45-2352985f2226.pdf",
+ "shenim": "ASK shënon se nga viti 2011 numërohen vetëm lindjet brenda Kosovës. Për vitet më të hershme nuk e thotë, kurse në 2013 përfshihen edhe lindjet jashtë vendit; prandaj ato vite nuk i krahasojmë. (Vjetari Statistikor 2025, Tab. 2, f. 52.) Përqindjet e gjyqtareve dhe të nëpunësve civilë gjithsej janë shtypur gabim te ASK-ja (f. 39 dhe 52), prandaj llogariten nga numrat.",
+ "lindje": {
+  "2011": 27626,
+  "2012": 27743,
+  "2014": 25929,
+  "2015": 24594,
+  "2016": 23416,
+  "2017": 23402,
+  "2018": 22761,
+  "2019": 21798,
+  "2020": 21907,
+  "2021": 22830,
+  "2022": 22632,
+  "2023": 21654,
+  "2024": 21487,
+  "2025": 22045
+ },
+ "vdekje": {
+  "2011": 7111,
+  "2012": 7317,
+  "2013": 7135,
+  "2014": 7634,
+  "2015": 8202,
+  "2016": 8495,
+  "2017": 8721,
+  "2018": 8998,
+  "2019": 9430,
+  "2020": 12987,
+  "2021": 13019,
+  "2022": 9845,
+  "2023": 9622,
+  "2024": 10137,
+  "2025": 10351
+ },
+ "vjetari": "https://askapi.rks-gov.net/Custom/f291756d-7b09-41e9-a0fa-37de78de20fa.pdf",
+ "dhuna": {
+  "raste": {
+   "2019": 1915,
+   "2020": 2069,
+   "2021": 2432,
+   "2022": 2757,
+   "2023": 2460,
+   "2024": 2547,
+   "2025": 2509
+  },
+  "raste_burimi": "Policia e Kosovës, raportet vjetore 2021–2025; për vitin 2019 Strategjia Kombëtare kundër dhunës në familje",
+  "raste_url": "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf",
+  "raste_md": {
+   "2022": 2764,
+   "2023": 2638,
+   "2024": 2959,
+   "2025": 2815
+  },
+  "viktima": {
+   "gra": 2137,
+   "burra": 699
+  },
+  "rajonet": [
+   [
+    "Prishtinë",
+    757,
+    203
+   ],
+   [
+    "Prizren",
+    240,
+    128
+   ],
+   [
+    "Pejë",
+    289,
+    60
+   ],
+   [
+    "Mitrovicë",
+    191,
+    46
+   ],
+   [
+    "Gjilan",
+    206,
+    125
+   ],
+   [
+    "Ferizaj",
+    189,
+    51
+   ],
+   [
+    "Mitrovicë e Veriut",
+    45,
+    11
+   ],
+   [
+    "Gjakovë",
+    220,
+    75
+   ]
+  ],
+  "shenim": "Viktimat për vitet 2018 dhe 2019 nuk përdoren: Tab. 2 dhe Tab. 3 e ASK-së japin shuma të ndryshme.",
+  "viktima_2019": {
+   "gjithsej": 1978,
+   "gra": 1593
+  },
+  "ndihme": {
+   "polici": "192",
+   "linja": "0800 11112",
+   "burimi": "Ministria e Drejtësisë, raporti për zbatimin e Strategjisë kundër dhunës në familje (linja pa pagesë për viktimat)"
+  }
+ },
+ "vende": [
+  [
+   "gjyq",
+   "⚖️",
+   "Gjyqtarë",
+   169,
+   281,
+   "f. 39, sipas Këshillit Gjyqësor"
+  ],
+  [
+   "polic",
+   "👮",
+   "Të punësuar në Polici",
+   1502,
+   8369,
+   "f. 53–54, sipas MPB-së"
+  ],
+  [
+   "larte",
+   "🏛️",
+   "Drejtues të lartë në administratë",
+   37,
+   103,
+   "f. 52"
+  ],
+  [
+   "mesme",
+   "🗂️",
+   "Drejtues të mesëm në administratë",
+   147,
+   394,
+   "f. 52"
+  ],
+  [
+   "publik",
+   "🧑‍💼",
+   "Zyrtarë publikë gjithsej",
+   39849,
+   44574,
+   "f. 52"
+  ]
+ ],
+ "bordet": 42.1,
+ "bizneset": 20.4,
+ "civile": 14155,
+ "uniforme": 9037,
+ "civile_gra": 6611
+}

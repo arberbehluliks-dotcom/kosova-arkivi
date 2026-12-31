@@ -763,6 +763,17 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
 - **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.
 
+## 31.12.2026 (99) — Lindjet, vdekjet, dhuna në familje, gratë në shtet, interneti (v264)
+
+- **Burimet (lexuar në Chrome):** ASK «Gratë dhe burrat 2024–2025» (29.12.2026; f. 5–18, 21–22, 39–41, 48–55 nga 57) dhe anketat TIK 2026, 2025 e 2024 (të plota vetëm 2026). Të gjitha në radhën e arkivit; serveri i ASK-së nuk i përgjigjet robotit.
+- **Në faqe:** tri seri të reja te «Ndër vite» (lindjet, vdekjet 2011–2025, rastet e dhunës në familje 2019–2025), kutitë «Dhuna në familje» dhe «Interneti dhe inteligjenca artificiale», rreshtat «Kush vendos» dhe «Kush punon në shtet», numrat e ndihmës 192 dhe 0800 11112.
+- **Gabime të burimit që nuk u morën:** ASK shtyp përqindje të gabuara te gjyqtarët (60% dhe 60% në 2025; del 37,6%), totalin e nëpunësve civilë 2025 (përsërit 2024), viktimat e dhunës 2018–2019 (Tab. 2 dhe Tab. 3 nuk përputhen; Strategjia jep 1.978 viktima për 2019). Rastet u morën nga raportet vjetore të Policisë.
+- **Lindjet:** para 2011 dhe në 2013 nuk krahasohen (Vjetari 2025, f. 52).
+- **Inteligjenca artificiale:** qëllimi dhe mosha (Fig. 5.2, 5.3) nuk përdoren; te Fig. 5.3 moshat mblidhen në 100, pra ASK i lexon gabim si përdorim.
+- **Rishikimi i pavarur** (143 pyetje) gjeti që «Pyete Kosovën» jepte totalin edhe për pyetje më specifike (p.sh. «Sa gra vdesin nga dhuna?»). Tani `vetemKeto()` lejon përgjigje vetëm kur pyetja nuk ka fjalë jashtë temës; përdore edhe për përgjigjet e ardhshme.
+- **Buxheti 2027 sipas ministrive:** faqja e Kuvendit kërkoi verifikim «a jeni robot» edhe në Chrome; nuk u anashkalua. Pritet Gazeta Zyrtare, ose pronari ta ruajë tabelën vetë.
+- **Radha:** Atlasi (28.12), TIK në ndërmarrje 2025 (30.12), mirëqenia sociale nëntor 2026, faqet e mbetura të «Gratë dhe burrat» (arsimi f. 25–31, mbrojtja sociale f. 34–37).
+
 ## 31.12.2026 (98) — Sa banorë do të ketë Kosova deri në 2060? (v263)
 
 - **ASK, Parashikimi i popullsisë 2025–2060** (2.7.2026): `data/parashikimi-popullsise.json`: 1,59 mln (2025) → 1,01 mln (2060, varianti i mesëm); fëmijët 338 → 116 mijë, 65+ 188 → 313 mijë. Shënohet qartë se është parashikim, me tri variantet.

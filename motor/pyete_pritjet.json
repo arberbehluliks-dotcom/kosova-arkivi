@@ -3580,5 +3580,813 @@
    "undefined",
    "NaN"
   ]
+ },
+ {
+  "q": "Sa fëmijë lindin në Kosovë?",
+  "ka": [],
+  "te_gjitha": [
+   "22.045"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa lindje kishte në 2025?",
+  "ka": [],
+  "te_gjitha": [
+   "22.045",
+   "brenda Kosovës"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa lindje kishte në 2013?",
+  "ka": [],
+  "te_gjitha": [
+   "nuk kemi shifër"
+  ],
+  "nuk": [
+   "29.327",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa lindje do të ketë në 2060?",
+  "ka": [],
+  "te_gjitha": [
+   "nuk e kemi",
+   "22.045"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A po bie lindshmëria?",
+  "ka": [],
+  "te_gjitha": [
+   "27.626",
+   "22.045"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin në vit?",
+  "ka": [],
+  "te_gjitha": [
+   "10.351"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa vdekje kishte në 2020?",
+  "ka": [],
+  "te_gjitha": [
+   "12.987"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa raste të dhunës në familje ka?",
+  "ka": [],
+  "te_gjitha": [
+   "2.509",
+   "2.137"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra janë viktima të dhunës në familje?",
+  "ka": [],
+  "te_gjitha": [
+   "2.137"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gjyqtare gra ka?",
+  "ka": [],
+  "te_gjitha": [
+   "38%",
+   "169"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gjyqtarë ka Kosova?",
+  "ka": [],
+  "te_gjitha": [
+   "450"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra ka në polici?",
+  "ka": [],
+  "te_gjitha": [
+   "15%",
+   "1.502"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë ka Kosova?",
+  "ka": [],
+  "te_gjitha": [
+   "9.871",
+   "9.037"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra janë në pozita drejtuese?",
+  "ka": [],
+  "te_gjitha": [
+   "26%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa biznese i kanë gratë?",
+  "ka": [],
+  "te_gjitha": [
+   "20,4%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa zyrtarë publikë ka Kosova?",
+  "ka": [],
+  "te_gjitha": [
+   "84.423"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa nëpunës civilë ka?",
+  "ka": [],
+  "te_gjitha": [
+   "14.155"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa është buxheti 2027?",
+  "ka": [],
+  "te_gjitha": [
+   "38 komunat",
+   "17.12.2026"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin nga aksidentet?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin nga kanceri?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë u trajnuan?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë po bën Qeveria kundër dhunës në familje?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë të rinj do të punësohen?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa është paga e gjyqtarëve?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa certifikata të lindjes u lëshuan?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa foshnja vdesin?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa stacione policore ka?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë u vranë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa lindje ka në spitalin e Prizrenit?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdiqën nga ndotja e ajrit?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Burimi: ASK, Gratë dhe burrat",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gjyqtarë janë shkarkuar?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gjyqtarë ka Gjykata Supreme?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra vdesin nga dhuna?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra janë vrarë nga dhuna në familje?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa fëmijë janë viktima të dhunës në familje?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa raste të dhunës në familje janë zgjidhur?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa raste të dhunës në familje ka në Shqipëri?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin nga duhani?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin nga gripi?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa të moshuar vdesin në vit?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin në Serbi?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa kafshë vdesin?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa kushton një lindje?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa lindje ka në Gjermani?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa fëmijë lindin me sëmundje të rralla?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë janë suspenduar?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë janë në veri?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa policë ka Shqipëria?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa fiton një gjyqtar?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa zyrtarë publikë janë suspenduar?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa nëpunës civilë ka Ministria e Shëndetësisë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa biznese kanë grante për gratë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra janë drejtuese në polici?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa kushton interneti?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa shkolla kanë internet?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa shërbime ka e-Kosova?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "ASK, Gratë dhe burrat në Kosovë 2024",
+   "u lajmëruan në Polici në vitin",
+   "Anketa për internetin",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerez kan vdek ne 2019",
+  "ka": [],
+  "te_gjitha": [
+   "9.430"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin në ditë?",
+  "ka": [],
+  "te_gjitha": [
+   "28 në ditë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A po vdesin më shumë njerëz sesa po lindin?",
+  "ka": [],
+  "te_gjitha": [
+   "22.045",
+   "10.351"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa dhune ne familje ka",
+  "ka": [],
+  "te_gjitha": [
+   "2.509"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A po rritet dhuna në familje?",
+  "ka": [],
+  "te_gjitha": [
+   "2.509"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "sa polica kemi",
+  "ka": [],
+  "te_gjitha": [
+   "9.871"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa nëpunës civilë janë gra?",
+  "ka": [],
+  "te_gjitha": [
+   "47%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Ku ta lajmëroj dhunën në familje?",
+  "ka": [],
+  "te_gjitha": [
+   "192",
+   "0800 11112"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa vdekje kishte në 2008?",
+  "ka": [],
+  "te_gjitha": [
+   "nuk e kemi"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz përdorin inteligjencën artificiale?",
+  "ka": [],
+  "te_gjitha": [
+   "57,4%",
+   "45,6%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa veta përdorin ChatGPT?",
+  "ka": [],
+  "te_gjitha": [
+   "57,4%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz blejnë online?",
+  "ka": [],
+  "te_gjitha": [
+   "49,3%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz përdorin internetin?",
+  "ka": [],
+  "te_gjitha": [
+   "98,4%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz i përdorin shërbimet e shtetit në internet?",
+  "ka": [],
+  "te_gjitha": [
+   "40,7%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa viktima të dhunës në familje kishte në 2019?",
+  "ka": [],
+  "te_gjitha": [
+   "1.915",
+   "1.593"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
  }
 ]

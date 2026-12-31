@@ -434,6 +434,14 @@ def test_asnje_funksion_i_dyfishte():
     assert not d, d
 
 
+def test_gjinia_2025():
+    """31.12.2026: rajonet japin totalin e viktimave; lindjet jashtë vendit (2013, para 2011) nuk përzihen; seritë njësoj në të dy skedarët."""
+    l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); D = l("gjinia-2025.json"); H = D["dhuna"]; K = {x["id"]: x["d"] for x in l("krahasime.json")["seri"]}
+    assert [sum(r[i] for r in H["rajonet"]) for i in (1, 2)] == [H["viktima"]["gra"], H["viktima"]["burra"]] == [2137, 699]
+    assert "2013" not in D["lindje"] and min(D["lindje"]) == "2011" and (D["lindje"]["2025"], D["vdekje"]["2025"]) == (22045, 10351)
+    assert (K["lind"], K["vdek"], K["dhun"]) == (D["lindje"], D["vdekje"], H["raste"])
+
+
 def test_parashikimi_dhe_veriu():
     """31.12.2026: shumat e parashikimit përputhen me tekstin e ASK-së; dallimi 1.602.515 − 1.585.566 është vetëm te katër komunat e veriut."""
     l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); V = {y: sum(v) for y, v in l("parashikimi-popullsise.json")["vitet"].items()}

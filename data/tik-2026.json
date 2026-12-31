@@ -1,0 +1,25 @@
+{
+ "id": "tik-2026",
+ "viti": 2026,
+ "kontrolluar": "2026-12-31",
+ "burimi": "ASK, Rezultatet e Anketës së Përdorimit të Teknologjisë Informative dhe Komunikimit 2026 (23.10.2026), f. 8–20",
+ "url": "https://askapi.rks-gov.net/Custom/41e8abf8-e814-45c7-933c-e070122cf342.pdf",
+ "url25": "https://askapi.rks-gov.net/Custom/1aa7822d-469a-49dc-a52f-083befe12ba2.pdf",
+ "url24": "https://askapi.rks-gov.net/Custom/563a6abd-175b-49b6-b73a-8bf0a65464a1.pdf",
+ "shenim": "Mosha 16–74 vjeç, 3.750 familje. IA dhe faqet e shtetit: nga ata që përdorin internetin. Pyetja për faqet e shtetit u ndryshua në 2026 (më parë: vetëm shkarkimi i formularëve, 30,8% në 2024 dhe 29,5% në 2025), prandaj nuk krahasohet. Fig. 5.2 dhe 5.3 (qëllimi dhe mosha te IA) nuk përdoren: baza e përqindjeve nuk është e qartë; te Fig. 5.3 moshat mblidhen në 100, pra tregojnë shpërndarjen dhe jo sa përqind e secilës moshë e përdor.",
+ "ia": {
+  "2025": 45.6,
+  "2026": 57.4
+ },
+ "blerje": {
+  "2024": 49.8,
+  "2025": 42.6,
+  "2026": 49.3
+ },
+ "kurre_blerje": 26.5,
+ "shteti": 40.7,
+ "familje": 99.1,
+ "perdorin": 98.4,
+ "asnjehere": 1.3,
+ "mbrojtje": 8.3
+}

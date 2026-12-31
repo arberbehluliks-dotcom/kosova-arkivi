@@ -402,6 +402,72 @@
    "k": "line",
    "src": "ASK, Anketa e Fuqisë Punëtore, treguesit vjetorë 2012–2024 (tab1b.px, askdata.rks-gov.net); 2025: Anketa e Fuqisë Punëtore 2025, Tab. 1",
    "nota": "Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Për vitin 2025 ASK ndërroi mostrën (sipas regjistrimit 2024) dhe pyetësorin. Vetë ASK thotë se dallimet me vitet e mëparshme mund të vijnë nga metoda, jo domosdoshmërisht nga tregu i punës (AFP 2025, f. 4)."
+  },
+  {
+   "id": "lind",
+   "t": "Sa fëmijë lindin në vit?",
+   "u": "lindje brenda Kosovës",
+   "d": {
+    "2011": 27626,
+    "2012": 27743,
+    "2014": 25929,
+    "2015": 24594,
+    "2016": 23416,
+    "2017": 23402,
+    "2018": 22761,
+    "2019": 21798,
+    "2020": 21907,
+    "2021": 22830,
+    "2022": 22632,
+    "2023": 21654,
+    "2024": 21487,
+    "2025": 22045
+   },
+   "k": "line",
+   "src": "ASK, «Gratë dhe burrat në Kosovë 2024–2025» (29.12.2026), Tab. 1, dhe Vjetari Statistikor",
+   "nota": "Vetëm fëmijët e lindur gjallë brenda Kosovës. ASK shënon se nga viti 2011 numërohen vetëm lindjet brenda Kosovës. Për vitet më të hershme nuk e thotë, kurse në 2013 përfshihen edhe lindjet jashtë vendit; prandaj ato vite nuk i krahasojmë."
+  },
+  {
+   "id": "vdek",
+   "t": "Sa njerëz vdesin në vit?",
+   "u": "vdekje brenda Kosovës",
+   "d": {
+    "2011": 7111,
+    "2012": 7317,
+    "2013": 7135,
+    "2014": 7634,
+    "2015": 8202,
+    "2016": 8495,
+    "2017": 8721,
+    "2018": 8998,
+    "2019": 9430,
+    "2020": 12987,
+    "2021": 13019,
+    "2022": 9845,
+    "2023": 9622,
+    "2024": 10137,
+    "2025": 10351
+   },
+   "k": "line",
+   "src": "ASK, «Gratë dhe burrat në Kosovë 2024–2025» (29.12.2026), Tab. 1",
+   "nota": "Vetëm vdekjet brenda Kosovës. Vitet 2020 dhe 2021 janë vitet e pandemisë."
+  },
+  {
+   "id": "dhun",
+   "t": "Sa raste të dhunës në familje raportohen?",
+   "u": "raste në Polici",
+   "d": {
+    "2019": 1915,
+    "2020": 2069,
+    "2021": 2432,
+    "2022": 2757,
+    "2023": 2460,
+    "2024": 2547,
+    "2025": 2509
+   },
+   "k": "line",
+   "src": "Policia e Kosovës, raportet vjetore 2021–2025; viti 2019 nga Strategjia Kombëtare kundër dhunës në familje",
+   "nota": "Vetëm rastet që u lajmëruan në Polici. Më shumë raste mund të thotë edhe se më shumë viktima lajmërohen. Baza e Ministrisë së Drejtësisë numëron ndryshe dhe jep shifra më të larta."
   }
  ]
 }
