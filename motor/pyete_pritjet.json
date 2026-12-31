@@ -1580,5 +1580,46 @@
   "nuk": [
    "undefined"
   ]
+ },
+ {
+  "q": "Sa njerëz punojnë në Kosovë?",
+  "ka": [
+   "39 nga 100",
+   "414.493"
+  ],
+  "nuk": [
+   "undefined",
+   "forumet"
+  ]
+ },
+ {
+  "q": "Sa gra punojnë në Kosovë?",
+  "ka": [
+   "21 nga 100"
+  ],
+  "nuk": [
+   "undefined",
+   "forumet"
+  ]
+ },
+ {
+  "q": "Sa njerëz nuk punojnë dhe nuk kërkojnë punë?",
+  "ka": [
+   "57 nga 100",
+   "74,1%"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa ka shpenzuar Rahoveci në vitin 2026?",
+  "ka": [
+   "21,8 mln",
+   "dhjetor"
+  ],
+  "nuk": [
+   "undefined"
+  ]
  }
 ]

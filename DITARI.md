@@ -700,3 +700,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** pa shifra makroekonomike.
 - **Pa ndryshuar:** asnjë vlerësim i aktiviteteve të planit.
 - **Radha:** raportet 2023–2025 të Ministrisë së Ekonomisë, MSH-së, MAPL-së dhe performanca e MPB-së; vendimet 2024–2025 kundrejt punëve «për t'u konfirmuar».
+
+## 31.12.2026 (88) — Rahoveci me vitin e plotë 2026, punësimi te «Pyete Kosovën»
+- **Rahovec:** komuna e parë me vitin e plotë 2026: 21,751,087.47 € të shpenzuara (92.86% e buxhetit final), 5,265,409 € investime; 4,799,633.54 € shkuan për kontratën kolektive në arsim me përmbarim. Tabela u kontrollua në imazh (f. 16–17) dhe mblidhet saktë. Shuma gjyqësore nuk hyn te karta e investimeve, sepse raporti nuk e ndan sa u mor nga investimet.
+- **Punësimi:** faqja thoshte se viti 2024 është i fundit i publikuar nga ASK; u korrigjua. Shifrat 2025 nuk hynë, sepse dokumenti origjinal nuk u hap (hollësitë te punet-e-hapura.md). «Pyete Kosovën» përgjigjet tani për të punësuarit, gratë dhe joaktivët, me vitin 2024 nga ASK.
+- **FMN/Eurostat/BQE:** pa shifra të reja në këtë bllok.
+- **Pa ndryshuar:** asnjë vlerësim.

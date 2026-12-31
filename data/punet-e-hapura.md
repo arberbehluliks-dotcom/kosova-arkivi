@@ -143,3 +143,11 @@ mkrs-ks.org kthen HTTP 403 për robotin dhe për leximin në ueb. Kur Chrome të
 - **Të 29 dokumentet u ruajtën (26.12.2026, ora 20:30).** ME, vetëraportimi i lexuar: viti 2024 53 nga 78 aktivitete të kryera (68%), 15 në proces, 10 me vonesë ose pa zhvillime; viti 2025 44 nga 85 (52%), 17 në proces, 24 me vonesë ose pa zhvillime (katër ligjet e energjisë, komunikimet elektronike, strategjia për TIK). Janë planet vjetore të ministrisë, jo plani 2021–2025: mos i përzie përqindjet. Ideja: kartë «Çfarë thotë vetë ministria» me ME, MAPL dhe MSH, pas rishikimit të pavarur. Asnjë status ekzistues nuk ndryshohet pa mesazhin e pronarit.
 - MSH (7 dokumente), IPK, AME, ARC, dy të ME-së dhe raporti i Vushtrrisë janë skanime pa tekst: duhen lexuar me OCR.
 - **Hapësira e arkivit:** 2,742 MB nga kufiri 3,000 MB. Para radhës tjetër të madhe duhet vendosur: kompresim i skanimeve ose ruajtje jashtë git-it.
+
+## Tregu i punës 2025 (31.12.2026) — E PARA kur të hapet Chrome
+- ASK e ka botuar Anketën e Fuqisë Punëtore 2025 (sipas mediave më 2.10.2026) dhe TM1 2026 (26.10.2026). Shifra që qarkullojnë, ende të pakontrolluara në dokument: punësimi 44.6%, pjesëmarrja 50.0%, papunësia 10.9%, joaktivë 537,176 (gratë 67.8%, burrat 32.1%), fuqia punëtore 537,528, të punësuar 479,022.
+- Kujdes: raportohet se viti 2025 është llogaritur sipas regjistrimit të popullsisë 2024, prandaj kërcimi 38.6% → 44.6% mund të jetë pjesërisht metodë. Të lexohet shënimi metodologjik para se të krahasohet me 2024.
+- Ku: ask.rks-gov.net/Releases me Chrome. U provuan pa sukses: kërkimi (tri herë), askdata tab1b (ndalet te 2024), roboti i GitHub-it (ASK nuk u përgjigjet atyre serverëve; u hoq).
+- Kur të konfirmohen: kartat e ekonomisë, seritë punesimi-*, krahasimet, `punAns`. Dy zotimet (punësimi 45%, pjesëmarrja 50% në 2026) thonë «Të dhënat e 2025 nuk janë publikuar ende»: teksti dhe statusi presin mesazhin e pronarit.
+- IPK: pronari e dha lejen (31.12.2026) për shkarkimin e raporteve vjetore 2020–2025 në kompjuterin e tij.
+- Raportet vjetore 2026 të komunave po dalin: Rahoveci hyri në faqe (viti i plotë). MSH 2024 është OCR-uar, për t'u lexuar.
