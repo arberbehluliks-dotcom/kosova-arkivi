@@ -762,3 +762,13 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **FMN/Eurostat/BQE:** FMN-ja u përdor për borxhin (17,5%); pa shifra të reja.
 - **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
 - **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.
+
+## 31.12.2026 (94) — Tregues më vete: «As punojnë, as kërkojnë punë»
+- **Kërkesa e pronarit:** gjysma e njerëzve në moshë pune që nuk numërohen te papunësia të jenë tregues më vete.
+- **Burimet (lexuar në Chrome):** tabela vjetore e ASK-së 2012–2024 (tab1b.px), raporti 2025, TM3 2026 (49,3%; gra 66,4; burra 32,2) dhe arsyet nga regjistrimi 2024 (Tab. 20; nëntë arsye mblidhen saktësisht në 548.896).
+- **Në faqe (v259):** treguesi i 11-të në kryefaqe me 100 pika, arsyet dhe grafiku 2012–2025; seria te «Ndër vite»; pyetjet «Pse nuk punojnë gratë?», «Sa ishte joaktiviteti në 2017?».
+- **Kontrolli i FMN/Eurostat/BQE:** nuk u gjet seri e joaktivitetit për Kosovën në arkivin tonë; Eurostati nuk u kontrollua drejtpërdrejt.
+- **Pa ndryshuar:** asnjë vlerësim. Treguesi është pa synim, vetëm për orientim.
+- **Rishikimi i pavarur (para publikimit)** gjeti: «Pse nuk punon rryma/mjekët?» merrte përgjigje për tregun e punës; të rinjtë merrnin shifrën e të gjithëve; burrat shifrën e përgjithshme. U ndreqën: vetëm fjalët për njerëzit në përgjithësi hapin përgjigjen, u shtua mosha 15–24 (Tab. 20: 165.364, prej tyre 68% nxënës e studentë), burra/gra veç, 13 raste të reja te `pyete_pritjet.json`. Te karta u shtua «të tjera» dhe fjalia se arsyet janë nga regjistrimi 2024.
+- **E pakonfirmuar në PDF të arkivuar:** 2025 dhe korrik–shtator 2026 (u lexuan në Chrome; ASK nuk u përgjigjet serverëve të GitHub-it). Vitet 2022–2024 u kontrolluan në raportet e arkivuara.
+- **Mbetet (pret pronarin):** teksti «Të dhënat e 2025 nuk janë publikuar ende nga ASK» te dy zotimet e punësimit është i vjetëruar → «Përditëso dy zotimet e punësimit».

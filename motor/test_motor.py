@@ -426,6 +426,20 @@ def test_pohimet_e_qeverise():
     assert (round(3500 / 383.5), round(4600 / 755.7), round(7000 / 942.1, 1)) == (9, 6, 7.4)
 
 
+def test_joaktiviteti_perputhet_me_punesimin():
+    """31.12.2026: tregues më vete me kërkesë të pronarit. Seria del nga punësimi dhe papunësia (dallim deri 0,2 pikë) dhe treguesi në kryefaqe përputhet me të."""
+    S = {x["id"]: x["d"] for x in json.load(open(os.path.join(_rrenja(), "data", "krahasime.json"), encoding="utf-8"))["seri"]}
+    assert set(S["joa"]) == set(S["emp"])
+    for y, v in S["joa"].items(): assert abs(v - (100 - S["emp"][y] / (1 - S["une"][y] / 100))) <= .2, y
+    J = json.load(open(os.path.join(_rrenja(), "data", "joaktiviteti.json"), encoding="utf-8")); A = J["arsyet"]["rreshtat"]
+    assert J["seria"]["g"] == S["joa"]
+    assert all(r[2] == r[3] + r[4] for r in A) and [sum(r[i] for r in A) for i in (2, 3, 4)] == [548896, 200605, 348291]
+    assert sum(r[5] for r in A) == 165364   # mosha 15–24
+    f = open(os.path.join(_rrenja(), "site", "index.html"), encoding="utf-8").read()
+    l = next(x for x in f.split("\n") if 'q: "As punojnë, as kërkojnë punë"' in x)
+    assert all('["%s", %s]' % (y, v) in l for y, v in S["joa"].items())
+
+
 def test_shumat_e_kartave_perputhen_me_planin():
     """26.12.2026: 14 karta thoshin «€0» kur plani parasheh €1,500–€4,500, 23 thoshin «€0» aty ku plani e ka qelizën bosh, dhe shumat e vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»)."""
     lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))

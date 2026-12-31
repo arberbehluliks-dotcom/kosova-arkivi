@@ -2382,5 +2382,283 @@
    "matur",
    "undefined"
   ]
+ },
+ {
+  "q": "Sa njerëz as punojnë, as kërkojnë punë?",
+  "ka": [
+   "49 nga 100",
+   "523.030"
+  ],
+  "te_gjitha": [
+   "49 nga 100",
+   "523.030"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa ishte joaktiviteti në 2015?",
+  "ka": [
+   "62,4%"
+  ],
+  "te_gjitha": [
+   "62,4%"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "joaktiviteti",
+  "ka": [
+   "49"
+  ],
+  "te_gjitha": [
+   "49"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Pse nuk punojnë gratë?",
+  "ka": [
+   "58%",
+   "shtëpiake",
+   "348.291"
+  ],
+  "te_gjitha": [
+   "58%",
+   "shtëpiake",
+   "348.291"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Pse njerëzit nuk kërkojnë punë?",
+  "ka": [
+   "41%"
+  ],
+  "te_gjitha": [
+   "41%"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa ishte joaktiviteti në 2017?",
+  "ka": [
+   "57,2%"
+  ],
+  "te_gjitha": [
+   "57,2%"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Pse nuk punojnë semaforët?",
+  "ka": [],
+  "nuk": [
+   "shtëpiake"
+  ]
+ },
+ {
+  "q": "Pse nuk punon rryma?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "shtëpiak",
+   "49 nga 100",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse nuk punojnë mjekët sot?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "shtëpiak",
+   "49 nga 100",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse deputetët nuk punojnë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "shtëpiak",
+   "49 nga 100",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse nuk punojnë dritat në rrugë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "shtëpiak",
+   "49 nga 100",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse nuk punojnë njerëzit në Dragash?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "shtëpiak",
+   "49 nga 100",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse të rinjtë nuk punojnë?",
+  "ka": [
+   "68%",
+   "nxënës dhe studentë"
+  ],
+  "te_gjitha": [
+   "68%",
+   "nxënës dhe studentë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Pse gratë s'punojnë?",
+  "ka": [
+   "58%"
+  ],
+  "te_gjitha": [
+   "58%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa burra as punojnë as kërkojnë punë?",
+  "ka": [
+   "32 nga 100"
+  ],
+  "te_gjitha": [
+   "32 nga 100"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa burra punojnë?",
+  "ka": [
+   "61 nga 100"
+  ],
+  "te_gjitha": [
+   "61 nga 100"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra ishin joaktive në 2014?",
+  "ka": [
+   "78,6%"
+  ],
+  "te_gjitha": [
+   "78,6%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra nuk punojnë?",
+  "ka": [
+   "71 nga 100"
+  ],
+  "te_gjitha": [
+   "71 nga 100"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz nuk dëshirojnë të punojnë?",
+  "ka": [
+   "25.066"
+  ],
+  "te_gjitha": [
+   "25.066"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa ka rënë joaktiviteti nga 2012?",
+  "ka": [
+   "63,1%",
+   "ndërroi metodën"
+  ],
+  "te_gjitha": [
+   "63,1%",
+   "ndërroi metodën"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa të rinj nuk punojnë?",
+  "ka": [
+   "165.364",
+   "68% janë nxënës"
+  ],
+  "te_gjitha": [
+   "165.364",
+   "68% janë nxënës"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa të rinj as punojnë as kërkojnë punë?",
+  "ka": [
+   "165.364",
+   "68% janë nxënës"
+  ],
+  "te_gjitha": [
+   "165.364",
+   "68% janë nxënës"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
  }
 ]

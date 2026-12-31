@@ -275,6 +275,30 @@
    "nota": "Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Nga 2021 në 2022 ka rënie të madhe: ASK vetë e raporton (12.6% në 2022, 8.1 pikë më pak se 2021) dhe në raportet e LFS 2022 e 2023 nuk shënon ndërprerje të serisë. Megjithatë, rënia është e madhe dhe duhet lexuar me kujdes. Për vitin 2025 ASK ndërroi mostrën (sipas regjistrimit 2024) dhe pyetësorin. Vetë ASK thotë se dallimet me vitet e mëparshme mund të vijnë nga metoda, jo domosdoshmërisht nga tregu i punës (AFP 2025, f. 4)."
   },
   {
+   "id": "joa",
+   "t": "Sa njerëz as punojnë, as kërkojnë punë?",
+   "u": "% e popullsisë 15–64 vjeç",
+   "d": {
+    "2012": 63.1,
+    "2013": 59.5,
+    "2014": 58.4,
+    "2015": 62.4,
+    "2016": 61.3,
+    "2017": 57.2,
+    "2018": 59.1,
+    "2019": 59.5,
+    "2020": 61.7,
+    "2021": 60.7,
+    "2022": 61.4,
+    "2023": 59.3,
+    "2024": 56.8,
+    "2025": 50.0
+   },
+   "k": "line",
+   "src": "ASK, Anketa e Fuqisë Punëtore, treguesit vjetorë 2012–2024 (tab1b.px, askdata.rks-gov.net); 2025: Anketa e Fuqisë Punëtore 2025, Tab. 1",
+   "nota": "Këta njerëz nuk numërohen te papunësia. Te gratë: 82.2% në 2012, 67.8% në 2025. Te burrat: 44.6% dhe 32.1%. Seria nis nga 2012, sepse ASK nuk e ka këtë tabelë më parë. Për vitin 2025 ASK ndërroi mostrën dhe pyetësorin, prandaj ulja nga 56.8% në 50% nuk do të thotë domosdo se aq njerëz hynë në punë."
+  },
+  {
    "id": "yth",
    "t": "Papunësia e të rinjve",
    "u": "% (15–24 vjeç)",
