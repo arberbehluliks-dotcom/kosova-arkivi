@@ -755,3 +755,10 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë vlerësim.
 - **Lexuar pa vlerë për faqen:** «Plani i punës 2027» dhe «Raporti vjetor 2026» i Rahovecit janë vetëm për bujqësinë; «Realizimi i planit» është raporti i prokurimit (50 aktivitete, 33 kontrata, 4,744,607.37 €).
 - **Radha:** qasja në teknologji sipas komunave (ASK, 18.2.2026), profilet e komunave, «Migrimi Kosovar 2024» (2.12.2026), «Parashikimi i popullsisë 2025–2060» (2.7.2026).
+
+## 31.12.2026 (93) — «Çfarë thotë Qeveria, çfarë thonë burimet»
+- **Burimi:** katër dokumentet «Të arriturat kryesore» (Kurti 1–4), të ruajtura në arkiv. 14 pohime u krahasuan me ASK-në, BQK-në dhe Komisionin Evropian: 7 përputhen, 5 duhen sqaruar, 2 pa burim të pavarur. Rishikimi i pavarur ndaloi tri gjykime të padrejta para publikimit (eksporti: 1 me 6,6 del për vitin 2026; ligjet e energjisë: vetë dokumenti thotë «projektligjet»; ekonomia: baza ishte viti 2019). Hollësitë dhe çfarë mbeti jashtë: `data/kontrolli-te-arriturat-2026-12-16.md`.
+- **Në faqe (v258):** skedë e re te Regjistri i zotimeve, kërkimi dhe «Pyete Kosovën» («A janë të vërteta të arriturat e Qeverisë?»). `bilanci.html` mbetet për shifrat para dhe pas mandatit.
+- **FMN/Eurostat/BQE:** FMN-ja u përdor për borxhin (17,5%); pa shifra të reja.
+- **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
+- **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.

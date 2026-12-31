@@ -406,6 +406,26 @@ def test_jetesa_sipas_komunave_mbyllet():
     for f in "uknj": assert [sum(k[f][i] for k in K.values()) for i in range(len(z[f]))] == z[f], f
 
 
+def test_pohimet_e_qeverise():
+    """31.12.2026: çdo pohim ka dokumentin e Qeverisë dhe burimin; llogaritjet tona dalin nga seritë në depo."""
+    lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))
+    d = lexo("pohimet-qeverise.json"); R = {r["id"]: r for r in d["rreshtat"]}
+    for r in d["rreshtat"]:
+        assert r["v"] in ("ok", "sq", "jo", "pa") and r["q"][1] in d["dok"] and r["q"][2] > 0, r["id"]
+        assert (r["v"] == "pa") == (not r["b"][1]) and (r["v"] == "pa" or r["b"][2].startswith("https://")), r["id"]
+    Y = {}
+    for o in lexo("observations.json"):
+        if o["s"] == "bpv-1": Y.setdefault(o["p"][-4:], []).append(o["v"])
+    a, b = sum(Y["2019"]) / 1000, sum(Y["2025"]) / 1000   # rishikimi i pavarur: baza e Qeverisë (rreth €7 mld) është viti 2019, jo 2020
+    assert (round(a, 1), round(b, 1), round((b / a - 1) * 100)) == (8.8, 13.6, 56)
+    # 1 me 6,6 del për vitin 2026: pa këtë kontroll karta do të thoshte padrejtësisht «nuk përputhet»
+    T = {k: sum(o["v"] for o in lexo("observations.json") if o["s"] == k and "2026-01" <= o["p"] <= "2026-11") for k in ("tj-eksport", "tj-import")}
+    assert round(T["tj-import"] / T["tj-eksport"], 1) == 6.6
+    assert round((9.7 + 4.5 + 4.4 + 4.9 + 4.3) / 5, 1) == 5.6 and round((4.5 + 4.4 + 4.9 + 4.3) / 4, 1) == 4.5
+    assert (round((666 / 380 - 1) * 100), round((666 / 411 - 1) * 100), round((840 / 624 - 1) * 100)) == (75, 62, 35)
+    assert (round(3500 / 383.5), round(4600 / 755.7), round(7000 / 942.1, 1)) == (9, 6, 7.4)
+
+
 def test_shumat_e_kartave_perputhen_me_planin():
     """26.12.2026: 14 karta thoshin «€0» kur plani parasheh €1,500–€4,500, 23 thoshin «€0» aty ku plani e ka qelizën bosh, dhe shumat e vogla ishin rrumbullakuar deri në dyfish (€5,000 si «€0.01 mln»)."""
     lexo = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8"))

@@ -2282,5 +2282,105 @@
   "te_gjitha": [
    "Remitencat"
   ]
+ },
+ {
+  "q": "A janë të vërteta të arriturat e Qeverisë?",
+  "ka": [
+   "Kontrolluam 14 pohime"
+  ],
+  "te_gjitha": [
+   "Kontrolluam 14 pohime",
+   "Eksporti ndaj importit"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Çfarë ka arritur Qeveria Kurti?",
+  "ka": [
+   "Kontrolluam 14 pohime"
+  ],
+  "te_gjitha": [
+   "Kontrolluam 14 pohime",
+   "Eksporti ndaj importit"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Çfarë ka arritur Qeveria Hoti?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Kontrolluam 14 pohime",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Mossukseset e Qeverisë",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Kontrolluam 14 pohime",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Arritjet e qeverisjes lokale",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Kontrolluam 14 pohime",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Çfarë ka arritur Qeveria për energjinë?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "Kontrolluam 14 pohime",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Çfarë arriti Kurti në ekonomi?",
+  "ka": [
+   "Kontrolluam 14 pohime"
+  ],
+  "te_gjitha": [
+   "Kontrolluam 14 pohime"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "A ka arritur Qeveria objektivat?",
+  "ka": [
+   "e planit 2021–2025 është realizuar"
+  ],
+  "te_gjitha": [
+   "e planit 2021–2025 është realizuar"
+  ],
+  "nuk": [
+   "matur",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Çfarë ka arritur Ministria e Drejtësisë?",
+  "ka": [
+   "Ministria e Drejtësisë"
+  ],
+  "te_gjitha": [
+   "Ministria e Drejtësisë"
+  ],
+  "nuk": [
+   "matur",
+   "undefined"
+  ]
  }
 ]

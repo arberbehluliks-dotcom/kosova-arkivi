@@ -1,0 +1,260 @@
+{
+ "id": "pohimet-qeverise",
+ "kontrolluar": "2026-12-31",
+ "rregulla": "Pohime nga dokumentet «Të arriturat kryesore» të Qeverisë, krahasuar me burime të pavarura. Nuk ndryshojnë asnjë status aktiviteti. ok = përputhet; sq = shifra ka bazë, por pa kontekst mund të keqkuptohet ose burimi jep vlerë tjetër; jo = nuk përputhet; pa = pa burim të pavarur. Numri pas dokumentit është faqja e shtypur.",
+ "faqja": "https://kryeministri.rks-gov.net/te-arriturat-kryesore-te-qeverise-kurti/",
+ "dok": {
+  "K2": [
+   "Kurti 2 (2021–2026)",
+   "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+  ],
+  "K3": [
+   "Kurti 3 (shkurt–shtator 2026)",
+   "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-3.pdf"
+  ],
+  "K4": [
+   "100 ditët e Kurti 4",
+   "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-4-100-diteshi.pdf"
+  ]
+ },
+ "rreshtat": [
+  {
+   "id": "paga",
+   "ic": "💶",
+   "v": "ok",
+   "tema": "Paga mesatare",
+   "q": [
+    "€713 në muaj në 2025, +11,6%",
+    "K2",
+    8
+   ],
+   "b": [
+    "€713 bruto, +11,6%",
+    "ASK, Niveli i pagave 2025",
+    "https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf"
+   ],
+   "sh": "Është para tatimit. Në dorë: €636."
+  },
+  {
+   "id": "privat",
+   "ic": "🏭",
+   "v": "ok",
+   "tema": "Paga në sektorin privat",
+   "q": [
+    "+75% në pesë vjet, nga €380 në €666",
+    "K2",
+    9
+   ],
+   "b": [
+    "€380 në 2020, €666 në 2025",
+    "ASK, Vjetari 2025, Tab. 9.1, dhe Niveli i pagave 2025",
+    "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+   ],
+   "sh": "Nga viti 2019, para pandemisë, rritja është 62%. Në pesë vjet çmimet u rritën rreth 28%."
+  },
+  {
+   "id": "femijet",
+   "ic": "👶",
+   "v": "ok",
+   "tema": "Shtesat për fëmijë",
+   "q": [
+    "375.940 fëmijë marrin shtesa",
+    "K4",
+    20
+   ],
+   "b": [
+    "375.185 fëmijë në tetor 2026",
+    "ASK, Mirëqenia sociale, tetor 2026",
+    "https://askapi.rks-gov.net/Custom/d592150d-efd6-4fd9-864d-96278142b5b5.pdf"
+   ],
+   "sh": ""
+  },
+  {
+   "id": "ihd",
+   "ic": "🌍",
+   "v": "ok",
+   "tema": "Investimet e huaja",
+   "q": [
+    "€1,05 miliardë në 2025",
+    "K2",
+    9
+   ],
+   "b": [
+    "€1,1 miliardë, +38%",
+    "Banka Qendrore, Raporti vjetor 2025",
+    "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf"
+   ],
+   "sh": "70% e tyre shkuan në patundshmëri."
+  },
+  {
+   "id": "borxhi",
+   "ic": "🧾",
+   "v": "ok",
+   "tema": "Borxhi publik",
+   "q": [
+    "16% e ekonomisë",
+    "K2",
+    8
+   ],
+   "b": [
+    "16,4% e ekonomisë",
+    "Banka Qendrore, Raporti vjetor 2025",
+    "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf"
+   ],
+   "sh": "FMN-ja, me përkufizim më të gjerë: 17,5%."
+  },
+  {
+   "id": "masat",
+   "ic": "🇪🇺",
+   "v": "ok",
+   "tema": "Masat e BE-së",
+   "q": [
+    "U hoqën masat e BE-së",
+    "K3",
+    3
+   ],
+   "b": [
+    "Komisioni i hoqi pas zgjedhjeve lokale në veri",
+    "Komisioni Evropian, Raporti 2026",
+    "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
+   ],
+   "sh": "Masat ishin në fuqi nga maji 2023."
+  },
+  {
+   "id": "rritja",
+   "ic": "📈",
+   "v": "sq",
+   "tema": "Rritja ekonomike",
+   "q": [
+    "Mesatarisht 6% në vit",
+    "K2",
+    8
+   ],
+   "b": [
+    "Mesatarisht 5,6% në vitet 2021–2025",
+    "ASK, seria e rishikuar më 18.12.2026 (llogaritje jona)",
+    "https://askdata.rks-gov.net/pxweb/sq/ASKdata/ASKdata__National%20and%20government%20accounts__National%20accounts__Quarterly%20national%20accounts/BPV_CurrentT05_AL.px/"
+   ],
+   "sh": "E rrumbullakosur del 6%. Por viti 2021 ishte 9,7%, pas rënies prej 4,7% në vitin e pandemisë. Pa vitin 2021: 4,5% në vit."
+  },
+  {
+   "id": "bpv",
+   "ic": "🏦",
+   "v": "sq",
+   "tema": "Madhësia e ekonomisë",
+   "q": [
+    "Nga rreth €7 miliardë në 2019 në €11,4 në 2025: +63%",
+    "K2",
+    8
+   ],
+   "b": [
+    "Nga €8,8 në €13,6 miliardë: +56%",
+    "ASK, seria e rishikuar më 18.12.2026 (llogaritje jona)",
+    "https://askdata.rks-gov.net/pxweb/sq/ASKdata/ASKdata__National%20and%20government%20accounts__National%20accounts__Quarterly%20national%20accounts/BPV_CurrentT05_AL.px/"
+   ],
+   "sh": "ASK e rishikoi matjen në dhjetor, prandaj shumat janë më të larta. Pjesë e rritjes janë edhe çmimet më të larta."
+  },
+  {
+   "id": "papunesia",
+   "ic": "🧑‍🔧",
+   "v": "sq",
+   "tema": "Papunësia",
+   "q": [
+    "Nga 25,8% në 10,8%",
+    "K2",
+    2
+   ],
+   "b": [
+    "25,9% në 2020, 10,8% në 2024, 10,9% në 2025",
+    "ASK, Anketa e Fuqisë Punëtore",
+    "https://askapi.rks-gov.net/Custom/c986eade-e7e5-413c-8948-f6e065652d9c.pdf"
+   ],
+   "sh": "Ulja del edhe te ASK-ja, por papunësia numëron vetëm ata që kërkojnë punë. Gjysma e njerëzve në moshë pune as punojnë, as kërkojnë. Në 2025 ASK ndërroi metodën."
+  },
+  {
+   "id": "publike",
+   "ic": "🏛️",
+   "v": "sq",
+   "tema": "Paga në administratë",
+   "q": [
+    "Rritje rreth 50%",
+    "K2",
+    9
+   ],
+   "b": [
+    "Nga €624 në €840: +35%",
+    "ASK, Vjetari 2025, Tab. 9.1, dhe Niveli i pagave 2025",
+    "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+   ],
+   "sh": "Qeveria e nxjerr shifrën nga buxheti i pagave. Tabela e ASK-së, që është edhe në dokumentin e saj, tregon 35%."
+  },
+  {
+   "id": "plani",
+   "ic": "💰",
+   "v": "ok",
+   "tema": "Paratë nga Plani i Rritjes",
+   "q": [
+    "Qasje në €882,6 milionë; erdhën €61,8 milionë",
+    "K3",
+    39
+   ],
+   "b": [
+    "Deri në €882,6 milionë; në prill 2026 u lëshuan €61,8 milionë",
+    "Komisioni Evropian, Raporti 2026",
+    "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
+   ],
+   "sh": "Pjesa tjetër vjen kur kryhen reformat, deri në fund të vitit 2027. Një pjesë është kredi."
+  },
+  {
+   "id": "eksporti",
+   "ic": "🚚",
+   "v": "sq",
+   "tema": "Eksporti ndaj importit",
+   "q": [
+    "U përmirësua nga 1 me 9 në 1 me 6,6",
+    "K2",
+    9
+   ],
+   "b": [
+    "1 me 9 në 2019, 1 me 7,4 në 2025, 1 me 6,6 në janar–nëntor 2026",
+    "ASK, Vjetari 2025 dhe tregtia e jashtme 2026; Banka Qendrore 2025",
+    "https://askdata.rks-gov.net/pxweb/sq/ASKdata/"
+   ],
+   "sh": "Shifra del për vitin 2026. Por përmirësimi më i madh erdhi para vitit 2021: në 2020 ishte 1 me 7. Vlen për mallrat."
+  },
+  {
+   "id": "qarkullimi",
+   "ic": "🏪",
+   "v": "pa",
+   "tema": "Qarkullimi i bizneseve",
+   "q": [
+    "U dyfishua: nga €12,5 në €25 miliardë",
+    "K2",
+    8
+   ],
+   "b": [
+    "Nuk gjetëm burim të pavarur",
+    "",
+    " "
+   ],
+   "sh": ""
+  },
+  {
+   "id": "pabarazia",
+   "ic": "⚖️",
+   "v": "pa",
+   "tema": "Dallimi i pagave në administratë",
+   "q": [
+    "Nga 20 herë në 4 herë",
+    "K2",
+    9
+   ],
+   "b": [
+    "4 herë del nga vetë shifrat; për 20 herë nuk gjetëm burim",
+    "",
+    " "
+   ],
+   "sh": "Paga më e lartë €2.090, më e ulëta €523,60, sipas dokumentit të Qeverisë."
+  }
+ ]
+}
