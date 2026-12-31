@@ -434,6 +434,14 @@ def test_asnje_funksion_i_dyfishte():
     assert not d, d
 
 
+def test_parashikimi_dhe_veriu():
+    """31.12.2026: shumat e parashikimit përputhen me tekstin e ASK-së; dallimi 1.602.515 − 1.585.566 është vetëm te katër komunat e veriut."""
+    l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); V = {y: sum(v) for y, v in l("parashikimi-popullsise.json")["vitet"].items()}
+    assert (V["2025"], V["2060"]) == (1585689, 1009947) and list(V.values()) == sorted(V.values(), reverse=True)
+    M, J = l("migrimi-2024.json")["komunat"], l("komunat-jetesa-2024.json")["komunat"]; d = {n: M[n][0] - sum(J[n]["u"]) for n in M}
+    assert {n for n in d if d[n]} == {"Leposaviq", "Zubin Potok", "Zveçan", "Mitrovicë e Veriut"} and sum(d.values()) == 16949
+
+
 def test_migrimi_2024():
     """31.12.2026: komunat, shtetet, arsyet dhe periudhat japin totalin e ASK-së; lëvizjet e brendshme bilancohen."""
     D = json.load(open(os.path.join(_rrenja(), "data", "migrimi-2024.json"), encoding="utf-8")); K = D["komunat"]

@@ -3417,5 +3417,168 @@
    "undefined",
    "NaN"
   ]
+ },
+ {
+  "q": "Sa banorë do të ketë Kosova në 2060?",
+  "ka": [
+   "1,01",
+   "parashikim"
+  ],
+  "te_gjitha": [
+   "1,01",
+   "parashikim"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa banorë do të ketë Kosova në 2040?",
+  "ka": [
+   "1,38"
+  ],
+  "te_gjitha": [
+   "1,38"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa pensionistë do të ketë në 2050?",
+  "ka": [
+   "311.733"
+  ],
+  "te_gjitha": [
+   "311.733"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa banorë ka Kosova?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "1,01 mln",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa banorë do të ketë Kosova në 2028?",
+  "ka": [
+   "1,55"
+  ],
+  "te_gjitha": [
+   "1,55"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa pensionistë do të kemi pas 20 viteve?",
+  "ka": [
+   "304.219"
+  ],
+  "te_gjitha": [
+   "304.219"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa banorë ka Prizreni?",
+  "ka": [
+   "147.246"
+  ],
+  "te_gjitha": [
+   "147.246"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa banorë do të ketë Kosova në 2070?",
+  "ka": [
+   "deri në vitin 2060"
+  ],
+  "te_gjitha": [
+   "deri në vitin 2060"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë do të bëhet deri në 2030 për pensionistët?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "parashikimit të ASK-së",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa do të jetë pensioni i pensionistëve në 2030?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "parashikimit të ASK-së",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A do të ketë ilaçe falas për fëmijët?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "parashikimit të ASK-së",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa fëmijë do të vaksinohen deri në 2030?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "parashikimit të ASK-së",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa banorë do të kenë ujë deri në 2030?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "parashikimit të ASK-së",
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz do të punësohen deri në 2030?",
+  "ka": [],
+  "te_gjitha": [],
+  "nuk": [
+   "parashikimit të ASK-së",
+   "undefined",
+   "NaN"
+  ]
  }
 ]
