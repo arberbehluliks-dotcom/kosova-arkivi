@@ -32,6 +32,8 @@ OK test_punesimi_sipas_komunave_mbyllet
 OK test_jetesa_sipas_komunave_mbyllet
 OK test_pohimet_e_qeverise
 OK test_asnje_funksion_i_dyfishte
+OK test_pyetje_faktet
+OK test_parashikimi_2027
 OK test_gjinia_2025
 OK test_parashikimi_dhe_veriu
 OK test_migrimi_2024
