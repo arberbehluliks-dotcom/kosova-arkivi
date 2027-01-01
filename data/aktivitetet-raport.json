@@ -1,8 +1,9 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "ok": [
   "qeveria",
-  "mpb"
+  "mpb",
+  "mpjd"
  ],
  "pa_feed": [
   "mapl",
@@ -17,7 +18,6 @@
   "mzhr",
   "mkk",
   "me",
-  "mpjd",
   "mkrs",
   "k-decan",
   "k-dragash",
@@ -205,18 +205,6 @@
    "html /news/: URLError",
    "html /: URLError",
    "ballina: URLError"
-  ],
-  "mpjd": [
-   "/feed/: 415",
-   "/rss.xml: 415",
-   "/?feed=rss2: 415",
-   "autodiscovery: 415",
-   "wp-json: 415",
-   "html /lajmet/: 415",
-   "html /lajmet-2/: 415",
-   "html /news/: 415",
-   "html /: 415",
-   "ballina: 415"
   ],
   "mkrs": [
    "/feed/: URLError",
@@ -700,7 +688,6 @@
   "mzhr": "2026-12-31",
   "mkk": "2026-12-31",
   "me": "2026-12-31",
-  "mpjd": "2026-12-31",
   "mkrs": "2026-12-22",
   "k-decan": "2026-12-31",
   "k-dragash": "2026-12-31",
@@ -743,6 +730,7 @@
  },
  "i_fundit": {
   "qeveria": "2026-12-30",
-  "mpb": "2026-12-28"
+  "mpb": "2026-12-28",
+  "mpjd": "2026-12-17"
  }
 }

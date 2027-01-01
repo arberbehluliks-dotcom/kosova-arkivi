@@ -1644,6 +1644,37 @@
    "data": "2026-12-29",
    "gjetur": "2026-12-30",
    "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "Vendimet e mbledhjes së 27-të të Qeverisë",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2026-12-30",
+   "mbledhja": 27,
+   "gjetur": "2027-01-01",
+   "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "Plani i Veprimit Strategjia Kundër Korrupsionit 2027-2029",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2026-12-31",
+   "gjetur": "2027-01-01",
+   "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "Strategjia kunder Korrupsionit 2027-2031",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2026-12-31",
+   "gjetur": "2027-01-01",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
@@ -1661,7 +1692,6 @@
   "mzhr": "sitemap: URLError",
   "mkk": "sitemap: URLError",
   "me": "sitemap: URLError",
-  "mpjd": "sitemap: 415",
   "mkrs": "sitemap: URLError",
   "k-decan": "sitemap: URLError",
   "k-dragash": "sitemap: URLError",
@@ -1702,5 +1732,5 @@
   "k-zubinpotok": "sitemap: URLError",
   "k-zvecan": "sitemap: URLError"
  },
- "kontrolluar": "2026-12-31"
+ "kontrolluar": "2027-01-01"
 }

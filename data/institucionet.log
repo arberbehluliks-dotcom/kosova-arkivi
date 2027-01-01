@@ -28,6 +28,16 @@ OK test_vendimet_ne_faqe_jane_te_njejta_me_te_dhenat
 OK test_buxheti_i_ministrive_mbyllet
 OK test_dokumentet_me_emra_banoresh_nuk_ruhen
 OK test_investimet_e_komunave_dhe_vendimet_gjyqesore
+OK test_punesimi_sipas_komunave_mbyllet
+OK test_jetesa_sipas_komunave_mbyllet
+OK test_pohimet_e_qeverise
+OK test_asnje_funksion_i_dyfishte
+OK test_gjinia_2025
+OK test_parashikimi_dhe_veriu
+OK test_migrimi_2024
+OK test_jetesa_silc_dhe_teknologjia
+OK test_be_fushat
+OK test_joaktiviteti_perputhet_me_punesimin
 OK test_shumat_e_kartave_perputhen_me_planin
 OK test_afatet_e_planit_sipas_titujve_te_ministrise
 OK test_data_sipas_ores_se_kosoves
@@ -36,6 +46,6 @@ OK test_ligjet_2026
 OK test_asnje_prove_pas_nisjes
 OK test_krahasimet_ne_faqe_si_te_dhenat
 OK test_arkivi_ruhet_para_kopjeve
-burime me feed: 2 | pa feed: 52 | aktivitete: 833
-dokumente të reja: 0 | presin për nesër: 0 | që nga 2026-12-28 | pa sitemap: 54 nga 54
+burime me feed: 3 | pa feed: 51 | aktivitete: 792
+dokumente të reja: 3 | presin për nesër: 0 | që nga 2026-12-29 | pa sitemap: 53 nga 54
 lidhjet: kontrollohen të hënën
