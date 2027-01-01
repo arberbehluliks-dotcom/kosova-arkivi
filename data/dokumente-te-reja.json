@@ -1675,10 +1675,30 @@
    "data": "2026-12-31",
    "gjetur": "2027-01-01",
    "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "Vendimet e mbledhjes së 22-të të Qeverisë",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Vendimet-e-mbledhjes-se-22-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2027-01-01",
+   "mbledhja": 22,
+   "gjetur": "2027-01-01",
+   "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "PROGRAMI I QEVERISË SËREPUBLIKËS SË KOSOVËS 2026 – 2030",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Programi_i_Qeverise_2026-2030_Shqip.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2026-12-31",
+   "gjetur": "2027-01-01",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
-  "qeveria": "sitemap: TimeoutError",
   "mapl": "sitemap: URLError",
   "mbpzhr": "sitemap: URLError",
   "mashti": "sitemap: URLError",
