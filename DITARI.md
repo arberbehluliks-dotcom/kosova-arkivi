@@ -832,3 +832,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Rishikimi i pavarur (para publikimit)** gjeti: «Pse nuk punon rryma/mjekët?» merrte përgjigje për tregun e punës; të rinjtë merrnin shifrën e të gjithëve; burrat shifrën e përgjithshme. U ndreqën: vetëm fjalët për njerëzit në përgjithësi hapin përgjigjen, u shtua mosha 15–24 (Tab. 20: 165.364, prej tyre 68% nxënës e studentë), burra/gra veç, 13 raste të reja te `pyete_pritjet.json`. Te karta u shtua «të tjera» dhe fjalia se arsyet janë nga regjistrimi 2024.
 - **E pakonfirmuar në PDF të arkivuar:** 2025 dhe korrik–shtator 2026 (u lexuan në Chrome; ASK nuk u përgjigjet serverëve të GitHub-it). Vitet 2022–2024 u kontrolluan në raportet e arkivuara.
 - **Mbetet (pret pronarin):** teksti «Të dhënat e 2025 nuk janë publikuar ende nga ASK» te dy zotimet e punësimit është i vjetëruar → «Përditëso dy zotimet e punësimit».
+
+## 1.1.2027 (102) — «Pyete Kosovën»: 78 pyetje të përditshme (v268)
+- U provuan 78 pyetje siç i bën qytetari; rreth gjysma sillnin aktivitete pa lidhje. Tani kanë përgjigje të shkurtër me burim ose thonë hapur që shifrën nuk e kemi: aksidentet, vrasjet, turistët, shkollat, studentët, mjekët, pritja në spital, pagat e mjekëve, pensioni, shtesat, lehonia, sigurimi shëndetësor, BE/NATO, njohjet, treni, tatimet, tregtia, investimet sipas shteteve, pyjet, subvencionet, çmimet e shportës (ASK 2024), zgjedhjet, borxhi për banor, krahasimi i komunave, premtimet.
+- Burimi i vetëm: `motor/pyetje_faktet.py` → `data/pyetje-faktet.json` (blloku FKT). Funksionet `fktAns`, `krhAns`. Përgjigjja jepet vetëm kur pyetja nuk ka fjalë jashtë temës (`vetemKeto`).
+- Rishikim i pavarur: gjeti 2 gabime (humbjet e ujit ishin te «Bifurkacioni», jo Mitrovica; infermierët) dhe 4 të dhëna më të mira në arkiv; u ndreqën para publikimit.
+- Nuk u përdor: humbja e ujit 63% (2024, ARRU), sepse del vetëm në draftin e pamiratuar të rishikimit të SKZH-së. Të gjendet raporti i ARRU-së.
+- Mbetet: paga e mësuesit dhe e zyrtarëve, numri i veturave (MPB), tarifat e kopshteve; rezultati i KQZ-së për 7.6.2026 të arkivohet me lidhje; shpërndarja e ulëseve vjen nga të dhënat e mëparshme të faqes.
+- Asnjë status aktiviteti ose mënyrë numërimi nuk u ndryshua.

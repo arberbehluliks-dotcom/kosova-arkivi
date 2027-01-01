@@ -46,6 +46,7 @@ SPEC = [  # (shenja, skedari, forma)
     ("GJP", R / "data" / "gjinia-2025.json", "json", "GJP"),
     ("TKP", R / "data" / "tik-2026.json", "json", "TKP"),
     ("PFX", R / "data" / "parashikimi-2027.json", "json", "PFX"),
+    ("FKT", R / "data" / "pyetje-faktet.json", "json", "FKT"),
     ("PRJ", R / "data" / "parashikimi-popullsise.json", "json", "PRJ"),
     ("JOA", R / "data" / "joaktiviteti.json", "json", "JOA"),
     ("PQV", R / "data" / "pohimet-qeverise.json", "json", "PQV"),

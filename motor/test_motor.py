@@ -434,6 +434,16 @@ def test_asnje_funksion_i_dyfishte():
     assert not d, d
 
 
+def test_pyetje_faktet():
+    """1.1.2027: përgjigjet e shkurtra kanë burim për çdo shifër dhe pajtohen me seritë e faqes."""
+    l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); F = {r["id"]: r for r in l("pyetje-faktet.json")["rreshtat"]}; K = {s["id"]: s["d"] for s in l("krahasime.json")["seri"]}
+    for r in F.values():
+        re.compile(r["re"]); re.compile(r["fj"]); re.compile(r.get("kusht") or "")
+        assert not r["v"] or r["b"], r["id"] + ": shifër pa burim"
+        assert all(b[1].startswith("https://") for b in r["b"]), r["id"]
+    assert str(round(K["cpi"]["2025"] - 100, 1)).replace(".", ",") + "%" in F["cmimet"]["h"][0]
+
+
 def test_parashikimi_2027():
     """1.1.2027: parashikimet e FMN-së në faqe janë të njëjta me ato që merr roboti; buxheti 2027 mblidhet saktë."""
     l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); D = l("parashikimi-2027.json"); N = l("nderkombetare.json")["serite"]; B = l("komunat-buxheti-2026.json")

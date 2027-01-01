@@ -1,0 +1,1030 @@
+{
+ "id": "pyetje-faktet",
+ "kontrolluar": "2027-01-01",
+ "shenim": "Përgjigje të shkurtra për «Pyete Kosovën». Çdo shifër është lexuar në dokumentin origjinal në arkiv. nk = nuk e kemi, prandaj nuk japim shifër.",
+ "rreshtat": [
+  {
+   "id": "vdekje-trafik",
+   "re": "(aksident|trafik|rrug)",
+   "fj": "njerez\\w*|veta|persona|vdes\\w*|vdekur|vdiqen|vdekje\\w*|humb\\w*|jeten|aksident\\w*|trafik\\w*|rruge|rruget|komunikacion",
+   "v": "111",
+   "t": "njerëz humbën jetën në aksidente trafiku (2025)",
+   "h": [
+    "Në 2024: 97.",
+    "Aksidente gjithsej: 24.150 (në 2024: 22.604)."
+   ],
+   "b": [
+    [
+     "Policia e Kosovës, Raporti vjetor 2025",
+     "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "kusht": "vd[ei]|humb"
+  },
+  {
+   "id": "aksidente",
+   "re": "aksident",
+   "fj": "aksident\\w*|trafik\\w*|ndodh\\w*|komunikacion",
+   "v": "24.150",
+   "t": "aksidente trafiku (2025)",
+   "h": [
+    "Në 2024: 22.604.",
+    "💔 Vdiqën 111 njerëz (në 2024: 97)."
+   ],
+   "b": [
+    [
+     "Policia e Kosovës, Raporti vjetor 2025",
+     "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "id": "vrasje",
+   "re": "vrasj|vrare|vrit",
+   "fj": "vrasje\\w*|vrare|vriten|vriten|njerez\\w*|ndodh\\w*|raste|u",
+   "v": "19",
+   "t": "vrasje (2025)",
+   "h": [
+    "Në 2024: 17."
+   ],
+   "b": [
+    [
+     "Policia e Kosovës, Raporti vjetor 2025",
+     "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2025"
+   ]
+  },
+  {
+   "id": "krime",
+   "re": "krim|e sigurt|siguri",
+   "fj": "krim\\w*|ndodh\\w*|raste|vepra|penale|sigurt|siguria|siguri|raportohen|policia",
+   "v": "27.038",
+   "t": "vepra penale regjistroi Policia (2025)",
+   "h": [
+    "Gati 3% më pak se në 2024.",
+    "Vrasje: 19 · Grabitje: 66 · Vjedhje: 3.613 · Vjedhje të rënda: 2.087.",
+    "Ne japim shifrat; a është e sigurt, e gjykon vetë."
+   ],
+   "b": [
+    [
+     "Policia e Kosovës, Raporti vjetor 2025",
+     "https://www.kosovopolice.com/wp-content/uploads/2026/02/RAPORTI-VJETOR-2025-ANGLISHT.pdf"
+    ]
+   ],
+   "y": [
+    "2025"
+   ]
+  },
+  {
+   "id": "turiste",
+   "re": "turist|vizitor",
+   "fj": "turist\\w*|vizitor\\w*|huaj|jashtem|vijne|erdhen|vizitojne|vizituan",
+   "v": "463.094",
+   "t": "vizitorë nga jashtë u regjistruan në hotelet e Kosovës (2025)",
+   "h": [
+    "Në 2024: 423.282. Në 2019, para pandemisë: 177.358.",
+    "Numërohen ata që u regjistruan në hotele, jo të gjithë ata që kaluan kufirin."
+   ],
+   "b": [
+    [
+     "ASK, nga Analiza e turizmit e MZHR-së (dhjetor 2026)",
+     "https://mzhr.rks-gov.net/wp-content/uploads/2026/12/Analiza-ne-Fushen-e-Turizmit-sipas-Shtate-Rajoneve-Zhvillimore.pdf"
+    ],
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2025",
+    "2024",
+    "2019"
+   ]
+  },
+  {
+   "id": "shkolla",
+   "re": "shkoll",
+   "fj": "shkoll\\w*|publike|mesme|fillore",
+   "v": "970",
+   "t": "shkolla (2024/25)",
+   "h": [
+    "🎒 Klasat 1–9, publike: 848. 🎓 Klasat 10–12: 122.",
+    "Në 2008/09 ishin 1.093. Që atëherë ka rënë edhe numri i nxënësve."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "kusht": "^sa shkolla|numri i shkollave"
+  },
+  {
+   "id": "shkolla-nis",
+   "re": "shkoll|mesim",
+   "fj": "fillon|fillojne|nis\\w*|shkolla|shkolles|mesimi|kur|hapet",
+   "v": "",
+   "t": "Datën e cakton Ministria e Arsimit me kalendar për çdo vit shkollor",
+   "h": [
+    "Datën e vitit tjetër nuk e kemi ende. Shih njoftimet e Ministrisë së Arsimit."
+   ],
+   "b": [],
+   "y": [],
+   "kusht": "\\bkur\\b"
+  },
+  {
+   "id": "studente",
+   "re": "student",
+   "fj": "student\\w*|universitet\\w*|studiojne|fakultet\\w*",
+   "v": "64.817",
+   "t": "studentë (2024/25)",
+   "h": [
+    "Në 2016/17 ishin 123.988: sot pak më shumë se gjysma e atij numri.",
+    "Universitetet publike dhe private bashkë."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2025",
+    "2016",
+    "2017"
+   ]
+  },
+  {
+   "id": "spitale",
+   "re": "spital",
+   "fj": "spital\\w*|publike|private",
+   "v": "",
+   "t": "Spitalet në Kosovë (2024)",
+   "h": [
+    "🏥 Publike: Klinika Universitare (1.780 shtretër) dhe 7 spitale rajonale (1.986 shtretër).",
+    "🏨 Private me licencë: 32."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ],
+    [
+     "Zyra Kombëtare e Auditimit, pritja në spitale (gusht 2024)",
+     "https://zka-rks.org/cms/ReportFiles/2024_1510f5bc-1719-410c-94ac-bba8a8e268c0.pdf"
+    ]
+   ],
+   "y": [
+    "2024"
+   ],
+   "kusht": "\\bsa\\b|\\bnumri\\b"
+  },
+  {
+   "id": "mjeke",
+   "re": "\\bmjek|doktor",
+   "fj": "mjek\\w*|doktor\\w*|infermier\\w*",
+   "v": "2.991",
+   "t": "mjekë punojnë në sektorin publik (fundi i vitit 2024)",
+   "h": [
+    "Bashkë me ta: 7.886 infermierë.",
+    "Të licencuar te Oda e Mjekëve janë 5.656; këtu hyjnë edhe ata në sektorin privat."
+   ],
+   "b": [
+    [
+     "IKSHPK, Burimet njerëzore në shëndetësi 2024",
+     "https://ikshpk.rks-gov.net/wp-content/uploads/2026/04/RH-word-per-vitin-2024-.pdf"
+    ],
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024"
+   ],
+   "kusht": "\\bsa (mjek|doktor)|numri"
+  },
+  {
+   "id": "paga-mjekut",
+   "re": "(pag|rrog)\\w* .*(mjek|doktor|infermier)|(mjek|doktor|infermier)\\w* .*(pag|rrog)",
+   "fj": "pag\\w*|rrog\\w*|mjek\\w*|doktor\\w*|infermier\\w*|marrin|merr|specialist\\w*",
+   "v": "€1.430",
+   "t": "në muaj për mjekun specialist në sektorin publik (2026)",
+   "h": [
+    "Mjeku i përgjithshëm: €990.",
+    "Infermieri: €693–726.",
+    "Dokumenti nuk thotë nëse shumat janë bruto apo neto."
+   ],
+   "b": [
+    [
+     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "paga-tjera",
+   "re": "pag|rrog|(marrin|merr) .*(deputet|ministr|kryeminist|mesues|polic)",
+   "fj": "pag\\w*|rrog\\w*|mesues\\w*|mesimdhenes\\w*|arsimtar\\w*|deputet\\w*|kryeministr\\w*|president\\w*|ministr\\w*|polic\\w*|merr|marrin|jep\\w*",
+   "v": "",
+   "t": "Këtë pagë nuk e kemi të verifikuar, prandaj nuk japim shifër",
+   "h": [
+    "Pagat publike caktohen me ligj: koeficienti i vendit të punës shumëzohet me vlerën që cakton buxheti."
+   ],
+   "b": [],
+   "y": [],
+   "nk": 1,
+   "kusht": "mesues|mesimdhen|arsimtar|deputet|kryeministr|president|ministr|polic"
+  },
+  {
+   "id": "pensioni",
+   "re": "pension",
+   "fj": "pension\\w*|baz\\w*|mujor\\w*|muaj|moshes|pleqerise|shuma|leke|euro|marrin|merr|rritet|rriten|rritje|rritja|kur",
+   "v": "€150",
+   "t": "në muaj është pensioni bazë (2026)",
+   "h": [
+    "Në 2021 ishte €90.",
+    "Datë për rritjen tjetër nuk gjetëm në asnjë vendim."
+   ],
+   "b": [
+    [
+     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+    ]
+   ],
+   "y": [
+    "2026",
+    "2021"
+   ],
+   "kusht": "(sa eshte|sa jane|sa .*euro|kur rrit|shuma)"
+  },
+  {
+   "id": "femije",
+   "re": "(shtes|ndihm)\\w* .*femij|femij\\w* .*shtes",
+   "fj": "shtes\\w*|femij\\w*|merr\\w*|marrin|muaj|mujore|paguhet|paguhen|euro|kur|rriten|dyfishohen",
+   "v": "€30–45",
+   "t": "në muaj për çdo fëmijë deri në moshën 16 vjeç (2026)",
+   "h": [
+    "Me 1–2 fëmijë: €30 për secilin. Me 3 e më shumë: €45 për secilin.",
+    "🤝 Premtimi: dyfishim, në €60–90. Ende nuk kemi dëshmi se ka nisur."
+   ],
+   "b": [
+    [
+     "Ekspozeja e Kryeministrit në Kuvend, 13.09.2026",
+     "https://kryeministri.rks-gov.net/news/ekspoze-e-kryeministrit-albin-kurti-ne-kuvendin-e-republikes-se-kosoves-per-programin-qeveritar-dhe-prezantimi-i-kabinetit-te-ri-qeveritar/"
+    ],
+    [
+     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "lehona",
+   "re": "lehon",
+   "fj": "shtes\\w*|lehon\\w*|pushim\\w*|paguhet|paguhen|paguan|zgjat|muaj|nena\\w*|nenat|merr\\w*|marrin|pa|pune|papuna|euro|kur",
+   "v": "€500",
+   "t": "në muaj, për gjashtë muaj, marrin nënat pa punë (nga 1 korriku 2026)",
+   "h": [
+    "👩‍💼 Nënat me punë, sipas Ligjit të Punës: 6 muaj 70% e pagës bazë nga punëdhënësi, 3 muaj 50% e pagës mesatare nga shteti, 3 muaj pa pagesë."
+   ],
+   "b": [
+    [
+     "Ekspozeja e Kryeministrit në Kuvend, 13.09.2026",
+     "https://kryeministri.rks-gov.net/news/ekspoze-e-kryeministrit-albin-kurti-ne-kuvendin-e-republikes-se-kosoves-per-programin-qeveritar-dhe-prezantimi-i-kabinetit-te-ri-qeveritar/"
+    ],
+    [
+     "Zyra Kombëtare e Auditimit, auditimi i MPJD-së 2022 (Ligji i Punës, neni 49)",
+     "https://zka-rks.org/cms/uploads/2023/06/RaportiAuditimit_MPJD_2022_Shqip.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "sigurimi",
+   "re": "sigurim\\w* shendet",
+   "fj": "sigurim\\w*|shendetesor\\w*|kur|fillon|fillojne|nis\\w*|zbatohet|funksionon|kemi",
+   "v": "Ende jo",
+   "t": "Ligji u miratua, por sigurimi shëndetësor nuk ka nisur",
+   "h": [
+    "Qeveria e lidh nisjen me sistemin informativ. Datë nuk gjetëm."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ],
+    [
+     "Ekspozeja e Kryeministrit në Kuvend, 13.09.2026",
+     "https://kryeministri.rks-gov.net/news/ekspoze-e-kryeministrit-albin-kurti-ne-kuvendin-e-republikes-se-kosoves-per-programin-qeveritar-dhe-prezantimi-i-kabinetit-te-ri-qeveritar/"
+    ]
+   ],
+   "y": [],
+   "kusht": "^(a|kur|sa)\\b|nis|fillo"
+  },
+  {
+   "id": "pritja",
+   "re": "(pres|prit|operacion)",
+   "fj": "zgjat|zgjate|pritja|pritje|pres\\w*|presin|operacion\\w*|operim\\w*|lista\\w*|listat|spital\\w*|muaj|qkuk\\w*",
+   "v": "",
+   "t": "Pritja në Klinikën Universitare ndryshon sipas repartit (auditimi i vitit 2024)",
+   "h": [
+    "🩸 Kirurgjia vaskulare: mesatarisht 2,8 vjet.",
+    "🦴 Ortopedia: mbi 2 vjet.",
+    "❤️ Kardiologjia: mbi 1 vit.",
+    "👁️ Oftalmologjia: 6–7 muaj.",
+    "Në spitalet rajonale pritet më pak. Shifra më të reja nuk gjetëm."
+   ],
+   "b": [
+    [
+     "Zyra Kombëtare e Auditimit, pritja në spitale (gusht 2024)",
+     "https://zka-rks.org/cms/ReportFiles/2024_1510f5bc-1719-410c-94ac-bba8a8e268c0.pdf"
+    ]
+   ],
+   "y": [
+    "2024"
+   ],
+   "kusht": "operac"
+  },
+  {
+   "id": "be",
+   "re": "\\b(be|bashkim\\w* evropian|europian\\w*)\\b",
+   "fj": "be|bashkim\\w*|evropian\\w*|europian\\w*|kur|hyjme|hyn|hyme|futemi|anetar\\w*|anetaresohemi|anetaresohet|jemi|behemi|do|kandidat\\w*|statusin|status|marrim",
+   "v": "Ende jo",
+   "t": "Kosova ka aplikuar, por nuk është as vend kandidat",
+   "h": [
+    "📨 Aplikoi më 15 dhjetor 2022.",
+    "Datë për hyrjen nuk ka."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": [],
+   "go": "eu",
+   "kusht": "hyj|hyn|hyme|futem|anetar|jemi|behem|kandidat|^a eshte kosova ne"
+  },
+  {
+   "id": "nato",
+   "re": "\\bnato",
+   "fj": "nato\\w*|jemi|kur|hyjme|hyn|anetar\\w*|futemi|behemi|do",
+   "v": "Jo",
+   "t": "Kosova nuk është anëtare e NATO-s",
+   "h": [
+    "Qeveria thotë se po përgatitet për anëtarësim. Datë nuk ka."
+   ],
+   "b": [
+    [
+     "Ekspozeja e Kryeministrit në Kuvend, 13.09.2026",
+     "https://kryeministri.rks-gov.net/news/ekspoze-e-kryeministrit-albin-kurti-ne-kuvendin-e-republikes-se-kosoves-per-programin-qeveritar-dhe-prezantimi-i-kabinetit-te-ri-qeveritar/"
+    ]
+   ],
+   "y": []
+  },
+  {
+   "id": "njohjet",
+   "re": "nj(oh|ih)",
+   "fj": "na|shtet\\w*|vende|njoh\\w*|njihet|njihen|pavaresi\\w*",
+   "v": "121",
+   "t": "shtete e kanë njohur Kosovën, sipas Qeverisë",
+   "h": [
+    "Prej tyre 22 janë në BE."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "shtet|vende|njohje"
+  },
+  {
+   "id": "treni",
+   "re": "(tren|hekurudh)\\w* .*durr|durr\\w* .*(tren|hekurudh)",
+   "fj": "tren\\w*|hekurudh\\w*|prishtin\\w*|durres\\w*|kur|behet|ndertohet|perfundon|fillon|do|nis",
+   "v": "Ende jo",
+   "t": "Ndërtimi i hekurudhës Prishtinë–Durrës nuk ka nisur",
+   "h": [
+    "📐 Studimi i fizibilitetit përfundoi.",
+    "Datë për përfundimin nuk kemi."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": [],
+   "kom": 1
+  },
+  {
+   "id": "tvsh",
+   "re": "tvsh",
+   "fj": "tvsh\\w*|ja|norma|shkalla",
+   "v": "18%",
+   "t": "TVSH-ja e zakonshme (2026)",
+   "h": [
+    "Për disa mallra bazë: 8%.",
+    "Për eksportin: 0%."
+   ],
+   "b": [
+    [
+     "Deloitte, Tatimet në Kosovë 2026",
+     "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-kosovohighlights-2026.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "tatimi-page",
+   "re": "(tatim|taks)\\w* .*pag|pag\\w* .*(tatim|taks)",
+   "fj": "tatim\\w*|taks\\w*|pag\\w*|paguajme|paguaj|norma",
+   "v": "0–10%",
+   "t": "tatimi në pagë (2026)",
+   "h": [
+    "Deri €250 në muaj: 0%.",
+    "Pjesa €250–450: 8%.",
+    "Pjesa mbi €450: 10%.",
+    "Veç tij, 5% e pagës shkojnë për pensionin tënd; edhe punëdhënësi paguan 5%."
+   ],
+   "b": [
+    [
+     "Deloitte, Tatimet në Kosovë 2026",
+     "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-kosovohighlights-2026.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "tatimi-prone",
+   "re": "(tatim|taks)\\w* .*pron|pron\\w* .*(tatim|taks)",
+   "fj": "tatim\\w*|taks\\w*|pron\\w*|paguajme|paguaj|norma|shtepi\\w*|baneses",
+   "v": "nga 0,1%",
+   "t": "e vlerës së pronës në vit (2026)",
+   "h": [
+    "Shembull: për një pronë €80.000, rreth €80 në vit me normën më të ulët. Për banesën ku jeton mund të ketë zbritje.",
+    "Normën e saktë e cakton komuna, deri në 1%."
+   ],
+   "b": [
+    [
+     "Deloitte, Tatimet në Kosovë 2026",
+     "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-kosovohighlights-2026.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "eksporti-cka",
+   "re": "eksport",
+   "fj": "eksport\\w*|cfare|cka|produkt\\w*|mall\\w*|me|kryesisht",
+   "v": "€942 mln",
+   "t": "mallra shiti Kosova jashtë (2024)",
+   "h": [
+    "🔩 Metale: €223 mln",
+    "🧴 Plastikë e gomë: €121 mln",
+    "🥤 Ushqime e pije: €106 mln",
+    "🏷️ Artikuj të ndryshëm të prodhuar: €104 mln"
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024"
+   ],
+   "kusht": "cfare|cka|produkt"
+  },
+  {
+   "id": "tregtia",
+   "re": "tregt|eksportojme|importojme|eksporton|importon",
+   "fj": "tregt\\w*|eksport\\w*|import\\w*|me|ke|ku|cilin|cilat|cilet|shtet\\w*|vende\\w*|partner\\w*|kryesor\\w*|blejme|shesim|prej|cilit|kend",
+   "v": "",
+   "t": "Me kë tregton më shumë Kosova (2024)",
+   "h": [
+    "📤 Shesim te: Shqipëria €170 mln, Maqedonia e Veriut €144 mln, Gjermania €101 mln.",
+    "📥 Blejmë nga: Turqia €918 mln, Gjermania €903 mln, Kina €760 mln."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024"
+   ],
+   "kusht": "\\b(ke|ku|kend|cil\\w*|nga|partner\\w*)\\b"
+  },
+  {
+   "id": "pyje",
+   "re": "pyj",
+   "fj": "pyje\\w*|pyll\\w*|siperfaq\\w*|hektar\\w*|mbulu\\w*|toke\\w*",
+   "v": "481.000",
+   "t": "hektarë pyje, gati 45% e Kosovës",
+   "h": [
+    "Sipas inventarizimit kombëtar; raporti nuk e shënon vitin.",
+    "⚠️ Në rreth 40% të pyjeve publike ka prerje pa kontroll ose të paligjshme."
+   ],
+   "b": [
+    [
+     "MBPZHR, Raporti i Gjelbër 2025",
+     "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": [],
+   "kusht": "\\bsa\\b|siperfaq"
+  },
+  {
+   "id": "fermere",
+   "re": "bujq|fermer",
+   "fj": "bujq\\w*|fermer\\w*|ferma\\w*|ekonomi|bujqesore",
+   "v": "130.775",
+   "t": "ekonomi bujqësore (regjistrimi i vitit 2014, i fundit që kemi)",
+   "h": [],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2014"
+   ],
+   "kusht": "\\bsa (bujq|fermer|ferma)"
+  },
+  {
+   "id": "subvencione-kur",
+   "re": "subvenc",
+   "fj": "subvencion\\w*|bujq\\w*|fermer\\w*|kur|jepen|jep\\w*|paguhen|hapen|aplikohet|aplikoj",
+   "v": "",
+   "t": "Afatet i shpall çdo vit Agjencia për Zhvillimin e Bujqësisë",
+   "h": [
+    "Datën e vitit 2027 nuk e kemi."
+   ],
+   "b": [],
+   "y": [],
+   "kusht": "\\bkur\\b"
+  },
+  {
+   "id": "subvencione",
+   "re": "subvenc|pagesa\\w* direkte",
+   "fj": "subvencion\\w*|bujq\\w*|fermer\\w*|pagesa\\w*|direkte|para|jep\\w*|marrin|euro|shteti",
+   "v": "€66,5 mln",
+   "t": "pagesa direkte për bujqit (2024)",
+   "h": [
+    "Në 2023: €63,1 mln. Në 2020: €69,5 mln, bashkë me ndihmën për pandeminë."
+   ],
+   "b": [
+    [
+     "MBPZHR, Raporti i Gjelbër 2025",
+     "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2023",
+    "2020"
+   ]
+  },
+  {
+   "id": "uji-humbje",
+   "re": "\\buj",
+   "fj": "uj\\w*|humb\\w*|ujesjelles\\w*|tretet|rrjet\\w*",
+   "v": "",
+   "t": "Për gjithë Kosovën nuk kemi ende shifër të verifikuar",
+   "h": [
+    "Shembull: te ujësjellësi «Bifurkacioni» (rajoni i Ferizajt) humbjet ranë nga 64% (2020) në 45% (2025)."
+   ],
+   "b": [
+    [
+     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+    ]
+   ],
+   "y": [],
+   "kusht": "humb",
+   "nk": 1
+  },
+  {
+   "id": "ari",
+   "re": "\\b(ari|arit|flori)\\b",
+   "fj": "ari|arit|flori|rezerva\\w*|miniera\\w*|toke|nentoke",
+   "v": "",
+   "t": "Nuk kemi shifër të verifikuar për arin",
+   "h": [
+    "Për minierat përgjigjet Komisioni i Pavarur për Miniera dhe Minerale."
+   ],
+   "b": [],
+   "y": [],
+   "nk": 1
+  },
+  {
+   "id": "vetura",
+   "re": "\\b(vetura|makina|automjete)",
+   "fj": "vetura\\w*|makina\\w*|automjete\\w*|regjistru\\w*|rruge|qarkullojne",
+   "v": "",
+   "t": "Sa vetura ka, nuk e kemi të verifikuar",
+   "h": [
+    "Regjistrin e mban Ministria e Punëve të Brendshme."
+   ],
+   "b": [],
+   "y": [],
+   "nk": 1
+  },
+  {
+   "id": "fabrika",
+   "re": "fabrik",
+   "fj": "fabrika\\w*|hapur|hapen|hapi|u|reja|ndertuar|qeveria",
+   "v": "",
+   "t": "Sa fabrika janë hapur, nuk e numëron asnjë burim që kemi",
+   "h": [
+    "Shumën e investimeve nga jashtë e kemi ndër vite."
+   ],
+   "b": [],
+   "y": [],
+   "nk": 1,
+   "go": "yrs"
+  },
+  {
+   "id": "korrupsioni",
+   "re": "korrup",
+   "fj": "korrup\\w*|ka|indeks\\w*|niveli|renditet|vendi",
+   "v": "43 nga 100",
+   "t": "pikë mori Kosova për korrupsionin (2025)",
+   "h": [
+    "100 do të thotë pothuajse pa korrupsion. Në 2024 kishte 44.",
+    "Vendi 76 nga 182."
+   ],
+   "b": [
+    [
+     "Transparency International, Indeksi i Perceptimit të Korrupsionit 2025",
+     "https://www.transparency.org/country/KOS"
+    ]
+   ],
+   "y": [
+    "2025",
+    "2024"
+   ],
+   "kusht": "^(sa|ku|a ka|cili)"
+  },
+  {
+   "id": "investime-nga",
+   "re": "invest",
+   "fj": "invest\\w*|nga|vijne|erdhen|huaja|cilat|cilet|shtete\\w*|vende\\w*",
+   "v": "",
+   "t": "Nga vijnë investimet e huaja (2025)",
+   "h": [
+    "Gjermania: 26%.",
+    "Zvicra: 23%.",
+    "Shqipëria: 9%.",
+    "Gjithsej €1,1 miliardë; 70% shkuan në banesa, troje e prona të tjera."
+   ],
+   "b": [
+    [
+     "BQK, Raporti Vjetor 2025",
+     "https://bqk-kos.org/wp-content/uploads/2026/06/BQK_RaportiVjetor2025.pdf"
+    ]
+   ],
+   "y": [
+    "2025"
+   ],
+   "go": "yrs",
+   "kusht": "\\bnga\\b.*(vij|erdh)|cilat shtete|cilet shtete"
+  },
+  {
+   "id": "cmimi-buka",
+   "re": "\\bbuk",
+   "fj": "buk\\w*|bardhe|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€0,52",
+   "t": "Buka e bardhë, gjysmë kile (mesatarja e vitit 2024)",
+   "h": [
+    "Në 2008: €0,39.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-mishi",
+   "re": "\\bmish",
+   "fj": "mish\\w*|vici\\w*|pule|pules|lope|gjedhi|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€10,13",
+   "t": "Mishi i viçit, kilogrami (mesatarja e vitit 2024)",
+   "h": [
+    "Mishi i gjedhit pa eshtra: €8,95.",
+    "Mishi i pulës: €4,07.",
+    "Në 2008: €5,64.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-benzina",
+   "re": "benzin",
+   "fj": "benzin\\w*|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€1,31",
+   "t": "Benzina, litri (mesatarja e vitit 2024)",
+   "h": [
+    "Nafta (dizel): €1,30.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-karburanti",
+   "re": "naft|benzin|karburant|dizel",
+   "fj": "naft\\w*|benzin\\w*|karburant\\w*|dizel\\w*|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€1,30",
+   "t": "Nafta (dizel), litri (mesatarja e vitit 2024)",
+   "h": [
+    "Benzina: €1,31.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-qumeshti",
+   "re": "qumesht",
+   "fj": "qumesht\\w*|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€1,20",
+   "t": "Qumështi në kuti, litri (mesatarja e vitit 2024)",
+   "h": [
+    "Qumështi i freskët: €0,84.",
+    "Në 2008: €0,86.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-vaji",
+   "re": "\\bvaj",
+   "fj": "vaj\\w*|ushqimi|luledielli|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€1,42",
+   "t": "Vaji i lulediellit, litri (mesatarja e vitit 2024)",
+   "h": [
+    "Në 2008: €1,65.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-mielli",
+   "re": "\\bmiell",
+   "fj": "miell\\w*|gruri|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€0,80",
+   "t": "Mielli i grurit, kilogrami (mesatarja e vitit 2024)",
+   "h": [
+    "Në 2008: €0,47.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-vezet",
+   "re": "\\bvez",
+   "fj": "vez\\w*|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€2,83",
+   "t": "30 vezë (mesatarja e vitit 2024)",
+   "h": [
+    "Në 2008: €2,86.",
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-sheqeri",
+   "re": "sheqer",
+   "fj": "sheqer\\w*|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€1,26",
+   "t": "Sheqeri, kilogrami (mesatarja e vitit 2024)",
+   "h": [
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimi-drute",
+   "re": "\\bdru",
+   "fj": "dru\\w*|zjarri\\w*|kushton|kushtojne|cmim\\w*|kile|litri|liter|litra|kilogram\\w*|metri|meter|metra|metro|kub",
+   "v": "€60,24",
+   "t": "Drutë e zjarrit, metri kub (mesatarja e vitit 2024)",
+   "h": [
+    "Çmimi i sotëm mund të jetë tjetër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "kusht|cmim"
+  },
+  {
+   "id": "cmimet",
+   "re": "(kushton|cmim|qira|shporta)",
+   "fj": "kushton|kushtojne|cmim\\w*|interneti\\w*|mish\\w*|naft\\w*|benzin\\w*|karburant\\w*|banes\\w*|apartament\\w*|shtepi\\w*|qira\\w*|buk\\w*|vaj\\w*|qumesht\\w*|kafe\\w*|kopsht\\w*|cerdh\\w*|dru\\w*|pelet\\w*|sheqer\\w*|miell\\w*|veze\\w*|shport\\w*|konsumator\\w*|prishtin\\w*|liter|litri|metri|katror|kilogram\\w*|kile|mujor\\w*",
+   "v": "",
+   "t": "Këtë çmim nuk e mbajmë, sepse ndryshon shpesh",
+   "h": [
+    "Mesatarisht, çmimet në 2025 ishin 52,6% më të larta se në 2008."
+   ],
+   "b": [
+    [
+     "Banka Botërore, çmimet e konsumit",
+     "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=XK"
+    ]
+   ],
+   "y": [],
+   "nk": 1,
+   "kom": 1,
+   "go": "yrs"
+  },
+  {
+   "id": "ankesa-uji",
+   "re": "anko.*\\buj|\\buj.*anko",
+   "fj": "anko\\w*|ankes\\w*|ku|mund|si|uj\\w*|bej|dergoj|per",
+   "v": "",
+   "t": "Ku ankohesh për ujin",
+   "h": [
+    "1️⃣ Te ujësjellësi yt (kompania rajonale).",
+    "2️⃣ Nëse nuk të përgjigjen: te Rregullatori i ujit (ARRU)."
+   ],
+   "b": [],
+   "y": []
+  },
+  {
+   "id": "ankesa-komuna",
+   "re": "anko.*komun|komun.*anko",
+   "fj": "anko\\w*|ankes\\w*|ku|mund|si|komun\\w*|bej|dergoj|ndaj|kunder",
+   "v": "",
+   "t": "Si ankohesh ndaj komunës",
+   "h": [
+    "1️⃣ Dorëzo ankesë me shkrim në komunë dhe ruaje numrin.",
+    "2️⃣ Nëse nuk të përgjigjen: te Avokati i Popullit. Ankesa është falas."
+   ],
+   "b": [],
+   "y": []
+  },
+  {
+   "id": "pasaporta",
+   "re": "pasaport",
+   "fj": "pasaport\\w*|si|ku|marr|marrim|nxjerr|aplikoj|bej|re|rinovoj|mund|duhet|kushton",
+   "v": "",
+   "t": "Pasaportën e lëshon Ministria e Punëve të Brendshme",
+   "h": [
+    "Dokumentet, çmimin dhe zyrën shihi në faqen e saj ose në eKosova."
+   ],
+   "b": [],
+   "y": [],
+   "kusht": "\\b(si|ku|kushton|duhet)\\b"
+  },
+  {
+   "id": "biznes",
+   "re": "biznes|firm",
+   "fj": "biznes\\w*|firm\\w*|si|ku|hap|hapi|hapet|regjistroj|regjistrohet|mund|themeloj|te|duhet",
+   "v": "",
+   "t": "Biznesi regjistrohet te Agjencia e Regjistrimit të Bizneseve (ARBK)",
+   "h": [
+    "Kushtet dhe formularët janë në faqen e saj."
+   ],
+   "b": [],
+   "y": [],
+   "kusht": "\\b(si|ku)\\b.*(hap|regjistr|themel)"
+  }
+ ]
+}

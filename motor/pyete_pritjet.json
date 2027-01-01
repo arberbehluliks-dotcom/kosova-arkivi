@@ -4186,8 +4186,12 @@
  },
  {
   "q": "Sa kushton interneti?",
-  "ka": [],
-  "te_gjitha": [],
+  "ka": [
+   "nuk e mbajmë"
+  ],
+  "te_gjitha": [
+   "nuk e mbajmë"
+  ],
   "nuk": [
    "ASK, Gratë dhe burrat në Kosovë 2024",
    "u lajmëruan në Polici në vitin",
@@ -4497,6 +4501,777 @@
    "parashikimit",
    "undefined",
    "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz vdesin në aksidente?",
+  "te_gjitha": [
+   "111",
+   "97"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "111"
+  ]
+ },
+ {
+  "q": "Sa aksidente ka në vit?",
+  "te_gjitha": [
+   "24.150"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "24.150"
+  ]
+ },
+ {
+  "q": "Sa vrasje kishte në 2025?",
+  "te_gjitha": [
+   "19"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "19"
+  ]
+ },
+ {
+  "q": "Sa krime ndodhin?",
+  "te_gjitha": [
+   "27.038"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "27.038"
+  ]
+ },
+ {
+  "q": "Sa turistë vijnë në Kosovë?",
+  "te_gjitha": [
+   "463.094",
+   "423.282"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "463.094"
+  ]
+ },
+ {
+  "q": "Sa shkolla ka Kosova?",
+  "te_gjitha": [
+   "970"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "970"
+  ]
+ },
+ {
+  "q": "Sa studentë ka?",
+  "te_gjitha": [
+   "64.817"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "64.817"
+  ]
+ },
+ {
+  "q": "Sa mjekë ka Kosova?",
+  "te_gjitha": [
+   "2.991",
+   "5.656"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "2.991"
+  ]
+ },
+ {
+  "q": "Sa spitale ka Kosova?",
+  "te_gjitha": [
+   "1.780",
+   "32"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "1.780"
+  ]
+ },
+ {
+  "q": "Sa është paga e mjekut?",
+  "te_gjitha": [
+   "€1.430",
+   "vetë Qeverisë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€1.430"
+  ]
+ },
+ {
+  "q": "Sa është paga e mësuesit?",
+  "te_gjitha": [
+   "nuk japim shifër"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk japim shifër"
+  ]
+ },
+ {
+  "q": "Sa është pensioni bazë?",
+  "te_gjitha": [
+   "€150"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€150"
+  ]
+ },
+ {
+  "q": "Sa janë shtesat për fëmijë?",
+  "te_gjitha": [
+   "€30–45"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€30–45"
+  ]
+ },
+ {
+  "q": "Sa është shtesa e lehonisë?",
+  "te_gjitha": [
+   "€500"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€500"
+  ]
+ },
+ {
+  "q": "A ka sigurim shëndetësor?",
+  "te_gjitha": [
+   "nuk ka nisur"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk ka nisur"
+  ]
+ },
+ {
+  "q": "Kur hyjmë në BE?",
+  "te_gjitha": [
+   "Ende jo"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "Ende jo"
+  ]
+ },
+ {
+  "q": "A jemi në NATO?",
+  "te_gjitha": [
+   "nuk është anëtare"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk është anëtare"
+  ]
+ },
+ {
+  "q": "Sa shtete e kanë njohur Kosovën?",
+  "te_gjitha": [
+   "121"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "121"
+  ]
+ },
+ {
+  "q": "Kur bëhet treni Prishtinë Durrës?",
+  "te_gjitha": [
+   "nuk ka nisur"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk ka nisur"
+  ]
+ },
+ {
+  "q": "Sa është TVSH-ja?",
+  "te_gjitha": [
+   "18%",
+   "8%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "18%"
+  ]
+ },
+ {
+  "q": "Sa është tatimi në pagë?",
+  "te_gjitha": [
+   "€450"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€450"
+  ]
+ },
+ {
+  "q": "Sa është tatimi në pronë?",
+  "te_gjitha": [
+   "0,1%"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "0,1%"
+  ]
+ },
+ {
+  "q": "Me kë tregtojmë më shumë?",
+  "te_gjitha": [
+   "Shqipëria",
+   "Turqia"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "Shqipëria"
+  ]
+ },
+ {
+  "q": "Çfarë eksporton Kosova?",
+  "te_gjitha": [
+   "Metale"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "Metale"
+  ]
+ },
+ {
+  "q": "Sa pyje ka Kosova?",
+  "te_gjitha": [
+   "481.000"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "481.000"
+  ]
+ },
+ {
+  "q": "Sa janë subvencionet për bujqit?",
+  "te_gjitha": [
+   "€66,5"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€66,5"
+  ]
+ },
+ {
+  "q": "Sa kushton nafta?",
+  "te_gjitha": [
+   "€1,30",
+   "2024"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€1,30"
+  ]
+ },
+ {
+  "q": "Sa është qiraja në Prishtinë?",
+  "te_gjitha": [
+   "nuk e mbajmë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk e mbajmë"
+  ]
+ },
+ {
+  "q": "Sa kushton kopshti?",
+  "te_gjitha": [
+   "nuk e mbajmë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk e mbajmë"
+  ]
+ },
+ {
+  "q": "Sa zgjat pritja për operacion?",
+  "te_gjitha": [
+   "2,8 vjet"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "2,8 vjet"
+  ]
+ },
+ {
+  "q": "Sa korrupsion ka Kosova?",
+  "te_gjitha": [
+   "43 nga 100"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "43 nga 100"
+  ]
+ },
+ {
+  "q": "Kush fitoi zgjedhjet?",
+  "te_gjitha": [
+   "VV: 53",
+   "PDK: 22"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "VV: 53"
+  ]
+ },
+ {
+  "q": "Kur janë zgjedhjet e ardhshme?",
+  "te_gjitha": [
+   "nuk është caktuar"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "nuk është caktuar"
+  ]
+ },
+ {
+  "q": "Sa ka borxh Kosova për banor?",
+  "te_gjitha": [
+   "€1.150"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "€1.150"
+  ]
+ },
+ {
+  "q": "Cila komunë është më e pasura?",
+  "te_gjitha": [
+   "jo sa fitojnë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "jo sa fitojnë"
+  ]
+ },
+ {
+  "q": "Cila komunë është më e mira?",
+  "te_gjitha": [
+   "38-tat"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "38-tat"
+  ]
+ },
+ {
+  "q": "Cila ministri punon më mirë?",
+  "te_gjitha": [
+   "Nuk i renditim"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "Nuk i renditim"
+  ]
+ },
+ {
+  "q": "Sa ka realizuar Qeveria?",
+  "te_gjitha": [
+   "e planit 2021–2025 është realizuar"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "e planit 2021–2025 është realizuar"
+  ]
+ },
+ {
+  "q": "Çfarë nuk u realizua nga Qeveria?",
+  "te_gjitha": [
+   "me vonesë ose me mangësi"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "me vonesë ose me mangësi"
+  ]
+ },
+ {
+  "q": "Cilat premtime i mbajti Kurti?",
+  "te_gjitha": [
+   "Paga minimale"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "Paga minimale"
+  ]
+ },
+ {
+  "q": "Sa punësime premtoi Qeveria?",
+  "te_gjitha": [
+   "45% në 2026"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "45% në 2026"
+  ]
+ },
+ {
+  "q": "Ku mund të ankohem për ujin?",
+  "te_gjitha": [
+   "ARRU"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "ARRU"
+  ]
+ },
+ {
+  "q": "Si hap biznes?",
+  "te_gjitha": [
+   "ARBK"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "ARBK"
+  ]
+ },
+ {
+  "q": "Sa vrasje kishte në 2010?",
+  "te_gjitha": [
+   "Për vitin 2010 nuk kemi"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN",
+   "ka 1 aktivitet"
+  ],
+  "ka": [
+   "Për vitin 2010 nuk kemi"
+  ]
+ },
+ {
+  "q": "Sa fëmijë vdesin në aksidente?",
+  "ka": [],
+  "nuk": [
+   "111",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa aksidente ka në Prizren?",
+  "ka": [],
+  "nuk": [
+   "24.150",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa studentë janë jashtë vendit?",
+  "ka": [],
+  "nuk": [
+   "64.817",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa mjekë u larguan nga Kosova?",
+  "ka": [],
+  "nuk": [
+   "5.656",
+   "undefined",
+   "2.991"
+  ]
+ },
+ {
+  "q": "Sa vrasje të grave kishte?",
+  "ka": [],
+  "nuk": [
+   "vrasje (2025)",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa është pensioni i veteranëve?",
+  "ka": [],
+  "nuk": [
+   "pensioni bazë (2026)",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa turistë nga Gjermania vijnë?",
+  "ka": [],
+  "nuk": [
+   "423.282",
+   "undefined",
+   "463.094"
+  ]
+ },
+ {
+  "q": "Sa nxënës vdesin në aksidente?",
+  "ka": [],
+  "nuk": [
+   "111",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Kush fitoi zgjedhjet në Prishtinë?",
+  "ka": [],
+  "nuk": [
+   "VV: 53",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Nga vijnë më shumë investime?",
+  "nuk": [
+   "undefined"
+  ],
+  "te_gjitha": [
+   "Gjermania: 26%"
+  ],
+  "ka": [
+   "Gjermania: 26%"
+  ]
+ },
+ {
+  "q": "Sa kushton mishi?",
+  "nuk": [
+   "undefined"
+  ],
+  "te_gjitha": [
+   "€10,13"
+  ],
+  "ka": [
+   "€10,13"
+  ]
+ },
+ {
+  "q": "Sa kushton buka?",
+  "nuk": [
+   "undefined"
+  ],
+  "te_gjitha": [
+   "€0,52"
+  ],
+  "ka": [
+   "€0,52"
+  ]
+ },
+ {
+  "q": "Sa ujë humbet?",
+  "nuk": [
+   "undefined"
+  ],
+  "te_gjitha": [
+   "Bifurkacioni"
+  ],
+  "ka": [
+   "Bifurkacioni"
+  ]
+ },
+ {
+  "q": "Sa marrin deputetët?",
+  "nuk": [
+   "undefined"
+  ],
+  "te_gjitha": [
+   "nuk japim shifër"
+  ],
+  "ka": [
+   "nuk japim shifër"
+  ]
+ },
+ {
+  "q": "A është Kosova në BE?",
+  "nuk": [
+   "undefined"
+  ],
+  "te_gjitha": [
+   "Ende jo"
+  ],
+  "ka": [
+   "Ende jo"
   ]
  }
 ]
