@@ -1,65 +1,65 @@
 {
  "shenim": "Ndryshimet që u dërgohen atyre që i ndjekin. Prodhohet nga motor/njoftimet.py; nuk redaktohet me dorë.",
- "gjeneruar": "2026-12-31",
+ "gjeneruar": "2027-01-01",
  "pezull": {
   "nga": "2026-12-24",
-  "numri": 388,
+  "numri": 391,
   "shembuj": [
    {
-    "id": "79aa7d62f8b4941c28cf",
-    "d": "2026-12-31",
+    "id": "35b38a075d900377359a",
+    "d": "2027-01-01",
     "k": "kom:Fushë Kosovë",
     "t": "Fushë Kosovë",
     "b": "Njoftim zyrtar: Komuna njoftoi se punimet për asfaltimin e rrugës në Kuzmin po vazhdojnë."
    },
    {
-    "id": "b34146d37d7c09d10674",
-    "d": "2026-12-31",
+    "id": "264f5cbd822e44a83556",
+    "d": "2027-01-01",
     "k": "kom:Hani i Elezit",
     "t": "Hani i Elezit",
     "b": "Projekte në plan: 50 (më parë: 35)"
    },
    {
-    "id": "37a19e059376c9495689",
-    "d": "2026-12-31",
+    "id": "a711e067b7f4320c59c2",
+    "d": "2027-01-01",
     "k": "kom:Mitrovicë e Jugut",
     "t": "Mitrovicë e Jugut",
     "b": "Projekte në plan: 51 (më parë: 50) · Njoftim zyrtar: Komuna njoftoi se një pjesë e asfaltimit në Vllahi ka përfunduar dhe punimet vazhdojnë."
    },
    {
-    "id": "843948d7bacbacb5a5e0",
-    "d": "2026-12-31",
+    "id": "e57b0854ecad0f360a4e",
+    "d": "2027-01-01",
     "k": "kom:Podujevë",
     "t": "Podujevë",
     "b": "Njoftim zyrtar: Komuna raportoi se ka punuar në zgjerimin e shtratit të lumit Llap."
    },
    {
-    "id": "a7dbb90c0bf4e49de13b",
-    "d": "2026-12-31",
+    "id": "8b626b45eb76775512f2",
+    "d": "2027-01-01",
     "k": "kom:Rahovec",
     "t": "Rahovec",
     "b": "Shpenzuar 2026: €21,8 mln në 12 muaj (më parë: €14,4 mln në 6 muaj)"
    },
    {
-    "id": "1a12dd733e2161c3ce2c",
-    "d": "2026-12-31",
+    "id": "5d8f5377bc589f6e919e",
+    "d": "2027-01-01",
     "k": "kom:Skënderaj",
     "t": "Skënderaj",
     "b": "Projekte në plan: 22 (më parë: 6)"
    },
    {
-    "id": "c6c34927f7fb320b2e5b",
-    "d": "2026-12-31",
+    "id": "9a9b4e136ad2182fa98d",
+    "d": "2027-01-01",
     "k": "kom:Suharekë",
     "t": "Suharekë",
     "b": "Projekte në plan: 12 (më parë: 9)"
    },
    {
-    "id": "1ad4ddadac43a7d08c9f",
-    "d": "2026-12-31",
-    "k": "pk:MASHTI 1.6.4",
-    "t": "Ngritja e sistemit efektiv për licencimin dhe gradimin e mësimdhënësve",
-    "b": "Realizimi: Me mangësi (më parë: Pa të dhëna)"
+    "id": "54f067909098735d9584",
+    "d": "2027-01-01",
+    "k": "pk:MASHTI 1.1.1",
+    "t": "Ndërtimi i çerdheve të reja dhe adaptimi i hapësirave ekzistuese për edukimin në…",
+    "b": "Njoftim zyrtar: Raporti i vetë ministrisë për vitin 2025 thotë se u ndërtuan disa çerdhe të reja, ndërsa të tjera janë ende në ndërtim."
    }
   ]
  },
