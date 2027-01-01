@@ -853,3 +853,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Nga dokumentet e arkivuara sot: humbja e ujit 63% (ARRU 2024, f. 17–19), 411.372 vetura (ASK 2024, tab. 3), pagat bazë sipas Ligjit 08/L-196 (shtojcat 1, 4, 5, 8, 9) dhe Ligjit të buxhetit 2026 (nenet 30–31): (koeficienti + 1) × €110, bruto.
 - Mospërputhje: «Të arriturat» e Qeverisë shkruajnë €990 për mjekun e përgjithshëm; ligji (koeficienti 7,4) jep €924. Përgjigjja i tregon të dyja.
 - Kuvendi refuzon robotin (HTTP 403) për Ligjin 08/L-332; rritja prej 1 njësie u lexua te neni 31 i Ligjit të buxhetit 2026. Për 2027 koeficienti pret botimin e ligjit në Gazetën Zyrtare.
+
+## 1.1.2027 (105) — Pamja e thjeshtë (v271)
+- Kritikë e sjellë nga pronari: shumë informacione, qytetari i thjeshtë nuk gjendet. Matja para: faqja e parë 5,9 ekrane, 717 fjalë, 110 butona e lidhje.
+- Faqja e parë e re: «Çfarë do të dish?» me kutinë e pyetjes, gjashtë tema, katër tregues (të tjerët me një prekje), harta e mbyllur, katër lidhje të shkurtra. Pas: rreth 2,3 ekrane dhe 200 fjalë.
+- Në telefon: butonat poshtë (Kreu, Komuna, Pyet, Kërko, Menyja); menyja me grupe që hapen; shiriti i gjatë i moduleve hiqet në telefon; «Ndaje» zbret në fund; metodologjia dhe korrigjimet te «Rreth faqes» (metodologjia edhe te Qeveria dhe Plani).
+- Komuna: zgjedhja me listë në krye të faqes, hap menjëherë të dhënat e komunës.
+- Test i ri në portë: `motor/test_pamja.py`.
+- Mbetet, hapi i dytë: faqet e gjata brenda — Ndër vite (23 ekrane), Komunat (23), Kush bën çfarë (22), Ku shkoi paraja (13), Qeveria (12,5), Renditjet (12), Qeveria e re (11).
+- Asnjë shifër, status ose mënyrë numërimi nuk u ndryshua.
