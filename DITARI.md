@@ -864,3 +864,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Test i ri në portë: `motor/test_kartat.py` (fjalët, burimet, pajtimi i shifrës së thjeshtë me të plotën). Kur ndryshohet një shifër te `B` në `drawBoard`, ndryshohet edhe te `THJ`.
 - Mënyra e punës për pamjen: një hap në herë; ndryshimet e mëdha i tregohen pronarit me foto para publikimit.
 - v274: shiriti i kartave «X nga 100» tregon X (më parë tregonte afërsinë me synimin: 45 nga 100 dukej pothuajse plot). Rasti është te testi.
+
+## 1.1.2027 (107) — Plani dhe Bilanci u bashkuan në një faqe (v275)
+- Pronari, me foto: «Më duken si të njëjta… duhet ose të integrohen bashkë, t'i përdorim të dhënat e njërës për ta plotësuar tjetrën». Propozimi iu tregua me foto; ai shkroi «Vazhdo».
+- Një hyrje: «Çfarë premtoi, çfarë bëri? 2021–2026». Rendi: 37%, çfarë mbeti, çfarë ndryshoi (6 kryesore + 29 me prekje), ministritë, hollësitë. Te secila ministri: «Çfarë ndryshoi në këtë fushë». 37% dhe statuset nuk u prekën.
+- Burimi i vërtetë: `motor/ndryshimet_qeverise.py` → `data/ndryshimet-qeverise.json` (blloku NDQ). `bilanci.html` dhe `arritjet.html` (kopja e tretë, pa lidhje nga menyja) tani çojnë te faqja e bashkuar. Testi: `motor/test_qeveria.py` (në portë).
+- Rishikimi i pavarur i 35 shifrave para publikimit ndreqi: eksportin (€7,5 për €1, jo 7,4; nga 2021 u përkeqësua), hektarët (baza 2020, +34% e jo +97%), grantin e komunave dhe buxhetin e Policisë (nga ligjet e buxhetit), burimet për borxhin, IHD-në, e-Kosovën, lehonat. «1 me 7,4» u ndreq në «1 me 7,5» edhe te pohimet e Qeverisë.
+- Liria e mediave: RSF 78 (2021), 61 (2022, metodë e re), 99 (2025), 84 (2026). Transparency: 104 (2020), 76 nga 182 (2025).
+- E pazgjidhur: pensioni bazë €150 sipas Qeverisë, kurse te ASK (tetor 2026) mesatarja del €159; Zatriqi 70 MW pa burim të pavarur; PDF-ja e Anketës së Fuqisë Punëtore 2025 mungon në arkiv. «7 + 2 + 16 = 25» përballë «7 nga 26» (një objektiv pa emër) pret vendimin e pronarit, sepse prek numërimin.

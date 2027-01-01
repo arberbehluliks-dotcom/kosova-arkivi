@@ -1,0 +1,1060 @@
+{
+ "id": "ndryshimet-qeverise",
+ "kontrolluar": "2027-01-01",
+ "rregulla": "Zëvendëson faqen e veçantë «Bilanci i Qeverisë». Nuk prek asnjë status aktiviteti dhe as përqindjen 37%.\nFushat: id, g tema, m ministritë, ic, t, a/av para (teksti/numri), ay viti, b/bv tani, by, d mire|keq|pa, k ok|sq|q, s shënimi, src.\nk: ok = burim i pavarur e konfirmon; sq = burimi i pavarur jep kontekst ose vlerë tjetër; q = vetëm Qeveria e thotë.",
+ "kryesoret": [
+  "paga",
+  "cmimet",
+  "papunesia",
+  "rryma",
+  "pensioni",
+  "korrupsioni"
+ ],
+ "temat": [
+  [
+   "xhepi",
+   "💶",
+   "Xhepi i qytetarit"
+  ],
+  [
+   "ekonomia",
+   "📈",
+   "Ekonomia dhe puna"
+  ],
+  [
+   "shendeti",
+   "🏥",
+   "Shëndetësia"
+  ],
+  [
+   "arsimi",
+   "🎓",
+   "Arsimi"
+  ],
+  [
+   "siguria",
+   "🛡️",
+   "Siguria"
+  ],
+  [
+   "energjia",
+   "⚡",
+   "Energjia dhe uji"
+  ],
+  [
+   "bujqesia",
+   "🌾",
+   "Bujqësia"
+  ],
+  [
+   "komunat",
+   "🏘️",
+   "Komunat dhe shërbimet"
+  ],
+  [
+   "bota",
+   "🌍",
+   "Si na sheh bota"
+  ]
+ ],
+ "rreshtat": [
+  {
+   "id": "paga",
+   "g": "xhepi",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "💶",
+   "t": "Paga mesatare në dorë",
+   "a": "€432",
+   "av": 432,
+   "ay": "2021",
+   "b": "€636",
+   "bv": 636,
+   "by": "2025",
+   "d": "mire",
+   "k": "ok",
+   "s": "Në të njëjtën kohë çmimet u rritën 24%.",
+   "src": [
+    [
+     "ASK, Vjetari 2025, Tab. 9.1",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ],
+    [
+     "ASK, Niveli i pagave 2025",
+     "https://askapi.rks-gov.net/Custom/6710f2b6-7a5e-48cd-bded-80d9df03c8b7.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "cmimet",
+   "g": "xhepi",
+   "m": [
+    "mfpt",
+    "mint"
+   ],
+   "ic": "🛒",
+   "t": "Blerja që në 2021 kushtonte €100",
+   "a": "€100",
+   "av": 100,
+   "ay": "2021",
+   "b": "€124",
+   "bv": 124,
+   "by": "2025",
+   "d": "keq",
+   "k": "ok",
+   "s": "Në nëntor 2026 çmimet ishin edhe 5,9% më të larta se një vit më parë.",
+   "src": [
+    [
+     "Banka Botërore, çmimet e konsumit",
+     "https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=XK"
+    ],
+    [
+     "ASK, çmimet e konsumit",
+     "https://askdata.rks-gov.net/pxweb/sq/ASKdata/"
+    ]
+   ]
+  },
+  {
+   "id": "papunesia",
+   "g": "xhepi",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "🧑‍🔧",
+   "t": "Papunësia",
+   "a": "25,9%",
+   "av": 25.9,
+   "ay": "2020",
+   "b": "10,9%",
+   "bv": 10.9,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Numëron vetëm ata që kërkojnë punë. Gjysma e njerëzve në moshë pune as punojnë, as kërkojnë. Në 2025 ndryshoi metoda.",
+   "src": [
+    [
+     "ASK, Anketa e Fuqisë Punëtore",
+     "https://askapi.rks-gov.net/Custom/c986eade-e7e5-413c-8948-f6e065652d9c.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 2",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "rryma",
+   "g": "xhepi",
+   "m": [
+    "me"
+   ],
+   "ic": "⚡",
+   "t": "Rryma për familjet, 1 kWh",
+   "a": "5,60 cent",
+   "av": 5.6,
+   "ay": "2021",
+   "b": "8,17 cent",
+   "bv": 8.17,
+   "by": "2025",
+   "d": "keq",
+   "k": "ok",
+   "s": "Pa TVSH. Me taksa, në gjysmën e parë të 2026: 8,69 cent (Eurostat).",
+   "src": [
+    [
+     "ZRRE, Raporti vjetor 2025",
+     "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/ERO_Annual%20Report%202025%20-_0.pdf"
+    ],
+    [
+     "Eurostat, çmimet e rrymës",
+     "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en"
+    ]
+   ]
+  },
+  {
+   "id": "pensioni",
+   "g": "xhepi",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "👵",
+   "t": "Pensioni bazë",
+   "a": "€90",
+   "av": 90,
+   "ay": "2021",
+   "b": "€150",
+   "bv": 150,
+   "by": "nëntor 2025",
+   "d": "mire",
+   "k": "q",
+   "s": "",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 27",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "paga-min",
+   "g": "xhepi",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "🧾",
+   "t": "Paga minimale, para tatimit",
+   "a": "€130–170",
+   "av": 170,
+   "ay": "deri 2024",
+   "b": "€500",
+   "bv": 500,
+   "by": "korrik 2026",
+   "d": "mire",
+   "k": "ok",
+   "s": "€130 ishte për të rinjtë nën 35 vjeç.",
+   "src": [
+    [
+     "Instituti GAP, Paga minimale",
+     "https://www.institutigap.org/documents/83097_Pagaminimale.pdf"
+    ],
+    [
+     "Instituti GAP, rritja e 2026",
+     "https://www.institutigap.org/news/3586"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 2",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "lindja",
+   "g": "xhepi",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "🤱",
+   "t": "Shtesa mujore për lehonat",
+   "a": "€170",
+   "av": 170,
+   "ay": "në fillim",
+   "b": "€500",
+   "bv": 500,
+   "by": "korrik 2026",
+   "d": "mire",
+   "k": "sq",
+   "s": "€500 e konfirmon Komisioni Evropian. Vlerën €170 e jep vetëm Qeveria.",
+   "src": [
+    [
+     "Komisioni Evropian, Raporti 2026",
+     "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
+    ],
+    [
+     "ASK, Mirëqenia sociale, tetor 2026",
+     "https://askapi.rks-gov.net/Custom/d592150d-efd6-4fd9-864d-96278142b5b5.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 28",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "femijet",
+   "g": "xhepi",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "👶",
+   "t": "Shtesa për fëmijë",
+   "a": "",
+   "av": null,
+   "ay": "",
+   "b": "€30",
+   "bv": null,
+   "by": "2026",
+   "d": "pa",
+   "k": "ok",
+   "s": "Në muaj për fëmijë; €45 kur familja ka tre ose më shumë. E marrin 375.185 fëmijë (ASK, tetor 2026).",
+   "src": [
+    [
+     "Komisioni Evropian, Raporti 2026",
+     "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
+    ],
+    [
+     "ASK, Mirëqenia sociale, tetor 2026",
+     "https://askapi.rks-gov.net/Custom/d592150d-efd6-4fd9-864d-96278142b5b5.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 27",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "bpv",
+   "g": "ekonomia",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "🏦",
+   "t": "Madhësia e ekonomisë",
+   "a": "€8,8 miliardë",
+   "av": 8.76,
+   "ay": "2019",
+   "b": "€13,6 miliardë",
+   "bv": 13.64,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Pjesë e rritjes janë çmimet. Qeveria përdor serinë e vjetër: nga €7 në €11,4 miliardë.",
+   "src": [
+    [
+     "ASK, llogaritë kombëtare (seria e dhjetorit 2026)",
+     "https://askdata.rks-gov.net/pxweb/sq/ASKdata/ASKdata__National%20and%20government%20accounts__National%20accounts__Quarterly%20national%20accounts/BPV_CurrentT05_AL.px/"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 8",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "ihd",
+   "g": "ekonomia",
+   "m": [
+    "mint",
+    "mfpt"
+   ],
+   "ic": "🌍",
+   "t": "Investimet e huaja",
+   "a": "€421 mln",
+   "av": 420.7,
+   "ay": "2021",
+   "b": "€1,1 miliardë",
+   "bv": 1100,
+   "by": "2025",
+   "d": "mire",
+   "k": "ok",
+   "s": "70% e tyre shkuan në patundshmëri.",
+   "src": [
+    [
+     "Banka Qendrore, Raporti vjetor 2025",
+     "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti 2026 me shtojcë statistikore",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 9",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "borxhi",
+   "g": "ekonomia",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "🧾",
+   "t": "Borxhi publik, pjesa e ekonomisë",
+   "a": "22,4%",
+   "av": 22.4,
+   "ay": "2020",
+   "b": "16,4%",
+   "bv": 16.4,
+   "by": "2025",
+   "d": "mire",
+   "k": "ok",
+   "s": "Në 2019, para pandemisë, ishte 17,6%. Përqindja llogaritet ende me serinë e vjetër të ekonomisë.",
+   "src": [
+    [
+     "Banka Qendrore, Raporti vjetor 2025",
+     "https://bqk-kos.org/wp-content/uploads/2026/07/CBK_AnnualReport_2025-1.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti 2022",
+     "https://enlargement.ec.europa.eu/system/files/2022-10/Kosovo%20Report%202022.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 8",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "eksporti",
+   "g": "ekonomia",
+   "m": [
+    "mint"
+   ],
+   "ic": "🚚",
+   "t": "Për €1 eksport, sa importojmë",
+   "a": "€6,2",
+   "av": 6.2,
+   "ay": "2021",
+   "b": "€7,5",
+   "bv": 7.5,
+   "by": "2025",
+   "d": "keq",
+   "k": "sq",
+   "s": "Në janar–nëntor 2026: €6,6. Qeveria flet për përmirësim sepse nis nga 2019, kur ishte €9.",
+   "src": [
+    [
+     "ASK, Vjetari 2025, Tab. 17.1",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti 2026 me shtojcë statistikore",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 9",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vende-pune",
+   "g": "ekonomia",
+   "m": [
+    "mfpt"
+   ],
+   "ic": "💼",
+   "t": "Vende aktive pune",
+   "a": "368 mijë",
+   "av": 368,
+   "ay": "2021",
+   "b": "433 mijë",
+   "bv": 433,
+   "by": "2025",
+   "d": "mire",
+   "k": "q",
+   "s": "Numëron vende pune, jo njerëz.",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 8",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "bizneset",
+   "g": "ekonomia",
+   "m": [
+    "mint"
+   ],
+   "ic": "🏪",
+   "t": "Biznese të reja në pesë vjet",
+   "a": "49.529",
+   "av": 49529,
+   "ay": "2015–2020",
+   "b": "58.704",
+   "bv": 58704,
+   "by": "2021–2026",
+   "d": "mire",
+   "k": "q",
+   "s": "Sa prej tyre u mbyllën, dokumenti nuk e thotë.",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 17",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "qarkullimi",
+   "g": "ekonomia",
+   "m": [
+    "mint"
+   ],
+   "ic": "💰",
+   "t": "Shitjet e bizneseve",
+   "a": "€12,5 miliardë",
+   "av": 12.5,
+   "ay": "2019",
+   "b": "€25 miliardë",
+   "bv": 25,
+   "by": "2025",
+   "d": "mire",
+   "k": "q",
+   "s": "Nuk gjetëm burim të pavarur.",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 8",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "shendeti",
+   "g": "shendeti",
+   "m": [
+    "msh"
+   ],
+   "ic": "🏥",
+   "t": "Buxheti i shëndetësisë",
+   "a": "€233 mln",
+   "av": 233,
+   "ay": "2019",
+   "b": "€396 mln",
+   "bv": 396.1,
+   "by": "2026",
+   "d": "mire",
+   "k": "sq",
+   "s": "ASK-ja mat shpenzimin: €221 mln në 2019, €276 mln në 2021, €320 mln në 2024. Nuk tregon sa shpejt shërbehet pacienti.",
+   "src": [
+    [
+     "ASK, Vjetari 2025, Tab. 19.3",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 22",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "mjeku",
+   "g": "shendeti",
+   "m": [
+    "msh"
+   ],
+   "ic": "👩‍⚕️",
+   "t": "Paga bazë e mjekut specialist",
+   "a": "€659",
+   "av": 659,
+   "ay": "më parë",
+   "b": "€1.430",
+   "bv": 1430,
+   "by": "2026",
+   "d": "mire",
+   "k": "sq",
+   "s": "Para tatimit, pa shtesat. Del nga ligji i pagave; vlerën €659 e jep vetëm Qeveria.",
+   "src": [
+    [
+     "Ligji nr. 08/L-196 për pagat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji nr. 10/L-001 për buxhetin 2026",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 22",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "dual",
+   "g": "arsimi",
+   "m": [
+    "mashti"
+   ],
+   "ic": "🔧",
+   "t": "Nxënës që mësojnë zanat në punë",
+   "a": "107",
+   "av": 107,
+   "ay": "2022",
+   "b": "mbi 2.500",
+   "bv": 2500,
+   "by": "2026",
+   "d": "mire",
+   "k": "q",
+   "s": "Arsimi dual. Cilësia e mësimit nuk matet me këtë shifër.",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 20",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "bursa",
+   "g": "arsimi",
+   "m": [
+    "mashti"
+   ],
+   "ic": "🎓",
+   "t": "Studentë me bursë",
+   "a": "",
+   "av": null,
+   "ay": "",
+   "b": "mbi 18.000",
+   "bv": null,
+   "by": "2021–2026",
+   "d": "pa",
+   "k": "q",
+   "s": "",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 20",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "policia",
+   "g": "siguria",
+   "m": [
+    "mpb"
+   ],
+   "ic": "🚓",
+   "t": "Buxheti fillestar i Policisë",
+   "a": "€87 mln",
+   "av": 87.0,
+   "ay": "2021",
+   "b": "€166 mln",
+   "bv": 165.6,
+   "by": "2026",
+   "d": "mire",
+   "k": "sq",
+   "s": "Qeveria nis nga €91,5 mln. Buxheti tregon paratë, jo sa krime u zbuluan.",
+   "src": [
+    [
+     "Ligji i buxhetit 2021",
+     "https://www.sipri.org/sites/default/files/2022-09/20210106_mof-ksv_finance_law_2021.pdf"
+    ],
+    [
+     "Ligji nr. 10/L-001 për buxhetin 2026",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 35",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "mbrojtja",
+   "g": "siguria",
+   "m": [
+    "mm"
+   ],
+   "ic": "🪖",
+   "t": "Buxheti i mbrojtjes",
+   "a": "",
+   "av": null,
+   "ay": "",
+   "b": "€208 mln",
+   "bv": null,
+   "by": "2025",
+   "d": "pa",
+   "k": "sq",
+   "s": "Buxheti nuk është shpenzim. Sipas ASK-së u shpenzuan €60 mln në 2020 dhe €114 mln në 2024.",
+   "src": [
+    [
+     "ASK, Vjetari 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 33",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "grupet",
+   "g": "siguria",
+   "m": [
+    "mpb"
+   ],
+   "ic": "🔗",
+   "t": "Grupe kriminale të shkatërruara",
+   "a": "",
+   "av": null,
+   "ay": "",
+   "b": "167",
+   "bv": null,
+   "by": "2021–2026",
+   "d": "pa",
+   "k": "q",
+   "s": "",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 35",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "prodhimi",
+   "g": "energjia",
+   "m": [
+    "me"
+   ],
+   "ic": "🔌",
+   "t": "Kapacitet i ri për rrymë",
+   "a": "",
+   "av": null,
+   "ay": "",
+   "b": "144 MW",
+   "bv": null,
+   "by": "2021–2026",
+   "d": "pa",
+   "k": "q",
+   "s": "70 MW nga era në Zatriq, 39 MW nga vetëkonsumatorët, 35 MW nga rinovimi i një turbine me qymyr.",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 13",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "uji",
+   "g": "energjia",
+   "m": [
+    "mmphi"
+   ],
+   "ic": "💧",
+   "t": "Uji i pafaturuar në Ferizaj me rrethinë, nga 100 litra",
+   "a": "64",
+   "av": 63.73,
+   "ay": "2020",
+   "b": "45",
+   "bv": 45.22,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Vlen vetëm për «Bifurkacionin»; rregullatori jep 46 për 2024. Në tërë vendin: 63 nga 100 litra.",
+   "src": [
+    [
+     "ARRU, Raporti i performancës 2024",
+     "https://arru-rks.org/wp-content/uploads/2026/01/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 12",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "pagesat",
+   "g": "bujqesia",
+   "m": [
+    "mbpzhr"
+   ],
+   "ic": "🚜",
+   "t": "Pagesat direkte për fermerët",
+   "a": "€36,7 mln",
+   "av": 36.7,
+   "ay": "2020",
+   "b": "€74,7 mln",
+   "bv": 74.7,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Me ndihmën për pandeminë, në 2020 fermerët morën €69,5 mln.",
+   "src": [
+    [
+     "Ministria e Bujqësisë, Raporti i Gjelbër 2025",
+     "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 10",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "hektaret",
+   "g": "bujqesia",
+   "m": [
+    "mbpzhr"
+   ],
+   "ic": "🌾",
+   "t": "Toka e subvencionuar, hektarë",
+   "a": "97.259",
+   "av": 97259,
+   "ay": "2020",
+   "b": "130.310",
+   "bv": 130310,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Qeveria krahason me 2021, kur ishte më e ulëta: 66.294 hektarë.",
+   "src": [
+    [
+     "Ministria e Bujqësisë, Raporti i Gjelbër 2025",
+     "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 10",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "eksporti-b",
+   "g": "bujqesia",
+   "m": [
+    "mbpzhr"
+   ],
+   "ic": "🍅",
+   "t": "Eksporti i produkteve bujqësore",
+   "a": "€78 mln",
+   "av": 78.1,
+   "ay": "2020",
+   "b": "€187 mln",
+   "bv": 186.6,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Qeveria nis nga €73,9 mln; Raporti i Gjelbër jep €78,1 mln për vitin 2020.",
+   "src": [
+    [
+     "Ministria e Bujqësisë, Raporti i Gjelbër 2025",
+     "https://mbpzhr.rks-gov.net/wp-content/uploads/2026/01/Raporti_i_Gjelber_2025_Final.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 10",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "komunat",
+   "g": "komunat",
+   "m": [
+    "mapl"
+   ],
+   "ic": "🏘️",
+   "t": "Buxheti i komunave",
+   "a": "€547 mln",
+   "av": 546.8,
+   "ay": "2021",
+   "b": "€868 mln",
+   "bv": 867.6,
+   "by": "2026",
+   "d": "mire",
+   "k": "ok",
+   "s": "Sa prej tyre u bënë projekte të përfunduara, buxheti nuk e tregon.",
+   "src": [
+    [
+     "Ligji i buxhetit 2021",
+     "https://www.sipri.org/sites/default/files/2022-09/20210106_mof-ksv_finance_law_2021.pdf"
+    ],
+    [
+     "Ligji nr. 10/L-001 për buxhetin 2026",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 41",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "grant",
+   "g": "komunat",
+   "m": [
+    "mapl"
+   ],
+   "ic": "💼",
+   "t": "Granti i përgjithshëm për komunat",
+   "a": "€214 mln",
+   "av": 213.9,
+   "ay": "2020",
+   "b": "€345 mln",
+   "bv": 344.8,
+   "by": "2026",
+   "d": "mire",
+   "k": "sq",
+   "s": "Shifrat janë nga ligjet e buxhetit. Qeveria jep €196 mln dhe €339 mln.",
+   "src": [
+    [
+     "Ligji i buxhetit 2022",
+     "https://www.sipri.org/sites/default/files/2023-06/20211231_mof-ksv_finance_law_2022_a.pdf"
+    ],
+    [
+     "Ligji nr. 10/L-001 për buxhetin 2026",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 41",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "ekosova",
+   "g": "komunat",
+   "m": [
+    "mpb"
+   ],
+   "ic": "💻",
+   "t": "Shërbime në e-Kosova",
+   "a": "21",
+   "av": 21,
+   "ay": "2021",
+   "b": "230",
+   "bv": 230,
+   "by": "2025",
+   "d": "mire",
+   "k": "sq",
+   "s": "Vetëm 10% e shërbimeve publike janë në internet (Komisioni, 2025). Qeveria numëron 320 shërbime të reja deri në 2026.",
+   "src": [
+    [
+     "Komisioni Evropian, Raporti 2023",
+     "https://enlargement.ec.europa.eu/document/download/760aacca-4e88-4667-8792-3ed08cdd65c3_en?filename=SWD_2023_692+Kosovo+report_0.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti 2025",
+     "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 43",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "korrupsioni",
+   "g": "bota",
+   "m": [
+    "md"
+   ],
+   "ic": "⚖️",
+   "t": "Lufta ndaj korrupsionit, pikë nga 100",
+   "a": "36",
+   "av": 36,
+   "ay": "2020",
+   "b": "43",
+   "bv": 43,
+   "by": "2025",
+   "d": "mire",
+   "k": "ok",
+   "s": "Nga vendi 104 në vendin 76 në botë. Në 2024 ishte 44 pikë.",
+   "src": [
+    [
+     "Transparency International, Kosova",
+     "https://www.transparency.org/en/countries/kosovo"
+    ],
+    [
+     "Transparency International, 2020",
+     "https://www.transparency.org/en/news/cpi-2020-eastern-europe-central-asia"
+    ]
+   ]
+  },
+  {
+   "id": "liria",
+   "g": "bota",
+   "m": [
+    "zkm"
+   ],
+   "ic": "🗳️",
+   "t": "Liria dhe demokracia, pikë nga 100",
+   "a": "54",
+   "av": 54,
+   "ay": "2021",
+   "b": "61",
+   "bv": 61,
+   "by": "2026",
+   "d": "mire",
+   "k": "ok",
+   "s": "",
+   "src": [
+    [
+     "Freedom House 2026",
+     "https://freedomhouse.org/country/kosovo/freedom-world/2026"
+    ],
+    [
+     "Freedom House 2021",
+     "https://freedomhouse.org/country/kosovo/freedom-world/2021"
+    ]
+   ]
+  },
+  {
+   "id": "mediat",
+   "g": "bota",
+   "m": [
+    "zkm"
+   ],
+   "ic": "📰",
+   "t": "Liria e mediave, vendi në botë",
+   "a": "78.",
+   "av": 78,
+   "ay": "2021",
+   "b": "84.",
+   "bv": 84,
+   "by": "2026",
+   "d": "keq",
+   "k": "sq",
+   "s": "Në 2022, me metodë të re, ishte e 61-ta; në 2025 ra në vendin 99. Qeveria krahason vetëm me 2025.",
+   "src": [
+    [
+     "Reporterët pa Kufij 2026",
+     "https://rsf.org/en/region/europe-central-asia"
+    ],
+    [
+     "Reporterët pa Kufij 2021",
+     "https://rsf.org/en/ranking/2021"
+    ],
+    [
+     "SafeJournalists, renditja 2022",
+     "https://safejournalists.net/rsf-kosovo-made-progress-but-still-remains-among-the-problematic-countries-regarding-press-freedom/"
+    ],
+    [
+     "Qeveria, «Të arriturat kryesore», f. 56",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "pasaporta",
+   "g": "bota",
+   "m": [
+    "mpjd"
+   ],
+   "ic": "🛂",
+   "t": "Pasaporta, vendi në botë",
+   "a": "108.",
+   "av": 108,
+   "ay": "2021",
+   "b": "63.",
+   "bv": 63,
+   "by": "pa vit",
+   "d": "mire",
+   "k": "q",
+   "s": "Dokumenti nuk e tregon burimin e renditjes.",
+   "src": [
+    [
+     "Qeveria, «Të arriturat kryesore», f. 54",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Kurti-2.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "be",
+   "g": "bota",
+   "m": [
+    "zkm"
+   ],
+   "ic": "🇪🇺",
+   "t": "Fusha me progres drejt BE-së, nga 38",
+   "a": "35",
+   "av": 35,
+   "ay": "raporti 2025",
+   "b": "27",
+   "bv": 27,
+   "by": "raporti 2026",
+   "d": "keq",
+   "k": "sq",
+   "s": "Numërimi është yni, nga tekstet e raporteve. Përfshin edhe progresin e kufizuar.",
+   "src": [
+    [
+     "Komisioni Evropian, Raporti 2026",
+     "https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti 2025",
+     "https://www.ecoi.net/en/file/local/2132161/kosovo-report-2025.pdf"
+    ]
+   ]
+  }
+ ]
+}

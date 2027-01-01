@@ -15,6 +15,7 @@ res = [
   run("Gatishmëria për dyqanet", ["python3", "motor/kontrollo_dyqanet.py"], ok=lambda r: "Gati për dyqanet" in r.stdout),
   run("«Pyete Kosovën» (regresion + pyetje të arta)", ["python3", "motor/test_pyete.py"]),
   run("Kartat «Kosova sot» janë të thjeshta", ["python3", "motor/test_kartat.py"]),
+  run("Premtimet dhe ndryshimet në një faqe", ["python3", "motor/test_qeveria.py"]),
   run("Prekja e një komune i hap të dhënat e saj", ["python3", "motor/test_prekjet.py"]),
   run("Të ndjekurat dhe Raporto gabim", ["python3", "motor/test_ndiq.py"]),
   run("Njoftimet në telefon", ["python3", "motor/test_njoftimet.py"]),

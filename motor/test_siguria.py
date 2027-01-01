@@ -40,9 +40,8 @@ with sync_playwright() as p:
         if f == "index":
             g.evaluate("goMode('yrs')"); g.wait_for_timeout(400)
             if not g.evaluate("document.querySelectorAll('#yrslist section').length"): gab.append("index: «Ndër vite» është bosh")
-        if f == "arritjet":
-            g.click("#tb button:nth-child(2)")
-            if not g.evaluate("document.querySelector('#tb button:nth-child(2)').className==='on'"): gab.append("arritjet: butonat nuk punojnë")
+        if f in ("arritjet", "bilanci"):   # faqe të bashkuara: duhet të çojnë te «Çfarë premtoi, çfarë bëri?»
+            if "index.html" not in g.url and not g.url.split("#")[0].endswith("/site/"): gab.append(f"{f}: nuk çon te faqja e bashkuar ({g.url[-40:]})")
         if sh: gab.append(f"{f}: {sh[:2]}")
         g.evaluate("""()=>{var d=document.createElement('div');d.innerHTML='<img src="/ska" onerror="window.__sulm=1">';document.body.append(d);var s=document.createElement('script');s.textContent='window.__sulm=2';document.body.append(s)}"""); g.wait_for_timeout(300)
         if g.evaluate("window.__sulm||0"): gab.append(f"{f}: kodi i futur nga jashtë u ekzekutua")
