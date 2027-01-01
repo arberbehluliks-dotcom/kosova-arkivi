@@ -857,3 +857,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 ## 1.1.2027 (105) — Pamja e thjeshtë (v271) u provua dhe u kthye (v272)
 - Pronari solli kritikën se faqja ka shumë informacione. U publikua një faqe e parë e re (v271, commit bb73301); më 18:08 pronari kërkoi: «Ktheje gjendjen e ekranit si ka qene». U kthye pamja e v270.
 - Mos e riktheni pamjen e v271 pa mesazh të ri të pronarit. Koment i tij për kartën «Rruga drejt BE-së»: «E komplikuar per qytetarin laik» — ende pa zgjidhje të miratuar.
+
+## 1.1.2027 (106) — Kartat «Kosova sot» me fjalë të thjeshta (v273)
+- Pronari: «Dhe nga aty fillojme me permiresimet», pastaj «Vazhdo» pas fotos me propozimin për kartën e BE-së. Pamja e faqes mbetet ajo e mëparshmja; ndryshojnë vetëm 12 kartat.
+- Çdo kartë: pyetje, përgjigje e shkurtër, një fjali, një figurë. Teksti i plotë, grafiku ndër vite dhe burimet hapen te «Hollësitë dhe burimi». Shifrat, ngjyrat dhe numërimi i statuseve nuk ndryshuan; «Ngadalë» (BE) shënohet si përmbledhja jonë.
+- Test i ri në portë: `motor/test_kartat.py` (fjalët, burimet, pajtimi i shifrës së thjeshtë me të plotën). Kur ndryshohet një shifër te `B` në `drawBoard`, ndryshohet edhe te `THJ`.
+- Mënyra e punës për pamjen: një hap në herë; ndryshimet e mëdha i tregohen pronarit me foto para publikimit.
