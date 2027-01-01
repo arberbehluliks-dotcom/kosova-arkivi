@@ -18073,19 +18073,123 @@
    "provuar": "2027-01-01",
    "grupi": "ASK",
    "titulli": "Anketa TIK në ekonomitë familjare 2024 (3.11.2025)"
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves-78308eff.pdf",
+   "teksti": "",
+   "bajte": 18333954,
+   "sha256": "0cb1d37fdb4e1e324ef4d0a910bc9c3f38f0bcf0887be5e2ee854c798ad4438c",
+   "arkivuar": "2027-01-01",
+   "kontrolluar": "2027-01-01",
+   "grupi": "Qeveria",
+   "titulli": "Qeveria / Kryeministria: Vendimet e mbledhjes së 27-të të Qeverisë",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": false,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029-5bdc04f7.pdf",
+   "teksti": "kryeministri.rks-gov.net/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029-5bdc04f7.txt",
+   "bajte": 150286,
+   "sha256": "106e4eb68e7227484b057280365e4be88636e174d3fb879e9842eed720ff6c49",
+   "arkivuar": "2027-01-01",
+   "kontrolluar": "2027-01-01",
+   "grupi": "Qeveria",
+   "titulli": "Qeveria / Kryeministria: Plani i Veprimit Strategjia Kundër Korrupsionit 2027-2029",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "kryeministri.rks-gov.net/Strategjia-kunder-Korrupsionit-2027-2031-bda9bb29.pdf",
+   "teksti": "kryeministri.rks-gov.net/Strategjia-kunder-Korrupsionit-2027-2031-bda9bb29.txt",
+   "bajte": 487933,
+   "sha256": "b685edbc6a321726a23645fd7f80027afbd4a7e958b44c6799c6f3b3c9cfe5b2",
+   "arkivuar": "2027-01-01",
+   "kontrolluar": "2027-01-01",
+   "grupi": "Qeveria",
+   "titulli": "Qeveria / Kryeministria: Strategjia kunder Korrupsionit 2027-2031",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://arru-rks.org/wp-content/uploads/2026/01/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "arru-rks.org/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1-fd0c4846.pdf",
+   "teksti": "arru-rks.org/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1-fd0c4846.txt",
+   "bajte": 1748401,
+   "sha256": "8e2f5f6767f6ff399cc74c8d9148cc8d31d7ba8caa2c8088628c4c77d755def3",
+   "arkivuar": "2027-01-01",
+   "kontrolluar": "2027-01-01",
+   "grupi": "uji",
+   "titulli": "ARRU, Raporti vjetor i performancës së kompanive rajonale të ujit 2024",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://askapi.rks-gov.net/Custom/17b7960b-560f-4f8d-b5e1-ae287843a917.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "askapi.rks-gov.net/17b7960b-560f-4f8d-b5e1-ae287843a917-9f9df54a.pdf",
+   "teksti": "askapi.rks-gov.net/17b7960b-560f-4f8d-b5e1-ae287843a917-9f9df54a.txt",
+   "bajte": 349143,
+   "sha256": "31d05ceaa678c9ddfe27207f0fed71067d4044268b6e699d78a3c620ad8541aa",
+   "arkivuar": "2027-01-01",
+   "kontrolluar": "2027-01-01",
+   "grupi": "ask",
+   "titulli": "ASK, Statistikat e Transportit 2024",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": [],
+   "marre_nga": {
+    "burimi": "internet-archive",
+    "kopja": "https://web.archive.org/web/20261217155901id_/https://askapi.rks-gov.net/Custom/17b7960b-560f-4f8d-b5e1-ae287843a917.pdf",
+    "data_kopjes": "2026-12-17",
+    "mosha_dite": 15
+   }
+  },
+  "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf": {
+   "statusi": "ruajtur",
+   "skedari": "mpb.rks-gov.net/LIGJI-NR-0-L-196-P-R-PAGAT-N-SEKTORIN-PUBLIK-9461acfe.pdf",
+   "teksti": "mpb.rks-gov.net/LIGJI-NR-0-L-196-P-R-PAGAT-N-SEKTORIN-PUBLIK-9461acfe.txt",
+   "bajte": 440649,
+   "sha256": "89f162134d89750faa9919312f63756b11d615936585758c60c759fc456af145",
+   "arkivuar": "2027-01-01",
+   "kontrolluar": "2027-01-01",
+   "grupi": "pagat",
+   "titulli": "Ligji nr. 08/L-196 për pagat në sektorin publik (MPB, Gazeta Zyrtare nr. 1/2023)",
+   "lloji": "pdf",
+   "tekst_i_lexueshem": true,
+   "versione": []
+  },
+  "https://www.kuvendikosoves.org/Uploads/Data/Documents/Ligjinr.08-L-196_cRzBujffUn.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2027-01-01",
+   "grupi": "pagat",
+   "titulli": "Ligji nr. 08/L-196 për pagat në sektorin publik (Kuvendi)"
+  },
+  "https://www.kuvendikosoves.org/Uploads/Data/Documents/Ligjinr.08-L-332_vs4aHaJMzN.pdf": {
+   "statusi": "dështuar",
+   "gabimi": "HTTP 403",
+   "provuar": "2027-01-01",
+   "grupi": "pagat",
+   "titulli": "Ligji nr. 08/L-332 mbi ndarjet buxhetore 2025 (Kuvendi)"
   }
  },
  "azhurnuar": "2027-01-01",
  "permbledhje": {
-  "ruajtur": 1231,
-  "dështuar": 81,
+  "ruajtur": 1237,
+  "dështuar": 83,
   "tepër i madh": 1,
   "jo-dokument": 19,
   "pret hapësirë": 0,
   "privat": 9,
   "pret shikim": 0,
-  "bajte": 2834979531,
+  "bajte": 2856489897,
   "kufiri": 3000000000,
-  "total_urla": 1295
+  "total_urla": 1303
  }
 }
