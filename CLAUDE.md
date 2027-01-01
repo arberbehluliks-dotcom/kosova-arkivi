@@ -10,6 +10,8 @@
 
 - **FMN, Eurostat dhe Banka Qendrore Evropiane kontrollohen gjithmonë** (rregull i pronarit, 25.12.2026): para çdo shifre ekonomike shihet botimi i fundit i secilës (FMN: World Economic Outlook, prill dhe tetor, dhe Neni IV; Eurostat: seritë me `geo=XK` dhe eurozona; BQE: parashikimet e marsit, qershorit, shtatorit dhe dhjetorit). Roboti i pyet çdo ditë (`motor/nderkombetare.py` → `data/nderkombetare.json`) dhe «Roja» njofton për vlerë të re. Shifra ndryshohet vetëm pasi lexohet në burim; të dhënat për eurozonën përdoren vetëm si krahasim dhe shënohen si të tilla.
 
+- **Asnjë e dhënë nuk humbet** (rregull i pronarit, 1.1.2027): faqja e qytetarit thjeshtohet, por çdo e dhënë mbetet në platformë. Tri nivele: (1) qytetari sheh shkurt atë që i intereson; (2) «Për hulumtues» (`hulwrap`) i ka të gjitha tabelat, seritë dhe burimet, falas; (3) raporti i porositur është me pagesë. Kur ndërrohet një seri, e vjetra ruhet te niveli 2. Rojat: `motor/test_humbjet.py` dhe `motor/test_hulumtues.py`; heqja lejohet vetëm me miratim të pronarit te `data/heqjet-e-miratuara.json`.
+
 ## Siguria (rregull i pronarit, 1.1.2027: gabimet e sigurisë nuk guxojnë të përsëriten; përgjegjësia është e Claude-it)
 
 1. Fjalëkalimet dhe çelësat ruhen vetëm të koduar (bcrypt) ose si sekrete të shërbimit; kurrë si tekst në bazë, kod ose bisedë.

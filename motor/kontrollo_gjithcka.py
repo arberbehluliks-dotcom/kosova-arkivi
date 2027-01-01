@@ -16,6 +16,8 @@ res = [
   run("«Pyete Kosovën» (regresion + pyetje të arta)", ["python3", "motor/test_pyete.py"]),
   run("Kartat «Kosova sot» janë të thjeshta", ["python3", "motor/test_kartat.py"]),
   run("Premtimet dhe ndryshimet në një faqe", ["python3", "motor/test_qeveria.py"]),
+  run("Asnjë e dhënë nuk humbet (krahasim me versionin e fundit)", ["python3", "motor/test_humbjet.py"]),
+  run("Të dhënat e plota te «Për hulumtues»", ["python3", "motor/test_hulumtues.py"]),
   run("Prekja e një komune i hap të dhënat e saj", ["python3", "motor/test_prekjet.py"]),
   run("Të ndjekurat dhe Raporto gabim", ["python3", "motor/test_ndiq.py"]),
   run("Njoftimet në telefon", ["python3", "motor/test_njoftimet.py"]),

@@ -1,0 +1,8 @@
+{
+ "id": "heqjet-e-miratuara",
+ "shenim": "Zhvendosje brenda platformës ose heqje të miratuara nga pronari. Pa shënim këtu, motor/test_humbjet.py e ndal publikimin.",
+ "shtigjet": {
+  "data/krahasime.json:/seri[gdp]/d/2008": "zhvendosur te seria gdp-usd (Banka Botërore, 2008–2025), 1.1.2027",
+  "data/krahasime.json:/seri[gdp]/d/2009": "zhvendosur te seria gdp-usd (Banka Botërore, 2008–2025), 1.1.2027"
+ }
+}

@@ -6,8 +6,8 @@
    "ikona": "💶",
    "emri": "Ekonomia dhe puna",
    "ndikimi": 3,
-   "lexim": "Pagat nominale dolën rreth 47% më lart (484→713 €) dhe papunësia ra shumë. Përfitimi real varet nga çmimet.",
-   "kujdes": "Nuk ka ende krahasim me çmimet e akumuluara 2021–2026; inflacioni vjetor tetor 2026 është 7.1%."
+   "lexim": "Paga në dorë u rrit 47% (2021–2025), çmimet 24%. Papunësia ra nga 25,9% në 10,9%.",
+   "kujdes": "Papunësia nuk i numëron ata që nuk kërkojnë punë: rreth gjysmën e njerëzve në moshë pune."
   },
   "shendetesia": {
    "ikona": "🏥",
@@ -27,8 +27,8 @@
    "ikona": "🛡️",
    "emri": "Siguria dhe drejtësia",
    "ndikimi": 2,
-   "lexim": "Buxheti i Policisë u rrit 81%. Efekti te qytetari matet me rezultate (krim, zgjidhje çështjesh), jo me buxhet.",
-   "kujdes": "Dokumenti jep sasi dhe shuma, jo kohën e gjykimit apo besimin në drejtësi."
+   "lexim": "Buxheti fillestar i Policisë u rrit 90% (€87 → €166 mln, 2021–2026).",
+   "kujdes": "Efekti te qytetari matet me rezultate (krim, çështje të zgjidhura), jo me buxhet."
   },
   "pushteti-lokal": {
    "ikona": "🏘️",
@@ -41,36 +41,36 @@
    "ikona": "💻",
    "emri": "Shërbimet digjitale",
    "ndikimi": 2,
-   "lexim": "320 shërbime të reja në e-Kosova dhe 1.1 mln përdorues kursejnë kohë dhe radhë.",
-   "kujdes": "Numri i shërbimeve nuk është numri i atyre që përdoren realisht."
+   "lexim": "Në e-Kosova u rritën shërbimet nga 21 (2021) në 230 (2025).",
+   "kujdes": "Vetëm 10% e shërbimeve publike janë në internet."
   },
   "renditje": {
    "ikona": "🏆",
    "emri": "Renditjet ndërkombëtare",
    "ndikimi": 1,
-   "lexim": "Të gjitha renditjet e përmendura janë përmirësuar. Janë tregues të tërthortë të besimit dhe lirive.",
-   "kujdes": "Verifikohen te moduli i renditjeve me burimin origjinal, jo me dokumentin e Qeverisë."
+   "lexim": "Korrupsioni dhe liria u përmirësuan. Liria e mediave ra nga vendi 78 (2021) në 84 (2026).",
+   "kujdes": "Renditjet janë tregues të tërthortë; metoda e lirisë së mediave ndryshoi në 2022."
   },
   "ndërkombëtare": {
    "ikona": "🇪🇺",
    "emri": "Integrimi evropian",
    "ndikimi": 1,
-   "lexim": "Progres në 35 nga 38 fusha sipas Raportit të BE 2025.",
-   "kujdes": "Progresi i raportuar nuk është anëtarësim; shifra u kontrollua në raportin e BE-së 2025. Në raportin 2026 janë 27 nga 38."
+   "lexim": "Progres në 35 nga 38 fusha në raportin 2025 dhe në 27 nga 38 në raportin 2026.",
+   "kujdes": "Numërimi është yni nga tekstet e raporteve. Progresi nuk është anëtarësim."
   },
   "bujqesia": {
    "ikona": "🌾",
    "emri": "Bujqësia",
    "ndikimi": 2,
-   "lexim": "Pagesat direkte u dyfishuan dhe hektarët e subvencionuar gati u dyfishuan. Fermerët e ndiejnë përfitimin drejtpërdrejt.",
-   "kujdes": "Nuk dihet sa fermerë të rinj hynë në skemë dhe sa kanë mbetur jashtë."
+   "lexim": "Pagesat direkte u dyfishuan sipas Qeverisë; toka e subvencionuar u rrit 34% nga 2020.",
+   "kujdes": "Në 2020 fermerët morën edhe ndihmë për pandeminë: gjithsej €69,5 mln."
   },
   "energjia": {
    "ikona": "⚡",
    "emri": "Energjia dhe ujërat",
    "ndikimi": 2,
-   "lexim": "Humbjet e ujit ranë nga 64% në 45%, por nga çdo 100 litra ende humbasin rreth 45. Kapacitetet e reja ndihmojnë furnizimin.",
-   "kujdes": "Shifrat janë nga një ndërmarrje dhe jo të gjithë vendit."
+   "lexim": "Uji i pafaturuar në Ferizaj me rrethinë ra nga 64% në 45%. Rryma për familjet u shtrenjtua 46% (2021–2025).",
+   "kujdes": "Në tërë vendin 63% e ujit mbetet pa u faturuar."
   },
   "arsim": {
    "ikona": "🎓",
@@ -97,5 +97,6 @@
   "ndërkombëtare": [
    "Politika e jashtme"
   ]
- }
+ },
+ "perditesuar": "2027-01-01"
 }

@@ -50,6 +50,8 @@ SPEC = [  # (shenja, skedari, forma)
     ("PRJ", R / "data" / "parashikimi-popullsise.json", "json", "PRJ"),
     ("JOA", R / "data" / "joaktiviteti.json", "json", "JOA"),
     ("PQV", R / "data" / "pohimet-qeverise.json", "json", "PQV"),
+    ("QAR", R / "data" / "qeveria-arritjet.json", "json", "QAR"),   # shifrat e vetë Qeverisë, të plota (faqja për hulumtues)
+    ("QLX", R / "data" / "bilanci-interpretim.json", "json", "QLX"),
     ("NDQ", R / "data" / "ndryshimet-qeverise.json", "json", "NDQ"),
     ("JET", R / "data" / "komunat-jetesa-2024.json", "json", "JET"),
     ("KPU", R / "data" / "komunat-punesimi-2024.json", "json", "KPU"),

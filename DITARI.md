@@ -877,3 +877,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Propozimi iu tregua pronarit me foto; ai shkroi «Vazhdo». Nga rreth 23 ekrane në 5: «Gjej komunën tënde» (kërkim + 38 emra), «Krahaso komunat» (nëntë pyetje që hapen me prekje). Asnjë e dhënë nuk u hoq dhe asnjë shifër nuk ndryshoi.
 - U ndreq: «Parteš» dhe «Skenderaj» te `data/komunat-dokumentet.json` nuk hapnin komunën (tani «Partesh», «Skënderaj»); «Shtërpca» → «Shtërpcë» te transparenca. Rastet janë te `motor/test_prekjet.py`.
 - Hapi tjetër i propozuar: «Ndër vite» (rreth 23 ekrane), me foto para publikimit.
+
+## 1.1.2027 (109) — «Ndër vite» e thjeshtuar, «Për hulumtues» dhe roja e të dhënave (v277)
+- Pronari: «Ne nuk duam të largojmë të dhëna… duhet një ndarje» dhe «Nuk duhet të na humbin të dhënat». Kontrolli i v272 kundrejt v276 gjeti se nga pamja kishin dalë: emri dhe synimi zyrtar i 12 kartave, leximet sipas 11 fushave dhe shifrat e plota të Qeverisë nga «Bilanci». Skedarët ishin në depo. Të gjitha u kthyen.
+- Tri nivele: qytetari (shkurt) → «🔬 Për hulumtues» (të gjitha tabelat, falas; hyrja në fund të faqeve dhe te Menyja) → raporti i porositur (me pagesë, siç u vendos më 23.12.2026).
+- «Ndër vite»: nga rreth 23 ekrane në 5; 26 rreshta me vijë të vogël, hapen me prekje.
+- Madhësia dhe rritja e ekonomisë marrin serinë e rishikuar të ASK-së (2025: €13,64 mld; +4,3%); seritë e Bankës Botërore ruhen si `gdp-usd` dhe `gdpg-bb`. Mesataret sipas qeverive u rillogaritën me serinë e re.
+- Roja: `motor/test_humbjet.py` (krahason me HEAD) dhe `motor/test_hulumtues.py`, të dyja në portë.
+- Pret pronarin: çmimet, mënyra e pagesës, a hyn shkarkimi i tabelave (Excel) te abonimi, raportet sipas temës.
