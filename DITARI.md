@@ -901,5 +901,14 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Sipas kërkesës së pronarit:** faqja hapet direkt me pyetjen; pas përgjigjeve del «Kush e ka në program?» (✅ e ka, 🔄 ofron diçka tjetër, ➖ nuk e përmend). Prekja e rreshtit hap tekstin, faqen dhe burimin.
 - Asgjë nuk u hoq: kërkimi sipas çështjes, propozimet krah për krah, shpjegimi, orientimi dhe përputhja janë në pjesë që hapen me prekje.
 - U ndreq shënimi i vjetruar se programi i VV-së mungon; ai është përfshirë («Zotimet», 28.12.2025).
-- **Kufizim:** LDK është programi i dhjetorit 2024, jo 113 zotimet e 2026-s (PDF me imazh, ende pa u lexuar).
+- **Kufizim:** LDK ishte ende programi i dhjetorit 2024; u përditësua në v280 (shih 112).
+
+## 1.1.2027 (112) — Kërkimi në programet e partive dhe pozicionet e reja të LDK-së (v280)
+
+- **Kërkesë e pronarit:** «duhet të ketë edhe një search engine për pyetjet, çështjet që u interesojnë qytetarëve dhe se ku gjenden në programet e partive». Kërkimi shihet menjëherë nën pyetësor (edhe butoni «🔎 Kërko» lart): tabela me ✅, shifrat krah për krah dhe vendi në tekstin e plotë, me faqen dhe lidhjen te dokumenti. Tetë pyetje të gatshme. Gjithçka në shfletues; pyetja nuk dërgohet askund.
+- `motor/programet_teksti.py` → `data/programet-teksti.json` (rreth 0,8 MB, ngarkohet vetëm kur kërkohet): AAK 2026–2029, LDK «113 zotimet» 2026 dhe Programi Politik 2024, PDK 2025, VV 2025. Kur arkivohet program i ri, shtohet aty dhe ekzekutohet skripti.
+- U kthyen të hapura përputhja dhe orientimi pas përgjigjeve, siç ishin më parë.
+- **Gabim i gjetur:** pyetësori për LDK-në mbante programin e dhjetorit 2024, ndonëse 113 zotimet (28.5.2026) ishin lexuar më 17.12. U përditësuan 27 pozicione dhe 22 shifra krah për krah; pozicioni i vjetër ruhet dhe shihet si «Më herët, dhjetor 2024». P.sh. pensioni: nga «asnjë nën €150» te «asnjë nën €300» (✅). Në bisedë u tha gabimisht se zotimet nuk ishin lexuar.
+- **Rishikimi i pavarur** (74 të dhëna): asnjë shifër e gabuar te të rejat; u ndreqën faqe të gabuara të programit 2024, vetingu, diaspora, fondi i papunësisë, bursat, legalizimi, stadiumi i vjetër dhe uji.
+- **Kufizim:** PDK dhe VV kanë vetëm programet për zgjedhjet e 28.12.2025; për 7.6.2026 nuk u gjet program i tyre. Faqja e fjalës nuk është vetvetiu premtim; kjo shkruhet në faqe.
 

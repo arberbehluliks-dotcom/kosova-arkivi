@@ -1,6 +1,6 @@
 {
  "pershkrim": "Indeks i programeve zgjedhore të partive: çështja, përmbledhja, vendi në dokument. Vetëm ajo që është lexuar në dokumentin zyrtar; mungesa e një rreshti NUK do të thotë se partia nuk e trajton.",
- "azhurnuar": "2026-12-31",
+ "azhurnuar": "2027-01-01",
  "burimet": {
   "AAK": {
    "titulli": "Programi Zgjedhor 2026-2029 (PDF, 129 faqe; titulli konfirmuar nga dokumenti)",
@@ -25,7 +25,7 @@
    "titulli": "113 zotimet e LDK (broshurë PDF, 92 faqe)",
    "url": "https://lidhjademokratike.eu/wp-content/uploads/113_ZOTIMET_LDK_BOOKLET.pdf",
    "referenca": "numri i zotimit dhe faqja e PDF-së",
-   "statusi": "lexuar i plotë me OCR me rrotullim (17.12.2026); indeksuar vetëm çështjet që përputhen me indeksin ekzistues. Çështje pa rresht LDK (p.sh. gjinia, personat me aftësi të kufizuara, uji, media) NUK do të thotë se LDK nuk i trajton — nuk u gjet zotim i qartë për to në broshurë."
+   "statusi": "lexuar i plotë me OCR me rrotullim (17.12.2026); indeksuar vetëm çështjet që përputhen me indeksin ekzistues. Çështje pa rresht LDK (p.sh. gjinia, personat me aftësi të kufizuara, media) NUK do të thotë se LDK nuk i trajton — nuk u gjet zotim i qartë për to në broshurë."
   },
   "VV": {
    "titulli": "VV, «Zotimet: Siguri dhe Begati», programi për zgjedhjet e 28.12.2025 (mandati 2025–2029)",
@@ -97,7 +97,7 @@
     },
     "LDK": {
      "permbledhje": "Trepça: 200 mln € brenda mandatit (buxhet dhe PPP) për linja përpunimi; zona industriale dhe klasterë sektorialë në çdo rajon; lehtësime tatimore për eksportuesit (mbi 50% të prodhimit për eksport); mbështetje për NVM-të me garanci kreditore dhe grante; aviokompani kombëtare (70 mln € publike + ~100 mln € private).",
-     "vendi": "zotimet 53–56, 64, 66, f. 46–47, 56–57"
+     "vendi": "zotimet 53–55, 64, 66, f. 46–47, 56–57"
     },
     "VV": {
      "permbledhje": "Banka Zhvillimore; 1 miliard € garanci shtetërore për kredi investimi në prodhim; amortizim i përshpejtuar; atashetë ekonomikë për investime të huaja.",
@@ -212,7 +212,7 @@
      "vendi": "§1.7"
     },
     "LDK": {
-     "permbledhje": "Autostrada e Anamoravës dhe Magjistralja e Pejës ndërtohen njëkohësisht; përfundim i të gjitha magjistraleve brenda mandatit; Unaza e Jashtme e Prishtinës (rreth 300 mln €); hekurudha rreth 100 mln € në tri projekte (Xërxë–Prizren ~25 mln €, Klinë–Pejë ~22 mln €, Hani i Elezit–Fushë Kosovë).",
+     "permbledhje": "Autostrada e Anamoravës dhe Magjistralja e Pejës ndërtohen njëkohësisht; përfundim i të gjitha magjistraleve brenda mandatit; Unaza e Jashtme e Prishtinës (rreth 300 mln €); hekurudha rreth 100 mln € në tri projekte (Xërxe–Prizren ~25 mln €, Klinë–Pejë ~22 mln €, Hani i Elezit–Fushë Kosovë).",
      "vendi": "zotimet 67–69, f. 58–59"
     },
     "VV": {
@@ -232,7 +232,7 @@
      "vendi": "f. 44, 46"
     },
     "LDK": {
-     "permbledhje": "Brezovica dhe Peja si resorte ndërkombëtare skijimi (rreth 200 mln €); Sharri park kombëtar dhe ekoturizëm; Dukagjini: grante deri 80% të investimeve private në bujtina rurale dhe rrugë turistike «Dukagjini Trail».",
+     "permbledhje": "Brezovica dhe Peja si resorte ndërkombëtare skijimi (rreth 200 mln €); Sharri park kombëtar dhe ekoturizëm; Dukagjini: grante deri 80% të investimeve private në bujtina tradicionale dhe biznese rurale dhe rrugë turistike «Dukagjini Trail».",
      "vendi": "zotimet 58–60, f. 51–52"
     },
     "VV": {
@@ -276,8 +276,8 @@
      "vendi": "§10.1, §10.3"
     },
     "LDK": {
-     "permbledhje": "Anëtarësim në NATO brenda mandatit përmes partneritetit strategjik me SHBA-në; njohje nga shumica e anëtarëve të OKB-së.",
-     "vendi": "zotimet 33–35, f. 30–31"
+     "permbledhje": "Anëtarësim në NATO brenda mandatit përmes partneritetit strategjik me SHBA-në; avancim i menjëhershëm drejt statusit të vendit kandidat në BE; njohje nga shumica dërrmuese e anëtarëve të OKB-së.",
+     "vendi": "zotimet 33–36, f. 30–32"
     },
     "VV": {
      "permbledhje": "Statusi i vendit kandidat; të gjithë kapitujt e mbyllur deri në vitin 2030; përshpejtim i përgatitjeve për NATO-n dhe më shumë marrëveshje SOFA.",
@@ -334,6 +334,10 @@
     "VV": {
      "permbledhje": "400 milionë € për pesë diga (Firajë, Dragaçinë, Pollatë, Desivojcë, Kuçicë); ujësjellës në çdo vendbanim; impiante të vogla për ujërat e zeza; ujitje.",
      "vendi": "Letra; Ujërat; Prodhimi – ekonomia bujqësore"
+    },
+    "LDK": {
+     "permbledhje": "Dyfishim i sipërfaqeve të ujitura; standarde të ujit të përafruara me normat evropiane; laboratorë më të fortë për cilësinë e ujit.",
+     "vendi": "zotimet 65, 111, 113, f. 57, 88–89"
     }
    },
    "fjale_kyce": "uje ujit ujitje lumenj kanalizim"

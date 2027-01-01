@@ -16,8 +16,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Koeficienti i pagave nga €110 në €150 në javën e parë të qeverisjes.",
-    "f. 43"
+    "Koeficienti i pagave publike nga €110 në €150 menjëherë (rreth 36% më shumë për shumicën); asnjë pagë nën €600 neto.",
+    "zotimi 3, f. 6",
+    "ldk113",
+    [
+     "ndryshe",
+     "Koeficienti i pagave nga €110 në €150 në javën e parë të qeverisjes.",
+     "f. 43"
+    ]
    ],
    "VV": [
     "ndryshe",
@@ -42,9 +48,15 @@
     "f. 29"
    ],
    "LDK": [
-    "ndryshe",
-    "Asnjë pension nën €150.",
-    "f. 43"
+    "po",
+    "Asnjë pensionist nën €300 në muaj; pensioni bazë dyfishohet.",
+    "zotimet 3–4, f. 6",
+    "ldk113",
+    [
+     "ndryshe",
+     "Asnjë pension nën €150.",
+     "f. 43"
+    ]
    ],
    "VV": [
     "ndryshe",
@@ -70,8 +82,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Nuk cakton prag pa tatim për të ardhurat. Propozon TVSH 0% për shportën bazë dhe energjinë, si dhe kthim 2% të TVSH-së përmes kodit QR.",
-    "f. 45"
+    "Nuk cakton prag pa tatim për të ardhurat. Premton tatim të ulët dhe të parashikueshëm; TVSH 0% për rrymën dhe produktet bazike.",
+    "zotimet 2, 10, 62, f. 5, 9, 55",
+    "ldk113",
+    [
+     "ndryshe",
+     "Nuk cakton prag pa tatim për të ardhurat. Propozon TVSH 0% për shportën bazë dhe energjinë, si dhe kthim 2% të TVSH-së përmes kodit QR.",
+     "f. 45"
+    ]
    ],
    "VV": [
     "ndryshe",
@@ -92,8 +110,14 @@
    ],
    "LDK": [
     "po",
-    "TVSH 0% për energjinë.",
-    "sek. 2.10, f. 55"
+    "TVSH 0% në faturat e rrymës; për tri vjet çmimi nuk rritet.",
+    "zotimet 1–2, f. 5",
+    "ldk113",
+    [
+     "po",
+     "TVSH 0% për energjinë.",
+     "sek. 2.10, f. 55"
+    ]
    ],
    "AAK": [
     "ndryshe",
@@ -114,8 +138,14 @@
   {
    "LDK": [
     "po",
-    "Termocentral me gaz 500 MW.",
-    "sek. 2.1, f. 53"
+    "Termocentral me gaz amerikan, 500 MW, rreth €500 milionë. Hap rrugë edhe për gazifikimin e thëngjillit.",
+    "zotimet 26–27, f. 24–25",
+    "ldk113",
+    [
+     "po",
+     "Termocentral me gaz 500 MW.",
+     "sek. 2.1, f. 53"
+    ]
    ],
    "PDK": [
     "ndryshe",
@@ -141,7 +171,7 @@
   {
    "LDK": [
     "po",
-    "Mbyllja e Kosovës A.",
+    "Mbyllje e plotë e Kosovës A, pasi të ndërtohen centrali me gaz dhe kapacitetet e diellit e të erës dhe të riparohet Kosova B.",
     "sek. 2.7, f. 55"
    ],
    "PDK": [
@@ -173,8 +203,14 @@
    ],
    "LDK": [
     "po",
-    "Fond i sigurimit shëndetësor dhe qendër e re spitalore.",
-    "sek. 6.1-6.2, f. 91"
+    "Sigurimet shëndetësore nisin në vitin e parë: 3,5% punëdhënësi dhe 3,5% punëmarrësi; vitin e parë e mbulon buxheti.",
+    "zotimi 15, f. 13–14",
+    "ldk113",
+    [
+     "po",
+     "Fond i sigurimit shëndetësor dhe qendër e re spitalore.",
+     "sek. 6.1-6.2, f. 91, 97"
+    ]
    ],
    "PDK": [
     "po",
@@ -205,8 +241,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Grant €5,000 për fëmijën e tretë dhe skemë për të posalindurit, jo shtesë mujore.",
-    "sek. 5.1-5.2"
+    "€200 në muaj për çdo fëmijë në vitin e parë të jetës; shtesat ekzistuese garantohen me ligj.",
+    "zotimet 80, 84, f. 69, 71",
+    "ldk113",
+    [
+     "ndryshe",
+     "Grant €5,000 për fëmijën e tretë dhe skemë për të posalindurit, jo shtesë mujore.",
+     "sek. 5.1-5.2"
+    ]
    ],
    "VV": [
     "ndryshe",
@@ -227,8 +269,14 @@
    ],
    "LDK": [
     "po",
-    "Dialog politik që synon njohjen reciproke.",
-    "f. 15-17"
+    "Rishikim i dialogut, me objektiv njohjen reciproke brenda kufijve ekzistues.",
+    "zotimi 38, f. 33",
+    "ldk113",
+    [
+     "po",
+     "Dialog politik që synon njohjen reciproke.",
+     "f. 15-17"
+    ]
    ],
    "PDK": [
     "hesht",
@@ -248,9 +296,15 @@
   "Asociacioni i komunave me shumicë serbe duhet të themelohet në përputhje me Kushtetutën.",
   {
    "LDK": [
-    "po",
-    "Zbatim i marrëveshjeve brenda Kushtetutës, përfshirë Asociacionin.",
-    "f. 15-17"
+    "ndryshe",
+    "Nuk e pranon dhe nuk do ta zbatojë draft-statutin aktual të Asociacionit të propozuar nga Miroslav Lajçak. Nuk thotë nëse pranon një statut tjetër.",
+    "zotimi 38, f. 33",
+    "ldk113",
+    [
+     "po",
+     "Zbatim i marrëveshjeve brenda Kushtetutës, përfshirë Asociacionin.",
+     "f. 15-17"
+    ]
    ],
    "PDK": [
     "hesht",
@@ -281,8 +335,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Shpenzime për mbrojtje 2% e PBB-së.",
-    "sek. 8.2, f. 117"
+    "Buxheti i mbrojtjes rritet gradualisht mbi 3% të PBB-së.",
+    "zotimi 41, f. 36",
+    "ldk113",
+    [
+     "ndryshe",
+     "Shpenzime për mbrojtje 2% e PBB-së.",
+     "sek. 8.2, f. 119"
+    ]
    ],
    "PDK": [
     "hesht",
@@ -308,8 +368,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Subvencione sipas prodhimit, grante dhe ujitje, pa shifër të vetme.",
-    "kap. 15, f. 186-191"
+    "Subvencione sipas prodhimit, jo sipas sipërfaqes; naftë pa akcizë për fermerët; Fondi i Zhvillimit Rural +€100 milionë gjatë mandatit.",
+    "zotimi 65, f. 56–57",
+    "ldk113",
+    [
+     "ndryshe",
+     "Subvencione sipas prodhimit, grante dhe ujitje, pa shifër të vetme.",
+     "kap. 15, f. 186-191"
+    ]
    ],
    "PDK": [
     "hesht",
@@ -329,9 +395,15 @@
   "Duhet të krijohet një agjenci shtetërore për diasporën.",
   {
    "LDK": [
-    "po",
-    "Agjenci e diasporës.",
-    "sek. 19.1, f. 220"
+    "ndryshe",
+    "Qendër digjitale me të gjitha shërbimet shtetërore për diasporën dhe rrjet i diasporës teknologjike. Agjencinë nuk e përmend.",
+    "zotimet 75, 77, f. 64–65",
+    "ldk113",
+    [
+     "po",
+     "Agjenci e diasporës në kuadër të Zyrës së Kryeministrit.",
+     "sek. 19.1, f. 225"
+    ]
    ],
    "PDK": [
     "ndryshe",
@@ -362,8 +434,8 @@
    ],
    "LDK": [
     "ndryshe",
-    "Bursa vetëm për trajnim profesional të të pafavorizuarve. Fond bursash për studentët nuk parashikohet. Premton rritje të përhershme të buxhetit të arsimit.",
-    "sek. 3.1"
+    "Bursa për studentët e mjekësisë dhe për nxënësit e shkëlqyeshëm që zgjedhin Fakultetin e Edukimit, pa shumë. Në 2026 shton 1,000 bursa në vit për sportistët e rinj (zotimi 101).",
+    "f. 95, 110"
    ],
    "AAK": [
     "hesht",
@@ -385,7 +457,7 @@
    "LDK": [
     "po",
     "Klasa me 20 nxënës.",
-    "sek. 7.2, f. 105"
+    "sek. 7.2, f. 107"
    ],
    "PDK": [
     "ndryshe",
@@ -410,9 +482,15 @@
   "Gjyqtarët dhe prokurorët duhet t'i nënshtrohen vetingut.",
   {
    "LDK": [
-    "po",
-    "Vetingu në sistemin e drejtësisë dhe qendër shtetërore e hetimit.",
-    "sek. 10.1-10.3, f. 139-140"
+    "ndryshe",
+    "Veting në polici; anëtarët e Këshillit Gjyqësor dhe të Këshillit Prokurorial vlerësohen në mënyrë të pavarur.",
+    "zotimet 48, 51, f. 42, 44",
+    "ldk113",
+    [
+     "po",
+     "Vetingu në sistemin e drejtësisë dhe qendër shtetërore e hetimit.",
+     "sek. 10.1-10.3, f. 141-142"
+    ]
    ],
    "AAK": [
     "ndryshe",
@@ -443,8 +521,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Norma të ulëta interesi, hipoteka speciale dhe subvencione direkte për familjet e reja që blejnë shtëpi.",
-    "sek. 5.4"
+    "Subvencionon interesat e kredisë për banesën e parë deri në €100,000 dhe krijon skema qiraje me mundësi blerjeje.",
+    "zotimi 5, f. 7",
+    "ldk113",
+    [
+     "ndryshe",
+     "Norma të ulëta interesi, hipoteka speciale dhe subvencione direkte për familjet e reja që blejnë shtëpi.",
+     "sek. 5.4"
+    ]
    ],
    "PDK": [
     "hesht",
@@ -470,8 +554,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Vende të reja pune, veçanërisht për të rinjtë dhe të rejat; mbështetje financiare për biznese të rinjsh. Pa shifra.",
-    "sek. 1.1, f. 43"
+    "€500 në muaj për punëdhënësin që punëson të diplomuar deri në moshën 25 vjeç, për 6–12 muaj; 15,000 vende pune në vit. Trajnim për 40 mijë të rinj.",
+    "zotimi 6, f. 7; f. 2",
+    "ldk113",
+    [
+     "ndryshe",
+     "Vende të reja pune, veçanërisht për të rinjtë dhe të rejat; mbështetje financiare për biznese të rinjsh. Pa shifra.",
+     "sek. 1.1, f. 43"
+    ]
    ],
    "PDK": [
     "ndryshe",
@@ -528,9 +618,15 @@
     ""
    ],
    "LDK": [
-    "hesht",
-    "Nuk cakton pagë minimale. Koeficienti i pagave publike rritet nga €110 në €150.",
-    "sek. 1.3"
+    "ndryshe",
+    "Asnjë pagë nën €600 neto në sektorin publik. Pagë minimale për sektorin privat nuk cakton.",
+    "zotimi 3, f. 6",
+    "ldk113",
+    [
+     "hesht",
+     "Nuk cakton pagë minimale. Koeficienti i pagave publike rritet nga €110 në €150.",
+     "sek. 1.3"
+    ]
    ],
    "VV": [
     "po",
@@ -555,9 +651,15 @@
     "sek. 2.4"
    ],
    "LDK": [
-    "hesht",
-    "Nuk e trajton pushimin e lehonisë në pjesën e lexuar.",
-    ""
+    "ndryshe",
+    "Garanton me ligj shtesat ekzistuese për fëmijë dhe lehona. Zgjatjen e pushimit nuk e përmend.",
+    "zotimi 84, f. 71",
+    "ldk113",
+    [
+     "hesht",
+     "Nuk e trajton pushimin e lehonisë në pjesën e lexuar.",
+     ""
+    ]
    ],
    "VV": [
     "ndryshe",
@@ -573,8 +675,14 @@
   {
    "LDK": [
     "po",
-    "Grant €5,000 për çdo fëmijë të tretë.",
-    "sek. 5.1"
+    "€5,000 për fëmijën e tretë, brenda 30 ditëve nga regjistrimi i lindjes.",
+    "zotimi 81, f. 69",
+    "ldk113",
+    [
+     "po",
+     "Grant €5,000 për çdo fëmijë të tretë.",
+     "sek. 5.1"
+    ]
    ],
    "AAK": [
     "po",
@@ -627,8 +735,14 @@
   {
    "LDK": [
     "po",
-    "80 çerdhe publike të reja në 4 vjet, me buxhet €60 milionë.",
-    "sek. 7.1"
+    "80 çerdhe publike gjatë mandatit (20 në vit), me €160 milionë.",
+    "zotimi 22, f. 19",
+    "ldk113",
+    [
+     "po",
+     "80 çerdhe publike të reja në 4 vjet, me buxhet €60 milionë.",
+     "sek. 7.1"
+    ]
    ],
    "PDK": [
     "ndryshe",
@@ -664,8 +778,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Rehabilitim i tri linjave ekzistuese: Xërxe–Prizren, Klinë–Pejë dhe Hani i Elezit–Fushë Kosovë.",
-    "sek. 4.8"
+    "Rreth €100 milionë për tri linja ekzistuese: Xërxe–Prizren, Klinë–Pejë dhe Hani i Elezit–Fushë Kosovë.",
+    "zotimi 68, f. 58–59",
+    "ldk113",
+    [
+     "ndryshe",
+     "Rehabilitim i tri linjave ekzistuese: Xërxe–Prizren, Klinë–Pejë dhe Hani i Elezit–Fushë Kosovë.",
+     "sek. 4.8"
+    ]
    ],
    "VV": [
     "po",
@@ -713,8 +833,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Parqe solare me 500 MW dhe panele solare në mbi 70% të institucioneve publike.",
-    "sek. 2.4"
+    "500 MW energji solare me partneritet publiko-privat; kush vendos panele mund ta shesë rrymën e tepërt në rrjet.",
+    "zotimet 28–29, f. 25–26",
+    "ldk113",
+    [
+     "ndryshe",
+     "Parqe solare me 500 MW dhe panele solare në mbi 70% të institucioneve publike.",
+     "sek. 2.4"
+    ]
    ],
    "AAK": [
     "ndryshe",
@@ -745,8 +871,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Dyfishim i koogjenerimit dhe zgjerim i ngrohjes qendrore në Prishtinë dhe Obiliq.",
-    "sek. 2.11"
+    "Dyfishim i kogjenerimit dhe zgjerim i ngrohjes qendrore në Prishtinë dhe Obiliq, rreth €120 milionë.",
+    "zotimi 32, f. 28",
+    "ldk113",
+    [
+     "ndryshe",
+     "Dyfishim i koogjenerimit dhe zgjerim i ngrohjes qendrore në Prishtinë dhe Obiliq.",
+     "sek. 2.11"
+    ]
    ],
    "VV": [
     "po",
@@ -768,7 +900,13 @@
    "LDK": [
     "po",
     "Linjë gazi nga Hani i Elezit deri në Mitrovicë, rreth €120 milionë.",
-    "sek. 2.2"
+    "zotimi 27, f. 25",
+    "ldk113",
+    [
+     "po",
+     "Linjë gazi nga Hani i Elezit deri në Mitrovicë, rreth €120 milionë.",
+     "sek. 2.2"
+    ]
    ],
    "AAK": [
     "po",
@@ -816,8 +954,14 @@
   {
    "LDK": [
     "po",
-    "Aviokompani kombëtare me 4 deri në 8 avionë, rreth €70 milionë nga qeveria.",
-    "sek. 1.8"
+    "Aviokompani kombëtare me 4–8 avionë: €70 milionë publike dhe rreth €100 milionë private.",
+    "zotimi 66, f. 57",
+    "ldk113",
+    [
+     "po",
+     "Aviokompani kombëtare me 4 deri në 8 avionë, rreth €70 milionë nga qeveria.",
+     "sek. 1.8"
+    ]
    ],
    "AAK": [
     "hesht",
@@ -843,8 +987,14 @@
   {
    "LDK": [
     "po",
-    "Mësim tërëditor, pilot në 5 komuna nga viti i tretë i qeverisjes.",
-    "sek. 7.3"
+    "Mësim tërëditor në çdo komunë, €1 miliard gjatë katër vjetësh.",
+    "zotimi 21, f. 19",
+    "ldk113",
+    [
+     "po",
+     "Mësim tërëditor, pilot në 5 komuna nga viti i tretë i qeverisjes.",
+     "sek. 7.3"
+    ]
    ],
    "AAK": [
     "po",
@@ -875,8 +1025,14 @@
    ],
    "LDK": [
     "ndryshe",
-    "Mbikëqyrje rigoroze e ndërtimeve dhe digjitalizim i procesit. Legalizimi nuk përmendet.",
-    "sek. 14.3, 14.6"
+    "Pesë herë më shumë inspektorë për t'i ndalur ndërtimet pa leje dhe leje digjitale. Legalizimi nuk përmendet.",
+    "zotimet 107, 112, f. 86, 88",
+    "ldk113",
+    [
+     "ndryshe",
+     "Mbikëqyrje rigoroze e ndërtimeve dhe digjitalizim i procesit. Legalizimi nuk përmendet.",
+     "sek. 14.3, 14.6"
+    ]
    ],
    "AAK": [
     "hesht",
@@ -906,9 +1062,9 @@
     ""
    ],
    "LDK": [
-    "hesht",
-    "Nuk e trajton në pjesën e lexuar.",
-    ""
+    "po",
+    "Sigurimet shoqërore (Shtylla B) mbulojnë edhe mbrojtjen nga papunësia.",
+    "sek. 21.2, f. 243"
    ],
    "VV": [
     "po",
@@ -960,9 +1116,15 @@
     "f. 71"
    ],
    "LDK": [
-    "ndryshe",
-    "Pesë stadiume rajonale dhe Qendër Kombëtare e Sportit.",
-    "sek. 13.1-13.2"
+    "po",
+    "Stadium Kombëtar me 30,000 vende, sipas standardeve të FIFA-s dhe UEFA-s; edhe pesë stadiume rajonale.",
+    "zotimet 98, 100, f. 81",
+    "ldk113",
+    [
+     "po",
+     "Stadium Kombëtar me 25–30 mijë vende dhe pesë stadiume rajonale.",
+     "sek. 13.1-13.2, f. 171"
+    ]
    ],
    "VV": [
     "ndryshe",

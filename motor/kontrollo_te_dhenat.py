@@ -101,6 +101,7 @@ def k4_portalet():
 MILIONE = re.compile(r"(?<![\d.,])(-?\d{1,3}(?:,\d{3})+(?:\.\d+)?|-?\d{4,}(?:[.,]\d+)?)\s?(mln|milion[ëe]?)\b")
 def k5_miliardet():
     for fp, t in teksti_publik():
+        if fp.name == "programet-teksti.json": continue   # fjalët e vetë partive, të pandryshuara (p.sh. LDK 2024, f. 97)
         for m in MILIONE.finditer(t):
             n = float(m.group(1).replace(",", ""))
             if abs(n) >= 1000:

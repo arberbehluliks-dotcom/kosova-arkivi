@@ -1,13 +1,14 @@
 {
  "pershkrim": "Propozime konkrete të partive, krah për krah. 'null' do të thotë se shifra/angazhimi nuk u gjet në pjesën e lexuar të dokumentit, JO se partia nuk e ka.",
- "azhurnuar": "2026-12-31",
+ "azhurnuar": "2027-01-01",
  "burimet": {
   "AAK": "dokument_aak_2026",
   "PDK": "dokument_pdk_2025",
-  "LDK": "dokument_ldk_2024",
-  "VV": "dokument_vv_2025"
+  "LDK": "dokument_ldk_2026",
+  "VV": "dokument_vv_2025",
+  "LDK_para": "dokument_ldk_2024"
  },
- "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026-2029 (zgjedhjet e 7 qershorit 2026), PDK 2025 (28 dhjetor 2025), LDK Programi Politik, botimi i tretë (dhjetor 2024; nuk është programi i 113 zotimeve 2026, që është PDF me imazh). Faqet e LDK janë të përafërta. VV: programi «Zotimet: Siguri dhe Begati» për zgjedhjet e 28 dhjetorit 2025; nuk gjetëm program tjetër për 7 qershorin 2026.",
+ "paralajmerim": "Programet janë nga zgjedhje të ndryshme: AAK 2026–2029 dhe LDK «113 zotimet» për zgjedhjet e 7 qershorit 2026; PDK 2025 dhe VV «Zotimet: Siguri dhe Begati» për zgjedhjet e 28 dhjetorit 2025 (nuk gjetëm program të tyre për 7 qershorin 2026). Ku 113 zotimet nuk e përmendin çështjen, jepet Programi Politik i LDK-së i dhjetorit 2024, i shënuar me vitin.",
  "rreshta": [
   {
    "sektori": "Ekonomia",
@@ -18,8 +19,13 @@
    },
    "PDK": null,
    "LDK": {
-    "vlera": "5% në vit; PBB 13–14 mld € në fund të mandatit",
-    "vendi": "f. 43"
+    "vlera": "5–7% në vit",
+    "vendi": "zotimi 63, f. 55",
+    "viti": "2026",
+    "para": {
+     "vlera": "5% në vit; PBB 13–14 mld € në fund të mandatit",
+     "vendi": "f. 43"
+    }
    },
    "VV": {
     "vlera": "PBB 12 miliardë € në vitin 2026 (projeksion); PBB për banor mbi 10,000 € gjatë mandatit",
@@ -37,6 +43,11 @@
    "VV": {
     "vlera": "ekzekutim vjetor mbi 1 miliard €",
     "vendi": "Projektet kapitale"
+   },
+   "LDK": {
+    "vlera": "30% e buxhetit, rreth 1.5 mld € në vit deri në fund të mandatit; mbi 5 mld € gjithsej në katër vjet",
+    "vendi": "zotimi 63, f. 55",
+    "viti": "2026"
    }
   },
   {
@@ -64,8 +75,13 @@
     "vendi": "§2.1"
    },
    "LDK": {
-    "vlera": "koeficienti nga 110 € në 150 € që në javën e parë",
-    "vendi": "f. 43"
+    "vlera": "koeficienti nga 110 € në 150 € menjëherë (rreth +36%); asnjë pagë nën 600 € neto",
+    "vendi": "zotimi 3, f. 6",
+    "viti": "2026",
+    "para": {
+     "vlera": "koeficienti nga 110 € në 150 € që në javën e parë",
+     "vendi": "f. 43"
+    }
    },
    "VV": {
     "vlera": "rritja vazhdon sipas buxhetit; paga mesatare publike mbi 1,000 €",
@@ -84,6 +100,11 @@
    "VV": {
     "vlera": "pagë më e lartë me licencimin e avancuar të mësimdhënësve (pa përqindje)",
     "vendi": "Shkolla"
+   },
+   "LDK": {
+    "vlera": "mjekët: specializim dhe vend pune i garantuar; pagë shtesë në zona rurale (pa shifër)",
+    "vendi": "zotimi 14, f. 13",
+    "viti": "2026"
    }
   },
   {
@@ -94,7 +115,12 @@
     "vendi": "f. 37"
    },
    "PDK": null,
-   "VV": null
+   "VV": null,
+   "LDK": {
+    "vlera": "FSK: shtesa për rrezikshmëri, kujdestari dhe mëditje; banesa për ushtarakë dhe policë (pa shifër)",
+    "vendi": "zotimet 44, 47, f. 37–38, 40",
+    "viti": "2026"
+   }
   },
   {
    "sektori": "Pensionet",
@@ -108,8 +134,13 @@
     "vendi": "§2.2"
    },
    "LDK": {
-    "vlera": "asnjë pension nën 150 €",
-    "vendi": "f. 43"
+    "vlera": "mbi 300 € në muaj (dyfishim)",
+    "vendi": "zotimet 3–4, f. 6",
+    "viti": "2026",
+    "para": {
+     "vlera": "asnjë pension nën 150 €",
+     "vendi": "f. 43"
+    }
    },
    "VV": {
     "vlera": "rritja vazhdon me buxhetin dhe reformën pensionale; 150 € në kohën e programit, dhjetor 2025 (pa shifër të re)",
@@ -130,6 +161,11 @@
    "VV": {
     "vlera": "dyfishim: 60–90 € për fëmijë; nëna lehona e papunë 500 €/muaj për 6 muaj",
     "vendi": "Familja"
+   },
+   "LDK": {
+    "vlera": "200 € në muaj në vitin e parë të jetës; 5,000 € për fëmijën e tretë",
+    "vendi": "zotimet 80–81, f. 69",
+    "viti": "2026"
    }
   },
   {
@@ -176,8 +212,13 @@
     "vendi": "§1.2"
    },
    "LDK": {
-    "vlera": "heqje e TVSH-së në shportën bazë të konsumit",
-    "vendi": "f. 45"
+    "vlera": "heqje e TVSH-së për produktet bazike (bukë, qumësht, vaj, vezë, miell, sheqer)",
+    "vendi": "zotimi 10, f. 9",
+    "viti": "2026",
+    "para": {
+     "vlera": "heqje e TVSH-së në shportën bazë të konsumit",
+     "vendi": "f. 45"
+    }
    },
    "VV": null
   },
@@ -193,8 +234,13 @@
     "vendi": "§3.1"
    },
    "LDK": {
-    "vlera": "heqje e TVSH-së në faturat e energjisë elektrike",
-    "vendi": "f. 45, ~56"
+    "vlera": "0% në faturat e rrymës; çmimi nuk rritet për tri vjet",
+    "vendi": "zotimet 1–2, f. 5",
+    "viti": "2026",
+    "para": {
+     "vlera": "heqje e TVSH-së në faturat e energjisë elektrike",
+     "vendi": "f. 45, ~56"
+    }
    },
    "VV": null
   },
@@ -204,8 +250,13 @@
    "AAK": null,
    "PDK": null,
    "LDK": {
-    "vlera": "2% kthim për blerësit",
-    "vendi": "f. 45"
+    "vlera": "2% kthim automatik për blerësin",
+    "vendi": "zotimi 11, f. 10",
+    "viti": "2026",
+    "para": {
+     "vlera": "2% kthim për blerësit",
+     "vendi": "f. 45"
+    }
    },
    "VV": null
   },
@@ -221,8 +272,13 @@
     "vendi": "§6.1"
    },
    "LDK": {
-    "vlera": "premium 3.5% punëdhënësi + 3.5% punëmarrësi (~140 mln €/vit)",
-    "vendi": "~f. 98"
+    "vlera": "3.5% punëdhënësi + 3.5% punëmarrësi; vitin e parë e mbulon buxheti; rreth 150 mln € në fillim",
+    "vendi": "zotimi 15, f. 13–14",
+    "viti": "2026",
+    "para": {
+     "vlera": "premium 3.5% punëdhënësi + 3.5% punëmarrësi (~140 mln €/vit)",
+     "vendi": "~f. 98"
+    }
    },
    "VV": {
     "vlera": "funksionalizim përfundimtar pas hyrjes në fuqi të ligjit (pa shifra)",
@@ -236,7 +292,8 @@
    "PDK": null,
    "LDK": {
     "vlera": "synim 5% e PBB-së (aktualisht 3.3%); 1 mjek familjeje për 1,500 banorë",
-    "vendi": "~f. 88–92"
+    "vendi": "~f. 88–92",
+    "viti": "2024"
    },
    "VV": null
   },
@@ -249,8 +306,13 @@
     "vendi": "§6.2, 6.3"
    },
    "LDK": {
-    "vlera": "7 spitale të përgjithshme (~100 mln €); qendër e re spitalore QKUK 500 mln € në 6 vjet; barna gjenerike falas për sëmundje kronike",
-    "vendi": "~f. 92, 94, 97"
+    "vlera": "QKUK e re 500 mln € në 6 vjet; pajisje 100 mln €; Spitali i Mitrovicës; mbulim i plotë i barnave esenciale",
+    "vendi": "zotimet 12–13, 18–19, f. 12, 15–16",
+    "viti": "2026",
+    "para": {
+     "vlera": "7 spitale të përgjithshme (~100 mln €); qendër e re spitalore QKUK 500 mln € në 6 vjet; barna gjenerike falas për sëmundje kronike",
+     "vendi": "~f. 92, 94, 97"
+    }
    },
    "VV": {
     "vlera": "spitale të reja në Mitrovicë e Ferizaj; poliklinika në 6 komuna; barnat esenciale deri 100 mln €; listë e barnave të rimbursueshme",
@@ -265,7 +327,12 @@
     "vendi": "f. 63"
    },
    "PDK": null,
-   "VV": null
+   "VV": null,
+   "LDK": {
+    "vlera": "1 mld € në katër vjet për mësimin tërëditor",
+    "vendi": "zotimi 21, f. 19",
+    "viti": "2026"
+   }
   },
   {
    "sektori": "Arsimi",
@@ -278,6 +345,11 @@
    "VV": {
     "vlera": "dyfishim i buxhetit për bursa; edhe për kolegjet private",
     "vendi": "Studentët"
+   },
+   "LDK": {
+    "vlera": "bursa për studentët e mjekësisë (pa shumë)",
+    "vendi": "f. 95",
+    "viti": "2024"
    }
   },
   {
@@ -292,8 +364,13 @@
     "vendi": "§7.1"
    },
    "LDK": {
-    "vlera": "80 çerdhe të reja në 4 vjet (~60 mln €); synim 95% përfshirje 3–6 vjeç",
-    "vendi": "~f. 107"
+    "vlera": "80 çerdhe publike në katër vjet, 160 mln €",
+    "vendi": "zotimi 22, f. 19",
+    "viti": "2026",
+    "para": {
+     "vlera": "80 çerdhe të reja në 4 vjet (~60 mln €); synim 95% përfshirje 3–6 vjeç",
+     "vendi": "~f. 107"
+    }
    },
    "VV": {
     "vlera": "më shumë fëmijë në çerdhe publike, bono për çerdhet jopublike; parafillori për të gjithë fëmijët 5–6 vjeç",
@@ -307,7 +384,8 @@
    "PDK": null,
    "LDK": {
     "vlera": "maksimumi 20 nxënës (~30 mln € për hapësira)",
-    "vendi": "~f. 107"
+    "vendi": "~f. 107",
+    "viti": "2024"
    },
    "VV": null
   },
@@ -323,8 +401,13 @@
     "vendi": "§3.3"
    },
    "LDK": {
-    "vlera": "central me gaz 500 MW (~500 mln €), ndërtim 4–5 vjet",
-    "vendi": "f. 53, ~54"
+    "vlera": "central me gaz amerikan 500 MW, rreth 500 mln €",
+    "vendi": "zotimi 26, f. 24",
+    "viti": "2026",
+    "para": {
+     "vlera": "central me gaz 500 MW (~500 mln €), ndërtim 4–5 vjet",
+     "vendi": "f. 53, ~54"
+    }
    },
    "VV": {
     "vlera": "kapacitete të reja nga linjiti me gazifikim (pa MW)",
@@ -344,7 +427,8 @@
    },
    "LDK": {
     "vlera": "mbyllje e Kosovës A; Kosova B rehabilitohet nga 520 në 560 MW (~50 mln €)",
-    "vendi": "f. 55, ~54"
+    "vendi": "f. 55, ~54",
+    "viti": "2024"
    },
    "VV": {
     "vlera": "Kosova B modernizohet, Kosova A rehabilitohet; kapaciteti neto nga 610 në 855 MW",
@@ -363,8 +447,13 @@
     "vendi": "pas §3.8"
    },
    "LDK": {
-    "vlera": "parqe solare 500 MW + erë 500 MW; 32% e konsumit final nga burime të ripërtëritshme",
-    "vendi": "~f. 54, 55"
+    "vlera": "500 MW diell + 500 MW erë, me partneritet publiko-privat",
+    "vendi": "zotimi 28, f. 25",
+    "viti": "2026",
+    "para": {
+     "vlera": "parqe solare 500 MW + erë 500 MW; 32% e konsumit final nga burime të ripërtëritshme",
+     "vendi": "~f. 54, 55"
+    }
    },
    "VV": {
     "vlera": "erë 135 → 305 MW; diell 30 → 250 MW; bateri 170 MW / 340 MWh; 20% e konsumit nga burime të pastra",
@@ -383,8 +472,13 @@
     "vendi": "§10.3"
    },
    "LDK": {
-    "vlera": "anëtarësim sa më i shpejtë (pa afat)",
-    "vendi": "f. 15, 25"
+    "vlera": "brenda mandatit",
+    "vendi": "zotimi 34, f. 31",
+    "viti": "2026",
+    "para": {
+     "vlera": "anëtarësim sa më i shpejtë (pa afat)",
+     "vendi": "f. 15, 25"
+    }
    },
    "VV": {
     "vlera": "përshpejtim i përgatitjeve për anëtarësim (pa afat)",
@@ -403,8 +497,13 @@
     "vendi": "§10.7"
    },
    "LDK": {
-    "vlera": "marrja e statusit të vendit kandidat (pa afat)",
-    "vendi": "f. 15, 25"
+    "vlera": "statusi i vendit kandidat, me avancim të menjëhershëm",
+    "vendi": "zotimi 36, f. 32",
+    "viti": "2026",
+    "para": {
+     "vlera": "marrja e statusit të vendit kandidat (pa afat)",
+     "vendi": "f. 15, 25"
+    }
    },
    "VV": {
     "vlera": "statusi i vendit kandidat; të gjithë kapitujt e mbyllur deri në 2030",
@@ -423,8 +522,13 @@
     "vendi": "§10.5"
    },
    "LDK": {
-    "vlera": "njohje reciproke; pa pretendime territoriale",
-    "vendi": "f. 16"
+    "vlera": "njohje reciproke brenda kufijve ekzistues; nuk pranon draft-statutin aktual të Asociacionit",
+    "vendi": "zotimi 38, f. 33",
+    "viti": "2026",
+    "para": {
+     "vlera": "njohje reciproke; pa pretendime territoriale",
+     "vendi": "f. 16"
+    }
    },
    "VV": null
   },
@@ -437,8 +541,13 @@
    },
    "PDK": null,
    "LDK": {
-    "vlera": "2% e PBB-së",
-    "vendi": "f. 117"
+    "vlera": "rritje graduale mbi 3% të PBB-së",
+    "vendi": "zotimi 41, f. 36",
+    "viti": "2026",
+    "para": {
+     "vlera": "2% e PBB-së",
+     "vendi": "f. 119"
+    }
    },
    "VV": {
     "vlera": "mbi 1 miliard € për ushtrinë në 4 vjet (pa % të PBB-së)",
@@ -456,6 +565,11 @@
    "VV": {
     "vlera": "garanci shtetërore për kredi, deri 100 mln € investime",
     "vendi": "Mërgata"
+   },
+   "LDK": {
+    "vlera": "platformë kombëtare: mërgata si mentorë, investitorë dhe partnerë të bizneseve fillestare",
+    "vendi": "zotimi 77, f. 65",
+    "viti": "2026"
    }
   },
   {
@@ -464,8 +578,13 @@
    "AAK": null,
    "PDK": null,
    "LDK": {
-    "vlera": "njohje nga 5 shtetet e BE-së që ende nuk e njohin Kosovën",
-    "vendi": "f. 17, 25"
+    "vlera": "njohje nga shumica dërrmuese e anëtarëve të OKB-së gjatë mandatit; pesë shtetet e BE-së nuk i përmend veçmas",
+    "vendi": "zotimi 35, f. 31",
+    "viti": "2026",
+    "para": {
+     "vlera": "njohje nga 5 shtetet e BE-së që ende nuk e njohin Kosovën",
+     "vendi": "f. 17, 25"
+    }
    },
    "VV": {
     "vlera": "thellim i marrëdhënieve me shtetet mosnjohëse (pa numër)",
