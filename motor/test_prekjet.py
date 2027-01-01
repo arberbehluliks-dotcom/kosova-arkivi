@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 R = pathlib.Path(__file__).resolve().parent.parent
 SHIH = """() => { const p = document.querySelector('#mpanel'), h = p && p.querySelector('h3'); if (!h || !h.offsetParent) return null;
   const r = h.getBoundingClientRect(); return [h.innerText.trim(), Math.round(r.top), innerHeight, p.innerText.includes('Sa para ka komuna')]; }"""
-RASTET = [("lista e hartës", "map", '#mlist button[data-k="{}"]'), ("pika në hartë", "map", '#mapsvg g[data-k="{}"]'), ("lista e buxhetit", "bux", '#kbxbox [data-kgo="{}"]'), ("kartat e komunave", "kom", '#komcards [data-kgo="{}"]')]
+RASTET = [("lista e hartës", "map", '#mlist button[data-k="{}"]'), ("pika në hartë", "map", '#mapsvg g[data-k="{}"]'), ("lista e buxhetit", "bux", '#kbxbox [data-kgo="{}"]'), ("kartat e komunave", "kom", '#komcards [data-kgo="{}"]'), ("gjej komunën tënde", "kom", '#kmpick [data-kgo="{}"]')]
 
 KONTRAST = """s => { const c = x => { let m = x.match(/[\\d.]+/g).map(Number); if (/^color\\(srgb/.test(x)) m = m.map((v, i) => i < 3 ? v * 255 : v); return m.length < 4 ? [...m, 1] : m; }, L = m => { const f = m.slice(0, 3).map(v => (v /= 255) <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4)); return .2126 * f[0] + .7152 * f[1] + .0722 * f[2]; };
   const out = []; document.querySelectorAll(s + ' *').forEach(e => { if (!e.offsetParent || ![...e.childNodes].some(n => n.nodeType === 3 && /[a-z0-9]/i.test(n.textContent))) return;
@@ -33,6 +33,17 @@ def main():
                 if not r or r[0] != k or not (0 <= r[1] < r[2] * .5) or not r[3]: gab.append(f"{emri}, {k}: {r}")
         n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); return !document.querySelector('#mpanel').innerText.includes('Sa para ka komuna'); })")
         if n: gab.append("pa të dhëna në panel: " + ", ".join(n))
+        # v276: «Komunat» nis me emrat e 38 komunave; krahasimet hapen me prekje; çdo emër në tabelat e faqes është komunë e njohur («Parteš», «Skenderaj» nuk hapnin asgjë)
+        pg.evaluate("goMode('kom')"); pg.wait_for_timeout(400)
+        if pg.evaluate("document.querySelectorAll('#kmpick [data-kgo]').length") != 38: gab.append("«Gjej komunën tënde» nuk i ka 38 komunat")
+        if pg.evaluate("document.querySelectorAll('.km-a[open]').length"): gab.append("krahasimet e komunave janë të hapura që në fillim")
+        if pg.evaluate("document.documentElement.scrollHeight") > 800 * 7: gab.append("faqja «Komunat» është më e gjatë se 7 ekrane")
+        n = pg.evaluate("[...document.querySelectorAll('.km-a > summary .cnt')].filter(x => !x.textContent.trim()).length")
+        if n: gab.append(f"{n} krahasime pa përgjigje të shkurtër")
+        n = pg.evaluate("[...document.querySelectorAll('#komwrap .kdr > b, #komwrap [data-kgo]')].map(x => (x.getAttribute('data-kgo') || x.textContent).trim()).filter(x => !MAPLL[x])")
+        if n: gab.append("emra komunash që nuk hapin asgjë: " + ", ".join(sorted(set(n))))
+        pg.fill("#kmq", "peje"); n = pg.evaluate("[...document.querySelectorAll('#kmpick button')].filter(x => !x.hidden).map(x => x.dataset.kgo)"); pg.fill("#kmq", "")
+        if n != ["Pejë"]: gab.append(f"kërkimi «peje» jep {n}")
         # Kërkuar 25.12.2026: numri i dëgjimeve publike del te profili i çdo komune; mungesa e dëshmisë nuk shkruhet si «0»
         n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); const c = document.querySelector('#mpanel .dgj'); return !c || !/^(–|[1-9]\\d*\\+?)$/.test(c.querySelector('.kbu-t > b').textContent); })")
         if n: gab.append("pa dëgjimet publike në profil: " + ", ".join(n))

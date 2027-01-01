@@ -872,3 +872,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Rishikimi i pavarur i 35 shifrave para publikimit ndreqi: eksportin (€7,5 për €1, jo 7,4; nga 2021 u përkeqësua), hektarët (baza 2020, +34% e jo +97%), grantin e komunave dhe buxhetin e Policisë (nga ligjet e buxhetit), burimet për borxhin, IHD-në, e-Kosovën, lehonat. «1 me 7,4» u ndreq në «1 me 7,5» edhe te pohimet e Qeverisë.
 - Liria e mediave: RSF 78 (2021), 61 (2022, metodë e re), 99 (2025), 84 (2026). Transparency: 104 (2020), 76 nga 182 (2025).
 - E pazgjidhur: pensioni bazë €150 sipas Qeverisë, kurse te ASK (tetor 2026) mesatarja del €159; Zatriqi 70 MW pa burim të pavarur; PDF-ja e Anketës së Fuqisë Punëtore 2025 mungon në arkiv. «7 + 2 + 16 = 25» përballë «7 nga 26» (një objektiv pa emër) pret vendimin e pronarit, sepse prek numërimin.
+
+## 1.1.2027 (108) — Faqja «Komunat» e thjeshtuar (v276)
+- Propozimi iu tregua pronarit me foto; ai shkroi «Vazhdo». Nga rreth 23 ekrane në 5: «Gjej komunën tënde» (kërkim + 38 emra), «Krahaso komunat» (nëntë pyetje që hapen me prekje). Asnjë e dhënë nuk u hoq dhe asnjë shifër nuk ndryshoi.
+- U ndreq: «Parteš» dhe «Skenderaj» te `data/komunat-dokumentet.json` nuk hapnin komunën (tani «Partesh», «Skënderaj»); «Shtërpca» → «Shtërpcë» te transparenca. Rastet janë te `motor/test_prekjet.py`.
+- Hapi tjetër i propozuar: «Ndër vite» (rreth 23 ekrane), me foto para publikimit.
