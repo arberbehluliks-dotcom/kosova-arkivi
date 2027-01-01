@@ -22,7 +22,7 @@
   "pret_hapesire": "2027-01-01",
   "sha256": "18a7689fa33d47996d9d4a8b910b7410e0430a6a53765de62b497eed95708ff2",
   "wayback": "",
-  "wayback_gabim": 520
+  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
  },
  "akreditimi.rks-gov.net/Annual_Work_Report_-of_-KSHC_AKA-2025-c53c4979.pdf": {
   "burimi": "https://akreditimi.rks-gov.net/wp-content/uploads/Annual_Work_Report_-of_-KSHC_AKA-2025.pdf",
@@ -36,7 +36,7 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/amkmk.rks-gov.net/Raporti-i-Zyres-Kombetare-te-Auditmit-2023-MKRS-AMMKM-f18707c6.pdf",
   "verifikuar": "2026-12-17",
   "wayback": "",
-  "wayback_gabim": 520
+  "wayback_gabim": "HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with"
  },
  "ammk-rks.net/Raport-per-gjendjen-e-ajrit-2025-45c11603.pdf": {
   "burimi": "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf",
@@ -58,6 +58,12 @@
   "sha256": "1c3652cf28ea775d64cafb795c23ee7ae01c24abb7b28b70de198a3a817be362",
   "wayback": "https://web.archive.org/web/20261225142801/https://arkep-rks.org/desk/inc/media/EAD6199B-B09E-4D0F-AD1C-BEA216394D3C.pdf"
  },
+ "arru-rks.org/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1-fd0c4846.pdf": {
+  "burimi": "https://arru-rks.org/wp-content/uploads/2026/01/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1.pdf",
+  "pret_hapesire": "2027-01-01",
+  "sha256": "8e2f5f6767f6ff399cc74c8d9148cc8d31d7ba8caa2c8088628c4c77d755def3",
+  "wayback": ""
+ },
  "arsimi.gov.al/Materialet-e-Seminarit-XVII-mbarekombetar-me-mesuesit-e-gjuhes-shqipe--1f0c51dc.pdf": {
   "burimi": "https://arsimi.gov.al/wp-content/uploads/2025/06/Materialet-e-Seminarit-XVII-mbarekombetar-me-mesuesit-e-gjuhes-shqipe-dhe-te-kultures-shqiptare-ne-diaspore-e-ne-mergate-Prishtine-2024.pdf",
   "pret_hapesire": "2027-01-01",
@@ -77,6 +83,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/askapi.rks-gov.net/0e21347f-019f-49fb-af12-e7856c6741c8-8505dc97.pdf",
   "verifikuar": "2026-12-09",
   "wayback": "https://web.archive.org/web/20261213053214/https://askapi.rks-gov.net/Custom/0e21347f-019f-49fb-af12-e7856c6741c8.pdf"
+ },
+ "askapi.rks-gov.net/17b7960b-560f-4f8d-b5e1-ae287843a917-9f9df54a.pdf": {
+  "burimi": "https://askapi.rks-gov.net/Custom/17b7960b-560f-4f8d-b5e1-ae287843a917.pdf",
+  "pret_hapesire": "2027-01-01",
+  "sha256": "31d05ceaa678c9ddfe27207f0fed71067d4044268b6e699d78a3c620ad8541aa",
+  "wayback": ""
  },
  "askapi.rks-gov.net/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39-60835eeb.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf",
@@ -132,7 +144,7 @@
   "pret_hapesire": "2027-01-01",
   "sha256": "5a804c6559b07fbe2e6e50dd6abf63e0078a315dfde4a2d989c28d218376b9d1",
   "wayback": "",
-  "wayback_gabim": 520
+  "wayback_gabim": 523
  },
  "askapi.rks-gov.net/989a1c6d-b8b8-4136-b864-68afda22d817-1d0bc1b9.pdf": {
   "burimi": "https://askapi.rks-gov.net/Custom/989a1c6d-b8b8-4136-b864-68afda22d817.pdf",
@@ -2619,6 +2631,12 @@
   "sha256": "0dd824cb9180ad8fade0bf02b5b7697824c9de3af3979c4aff94bd0dff5c1bf0",
   "wayback": "https://web.archive.org/web/20261225153302/https://kryeministri.rks-gov.net/wp-content/uploads/2025/01/Plani-i-Veprimit-2025-2026-ALB.docx"
  },
+ "kryeministri.rks-gov.net/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029-5bdc04f7.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029.pdf",
+  "pret_hapesire": "2027-01-01",
+  "sha256": "106e4eb68e7227484b057280365e4be88636e174d3fb879e9842eed720ff6c49",
+  "wayback": ""
+ },
  "kryeministri.rks-gov.net/Plani-i-Veprimit-anglisht-6a1e2c8a.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/03/Plani-i-Veprimit-anglisht.pdf",
   "pret_hapesire": "2027-01-01",
@@ -2983,6 +3001,12 @@
   "pret_hapesire": "2027-01-01",
   "sha256": "b81cea0d447bd372ce5b02aff2c8cca5de343bfd2854645e0fc600b277d3c795",
   "wayback": "https://web.archive.org/web/20260608025536/https://kryeministri.rks-gov.net/wp-content/uploads/2024/07/Strategjia-e-Turizmit-2024-2030-1.pdf"
+ },
+ "kryeministri.rks-gov.net/Strategjia-kunder-Korrupsionit-2027-2031-bda9bb29.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf",
+  "pret_hapesire": "2027-01-01",
+  "sha256": "b685edbc6a321726a23645fd7f80027afbd4a7e958b44c6799c6f3b3c9cfe5b2",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Strategjia-per-avansimin-e-te-drejtave-te-komuniteteve-rom-dhe-ashkali-ab42c6f1.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2023/05/Strategjia-per-avansimin-e-te-drejtave-te-komuniteteve-rom-dhe-ashkali-ne-Republiken-e-Kosoves-2022-2026-dhe-Plani-i-veprimit-2022-2024.pdf",
@@ -3454,6 +3478,12 @@
   "url": "https://chhmoyqhhcvqudaewnjw.supabase.co/storage/v1/object/public/arkivi/kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-942d4c85.pdf",
   "verifikuar": "2026-12-17",
   "wayback": "https://web.archive.org/web/20260819204727/https://kryeministri.rks-gov.net/wp-content/uploads/2026/07/Vendimet-e-mbledhjes-se-27-te-te-Qeverise.pdf"
+ },
+ "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves-78308eff.pdf": {
+  "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+  "pret_hapesire": "2027-01-01",
+  "sha256": "0cb1d37fdb4e1e324ef4d0a910bc9c3f38f0bcf0887be5e2ee854c798ad4438c",
+  "wayback": ""
  },
  "kryeministri.rks-gov.net/Vendimet-e-mbledhjes-se-270-te-te-Qeverise-3eb8ea4e.pdf": {
   "burimi": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/10/Vendimet-e-mbledhjes-se-270-te-te-Qeverise.pdf",
@@ -4112,7 +4142,7 @@
   "pret_hapesire": "2027-01-01",
   "sha256": "2fac0223a92586037c237bf300f38154c5088294a6fce3007861fd67b9e8e950",
   "wayback": "",
-  "wayback_gabim": 523
+  "wayback_gabim": 520
  },
  "mapl.rks-gov.net/Raporti-permbledhes-2024_Shqip-3c79de8f.pdf": {
   "burimi": "https://mapl.rks-gov.net/wp-content/uploads/2025/12/Raporti-permbledhes-2024_Shqip.pdf",
@@ -4400,7 +4430,7 @@
   "pret_hapesire": "2027-01-01",
   "sha256": "5f0c62137693334319a66b5b659d275d2d38a6067587d237fcbb870432ba8cb9",
   "wayback": "",
-  "wayback_gabim": 520
+  "wayback_gabim": 523
  },
  "me.rks-gov.net/Plani-Institucional-2026-2028-i-Ministrise-se-Ekonomise-7e403e3f.pdf": {
   "burimi": "https://me.rks-gov.net/wp-content/uploads/2026/04/Plani-Institucional-2026-2028-i-Ministrise-se-Ekonomise.pdf",
@@ -4876,6 +4906,12 @@
   "sha256": "783694d76008722f18fcbe86ba48c66f549056a0596bc7343c9f11997364259b",
   "wayback": "https://web.archive.org/web/20260713150627/https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2658/Alb_Pjesa%20narrative_Strategjia%20Shtet%C3%ABrore%20p%C3%ABr%20Parandalimin%20dhe%20Luftimin%20e%20Terrorizmit%202023%20-%202028.pdf"
  },
+ "mpb.rks-gov.net/LIGJI-NR-0-L-196-P-R-PAGAT-N-SEKTORIN-PUBLIK-9461acfe.pdf": {
+  "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf",
+  "pret_hapesire": "2027-01-01",
+  "sha256": "89f162134d89750faa9919312f63756b11d615936585758c60c759fc456af145",
+  "wayback": ""
+ },
  "mpb.rks-gov.net/PROFILI-I-ZGJERUAR-I-MIGRIMIT-2018---2022-SHQ-006584c9.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/2711/PROFILI%20I%20ZGJERUAR%20I%20MIGRIMIT%202018%20-%202022%20SHQ.pdf",
   "pret_hapesire": "2027-01-01",
@@ -4887,7 +4923,7 @@
   "pret_hapesire": "2027-01-01",
   "sha256": "0bef47564a48abcf972ea8fa39c0d4c5d92014edde8d53d922f984ee6fa04611",
   "wayback": "",
-  "wayback_gabim": 404
+  "wayback_gabim": 429
  },
  "mpb.rks-gov.net/Plani-i-Performances-2026-e744e76b.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12474/Plani%20i%20Performances%202026.pdf",
@@ -4929,8 +4965,7 @@
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12475/Raporti%20i%20Performanc%C3%ABs.pdf",
   "pret_hapesire": "2027-01-01",
   "sha256": "d4bee19b76f766e8a79ce6da07165c8957a3fea698531f142e6b50305570bd71",
-  "wayback": "",
-  "wayback_gabim": 404
+  "wayback": ""
  },
  "mpb.rks-gov.net/Raporti-i-Performanc-s-p-r-vitin-2025-IPK-db0d2d2b.pdf": {
   "burimi": "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/12477/Raporti%20i%20Performanc%C3%ABs%20p%C3%ABr%20vitin%202025%2C%20%20IPK.pdf",
@@ -5020,8 +5055,7 @@
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/03/DownloadDocument-55.pdf",
   "pret_hapesire": "2027-01-01",
   "sha256": "56de0823438d174b493ebf9f71f3d0af8cc6918319f4c2ad6dae5fb849c892d6",
-  "wayback": "",
-  "wayback_gabim": 520
+  "wayback": ""
  },
  "msh.rks-gov.net/DownloadDocument-8-d3d84a63.xlsx": {
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/04/DownloadDocument-8.xlsx",
@@ -5045,8 +5079,7 @@
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2024/03/Plani48340205.7347.pdf",
   "pret_hapesire": "2027-01-01",
   "sha256": "7a3a3e11c94fc7099778a269f1c3ed62de9832fb1771c99a7c66b977e45cbc0f",
-  "wayback": "",
-  "wayback_gabim": 523
+  "wayback": ""
  },
  "msh.rks-gov.net/Protokolli-Klinik-Trajtimi-i-semundjes-se-sheqerit-tip-2-me-antidiabet-d18c54c6.pdf": {
   "burimi": "https://msh.rks-gov.net/wp-content/uploads/2026/10/Protokolli-Klinik-Trajtimi-i-semundjes-se-sheqerit-tip-2-me-antidiabetike-oral-te-te-rriturit.pdf",
