@@ -894,3 +894,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Kufizim i njohur: depoja në GitHub është publike, prandaj kush di programim i merr `data/*.json` prej andej. Mbyllja kërkon depo private dhe strehim tjetër (vendim i pronarit).
 - Ende pa provuar: shkarkimi i vërtetë nga një abonent (duhet hyrja me email; pronari provon pas «Emaili gati»).
 - Propozimi i çmimeve iu dërgua pronarit; asnjë çmim nuk u vendos në platformë. Kontrollo te burimi: 17 projekte komunale ku shpenzimi del mbi dyfishin e planit (p.sh. Vushtrri).
+
+## 1.1.2027 (111) — Faqja e partive nis me pyetjet, pastaj tabela me ✅ (v279)
+
+- **Gabim imi, i rregulluar:** kutia e pyetjeve te partitë ishte bosh që nga v276, sepse kërkimi i komunave mori të njëjtin id («kmq»). Kontrolli live nuk e kapi. Tani `motor/test_partite.py` është pjesë e portës: asnjë id i përsëritur, pyetja me butona, 12 rreshta në tabelë, shenjat sipas `data/pohimet-partive.json`, partitë sipas alfabetit.
+- **Sipas kërkesës së pronarit:** faqja hapet direkt me pyetjen; pas përgjigjeve del «Kush e ka në program?» (✅ e ka, 🔄 ofron diçka tjetër, ➖ nuk e përmend). Prekja e rreshtit hap tekstin, faqen dhe burimin.
+- Asgjë nuk u hoq: kërkimi sipas çështjes, propozimet krah për krah, shpjegimi, orientimi dhe përputhja janë në pjesë që hapen me prekje.
+- U ndreq shënimi i vjetruar se programi i VV-së mungon; ai është përfshirë («Zotimet», 28.12.2025).
+- **Kufizim:** LDK është programi i dhjetorit 2024, jo 113 zotimet e 2026-s (PDF me imazh, ende pa u lexuar).
+

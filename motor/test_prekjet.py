@@ -42,7 +42,7 @@ def main():
         if n: gab.append(f"{n} krahasime pa përgjigje të shkurtër")
         n = pg.evaluate("[...document.querySelectorAll('#komwrap .kdr > b, #komwrap [data-kgo]')].map(x => (x.getAttribute('data-kgo') || x.textContent).trim()).filter(x => !MAPLL[x])")
         if n: gab.append("emra komunash që nuk hapin asgjë: " + ", ".join(sorted(set(n))))
-        pg.fill("#kmq", "peje"); n = pg.evaluate("[...document.querySelectorAll('#kmpick button')].filter(x => !x.hidden).map(x => x.dataset.kgo)"); pg.fill("#kmq", "")
+        pg.fill("#kmfind", "peje"); n = pg.evaluate("[...document.querySelectorAll('#kmpick button')].filter(x => !x.hidden).map(x => x.dataset.kgo)"); pg.fill("#kmfind", "")
         if n != ["Pejë"]: gab.append(f"kërkimi «peje» jep {n}")
         # Kërkuar 25.12.2026: numri i dëgjimeve publike del te profili i çdo komune; mungesa e dëshmisë nuk shkruhet si «0»
         n = pg.evaluate("Object.keys(MAPLL).filter(n => { MAPSEL = n; drawMap(); const c = document.querySelector('#mpanel .dgj'); return !c || !/^(–|[1-9]\\d*\\+?)$/.test(c.querySelector('.kbu-t > b').textContent); })")
