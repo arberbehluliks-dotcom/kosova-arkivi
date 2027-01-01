@@ -1,6 +1,6 @@
 {
  "shenim": "Njoftime zyrtare të lidhura me një premtim, aktivitet, projektligj ose projekt konkret. Nuk e ndryshojnë statusin; propozimet presin miratimin.",
- "kontrolluar": "2026-12-31",
+ "kontrolluar": "2027-01-01",
  "njoftime_te_pare": [
   "https://minti.rks-gov.net/en/news/prices-of-petroleum-products-for-the-date-30-12-2026/",
   "https://decan.rks-gov.net/news/ne-ambientet-e-bibliotekes-se-qytetit-zhvilluam-nje-aktivitet-te-vecante-me-lexuesit-me-aktive-gjate-ketij-viti-te-cileve-me-kete-rast-ua-ndame-edhe-dhuratat-simbolike-per-fundvit/",
@@ -848,7 +848,11 @@
   "https://kamenice.rks-gov.net/news/diskutohet-per-ecurine-e-projektit-per-ndertimin-e-diges-ne-desivojce/",
   "https://dragash.rks-gov.net/news/perfundon-projekti-i-ndricimit-publik-ne-fshatrat-pllajnik-xerxe-buqe-zym-qollopek-dhe-zaplluxherrenak/",
   "https://fushekosove.rks-gov.net/news/njoftim-per-qytetaret-14/",
-  "https://fushekosove.rks-gov.net/news/investime-te-reja-ne-sportin-shkollor-ne-fushe-kosove/"
+  "https://fushekosove.rks-gov.net/news/investime-te-reja-ne-sportin-shkollor-ne-fushe-kosove/",
+  "https://kryeministri.rks-gov.net/en/news/mbledhja-e-27-te-e-qeverise-se-republikes-se-kosoves/",
+  "https://kryeministri.rks-gov.net/en/news/vihet-gurthemeli-i-stacionit-policor-ne-lagjen-kodra-e-trimave-ne-prishtine/",
+  "https://kryeministri.rks-gov.net/en/news/perurohen-stacionet-e-reja-policore-ne-zubin-potok/",
+  "https://kryeministri.rks-gov.net/en/news/kryeministri-kurti-priti-ne-takim-aktoren-melihate-qena/"
  ],
  "levizjet": [
   {
@@ -1759,6 +1763,84 @@
    "url": "https://fushekosove.rks-gov.net/news/njoftim-per-qytetaret-14/",
    "siguria": "e mundshme",
    "propozim_statusi": null,
+   "miratuar": false
+  },
+  {
+   "data": "2026-12-30",
+   "institucioni": "Qeveria / Kryeministria",
+   "lloji": "projektligj",
+   "kodi": "77",
+   "titulli_objektivit": "Projektligji për ndryshimin dhe plotësimin e Ligjit Nr.08/L - 036 për dërgimin e Forcës së Sigurisë së Kosovës Jashtë Vendit",
+   "cka_ndodhi": "Qeveria e miratoi projektligjin për dërgimin e Forcës së Sigurisë së Kosovës jashtë vendit dhe ia dërgoi Kuvendit, që ende duhet ta votojë.",
+   "citimi": "Ligjit Nr. 08/L-036 për Dërgimin e Forcës së Sigurisë së Kosovës Jashtë Vendit",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+   "siguria": "e qartë",
+   "propozim_statusi": "Miratuar nga Qeveria më 30.12.2026 (vendimi 03/27)",
+   "miratuar": false
+  },
+  {
+   "data": "2026-12-31",
+   "institucioni": "Qeveria / Kryeministria",
+   "lloji": "projektligj",
+   "kodi": "56",
+   "titulli_objektivit": "Projektligji për Rekrutimin, Vlerësimin e Performancës, Kontrollin e Integritetit dhe Statusin e Gjyqtarëve dhe Prokurorëve",
+   "cka_ndodhi": "Ligji për rekrutimin, vlerësimin dhe kontrollin e integritetit të gjyqtarëve dhe prokurorëve u botua në Gazetën Zyrtare më 28 dhjetor 2026, sipas Strategjisë kundër Korrupsionit.",
+   "citimi": "28 dhjetor 2026 u publikuan në Gazetën Zyrtare Ligji nr. 11/L-007",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf",
+   "siguria": "e qartë",
+   "propozim_statusi": "Miratuar në Kuvend më 3.12.2026 dhe botuar si Ligji 11/L-007 më 28.12.2026; të konfirmohet në Gazetën Zyrtare (strategjia, f. 19)",
+   "miratuar": false
+  },
+  {
+   "data": "2026-12-31",
+   "institucioni": "Qeveria / Kryeministria",
+   "lloji": "projektligj",
+   "kodi": "57",
+   "titulli_objektivit": "Projektligji për ndryshimin dhe plotësimin e Ligjit Nr.06/L-056 për Këshillin Prokurorial",
+   "cka_ndodhi": "Ligji që ndryshon rregullat e Këshillit Prokurorial u botua në Gazetën Zyrtare më 28 dhjetor 2026, sipas Strategjisë kundër Korrupsionit.",
+   "citimi": "Ligji nr. 11/L-008 për Ndryshimin dhe Plotësimin e Ligjit për Këshillin Prokurorial",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf",
+   "siguria": "e qartë",
+   "propozim_statusi": "Miratuar në Kuvend më 3.12.2026 dhe botuar si Ligji 11/L-008 më 28.12.2026; të konfirmohet në Gazetën Zyrtare (strategjia, f. 19)",
+   "miratuar": false
+  },
+  {
+   "data": "2026-12-31",
+   "institucioni": "Qeveria / Kryeministria",
+   "lloji": "projektligj",
+   "kodi": "49",
+   "titulli_objektivit": "Projektligji për ndryshimin dhe plotësimin e Ligjit Nr.06/L-057 për Përgjegjësitë Disiplinore të Gjyqtarëve dhe Prokurorëve, i ndryshuar dhe plotësuar me Ligjin Nr.08/L-003",
+   "cka_ndodhi": "Strategjia kundër Korrupsionit thotë se ligji për përgjegjësinë disiplinore të gjyqtarëve dhe prokurorëve u botua më 28 dhjetor 2026.",
+   "citimi": "për Përgjegjësinë Disiplinore të Gjyqtarëve dhe Prokurorëve",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf",
+   "siguria": "e mundshme",
+   "propozim_statusi": "Për verifikim: titulli i Ligjit 11/L-010 dallon nga ai i projektligjit (ligj i ri apo ndryshim?); strategjia, f. 19",
+   "miratuar": false
+  },
+  {
+   "data": "2026-12-31",
+   "institucioni": "Qeveria / Kryeministria",
+   "lloji": "projektligj",
+   "kodi": "67",
+   "titulli_objektivit": "Projektligji për Byronë Shtetërore për Verifikimin dhe Konfiskimin e Pasurisë së Pajustifikueshme",
+   "cka_ndodhi": "Ligji për Byronë që verifikon dhe konfiskon pasurinë e pajustifikueshme është miratuar, por Byroja ende duhet të bëhet plotësisht funksionale.",
+   "citimi": "miratimi i Ligjit Nr. 11/L-006 për Byronë Shtetërore",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf",
+   "siguria": "e qartë",
+   "propozim_statusi": "Statusi «Miratuar nga Qeveria» është i vjetruar: Ligji 11/L-006 u botua më 16.11.2026 (data/ligjet-2026.json; strategjia, f. 15 dhe 26)",
+   "miratuar": false
+  },
+  {
+   "data": "2026-12-31",
+   "institucioni": "Qeveria / Kryeministria",
+   "lloji": "projektligj",
+   "kodi": "165",
+   "titulli_objektivit": "Projektligji për plotësimin dhe ndryshimin e Ligjit për Ndërmarrjet Publike",
+   "cka_ndodhi": "Plani i ri kundër korrupsionit parasheh që Qeveria ta miratojë projektligjin për ndërmarrjet publike deri në fund të vitit 2027.",
+   "citimi": "Projektligji për Ndërmarrjet Publike i miratuar nga Qeveria (TM4 2027)",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029.pdf",
+   "siguria": "e mundshme",
+   "propozim_statusi": "Për verifikim: programi i projektligjeve ka afatin 31.03.2027, plani i veprimit TM4 2027 (veprimi II.2.3, f. 6)",
    "miratuar": false
   }
  ]

@@ -187,8 +187,8 @@
    "faqja": "https://istog.rks-gov.net/plani-i-veprimit-per-energji-te-qendrueshme-dhe-klime/",
    "data": "2026-12-18",
    "gjetur": "2026-12-21",
-   "lexuar": false,
-   "shenim": "Ka tekst (rreth 48 mijë fjalë); pret lexim të plotë."
+   "lexuar": true,
+   "shenim": "Lexuar i plotë më 1.1.2027. Draft final (maj 2024) i planit për energji dhe klimë të Istogut; në tekst nuk ka vendim miratimi. Për t'u kontrolluar: kostoja €68.525.000 (kap. 6, tab. 22), por seksioni 3.8 shkruan €66.325.000; ulja e CO2 41,27% deri në 2030 (seksioni 2.4). E përmend rregullimin e shtratit të lumit të Istogut si projekt të planifikuar 2024–2026; nuk është lëvizje e re, prandaj nuk u lidh."
   },
   {
    "id": "k-mitroviceejugut",
@@ -1654,7 +1654,8 @@
    "data": "2026-12-30",
    "mbledhja": 27,
    "gjetur": "2027-01-01",
-   "lexuar": false
+   "lexuar": false,
+   "shenim": "I skanuar, 56 faqe, pa tekst në arkiv. Më 1.1.2027 u lexuan me OCR vetëm vendimet 01–16/27; anekset buxhetore (vendimet 06 dhe 07) presin lexim. Programi i Qeverisë 2026–2030 (02/27), FSK jashtë vendit (03/27), marrëveshja me Kroacinë për sigurime sociale (04/27), Strategjia kundër Korrupsionit (05/27). Për t'u kontrolluar: €35.408.113 për furnizimin me rrymë (09/27, f. 48)."
   },
   {
    "id": "qeveria",
@@ -1664,7 +1665,8 @@
    "faqja": "https://kryeministri.rks-gov.net/dokumente/",
    "data": "2026-12-31",
    "gjetur": "2027-01-01",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar i plotë më 1.1.2027 (14 faqe). Miratuar nga Qeveria me vendimin 05/27, 30.12.2026. Për t'u kontrolluar: kostoja €3.090.028, pa financim €518.450 (f. 14); rekomandimet e auditimit të zbatuara 46% (f. 12). Afati për projektligjin e ndërmarrjeve publike (TM4 2027, f. 6) dallon nga programi i projektligjeve (31.03.2027)."
   },
   {
    "id": "qeveria",
@@ -1674,7 +1676,8 @@
    "faqja": "https://kryeministri.rks-gov.net/dokumente/",
    "data": "2026-12-31",
    "gjetur": "2027-01-01",
-   "lexuar": false
+   "lexuar": true,
+   "shenim": "Lexuar i plotë më 1.1.2027 (62 faqe). Miratuar nga Qeveria me vendimin 05/27, 30.12.2026. Lidhur me projektligjet 49, 56, 57 dhe 67. Për t'u kontrolluar: 9 nga 44 tregues pa vlerë bazë (f. 52); 103 veprime, 15 pa kosto (f. 60); të akuzuarit në rastet e nivelit të lartë 91 → 34 (f. 39)."
   },
   {
    "id": "qeveria",
