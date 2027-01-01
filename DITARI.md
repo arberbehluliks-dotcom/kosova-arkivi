@@ -885,3 +885,12 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Madhësia dhe rritja e ekonomisë marrin serinë e rishikuar të ASK-së (2025: €13,64 mld; +4,3%); seritë e Bankës Botërore ruhen si `gdp-usd` dhe `gdpg-bb`. Mesataret sipas qeverive u rillogaritën me serinë e re.
 - Roja: `motor/test_humbjet.py` (krahason me HEAD) dhe `motor/test_hulumtues.py`, të dyja në portë.
 - Pret pronarin: çmimet, mënyra e pagesës, a hyn shkarkimi i tabelave (Excel) te abonimi, raportet sipas temës.
+
+## 1.1.2027 (110) — Tabelat në Excel vetëm për abonentë (v278)
+- Vendim i pronarit: «Vetëm për abonentët». Leximi i çdo të dhëne mbetet falas; skedari Excel kërkon abonim aktiv.
+- Serveri: Edge Function `tabelat` (index.ts, libri.js, fletat.js; kodi vetëm te Supabase, merret me `get_edge_function`) dhe `abonim_aktiv(e)` në bazë, e thirrshme vetëm nga `service_role`. Rendi: hyrja → abonimi → kufijtë (3 në minutë për abonent, 30 gjithsej) → libri me 11 fletë nga `data/*.json`, pa vlerësim të ri.
+- Rishikimi i pavarur para vendosjes: asnjë rrugë pa abonim; u ndreqën vlerat e zëvendësuara te treguesit (kolona «A vlen?»), burimet dhe shënimet e munguara (fletë e re), keshi, kufiri për abonent, prerja e tekstit. Prova live: pa hyrje 401, token i rremë 401, GET 405; këshilltari i Supabase pa gjetje të reja.
+- Aplikacioni (MPAPP): jo-abonenti nuk sheh asgjë për Excel-in. Testi: `test_raporti.py`.
+- Kufizim i njohur: depoja në GitHub është publike, prandaj kush di programim i merr `data/*.json` prej andej. Mbyllja kërkon depo private dhe strehim tjetër (vendim i pronarit).
+- Ende pa provuar: shkarkimi i vërtetë nga një abonent (duhet hyrja me email; pronari provon pas «Emaili gati»).
+- Propozimi i çmimeve iu dërgua pronarit; asnjë çmim nuk u vendos në platformë. Kontrollo te burimi: 17 projekte komunale ku shpenzimi del mbi dyfishin e planit (p.sh. Vushtrri).

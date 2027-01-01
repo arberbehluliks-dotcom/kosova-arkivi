@@ -19,6 +19,7 @@ def main():
             elif "auth/v1/otp" in u: bd = "{}"
             elif "functions/v1/raporti" in u:
                 j = json.loads(q.post_data or "{}"); ok = j.get("shembull") or (gj["ime"] or {}).get("abonim"); bd, st = (json.dumps({"html": '<article class="rap"><header><h2>Prova</h2></header><div class="rt"><table><thead><tr><th>Fusha</th><th class="n">Prishtinë</th><th class="n">Të ngjashmet</th><th class="n">38 komunat</th></tr></thead><tbody><tr><td>Hapësirat publike</td><td class="n">1</td><td class="n">2</td><td class="n">3</td></tr></tbody></table></div></article>'}), 200) if ok else ('{"gabim":"qasja"}', 403)
+            elif "functions/v1/tabelat" in u: bd, st = ("PK-prove", 200) if (gj["ime"] or {}).get("abonim") else (json.dumps({"gabim": "abonimi"}), 403)
             route.fulfill(status=st, headers=H, content_type="application/json", body=bd)
         def e_re(par=""):
             c = b.new_context(viewport={"width": 390, "height": 900}); pg = c.new_page(); pg.on("pageerror", lambda e: er.append(str(e))); c.route("https://chhmoyqhhcvqudaewnjw.supabase.co/**", rr); pg.goto(U + par + "#m-acc"); pg.wait_for_timeout(1500); return pg
@@ -42,6 +43,15 @@ def main():
         pg.select_option("#rapsel", "mashti"); prit("nuk e kemi shqyrtuar ende" not in T("#rapn"), "Arsimi është shqyrtuar i tëri (23.12.2026); paralajmërimi nuk duhet të dalë"); pg.click('[data-rap="hap"]'); pg.wait_for_timeout(500)
         prit(th[-1][1]["s"] == "min:mashti" and th[-1][2] == "Bearer tok" and pg.locator("#rapout .rap").count() == 1, "raporti i ministrisë"); pg.emulate_media(media="print"); prit(pg.locator("#rapout .rap h2").is_visible() and pg.evaluate("getComputedStyle(document.querySelector('#rapbody')).visibility") == "hidden", "PDF-ja duhet të ketë vetëm raportin")
         keq = pg.evaluate("[...KOM.map(k => ['kom', k[0]]), ...MIN.map(m => ['min', m[0]])].filter(x => { RAP.ll = x[0]; RAP.s = x[1]; RAP.f = []; RAP.g = []; RAP.q = ''; RAP.t = ['plan']; return /undefined|NaN/.test(rapPara()); })"); prit(not keq, f"numërimi: {keq[:3]}")
+        # Excel: vetëm për abonentë (vendim i pronarit, 1.1.2027)
+        X = lambda: pg.inner_text("#hulxl"); pg.emulate_media(media="screen"); pg.evaluate("goMode('hul')"); pg.wait_for_timeout(600); prit("Shkarko në Excel" in X(), "abonenti nuk e sheh shkarkimin")
+        with pg.expect_download() as sh: pg.click('[data-hxl="shkarko"]')
+        prit(sh.value.suggested_filename == "Pasqyra e Kosoves.xlsx" and th[-1][0] == "tabelat" and th[-1][2] == "Bearer tok", "shkarkimi i abonentit"); pg.wait_for_timeout(300); prit("u shkarkua" in X(), "pa konfirmim të shkarkimit")
+        gj["ime"] = ime(raportet=[{"k": "Kaçanik", "deri": "2027-01-23"}]); pg.evaluate("hulShkarko()"); pg.wait_for_timeout(500); prit("nuk ka abonim aktiv" in X(), "refuzimi i serverit nuk shpjegohet")
+        pg.evaluate("rapIme()"); pg.wait_for_timeout(500); prit("për abonentë" in X() and pg.locator('[data-hxl="shkarko"]').count() == 0, "blerësi i një raporti sheh shkarkimin")
+        gj["ime"] = None
+        for par, pret in (("", "për abonentë"), ("?app=android", "")):
+            pv = e_re(par); pv.evaluate("goMode('hul')"); pv.wait_for_timeout(400); x = pv.inner_text("#hulxl"); prit((pret in x) if pret else not x.strip(), f"vizitori {par or 'në shfletues'}: «{x[:60]}»"); prit(pv.locator('[data-hxl="shkarko"]').count() == 0, "vizitori sheh shkarkimin"); pv.close()
         # në aplikacion: asnjë çmim, asnjë porosi
         gj["ime"] = None; gj["of"] = {"cmimi_raport": "€5"}; pg = e_re("?app=android"); prit(pg.locator('[data-rap="porosit"]').count() == 0 and "€5" not in T("#accwrap") and "Çmimi" not in T("#accwrap"), "aplikacioni shfaq çmim ose porosi")
         pg = e_re(); prit("€5" in T(), "çmimi i vendosur nuk shfaqet")
