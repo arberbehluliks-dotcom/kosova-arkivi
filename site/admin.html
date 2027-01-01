@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- © 2026 Pasqyra e Kosovës. Të gjitha të drejtat e rezervuara. Ndalohet kopjimi i kodit, dizajnit dhe metodologjisë pa leje me shkrim. -->
-<html lang="sq"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://chhmoyqhhcvqudaewnjw.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="sq"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UkLd1Pdw0RoV1rdZU8AoqTx4XRklGsVBGaMs60ueT4k=' 'sha256-aE5Ng5PjFhUC3ncLNyNO2aMT/DYXDaX6e+IIB3pFUrk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://chhmoyqhhcvqudaewnjw.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><script>if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location=window.self.location.href}catch(e){}}</script><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Pasqyra për administratorin</title>
 <script src="cloud-config.js"></script>
@@ -42,6 +42,7 @@ textarea{min-height:260px;line-height:1.45;resize:vertical}.g2{display:grid;grid
  <h2 style="margin-top:14px">Regjistri i letrave të dërguara</h2><div id="llog"><p>Ende asnjë.</p></div></div>
 <div class="c" id="login"><h2>Çelësi i administratorit</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><input id="k" type="password" autocomplete="off" placeholder="Fjalëkalimi" style="flex:1 1 200px"><button id="go" type="button">Hap</button></div><p id="msg"></p><div class="row"><button type="button" id="pam" class="sec"></button></div><p style="font-size:12px">Vlen vetëm për këtë shfletues. Bëje një herë në çdo pajisje që përdor, që vizitat e tua të mos përzihen me ato të qytetarëve.</p></div>
 <div id="out" hidden>
+ <div class="c"><h2>🔐 Ndrysho fjalëkalimin</h2><p>Të paktën 16 shenja. Ruaje te menaxheri i fjalëkalimeve; nuk mund ta rikthejmë.</p><div class="row"><input id="fk1" type="password" autocomplete="new-password" placeholder="Fjalëkalimi i ri" style="flex:1 1 200px"><input id="fk2" type="password" autocomplete="new-password" placeholder="Përsërite" style="flex:1 1 200px"><button type="button" id="fkgo">Ndrysho</button></div><p id="fkmsg" role="status"></p></div>
  <div class="c" id="perd"><h2>👤 Përdoruesit dhe raportet me pagesë</h2><p id="perk"></p>
   <h2 style="margin-top:14px">Porositë e reja</h2><div id="perp"></div>
   <h2 style="margin-top:14px">Jep qasje pas pagesës</h2>
@@ -192,6 +193,8 @@ $("perd").onclick=function(e){var b=e.target.closest("[data-pj],[data-pm],[data-
  if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent=b.dataset.ph?"Konfirmo: hiqe qasjen":"Konfirmo: mbylle";return}
  (b.dataset.ph?prpc("hiq_qasje",{qid:+b.dataset.ph}):prpc("mbyll_kerkesen",{rid:+b.dataset.pm})).then(loadPerd).catch(function(){b.textContent="Nuk u krye"})};
 $("evd").onclick=function(e){var b=e.target.closest("[data-d]");if(!b)return;EVD=+b.dataset.d;[].forEach.call($("evd").children,function(x){x.className=x===b?"":"sec"});loadEv().catch(function(){})};
+$("fkgo").onclick=function(){var a=$("fk1").value,b=this;if(a.length<16||new TextEncoder().encode(a).length>72){$("fkmsg").textContent="Duhen 16 deri në 72 shenja.";return}if(a!==$("fk2").value){$("fkmsg").textContent="Dy fushat nuk janë njësoj.";return}
+ b.disabled=true;prpc("ndrysho_celesin",{i_ri:a}).then(function(ok){b.disabled=false;if(ok){EVK=a;$("fk1").value=$("fk2").value=""}$("fkmsg").textContent=ok?"✓ U ndryshua. Herën tjetër hyr me të riun.":"Nuk u ndryshua. Zgjidh një tjetër."}).catch(function(){b.disabled=false;$("fkmsg").textContent="Nuk u ndryshua. Provo përsëri."})};
 $("go").onclick=function(){
   if(!U.url||!U.key){$("msg").textContent="Konfigurimi (cloud-config.js) është ende bosh.";return}
   var k=$("k").value;$("msg").textContent="Duke ngarkuar…";
@@ -202,6 +205,6 @@ $("go").onclick=function(){
     $("prio").innerHTML=bars(gp,[2,1,0],["var(--ok)","var(--mid)","var(--no)"],function(k){return NAMES[k]||k},2);
     $("km").innerHTML=bars(gk,["Pajtohem","Neutral","Nuk pajtohem"],["var(--ok)","var(--mid)","var(--no)"],function(k){return KMN[k]||k},"Pajtohem");
     $("login").hidden=true;$("out").hidden=false;
-  }).catch(function(){$("msg").textContent="Çelësi i gabuar, shumë përpjekje (prit 1 minutë) ose lidhja dështoi."});
+  }).catch(function(){$("msg").textContent="Fjalëkalimi është i gabuar ose lidhja dështoi."});
 };
 </script></body></html>

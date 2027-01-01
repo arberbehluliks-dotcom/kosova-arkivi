@@ -15,7 +15,7 @@ Faqja mbetet një skedar i vetëm (punon pa rrjet), por të dhënat ndryshohen t
 """
 import json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import shifrat_e_faqes
+import shifrat_e_faqes, csp
 
 R = pathlib.Path(__file__).resolve().parent.parent
 HTML = R / "site" / "index.html"
@@ -131,8 +131,10 @@ def main():
         print("MUNGON lloji/burimet te realizimi-matja.json për:", ", ".join(mung)); gabim += 1
         if not kontroll: sys.exit(1)
     if kontroll:
+        for f in csp.te_gjitha(True):
+            print("VULA E KODIT (CSP) NUK PËRPUTHET:", f); gabim += 1
         print("OK" if not gabim else "Ka mospërputhje: ekzekuto motor/ndertimi.py"); sys.exit(1 if gabim else 0)
-    HTML.write_text(s, encoding="utf-8")
+    HTML.write_text(s, encoding="utf-8"); csp.te_gjitha()
     print("U ndërtua", HTML)
 
 if __name__ == "__main__":

@@ -763,6 +763,16 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Pa ndryshuar:** asnjë status aktiviteti ose zotimi.
 - **Radha:** Raporti i KE-së për Kosovën 2025 dhe tabela e buxhetit 2027 në arkiv.
 
+## 1.1.2027 (100) — Forcimi i sigurisë (v265), me urdhër të pronarit «Rregulloje sigurinë»
+
+- **Shkaku:** pronari mori vërejtje nga ekspertë të sigurisë (teksti ende nuk është dorëzuar).
+- **Baza (`supabase/siguria-2027.sql`):** fjalëkalimi i administratorit vetëm si bcrypt; fjalëkalimi i saktë nuk bllokohet më nga provat e gabuara të të tjerëve; kufi i veçantë për statistikat, kërkimet, raportet e gabimeve dhe njoftimet; publikut iu hoqën lejet e panevojshme te tabelat.
+- **Funksionet:** `arkivo` u mbyll (410); `arkivi-ngarko` pranon vetëm workflow-n `arkivo.yml` nga `main` (token OIDC i GitHub-it, pa sekret të ruajtur).
+- **Faqja:** CSP me vula SHA-256 (`motor/csp.py`, thirret nga `ndertimi.py`), pa `unsafe-inline` për skriptet; faqja nuk shfaqet brenda një faqeje tjetër. Pas çdo ndryshimi në HTML ekzekutohet `python3 motor/ndertimi.py`, përndryshe skripti bllokohet. Mos përdor `onclick="…"` në HTML.
+- **GitHub:** veprimet e workflow-ve të fiksuara me SHA. Testi i ri `motor/test_siguria.py` është pjesë e portës.
+- **Mbetet te pronari:** hyrja me dy hapa (GitHub, Supabase, emaili), domeni i veçantë (github.io ndahet me «Hap pas Hapi»; pa domen nuk vihen as titujt HTTP), mbrojtja e degës `main` nga fshirja dhe push-i i detyruar, ndryshimi i fjalëkalimit të panelit (i vjetri qëndroi i pakoduar deri sot), «Pastro historikun».
+- **Mbetet si kufizim:** stilet kanë ende `unsafe-inline`; kufijtë janë për krejt faqen, jo për secilin vizitor (që të mos mblidhen IP).
+
 ## 31.12.2026 (99) — Lindjet, vdekjet, dhuna në familje, gratë në shtet, interneti (v264)
 
 - **Burimet (lexuar në Chrome):** ASK «Gratë dhe burrat 2024–2025» (29.12.2026; f. 5–18, 21–22, 39–41, 48–55 nga 57) dhe anketat TIK 2026, 2025 e 2024 (të plota vetëm 2026). Të gjitha në radhën e arkivit; serveri i ASK-së nuk i përgjigjet robotit.

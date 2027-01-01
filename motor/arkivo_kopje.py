@@ -9,6 +9,13 @@ FN = BAZA + "/functions/v1/arkivi-ngarko"
 MAX_KOPJE = 950 * 1000 * 1000   # plani falas i Supabase mban rreth 1 GB; mbi këtë dokumenti mbetet në GitHub dhe Internet Archive
 PUB = BAZA + "/storage/v1/object/public/arkivi/"
 
+def deshmia():
+    """Token afatshkurtër i GitHub-it (OIDC); funksioni pranon vetëm workflow-n arkivo.yml nga dega main."""
+    u, t = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL"), os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN")
+    if not u or not t: return {}
+    try: return {"x-deshmia": requests.get(u + "&audience=pasqyra-arkivi", headers={"Authorization": "bearer " + t}, timeout=30).json()["value"]}
+    except Exception as e: print("dëshmia dështoi", type(e).__name__); return {}
+
 def sha(b): return hashlib.sha256(b).hexdigest()
 
 def main():
@@ -19,7 +26,7 @@ def main():
     kop = json.load(open(kp, encoding="utf8")) if os.path.exists(kp) else {}
     s = requests.Session()
     try:
-        r = s.post(FN + "?veprim=sinkro", timeout=60); print("sinkro", r.status_code, r.text[:120])
+        r = s.post(FN + "?veprim=sinkro", headers=deshmia(), timeout=60); print("sinkro", r.status_code, r.text[:120])
     except Exception as e: print("sinkro dështoi", e)
     today = datetime.date.today().isoformat(); ok = bad = 0
     perdorur = sum(v.get("bajte", 0) for v in idx.values() if (kop.get(v.get("skedari")) or {}).get("verifikuar"))
@@ -40,7 +47,7 @@ def main():
             b = open(loc, "rb").read()
             if sha(b) != h: raise RuntimeError("vula lokale nuk përputhet")
             ct = {"pdf": "application/pdf", "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}.get(f.rsplit(".", 1)[-1].lower(), "application/octet-stream")
-            r = s.put(FN, params={"path": f}, data=b, headers={"content-type": ct}, timeout=(15, 170))
+            r = s.put(FN, params={"path": f}, data=b, headers={"content-type": ct, **deshmia()}, timeout=(15, 170))
             if r.status_code != 200: raise RuntimeError(f"ngarkimi {r.status_code} {r.text[:100]}")
             d = s.get(PUB + f, timeout=300)
             if d.status_code != 200 or sha(d.content) != h: raise RuntimeError(f"verifikimi dështoi {d.status_code}")

@@ -10,8 +10,8 @@ jobs:
   motor:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
         with: {python-version: "3.12"}
       - run: pip install requests==2.34.2 pdfplumber==0.11.10
       - name: Prova pa rrjet
@@ -42,7 +42,7 @@ jobs:
           # Skedarët e prodhuar nga motori (p.sh. motor.log) mund të përplasen me ndryshime të njëkohshme: në konflikt fiton rezultati i ri i motorit; riprovo deri 4 herë.
           for i in 1 2 3 4; do
             git fetch -q origin "$GITHUB_REF_NAME"
-            if git rebase -q -X theirs "origin/$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            if git rebase -q -X theirs "origin/$GITHUB_REF_NAME" && python3 motor/ndertimi.py >/dev/null && { git diff --quiet || git commit -qam "Vulat e kodit pas bashkimit"; } && git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
             git rebase --abort 2>/dev/null || true
             sleep $((i * 5))
           done

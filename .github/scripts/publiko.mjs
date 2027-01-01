@@ -3,6 +3,7 @@
 import { transform } from "esbuild";
 import { promises as fs } from "fs";
 import path from "path";
+import { createHash } from "crypto";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
 const OUT = path.resolve(process.argv[2] || path.join(ROOT, "_publike"));
@@ -59,6 +60,9 @@ async function minifiko(html, ku) {
   let dal = pjeset.join("")
     .replace(/<!--(?!\s*©)[\s\S]*?-->/g, "")   // komentet HTML hiqen, shënimi © mbetet
     .replace(/\n\s*\n+/g, "\n");
+  // Vulat CSP rillogariten, sepse minifikimi e ndryshon kodin (shih motor/csp.py)
+  const vula = [...dal.matchAll(/<script((?:\s[^>]*)?)>([\s\S]*?)<\/script>/gi)].filter((x) => !/\ssrc\s*=|ld\+json/i.test(x[1])).map((x) => `'sha256-${createHash("sha256").update(x[2], "utf8").digest("base64")}'`);
+  dal = dal.replace(/script-src 'self'[^;"]*/, () => "script-src 'self' " + [...new Set(vula)].join(" "));
   if (!dal.includes("Të gjitha të drejtat e rezervuara")) dal = dal.replace(/^(<!doctype html>)?/i, (d) => (d || "") + SHENIMI);
   console.log(`  ${ku}: ${nJs} skripte, ${nCss} stile, ${Math.round(html.length / 1024)} → ${Math.round(dal.length / 1024)} KB`);
   return dal;

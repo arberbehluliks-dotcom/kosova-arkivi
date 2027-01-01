@@ -18,6 +18,7 @@ res = [
   run("Të ndjekurat dhe Raporto gabim", ["python3", "motor/test_ndiq.py"]),
   run("Njoftimet në telefon", ["python3", "motor/test_njoftimet.py"]),
   run("Raporti sipas porosisë dhe përdoruesit", ["python3", "motor/test_raporti.py"]),
+  run("Siguria (kodi i huaj, korniza, CSP)", ["python3", "motor/test_siguria.py"]),
   run("Kërkimi në dokumente", ["python3", "motor/test_kerkimi.py"]),
 ]
 print("\nTË GJITHA KALUAN" if all(res) else "\nKA GABIME: mos bëj commit"); sys.exit(0 if all(res) else 1)
