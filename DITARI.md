@@ -848,3 +848,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - KQZ: ulëset e 7.6.2026 (53/22/18/7) u konfirmuan te resultsparliamentary2026.kqz-ks.org.
 - Pret pronarin: te vendimet e Qeverisë, fjalia për pagën e 13-të thotë «Nuk kemi ende dëshmi se është paguar»; tani ka dëshmi (mars 2026). Mesazhi: «Përditëso fjalinë për pagën e 13-të».
 - Nuk u gjet: numri i lëndëve që presin (KGJK ka vetëm platformë dinamike; raporti i fundit i gjetur është i vitit 2023), shkalla e varfërisë, udhëtarët e vitit 2025 në dokument të ASK-së.
+
+## 1.1.2027 (104) — Uji, veturat dhe pagat publike (v270)
+- Nga dokumentet e arkivuara sot: humbja e ujit 63% (ARRU 2024, f. 17–19), 411.372 vetura (ASK 2024, tab. 3), pagat bazë sipas Ligjit 08/L-196 (shtojcat 1, 4, 5, 8, 9) dhe Ligjit të buxhetit 2026 (nenet 30–31): (koeficienti + 1) × €110, bruto.
+- Mospërputhje: «Të arriturat» e Qeverisë shkruajnë €990 për mjekun e përgjithshëm; ligji (koeficienti 7,4) jep €924. Përgjigjja i tregon të dyja.
+- Kuvendi refuzon robotin (HTTP 403) për Ligjin 08/L-332; rritja prej 1 njësie u lexua te neni 31 i Ligjit të buxhetit 2026. Për 2027 koeficienti pret botimin e ligjit në Gazetën Zyrtare.

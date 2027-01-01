@@ -719,17 +719,50 @@
    "kusht": "\\bsa (mjek|doktor)|numri"
   },
   {
-   "id": "paga-mjekut",
-   "re": "(pag|rrog)\\w* .*(mjek|doktor|infermier)|(mjek|doktor|infermier)\\w* .*(pag|rrog)",
-   "fj": "pag\\w*|rrog\\w*|mjek\\w*|doktor\\w*|infermier\\w*|marrin|merr|specialist\\w*",
-   "v": "€1.430",
-   "t": "në muaj për mjekun specialist në sektorin publik (2026)",
+   "id": "paga-infermierit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne)\\w* .*(infermier)|(infermier)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|infermier\\w*",
+   "v": "€671–726",
+   "t": "në muaj është paga bazë e infermierit në sektorin publik (2026)",
    "h": [
-    "Mjeku i përgjithshëm: €990.",
-    "Infermieri: €693–726.",
-    "Dokumenti nuk thotë nëse shumat janë bruto apo neto."
+    "Varet nga vendi i punës dhe nga shkollimi.",
+    "Bruto, para tatimit dhe pa shtesat. Çdo vit pune shton 0,5%."
    ],
    "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-mjekut",
+   "re": "(pag|rrog)\\w* .*(mjek|doktor)|(mjek|doktor)\\w* .*(pag|rrog)",
+   "fj": "pag\\w*|rrog\\w*|mjek\\w*|doktor\\w*|marrin|merr|specialist\\w*",
+   "v": "€1.430",
+   "t": "në muaj është paga bazë e mjekut specialist në sektorin publik (2026)",
+   "h": [
+    "Mjeku i përgjithshëm: €924. Mjeku në specializim: €990.",
+    "Qeveria e jep €990 për mjekun e përgjithshëm; sipas ligjit, ajo i takon mjekut në specializim.",
+    "Bruto, para tatimit dhe pa shtesat."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ],
     [
      "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
      "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
@@ -740,18 +773,211 @@
    ]
   },
   {
-   "id": "paga-tjera",
-   "re": "pag|rrog|(marrin|merr) .*(deputet|ministr|kryeminist|mesues|polic)",
-   "fj": "pag\\w*|rrog\\w*|mesues\\w*|mesimdhenes\\w*|arsimtar\\w*|deputet\\w*|kryeministr\\w*|president\\w*|ministr\\w*|polic\\w*|merr|marrin|jep\\w*",
-   "v": "",
-   "t": "Këtë pagë nuk e kemi të verifikuar, prandaj nuk japim shifër",
+   "id": "paga-mesuesi",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne|kushton)\\w* .*(mesues|mesimdhen|arsimtar)|(mesues|mesimdhen|arsimtar)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne|kushton)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|mesues\\w*|mesimdhenes\\w*|arsimtar\\w*|shkoll\\w*|fillore|mesme",
+   "v": "€726",
+   "t": "në muaj është paga bazë e mësuesit të klasave 1–9 (2026)",
    "h": [
-    "Pagat publike caktohen me ligj: koeficienti i vendit të punës shumëzohet me vlerën që cakton buxheti."
+    "Në shkollën e mesme të lartë: €748.",
+    "Edukatorja në kopsht publik: €682.",
+    "Bruto, para tatimit. Çdo vit pune shton 0,5%."
    ],
-   "b": [],
-   "y": [],
-   "nk": 1,
-   "kusht": "mesues|mesimdhen|arsimtar|deputet|kryeministr|president|ministr|polic"
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-policit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne|kushton)\\w* .*(polic)|(polic)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne|kushton)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|polic\\w*",
+   "v": "€660",
+   "t": "në muaj është paga bazë e policit (2026)",
+   "h": [
+    "Polici i ri: €605. Polici i lartë: €759.",
+    "Shtesat për rrezik e natë nuk janë brenda.",
+    "Bruto, para tatimit. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-ushtarit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne|kushton)\\w* .*(ushtar)|(ushtar)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne|kushton)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|ushtar\\w*|fsk\\w*",
+   "v": "€726",
+   "t": "në muaj është paga bazë e ushtarit (2026)",
+   "h": [
+    "Shtesat nuk janë brenda.",
+    "Bruto, para tatimit. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-presidentit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne)\\w* .*(president)|(president)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|president\\w*",
+   "v": "€2.090",
+   "t": "në muaj është paga bazë e Presidentit (2026)",
+   "h": [
+    "Kryeministri: €1.980. Ministri dhe deputeti: €1.914.",
+    "Bruto, para tatimit dhe pa shtesat. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-kryeministrit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne|kushton)\\w* .*(kryeminist)|(kryeminist)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne|kushton)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|kryeminist\\w*|president\\w*",
+   "v": "€1.980",
+   "t": "në muaj është paga bazë e Kryeministrit (2026)",
+   "h": [
+    "Presidenti: €2.090.",
+    "Ministri dhe deputeti: €1.914.",
+    "Bruto, para tatimit. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-deputetit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne|kushton)\\w* .*(deputet|ministr)|(deputet|ministr)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne|kushton)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|kushton|nje|muaj|deputet\\w*|ministr\\w*",
+   "v": "€1.914",
+   "t": "në muaj është paga bazë e deputetit dhe e ministrit (2026)",
+   "h": [
+    "Kryeministri: €1.980. Presidenti: €2.090.",
+    "Deputetët mund të marrin edhe shtesë për funksione dhe komisione.",
+    "Bruto, para tatimit. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga"
+  },
+  {
+   "id": "paga-kryetari-pr",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne)\\w* .*(kryetar\\w* .*prishtin)|(kryetar\\w* .*prishtin)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|kryetar\\w*|komun\\w*|prishtin\\w*",
+   "v": "€1.760",
+   "t": "në muaj është paga bazë e kryetarit të Prishtinës (2026)",
+   "h": [
+    "Në komunat e tjera: €1.408–1.540, sipas numrit të banorëve.",
+    "Bruto, para tatimit dhe pa shtesat. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga",
+   "kom": 1
+  },
+  {
+   "id": "paga-kryetarit",
+   "re": "(pag|rrog|marrin|merr|fiton|fitojne|kushton)\\w* .*(kryetar)|(kryetar)\\w* .*(pag|rrog|marrin|merr|fiton|fitojne|kushton)",
+   "fj": "pag\\w*|rrog\\w*|marrin|merr|fiton|fitojne|muaj|kryetar\\w*|komun\\w*|prishtin\\w*",
+   "v": "€1.408–1.540",
+   "t": "në muaj është paga bazë e kryetarit të komunës (2026)",
+   "h": [
+    "Varet nga numri i banorëve.",
+    "Kryetari i Prishtinës: €1.760.",
+    "Bruto, para tatimit. Çdo vit pune shton 0,5%."
+   ],
+   "b": [
+    [
+     "Ligji nr. 08/L-196 për pagat, shtojcat",
+     "https://mpb.rks-gov.net/Uploads/Documents/Pdf/AL/4949/LIGJI%20NR%200%20L%20196%20P%C3%8BR%20PAGAT%20N%C3%8B%20SEKTORIN%20PUBLIK.pdf"
+    ],
+    [
+     "Ligji i buxhetit 2026, nenet 30–31",
+     "https://gzk.rks-gov.net/ActDetail.aspx?ActID=117682"
+    ]
+   ],
+   "y": [
+    "2026"
+   ],
+   "kusht": "\\bsa\\b|paga|rroga",
+   "kom": 1
   },
   {
    "id": "pensioni",
@@ -1129,20 +1355,24 @@
    "id": "uji-humbje",
    "re": "\\buj",
    "fj": "uj\\w*|humb\\w*|ujesjelles\\w*|tretet|rrjet\\w*",
-   "v": "",
-   "t": "Për gjithë Kosovën nuk kemi ende shifër të verifikuar",
+   "v": "63 nga 100",
+   "t": "litra ujë të prodhuar humbin ose nuk faturohen (2024)",
    "h": [
-    "Shembull: te ujësjellësi «Bifurkacioni» (rajoni i Ferizajt) humbjet ranë nga 64% (2020) në 45% (2025)."
+    "Në 2023: 61 nga 100. Sipas ARRU-së, rritja lidhet kryesisht me matjen më të saktë.",
+    "🔴 Më keq: «Hidrodrini» në Pejë, 80 nga 100.",
+    "🟢 Më mirë: «Bifurkacioni» në Ferizaj, 46 nga 100."
    ],
    "b": [
     [
-     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
-     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+     "ARRU, Raporti i performancës 2024",
+     "https://arru-rks.org/wp-content/uploads/2026/01/251031_RAPORTI-VJETOR-I-PERFORMANCES_2024-final-ENG-1.pdf"
     ]
    ],
-   "y": [],
-   "kusht": "humb",
-   "nk": 1
+   "y": [
+    "2024",
+    "2023"
+   ],
+   "kusht": "humb"
   },
   {
    "id": "ari",
@@ -1160,15 +1390,23 @@
   {
    "id": "vetura",
    "re": "\\b(vetura|makina|automjete)",
-   "fj": "vetura\\w*|makina\\w*|automjete\\w*|regjistru\\w*|rruge|qarkullojne",
-   "v": "",
-   "t": "Sa vetura ka, nuk e kemi të verifikuar",
+   "fj": "ne|vetura\\w*|makina\\w*|automjete\\w*|regjistru\\w*|rruge|qarkullojne",
+   "v": "411.372",
+   "t": "vetura të regjistruara (2024)",
    "h": [
-    "Regjistrin e mban Ministria e Punëve të Brendshme."
+    "Në 2015: 281.847.",
+    "Bashkë me kamionë, autobusë, motoçikleta, traktorë e rimorkio: 518.861."
    ],
-   "b": [],
-   "y": [],
-   "nk": 1
+   "b": [
+    [
+     "ASK, Statistikat e Transportit 2024",
+     "https://askapi.rks-gov.net/Custom/17b7960b-560f-4f8d-b5e1-ae287843a917.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2015"
+   ]
   },
   {
    "id": "fabrika",

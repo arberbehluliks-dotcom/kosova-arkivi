@@ -12,11 +12,14 @@
  {
   "q": "Sa është paga mesatare?",
   "ka": [
-   "€713",
-   "Paga mesatare"
+   "713"
   ],
   "nuk": [
-   "Rritja e pagës minimale"
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "713"
   ]
  },
  {
@@ -3116,10 +3119,10 @@
  {
   "q": "Sa vetura ka në Kosovë?",
   "ka": [
-   "nuk është numri i veturave"
+   "411.372"
   ],
   "te_gjitha": [
-   "nuk është numri i veturave"
+   "411.372"
   ],
   "nuk": [
    "undefined",
@@ -4637,7 +4640,7 @@
   "q": "Sa është paga e mjekut?",
   "te_gjitha": [
    "€1.430",
-   "vetë Qeverisë"
+   "€924"
   ],
   "nuk": [
    "undefined",
@@ -4651,15 +4654,15 @@
  {
   "q": "Sa është paga e mësuesit?",
   "te_gjitha": [
-   "nuk japim shifër"
+   "€726",
+   "€748"
   ],
   "nuk": [
    "undefined",
-   "NaN",
-   "ka 1 aktivitet"
+   "NaN"
   ],
   "ka": [
-   "nuk japim shifër"
+   "€726"
   ]
  },
  {
@@ -5241,25 +5244,27 @@
  {
   "q": "Sa ujë humbet?",
   "nuk": [
-   "undefined"
+   "undefined",
+   "NaN"
   ],
   "te_gjitha": [
-   "Bifurkacioni"
+   "63 nga 100"
   ],
   "ka": [
-   "Bifurkacioni"
+   "63 nga 100"
   ]
  },
  {
   "q": "Sa marrin deputetët?",
   "nuk": [
-   "undefined"
+   "undefined",
+   "NaN"
   ],
   "te_gjitha": [
-   "nuk japim shifër"
+   "€1.914"
   ],
   "ka": [
-   "nuk japim shifër"
+   "€1.914"
   ]
  },
  {
@@ -5622,6 +5627,145 @@
   "ka": [],
   "nuk": [
    "137 km",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa vetura ka Kosova?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "411.372"
+  ],
+  "ka": [
+   "411.372"
+  ]
+ },
+ {
+  "q": "Sa është paga e policit?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "€660"
+  ],
+  "ka": [
+   "€660"
+  ]
+ },
+ {
+  "q": "Sa është paga e kryeministrit?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "€1.980"
+  ],
+  "ka": [
+   "€1.980"
+  ]
+ },
+ {
+  "q": "Sa është paga e ministrit?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "€1.914"
+  ],
+  "ka": [
+   "€1.914"
+  ]
+ },
+ {
+  "q": "Sa është rroga e ushtarit?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "€726"
+  ],
+  "ka": [
+   "€726"
+  ]
+ },
+ {
+  "q": "Sa merr kryetari i komunës?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "€1.408"
+  ],
+  "ka": [
+   "€1.408"
+  ]
+ },
+ {
+  "q": "Sa është paga minimale?",
+  "nuk": [
+   "undefined",
+   "NaN"
+  ],
+  "te_gjitha": [
+   "500"
+  ],
+  "ka": [
+   "500"
+  ]
+ },
+ {
+  "q": "Sa vetura ka Prizreni?",
+  "ka": [],
+  "nuk": [
+   "411.372"
+  ]
+ },
+ {
+  "q": "Sa ujë pihet?",
+  "ka": [],
+  "nuk": [
+   "63 nga 100"
+  ]
+ },
+ {
+  "q": "Sa është paga e kryetarit të Prishtinës?",
+  "ka": [
+   "€1.760"
+  ],
+  "nuk": [
+   "undefined",
+   "kryetarit të komunës (2026)"
+  ]
+ },
+ {
+  "q": "Sa është paga e infermierit?",
+  "te_gjitha": [
+   "€671–726"
+  ],
+  "ka": [
+   "€671–726"
+  ],
+  "nuk": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa është paga e presidentit?",
+  "te_gjitha": [
+   "€2.090"
+  ],
+  "ka": [
+   "€2.090"
+  ],
+  "nuk": [
    "undefined"
   ]
  }
