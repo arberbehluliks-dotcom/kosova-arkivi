@@ -434,6 +434,16 @@ def test_asnje_funksion_i_dyfishte():
     assert not d, d
 
 
+def test_parashikimi_2027():
+    """1.1.2027: parashikimet e FMN-së në faqe janë të njëjta me ato që merr roboti; buxheti 2027 mblidhet saktë."""
+    l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); D = l("parashikimi-2027.json"); N = l("nderkombetare.json")["serite"]; B = l("komunat-buxheti-2026.json")
+    for k in ("rritja", "inflacioni", "borxhi"):
+        for y, v in D[k].items(): assert N["fmn-" + k]["vlerat"].get(y, v) == v, f"FMN-ja e ndryshoi {k} {y}: përditëso data/parashikimi-2027.json"
+    assert abs(sum(b["y27"]["t"] for b in B["komunat"].values()) - int(B["gjithsej27"])) <= 38  # rrumbullakimi për çdo komunë
+    for n, b in B["komunat"].items():
+        y = b["y27"]; assert abs(y["g"] + y["v"] + (y.get("h") or 0) - y["t"]) <= 3 and abs(sum(y["k"]) - y["t"]) <= 3, (n, y)
+
+
 def test_gjinia_2025():
     """31.12.2026: rajonet japin totalin e viktimave; lindjet jashtë vendit (2013, para 2011) nuk përzihen; seritë njësoj në të dy skedarët."""
     l = lambda f: json.load(open(os.path.join(_rrenja(), "data", f), encoding="utf-8")); D = l("gjinia-2025.json"); H = D["dhuna"]; K = {x["id"]: x["d"] for x in l("krahasime.json")["seri"]}

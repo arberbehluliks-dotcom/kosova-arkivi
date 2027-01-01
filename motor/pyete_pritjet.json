@@ -4388,5 +4388,115 @@
    "undefined",
    "NaN"
   ]
+ },
+ {
+  "q": "Sa buxhet ka Prizreni?",
+  "ka": [],
+  "te_gjitha": [
+   "€79,1 mln",
+   "2027",
+   "€75,0 mln"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa buxhet ka komuna e Pejës këtë vit?",
+  "ka": [],
+  "te_gjitha": [
+   "2027",
+   "për çdo banor"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa buxhet kishte Prizreni në 2026?",
+  "ka": [],
+  "te_gjitha": [
+   "€75,0 mln",
+   "për vitin 2026"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa është buxheti i shtetit?",
+  "ka": [],
+  "te_gjitha": [
+   "€3,96 mld",
+   "2027"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa është rritja ekonomike në 2027?",
+  "ka": [],
+  "te_gjitha": [
+   "3,6%",
+   "parashikim"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa pritet të jetë inflacioni në 2027?",
+  "ka": [],
+  "te_gjitha": [
+   "4,5%",
+   "parashikim"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë pritet në 2027?",
+  "ka": [],
+  "te_gjitha": [
+   "3,6%",
+   "4,5%",
+   "€907,9 mln",
+   "projektligje"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Çfarë ndryshon nga 1 janari?",
+  "ka": [],
+  "te_gjitha": [
+   "vitin 2027"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa është inflacioni?",
+  "ka": [],
+  "te_gjitha": [
+   "nëntor 2026"
+  ],
+  "nuk": [
+   "parashikimit",
+   "undefined",
+   "NaN"
+  ]
  }
 ]

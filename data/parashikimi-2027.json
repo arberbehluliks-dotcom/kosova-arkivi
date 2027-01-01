@@ -1,0 +1,22 @@
+{
+ "id": "parashikimi-2027",
+ "lexuar": "2027-01-01",
+ "burimi": "FMN, World Economic Outlook (tetor 2026)",
+ "url": "https://www.imf.org/external/datamapper/profile/UVK",
+ "shenim": "Vlerat janë të njëjta me data/nderkombetare.json, që roboti e merr çdo ditë nga FMN-ja; testi njofton kur FMN-ja i ndryshon.",
+ "rritja": {
+  "2026": 3.5,
+  "2027": 3.6,
+  "2028": 4.0
+ },
+ "inflacioni": {
+  "2026": 6.8,
+  "2027": 4.5,
+  "2028": 2.4
+ },
+ "borxhi": {
+  "2026": 18.1,
+  "2027": 18.8,
+  "2028": 19.7
+ }
+}

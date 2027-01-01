@@ -15,8 +15,10 @@ const cfg = async () => Object.fromEntries((await db("push_cfg?select=k,v")).map
 type Paj = { id: string; endpoint: string; p256dh: string; auth: string; temat: string[] };
 async function dergo(p: Paj, c: Record<string, any>, m: unknown) {
   if (!lejohet(p.endpoint)) { await db(`push_pajisjet?id=eq.${p.id}`, { method: "DELETE" }); return "hequr"; }
+  // Çelës i pavlefshëm (regjistrim i rremë): hiqet, që të mos përpunohet çdo herë
+  let trupi: Uint8Array; try { trupi = await enkripto(JSON.stringify(m), p.p256dh, p.auth); } catch { await db(`push_pajisjet?id=eq.${p.id}`, { method: "DELETE" }); return "hequr"; }
   try {
-    const r = await fetch(p.endpoint, { method: "POST", redirect: "error", signal: AbortSignal.timeout(10000), headers: { Authorization: await vapid(p.endpoint, c.vapid_priv, c.vapid_pub, FAQJA), "Content-Encoding": "aes128gcm", "Content-Type": "application/octet-stream", TTL: "86400", Urgency: "normal" }, body: await enkripto(JSON.stringify(m), p.p256dh, p.auth) });
+    const r = await fetch(p.endpoint, { method: "POST", redirect: "error", signal: AbortSignal.timeout(10000), headers: { Authorization: await vapid(p.endpoint, c.vapid_priv, c.vapid_pub, FAQJA), "Content-Encoding": "aes128gcm", "Content-Type": "application/octet-stream", TTL: "86400", Urgency: "normal" }, body: trupi });
     await r.body?.cancel();
     if (r.status === 404 || r.status === 410) { await db(`push_pajisjet?id=eq.${p.id}`, { method: "DELETE" }); return "hequr"; }
     return r.ok ? "ok" : "gabim " + r.status;
@@ -50,11 +52,11 @@ Deno.serve(async (req) => {
       // Shënohen të dërguara para dërgimit: më mirë një njoftim i humbur sesa i përsëritur
       const reja = L.length ? await db("push_derguar?on_conflict=id", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=representation" }, body: JSON.stringify(L.map((x: any) => ({ id: x.id }))) }) : [];
       const ids = new Set(reja.map((x: any) => x.id)), N = L.filter((x: any) => ids.has(x.id)), nr: Record<string, number> = {};
-      if (N.length) for (let i = 0; ; i += 500) {
-        const P: Paj[] = await db(`push_pajisjet?select=id,endpoint,p256dh,auth,temat&order=id&limit=500&offset=${i}`);
+      if (N.length) for (let fundit = ""; ;) { // sipas id-së, jo offset: fshirjet gjatë rrugës nuk kapërcejnë askënd
+        const P: Paj[] = await db(`push_pajisjet?select=id,endpoint,p256dh,auth,temat&order=id&limit=500${fundit && `&id=gt.${fundit}`}`);
         const pune = P.map((p) => ({ p, m: N.filter((x: any) => p.temat.includes(x.k)) })).filter((x) => x.m.length);
         for (let j = 0; j < pune.length; j += 25) for (const r of await Promise.all(pune.slice(j, j + 25).map(({ p, m }) => dergo(p, c, m.length === 1 ? { t: String(m[0].t).slice(0, 120), b: String(m[0].b).slice(0, 300), u: "#m-fav", g: m[0].k } : { t: `🔔 ${m.length} ndryshime te të ndjekurat`, b: m.slice(0, 4).map((x: any) => x.t).join(" · ").slice(0, 300), u: "#m-fav", g: "permbledhje" })))) nr[r] = (nr[r] || 0) + 1;
-        if (P.length < 500) break;
+        if (P.length < 500) break; fundit = P[P.length - 1].id;
       }
       await db("push_log", { method: "POST", body: JSON.stringify({ te_reja: N.length, rezultati: nr }) });
       return pgj({ ok: true, te_reja: N.length, nr });
