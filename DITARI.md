@@ -854,11 +854,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Mospërputhje: «Të arriturat» e Qeverisë shkruajnë €990 për mjekun e përgjithshëm; ligji (koeficienti 7,4) jep €924. Përgjigjja i tregon të dyja.
 - Kuvendi refuzon robotin (HTTP 403) për Ligjin 08/L-332; rritja prej 1 njësie u lexua te neni 31 i Ligjit të buxhetit 2026. Për 2027 koeficienti pret botimin e ligjit në Gazetën Zyrtare.
 
-## 1.1.2027 (105) — Pamja e thjeshtë (v271)
-- Kritikë e sjellë nga pronari: shumë informacione, qytetari i thjeshtë nuk gjendet. Matja para: faqja e parë 5,9 ekrane, 717 fjalë, 110 butona e lidhje.
-- Faqja e parë e re: «Çfarë do të dish?» me kutinë e pyetjes, gjashtë tema, katër tregues (të tjerët me një prekje), harta e mbyllur, katër lidhje të shkurtra. Pas: rreth 2,3 ekrane dhe 200 fjalë.
-- Në telefon: butonat poshtë (Kreu, Komuna, Pyet, Kërko, Menyja); menyja me grupe që hapen; shiriti i gjatë i moduleve hiqet në telefon; «Ndaje» zbret në fund; metodologjia dhe korrigjimet te «Rreth faqes» (metodologjia edhe te Qeveria dhe Plani).
-- Komuna: zgjedhja me listë në krye të faqes, hap menjëherë të dhënat e komunës.
-- Test i ri në portë: `motor/test_pamja.py`.
-- Mbetet, hapi i dytë: faqet e gjata brenda — Ndër vite (23 ekrane), Komunat (23), Kush bën çfarë (22), Ku shkoi paraja (13), Qeveria (12,5), Renditjet (12), Qeveria e re (11).
-- Asnjë shifër, status ose mënyrë numërimi nuk u ndryshua.
+## 1.1.2027 (105) — Pamja e thjeshtë (v271) u provua dhe u kthye (v272)
+- Pronari solli kritikën se faqja ka shumë informacione. U publikua një faqe e parë e re (v271, commit bb73301); më 18:08 pronari kërkoi: «Ktheje gjendjen e ekranit si ka qene». U kthye pamja e v270.
+- Mos e riktheni pamjen e v271 pa mesazh të ri të pronarit. Koment i tij për kartën «Rruga drejt BE-së»: «E komplikuar per qytetarin laik» — ende pa zgjidhje të miratuar.

@@ -14,7 +14,6 @@ res = [
   run("Testet e motorit", ["python3", "test_motor.py"], cwd=R / "motor", ok=lambda r: r.returncode == 0 and all(l.startswith("OK") or not l.strip() for l in r.stdout.splitlines())),
   run("Gatishmëria për dyqanet", ["python3", "motor/kontrollo_dyqanet.py"], ok=lambda r: "Gati për dyqanet" in r.stdout),
   run("«Pyete Kosovën» (regresion + pyetje të arta)", ["python3", "motor/test_pyete.py"]),
-  run("Pamja e thjeshtë për qytetarin", ["python3", "motor/test_pamja.py"]),
   run("Prekja e një komune i hap të dhënat e saj", ["python3", "motor/test_prekjet.py"]),
   run("Të ndjekurat dhe Raporto gabim", ["python3", "motor/test_ndiq.py"]),
   run("Njoftimet në telefon", ["python3", "motor/test_njoftimet.py"]),
