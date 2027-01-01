@@ -4,6 +4,503 @@
  "shenim": "Përgjigje të shkurtra për «Pyete Kosovën». Çdo shifër është lexuar në dokumentin origjinal në arkiv. nk = nuk e kemi, prandaj nuk japim shifër.",
  "rreshtat": [
   {
+   "id": "martesa",
+   "re": "martes|kurorez",
+   "fj": "martes\\w*|kuroreza\\w*|kurorezim\\w*|lidh\\w*|lidhen|behen",
+   "v": "16.075",
+   "t": "martesa u lidhën në Kosovë (2024)",
+   "h": [
+    "Në 2008: 17.950. Numërimi ndryshoi në 2020, prandaj krahasimi është i përafërt."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ]
+  },
+  {
+   "id": "divorce",
+   "re": "shkuroreza|shkurorez|divorc",
+   "fj": "shkurorez\\w*|divorc\\w*|behen",
+   "v": "2.146",
+   "t": "shkurorëzime u bënë në Kosovë (2024)",
+   "h": [
+    "Në 2010: 1.453. Numërimi ndryshoi në 2020, prandaj krahasimi është i përafërt."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2010"
+   ]
+  },
+  {
+   "id": "aeroporti",
+   "re": "aeroport|aeroplan",
+   "fj": "udhetar\\w*|aeroport\\w*|aeroplan\\w*|kaluan|kalojne|udhetojne|udhetuan|prishtin\\w*",
+   "v": "4.077.482",
+   "t": "udhëtarë kaluan nga aeroporti i Prishtinës (2024)",
+   "h": [
+    "Në 2008: 1.130.639."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kom": 1,
+   "kusht": "\\b(sa|udhetar)"
+  },
+  {
+   "id": "autoudhe",
+   "re": "autostrad|autoudh",
+   "fj": "km|kilometra|autostrad\\w*|autoudh\\w*",
+   "v": "137 km",
+   "t": "autostradë ka Kosova (2024)",
+   "h": [
+    "I njëjti numër që nga viti 2019.",
+    "Në 2010 nuk kishte asnjë kilometër."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2020",
+    "2010"
+   ],
+   "kusht": "^sa (km|kilomet|autostrad|autoudh)"
+  },
+  {
+   "id": "bizneset",
+   "re": "(biznes|firma|ndermarrj)\\w* .*(mbyll|hap|shua|reja|regjistr)|sa (biznese|firma|ndermarrje)",
+   "fj": "biznes\\w*|firma\\w*|ndermarrje\\w*|hapen|hapur|hapen|mbyllen|mbyllur|shuar|reja|regjistru\\w*|u|hapin|mbyllin",
+   "v": "12.051",
+   "t": "biznese të reja u regjistruan (2024)",
+   "h": [
+    "U mbyllën: 1.637.",
+    "Në 2008: 7.557 të reja dhe 943 të mbyllura."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2008"
+   ],
+   "kusht": "^sa"
+  },
+  {
+   "id": "para-shendetesi",
+   "re": "(par|buxhet|shpenz)\\w* .*shendet|shendet\\w* .*(par|buxhet)",
+   "fj": "para|shpenzon|shpenzojme|shpenzohen|shkojne|jep|buxhet\\w*|shendet\\w*|shteti|qeveria|ndahen",
+   "v": "€320 mln",
+   "t": "shpenzoi shteti për shëndetësinë (2024)",
+   "h": [
+    "Dhjetë cent nga çdo euro e shpenzuar.",
+    "Në 2020: €262 mln."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2020"
+   ]
+  },
+  {
+   "id": "para-arsim",
+   "re": "(par|buxhet|shpenz)\\w* .*arsim|arsim\\w* .*(par|buxhet)",
+   "fj": "para|shpenzon|shpenzojme|shpenzohen|shkojne|jep|buxhet\\w*|arsim\\w*|shteti|qeveria|ndahen",
+   "v": "€447 mln",
+   "t": "shpenzoi shteti për arsimin (2024)",
+   "h": [
+    "Katërmbëdhjetë cent nga çdo euro e shpenzuar.",
+    "Në 2020: €313 mln."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2020"
+   ]
+  },
+  {
+   "id": "para-ushtri",
+   "re": "(par|buxhet|shpenz)\\w* .*(ushtri|mbrojtj|fsk)|(ushtri|mbrojtj)\\w* .*(par|buxhet)",
+   "fj": "para|shpenzon|shpenzojme|shpenzohen|shkojne|jep|buxhet\\w*|ushtri\\w*|mbrojtj\\w*|fsk\\w*|shteti|qeveria|ndahen",
+   "v": "€114 mln",
+   "t": "shpenzoi shteti për mbrojtjen (2024)",
+   "h": [
+    "Në 2020: €60 mln."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024",
+    "2020"
+   ]
+  },
+  {
+   "id": "taksat-ku",
+   "re": "(taks|tatim|para)\\w* .*shko|ku shko\\w* .*(taks|tatim|para)",
+   "fj": "ku|shkojne|shkon|taks\\w*|tatim\\w*|para\\w*|mia|tona|shtetit|buxheti|shpenzohen",
+   "v": "",
+   "t": "Ku shkoi çdo 100 euro e shpenzuar nga shteti (2024)",
+   "h": [
+    "👵 Pensione e ndihma: €24.",
+    "🛣️ Ekonomi e rrugë: €18.",
+    "🏛️ Shërbime të përgjithshme: €16.",
+    "🎓 Arsim: €14.",
+    "🏥 Shëndetësi: €10.",
+    "👮 Polici, gjykata e zjarrfikës: €9.",
+    "Tjera: €9."
+   ],
+   "b": [
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2024"
+   ],
+   "kusht": "^ku\\b"
+  },
+  {
+   "id": "rryma-import",
+   "re": "rrym|energji",
+   "fj": "rrym\\w*|energji\\w*|elektrike|import\\w*|blejme|jashte|nga|eksport\\w*|shesim|mjaftueshme|prodhojme",
+   "v": "1.964 GWh",
+   "t": "rrymë importoi Kosova (2025)",
+   "h": [
+    "Mbuloi rreth 28 nga çdo 100 njësi që i duheshin vendit.",
+    "Në 2024: 1.385 GWh.",
+    "Eksportoi 377 GWh."
+   ],
+   "b": [
+    [
+     "ZRRE, Raporti Vjetor 2025",
+     "https://www.ero-ks.org/zrre/sites/default/files/Publikimet/Raportet%20Vjetor/ERO_Annual%20Report%202025%20-_0.pdf"
+    ]
+   ],
+   "y": [
+    "2025",
+    "2024"
+   ],
+   "kusht": "import|blejme|mjaftueshme|eksport|prodhojme"
+  },
+  {
+   "id": "ndihma-sociale",
+   "re": "ndihm\\w* social|(varfer|skamje)",
+   "fj": "njerez\\w*|veta|familje\\w*|jetojne|ne|marrin|merr|ndihm\\w*|sociale|varfer\\w*|skamje|varfra",
+   "v": "14.444",
+   "t": "familje morën ndihmë sociale (tetor 2026)",
+   "h": [
+    "Mesatarisht rreth €148 në muaj për familje (llogaritje jona).",
+    "Në 2024 ishin 18.121 familje, me 72.993 anëtarë.",
+    "Sa njerëz jetojnë në varfëri, nuk e kemi ende të verifikuar."
+   ],
+   "b": [
+    [
+     "ASK, skemat sociale, tetor 2026",
+     "https://askapi.rks-gov.net/Custom/d592150d-efd6-4fd9-864d-96278142b5b5.pdf"
+    ],
+    [
+     "ASK, Vjetari Statistikor 2025",
+     "https://askapi.rks-gov.net/Custom/19d9c9c5-5ce7-4e49-b968-10bddfbc9e39.pdf"
+    ]
+   ],
+   "y": [
+    "2026",
+    "2024"
+   ],
+   "kusht": "\\bsa\\b"
+  },
+  {
+   "id": "gra-deputete",
+   "re": "(gra|grave) .*(deputet|kuvend)|(deputet|kuvend)\\w* .*gra",
+   "fj": "gra|grave|deputete\\w*|kuvend\\w*|jane",
+   "v": "41 nga 120",
+   "t": "deputetë janë gra (2026)",
+   "h": [
+    "Kjo është 34 nga 100.",
+    "Ligji kërkon së paku 30 nga 100."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "deputete-nr",
+   "re": "deputet\\w* .*kuvend|kuvend\\w* .*deputet|^sa deputet",
+   "fj": "deputet\\w*|kuvend\\w*|ulese",
+   "v": "",
+   "t": "Kuvendi ka 120 deputetë",
+   "h": [
+    "100 zgjidhen nga të gjitha partitë; 20 ulëse u garantohen komuniteteve joshumicë.",
+    "Mandati zgjat katër vjet."
+   ],
+   "b": [
+    [
+     "PKIE 2024–2028",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2025/01/PKIE-2024-2028.pdf"
+    ]
+   ],
+   "y": [],
+   "kusht": "^sa"
+  },
+  {
+   "id": "mandati-kuvendit",
+   "re": "zgjat .*(kuvend|mandat)|(kuvend|mandat)\\w* .*zgjat",
+   "fj": "zgjat|kuvend\\w*|mandat\\w*|deputet\\w*",
+   "v": "",
+   "t": "Mandati i Kuvendit zgjat katër vjet",
+   "h": [
+    "Mund të përfundojë më herët, kur Kuvendi shpërndahet."
+   ],
+   "b": [],
+   "y": []
+  },
+  {
+   "id": "vizat",
+   "re": "\\bviza",
+   "fj": "viza\\w*|hoqen|hiqen|pa|liberaliz\\w*|levizim|udhetojme|kemi|duhen|ne|be|shengen|evrope|kur|ditet|duhet|udhetoj",
+   "v": "Po",
+   "t": "Udhëtojmë pa viza në zonën Shengen, nga 1 janari 2024",
+   "h": [
+    "Duhet pasaportë biometrike.",
+    "Deri në 90 ditë brenda çdo 180 ditëve.",
+    "Për të punuar ose jetuar atje duhet leje e veçantë."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2024",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2024/12/Kosovo-2024-Report.pdf"
+    ],
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": [],
+   "kusht": "hoq|hiq|\\bpa\\b|duhe|duhen|liberal|\\bkur\\b|kemi|ditet"
+  },
+  {
+   "id": "pavaresia",
+   "re": "pavares",
+   "fj": "kur|dita|dites|pavaresi\\w*|shpall\\w*|festohet|u",
+   "v": "",
+   "t": "Pavarësia u shpall më 17 shkurt 2008",
+   "h": [
+    "Dita e Pavarësisë festohet çdo 17 shkurt."
+   ],
+   "b": [],
+   "y": [],
+   "kusht": "\\bkur\\b|dita"
+  },
+  {
+   "id": "paga-13",
+   "re": "pag\\w* .*(13|trembedhjet)",
+   "fj": "pag\\w*|rrog\\w*|13|e|te|trembedhjete|kur|paguhet|pagua\\w*|jepet|merret|shtetit",
+   "v": "",
+   "t": "Paga e 13-të në sektorin publik u pagua në mars 2026",
+   "h": [
+    "Sipas Qeverisë, e morën rreth 85 mijë punonjës.",
+    "Më 17 nëntor 2026 Qeveria ndau edhe €64,7 milionë për të mbuluar mungesën që la kjo pagesë.",
+    "Për vitin 2027 nuk kemi gjetur vendim."
+   ],
+   "b": [
+    [
+     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+    ],
+    [
+     "Vendimet e mbledhjes së 12-të të Qeverisë",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/Vendimet-e-mbledhjes-se-12-te-te-Qeverise-se-Republikes-se-Kosoves.pdf"
+    ]
+   ],
+   "y": [
+    "2026"
+   ]
+  },
+  {
+   "id": "raporto-korrupsion",
+   "re": "(raporto|lajmero|denonco)\\w* .*korrup|korrup\\w* .*(raporto|lajmero|denonco)",
+   "fj": "ku|si|raporto\\w*|lajmero\\w*|denonco\\w*|korrup\\w*|mund",
+   "v": "",
+   "t": "Korrupsionin mund ta raportosh në tri vende",
+   "h": [
+    "1️⃣ Policia e Kosovës.",
+    "2️⃣ Prokuroria.",
+    "3️⃣ Agjencia për Parandalimin e Korrupsionit."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ]
+   ],
+   "y": []
+  },
+  {
+   "id": "apliko-femije",
+   "re": "(apliko|regjistro|merr)\\w* .*shtes\\w* .*femij",
+   "fj": "si|ku|aplikoj|aplikohet|regjistroj|regjistrohem|marr|per|shtes\\w*|femij\\w*",
+   "v": "",
+   "t": "Aplikimi për shtesat e fëmijëve bëhet në eKosova",
+   "h": [
+    "Nëse nuk mundesh vetë, kërko ndihmë në komunën tënde."
+   ],
+   "b": [
+    [
+     "Zyra Kombëtare e Auditimit, raporti 2025",
+     "https://zka-rks.org/cms/ReportFiles/2025_f55bfd12-deb7-4182-a525-d74fdb2a25fe.pdf"
+    ]
+   ],
+   "y": [],
+   "kusht": "^(si|ku)\\b"
+  },
+  {
+   "id": "voto-diaspora",
+   "re": "voto\\w* .*(diaspor|jasht)|(diaspor|jasht)\\w* .*voto",
+   "fj": "si|a|mund|voto\\w*|nga|ne|diaspor\\w*|jashte|vendit|ambasad\\w*|poste",
+   "v": "",
+   "t": "Nga jashtë votohet me postë ose në ambasadë e konsullatë",
+   "h": [
+    "Duhet të regjistrohesh më parë.",
+    "Afatet i shpall Komisioni Qendror i Zgjedhjeve (KQZ)."
+   ],
+   "b": [
+    [
+     "Komisioni Qendror i Zgjedhjeve",
+     "https://kqz-ks.org/"
+    ],
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2025",
+     "https://www.eeas.europa.eu/sites/default/files/2025/documents/Kosovo%202025%20Report_SQ.DOCX"
+    ],
+    [
+     "Zyra e Kryeministrit, «Të arriturat kryesore» 2021–2026 (shifra të vetë Qeverisë)",
+     "https://kryeministri.rks-gov.net/wp-content/uploads/2026/11/TE-ARRITURAT-KRYESORE-TE-QEVERISE-KURTI-2-2021-2026-2.pdf"
+    ]
+   ],
+   "y": []
+  },
+  {
+   "id": "ajri",
+   "re": "\\bajri",
+   "fj": "ajri\\w*|ndot\\w*|paster|cilesia|cfare|si",
+   "v": "",
+   "t": "Jo aq sa duhet për shëndetin (2025)",
+   "h": [
+    "😷 Ka rreth 2,3 herë më shumë grimca të vogla sesa këshillon Organizata Botërore e Shëndetësisë.",
+    "📅 Në Prishtinë (Rilindje) 43 ditë e kaluan kufirin ditor; lejohen 35.",
+    "✅ Mesatarja vjetore mbeti brenda kufirit që ka ligji i Kosovës."
+   ],
+   "b": [
+    [
+     "IQAir, renditja e vendeve 2025",
+     "https://www.iqair.com/world-most-polluted-countries"
+    ],
+    [
+     "AMMK, Raporti për gjendjen e ajrit 2025",
+     "https://ammk-rks.net/assets/cms/uploads/files/Raport%20per%20gjendjen%20e%20ajrit%202025.pdf"
+    ]
+   ],
+   "y": [
+    "2025"
+   ],
+   "kusht": "^(a|sa|si|cfare|cilesia)\\b"
+  },
+  {
+   "id": "gjykatat",
+   "re": "(gjyqtar|gjykates|(lend|rast)\\w* .*gjyk|gjyk\\w* .*(lend|rast))",
+   "fj": "gjyqtar\\w*|gjykat\\w*|gjyk\\w*|lend\\w*|raste\\w*|mbetur|mbeten|pazgjidhura|presin|ne|pa|zgjidhur|kane",
+   "v": "",
+   "t": "Kosova ka rreth 450 deri 467 gjyqtarë (2025)",
+   "h": [
+    "467 sipas Komisionit Evropian; 450 sipas ASK-së.",
+    "Numrin e lëndëve që presin nuk e kemi ende të verifikuar."
+   ],
+   "b": [
+    [
+     "Komisioni Evropian, Raporti për Kosovën 2026",
+     "https://www.parlament.gv.at/dokument/XXVIII/EU/101654/imfname_11697336.pdf"
+    ],
+    [
+     "ASK, Gratë dhe burrat në Kosovë 2024–2025",
+     "https://askapi.rks-gov.net/Custom/6a638822-16fb-4b7f-9f45-2352985f2226.pdf"
+    ],
+    [
+     "Këshilli Gjyqësor, të dhëna të hapura",
+     "https://odp.gjyqesori-rks.org/"
+    ]
+   ],
+   "y": [
+    "2025"
+   ],
+   "kusht": "\\bsa\\b"
+  },
+  {
+   "id": "shteti-pune",
+   "re": "(pun|zyrtar)\\w* .*(shtet|publik)",
+   "fj": "njerez\\w*|veta|punojne|punonjes\\w*|punetor\\w*|zyrtare\\w*|ne|shtet\\w*|sektorin|sektor\\w*|publik\\w*|administrat\\w*",
+   "v": "85.983",
+   "t": "njerëz merrnin pagë nga buxheti i shtetit (2025)",
+   "h": [
+    "Këtu hyjnë mësuesit, mjekët, policët, zyrtarët dhe anëtarët e kuvendeve komunale.",
+    "Për paga e shtesa u shpenzuan €910 milionë."
+   ],
+   "b": [
+    [
+     "Zyra Kombëtare e Auditimit, raporti për buxhetin 2025",
+     "https://zka-rks.org/cms/ReportFiles/2026_38e58174-6611-4b48-bdb7-ca63e2f79fcb.pdf"
+    ]
+   ],
+   "y": [
+    "2025"
+   ],
+   "kusht": "^sa"
+  },
+  {
    "id": "vdekje-trafik",
    "re": "(aksident|trafik|rrug)",
    "fj": "njerez\\w*|veta|persona|vdes\\w*|vdekur|vdiqen|vdekje\\w*|humb\\w*|jeten|aksident\\w*|trafik\\w*|rruge|rruget|komunikacion",

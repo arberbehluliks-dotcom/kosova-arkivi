@@ -5273,5 +5273,356 @@
   "ka": [
    "Ende jo"
   ]
+ },
+ {
+  "q": "Sa martesa ka?",
+  "ka": [
+   "16.075"
+  ],
+  "te_gjitha": [
+   "16.075"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa shkurorëzime ka?",
+  "ka": [
+   "2.146"
+  ],
+  "te_gjitha": [
+   "2.146"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa udhëtarë kaluan nga aeroporti?",
+  "ka": [
+   "4.077.482"
+  ],
+  "te_gjitha": [
+   "4.077.482"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa km autostradë kemi?",
+  "ka": [
+   "137 km"
+  ],
+  "te_gjitha": [
+   "137 km"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa biznese u mbyllën?",
+  "ka": [
+   "1.637"
+  ],
+  "te_gjitha": [
+   "1.637"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa para shpenzon shteti për shëndetësi?",
+  "ka": [
+   "€320 mln"
+  ],
+  "te_gjitha": [
+   "€320 mln"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa para shkojnë për arsim?",
+  "ka": [
+   "€447 mln"
+  ],
+  "te_gjitha": [
+   "€447 mln"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa para shkojnë për ushtrinë?",
+  "ka": [
+   "€114 mln"
+  ],
+  "te_gjitha": [
+   "€114 mln"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Ku shkojnë taksat e mia?",
+  "ka": [
+   "Arsim: €14"
+  ],
+  "te_gjitha": [
+   "Arsim: €14"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa rrymë importojmë?",
+  "ka": [
+   "1.964 GWh"
+  ],
+  "te_gjitha": [
+   "1.964 GWh"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz jetojnë në varfëri?",
+  "ka": [
+   "14.444"
+  ],
+  "te_gjitha": [
+   "14.444",
+   "nuk e kemi ende"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gra janë deputete?",
+  "ka": [
+   "41 nga 120"
+  ],
+  "te_gjitha": [
+   "41 nga 120"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa deputetë ka Kuvendi?",
+  "ka": [
+   "120"
+  ],
+  "te_gjitha": [
+   "120"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A hoqën vizat?",
+  "ka": [
+   "1 janari 2024"
+  ],
+  "te_gjitha": [
+   "1 janari 2024"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Kur paguhet paga e 13-të?",
+  "ka": [
+   "mars 2026"
+  ],
+  "te_gjitha": [
+   "mars 2026"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Kur është Dita e Pavarësisë?",
+  "ka": [
+   "17 shkurt"
+  ],
+  "te_gjitha": [
+   "17 shkurt"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Ku raportoj korrupsionin?",
+  "ka": [
+   "Policia"
+  ],
+  "te_gjitha": [
+   "Policia"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si votoj nga diaspora?",
+  "ka": [
+   "KQZ"
+  ],
+  "te_gjitha": [
+   "KQZ"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Si aplikoj për shtesa për fëmijë?",
+  "ka": [
+   "eKosova"
+  ],
+  "te_gjitha": [
+   "eKosova"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "A është i pastër ajri?",
+  "ka": [
+   "43 ditë"
+  ],
+  "te_gjitha": [
+   "43 ditë"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa gjykatës ka?",
+  "ka": [
+   "467"
+  ],
+  "te_gjitha": [
+   "467"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa njerëz punojnë në shtet?",
+  "ka": [
+   "85.983"
+  ],
+  "te_gjitha": [
+   "85.983"
+  ],
+  "nuk": [
+   "undefined",
+   "NaN"
+  ]
+ },
+ {
+  "q": "Sa martesa u bënë në Gjakovë?",
+  "ka": [],
+  "nuk": [
+   "16.075",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa fëmijë nga martesat ka?",
+  "ka": [],
+  "nuk": [
+   "16.075",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa udhëtarë kaluan me tren?",
+  "ka": [],
+  "nuk": [
+   "4.077.482",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa biznese u hapën në Pejë?",
+  "ka": [],
+  "nuk": [
+   "12.051",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa para shpenzon Prizreni për arsim?",
+  "ka": [],
+  "nuk": [
+   "€447",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa gra punojnë në arsim?",
+  "ka": [],
+  "nuk": [
+   "€447",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Sa kushton viza për Amerikë?",
+  "ka": [],
+  "nuk": [
+   "zonën Shengen",
+   "undefined"
+  ]
+ },
+ {
+  "q": "Kur përfundon autostrada për Gjilan?",
+  "ka": [],
+  "nuk": [
+   "137 km",
+   "undefined"
+  ]
  }
 ]

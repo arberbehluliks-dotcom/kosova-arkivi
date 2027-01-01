@@ -840,3 +840,11 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Nuk u përdor: humbja e ujit 63% (2024, ARRU), sepse del vetëm në draftin e pamiratuar të rishikimit të SKZH-së. Të gjendet raporti i ARRU-së.
 - Mbetet: paga e mësuesit dhe e zyrtarëve, numri i veturave (MPB), tarifat e kopshteve; rezultati i KQZ-së për 7.6.2026 të arkivohet me lidhje; shpërndarja e ulëseve vjen nga të dhënat e mëparshme të faqes.
 - Asnjë status aktiviteti ose mënyrë numërimi nuk u ndryshua.
+
+## 1.1.2027 (103) — «Pyete Kosovën», raundi i dytë (v269)
+- 52 pyetje të tjera të përditshme. 23 përgjigje të reja: martesat, shkurorëzimet, aeroporti, autoudhët, bizneset, shpenzimet për shëndetësi/arsim/mbrojtje, ku shkojnë taksat, importi i rrymës, ndihma sociale, gratë deputete, vizat, paga e 13-të, ajri, gjyqtarët, sa veta paguan shteti etj.
+- Rishikimi i pavarur gjeti 2 gabime (paga e 13-të: mbledhja 12, jo 13, dhe u pagua në mars 2026; rryma: rrjedhat fizike ishin marrë si blerje) dhe shifra më të reja (ndihma sociale tetor 2026: 14.444 familje; 85.983 në listën e pagave, ZKA). U ndreqën para publikimit.
+- Në radhën e robotit: ARRU 2024 (humbja e ujit: 61% në 2023, 63% në 2024, f. 17–18), ASK Transporti 2024 (411.372 vetura), Ligji 08/L-196 dhe 08/L-332. Hyjnë në përgjigje vetëm pasi kopja të lexohet në arkiv. Paga = (koeficienti + 1) × €110 (Ligji i buxhetit 2026, nenet 30–31); metoda përputhet me pagat e mjekëve dhe infermierëve që jep Qeveria.
+- KQZ: ulëset e 7.6.2026 (53/22/18/7) u konfirmuan te resultsparliamentary2026.kqz-ks.org.
+- Pret pronarin: te vendimet e Qeverisë, fjalia për pagën e 13-të thotë «Nuk kemi ende dëshmi se është paguar»; tani ka dëshmi (mars 2026). Mesazhi: «Përditëso fjalinë për pagën e 13-të».
+- Nuk u gjet: numri i lëndëve që presin (KGJK ka vetëm platformë dinamike; raporti i fundit i gjetur është i vitit 2023), shkalla e varfërisë, udhëtarët e vitit 2025 në dokument të ASK-së.
