@@ -62,6 +62,7 @@ with sync_playwright() as p:
         g.goto("about:blank"); g.goto(f"{B}/site/index.html#access_token=a&refresh_token=b&expires_in=3600"); g.wait_for_timeout(1500)
         if bool(g.evaluate("!!ACC.s")) != pret: gab.append(f"lidhja për {em}: pritej {pret}")
         if pret:
+            g.wait_for_selector("#accout", state="attached", timeout=15000)   # 1.1.2027: serveri i ngadaltë i GitHub-it e shfaq butonin pas 1,5 s
             g.evaluate("document.getElementById('accout').click()"); g.wait_for_timeout(300)
             if g.evaluate("localStorage.getItem('mp_s')") or g.evaluate("!!ACC.s"): gab.append("dalja nuk e pastroi pajisjen")
         k.close()
