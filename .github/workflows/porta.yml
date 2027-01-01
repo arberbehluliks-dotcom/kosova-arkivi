@@ -38,7 +38,7 @@ jobs:
           GJENDJA: ${{ steps.k.outcome }}
         run: |
           T="❌ Porta e cilësisë nuk kaloi"
-          N=$(gh issue list --state open --search "in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
+          N=$(gh issue list --state open --search "author:app/github-actions in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
           if [ "$GJENDJA" = "success" ]; then
             [ -n "$N" ] && gh issue close "$N" --comment "✅ Kontrollet kaluan sërish (commit ${GITHUB_SHA::7})." || true
             exit 0

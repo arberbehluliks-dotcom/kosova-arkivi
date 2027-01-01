@@ -1,3 +1,4 @@
+-- KUJDES: ky skedar është historik (skema e parë). Pas tij ekzekutohet supabase/siguria-2027.sql, që e kodon fjalëkalimin.
 -- Pasqyra e Kosovës: statistika anonime e pyetësorëve (vetëm numëratorë, pa të dhëna individuale)
 -- Ekzekutoje te Supabase > SQL Editor. Pastaj kopjo "Project URL" dhe "anon public key" te site/index.html (MPCLOUD).
 create table if not exists pr_counts (
@@ -45,12 +46,12 @@ insert into admin_cfg(k, v) values ('admin', 'ZGJIDH-NJE-FJALEKALIM-TE-GJATE') o
 
 create or replace function get_prio(kk text) returns table(fusha text, w smallint, n bigint) language plpgsql security definer set search_path = public as $$
 begin
-  if not exists (select 1 from admin_cfg where k = 'admin' and v = kk) then raise exception 'denied'; end if;
+  if not admin_kontrollo(kk) then return; end if;
   return query select c.fusha, c.w, c.n from pr_counts c;
 end $$;
 create or replace function get_km(kk text) returns table(ceshtja text, pergjigjja text, n bigint) language plpgsql security definer set search_path = public as $$
 begin
-  if not exists (select 1 from admin_cfg where k = 'admin' and v = kk) then raise exception 'denied'; end if;
+  if not admin_kontrollo(kk) then return; end if;
   return query select c.ceshtja, c.pergjigjja, c.n from km_counts c;
 end $$;
 

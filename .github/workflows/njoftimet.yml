@@ -40,7 +40,7 @@ jobs:
         run: |
           T="⏸️ Njoftimet presin miratimin"
           P=$(python3 -c "import json;print((json.load(open('data/njoftimet.json')).get('pezull') or {}).get('numri',0))")
-          N=$(gh issue list --state open --search "in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
+          N=$(gh issue list --state open --search "author:app/github-actions in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
           if [ "$P" = "0" ]; then [ -n "$N" ] && gh issue close "$N" --comment "✅ U zgjidh." || true; exit 0; fi
           [ -n "$N" ] && exit 0
           python3 -c "import json;p=json.load(open('data/njoftimet.json'))['pezull'];print(f\"{p['numri']} gjëra ndryshuan njëherësh. Asgjë nuk u dërgua. Shkruaji Claude: «Shiko njoftimet pezull».\n\");[print('-',x['t'],'—',x['b']) for x in p['shembuj']]" > /tmp/t.md

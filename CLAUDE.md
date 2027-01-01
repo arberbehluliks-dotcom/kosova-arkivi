@@ -10,6 +10,17 @@
 
 - **FMN, Eurostat dhe Banka Qendrore Evropiane kontrollohen gjithmonë** (rregull i pronarit, 25.12.2026): para çdo shifre ekonomike shihet botimi i fundit i secilës (FMN: World Economic Outlook, prill dhe tetor, dhe Neni IV; Eurostat: seritë me `geo=XK` dhe eurozona; BQE: parashikimet e marsit, qershorit, shtatorit dhe dhjetorit). Roboti i pyet çdo ditë (`motor/nderkombetare.py` → `data/nderkombetare.json`) dhe «Roja» njofton për vlerë të re. Shifra ndryshohet vetëm pasi lexohet në burim; të dhënat për eurozonën përdoren vetëm si krahasim dhe shënohen si të tilla.
 
+## Siguria (rregull i pronarit, 1.1.2027: gabimet e sigurisë nuk guxojnë të përsëriten; përgjegjësia është e Claude-it)
+
+1. Fjalëkalimet dhe çelësat ruhen vetëm të koduar (bcrypt) ose si sekrete të shërbimit; kurrë si tekst në bazë, kod ose bisedë.
+2. Tabelë e re: RLS aktiv dhe asnjë leje për `anon`/`authenticated`, përveç asaj që i duhet faqes. Funksion i ri `security definer`: `search_path` i caktuar, hyrjet e kontrolluara, kufi i vetin (`kufiri_nr`), leje vetëm për rolin që e përdor.
+3. Edge Function e re: thirrësi vërtetohet para çdo pune; nuk kthehen mesazhe të brendshme gabimi.
+4. Teksti nga përdoruesi ose nga jashtë kalon nëpër `esc()`; pa `onclick` në HTML; CSP pa `unsafe-inline` për skriptet.
+5. Veprimet e GitHub-it fiksohen me SHA; workflow-i merr vetëm lejet që i duhen.
+6. Pas çdo ndryshimi në bazë: këshilltari i sigurisë i Supabase dhe provë si rol `anon`. Gjetja e re i thuhet pronarit menjëherë, edhe kur gabimi është i Claude-it.
+7. `motor/test_siguria.py` është pjesë e portës; çdo dobësi e gjetur bëhet së pari test, pastaj rregullohet.
+8. Ndryshimet e llogarive, pagesave ose të dhënave personale rishikohen para publikimit nga një agjent i veçantë që nuk e ka parë punën.
+
 ## Gatishmëria për App Store dhe Google Play (e detyrueshme për çdo ndryshim)
 
 Platforma do të publikohet si aplikacion në App Store dhe Google Play. Çdo punë në këtë depo duhet të ruajë pranueshmërinë e saj:

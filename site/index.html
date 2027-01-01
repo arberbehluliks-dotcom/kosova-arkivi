@@ -1,5 +1,5 @@
 <!doctype html><!-- © 2026 Pasqyra e Kosovës. Të gjitha të drejtat e rezervuara. Ndalohet kopjimi i kodit, dizajnit dhe metodologjisë pa leje me shkrim. -->
-<html lang="sq"><head><meta charset="utf-8"><meta name="mp-origin" content="Pasqyra e Kosovës · mp-d281e2765019ec47 · © 2026"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UkLd1Pdw0RoV1rdZU8AoqTx4XRklGsVBGaMs60ueT4k=' 'sha256-anelg7vx2qaiq4zfcVx1oZhV9ihudGW9QX2aP6JdY5I=' 'sha256-O59z5jZI6zCpd3YE9SVIdOBQsb8yn9iTJtVXrT5bed4=' 'sha256-uhECnLQxo+1DcJU/M/qI/ZVUn2HpAHjK5EXjjn2rW0M=' 'sha256-iAb7GMv53N2585/BB3w3gRdJ7o5RKGXGm1FjGETHX04=' 'sha256-TWgj04RToACbmRQuyYMW/mxj/BZex1bBovXe3CuJb8k=' 'sha256-cyTpj60xr8kb5m36VWSYVKOr2B1zDHcN74Hq0NMWPLk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://chhmoyqhhcvqudaewnjw.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><script>if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location=window.self.location.href}catch(e){}}</script><meta name="robots" content="noindex, nofollow"><!--PROVË: hiqe noindex në ditën e lansimit (data pa u caktuar)--><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}.epr{border:1px solid var(--line,#d9e0ee);border-radius:14px;padding:14px;margin:0 0 14px;background:var(--surface)}
+<html lang="sq"><head><meta charset="utf-8"><meta name="mp-origin" content="Pasqyra e Kosovës · mp-d281e2765019ec47 · © 2026"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UkLd1Pdw0RoV1rdZU8AoqTx4XRklGsVBGaMs60ueT4k=' 'sha256-Rb9FO9dNC8jPCuEbkY7JCImdeGH0mTkdeN22HOpI5kQ=' 'sha256-O59z5jZI6zCpd3YE9SVIdOBQsb8yn9iTJtVXrT5bed4=' 'sha256-uhECnLQxo+1DcJU/M/qI/ZVUn2HpAHjK5EXjjn2rW0M=' 'sha256-iAb7GMv53N2585/BB3w3gRdJ7o5RKGXGm1FjGETHX04=' 'sha256-TWgj04RToACbmRQuyYMW/mxj/BZex1bBovXe3CuJb8k=' 'sha256-cyTpj60xr8kb5m36VWSYVKOr2B1zDHcN74Hq0NMWPLk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://chhmoyqhhcvqudaewnjw.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'"><script>if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location=window.self.location.href}catch(e){}}</script><meta name="robots" content="noindex, nofollow"><!--PROVË: hiqe noindex në ditën e lansimit (data pa u caktuar)--><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}.epr{border:1px solid var(--line,#d9e0ee);border-radius:14px;padding:14px;margin:0 0 14px;background:var(--surface)}
 .epr h3{margin:0 0 8px;font-size:16px}.epr-top{display:flex;gap:10px;align-items:center;margin-bottom:10px}.epr-top b{flex:none;white-space:nowrap;font-size:30px;color:var(--bad-fill,#c0392b)}.epr-top span{font-size:13px;color:var(--muted,#5b6577)}
 .epr-bars{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;height:190px}.epr-c{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative;gap:2px}
 .epr-bar{width:100%;max-width:44px;background:var(--brand,#1c4fd7);border-radius:6px 6px 0 0;min-height:4px}.epr-v{font-size:13px}.epr-y{font-size:12px;font-weight:600}.epr-d{font-size:11px;color:var(--muted,#5b6577)}
@@ -9372,12 +9372,29 @@ function accEnsure() {
   return fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/token?grant_type=refresh_token", { method: "POST", headers: { apikey: MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: ACC.s.refresh_token }) })
     .then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && accSession(j)) return true; ACC.s = null; accStore(null); return false; }).catch(function () { return false; });
 }
+/* Hyrja me lidhje nga emaili pranohet vetëm nëse ky shfletues e kërkoi brenda orës së fundit dhe për të njëjtin email.
+   Kështu askush nuk mund të të fusë në llogarinë e vet me një lidhje të dërguar. */
+function accKerk(v) { try { if (v) localStorage.setItem("mp-kerk", JSON.stringify(v)); else if (v === null) localStorage.removeItem("mp-kerk"); else return JSON.parse(localStorage.getItem("mp-kerk") || "null"); } catch (e) {} return null; }
 function accHash() {
   var h = location.hash || ""; if (h.indexOf("access_token=") < 0) return false;
-  var p = {}; h.replace(/^#/, "").split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) p[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); });
   try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
-  if (p.access_token) { accSession({ access_token: p.access_token, refresh_token: p.refresh_token, expires_in: +p.expires_in || 3600 }); return true; }
-  return false;
+  var p = {}, k = accKerk();
+  try { h.replace(/^#/, "").split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) p[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); }); } catch (e) { return false; }
+  if (ACC.s) return false;
+  if (!p.access_token || !k || !k.e || Date.now() - k.t > 36e5) { ACC.msg = "Lidhja nuk u kërkua nga ky shfletues. Kërko një kod të ri."; return true; }
+  ACC.msg = "Po hyjmë …";
+  fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/user", { headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + p.access_token } }).then(function (r) { return r.ok ? r.json() : null; }).then(function (u) {
+    if (u && u.email && u.email.toLowerCase() === k.e) { accSession({ access_token: p.access_token, refresh_token: p.refresh_token, expires_in: +p.expires_in || 3600, user: u }); accKerk(null); ACC.msg = "U hyre me sukses."; rapIme(); }
+    else ACC.msg = "Lidhja nuk vlen për këtë email. Kërko një kod të ri.";
+    drawAcc();
+  }).catch(function () { ACC.msg = "Nuk u lidh me shërbimin. Provo përsëri."; drawAcc(); });
+  return true;
+}
+/* Dalja: seanca mbyllet edhe në server dhe në pajisje nuk mbetet porosia ose raporti (p.sh. telefon i përbashkët) */
+function accPastro() {
+  ACC.s = null; RAPM = null; accStore(null); accKerk(null); ACC.em = "";
+  try { localStorage.removeItem("mp-rap"); sessionStorage.removeItem("mp-rapl"); } catch (e) {}
+  $("rapout").innerHTML = ""; RAP.x = ""; RAP.q = ""; RAP.m = ""; drawRap();
 }
 function accKomOpts(sel) { return '<option value="">Zgjidh komunën</option>' + KOM.map(function (k) { return '<option' + (k[0] === sel ? " selected" : "") + '>' + esc(k[0]) + '</option>'; }).join(""); }
 function drawAcc() {
@@ -9414,11 +9431,11 @@ document.addEventListener("submit", function (e) {
     var em = $("accmail").value.trim(); if (Date.now() < ACC.wait) { ACC.msg = "Prit pak para se të kërkosh kod tjetër."; return drawAcc(); }
     ACC.wait = Date.now() + 30000; ACC.msg = "";
     fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/otp", { method: "POST", headers: { apikey: MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify({ email: em, create_user: true }) })
-      .then(function (r) { ACC.em = em; if (r.ok) { ACC.st = "code"; ACC.msg = "Kodi u dërgua."; } else { ACC.msg = r.status === 429 ? "Shumë kërkesa. Provo pas pak." : "Nuk u dërgua kodi. Kontrollo emailin dhe provo përsëri."; } drawAcc(); })
+      .then(function (r) { ACC.em = em; if (r.ok) { accKerk({ e: em.toLowerCase(), t: Date.now() }); ACC.st = "code"; ACC.msg = "Kodi u dërgua."; } else { ACC.msg = r.status === 429 ? "Shumë kërkesa. Provo pas pak." : "Nuk u dërgua kodi. Kontrollo emailin dhe provo përsëri."; } drawAcc(); })
       .catch(function () { ACC.msg = "Nuk u lidh me shërbimin. Provo përsëri."; drawAcc(); });
   } else if (id === "accf2") {
     fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/verify", { method: "POST", headers: { apikey: MPCLOUD.key, "Content-Type": "application/json" }, body: JSON.stringify({ type: "email", email: ACC.em, token: $("acccode").value.trim() }) })
-      .then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && accSession(j)) { ACC.msg = "U hyre me sukses."; ACC.st = "mail"; rapIme(); } else ACC.msg = "Kodi nuk është i saktë ose ka skaduar."; drawAcc(); })
+      .then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { if (j && accSession(j)) { accKerk(null); ACC.msg = "U hyre me sukses."; ACC.st = "mail"; rapIme(); } else ACC.msg = "Kodi nuk është i saktë ose ka skaduar."; drawAcc(); })
       .catch(function () { ACC.msg = "Nuk u lidh me shërbimin. Provo përsëri."; drawAcc(); });
   } else {
     var temat = Array.prototype.map.call(document.querySelectorAll('#accf3 input[name=tema]:checked'), function (x) { return x.value; });
@@ -9436,11 +9453,11 @@ document.addEventListener("change", function (e) { if (e.target.id === "acckom")
 document.addEventListener("click", function (e) {
   var id = e.target.id;
   if (id === "accback") { ACC.st = "mail"; ACC.msg = ""; drawAcc(); }
-  else if (id === "accout") { ACC.s = null; RAPM = null; accStore(null); $("rapout").innerHTML = ""; ACC.msg = "Dole nga llogaria."; drawAcc(); }
+  else if (id === "accout") { if (ACC.s) fetch(MPCLOUD.url.replace(/\/$/, "") + "/auth/v1/logout?scope=local", { method: "POST", headers: { apikey: MPCLOUD.key, Authorization: "Bearer " + ACC.s.access_token } }).catch(function () {}); accPastro(); ACC.msg = "Dole nga llogaria."; drawAcc(); }
   else if (id === "accdel") {
     if (e.target.dataset.sure !== "1") { e.target.dataset.sure = "1"; e.target.textContent = RAPM && (RAPM.abonim || RAPM.raportet.length) ? "Konfirmo: fshihet edhe qasja e paguar" : "Konfirmo: fshi përgjithmonë"; return; }
     accEnsure().then(function () { return accFetch("/rest/v1/rpc/fshi_llogarine", { method: "POST", body: "{}" }); })
-      .then(function (r) { if (r.ok) { ACC.s = null; RAPM = null; accStore(null); ACC.msg = "Llogaria dhe të dhënat u fshinë."; } else ACC.msg = "Nuk u fshi. Provo përsëri."; drawAcc(); })
+      .then(function (r) { if (r.ok) { accPastro(); ACC.msg = "Llogaria dhe të dhënat u fshinë."; } else ACC.msg = "Nuk u fshi. Provo përsëri."; drawAcc(); })
       .catch(function () { ACC.msg = "Nuk u lidh me shërbimin."; drawAcc(); });
   }
 });
@@ -9604,7 +9621,7 @@ IDX.push({ t: "acc", title: "Raporti im: llogari me email", ctx: "Raport i detaj
 IDX.push({ t: "bes", title: "Besimi në institucione (Barometri i Sigurisë 2026)", ctx: "Sa u besojnë qytetarët FSK-së, Policisë, Qeverisë, gjykatave", kw: "besimi institucione barometri sigurisë qkss fsk policia qeveria gjykatat partitë kërcënime dezinformim" });
 IDX.push({ t: "skzh", title: "Strategjia Kombëtare për Zhvillim 2030", ctx: "Synimet 2030 dhe aktivitetet e PKZH 2025–2027", kw: "strategjia kombëtare zhvillim 2030 skzh plani synime aktivitete" });
 }
-drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawBes(); drawSkzhPk(); drawSkzhTr(); drawMap(); if (accHash()) { ACC.msg = "U hyre me sukses."; MODE = "acc"; } drawZot(); drawQual(); drawAud();
+drawKom(); drawChips(); drawEuPage(); drawEco(); drawRank(); drawP30(); drawChain(); drawSkzh(); drawBes(); drawSkzhPk(); drawSkzhTr(); drawMap(); if (accHash()) MODE = "acc"; drawZot(); drawQual(); drawAud();
 IDX.forEach(function (r) { r.h = norm(r.title + " " + r.ctx + " " + (r.pill ? r.pill.l : "") + " " + (r.kw || "") + " " + TYPE[r.t]); });
 render();
 

@@ -41,7 +41,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           T="⚠️ Roja: probleme në platformë"
-          N=$(gh issue list --state open --search "in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
+          N=$(gh issue list --state open --search "author:app/github-actions in:title \"$T\"" --json number --jq '.[0].number' 2>/dev/null || true)
           if grep -q "kodi=0" /tmp/kodi; then
             [ -n "$N" ] && gh issue close "$N" --comment "✅ Roja nuk gjeti më probleme." || true
             exit 0

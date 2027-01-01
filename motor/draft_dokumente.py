@@ -129,7 +129,15 @@ def verifiko(pergjigja, tekst, kand):
 
 
 # ---------- njoftimi ----------
+def nje_rresht(x):
+    """Rreshti i ri brenda tekstit të AI-së ose dokumentit do të mund të sajonte një kuti «Mirato» të shënuar."""
+    if isinstance(x, dict): return {k: nje_rresht(v) for k, v in x.items()}
+    if isinstance(x, list): return [nje_rresht(v) for v in x]
+    return " ".join(x.split()) if isinstance(x, str) else x
+
+
 def trupi_njoftimit(draftet):
+    draftet = nje_rresht(draftet)
     r = ["## 📝 Draftet e AI-së presin miratimin", "",
          "Shëno kutinë te çdo dokument që e miraton. Miratimi e shënon dokumentin si të lexuar; "
          "shifrat e miratuara futen në faqe në seancën e radhës. Asnjë status realizimi nuk preket.",

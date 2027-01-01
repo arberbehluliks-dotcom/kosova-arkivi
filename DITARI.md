@@ -770,6 +770,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Funksionet:** `arkivo` u mbyll (410); `arkivi-ngarko` pranon vetëm workflow-n `arkivo.yml` nga `main` (token OIDC i GitHub-it, pa sekret të ruajtur).
 - **Faqja:** CSP me vula SHA-256 (`motor/csp.py`, thirret nga `ndertimi.py`), pa `unsafe-inline` për skriptet; faqja nuk shfaqet brenda një faqeje tjetër. Pas çdo ndryshimi në HTML ekzekutohet `python3 motor/ndertimi.py`, përndryshe skripti bllokohet. Mos përdor `onclick="…"` në HTML.
 - **GitHub:** veprimet e workflow-ve të fiksuara me SHA. Testi i ri `motor/test_siguria.py` është pjesë e portës.
+- **Rishikimi i pavarur (v266), asgjë kritike, pa XSS; u rregulluan:** lidhja e hyrjes e pakërkuar (login CSRF), pastrimi i pajisjes pas daljes, memoria e aplikacionit fqinj, kufiri i provave të fjalëkalimit (600/min) dhe i regjistrimeve për njoftime (60/min), njoftimet e rreme në GitHub, vetëmiratimi i drafteve të AI-së, `</script` te të dhënat.
+- **Mbetet hapur:** pajisjet me çelës të pavlefshëm te `njoftimet` nuk fshihen vetë (duhet ndryshim te Edge Function); CAPTCHA për kodin me email, raportet e gabimeve dhe «Pyete Kosovën» me AI; rishikimi i funksioneve të pagesës brenda Supabase nga një i tretë.
 - **Mbetet te pronari:** hyrja me dy hapa (GitHub, Supabase, emaili), domeni i veçantë (github.io ndahet me «Hap pas Hapi»; pa domen nuk vihen as titujt HTTP), mbrojtja e degës `main` nga fshirja dhe push-i i detyruar, ndryshimi i fjalëkalimit të panelit (i vjetri qëndroi i pakoduar deri sot), «Pastro historikun».
 - **Mbetet si kufizim:** stilet kanë ende `unsafe-inline`; kufijtë janë për krejt faqen, jo për secilin vizitor (që të mos mblidhen IP).
 

@@ -17,6 +17,7 @@ create or replace function public.admin_kontrollo(kk text) returns boolean langu
 declare m timestamptz := date_trunc('minute', now());
 begin
   if kk is null or char_length(kk) not between 16 and 72 then return false; end if;
+  if kufiri_nr('admin') > 600 then return false; end if;  -- mbron bazën nga vërshimi; pronarin nuk e prek në përdorim normal
   if exists (select 1 from admin_cfg a where a.k = 'admin' and a.v = extensions.crypt(kk, a.v)) then return true; end if;
   insert into rl_fail(minuta, c) values (m, 1) on conflict (minuta) do update set c = rl_fail.c + 1;
   delete from rl_fail where minuta < now() - interval '1 hour';
@@ -48,6 +49,7 @@ begin
     n := replace(d, a || x.r, x.v || ' := kufiri_nr(''' || x.l || ''');');
     if n = d then raise exception 'nuk u gjet kufiri te %', x.f; end if;
     if x.l = 'gab' then n := replace(n, 'if k > 300 then', 'if k > 20 then'); end if;
+    if x.l = 'push' then n := replace(n, 'if c > 300 then', 'if c > 60 then'); end if;
     execute n;
   end loop;
 end $$;

@@ -86,7 +86,8 @@ def ngarko_qellimet(dosja):
     return out
 
 def ser(v, forma, name):
-    j = lambda x: json.dumps(x, ensure_ascii=False)
+    # «</script» ose «<!--» brenda të dhënave nuk guxon ta mbyllë skriptin
+    j = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/").replace("<!--", "\\u003c!--")
     if forma == "dict":
         return "var %s = {\n%s\n};" % (name, ",\n".join("  %s: %s" % (j(k), j(x)) for k, x in v.items()))
     if forma == "list":
