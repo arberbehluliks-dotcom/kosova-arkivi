@@ -863,3 +863,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Çdo kartë: pyetje, përgjigje e shkurtër, një fjali, një figurë. Teksti i plotë, grafiku ndër vite dhe burimet hapen te «Hollësitë dhe burimi». Shifrat, ngjyrat dhe numërimi i statuseve nuk ndryshuan; «Ngadalë» (BE) shënohet si përmbledhja jonë.
 - Test i ri në portë: `motor/test_kartat.py` (fjalët, burimet, pajtimi i shifrës së thjeshtë me të plotën). Kur ndryshohet një shifër te `B` në `drawBoard`, ndryshohet edhe te `THJ`.
 - Mënyra e punës për pamjen: një hap në herë; ndryshimet e mëdha i tregohen pronarit me foto para publikimit.
+- v274: shiriti i kartave «X nga 100» tregon X (më parë tregonte afërsinë me synimin: 45 nga 100 dukej pothuajse plot). Rasti është te testi.

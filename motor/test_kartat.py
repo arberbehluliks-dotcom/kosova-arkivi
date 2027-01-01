@@ -12,6 +12,9 @@ with sync_playwright() as p:
     for q, v, t in g.evaluate("BOARDDATA.map(b => [b.q, b.v, (BOARDTHJ[b.q] || {}).v || ''])"):
         if not t: gab.append(f"{q}: pa përgjigje të thjeshtë")
         elif q not in ("Rruga drejt BE-së", "Gjyqësori") and abs(nr(v) - nr(t)) > 0.51: gab.append(f"{q}: shifra e thjeshtë «{t}» nuk pajtohet me «{v}»")
+    # shiriti i një karte «X nga 100» tregon X, jo largësinë nga synimi
+    for t, w in g.evaluate("[...document.querySelectorAll('#board details.kb')].map(d => [d.querySelector('.kb-v').textContent, d.querySelector('.kb-t i') ? parseFloat(d.querySelector('.kb-t i').style.width) : null])"):
+        if w is not None and " nga 100" in t and abs(nr(t) - w) > 1: gab.append(f"«{t}»: shiriti tregon {w}%")
     for i, (w, lidhje, gj) in enumerate(g.evaluate("""[...document.querySelectorAll('#board details.kb')].map(d => { d.open = true; const a = d.innerText.split(/\\s+/).length, l = [...d.querySelectorAll('a')].filter(x => x.checkVisibility()).length;
             const h = d.querySelector('.kb-h'); h.open = true; const n = h.querySelectorAll('a').length; h.open = false; d.open = false; return [a, l, n]; })""")):
         if w > 60: gab.append(f"karta {i + 1}: {w} fjalë kur hapet (kufiri 60)")
