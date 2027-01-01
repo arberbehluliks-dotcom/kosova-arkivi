@@ -1,5 +1,5 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "ndryshime": [],
  "prova": [],
  "perputhen": [
@@ -177,11 +177,11 @@
   },
   {
    "burimi": "gzk-buxheti-2026",
-   "gabim": "ConnectTimeout te faqja zyrtare; rezerva dështoi: kopja e Internet Archive është e vjetër (2026-11-19, 42 ditë)"
+   "gabim": "ConnectTimeout te faqja zyrtare; rezerva dështoi: kopja e Internet Archive është e vjetër (2026-11-19, 43 ditë)"
   },
   {
    "burimi": "gzk-buxheti-2026-rishikimi",
-   "gabim": "ConnectTimeout te faqja zyrtare; rezerva dështoi: HTTP Error 404: NOT FOUND"
+   "gabim": "ConnectTimeout te faqja zyrtare; rezerva dështoi: <urlopen error [Errno 111] Connection refused>"
   }
  ]
 }
