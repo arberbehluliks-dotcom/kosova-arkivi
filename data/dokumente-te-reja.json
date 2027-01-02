@@ -1699,6 +1699,17 @@
    "data": "2026-12-31",
    "gjetur": "2027-01-01",
    "lexuar": false
+  },
+  {
+   "id": "qeveria",
+   "institucioni": "Qeveria / Kryeministria",
+   "titulli": "Vendimet e mbledhjes së 28-të të Qeverisë",
+   "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Vendimet-e-mbledhjes-se-28-te-te-Qeverise-se-Republikes-se-Kosoves.pdf",
+   "faqja": "https://kryeministri.rks-gov.net/dokumente/",
+   "data": "2027-01-01",
+   "mbledhja": 28,
+   "gjetur": "2027-01-02",
+   "lexuar": false
   }
  ],
  "pa_sitemap": {
@@ -1755,5 +1766,5 @@
   "k-zubinpotok": "sitemap: URLError",
   "k-zvecan": "sitemap: URLError"
  },
- "kontrolluar": "2027-01-01"
+ "kontrolluar": "2027-01-02"
 }
