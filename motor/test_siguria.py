@@ -62,6 +62,9 @@ with sync_playwright() as p:
         if bool(g.evaluate("!!ACC.s")) != pret: gab.append(f"lidhja për {em}: pritej {pret}")
         if pret:
             g.wait_for_selector("#accout", state="attached", timeout=15000)   # 1.1.2027: serveri i ngadaltë i GitHub-it e shfaq butonin pas 1,5 s
+            # 2.1.2027: një përgjigje e papritur e llogarisë («[]») e bllokonte faqen dhe dalja nuk shihej; radha e përgjigjeve nuk ka rëndësi
+            g.evaluate("rapIme()"); g.wait_for_timeout(600); g.evaluate("drawAcc()"); g.wait_for_timeout(600)
+            if not g.evaluate("!!document.getElementById('accout')"): gab.append("dalja nuk shihet kur llogaria kthen përgjigje të papritur"); k.close(); continue
             g.evaluate("document.getElementById('accout').click()"); g.wait_for_timeout(300)
             if g.evaluate("localStorage.getItem('mp_s')") or g.evaluate("!!ACC.s"): gab.append("dalja nuk e pastroi pajisjen")
         k.close()

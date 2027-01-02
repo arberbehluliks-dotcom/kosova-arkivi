@@ -917,3 +917,4 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Raportuar nga pronari** (foto 1.1., 23:15): te «Orientimi im» fjalët priteshin në mes («Sigur-ia»). Te partitë ishte ndrequr në v280; i njëjti gabim u gjet te dokumentet e komunave, buxheti i komunave, BE-ja, Strategjia dhe «Ndër vite» në telefona të ngushtë.
 - Shkaku: `overflow-wrap: anywhere`, që e lejon kolonën të ngushtohet nën gjerësinë e fjalës. U zëvendësua me `break-word`. Te orientimi zerot nuk shkruhen më («👍 1 pajtohem» në vend të «1 pajtohem, 0 neutral, 0 nuk pajtohem»).
 - Testi i ri `motor/test_fjalet.py` (në portë): të gjitha faqet, çdo pjesë e hapur, 360 dhe 412 px.
+- **Porta në GitHub** dështoi një herë te `test_siguria.py`: përgjigjja e simuluar «[]» për llogarinë e prishte faqen kur vinte e para. U forcua `rapIme` (pranon vetëm përgjigje të plotë) dhe testi e provon radhën e kundërt (v282).
