@@ -912,3 +912,8 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Rishikimi i pavarur** (74 të dhëna): asnjë shifër e gabuar te të rejat; u ndreqën faqe të gabuara të programit 2024, vetingu, diaspora, fondi i papunësisë, bursat, legalizimi, stadiumi i vjetër dhe uji.
 - **Kufizim:** PDK dhe VV kanë vetëm programet për zgjedhjet e 28.12.2025; për 7.6.2026 nuk u gjet program i tyre. Faqja e fjalës nuk është vetvetiu premtim; kjo shkruhet në faqe.
 
+## 2.1.2027 (113) — Fjalët e prera në telefon (v281)
+
+- **Raportuar nga pronari** (foto 1.1., 23:15): te «Orientimi im» fjalët priteshin në mes («Sigur-ia»). Te partitë ishte ndrequr në v280; i njëjti gabim u gjet te dokumentet e komunave, buxheti i komunave, BE-ja, Strategjia dhe «Ndër vite» në telefona të ngushtë.
+- Shkaku: `overflow-wrap: anywhere`, që e lejon kolonën të ngushtohet nën gjerësinë e fjalës. U zëvendësua me `break-word`. Te orientimi zerot nuk shkruhen më («👍 1 pajtohem» në vend të «1 pajtohem, 0 neutral, 0 nuk pajtohem»).
+- Testi i ri `motor/test_fjalet.py` (në portë): të gjitha faqet, çdo pjesë e hapur, 360 dhe 412 px.
