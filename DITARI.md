@@ -924,3 +924,6 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - **Vendim i pronarit** për tabelën me ✅🔄➖ (v279): «nuk më pëlqen … e pakuptueshme edhe për mua. Kthe versionin e më hershëm». U kthyen orientimi, pasqyra ✔/✕, përputhja dhe kartat e çdo çështjeje me etiketa me fjalë. **Mos e kthe tabelën me simbole.**
 - Mbeten: kërkimi në programe (tani edhe ai me fjalë), të dhënat e reja të LDK-së me pozicionin e vjetër, dhe fjalët e paprera.
 - Shtuar sipas mesazhit tjetër të pronarit: te secila përgjigje shkruhet «Përputhet me: LDK, PDK», «Nuk përputhet me: …» ose, për «Neutral», «E kanë në program: …».
+- v284, sipas pronarit: «Pasqyra» i ka të 12 përgjigjet, edhe «Neutral» dhe të kapërcyerat (✔ gri = partia e ka në program, ti pa qëndrim). Përputhja me numra vazhdon të numërojë vetëm «Pajtohem» dhe «Nuk pajtohem».
+- v284, sipas pronarit: «Orientimi im sipas çështjeve» renditet i fundit, pas kartave të çdo përgjigjeje.
+- v284, sipas pronarit: butoni «Pyetësor i ri, 12 pyetje të tjera» është në krye të rezultateve (mbetet edhe në fund) dhe e kthen faqen lart.

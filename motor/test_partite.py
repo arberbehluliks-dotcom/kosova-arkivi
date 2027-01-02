@@ -57,7 +57,11 @@ def main():
             if n != 12: gab.append(f"grupi {i + 1}: {n} pyetje, duhen 12")
             # 2.1.2027: tabela me ✅🔄➖ «e pakuptueshme edhe për mua»; u kthye paraqitja e mëhershme me fjalë: orientimi, pasqyra ✔/✕, përputhja, pastaj çdo çështje
             tt = g.evaluate("[...document.querySelectorAll('#kmres .km-t > h3')].map(x => x.textContent)")
-            if tt != ["Orientimi im sipas çështjeve", "Pasqyra: ku përputhen përgjigjet e tua", "Përputhja e përgjigjeve të tua me programet"]: gab.append(f"renditja e rezultateve ka ndryshuar: {tt}")
+            if not g.evaluate("[...document.querySelectorAll('#kmres .km-t')].pop().classList.contains('or-card')"): gab.append("orientimi duhet të jetë i fundit (kërkuar 2.1.2027)")
+            if tt != ["Pasqyra: ku përputhen përgjigjet e tua", "Përputhja e përgjigjeve të tua me programet", "Orientimi im sipas çështjeve"]: gab.append(f"renditja e rezultateve ka ndryshuar: {tt}")
+            # raportuar 2.1.2027: «këtu duhet të përfshihen 12 përgjigjet»; «Neutral» mungonte te pasqyra
+            mx = g.evaluate("[...document.querySelectorAll('#kmres .mx tr')].slice(1).map(x => x.querySelector('small').textContent)")
+            if len(mx) != 12 or sum("neutral" in x for x in mx) != 4: gab.append(f"pasqyra ka {len(mx)} përgjigje, duhen 12: {mx}")
             if g.evaluate("/[✅🔄➖]/u.test(document.querySelector('#kmres').textContent)"): gab.append("tabela me simbole u kthye")
             rr = g.evaluate("[...document.querySelectorAll('#kmres .km-t[data-q]')].map(r => [r.dataset.q, [...r.querySelectorAll('.km-p')].map(x => [x.querySelector('b').firstChild.textContent, (x.querySelector('.km-b') || {}).textContent || '?']), r.querySelector('.km-chip:last-of-type').textContent])")
             if len(rr) != 12: gab.append(f"janë {len(rr)} çështje, duhen 12")
@@ -70,6 +74,8 @@ def main():
                 if me not in ([f"Përputhet me: {po}", f"Nuk përputhet me: {po}", f"E kanë në program: {po}"] if po else ["Asnjë parti nuk e ka këtë në program"]): gab.append(f"{q}: «{me}», por e kanë {po}")
                 if "Përgjigjja ime" not in ti: gab.append(f"{q}: mungon përgjigjja ime")
             if g.evaluate("document.documentElement.scrollWidth") > 390: gab.append("rezultatet dalin jashtë ekranit")
+            # kërkuar 2.1.2027: «Pyetësori i ri» lart, që ta shohë qytetari
+            if not g.evaluate("document.querySelector('#kmres').firstElementChild.id === 'kmre'"): gab.append("«Pyetësor i ri» nuk është në krye të rezultateve")
             g.click("#kmre"); g.wait_for_timeout(150)
         if len(pare) != len(K): gab.append(f"tri grupet mbulojnë {len(pare)} nga {len(K)} çështje")
         b.close()
