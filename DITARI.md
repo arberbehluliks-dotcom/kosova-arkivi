@@ -927,3 +927,15 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - v284, sipas pronarit: «Pasqyra» i ka të 12 përgjigjet, edhe «Neutral» dhe të kapërcyerat (✔ gri = partia e ka në program, ti pa qëndrim). Përputhja me numra vazhdon të numërojë vetëm «Pajtohem» dhe «Nuk pajtohem».
 - v284, sipas pronarit: «Orientimi im sipas çështjeve» renditet i fundit, pas kartave të çdo përgjigjeje.
 - v284, sipas pronarit: butoni «Pyetësor i ri, 12 pyetje të tjera» është në krye të rezultateve (mbetet edhe në fund) dhe e kthen faqen lart.
+
+## 2.1.2027 (115) — Tekstet e vjetruara: u përditësuan dhe tani përditësohen vetë (v285)
+- Mesazhi i pronarit (09:54): tekstet e vjetruara përditësohen pa pritur kujtesën e tij; duhet të jetë automatike. Leja vlen për tekste; statuset nuk u prekën (0 ndryshime, e kontrolluar me krahasim).
+- **50 tekste te `data/realizimi.json`:** ligjet e botuara, afatet sipas programit të tetorit 2026, afatet që kaluan më 31.12. Para/pas: historiku i depos.
+- **Lista e projektligjeve:** numri dhe data e ligjit për çdo ligj të botuar; afati i kaluar shfaqet vetë si «afati ishte …».
+- **Punësimi:** 44.6% (2025), 45.2% (TM3 2026); pjesëmarrja 50.0% dhe 50.7%; shënimi për ndryshimin e metodës. Distinktivët nuk u prekën.
+- **Paga e 13-të:** u pagua në mars 2026.
+- **Mbledhja 27 e Qeverisë (30.12.2026)** në faqe; u lexua me OCR (56 faqe të skanuara). Shuma e përgjithshme e kursimeve nuk u shkrua, sepse nuk lexohet qartë.
+- **Automatika:** `motor/vjeteruar.py` (4 shenja + lista e projektligjeve), `data/vjeteruar.json` çdo ditë nga `perditeso.yml`, «Roja» 4e, `motor/test_vjeteruar.py` në portë, rregullat te `docs/LEXIMI-DITOR.md` dhe detyra e mbrëmjes 19:38.
+- `test_humbjet.py`: dokumentet e të njëjtit institucion krahasohen sipas lidhjes (jepte 68 alarme të rreme).
+- **Mbetet:** dokumenti i Programit të Qeverisë 2026–2030; 14 lidhje të prishura (issue 3); statuset te `data/punet-e-hapura.md`.
+- **Rishikim i pavarur:** 36 nga 50 tekste pa vërejtje, asnjë fakt i shpikur; u ndreqën 9 faqe citimi të KE 2026, MD 2.4.1, MD 2.1.3, dhe statuset e projektligjeve 62–64, 68, 71, 164.

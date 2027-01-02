@@ -98,7 +98,8 @@
   "MINT 2.2.1": {
    "lloji": "terren",
    "burimet": [
-    "KE 2026"
+    "KE 2026",
+    "MINT 2026 (njoftim)"
    ]
   },
   "AKK 2.3.14": {
@@ -249,7 +250,8 @@
   "MMPHI 2.4.13": {
    "lloji": "terren",
    "burimet": [
-    "Qeveria, vendimi 06/07"
+    "Qeveria, vendimi 06/07",
+    "Gazeta Zyrtare 2026"
    ]
   },
   "ME 1.3.1": {
@@ -4926,7 +4928,8 @@
    "lloji": "letër",
    "burimet": [
     "Qeveria 2026",
-    "KE 2026"
+    "KE 2026",
+    "ME 2026 (njoftim)"
    ]
   },
   "ME 1.1.4": {
@@ -4954,7 +4957,8 @@
    "lloji": "letër",
    "burimet": [
     "Qeveria 2024",
-    "KE 2026"
+    "KE 2026",
+    "ME 2026 (njoftim)"
    ]
   },
   "ME 1.1.8": {
@@ -5024,7 +5028,8 @@
    "burimet": [
     "ME 2026",
     "Qeveria 2026",
-    "KE 2026"
+    "KE 2026",
+    "ME 2026 (njoftim)"
    ]
   },
   "ME 1.2.1": {
@@ -5805,7 +5810,8 @@
    "burimet": [
     "KE 2023",
     "KE 2024",
-    "Qeveria 2026"
+    "Qeveria 2026",
+    "Strategjia kundër Korrupsionit 2027-2031"
    ]
   },
   "MD 1.3.1": {
@@ -5865,7 +5871,8 @@
    "lloji": "letër",
    "burimet": [
     "Gazeta Zyrtare 2021",
-    "Qeveria 2026"
+    "Qeveria 2026",
+    "Strategjia kundër Korrupsionit 2027-2031"
    ]
   },
   "MD 2.1.4": {
@@ -5954,7 +5961,8 @@
    "burimet": [
     "KE 2024",
     "KE 2025",
-    "KE 2026"
+    "KE 2026",
+    "Gazeta Zyrtare 2026"
    ]
   },
   "MD 2.4.2": {

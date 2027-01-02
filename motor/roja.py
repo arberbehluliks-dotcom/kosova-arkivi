@@ -144,6 +144,13 @@ def main():
         pn = [s["emri"] + f" (që nga {s['gabim_qe_nga']})" for s in nk.values() if s.get("gabim")]
         if pn: info.append("Pa përgjigje nga institucionet ndërkombëtare, kontrolloji me kërkim: " + "; ".join(pn))
 
+    # 4e. Tekstet e vjetruara (rregull i pronarit 2.1.2027): «Leximi ditor» i përditëson vetë; Roja njofton nëse mbeten.
+    try:
+        import vjeteruar
+        vj = vjeteruar.gjej() + vjeteruar.faqja()
+        if vj: (probleme if len(vj) > 10 else info).append(f"Tekste të vjetruara që presin «Leximin ditor»: {len(vj)} (" + ", ".join(x["kodi"] for x in vj[:12]) + ")")
+    except Exception as e: probleme.append("Kontrolli i teksteve të vjetruara nuk u bë: " + type(e).__name__)
+
     # 5. Kontrolli i faqes live.
     kl = (R / "data" / "kontrolli-live.md")
     if kl.exists():

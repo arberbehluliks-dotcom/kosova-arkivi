@@ -13,6 +13,10 @@ def humbjet(a, b, sh=""):
         return [x for k in a for x in ([f"{sh}/{k}"] if k not in b else humbjet(a[k], b[k], f"{sh}/{k}"))]
     if isinstance(a, list):
         if not isinstance(b, list): return [sh or "/"]
+        if a and all(isinstance(x, dict) and "id" in x and "url" in x for x in a) and len({x["id"] for x in a}) < len(a):
+            # i njëjti institucion ka shumë dokumente (2.1.2027): krahasimi bëhet sipas lidhjes, jo sipas id-së
+            B = {x.get("url"): x for x in b if isinstance(x, dict)}
+            return [y for x in a for y in ([f"{sh}[{x['url']}]"] if x["url"] not in B else humbjet(x, B[x["url"]], f"{sh}[{x['url']}]"))]
         if a and all(isinstance(x, dict) and "id" in x for x in a):
             B = {x.get("id"): x for x in b if isinstance(x, dict)}
             return [y for x in a for y in ([f"{sh}[{x['id']}]"] if x["id"] not in B else humbjet(x, B[x["id"]], f"{sh}[{x['id']}]"))]

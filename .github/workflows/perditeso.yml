@@ -28,6 +28,9 @@ jobs:
         timeout-minutes: 20
         continue-on-error: true
         run: python3 motor/zbulo_dokumente.py 2>&1 | tee -a data/institucionet.log
+      - name: Tekstet e vjetruara (lista për «Leximin ditor»)
+        continue-on-error: true
+        run: python3 motor/vjeteruar.py --json 2>&1 | tee -a data/institucionet.log
       - name: Kontrolli i lidhjeve të burimeve
         continue-on-error: true
         run: |

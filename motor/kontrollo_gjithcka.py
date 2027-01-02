@@ -17,6 +17,7 @@ res = [
   run("Kartat «Kosova sot» janë të thjeshta", ["python3", "motor/test_kartat.py"]),
   run("Premtimet dhe ndryshimet në një faqe", ["python3", "motor/test_qeveria.py"]),
   run("Asnjë e dhënë nuk humbet (krahasim me versionin e fundit)", ["python3", "motor/test_humbjet.py"]),
+  run("Tekstet e vjetruara gjenden vetë", ["python3", "motor/test_vjeteruar.py"]),
   run("Të dhënat e plota te «Për hulumtues»", ["python3", "motor/test_hulumtues.py"]),
   run("Partitë: pyetjet, krahasimi, kërkimi dhe id pa dyfishim", ["python3", "motor/test_partite.py"]),
   run("Asnjë fjalë e prerë në telefon", ["python3", "motor/test_fjalet.py"]),

@@ -12,6 +12,8 @@
 
 - **Asnjë e dhënë nuk humbet** (rregull i pronarit, 1.1.2027): faqja e qytetarit thjeshtohet, por çdo e dhënë mbetet në platformë. Tri nivele: (1) qytetari sheh shkurt atë që i intereson; (2) «Për hulumtues» (`hulwrap`) i ka të gjitha tabelat, seritë dhe burimet, falas; (3) raporti i porositur është me pagesë. Kur ndërrohet një seri, e vjetra ruhet te niveli 2. Rojat: `motor/test_humbjet.py` dhe `motor/test_hulumtues.py`; heqja lejohet vetëm me miratim të pronarit te `data/heqjet-e-miratuara.json`.
 
+- **Tekstet e vjetruara përditësohen vetë** (rregull i pronarit, 2.1.2027): nuk pritet mesazhi i tij. `motor/vjeteruar.py` i gjen çdo ditë, «Leximi ditor» i rishkruan pasi lexon burimin zyrtar (`docs/LEXIMI-DITOR.md`), «Roja» njofton kur mbeten. Çdo seancë e nis me këtë listë. Statuset, numërimi dhe mënyra e vlerësimit ndryshohen vetëm me miratimin e pronarit.
+
 ## Siguria (rregull i pronarit, 1.1.2027: gabimet e sigurisë nuk guxojnë të përsëriten; përgjegjësia është e Claude-it)
 
 1. Fjalëkalimet dhe çelësat ruhen vetëm të koduar (bcrypt) ose si sekrete të shërbimit; kurrë si tekst në bazë, kod ose bisedë.
