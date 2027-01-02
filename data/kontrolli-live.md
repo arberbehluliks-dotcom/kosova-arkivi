@@ -1,6 +1,6 @@
 # Kontrolli i faqes live
 
-Ekzekutuar: 2027-01-01 (UTC) — https://arberbehluliks-dotcom.github.io/kosova-arkivi/site/index.html
+Ekzekutuar: 2027-01-02 (UTC) — https://arberbehluliks-dotcom.github.io/kosova-arkivi/site/index.html
 
 - ✅ Faqja kryesore hapet
 - ✅ noindex ende aktiv
