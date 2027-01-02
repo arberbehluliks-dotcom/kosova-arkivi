@@ -18,7 +18,7 @@ res = [
   run("Premtimet dhe ndryshimet në një faqe", ["python3", "motor/test_qeveria.py"]),
   run("Asnjë e dhënë nuk humbet (krahasim me versionin e fundit)", ["python3", "motor/test_humbjet.py"]),
   run("Të dhënat e plota te «Për hulumtues»", ["python3", "motor/test_hulumtues.py"]),
-  run("Partitë: pyetjet, tabela ✅ dhe id pa dyfishim", ["python3", "motor/test_partite.py"]),
+  run("Partitë: pyetjet, krahasimi, kërkimi dhe id pa dyfishim", ["python3", "motor/test_partite.py"]),
   run("Asnjë fjalë e prerë në telefon", ["python3", "motor/test_fjalet.py"]),
   run("Prekja e një komune i hap të dhënat e saj", ["python3", "motor/test_prekjet.py"]),
   run("Të ndjekurat dhe Raporto gabim", ["python3", "motor/test_ndiq.py"]),

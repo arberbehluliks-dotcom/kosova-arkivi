@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Faqja e partive: nis me pyetjet, pastaj tabela me ✅, dhe kërkimi i çështjeve në programet e partive (kërkesa të pronarit, 1.1.2027).
+"""Faqja e partive: nis me pyetjet, pastaj krahasimi me fjalë, dhe kërkimi i çështjeve në programet e partive (kërkesa të pronarit, 1.1.2027).
 Raportuar 1.1.2027: kutia e pyetjeve ishte bosh, sepse dy elemente kishin të njëjtin id («kmq»). Asnjë id nuk përsëritet në faqe.
 Po atë ditë: pozicionet e LDK-së vinin nga programi i vitit 2024, ndërsa 113 zotimet e vitit 2026 ishin të lexuara; «pensioni» duhet të japë 300 €."""
 import functools, http.server, json, pathlib, subprocess, sys, threading
 from playwright.sync_api import sync_playwright
 R = pathlib.Path(__file__).resolve().parent.parent; gab = []; K = {q[0]: q for q in json.loads((R / "data" / "pohimet-partive.json").read_text(encoding="utf-8"))}
-IK = {"po": "✅", "ndryshe": "🔄", "hesht": "➖"}
+IK = {"po": "E mbështet", "ndryshe": "Ofron diçka tjetër", "hesht": "Nuk e trajton"}
 # pyetja e qytetarit → çështja që duhet të dalë, dhe partia me fjalën që duhet të shihet te teksti i programit
 KERKO = [("Sa do të jetë pensioni?", "pensione", "LDK", "300 euro"), ("pensionet", "pensione", "AAK", "250 euro"), ("Sa do të rriten pagat?", "pagat", "PDK", "50%"), ("A do të ulet rryma?", "tvsh-en", "PDK", "TVSH"),
          ("drita", "tvsh-en", "LDK", "energjis"), ("Çfarë marrin fëmijët?", "femije", "PDK", "50 euro"), ("A do të ketë sigurime shëndetësore?", "shendet", "LDK", "3.5%"), ("A ka ndihmë për banesë?", "banesa", "LDK", "100,000"),
@@ -34,7 +34,7 @@ def main():
         # kërkimi
         for q, ces, pt, fj in KERKO:
             g.fill("#tmin", q); g.wait_for_timeout(300); g.wait_for_selector("#tmres .pg-p[data-p=VV]", timeout=8000)
-            rr = g.evaluate("[...document.querySelectorAll('#tmres .km-r')].map(r => r.dataset.q)")
+            rr = g.evaluate("[...document.querySelectorAll('#tmres details[data-q]')].map(r => r.dataset.q)")
             if ces and ces not in rr and not any(ces in x for x in rr[:4]): gab.append(f"«{q}»: mungon çështja {ces} ({rr[:4]})")
             t = g.evaluate("p => document.querySelector(`#tmres .pg-p[data-p=\"${p}\"]`).textContent", pt)
             if fj.lower() not in t.lower(): gab.append(f"«{q}»: te {pt} nuk del «{fj}»: {t[:120]}")
@@ -55,18 +55,21 @@ def main():
                 a = ["Pajtohem", "Nuk pajtohem", "Neutral"][n % 3]; g.click(f'#kmq [data-a="{a}"]'); n += 1
                 if not g.evaluate("!document.getElementById('kmq').hidden"): break
             if n != 12: gab.append(f"grupi {i + 1}: {n} pyetje, duhen 12")
-            rr = g.evaluate("[...document.querySelectorAll('#kmres .km-r')].map(r => [r.dataset.q, [...r.querySelectorAll('summary [data-p]')].map(x => [x.dataset.p, x.textContent]), r.querySelectorAll('.km-p').length, r.querySelector('summary').children[1].textContent])")
-            if len(rr) != 12: gab.append(f"tabela ka {len(rr)} rreshta")
-            for q, c, nd, ti in rr:
+            # 2.1.2027: tabela me ✅🔄➖ «e pakuptueshme edhe për mua»; u kthye paraqitja e mëhershme me fjalë: orientimi, pasqyra ✔/✕, përputhja, pastaj çdo çështje
+            tt = g.evaluate("[...document.querySelectorAll('#kmres .km-t > h3')].map(x => x.textContent)")
+            if tt != ["Orientimi im sipas çështjeve", "Pasqyra: ku përputhen përgjigjet e tua", "Përputhja e përgjigjeve të tua me programet"]: gab.append(f"renditja e rezultateve ka ndryshuar: {tt}")
+            if g.evaluate("/[✅🔄➖]/u.test(document.querySelector('#kmres').textContent)"): gab.append("tabela me simbole u kthye")
+            rr = g.evaluate("[...document.querySelectorAll('#kmres .km-t[data-q]')].map(r => [r.dataset.q, [...r.querySelectorAll('.km-p')].map(x => [x.querySelector('b').firstChild.textContent, (x.querySelector('.km-b') || {}).textContent || '?']), r.querySelector('.km-chip:last-of-type').textContent])")
+            if len(rr) != 12: gab.append(f"janë {len(rr)} çështje, duhen 12")
+            for q, c, ti in rr:
                 pare.add(q)
                 if [x[0] for x in c] != ["AAK", "LDK", "PDK", "VV"]: gab.append("partitë nuk janë sipas alfabetit")
-                if any(t != IK.get((K[q][3].get(pt) or ["?"])[0], "❔") for pt, t in c): gab.append(f"{q}: shenja nuk pajtohet me programin")
-                if nd != 4 or not ti: gab.append(f"{q}: mungojnë hollësitë ose përgjigjja ime")
-            if g.evaluate("[...document.querySelectorAll('#kmres .km-r')].some(x => x.open)"): gab.append("rreshtat janë të hapur që në fillim")
-            if not g.evaluate("[...document.querySelectorAll('#kmres .or-card')].length === 2 && [...document.querySelectorAll('#kmres .or-card')].every(x => x.checkVisibility())"): gab.append("përputhja dhe orientimi nuk shihen")
-            if g.evaluate("document.documentElement.scrollWidth") > 390: gab.append("tabela del jashtë ekranit")
-            g.evaluate("document.querySelector('#kmres .km-r').open = true")
-            if not g.evaluate("document.querySelector('#kmres .km-r a').checkVisibility()"): gab.append("burimi nuk hapet me prekje")
+                if any(IK.get((K[q][3].get(pt) or ["?"])[0], "?") not in t for pt, t in c): gab.append(f"{q}: etiketa nuk pajtohet me programin")
+                # kërkuar 2.1.2027: te secila përgjigje shkruhet me programin e cilës parti përputhet
+                po = ", ".join(x for x in ("AAK", "LDK", "PDK", "VV") if (K[q][3].get(x) or ["?"])[0] == "po"); me = g.evaluate("q => document.querySelector(`#kmres .km-t[data-q=\"${q}\"] .km-me`).textContent", q)
+                if me not in ([f"Përputhet me: {po}", f"Nuk përputhet me: {po}", f"E kanë në program: {po}"] if po else ["Asnjë parti nuk e ka këtë në program"]): gab.append(f"{q}: «{me}», por e kanë {po}")
+                if "Përgjigjja ime" not in ti: gab.append(f"{q}: mungon përgjigjja ime")
+            if g.evaluate("document.documentElement.scrollWidth") > 390: gab.append("rezultatet dalin jashtë ekranit")
             g.click("#kmre"); g.wait_for_timeout(150)
         if len(pare) != len(K): gab.append(f"tri grupet mbulojnë {len(pare)} nga {len(K)} çështje")
         b.close()

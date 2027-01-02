@@ -918,3 +918,9 @@ Rregullat e punës: aftësia `pasqyra-e-kosoves` dhe manuali «Manuali i punës 
 - Shkaku: `overflow-wrap: anywhere`, që e lejon kolonën të ngushtohet nën gjerësinë e fjalës. U zëvendësua me `break-word`. Te orientimi zerot nuk shkruhen më («👍 1 pajtohem» në vend të «1 pajtohem, 0 neutral, 0 nuk pajtohem»).
 - Testi i ri `motor/test_fjalet.py` (në portë): të gjitha faqet, çdo pjesë e hapur, 360 dhe 412 px.
 - **Porta në GitHub** dështoi një herë te `test_siguria.py`: përgjigjja e simuluar «[]» për llogarinë e prishte faqen kur vinte e para. U forcua `rapIme` (pranon vetëm përgjigje të plotë) dhe testi e provon radhën e kundërt (v282).
+
+## 2.1.2027 (114) — Partitë: u kthye krahasimi i mëhershëm me fjalë (v283)
+
+- **Vendim i pronarit** për tabelën me ✅🔄➖ (v279): «nuk më pëlqen … e pakuptueshme edhe për mua. Kthe versionin e më hershëm». U kthyen orientimi, pasqyra ✔/✕, përputhja dhe kartat e çdo çështjeje me etiketa me fjalë. **Mos e kthe tabelën me simbole.**
+- Mbeten: kërkimi në programe (tani edhe ai me fjalë), të dhënat e reja të LDK-së me pozicionin e vjetër, dhe fjalët e paprera.
+- Shtuar sipas mesazhit tjetër të pronarit: te secila përgjigje shkruhet «Përputhet me: LDK, PDK», «Nuk përputhet me: …» ose, për «Neutral», «E kanë në program: …».
