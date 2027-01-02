@@ -330,7 +330,7 @@ div.asl_w .probox .proloading {
  
  
  
-var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 Jan 2027 13:00:11 GMT","maxAge":86400,"path":"/"}};
+var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 Jan 2027 15:29:19 GMT","maxAge":86400,"path":"/"}};
 //# sourceURL=wpml-cookie-js-extra
  
   
@@ -1141,7 +1141,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Strategjia kunder Korrupsionit 2027-2031         
+            Rregullore (ZKM) Nr.32/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Ministrinë e Arsimit dhe Shkencës         
          
             31/12/2026         
      
@@ -1155,7 +1155,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Plani i Veprimit Strategjia Kundër Korrupsionit 2027-2029         
+            Rregullore (ZKM) Nr. 31/2026 për organizimin e brendshëm dhe sistematizimin e vendeve të punës të ministrisë së mjedisit dhe planifikimit hapësinor         
          
             31/12/2026         
      
@@ -1169,7 +1169,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            PROGRAMI I QEVERISË SËREPUBLIKËS SË KOSOVËS 2026 – 2030         
+            Rregullore (ZKM) Nr. 28/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Akademinë e Kosovës për Siguri Publike         
          
             31/12/2026         
      
@@ -1183,7 +1183,7 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Njoftim për Kandidatin fitues për pozitën Udhëheqës i Divizionit për Kontrollin Gjuhësor RN00020554         
+            Rregullorja (ZKM) Nr. 27/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Zyrën e Kryeministrit         
          
             31/12/2026         
      
@@ -1197,23 +1197,9 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Vendimet e mbledhjes së 27-të të Qeverisë         
+            Rregullore(ZKM) – Nr. 26-2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Ministrinë për Punë, Familje dhe Vlerat e Luf         
          
-            30/12/2026         
-     
-                      
-                
-                                                 
-                        
- 
-     
-          
-            				    
-			           
-         
-            Plani Institucional i Zyrës së Kryeministrit &#8211; 2025         
-         
-            30/12/2026         
+            31/12/2026         
      
                       
                 
@@ -1225,9 +1211,9 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Rregullore (QRK) Nr. 11/2026 për Themelimin dhe Organizimin e Strukturave për Mbrojtje, Shpëtim dhe Ndihmë         
+            Rregullore (ZKM) Nr. 25/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Agjencinë e Regjistrimit Civil         
          
-            30/12/2026         
+            31/12/2026         
      
                       
                 
@@ -1239,9 +1225,9 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Rregullorja (ZKM) Nr.11/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Ministrinë e Sportit dhe Rinisë         
+            Rregullorja (ZKM) – Nr. 21/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punësnë Agjencinë për Inovacion dhe Përkrahjen e Ndërmarrjeve në Republikën e Kosovës         
          
-            30/12/2026         
+            31/12/2026         
      
                       
                 
@@ -1253,9 +1239,9 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Njoftim për rezultatin përfundimtar të procedures së rekrutimit Udhëheqës i Divizionit për Harmonizim Gjuhësor RN00020553         
+            Rregullore (QRK) Nr. 15-2026 për Procedurën e Shqyrtimit të Projekteve të Përgatitura për Investime Strategjike         
          
-            30/12/2026         
+            31/12/2026         
      
                       
                 
@@ -1267,9 +1253,23 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
             				 
 			           
          
-            Njoftim për kandidatët fitues-Komisionerë për Gjuhët ZKM RN00020541         
+            Rregullore (QRK) Nr. 14-2026 Për Punën e Këshillit për Investime në Republikën e Kosovës         
          
-            29/12/2026         
+            31/12/2026         
+     
+                      
+                
+                                                 
+                        
+ 
+     
+          
+            				 
+			           
+         
+            Rregullore (QRK) Nr. 13-2026 për Statusin dhe Kompensimin e Anëtarëve të Panelit Ankimor         
+         
+            31/12/2026         
      
                       
                 
@@ -1279,8 +1279,8 @@ var wpml_cookies = {"wp-wpml_current_language":{"value":"sq","expires":"Sat, 02 
 					 1 
  2 
  &hellip; 
- 349 
  350 
+ 351 
  >    				 
 			 
 		 
@@ -1920,8 +1920,6 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 
  
 
- 
-
 LIDHJET
 Skip to content => #content
  => https://kryeministri.rks-gov.net
@@ -1977,39 +1975,39 @@ Vendimet e mbledhjes së 22-të të Qeverisë
 Vendimet e mbledhjes së 28-të të Qeverisë         
          
             01/01/2027 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Vendimet-e-mbledhjes-se-28-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Strategjia kunder Korrupsionit 2027-2031         
+Rregullore (ZKM) Nr.32/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Ministrinë e Arsimit dhe Shkencës         
          
-            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Strategjia-kunder-Korrupsionit-2027-2031.pdf
-Plani i Veprimit Strategjia Kundër Korrupsionit 2027-2029         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Rregullorja_MASH_2026_SHQ.pdf
+Rregullore (ZKM) Nr. 31/2026 për organizimin e brendshëm dhe sistematizimin e vendeve të punës të ministrisë së mjedisit dhe planifikimit hapësinor         
          
-            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Plani-i-Veprimit-Strategjia-Kunder-Korrupsionit-2027-2029.pdf
-PROGRAMI I QEVERISË SËREPUBLIKËS SË KOSOVËS 2026 – 2030         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/RREGULLORE-ZKM-NR.-312026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-TE-MINISTRISE-SE-MJEDISIT-DHE-PLANIFIKIMIT-HAPESIN.pdf
+Rregullore (ZKM) Nr. 28/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Akademinë e Kosovës për Siguri Publike         
          
-            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Programi_i_Qeverise_2026-2030_Shqip.pdf
-Njoftim për Kandidatin fitues për pozitën Udhëheqës i Divizionit për Kontrollin Gjuhësor RN00020554         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/RREGULLORE-ZKM-NR.-282026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-NE-AKSP.pdf
+Rregullorja (ZKM) Nr. 27/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Zyrën e Kryeministrit         
          
-            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Njoftim-per-Kandidatin-fitues-per-poziten-Udheheqes-i-Divizionit-per-Kontrollin-Gjuhesor-RN00020554.pdf
-Vendimet e mbledhjes së 27-të të Qeverisë         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Rregullore-ZKM-Nr.-27-2026-per-Organizimin-e-Brendshem-dhe-Sistematizimin-e-Vendeve-te-Punes-ne-Zyren-e-Kryeministrit.pdf
+Rregullore(ZKM) – Nr. 26-2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Ministrinë për Punë, Familje dhe Vlerat e Luf         
          
-            30/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Vendimet-e-mbledhjes-se-27-te-te-Qeverise-se-Republikes-se-Kosoves.pdf
-Plani Institucional i Zyrës së Kryeministrit &#8211; 2025         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/RregulloreZKM-–-Nr.-26-2026-per-Organizimin-e-Brendshem-dhe-Sistematizimin-e-Vendeve-te-Punes-ne-Ministrine-per-Pune-Familje-dhe-Vlerat-e-Luf.pdf
+Rregullore (ZKM) Nr. 25/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Agjencinë e Regjistrimit Civil         
          
-            30/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Plani-Institucional-ZKM-2026.xlsx
-Rregullore (QRK) Nr. 11/2026 për Themelimin dhe Organizimin e Strukturave për Mbrojtje, Shpëtim dhe Ndihmë         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/RREGULLORE-ZKM-NR.-252026-PER-ORGANIZIMIN-E-BRENDSHEM-DHE-SISTEMATIZIMIN-E-VENDEVE-TE-PUNES-NE-AGJENCINE-E-REGJISTRIMIT-CIVIL.pdf
+Rregullorja (ZKM) – Nr. 21/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punësnë Agjencinë për Inovacion dhe Përkrahjen e Ndërmarrjeve në Republikën e Kosovës         
          
-            30/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-QRK-NR.112026-PER-THEMELIMIN-DHE-ORGANIZIMIN-E-STRUKTURAVE-PER-MBROJTJE-SHPETIM-DHE-NDIHME.pdf
-Rregullorja (ZKM) Nr.11/2026 për Organizimin e Brendshëm dhe Sistematizimin e Vendeve të Punës në Ministrinë e Sportit dhe Rinisë         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/RREGULLORE_ZKM_NR._21_2026_PER_ORGANIZIMIN_E_BRENDSHEM_DHE_SISTEMATIZIMIN_E_VENDEVE_TE_PUNES_NE_AGJENCINE_PER_INOVACION_DHE__PERKRAHJEN_E_NDER.pdf
+Rregullore (QRK) Nr. 15-2026 për Procedurën e Shqyrtimit të Projekteve të Përgatitura për Investime Strategjike         
          
-            30/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/RREGULLORE-ZKM-NR.-112026-PER-ORGANIZIMIN-E.pdf
-Njoftim për rezultatin përfundimtar të procedures së rekrutimit Udhëheqës i Divizionit për Harmonizim Gjuhësor RN00020553         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Rregullore-QRK-Nr.-15-2026-per-Proceduren-e-Shqyrtimit-te-Projekteve-te-Pergatitura-per-Investime-Strategjike.pdf
+Rregullore (QRK) Nr. 14-2026 Për Punën e Këshillit për Investime në Republikën e Kosovës         
          
-            30/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Njoftim-per-rezultatin-perfundimtar-te-procedures-se-rekrutimit-Udheheqes-i-Divizionit-per-Harmonizim-Gjuhesor-RN00020553.pdf
-Njoftim për kandidatët fitues-Komisionerë për Gjuhët ZKM RN00020541         
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Rregullore-QRK-Nr.-14-2026-Per-Punen-e-Keshillit-per-Investime-ne-Republiken-e-Kosoves.pdf
+Rregullore (QRK) Nr. 13-2026 për Statusin dhe Kompensimin e Anëtarëve të Panelit Ankimor         
          
-            29/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2026/12/Njoftim-per-kandidatet-fitues-Komisioner-per-Gjuhet-ZKM-RN00020541.pdf
+            31/12/2026 => https://kryeministri.rks-gov.net/wp-content/uploads/2027/01/Rregullore-QRK-Nr.-13-2026-per-Statusin-dhe-Kompensimin-e-Anetareve-te-Panelit-Ankimor.pdf
 2 => https://kryeministri.rks-gov.net/dokumente/page/2/
-349 => https://kryeministri.rks-gov.net/dokumente/page/349/
 350 => https://kryeministri.rks-gov.net/dokumente/page/350/
+351 => https://kryeministri.rks-gov.net/dokumente/page/351/
 > => https://kryeministri.rks-gov.net/dokumente/page/2/
  => https://kryeministri.rks-gov.net
 +383 (0)38 200 14 803 => tel:+383 (0)38 200 14 803
